@@ -1,0 +1,351 @@
+{
+  "id": "bond-type",
+  "slot": 3,
+  "text": "Name a type of bond.",
+  "label": "Bond type",
+  "category": "Fixed income",
+  "scope": "Kinds of bond and nicknamed bond markets, such as Samurai bonds. The word \"bond\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 60,
+  "strip": {
+    "prefix": [],
+    "suffix": ["bond", "bonds", "note", "notes"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_foreign_currency_bonds",
+    "https://www.finra.org/investors/learn-to-invest/types-investments/bonds/bond-glossary"
+  ],
+  "answers": [
+    {
+      "display": "Government bond",
+      "aliases": [
+        "government",
+        "sovereign",
+        "sovereign bond",
+        "govvie",
+        "govvies",
+        "treasury",
+        "treasuries",
+        "treasury bond",
+        "us treasury",
+        "t-bond",
+        "t-note",
+        "treasury note"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Corporate bond",
+      "aliases": ["corporate"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Municipal bond",
+      "aliases": ["municipal", "muni", "munis"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Junk bond",
+      "aliases": ["junk", "high yield", "high-yield", "speculative grade"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Zero-coupon bond",
+      "aliases": ["zero coupon", "zero", "zeros", "discount bond"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Convertible bond",
+      "aliases": ["convertible", "convert"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Catastrophe bond",
+      "aliases": ["catastrophe", "cat bond", "cat"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Samurai bond",
+      "aliases": ["samurai"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Investment grade bond",
+      "aliases": ["investment grade", "ig"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Green bond",
+      "aliases": ["green"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Savings bond",
+      "aliases": ["savings", "series i", "series ee", "i bond"],
+      "tier": "offindex"
+    },
+    {
+      "display": "War bond",
+      "aliases": ["war", "liberty bond", "victory bond"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Perpetual bond",
+      "aliases": ["perpetual", "perp", "consol", "consols", "irredeemable"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Callable bond",
+      "aliases": ["callable", "redeemable"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Floating-rate note",
+      "aliases": ["floating", "floating rate", "floater", "frn", "variable rate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fixed-rate bond",
+      "aliases": ["fixed", "fixed rate", "fixed coupon", "straight bond", "vanilla", "plain vanilla"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Inflation-linked bond",
+      "aliases": ["inflation linked", "index linked", "linker", "tips", "inflation protected", "inflation indexed"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Covered bond",
+      "aliases": ["covered"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sukuk",
+      "aliases": ["islamic bond"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gilt",
+      "aliases": ["gilts", "gilt-edged"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Bund",
+      "aliases": ["bunds", "german bund"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Treasury bill",
+      "aliases": ["t-bill", "tbill", "bill"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Puttable bond",
+      "aliases": ["puttable", "putable", "put bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Agency bond",
+      "aliases": ["agency", "gse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mortgage-backed security",
+      "aliases": ["mortgage backed", "mbs", "mortgage bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Asset-backed security",
+      "aliases": ["asset backed", "abs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Debenture",
+      "aliases": ["debentures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Secured bond",
+      "aliases": ["secured"],
+      "tier": "edge"
+    },
+    {
+      "display": "Subordinated bond",
+      "aliases": ["subordinated", "junior bond", "tier 2"],
+      "tier": "edge"
+    },
+    {
+      "display": "Contingent convertible",
+      "aliases": ["coco", "coco bond", "at1", "additional tier 1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Revenue bond",
+      "aliases": ["revenue"],
+      "tier": "edge"
+    },
+    {
+      "display": "General obligation bond",
+      "aliases": ["general obligation", "go bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bearer bond",
+      "aliases": ["bearer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eurobond",
+      "aliases": ["euro bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yankee bond",
+      "aliases": ["yankee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bulldog bond",
+      "aliases": ["bulldog"],
+      "tier": "edge"
+    },
+    {
+      "display": "Panda bond",
+      "aliases": ["panda"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dim sum bond",
+      "aliases": ["dim sum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Social bond",
+      "aliases": ["social"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kangaroo bond",
+      "aliases": ["kangaroo", "matilda", "matilda bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maple bond",
+      "aliases": ["maple"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bowie bond",
+      "aliases": ["bowie", "celebrity bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rhino bond",
+      "aliases": ["rhino", "wildlife conservation bond"],
+      "tier": "fattail",
+      "fact": "The World Bank's 2022 rhino bond paid investors according to how fast South Africa's black rhino numbers grew."
+    },
+    {
+      "display": "Serial bond",
+      "aliases": ["serial"],
+      "noFuzzy": true
+    },
+    {
+      "display": "OAT",
+      "aliases": ["french government bond"],
+      "noFuzzy": true
+    },
+    {
+      "display": "BTP",
+      "aliases": ["italian government bond"],
+      "noFuzzy": true
+    },
+    {
+      "display": "JGB",
+      "aliases": ["japanese government bond"],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Supranational bond|supranational|supra",
+    "Unsecured bond|unsecured",
+    "Senior bond|senior",
+    "Exchangeable bond|exchangeable",
+    "Registered bond|registered",
+    "Sustainability bond|sustainability|sustainable bond",
+    "Sustainability-linked bond|sustainability linked|slb|kpi linked",
+    "Blue bond|blue",
+    "Climate bond|climate",
+    "Transition bond|transition",
+    "Social impact bond|social impact|impact bond|pay for success",
+    "Vaccine bond|vaccine",
+    "Gender bond|gender",
+    "Orange bond",
+    "Pandemic bond|pandemic",
+    "Diaspora bond|diaspora",
+    "Century bond|century|100 year bond",
+    "Death bond|death|life settlement bond",
+    "Longevity bond|longevity",
+    "Step-up bond|step up",
+    "Payment-in-kind bond|pik|pik toggle|payment in kind",
+    "Deferred coupon bond|deferred interest",
+    "Deep discount bond|deep discount",
+    "Amortising bond|amortizing|amortising|amortizing bond",
+    "Bullet bond|bullet",
+    "Sinking fund bond|sinking fund",
+    "Term bond|term",
+    "Extendible bond|extendible|extendable",
+    "Retractable bond|retractable",
+    "Inverse floater|reverse floater",
+    "Dual-currency bond|dual currency",
+    "Reverse convertible|reverse convertible note",
+    "Credit-linked note|credit linked|cln",
+    "Structured note|structured",
+    "Collateralised debt obligation|cdo|collateralized debt obligation|collateralised loan obligation|clo",
+    "Stripped bond|strips|strip|stripped",
+    "Guaranteed bond|guaranteed",
+    "Income bond|income",
+    "Adjustment bond|adjustment",
+    "Equipment trust certificate|equipment trust",
+    "Collateral trust bond|collateral trust",
+    "Distressed bond|distressed|defaulted bond",
+    "Fallen angel|fallen angel bond",
+    "Brady bond|brady",
+    "Emerging market bond|emerging market|em bond",
+    "Foreign bond|foreign",
+    "Global bond|global",
+    "Local currency bond|local currency",
+    "Hard currency bond|hard currency",
+    "Kauri bond|kauri",
+    "Kimchi bond|kimchi",
+    "Arirang bond|arirang",
+    "Formosa bond|formosa",
+    "Masala bond|masala",
+    "Komodo bond|komodo",
+    "Matador bond|matador",
+    "Rembrandt bond|rembrandt",
+    "Shogun bond|shogun",
+    "Shibosai bond|shibosai",
+    "Uridashi bond|uridashi",
+    "Matryoshka bond|matryoshka",
+    "Huaso bond|huaso",
+    "Baklava bond|baklava",
+    "Kungfu bond|kung fu|kungfu",
+    "Lion City bond|lion city",
+    "Dragon bond|dragon",
+    "Bonos|bono|spanish government bond",
+    "Build America Bond|build america|bab",
+    "Pension obligation bond|pension obligation|pob",
+    "Industrial revenue bond|industrial revenue|industrial development bond",
+    "Private activity bond|private activity",
+    "Moral obligation bond|moral obligation",
+    "Double-barreled bond|double barrelled|double barreled",
+    "Anticipation note|tax anticipation note|bond anticipation note|revenue anticipation note",
+    "Refunding bond|refunding|pre-refunded bond"
+  ],
+  "ambiguous": [],
+  "notes": "Head ranked by how often the type appears in introductory fixed-income material. Fat Tail sources: https://www.worldbank.org/en/news/press-release/2022/03/23/wildlife-conservation-bond-boosts-south-africa-s-efforts-to-protect-black-rhinos-and-support-local-communities https://www.bloomberg.com/news/articles/2022-03-24/rhino-bond-is-sold-by-world-bank-in-first-issuance-of-its-kind"
+}

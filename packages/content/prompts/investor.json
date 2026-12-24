@@ -1,0 +1,983 @@
+{
+ "id": "investor",
+ "slot": 5,
+ "text": "Name a famous investor or trader.",
+ "label": "Famous investor",
+ "category": "People",
+ "scope": "Real people known mainly for investing or trading, living or dead, as of 30 Nov 2026. A surname is enough when it is unique on the list.",
+ "asOf": "2026-11-30",
+ "difficulty": 1,
+ "target": 250,
+ "sources": [
+  "https://www.fool.com/investing/how-to-invest/famous-investors",
+  "https://www.daytrading.com/famous-traders",
+  "https://fortune.com/2024/03/17/meet-the-witch-of-wall-street-pioneering-value-investor-dressed-all-black-worlds-richest-woman-wrongly-remembered/"
+ ],
+ "answers": [
+  {
+   "display": "Warren Buffett",
+   "aliases": [
+    "buffet",
+    "warren buffet",
+    "oracle of omaha",
+    "buffett"
+   ],
+   "tier": "consensus"
+  },
+  {
+   "display": "George Soros",
+   "aliases": [
+    "soros"
+   ],
+   "tier": "consensus"
+  },
+  {
+   "display": "Peter Lynch",
+   "aliases": [
+    "lynch"
+   ],
+   "tier": "consensus"
+  },
+  {
+   "display": "Charlie Munger",
+   "aliases": [
+    "charles munger",
+    "munger"
+   ],
+   "tier": "consensus"
+  },
+  {
+   "display": "Ray Dalio",
+   "aliases": [
+    "dalio"
+   ],
+   "tier": "consensus"
+  },
+  {
+   "display": "Michael Burry",
+   "aliases": [
+    "mike burry",
+    "michael bury",
+    "burry"
+   ],
+   "tier": "consensus"
+  },
+  {
+   "display": "Jesse Livermore",
+   "aliases": [
+    "jesse lauriston livermore",
+    "boy plunger",
+    "livermore"
+   ],
+   "tier": "consensus"
+  },
+  {
+   "display": "Jim Simons",
+   "aliases": [
+    "james simons",
+    "james harris simons",
+    "simons"
+   ],
+   "tier": "crowded"
+  },
+  {
+   "display": "Nassim Nicholas Taleb",
+   "aliases": [
+    "nassim taleb",
+    "taleb"
+   ],
+   "tier": "crowded"
+  },
+  {
+   "display": "Howard Marks",
+   "aliases": [
+    "marks"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Seth Klarman",
+   "aliases": [
+    "klarman"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "David Einhorn",
+   "aliases": [
+    "einhorn"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Steve Cohen",
+   "aliases": [
+    "steven cohen",
+    "steven a cohen",
+    "stevie cohen",
+    "cohen"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Bill Gross",
+   "aliases": [
+    "william gross",
+    "bond king",
+    "gross"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Joel Greenblatt",
+   "aliases": [
+    "greenblatt"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Michael Steinhardt",
+   "aliases": [
+    "steinhardt"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Julian Robertson",
+   "aliases": [
+    "robertson"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "T. Boone Pickens",
+   "aliases": [
+    "boone pickens",
+    "pickens"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Mark Cuban",
+   "aliases": [
+    "cuban"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Jim Cramer",
+   "aliases": [
+    "james cramer",
+    "cramer"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Peter Thiel",
+   "aliases": [
+    "thiel"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Benjamin Graham",
+   "aliases": [
+    "ben graham",
+    "graham"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Carl Icahn",
+   "aliases": [
+    "icahn"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Bill Ackman",
+   "aliases": [
+    "william ackman",
+    "ackman"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Jordan Belfort",
+   "aliases": [
+    "wolf of wall street",
+    "belfort"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Cathie Wood",
+   "aliases": [
+    "cathy wood",
+    "catherine wood",
+    "wood"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "John Templeton",
+   "aliases": [
+    "sir john templeton",
+    "templeton"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Jack Bogle",
+   "aliases": [
+    "john bogle",
+    "john c bogle",
+    "bogle"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Stanley Druckenmiller",
+   "aliases": [
+    "druckenmiller",
+    "stan druckenmiller"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Paul Tudor Jones",
+   "aliases": [
+    "ptj",
+    "tudor jones",
+    "paul jones",
+    "jones"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Ken Griffin",
+   "aliases": [
+    "kenneth griffin",
+    "kenneth c griffin",
+    "griffin"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Nick Leeson",
+   "aliases": [
+    "nicholas leeson",
+    "leeson"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "John Paulson",
+   "aliases": [
+    "paulson"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Jim Rogers",
+   "aliases": [
+    "james rogers",
+    "rogers"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Philip Fisher",
+   "aliases": [
+    "phil fisher",
+    "philip a fisher",
+    "fisher"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "David Tepper",
+   "aliases": [
+    "tepper"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Edward Thorp",
+   "aliases": [
+    "ed thorp",
+    "edward o thorp",
+    "thorp"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "David Shaw",
+   "aliases": [
+    "david e shaw",
+    "d e shaw",
+    "shaw"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Cliff Asness",
+   "aliases": [
+    "clifford asness",
+    "asness"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Bernard Baruch",
+   "aliases": [
+    "baruch"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "J. P. Morgan",
+   "aliases": [
+    "john pierpont morgan",
+    "j pierpont morgan",
+    "morgan"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Michael Milken",
+   "aliases": [
+    "milken"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Leon Cooperman",
+   "aliases": [
+    "lee cooperman",
+    "cooperman"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Jeremy Grantham",
+   "aliases": [
+    "grantham"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Chris Hohn",
+   "aliases": [
+    "christopher hohn",
+    "hohn"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Kevin O'Leary",
+   "aliases": [
+    "o'leary"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Larry Fink",
+   "aliases": [
+    "laurence fink",
+    "fink"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "John Meriwether",
+   "aliases": [
+    "meriwether"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Richard Dennis",
+   "aliases": [
+    "prince of the pit",
+    "dennis"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Jim Chanos",
+   "aliases": [
+    "james chanos",
+    "chanos"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Mohnish Pabrai",
+   "aliases": [
+    "pabrai"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Li Lu",
+   "tier": "edge"
+  },
+  {
+   "display": "Rakesh Jhunjhunwala",
+   "aliases": [
+    "big bull",
+    "jhunjhunwala"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Chamath Palihapitiya",
+   "aliases": [
+    "chamath",
+    "palihapitiya"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Sam Zell",
+   "aliases": [
+    "zell"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Kirk Kerkorian",
+   "aliases": [
+    "kerkorian"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Ron Baron",
+   "aliases": [
+    "ronald baron",
+    "baron"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Mario Gabelli",
+   "aliases": [
+    "gabelli"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Bruce Kovner",
+   "aliases": [
+    "kovner"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Izzy Englander",
+   "aliases": [
+    "israel englander",
+    "englander"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Daniel Loeb",
+   "aliases": [
+    "dan loeb"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Paul Singer",
+   "aliases": [
+    "singer"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Nelson Peltz",
+   "aliases": [
+    "peltz"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Terry Smith",
+   "aliases": [
+    "smith"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Neil Woodford",
+   "aliases": [
+    "woodford"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Anthony Bolton",
+   "aliases": [
+    "bolton"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Mark Mobius",
+   "aliases": [
+    "mobius"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Marc Faber",
+   "tier": "edge"
+  },
+  {
+   "display": "Bill Miller",
+   "aliases": [
+    "william miller",
+    "miller"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "John Neff",
+   "aliases": [
+    "neff"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Walter Schloss",
+   "aliases": [
+    "schloss"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Thomas Rowe Price Jr.",
+   "aliases": [
+    "t rowe price",
+    "thomas rowe price",
+    "rowe price",
+    "price"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Ed Seykota",
+   "aliases": [
+    "edward seykota",
+    "seykota"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "W. D. Gann",
+   "aliases": [
+    "william gann",
+    "william delbert gann",
+    "gann"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Nicolas Darvas",
+   "aliases": [
+    "darvas"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Larry Williams",
+   "tier": "edge"
+  },
+  {
+   "display": "Linda Raschke",
+   "aliases": [
+    "linda bradford raschke",
+    "raschke"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Louis Bacon",
+   "aliases": [
+    "louis moore bacon",
+    "bacon"
+   ],
+   "noFuzzy": true
+  },
+  {
+   "display": "Van Tharp",
+   "aliases": [
+    "tharp"
+   ],
+   "noFuzzy": true
+  },
+  {
+   "display": "Tom Gayner",
+   "aliases": [
+    "thomas gayner",
+    "gayner"
+   ],
+   "noFuzzy": true
+  },
+  {
+   "display": "Yuri Milner",
+   "aliases": [
+    "milner"
+   ],
+   "noFuzzy": true
+  },
+  {
+   "display": "Barry Rosenstein",
+   "aliases": [
+    "rosenstein"
+   ],
+   "noFuzzy": true
+  },
+  {
+   "display": "Hetty Green",
+   "aliases": [
+    "witch of wall street",
+    "green"
+   ],
+   "tier": "fattail",
+   "fact": "Dubbed the Witch of Wall Street, she was often called the richest woman in America in the Gilded Age."
+  }
+ ],
+ "tail": [
+  "Peter Brown",
+  "Robert Mercer|bob mercer|mercer",
+  "Larry Robbins|robbins",
+  "Chase Coleman|chase coleman iii|coleman",
+  "Philippe Laffont|laffont",
+  "Andreas Halvorsen|ole andreas halvorsen|halvorsen",
+  "Lee Ainslie|ainslie",
+  "Stephen Mandel|mandel",
+  "John Griffin",
+  "Alan Howard|howard",
+  "Michael Platt|platt",
+  "Crispin Odey|odey",
+  "David Harding|harding",
+  "Ewan Kirk|kirk",
+  "Michael Hintze|hintze",
+  "Boaz Weinstein",
+  "Kyle Bass|j kyle bass|bass",
+  "Steve Eisman|steven eisman|eisman",
+  "Greg Lippmann|lippmann",
+  "Michael Novogratz|mike novogratz|novogratz",
+  "Arthur Hayes|hayes",
+  "Tom Lee|thomas lee|lee",
+  "Anthony Scaramucci|scaramucci",
+  "David Abrams|abrams",
+  "Jeff Gundlach|jeffrey gundlach|gundlach",
+  "Mohamed El-Erian|el erian",
+  "Stephen Schwarzman|steve schwarzman|schwarzman",
+  "Henry Kravis|kravis",
+  "George Roberts|roberts",
+  "Jerome Kohlberg|kohlberg",
+  "David Rubenstein|rubenstein",
+  "Leon Black",
+  "Ivan Boesky|boesky",
+  "Asher Edelman|edelman",
+  "Marty Zweig|martin zweig|zweig",
+  "Martin Schwartz|marty schwartz|pit bull|schwartz",
+  "Michael Marcus|marcus",
+  "Tom Baldwin|baldwin",
+  "Blair Hull|hull",
+  "Peter Borish|borish",
+  "William Eckhardt|eckhardt",
+  "Jerry Parker|parker",
+  "Curtis Faith|faith",
+  "Richard Donchian|donchian",
+  "Gerald Loeb|gerald m loeb",
+  "Jay Gould",
+  "Jim Fisk|james fisk|fisk",
+  "Daniel Drew|drew",
+  "Cornelius Vanderbilt|vanderbilt",
+  "Andrew Carnegie|carnegie",
+  "John D. Rockefeller|rockefeller",
+  "Joseph P. Kennedy|joseph kennedy|joe kennedy|kennedy",
+  "Russell Sage|sage",
+  "Muriel Siebert|mickie siebert|siebert",
+  "Victor Niederhoffer|niederhoffer",
+  "Monroe Trout|trout",
+  "Toby Crabel|crabel",
+  "Mark Minervini|minervini",
+  "William O'Neil|bill oneil|o'neil",
+  "David Ryan|ryan",
+  "Stan Weinstein",
+  "Alexander Elder|elder",
+  "Brett Steenbarger|steenbarger",
+  "Mark Douglas|douglas",
+  "Al Brooks|brooks",
+  "Peter Brandt|brandt",
+  "Tom Sosnoff|sosnoff",
+  "Tim Sykes|timothy sykes|sykes",
+  "Ross Cameron|cameron",
+  "Andrew Aziz|aziz",
+  "Kristjan Kullamägi|qullamaggie|kullamägi",
+  "Navinder Sarao|hound of hounslow|sarao",
+  "Jérôme Kerviel|kerviel",
+  "Kweku Adoboli|adoboli",
+  "Bruno Iksil|london whale|iksil",
+  "Toshihide Iguchi|iguchi",
+  "Yasuo Hamanaka|mr copper|hamanaka",
+  "Brian Hunter|hunter",
+  "Victor Haghani|haghani",
+  "Myron Scholes|scholes",
+  "Fischer Black",
+  "Andrew Krieger|krieger",
+  "Salem Abraham|abraham",
+  "Paul Rotter|flipper|rotter",
+  "Takashi Kotegawa|bnf|kotegawa",
+  "Masayoshi Son",
+  "Joseph Lewis|joe lewis|lewis",
+  "Vijay Kedia|kedia",
+  "Radhakishan Damani",
+  "Ramesh Damani",
+  "Porinju Veliyath|veliyath",
+  "Raamdeo Agrawal|agrawal",
+  "Nithin Kamath|kamath",
+  "Harshad Mehta|mehta",
+  "Ketan Parekh|parekh",
+  "Lee Freeman-Shor|freeman-shor",
+  "Guy Spier|spier",
+  "Pat Dorsey|dorsey",
+  "Bruce Berkowitz|berkowitz",
+  "Glenn Greenberg|greenberg",
+  "Chuck Akre|akre",
+  "Prem Watsa|watsa",
+  "Todd Combs|combs",
+  "Ted Weschler|weschler",
+  "Greg Abel|abel",
+  "Ajit Jain|jain",
+  "Lou Simpson|simpson",
+  "Irving Kahn|kahn",
+  "Philip Carret|carret",
+  "Max Heine|heine",
+  "Michael Price",
+  "Mason Hawkins|hawkins",
+  "Jean-Marie Eveillard|eveillard",
+  "Charles Brandes|brandes",
+  "Christopher Browne|browne",
+  "David Dreman|dreman",
+  "John Burr Williams",
+  "Shelby Cullom Davis",
+  "Chris Davis",
+  "Ralph Wanger|wanger",
+  "Kenneth Fisher|ken fisher",
+  "David Herro|herro",
+  "Bill Nygren|nygren",
+  "Joel Tillinghast|tillinghast",
+  "Will Danoff|danoff",
+  "Jeffrey Vinik|vinik",
+  "Gerald Tsai|tsai",
+  "Fred Alger|alger",
+  "Roy Neuberger|neuberger",
+  "Nick Train|train",
+  "James Anderson",
+  "Nicholas Sleep|nick sleep|sleep",
+  "Francois Rochon|rochon",
+  "Dev Kantesaria|kantesaria",
+  "Josh Brown",
+  "Barry Ritholtz|ritholtz",
+  "Meb Faber",
+  "Aswath Damodaran|damodaran",
+  "Geraldine Weiss|weiss",
+  "Anne Scheiber|scheiber",
+  "Ronald Read|read",
+  "Grace Groner|groner",
+  "Barbara Corcoran|corcoran",
+  "John Doerr|doerr",
+  "Michael Moritz|moritz",
+  "Don Valentine|valentine",
+  "Arthur Rock|rock",
+  "Georges Doriot|doriot",
+  "Marc Andreessen|andreessen",
+  "Ben Horowitz|horowitz",
+  "Paul Graham",
+  "Ron Conway|conway",
+  "Vinod Khosla|khosla",
+  "Bill Gurley|gurley",
+  "Fred Wilson|wilson",
+  "Reid Hoffman|hoffman",
+  "Naval Ravikant|ravikant",
+  "Kenneth Langone|ken langone|langone",
+  "Ronald Perelman|ron perelman|perelman",
+  "James Goldsmith|jimmy goldsmith|goldsmith",
+  "Carl Lindner|lindner",
+  "Victor Posner|posner",
+  "Saul Steinberg|steinberg",
+  "Meshulam Riklis|riklis",
+  "Jim Slater|slater",
+  "Lord Hanson|james hanson",
+  "Alwaleed bin Talal|prince alwaleed",
+  "Charles de Vaulx|vaulx|de vaulx",
+  "Andre Kostolany|kostolany",
+  "Humphrey Neill|neill",
+  "Roger Babson|babson",
+  "Charles Dow|dow",
+  "Ralph Nelson Elliott|elliott",
+  "Richard Wyckoff|wyckoff",
+  "Arthur Cutten|cutten",
+  "James Keene|james r keene|keene",
+  "Joseph Granville|granville",
+  "Robert Prechter|prechter",
+  "Edson Gould",
+  "Leopold Melamed|leo melamed|melamed",
+  "Richard Sandor|sandor",
+  "Fred Schwed|schwed",
+  "David Ricardo|ricardo",
+  "John Maynard Keynes|keynes",
+  "John Law|law",
+  "Nathan Mayer Rothschild|nathan rothschild",
+  "Evelyn de Rothschild",
+  "Edmond de Rothschild",
+  "Jacob Rothschild",
+  "Siegmund Warburg|warburg",
+  "Arnold Bernhard|bernhard",
+  "Dickson Watts|watts",
+  "Yale Hirsch|hirsch",
+  "David Swensen|swensen",
+  "Jane Mendillo|mendillo",
+  "Mary Meeker|meeker",
+  "Abby Joseph Cohen",
+  "Henry Blodget|blodget",
+  "Meredith Whitney|whitney",
+  "Liz Ann Sonders|sonders",
+  "Keith Gill|roaring kitty|deepfuckingvalue|gill",
+  "Ryan Cohen",
+  "Andrew Left|left",
+  "Carson Block|block",
+  "Fahmi Quadir|quadir",
+  "Nathan Anderson|nate anderson",
+  "David Gardner",
+  "Tom Gardner",
+  "Gabe Plotkin|gabriel plotkin|plotkin",
+  "Jason Mudrick|mudrick",
+  "Eddie Lampert|edward lampert|lampert",
+  "Jeff Ubben|jeffrey ubben|ubben",
+  "Tom Steyer|steyer",
+  "Richard Perry|perry",
+  "Dinakar Singh|singh",
+  "Marc Lasry|lasry",
+  "Howard Lutnick|lutnick",
+  "Thomas Peterffy|peterffy",
+  "Jeff Yass|yass",
+  "Christopher Rokos|chris rokos|rokos",
+  "Said Haidar|haidar",
+  "Pierre Andurand|andurand",
+  "Andy Hall|andrew hall|hall",
+  "John Arnold|arnold",
+  "Marc Rich|rich",
+  "Ian Taylor|taylor",
+  "Jim Mellon|mellon",
+  "Colm O'Shea|o'shea",
+  "Scott Bessent|bessent",
+  "Joe Ross|ross",
+  "Peter Schiff|schiff"
+ ],
+ "ambiguous": [
+  {
+   "text": "Loeb",
+   "answers": [
+    "daniel-loeb",
+    "gerald-loeb"
+   ]
+  },
+  {
+   "text": "Williams",
+   "answers": [
+    "larry-williams",
+    "john-burr-williams"
+   ]
+  },
+  {
+   "text": "Brown",
+   "answers": [
+    "peter-brown",
+    "josh-brown"
+   ]
+  },
+  {
+   "text": "Weinstein",
+   "answers": [
+    "boaz-weinstein",
+    "stan-weinstein"
+   ]
+  },
+  {
+   "text": "Black",
+   "answers": [
+    "leon-black",
+    "fischer-black"
+   ]
+  },
+  {
+   "text": "Gould",
+   "answers": [
+    "jay-gould",
+    "edson-gould"
+   ]
+  },
+  {
+   "text": "Damani",
+   "answers": [
+    "radhakishan-damani",
+    "ramesh-damani"
+   ]
+  },
+  {
+   "text": "Anderson",
+   "answers": [
+    "james-anderson",
+    "nathan-anderson"
+   ]
+  },
+  {
+   "text": "de Rothschild",
+   "answers": [
+    "evelyn-de-rothschild",
+    "edmond-de-rothschild"
+   ]
+  },
+  {
+   "text": "Gardner",
+   "answers": [
+    "david-gardner",
+    "tom-gardner"
+   ]
+  },
+  {
+   "text": "Rothschild",
+   "answers": [
+    "nathan-mayer-rothschild",
+    "jacob-rothschild",
+    "evelyn-de-rothschild",
+    "edmond-de-rothschild"
+   ]
+  },
+  {
+   "text": "Faber",
+   "answers": [
+    "marc-faber",
+    "meb-faber"
+   ]
+  },
+  {
+   "text": "Davis",
+   "answers": [
+    "shelby-cullom-davis",
+    "chris-davis"
+   ]
+  }
+ ],
+ "notes": "Head ranked by public fame. Fat Tail fact sources: https://www.nps.gov/nebe/learn/historyculture/hettygreen.htm ; https://fortune.com/2024/03/17/meet-the-witch-of-wall-street-pioneering-value-investor-dressed-all-black-worlds-richest-woman-wrongly-remembered/"
+}

@@ -1,0 +1,435 @@
+{
+  "id": "central-bank",
+  "slot": 3,
+  "text": "Name a central bank.",
+  "label": "Central bank",
+  "category": "World",
+  "scope": "Monetary authorities of countries and currency unions, as of 30 Nov 2026. \"Central bank of\" a listed country counts.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 170,
+  "strip": {
+    "prefix": [],
+    "suffix": []
+  },
+  "sources": ["https://en.wikipedia.org/wiki/List_of_central_banks"],
+  "answers": [
+    {
+      "display": "Federal Reserve",
+      "aliases": [
+        "fed",
+        "federal reserve system",
+        "us federal reserve",
+        "federal reserve bank",
+        "us central bank",
+        "central bank of the united states",
+        "fomc"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "European Central Bank",
+      "aliases": ["ecb"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bank of England",
+      "aliases": [
+        "boe",
+        "old lady",
+        "central bank of the united kingdom",
+        "central bank of uk",
+        "central bank of england"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bank of Japan",
+      "aliases": ["boj", "central bank of japan", "japan central bank", "nichigin"],
+      "tier": "consensus"
+    },
+    {
+      "display": "People's Bank of China",
+      "aliases": ["pboc", "pbc", "central bank of china", "bank of china central bank"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Swiss National Bank",
+      "aliases": ["snb", "central bank of switzerland", "bank of switzerland", "swiss central bank"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sveriges Riksbank",
+      "aliases": ["riksbank", "central bank of sweden", "bank of sweden", "swedish central bank"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Norges Bank",
+      "aliases": ["central bank of norway", "bank of norway", "norwegian central bank"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Bank of Canada",
+      "aliases": ["central bank of canada", "canada central bank", "boc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reserve Bank of Australia",
+      "aliases": ["central bank of australia", "australia central bank", "rba"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reserve Bank of New Zealand",
+      "aliases": ["central bank of new zealand", "new zealand central bank", "rbnz"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reserve Bank of India",
+      "aliases": ["central bank of india", "india central bank", "rbi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deutsche Bundesbank",
+      "aliases": ["central bank of germany", "germany central bank", "bundesbank", "buba"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank of France",
+      "aliases": ["central bank of france", "france central bank", "banque de france"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank of Italy",
+      "aliases": ["central bank of italy", "italy central bank", "banca d'italia"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Central Bank of Brazil",
+      "aliases": ["brazil central bank", "banco central do brasil", "bcb", "bacen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank of Russia",
+      "aliases": ["central bank of russia", "russia central bank", "cbr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank of Mexico",
+      "aliases": ["central bank of mexico", "mexico central bank", "banxico", "banco de mexico"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank of Korea",
+      "aliases": [
+        "central bank of korea",
+        "korea central bank",
+        "bok",
+        "central bank of south korea",
+        "bank of south korea"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Central Bank of Turkey",
+      "aliases": [
+        "turkey central bank",
+        "cbrt",
+        "tcmb",
+        "central bank of turkiye",
+        "central bank of the republic of turkey",
+        "central bank of the republic of turkiye"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "South African Reserve Bank",
+      "aliases": ["central bank of south africa", "south africa central bank", "sarb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Monetary Authority of Singapore",
+      "aliases": ["mas", "central bank of singapore"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hong Kong Monetary Authority",
+      "aliases": ["hkma", "central bank of hong kong"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank of Spain",
+      "aliases": ["central bank of spain", "spain central bank", "banco de espana"],
+      "tier": "edge"
+    },
+    {
+      "display": "De Nederlandsche Bank",
+      "aliases": ["central bank of netherlands", "netherlands central bank", "dnb", "dutch central bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central Bank of Ireland",
+      "aliases": ["ireland central bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oesterreichische Nationalbank",
+      "aliases": ["central bank of austria", "austria central bank", "oenb", "austrian national bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "National Bank of Belgium",
+      "aliases": ["central bank of belgium", "belgium central bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Greece",
+      "aliases": ["central bank of greece", "greece central bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Portugal",
+      "aliases": ["central bank of portugal", "portugal central bank", "banco de portugal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Finland",
+      "aliases": ["central bank of finland", "finland central bank", "suomen pankki"],
+      "tier": "edge"
+    },
+    {
+      "display": "Danmarks Nationalbank",
+      "aliases": ["central bank of denmark", "denmark central bank", "danish national bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central Bank of Iceland",
+      "aliases": ["iceland central bank", "sedlabanki"],
+      "tier": "edge"
+    },
+    {
+      "display": "National Bank of Poland",
+      "aliases": ["central bank of poland", "poland central bank", "nbp", "narodowy bank polski"],
+      "tier": "edge"
+    },
+    {
+      "display": "Czech National Bank",
+      "aliases": ["central bank of czech republic", "czech republic central bank", "cnb", "central bank of czechia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hungarian National Bank",
+      "aliases": ["central bank of hungary", "hungary central bank", "mnb", "magyar nemzeti bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Israel",
+      "aliases": ["central bank of israel", "israel central bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Saudi Central Bank",
+      "aliases": [
+        "central bank of saudi arabia",
+        "saudi arabia central bank",
+        "sama",
+        "saudi arabian monetary authority",
+        "bank of saudi arabia"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank Indonesia",
+      "aliases": ["central bank of indonesia", "indonesia central bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central Bank of Malaysia",
+      "aliases": ["malaysia central bank", "bank negara malaysia", "bank negara", "bnm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Thailand",
+      "aliases": ["central bank of thailand", "thailand central bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central Bank of Argentina",
+      "aliases": ["argentina central bank", "bcra"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central Bank of Chile",
+      "aliases": ["chile central bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of the Republic",
+      "aliases": ["central bank of colombia", "colombia central bank", "banco de la republica"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central Bank of Nigeria",
+      "aliases": ["nigeria central bank", "cbn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central Bank of Egypt",
+      "aliases": ["egypt central bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central Bank of the United Arab Emirates",
+      "aliases": [
+        "central bank of uae",
+        "uae central bank",
+        "cbuae",
+        "central bank of united arab emirates",
+        "central bank of the uae"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Botswana",
+      "aliases": ["botswana central bank", "central bank of botswana"],
+      "tier": "fattail",
+      "fact": "It issues the pula, a currency whose name is the Setswana word for rain."
+    }
+  ],
+  "tail": [
+    "Eastern Caribbean Central Bank|eccb",
+    "Central Bank of West African States|bceao",
+    "Bank of Central African States|beac",
+    "Central Bank of Curaçao and Sint Maarten|cbcs|central bank of curacao|central bank of sint maarten",
+    "Overseas Issuing Institute|ieom|institut demission doutre mer",
+    "Bangko Sentral ng Pilipinas|bsp|central bank of the philippines|bank of the philippines|philippine central bank",
+    "Banque du Liban|bdl|central bank of lebanon|bank of lebanon",
+    "Bank Al-Maghrib|central bank of morocco|bank of morocco",
+    "Da Afghanistan Bank|central bank of afghanistan|bank of afghanistan",
+    "Nepal Rastra Bank|nepal rastra|rastra bank|central bank of nepal|bank of nepal",
+    "Royal Monetary Authority of Bhutan|central bank of bhutan|bank of bhutan",
+    "Bermuda Monetary Authority|central bank of bermuda",
+    "Cayman Islands Monetary Authority|central bank of the cayman islands|central bank of cayman",
+    "Maldives Monetary Authority|central bank of maldives|central bank of the maldives",
+    "Monetary Authority of Macao|monetary authority of macau|central bank of macau|central bank of macao",
+    "Palestine Monetary Authority|central bank of palestine",
+    "National Bank of Abkhazia|central bank of abkhazia|abkhazia central bank",
+    "Bank of Albania|central bank of albania|albania central bank",
+    "Bank of Algeria|central bank of algeria|algeria central bank",
+    "National Bank of Angola|central bank of angola|angola central bank",
+    "Central Bank of Armenia|armenia central bank",
+    "Central Bank of Aruba|aruba central bank",
+    "Central Bank of Azerbaijan|azerbaijan central bank",
+    "Central Bank of The Bahamas|bahamas central bank|central bank of bahamas",
+    "Central Bank of Bahrain|bahrain central bank",
+    "Bangladesh Bank|central bank of bangladesh|bangladesh central bank",
+    "Central Bank of Barbados|barbados central bank",
+    "National Bank of Belarus|central bank of belarus|belarus central bank",
+    "Central Bank of Belize|belize central bank",
+    "Central Bank of Bolivia|bolivia central bank",
+    "Central Bank of Bosnia and Herzegovina|central bank of bosnia|bosnia central bank",
+    "Brunei Darussalam Central Bank|central bank of brunei|brunei central bank",
+    "Bulgarian National Bank|central bank of bulgaria|bulgaria central bank",
+    "Bank of the Republic of Burundi|central bank of burundi|burundi central bank",
+    "National Bank of Cambodia|central bank of cambodia|cambodia central bank",
+    "Bank of Cape Verde|central bank of cape verde|cape verde central bank|central bank of cabo verde|bank of cabo verde",
+    "Central Bank of the Comoros|comoros central bank|central bank of comoros",
+    "Central Bank of the Congo|central bank of democratic republic of congo|democratic republic of congo central bank|central bank of congo",
+    "Central Bank of Costa Rica|costa rica central bank",
+    "Croatian National Bank|central bank of croatia|croatia central bank|hnb",
+    "Central Bank of Cuba|cuba central bank",
+    "Central Bank of Cyprus|cyprus central bank",
+    "Central Bank of Djibouti|djibouti central bank",
+    "Central Bank of the Dominican Republic|dominican republic central bank",
+    "Central Bank of Ecuador|ecuador central bank",
+    "Central Reserve Bank of El Salvador|central bank of el salvador|el salvador central bank",
+    "Bank of Eritrea|central bank of eritrea|eritrea central bank",
+    "Bank of Estonia|central bank of estonia|estonia central bank|eesti pank",
+    "Central Bank of Eswatini|eswatini central bank",
+    "National Bank of Ethiopia|central bank of ethiopia|ethiopia central bank",
+    "Reserve Bank of Fiji|central bank of fiji|fiji central bank",
+    "Central Bank of The Gambia|gambia central bank",
+    "National Bank of Georgia|central bank of georgia|georgia central bank",
+    "Bank of Ghana|central bank of ghana|ghana central bank",
+    "Bank of Guatemala|central bank of guatemala|guatemala central bank|banguat",
+    "Central Bank of the Republic of Guinea|central bank of guinea|guinea central bank",
+    "Bank of Guyana|central bank of guyana|guyana central bank",
+    "Bank of the Republic of Haiti|central bank of haiti|haiti central bank",
+    "Central Bank of Honduras|honduras central bank",
+    "Central Bank of Iran|iran central bank|central bank of the islamic republic of iran",
+    "Central Bank of Iraq|iraq central bank",
+    "Bank of Jamaica|central bank of jamaica|jamaica central bank",
+    "Central Bank of Jordan|jordan central bank",
+    "National Bank of Kazakhstan|central bank of kazakhstan|kazakhstan central bank",
+    "Central Bank of Kenya|kenya central bank",
+    "Central Bank of North Korea|north korea central bank",
+    "Central Bank of Kosovo|kosovo central bank",
+    "Central Bank of Kuwait|kuwait central bank",
+    "National Bank of the Kyrgyz Republic|central bank of kyrgyzstan|kyrgyzstan central bank|national bank of kyrgyzstan",
+    "Bank of the Lao PDR|central bank of laos|laos central bank|bank of lao|central bank of the lao pdr",
+    "Bank of Latvia|central bank of latvia|latvia central bank|latvijas banka",
+    "Central Bank of Lesotho|lesotho central bank",
+    "Central Bank of Liberia|liberia central bank",
+    "Central Bank of Libya|libya central bank",
+    "Bank of Lithuania|central bank of lithuania|lithuania central bank",
+    "Central Bank of Luxembourg|luxembourg central bank",
+    "Central Bank of Madagascar|madagascar central bank",
+    "Reserve Bank of Malawi|central bank of malawi|malawi central bank",
+    "Central Bank of Malta|malta central bank",
+    "Central Bank of Mauritania|mauritania central bank",
+    "Bank of Mauritius|central bank of mauritius|mauritius central bank",
+    "National Bank of Moldova|central bank of moldova|moldova central bank",
+    "Bank of Mongolia|central bank of mongolia|mongolia central bank|mongolbank",
+    "Central Bank of Montenegro|montenegro central bank",
+    "Bank of Mozambique|central bank of mozambique|mozambique central bank",
+    "Central Bank of Myanmar|myanmar central bank",
+    "Bank of Namibia|central bank of namibia|namibia central bank",
+    "Central Bank of Nicaragua|nicaragua central bank",
+    "National Bank of North Macedonia|central bank of north macedonia|north macedonia central bank|central bank of macedonia",
+    "Central Bank of Oman|oman central bank",
+    "State Bank of Pakistan|central bank of pakistan|pakistan central bank|sbp",
+    "Bank of Papua New Guinea|central bank of papua new guinea|papua new guinea central bank",
+    "Central Bank of Paraguay|paraguay central bank",
+    "Central Reserve Bank of Peru|central bank of peru|peru central bank|bcrp",
+    "Qatar Central Bank|central bank of qatar",
+    "National Bank of Romania|central bank of romania|romania central bank|bnr",
+    "National Bank of Rwanda|central bank of rwanda|rwanda central bank",
+    "Central Bank of Samoa|samoa central bank",
+    "Central Bank of San Marino|san marino central bank|central bank of the republic of san marino",
+    "Central Bank of São Tomé and Príncipe|central bank of sao tome|sao tome central bank",
+    "National Bank of Serbia|central bank of serbia|serbia central bank",
+    "Central Bank of Seychelles|seychelles central bank",
+    "Bank of Sierra Leone|central bank of sierra leone|sierra leone central bank",
+    "National Bank of Slovakia|central bank of slovakia|slovakia central bank",
+    "Bank of Slovenia|central bank of slovenia|slovenia central bank",
+    "Central Bank of Solomon Islands|solomon islands central bank|central bank of the solomon islands",
+    "Central Bank of Somalia|somalia central bank",
+    "Bank of Somaliland|central bank of somaliland|somaliland central bank",
+    "National Bank of South Ossetia|central bank of south ossetia|south ossetia central bank",
+    "Bank of South Sudan|central bank of south sudan|south sudan central bank",
+    "Central Bank of Sri Lanka|sri lanka central bank|cbsl",
+    "Central Bank of Sudan|sudan central bank",
+    "Central Bank of Suriname|suriname central bank",
+    "Central Bank of Syria|syria central bank",
+    "Central Bank of the Republic of China|central bank of taiwan|taiwan central bank",
+    "National Bank of Tajikistan|central bank of tajikistan|tajikistan central bank",
+    "Bank of Tanzania|central bank of tanzania|tanzania central bank",
+    "Timor-Leste Central Bank|central bank of timor-leste|central bank of east timor",
+    "National Reserve Bank of Tonga|central bank of tonga|tonga central bank",
+    "Transnistrian Republican Bank|central bank of transnistria|transnistria central bank",
+    "Central Bank of Trinidad and Tobago|central bank of trinidad|trinidad central bank",
+    "Central Bank of Tunisia|tunisia central bank",
+    "Central Bank of Turkmenistan|turkmenistan central bank",
+    "Bank of Uganda|central bank of uganda|uganda central bank",
+    "National Bank of Ukraine|central bank of ukraine|ukraine central bank|nbu",
+    "Central Bank of Uruguay|uruguay central bank",
+    "Central Bank of Uzbekistan|uzbekistan central bank|central bank of the republic of uzbekistan",
+    "Reserve Bank of Vanuatu|central bank of vanuatu|vanuatu central bank",
+    "Central Bank of Venezuela|venezuela central bank",
+    "State Bank of Vietnam|central bank of vietnam|vietnam central bank|sbv",
+    "Central Bank of Yemen|yemen central bank",
+    "Bank of Zambia|central bank of zambia|zambia central bank",
+    "Reserve Bank of Zimbabwe|central bank of zimbabwe|zimbabwe central bank"
+  ],
+  "ambiguous": [],
+  "notes": "Snapshot from the Wikipedia list of central banks. Head ranked by size of economy and market attention. Each shared union bank is one answer; euro-area national banks are separate answers. Fat Tail sources: https://en.wikipedia.org/wiki/Botswana_pula https://bankofbotswana.bw/sites/default/files/History%20of%20Botswana%20Currency%20-%20May%202023.pdf"
+}

@@ -1,0 +1,883 @@
+{
+  "id": "bank",
+  "slot": 2,
+  "text": "Name a bank, living or dead.",
+  "label": "Bank",
+  "category": "Banking",
+  "scope": "Commercial and investment banks: the 100 largest by assets, plus famous names and famous failures, as of 30 Nov 2026. Central banks do not count.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 200,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "bank",
+      "banking group",
+      "group",
+      "financial group",
+      "holdings",
+      "financial",
+      "and co",
+      "plc",
+      "inc",
+      "corp",
+      "corporation",
+      "ag",
+      "sa"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_largest_banks",
+    "https://en.wikipedia.org/wiki/List_of_largest_bank_failures_in_the_United_States",
+    "https://en.wikipedia.org/wiki/Medici_Bank"
+  ],
+  "answers": [
+    {
+      "display": "JPMorgan Chase",
+      "aliases": [
+        "jpmorgan",
+        "jp morgan",
+        "chase",
+        "jpm",
+        "chase manhattan"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bank of America",
+      "aliases": [
+        "bofa",
+        "boa",
+        "bac"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Goldman Sachs",
+      "aliases": [
+        "goldman",
+        "gs"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "HSBC",
+      "aliases": [
+        "hongkong and shanghai banking corporation"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Wells Fargo",
+      "aliases": [
+        "wells"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Citigroup",
+      "aliases": [
+        "citi",
+        "citibank"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Morgan Stanley",
+      "aliases": [
+        "ms"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Barclays",
+      "tier": "consensus"
+    },
+    {
+      "display": "Lehman Brothers",
+      "aliases": [
+        "lehman",
+        "lehman bros"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Silicon Valley Bank",
+      "aliases": [
+        "svb"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Deutsche Bank",
+      "aliases": [
+        "deutsche",
+        "db"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "UBS",
+      "aliases": [
+        "union bank of switzerland"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit Suisse",
+      "aliases": [
+        "cs"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Santander",
+      "aliases": [
+        "banco santander"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "BNP Paribas",
+      "aliases": [
+        "bnp"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lloyds Bank",
+      "aliases": [
+        "lloyds",
+        "lloyds banking"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "NatWest",
+      "aliases": [
+        "natwest group",
+        "national westminster"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Royal Bank of Scotland",
+      "aliases": [
+        "rbs"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Industrial and Commercial Bank of China",
+      "aliases": [
+        "icbc"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "China Construction Bank",
+      "aliases": [
+        "ccb"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank of China",
+      "aliases": [
+        "boc"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Royal Bank of Canada",
+      "aliases": [
+        "rbc"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "TD Bank",
+      "aliases": [
+        "toronto dominion",
+        "toronto-dominion",
+        "td"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Standard Chartered",
+      "aliases": [
+        "stanchart"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "ING",
+      "aliases": [
+        "ing group"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Société Générale",
+      "aliases": [
+        "socgen",
+        "soc gen"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bear Stearns",
+      "aliases": [
+        "bear"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Washington Mutual",
+      "aliases": [
+        "wamu"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Capital One",
+      "tier": "offindex"
+    },
+    {
+      "display": "U.S. Bancorp",
+      "aliases": [
+        "us bank",
+        "usbank"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "PNC",
+      "aliases": [
+        "pnc financial"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Agricultural Bank of China",
+      "aliases": [
+        "abc",
+        "china agricultural bank",
+        "agbank"
+      ],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Mitsubishi UFJ",
+      "aliases": [
+        "mufg",
+        "bank of tokyo mitsubishi",
+        "mitsubishi ufj financial"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crédit Agricole",
+      "tier": "edge"
+    },
+    {
+      "display": "Mizuho",
+      "tier": "edge"
+    },
+    {
+      "display": "SMBC",
+      "aliases": [
+        "sumitomo mitsui",
+        "sumitomo mitsui banking",
+        "smfg"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "UniCredit",
+      "tier": "offindex"
+    },
+    {
+      "display": "Intesa Sanpaolo",
+      "aliases": [
+        "intesa"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "BBVA",
+      "aliases": [
+        "banco bilbao vizcaya argentaria"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Scotiabank",
+      "aliases": [
+        "bank of nova scotia",
+        "scotia"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank of Montreal",
+      "aliases": [
+        "bmo"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "CIBC",
+      "aliases": [
+        "canadian imperial bank of commerce"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Commonwealth Bank",
+      "aliases": [
+        "commbank",
+        "cba",
+        "commonwealth bank of australia"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "ANZ",
+      "aliases": [
+        "australia and new zealand banking"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Westpac",
+      "tier": "edge"
+    },
+    {
+      "display": "National Australia Bank",
+      "aliases": [
+        "nab"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Nomura",
+      "tier": "offindex"
+    },
+    {
+      "display": "Macquarie",
+      "tier": "offindex"
+    },
+    {
+      "display": "DBS",
+      "aliases": [
+        "development bank of singapore"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "State Bank of India",
+      "aliases": [
+        "sbi"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "HDFC Bank",
+      "aliases": [
+        "hdfc"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Nordea",
+      "tier": "edge"
+    },
+    {
+      "display": "Rabobank",
+      "tier": "edge"
+    },
+    {
+      "display": "Commerzbank",
+      "tier": "edge"
+    },
+    {
+      "display": "ABN AMRO",
+      "aliases": [
+        "abn"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "BNY Mellon",
+      "aliases": [
+        "bny",
+        "bank of new york",
+        "bank of new york mellon"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Truist",
+      "aliases": [
+        "bb&t",
+        "suntrust"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Charles Schwab Bank",
+      "aliases": [
+        "schwab",
+        "charles schwab"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Barings Bank",
+      "aliases": [
+        "barings",
+        "baring brothers"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "First Republic Bank",
+      "aliases": [
+        "first republic"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Northern Rock",
+      "tier": "edge"
+    },
+    {
+      "display": "Continental Illinois",
+      "tier": "edge"
+    },
+    {
+      "display": "Itaú Unibanco",
+      "aliases": [
+        "itau"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Sberbank",
+      "tier": "edge"
+    },
+    {
+      "display": "Rothschild",
+      "aliases": [
+        "rothschild and co",
+        "n m rothschild"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Coutts",
+      "tier": "edge"
+    },
+    {
+      "display": "Wachovia",
+      "tier": "edge"
+    },
+    {
+      "display": "Countrywide",
+      "tier": "edge"
+    },
+    {
+      "display": "Medici Bank",
+      "aliases": [
+        "medici",
+        "banco medici"
+      ],
+      "tier": "fattail",
+      "fact": "Founded in Florence in 1397, it handled the popes' money and helped make the Medici rich."
+    },
+    {
+      "display": "NongHyup",
+      "aliases": [
+        "nonghyup bank",
+        "nh bank"
+      ],
+      "noFuzzy": true
+    },
+    {
+      "display": "Nubank",
+      "aliases": [
+        "nu bank"
+      ],
+      "noFuzzy": true
+    },
+    {
+      "display": "Akbank",
+      "noFuzzy": true
+    },
+    {
+      "display": "China Merchants Bank",
+      "tier": "edge",
+      "aliases": [
+        "cmb"
+      ]
+    },
+    {
+      "display": "BPCE",
+      "tier": "edge",
+      "aliases": [
+        "groupe bpce"
+      ]
+    },
+    {
+      "display": "Danske Bank",
+      "tier": "edge",
+      "aliases": [
+        "danske"
+      ]
+    },
+    {
+      "display": "Nationwide Building Society",
+      "tier": "edge",
+      "aliases": [
+        "nationwide"
+      ]
+    },
+    {
+      "display": "Handelsbanken",
+      "tier": "edge",
+      "aliases": [
+        "svenska handelsbanken"
+      ]
+    },
+    {
+      "display": "Julius Baer",
+      "tier": "edge",
+      "aliases": [
+        "julius bär",
+        "bank julius baer"
+      ]
+    },
+    {
+      "display": "Revolut",
+      "tier": "edge"
+    },
+    {
+      "display": "Monzo",
+      "tier": "edge"
+    },
+    {
+      "display": "Fifth Third Bank",
+      "tier": "edge",
+      "aliases": [
+        "fifth third",
+        "53rd bank"
+      ]
+    },
+    {
+      "display": "M&T Bank",
+      "tier": "edge",
+      "aliases": [
+        "m and t"
+      ]
+    },
+    {
+      "display": "Northern Trust",
+      "tier": "edge"
+    },
+    {
+      "display": "State Street",
+      "tier": "edge"
+    },
+    {
+      "display": "Signature Bank",
+      "tier": "edge"
+    },
+    {
+      "display": "BCCI",
+      "tier": "edge",
+      "aliases": [
+        "bank of credit and commerce international"
+      ]
+    },
+    {
+      "display": "Lazard",
+      "tier": "edge"
+    },
+    {
+      "display": "Salomon Brothers",
+      "tier": "edge",
+      "aliases": [
+        "salomon"
+      ]
+    },
+    {
+      "display": "Drexel Burnham Lambert",
+      "tier": "edge",
+      "aliases": [
+        "drexel"
+      ]
+    },
+    {
+      "display": "ICICI Bank",
+      "tier": "edge",
+      "aliases": [
+        "icici"
+      ]
+    }
+  ],
+  "tail": [
+    "Postal Savings Bank of China|psbc",
+    "Bank of Communications|bocom",
+    "Industrial Bank|industrial bank co",
+    "China CITIC Bank|citic",
+    "Japan Post Bank|japan post",
+    "Crédit Mutuel",
+    "Shanghai Pudong Development Bank|spdb|pudong bank",
+    "China Minsheng Bank|minsheng",
+    "China Everbright Bank|everbright",
+    "La Banque postale|banque postale",
+    "Ping An Bank|ping an",
+    "CaixaBank|la caixa|caixa bank",
+    "DZ Bank",
+    "Bank of Jiangsu",
+    "Bank of Beijing",
+    "Hua Xia Bank|huaxia",
+    "KB Financial Group|kb|kookmin|kookmin bank",
+    "Shinhan Bank|shinhan",
+    "Norinchukin|norinchukin bank",
+    "OCBC|oversea chinese banking corporation",
+    "Sumitomo Mitsui Trust|sumitomo trust",
+    "Bank of Ningbo",
+    "Erste Group|erste|erste bank",
+    "China Guangfa Bank|guangfa|cgb",
+    "China Zheshang Bank|zheshang",
+    "Resona|resona holdings",
+    "Bank of Shanghai",
+    "KBC|kbc group",
+    "Hana Bank|hana",
+    "VTB|vtb bank",
+    "National Bank of Canada",
+    "Banco do Brasil",
+    "UOB|united overseas bank",
+    "Bank of Nanjing",
+    "Bradesco|banco bradesco",
+    "Woori Bank|woori",
+    "Landesbank Baden-Württemberg|lbbw",
+    "Raiffeisen|raiffeisen group",
+    "Caixa Econômica Federal|caixa economica",
+    "SEB|skandinaviska enskilda banken",
+    "First Abu Dhabi Bank|fab",
+    "Qatar National Bank|qnb",
+    "Swedbank",
+    "DNB",
+    "OP Financial Group|op",
+    "Sydbank",
+    "Jyske Bank|jyske",
+    "Bank of Ireland",
+    "Allied Irish Banks|aib",
+    "Anglo Irish Bank|anglo irish",
+    "Permanent TSB",
+    "Banco Sabadell|sabadell",
+    "Bankinter",
+    "Banco Popular|banco popular español",
+    "Bankia",
+    "Banco Espírito Santo|bes",
+    "Millennium BCP|bcp",
+    "Banca Monte Paschi|monte dei paschi di siena|monte dei paschi|mps",
+    "Banco BPM",
+    "BPER Banca|bper",
+    "Mediobanca",
+    "Banco Ambrosiano|ambrosiano",
+    "Dexia",
+    "Fortis",
+    "Belfius",
+    "Argenta",
+    "Pictet",
+    "Lombard Odier",
+    "Vontobel",
+    "Zürcher Kantonalbank|zkb",
+    "PostFinance",
+    "EFG",
+    "LGT",
+    "Triodos",
+    "Knab",
+    "Bunq",
+    "N26",
+    "Starling Bank|starling",
+    "Chime",
+    "Ally Bank|ally",
+    "Discover Bank|discover",
+    "American Express Bank|amex bank",
+    "Citizens Bank|citizens",
+    "KeyBank|keycorp",
+    "Regions Bank|regions",
+    "Huntington|huntington bancshares|huntington national bank",
+    "Comerica",
+    "Zions",
+    "Silvergate",
+    "IndyMac",
+    "Colonial Bank",
+    "Franklin National Bank",
+    "Bank of New England",
+    "First Pennsylvania",
+    "MCorp",
+    "BankUnited",
+    "Guaranty Bank",
+    "Herstatt|bankhaus herstatt",
+    "Kreditanstalt|creditanstalt",
+    "Overend Gurney|overend and gurney|overend gurney and co",
+    "Knickerbocker Trust",
+    "Bank of United States",
+    "Fugger|fugger bank",
+    "Banco di San Giorgio|bank of saint george|bank of st george",
+    "Banco di Rialto",
+    "Wisselbank|bank of amsterdam|amsterdam wisselbank",
+    "Banca dei Bardi|bardi",
+    "Peruzzi|peruzzi bank",
+    "C. Hoare & Co|hoare|hoares|c hoare",
+    "Child & Co",
+    "Berenberg|berenberg bank",
+    "Metzler",
+    "Sal. Oppenheim|oppenheim",
+    "M.M. Warburg|warburg",
+    "S. G. Warburg|sg warburg",
+    "Kleinwort Benson|kleinwort",
+    "Schroders|schroder",
+    "Evercore",
+    "Jefferies",
+    "Moelis|moelis and company",
+    "Centerview Partners|centerview",
+    "PJT Partners|pjt",
+    "Houlihan Lokey",
+    "Perella Weinberg",
+    "Greenhill",
+    "Guggenheim Securities",
+    "William Blair",
+    "Cowen",
+    "Raymond James",
+    "Stifel",
+    "Kidder Peabody|kidder",
+    "Kuhn Loeb|kuhn loeb and co",
+    "Dillon Read",
+    "First Boston|first boston corporation|csfb|credit suisse first boston",
+    "Dresdner Bank|dresdner",
+    "HypoVereinsbank|hvb",
+    "WestLB",
+    "Hypo Real Estate",
+    "Halifax",
+    "HBOS|bank of scotland",
+    "Bradford & Bingley|bradford and bingley",
+    "Midland Bank|midland",
+    "TSB",
+    "Co-operative Bank|co op bank",
+    "Metro Bank",
+    "Virgin Money",
+    "Close Brothers",
+    "Investec",
+    "Standard Bank",
+    "Absa",
+    "FirstRand|first rand|fnb",
+    "Nedbank",
+    "Access Bank",
+    "Zenith Bank|zenith",
+    "Guaranty Trust|gtbank|gtco",
+    "United Bank for Africa|uba",
+    "Equity Bank",
+    "Ecobank",
+    "Attijariwafa",
+    "National Bank of Egypt",
+    "Saudi National Bank|snb|national commercial bank",
+    "Al Rajhi Bank|al rajhi",
+    "Riyad Bank",
+    "Emirates NBD",
+    "Mashreq",
+    "Bank Hapoalim|hapoalim",
+    "Bank Leumi|leumi",
+    "Garanti BBVA|garanti",
+    "İş Bankası|isbank|is bank",
+    "Ziraat Bankası|ziraat",
+    "Yapı Kredi|yapi kredi",
+    "PKO Bank Polski|pko|pko bp",
+    "Pekao|bank pekao",
+    "OTP Bank|otp",
+    "Banca Transilvania",
+    "Komerční banka|komercni",
+    "ČSOB|csob",
+    "Piraeus Bank|piraeus",
+    "Eurobank",
+    "Alpha Bank",
+    "National Bank of Greece|nbg",
+    "Laiki Bank|laiki|cyprus popular bank",
+    "Bank of Cyprus",
+    "Landsbanki|icesave",
+    "Glitnir",
+    "Kaupthing",
+    "Parex Bank|parex",
+    "Axis Bank|axis",
+    "Kotak Mahindra Bank|kotak",
+    "Punjab National Bank|pnb",
+    "Bank of Baroda",
+    "Bank of India",
+    "Canara Bank|canara",
+    "Yes Bank",
+    "Habib Bank|hbl",
+    "BRAC Bank",
+    "Bank Mandiri|mandiri",
+    "Bank Central Asia|bca",
+    "BRI|bank rakyat indonesia",
+    "Maybank|malayan banking",
+    "CIMB",
+    "Public Bank Berhad|public bank",
+    "Bangkok Bank",
+    "Kasikornbank|kasikorn|kbank",
+    "Siam Commercial Bank|scb",
+    "BDO Unibank|bdo|banco de oro",
+    "Bank of the Philippine Islands|bpi",
+    "Vietcombank",
+    "Hang Seng Bank|hang seng",
+    "Bank of East Asia",
+    "CTBC|chinatrust",
+    "Cathay United Bank|cathay",
+    "Industrial Bank of Korea|ibk",
+    "Shinsei|sbi shinsei",
+    "Aozora",
+    "Daiwa|daiwa securities",
+    "Yamaichi|yamaichi securities",
+    "Long-Term Credit Bank of Japan|ltcb",
+    "Hokkaido Takushoku",
+    "CICC|china international capital corporation",
+    "Baoshang Bank|baoshang",
+    "Banorte",
+    "Banamex",
+    "BBVA Bancomer|bancomer",
+    "Banco Galicia|galicia",
+    "Banco Macro",
+    "BTG Pactual|btg",
+    "Banco Safra|safra",
+    "Banco de Chile",
+    "Bancolombia",
+    "Credicorp|banco de credito del peru|bcp peru",
+    "Banco de Venezuela",
+    "Desjardins",
+    "Laurentian Bank",
+    "ATB Financial|atb",
+    "Bendigo Bank|bendigo and adelaide bank|bendigo",
+    "Suncorp",
+    "Bank of Queensland|boq",
+    "St.George Bank|st george",
+    "Kiwibank"
+  ],
+  "ambiguous": [
+    {
+      "text": "Morgan",
+      "answers": [
+        "jpmorgan-chase",
+        "morgan-stanley"
+      ]
+    }
+  ],
+  "notes": "Proxy: total assets and fame. 'Morgan' is ambiguous. Fat Tail fact: https://en.wikipedia.org/wiki/Medici_Bank and https://bigthink.com/culture-religion/how-the-medici-family-created-and-lost-their-banking-empire"
+}

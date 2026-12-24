@@ -1,0 +1,663 @@
+{
+  "id": "broker-platform",
+  "slot": 2,
+  "text": "Name a broker or trading platform.",
+  "label": "Broker or platform",
+  "category": "Sell side",
+  "scope": "Retail and professional brokers, trading apps and terminals, operating or defunct, as of 30 Nov 2026.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 100,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "securities",
+      "markets",
+      "trading",
+      "app",
+      "terminal",
+      "inc",
+      "financial"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_electronic_trading_platforms",
+    "https://brokerchooser.com/india",
+    "https://en.wikipedia.org/wiki/Quotron"
+  ],
+  "answers": [
+    {
+      "display": "Robinhood",
+      "aliases": [
+        "robin hood"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Charles Schwab",
+      "aliases": [
+        "schwab"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Fidelity",
+      "aliases": [
+        "fidelity investments"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Interactive Brokers",
+      "aliases": [
+        "ibkr",
+        "ib",
+        "interactive broker"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "E*TRADE",
+      "aliases": [
+        "etrade",
+        "e trade"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Coinbase",
+      "tier": "consensus"
+    },
+    {
+      "display": "Bloomberg Terminal",
+      "aliases": [
+        "bloomberg",
+        "bbg",
+        "bberg"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "thinkorswim",
+      "aliases": [
+        "think or swim",
+        "tos"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "eToro",
+      "aliases": [
+        "e toro"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Webull",
+      "aliases": [
+        "we bull"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "TD Ameritrade",
+      "aliases": [
+        "ameritrade",
+        "tda"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vanguard",
+      "aliases": [
+        "vanguard brokerage"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "TradingView",
+      "aliases": [
+        "trading view"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "MetaTrader",
+      "aliases": [
+        "mt4",
+        "mt5",
+        "metatrader 4",
+        "metatrader 5",
+        "meta trader"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Binance",
+      "tier": "offindex"
+    },
+    {
+      "display": "Kraken",
+      "tier": "offindex"
+    },
+    {
+      "display": "Zerodha",
+      "aliases": [
+        "kite",
+        "zerodha kite"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trading 212",
+      "aliases": [
+        "trading212"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Merrill Lynch",
+      "aliases": [
+        "merrill",
+        "merrill edge"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Morgan Stanley",
+      "aliases": [
+        "ms"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wealthsimple",
+      "aliases": [
+        "wealth simple"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "DEGIRO",
+      "aliases": [
+        "de giro"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Saxo Bank",
+      "aliases": [
+        "saxo",
+        "saxotrader",
+        "saxotradergo",
+        "saxo trader"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "IG",
+      "aliases": [
+        "ig group",
+        "ig index"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "CMC Markets",
+      "aliases": [
+        "cmc"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Plus500",
+      "aliases": [
+        "plus 500"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Moomoo",
+      "aliases": [
+        "moo moo"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Futu",
+      "aliases": [
+        "futubull",
+        "futu holdings"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Tiger Brokers",
+      "aliases": [
+        "tiger",
+        "tiger trade"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Freetrade",
+      "aliases": [
+        "free trade"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Trade Republic",
+      "tier": "edge"
+    },
+    {
+      "display": "Public.com",
+      "aliases": [
+        "public"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "SoFi",
+      "aliases": [
+        "sofi invest"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "M1 Finance",
+      "aliases": [
+        "m1"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Ally Invest",
+      "aliases": [
+        "ally"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "TradeStation",
+      "aliases": [
+        "trade station"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "tastytrade",
+      "aliases": [
+        "tastyworks",
+        "tasty works",
+        "tasty trade"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "NinjaTrader",
+      "aliases": [
+        "ninja trader"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Upstox",
+      "tier": "edge"
+    },
+    {
+      "display": "Groww",
+      "tier": "offindex"
+    },
+    {
+      "display": "OANDA",
+      "tier": "offindex"
+    },
+    {
+      "display": "Hargreaves Lansdown",
+      "aliases": [
+        "hl"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash App",
+      "aliases": [
+        "cash app investing"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Revolut",
+      "tier": "offindex"
+    },
+    {
+      "display": "Firstrade",
+      "aliases": [
+        "first trade"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Scottrade",
+      "aliases": [
+        "scott trade"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Refinitiv Eikon",
+      "aliases": [
+        "eikon",
+        "reuters eikon",
+        "lseg workspace",
+        "refinitiv"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "FactSet",
+      "aliases": [
+        "fact set"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Gemini",
+      "tier": "edge"
+    },
+    {
+      "display": "OKX",
+      "aliases": [
+        "okex"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Bybit",
+      "tier": "edge"
+    },
+    {
+      "display": "Quotron",
+      "aliases": [
+        "quotron systems"
+      ],
+      "tier": "fattail",
+      "fact": "This 1980s Wall Street quote screen was so iconic that Citicorp bought the whole company."
+    },
+    {
+      "display": "CommSec",
+      "tier": "edge",
+      "aliases": [
+        "comm sec",
+        "commonwealth securities"
+      ]
+    },
+    {
+      "display": "Forex.com",
+      "tier": "edge",
+      "aliases": [
+        "forex"
+      ]
+    },
+    {
+      "display": "FXCM",
+      "tier": "edge"
+    },
+    {
+      "display": "Pepperstone",
+      "tier": "edge"
+    },
+    {
+      "display": "Questrade",
+      "tier": "edge"
+    },
+    {
+      "display": "Swissquote",
+      "tier": "edge",
+      "aliases": [
+        "swiss quote"
+      ]
+    },
+    {
+      "display": "Avanza",
+      "tier": "edge"
+    },
+    {
+      "display": "AJ Bell",
+      "tier": "edge",
+      "aliases": [
+        "ajbell",
+        "youinvest"
+      ]
+    },
+    {
+      "display": "Interactive Investor",
+      "tier": "edge",
+      "aliases": [
+        "ii"
+      ]
+    },
+    {
+      "display": "Freedom24",
+      "tier": "edge",
+      "aliases": [
+        "freedom finance",
+        "freedom holding"
+      ]
+    },
+    {
+      "display": "XTB",
+      "tier": "edge",
+      "aliases": [
+        "x trade brokers"
+      ]
+    },
+    {
+      "display": "Angel One",
+      "tier": "edge",
+      "aliases": [
+        "angel broking"
+      ]
+    },
+    {
+      "display": "Bitstamp",
+      "tier": "edge"
+    },
+    {
+      "display": "KuCoin",
+      "tier": "edge",
+      "aliases": [
+        "ku coin"
+      ]
+    },
+    {
+      "display": "Crypto.com",
+      "tier": "edge"
+    },
+    {
+      "display": "FTX",
+      "tier": "edge"
+    },
+    {
+      "display": "Edward Jones",
+      "tier": "edge"
+    },
+    {
+      "display": "Bear Stearns",
+      "tier": "edge"
+    },
+    {
+      "display": "Lehman Brothers",
+      "tier": "edge",
+      "aliases": [
+        "lehman"
+      ]
+    }
+  ],
+  "tail": [
+    "CQG",
+    "cTrader|c trader",
+    "Electronic Broking Services|ebs",
+    "FinecoBank|fineco",
+    "FxPro|fx pro",
+    "IQ Option",
+    "Lightspeed Trading|lightspeed",
+    "MultiCharts|multi charts",
+    "Nordnet",
+    "Sharesies",
+    "Stake",
+    "Scalable Capital|scalable",
+    "BUX",
+    "Lightyear",
+    "Admirals|admiral markets",
+    "AvaTrade|ava trade",
+    "Exness",
+    "XM",
+    "IC Markets",
+    "FBS",
+    "HotForex|hfm|hf markets",
+    "Capital.com",
+    "Deriv|binary.com",
+    "City Index",
+    "Spreadex",
+    "LCG|london capital group",
+    "Markets.com",
+    "ActivTrades",
+    "Tickmill",
+    "Axi|axitrader",
+    "ThinkMarkets",
+    "Vantage",
+    "RoboForex",
+    "Libertex",
+    "ICICI Direct|icicidirect",
+    "HDFC Securities|hdfc sec",
+    "Kotak Securities|kotak neo|neo",
+    "Sharekhan",
+    "5paisa",
+    "Dhan",
+    "Motilal Oswal",
+    "SBI Securities",
+    "Rakuten Securities|rakuten",
+    "Monex|monex group",
+    "Matsui Securities|matsui",
+    "Kabu.com|au kabucom",
+    "Kiwoom Securities|kiwoom",
+    "Mirae Asset|mirae",
+    "Samsung Securities",
+    "FSMOne|fsm one",
+    "POEMS|phillip securities|phillipcapital",
+    "uSMART|usmart",
+    "Syfe",
+    "Endowus",
+    "BDSwiss",
+    "Pocket Option",
+    "Bitfinex",
+    "Gate.io|gate",
+    "MEXC",
+    "Bitget",
+    "HTX|huobi",
+    "BitMEX|bit mex",
+    "Deribit",
+    "Hyperliquid",
+    "dYdX",
+    "Uniswap",
+    "Mt. Gox|mtgox|mount gox",
+    "Celsius",
+    "BlockFi",
+    "Poloniex",
+    "Bittrex",
+    "QuadrigaCX|quadriga",
+    "LocalBitcoins",
+    "Bitso",
+    "Mercado Bitcoin",
+    "XP Investimentos|xp",
+    "GBM",
+    "Stash",
+    "Acorns",
+    "Betterment",
+    "Wealthfront",
+    "Tradier",
+    "Alpaca",
+    "Lime|lime financial",
+    "Cobra Trading",
+    "CenterPoint Securities|centerpoint",
+    "TradeZero|trade zero",
+    "Speedtrader",
+    "Zacks Trade",
+    "Choice Trade",
+    "Capital One Investing|sharebuilder",
+    "OptionsHouse|options house",
+    "TradeKing|trade king",
+    "optionsXpress|optionsxpress|options express",
+    "Siebert Financial|muriel siebert|siebert",
+    "Raymond James",
+    "Ameriprise",
+    "UBS|ubs wealth",
+    "JPMorgan Self-Directed Investing|jp morgan|jpmorgan",
+    "Wells Fargo Advisors|wellstrade|wells fargo",
+    "Goldman Sachs|marquee",
+    "TD Direct Investing|td direct",
+    "RBC Direct Investing|rbc",
+    "BMO InvestorLine|investorline",
+    "Scotia iTrade|itrade",
+    "CIBC Investor's Edge|investors edge",
+    "Barclays Smart Investor|smart investor",
+    "Halifax Share Dealing|halifax",
+    "Comdirect",
+    "Consorsbank|cortal consors",
+    "Flatex",
+    "ING",
+    "Boursorama|boursobank",
+    "Directa",
+    "Pershing|bny pershing",
+    "Cantor Fitzgerald|cantor",
+    "TP ICAP|tullett prebon|icap|tpicap",
+    "BGC Partners|bgc group|bgc",
+    "Marex",
+    "StoneX|intl fcstone",
+    "MF Global",
+    "Refco",
+    "Peregrine Financial|pfgbest",
+    "Drexel Burnham Lambert|drexel",
+    "E.F. Hutton|ef hutton",
+    "Dean Witter|dean witter reynolds",
+    "PaineWebber|paine webber",
+    "Smith Barney",
+    "Salomon Brothers",
+    "Prudential Securities|prudential bache|bache",
+    "Stratton Oakmont",
+    "Instinet",
+    "MarketAxess|market axess",
+    "Tradeweb",
+    "Liquidnet",
+    "Trading Technologies|tt|x trader",
+    "Sterling Trader|sterling",
+    "DAS Trader|das",
+    "Sierra Chart",
+    "ATAS",
+    "Bookmap",
+    "Jigsaw",
+    "Quantower",
+    "MotiveWave",
+    "AmiBroker",
+    "MetaStock",
+    "eSignal",
+    "Koyfin",
+    "TC2000|worden",
+    "StockCharts|stock charts",
+    "Capital IQ|capiq|s&p capital iq",
+    "Symphony",
+    "Autobahn",
+    "FXall",
+    "360T",
+    "Currenex",
+    "Hotspot",
+    "EBS Direct",
+    "QuantConnect|quant connect",
+    "Quantopian",
+    "ITG|investment technology group"
+  ],
+  "ambiguous": [],
+  "notes": "Proxy: retail user numbers and fame. Crypto exchanges count as trading platforms. Fat Tail fact: https://en.wikipedia.org/wiki/Quotron and https://www.americanbanker.com/news/ibm-tie-could-help-citicorp-sell-quotron"
+}

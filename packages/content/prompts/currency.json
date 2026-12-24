@@ -1,0 +1,363 @@
+{
+  "id": "currency",
+  "slot": 1,
+  "text": "Name a currency in circulation.",
+  "label": "Currency",
+  "category": "World",
+  "scope": "Official currencies of countries and currency unions in ISO 4217, as of 30 Nov 2026. No crypto, metals or retired currencies.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 150,
+  "strip": {
+    "prefix": [],
+    "suffix": []
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_circulating_currencies",
+    "https://www.six-group.com/en/products-services/financial-information/data-standards.html"
+  ],
+  "answers": [
+    {
+      "display": "US dollar",
+      "aliases": ["usd", "dollar", "american dollar", "united states dollar", "greenback", "buck"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Euro",
+      "aliases": ["eur"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Japanese yen",
+      "aliases": ["yen", "jpy"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pound sterling",
+      "aliases": ["gbp", "pound", "sterling", "british pound", "uk pound", "quid", "english pound"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Swiss franc",
+      "aliases": ["chf", "franc", "swissie"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Chinese yuan",
+      "aliases": ["yuan", "cny", "renminbi", "rmb", "cnh", "chinese renminbi", "offshore yuan"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Indian rupee",
+      "aliases": ["rupee", "inr"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Polish złoty",
+      "aliases": ["zloty", "pln", "polish zlotych"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Vietnamese đồng",
+      "aliases": ["dong", "vnd"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Thai baht",
+      "aliases": ["baht", "thb"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Australian dollar",
+      "aliases": ["aud", "aussie", "aussie dollar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Canadian dollar",
+      "aliases": ["cad", "loonie"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mexican peso",
+      "aliases": ["peso", "mxn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Brazilian real",
+      "aliases": ["real", "brl", "reais", "brazil real"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Russian ruble",
+      "aliases": ["ruble", "rouble", "rub", "russian rouble"],
+      "tier": "offindex"
+    },
+    {
+      "display": "South Korean won",
+      "aliases": ["won", "krw", "korean won"],
+      "tier": "offindex"
+    },
+    {
+      "display": "New Zealand dollar",
+      "aliases": ["nzd", "kiwi", "kiwi dollar", "nz dollar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Swedish krona",
+      "aliases": ["krona", "sek", "swedish crown", "kronor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Norwegian krone",
+      "aliases": ["krone", "nok", "norwegian crown", "kroner", "nokkie"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Danish krone",
+      "aliases": ["dkk", "danish crown"],
+      "tier": "offindex"
+    },
+    {
+      "display": "South African rand",
+      "aliases": ["rand", "zar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Turkish lira",
+      "aliases": ["lira", "try"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Singapore dollar",
+      "aliases": ["sgd", "sing dollar", "singapore dollars"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hong Kong dollar",
+      "aliases": ["hkd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Saudi riyal",
+      "aliases": ["riyal", "sar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "UAE dirham",
+      "aliases": ["dirham", "aed", "emirati dirham", "united arab emirates dirham", "dubai dirham"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Israeli new shekel",
+      "aliases": ["shekel", "ils", "nis", "israeli shekel", "new shekel", "sheqel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Argentine peso",
+      "aliases": ["ars", "argentinian peso", "argentinean peso"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hungarian forint",
+      "aliases": ["forint", "huf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Czech koruna",
+      "aliases": ["koruna", "czk", "czech crown", "crown"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indonesian rupiah",
+      "aliases": ["rupiah", "idr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Philippine peso",
+      "aliases": ["php", "piso", "filipino peso"],
+      "tier": "edge"
+    },
+    {
+      "display": "Malaysian ringgit",
+      "aliases": ["ringgit", "myr", "rm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Egyptian pound",
+      "aliases": ["egp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nigerian naira",
+      "aliases": ["naira", "ngn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kenyan shilling",
+      "aliases": ["shilling", "kes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chilean peso",
+      "aliases": ["clp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Colombian peso",
+      "aliases": ["cop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peruvian sol",
+      "aliases": ["sol", "pen", "nuevo sol", "sole"],
+      "tier": "edge"
+    },
+    {
+      "display": "Icelandic króna",
+      "aliases": ["isk", "iceland krona"],
+      "tier": "edge"
+    },
+    {
+      "display": "Romanian leu",
+      "aliases": ["leu", "ron", "lei"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ukrainian hryvnia",
+      "aliases": ["hryvnia", "uah", "hryvna", "grivna"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pakistani rupee",
+      "aliases": ["pkr", "pakistan rupee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kuwaiti dinar",
+      "aliases": ["dinar", "kwd"],
+      "tier": "edge"
+    },
+    {
+      "display": "New Taiwan dollar",
+      "aliases": ["twd", "taiwan dollar", "ntd", "taiwanese dollar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mauritanian ouguiya",
+      "aliases": ["ouguiya", "mru", "ougiya"],
+      "tier": "fattail",
+      "fact": "One ouguiya splits into five khoums, one of the last money units not based on tens."
+    }
+  ],
+  "tail": [
+    "Afghan afghani|afghani|afn",
+    "Albanian lek|lek|all",
+    "Algerian dinar|dzd",
+    "Angolan kwanza|kwanza|aoa",
+    "Armenian dram|dram|amd",
+    "Aruban florin|florin|awg|aruban guilder",
+    "Azerbaijani manat|manat|azn",
+    "Bahamian dollar|bsd",
+    "Bahraini dinar|bhd",
+    "Bangladeshi taka|taka|bdt",
+    "Barbados dollar|bbd|barbadian dollar|bajan dollar",
+    "Belarusian ruble|byn|belarus rouble|belarusian rouble",
+    "Belize dollar|bzd|belizean dollar",
+    "Bermudian dollar|bmd|bermuda dollar",
+    "Bhutanese ngultrum|ngultrum|btn",
+    "Bolivian boliviano|boliviano|bob",
+    "Bosnian convertible mark|convertible mark|bam|mark|bosnian mark|marka",
+    "Botswana pula|pula|bwp",
+    "Brunei dollar|bnd",
+    "Burundian franc|bif|burundi franc",
+    "Cambodian riel|riel|khr",
+    "Cape Verdean escudo|escudo|cve|cabo verde escudo",
+    "Cayman Islands dollar|kyd|cayman dollar",
+    "CFA franc BCEAO|xof|cfa|cfa franc|west african franc|west african cfa franc",
+    "CFA franc BEAC|xaf|central african franc|central african cfa franc",
+    "CFP franc|xpf|pacific franc",
+    "Comorian franc|kmf|comoros franc",
+    "Congolese franc|cdf",
+    "Costa Rican colón|colon|crc",
+    "Cuban peso|cup",
+    "Djiboutian franc|djf|djibouti franc",
+    "Dominican peso|dop",
+    "East Caribbean dollar|xcd|eastern caribbean dollar|ec dollar",
+    "Caribbean guilder|xcg|guilder",
+    "Eritrean nakfa|nakfa|ern",
+    "Swazi lilangeni|lilangeni|szl|emalangeni|eswatini lilangeni",
+    "Ethiopian birr|birr|etb",
+    "Falkland Islands pound|fkp|falkland pound",
+    "Fijian dollar|fjd|fiji dollar",
+    "Gambian dalasi|dalasi|gmd",
+    "Georgian lari|lari|gel",
+    "Ghanaian cedi|cedi|ghs|ghana cedi",
+    "Gibraltar pound|gip",
+    "Guatemalan quetzal|quetzal|gtq",
+    "Guinean franc|gnf",
+    "Guyanese dollar|gyd|guyana dollar",
+    "Haitian gourde|gourde|htg",
+    "Honduran lempira|lempira|hnl",
+    "Iranian rial|rial|irr|toman",
+    "Iraqi dinar|iqd",
+    "Jamaican dollar|jmd",
+    "Jordanian dinar|jod",
+    "Kazakhstani tenge|tenge|kzt",
+    "Kyrgyz som|som|kgs",
+    "Lao kip|kip|lak",
+    "Lebanese pound|lbp|lebanese lira",
+    "Lesotho loti|loti|lsl|maloti",
+    "Liberian dollar|lrd",
+    "Libyan dinar|lyd",
+    "Macanese pataca|pataca|mop|macau pataca",
+    "Macedonian denar|denar|mkd",
+    "Malagasy ariary|ariary|mga",
+    "Malawian kwacha|mwk|malawi kwacha",
+    "Maldivian rufiyaa|rufiyaa|mvr",
+    "Mauritian rupee|mur|mauritius rupee",
+    "Moldovan leu|mdl",
+    "Mongolian tögrög|tugrik|togrog|tughrik|mnt",
+    "Moroccan dirham|mad",
+    "Mozambican metical|metical|mzn",
+    "Myanmar kyat|kyat|mmk|burmese kyat",
+    "Namibian dollar|nad",
+    "Nepalese rupee|npr|nepali rupee",
+    "Nicaraguan córdoba|cordoba|nio",
+    "North Korean won|kpw",
+    "Omani rial|omr|rial omani",
+    "Panamanian balboa|balboa|pab",
+    "Papua New Guinean kina|kina|pgk",
+    "Paraguayan guaraní|guarani|pyg",
+    "Qatari riyal|qar",
+    "Rwandan franc|rwf|rwanda franc",
+    "Saint Helena pound|shp",
+    "Samoan tālā|tala|wst",
+    "São Tomé dobra|dobra|stn|sao tome and principe dobra",
+    "Serbian dinar|rsd",
+    "Seychellois rupee|scr|seychelles rupee",
+    "Sierra Leonean leone|leone|sle",
+    "Solomon Islands dollar|sbd",
+    "Somali shilling|sos",
+    "South Sudanese pound|ssp",
+    "Sri Lankan rupee|lkr|sri lanka rupee",
+    "Sudanese pound|sdg",
+    "Surinamese dollar|srd|suriname dollar",
+    "Syrian pound|syp|syrian lira",
+    "Tajikistani somoni|somoni|tjs",
+    "Tanzanian shilling|tzs",
+    "Tongan paʻanga|paanga|top",
+    "Trinidad and Tobago dollar|ttd|trinidad dollar",
+    "Tunisian dinar|tnd",
+    "Turkmenistani manat|tmt|turkmen manat",
+    "Ugandan shilling|ugx|uganda shilling",
+    "Uruguayan peso|uyu|peso uruguayo",
+    "Uzbekistani som|uzs|sum|uzbek sum|soum|uzbek som",
+    "Vanuatu vatu|vatu|vuv",
+    "Venezuelan bolívar|bolivar|ves|ved|bolivar soberano|digital bolivar|sovereign bolivar",
+    "Yemeni rial|yer",
+    "Zambian kwacha|kwacha|zmw",
+    "Zimbabwe Gold|zwg|zig|zimbabwean dollar|zimbabwe dollar"
+  ],
+  "ambiguous": [],
+  "notes": "Snapshot from Wikipedia circulating list, cross-checked with ISO 4217 (iso-codes package). Head ranked by share of global FX turnover (BIS triennial ordering, editorial). Bare 'dollar', 'pound', 'franc', 'peso', 'rupee', 'dinar', 'won', 'leu', 'som', 'manat' map to the best-known holder. Zimbabwe: 'zimbabwe dollar' maps to Zimbabwe's current unit. Excluded: retired codes (BGN, HRK, ANG, SLL, CUC, ZWL), fund and metal codes, non-ISO notes (Manx, Jersey). Fat Tail sources: https://en.wikipedia.org/wiki/Khoums https://en.wikipedia.org/wiki/Mauritanian_ouguiya"
+}

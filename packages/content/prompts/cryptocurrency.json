@@ -1,0 +1,763 @@
+{
+  "id": "cryptocurrency",
+  "slot": 1,
+  "text": "Name a cryptocurrency or token.",
+  "label": "Cryptocurrency",
+  "category": "Digital assets",
+  "scope": "Coins and tokens on our list of about 200 of the largest and best known, living or dead, as of 30 Nov 2026. Name or ticker.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 200,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "coin",
+      "token",
+      "network",
+      "protocol"
+    ]
+  },
+  "sources": [
+    "https://coinmarketcap.com/historical/20261120/",
+    "https://tradingview.com/markets/cryptocurrencies/prices-large-cap",
+    "https://en.wikipedia.org/wiki/List_of_cryptocurrencies",
+    "https://en.wikipedia.org/wiki/Primecoin",
+    "https://www.fortune.com/2022/06/02/terra-blockchain-ghost-chain-terraform-labs-luna-terrausd"
+  ],
+  "answers": [
+    {
+      "display": "Bitcoin",
+      "aliases": [
+        "btc",
+        "xbt"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Ethereum",
+      "aliases": [
+        "eth",
+        "ether",
+        "etherium"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Dogecoin",
+      "aliases": [
+        "doge"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Solana",
+      "aliases": [
+        "sol"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tether",
+      "aliases": [
+        "usdt",
+        "tether usdt"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "XRP",
+      "aliases": [
+        "ripple"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cardano",
+      "aliases": [
+        "ada"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Litecoin",
+      "aliases": [
+        "ltc"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Monero",
+      "aliases": [
+        "xmr"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Shiba Inu",
+      "aliases": [
+        "shib",
+        "shiba"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "BNB",
+      "aliases": [
+        "binance coin",
+        "bnb coin"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "USDC",
+      "aliases": [
+        "usd coin",
+        "usd"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "TRON",
+      "aliases": [
+        "trx"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polkadot",
+      "aliases": [
+        "dot"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chainlink",
+      "aliases": [
+        "link",
+        "chain link"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Avalanche",
+      "aliases": [
+        "avax"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bitcoin Cash",
+      "aliases": [
+        "bch",
+        "bcash"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stellar",
+      "aliases": [
+        "xlm",
+        "stellar lumens",
+        "lumens"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pepe",
+      "aliases": [
+        "pepe coin"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polygon",
+      "aliases": [
+        "matic",
+        "pol"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Uniswap",
+      "aliases": [
+        "uni"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zcash",
+      "aliases": [
+        "zec",
+        "z cash"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Toncoin",
+      "aliases": [
+        "gram",
+        "ton",
+        "the open network"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hyperliquid",
+      "aliases": [
+        "hype"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sui",
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "NEAR Protocol",
+      "aliases": [
+        "near"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Hedera",
+      "aliases": [
+        "hbar",
+        "hedera hashgraph"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Ethereum Classic",
+      "aliases": [
+        "etc"
+      ],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Cosmos",
+      "aliases": [
+        "atom"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Algorand",
+      "aliases": [
+        "algo"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Aptos",
+      "aliases": [
+        "apt"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Arbitrum",
+      "aliases": [
+        "arb"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Optimism",
+      "aliases": [
+        "op"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Filecoin",
+      "aliases": [
+        "fil"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Internet Computer",
+      "aliases": [
+        "icp"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "VeChain",
+      "aliases": [
+        "vet"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Tezos",
+      "aliases": [
+        "xtz"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "EOS",
+      "aliases": [
+        "eos.io",
+        "vaulta"
+      ],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Dash",
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Cronos",
+      "aliases": [
+        "cro"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Dai",
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Aave",
+      "tier": "edge"
+    },
+    {
+      "display": "OFFICIAL TRUMP",
+      "aliases": [
+        "trump coin",
+        "trump"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Bonk",
+      "tier": "edge"
+    },
+    {
+      "display": "dogwifhat",
+      "aliases": [
+        "wif",
+        "dog wif hat"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "FLOKI",
+      "aliases": [
+        "floki inu"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Terra",
+      "aliases": [
+        "luna",
+        "terra luna",
+        "terra classic",
+        "lunc"
+      ],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "FTX Token",
+      "aliases": [
+        "ftt"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "TerraUSD",
+      "aliases": [
+        "ust",
+        "ustc"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Kaspa",
+      "aliases": [
+        "kas"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Render",
+      "aliases": [
+        "rndr"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "The Graph",
+      "aliases": [
+        "grt"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Arweave",
+      "aliases": [
+        "ar"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "IOTA",
+      "aliases": [
+        "miota"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Neo",
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Theta",
+      "aliases": [
+        "theta network"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Decentraland",
+      "aliases": [
+        "mana"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "The Sandbox",
+      "aliases": [
+        "sand",
+        "sandbox"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Axie Infinity",
+      "aliases": [
+        "axs"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "ApeCoin",
+      "aliases": [
+        "ape"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Celestia",
+      "aliases": [
+        "tia"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Stacks",
+      "aliases": [
+        "stx"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Injective",
+      "aliases": [
+        "inj"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Fartcoin",
+      "tier": "edge"
+    },
+    {
+      "display": "Pi",
+      "aliases": [
+        "pi network"
+      ],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Primecoin",
+      "aliases": [
+        "xpm"
+      ],
+      "tier": "fattail",
+      "fact": "Its mining does real maths, hunting for long chains of prime numbers."
+    },
+    {
+      "display": "Sky",
+      "aliases": [
+        "sky protocol",
+        "maker",
+        "mkr"
+      ],
+      "noFuzzy": true
+    },
+    {
+      "display": "Kite",
+      "noFuzzy": true
+    },
+    {
+      "display": "Aero",
+      "aliases": [
+        "aerodrome"
+      ],
+      "noFuzzy": true
+    },
+    {
+      "display": "Sun",
+      "aliases": [
+        "sun token"
+      ],
+      "noFuzzy": true
+    },
+    {
+      "display": "Sei",
+      "noFuzzy": true
+    },
+    {
+      "display": "Prom",
+      "noFuzzy": true
+    },
+    {
+      "display": "GMX",
+      "noFuzzy": true
+    },
+    {
+      "display": "0G",
+      "noFuzzy": true
+    },
+    {
+      "display": "Orca",
+      "noFuzzy": true
+    },
+    {
+      "display": "Gala",
+      "noFuzzy": true
+    },
+    {
+      "display": "Holo",
+      "aliases": [
+        "hot",
+        "holochain"
+      ],
+      "noFuzzy": true
+    },
+    {
+      "display": "Gas",
+      "noFuzzy": true
+    },
+    {
+      "display": "Safe",
+      "noFuzzy": true
+    },
+    {
+      "display": "Lido wstETH",
+      "aliases": [
+        "wsteth",
+        "wrapped steth"
+      ],
+      "noFuzzy": true
+    },
+    {
+      "display": "Wrapped Beacon ETH",
+      "aliases": [
+        "wbeth"
+      ],
+      "noFuzzy": true
+    },
+    {
+      "display": "Wrapped eETH",
+      "aliases": [
+        "weeth"
+      ],
+      "noFuzzy": true
+    },
+    {
+      "display": "RWUSD",
+      "noFuzzy": true
+    },
+    {
+      "display": "Nxt",
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "UNUS SED LEO|leo|leo token",
+    "Ethena USDe|usde",
+    "Canton|cc",
+    "Ripple USD|rlusd",
+    "World Liberty Financial USD|usd1",
+    "Tether Gold|xaut",
+    "Global Dollar|usdg",
+    "PayPal USD|pyusd",
+    "Bittensor|tao",
+    "MemeCore",
+    "Quant|qnt",
+    "OKB",
+    "United Stables",
+    "PAX Gold|paxg",
+    "USDD",
+    "World Liberty Financial|wlfi",
+    "Aster",
+    "Ondo|ondo finance",
+    "Ethena|ena",
+    "Mantle|mnt",
+    "JUST|jst",
+    "Pump.fun|pumpfun",
+    "Bitget Token|bgb",
+    "Venice Token|vvv",
+    "Pieverse",
+    "Worldcoin|wld|world",
+    "Morpho",
+    "KuCoin Token|kcs",
+    "Jupiter|jup",
+    "Midnight|night",
+    "GateToken|gt",
+    "Lighter",
+    "XDC Network|xdc|xinfin",
+    "TrueUSD|tusd",
+    "PancakeSwap|cake",
+    "LayerZero|zro",
+    "EURC|euro coin",
+    "ether.fi|ethfi|etherfi",
+    "Flare|flr",
+    "Nexo",
+    "Pyth Network|pyth",
+    "Falcon Finance",
+    "Raydium|ray",
+    "BitTorrent|btt",
+    "Curve DAO Token|curve|crv",
+    "Bitcoin SV|bsv",
+    "Artificial Superintelligence Alliance|fet|fetch.ai|asi",
+    "First Digital USD|fdusd",
+    "Pudgy Penguins|pengu",
+    "Virtuals Protocol|virtual|virtuals",
+    "SPX6900|spx",
+    "Gnosis|gno",
+    "Starknet|strk",
+    "Pendle",
+    "Plasma|xpl",
+    "Lido DAO|ldo|lido",
+    "Kaia|klaytn|klay",
+    "Immutable|imx|immutable x",
+    "Decred|dcr",
+    "Compound|comp",
+    "Beam",
+    "SOON",
+    "THORChain|thor chain|rune",
+    "Zebec",
+    "Conflux|cfx",
+    "Monad|mon",
+    "Akash|akash network|akt",
+    "Ethereum Name Service|ens",
+    "JasmyCoin|jasmy",
+    "Sentient",
+    "Zama",
+    "Kamino",
+    "GoMining",
+    "Fluid",
+    "OriginTrail|trac",
+    "Meteora|met",
+    "Trust Wallet Token|twt",
+    "Telcoin|tel",
+    "MX Token|mx",
+    "Jito|jto",
+    "Basic Attention Token|bat",
+    "Convex Finance|cvx|convex",
+    "Onyxcoin|xcn",
+    "EigenCloud|eigenlayer|eigen",
+    "Maple Finance|syrup",
+    "AWE",
+    "eCash|xec",
+    "Impossible Cloud Network",
+    "Genius Terminal",
+    "Chiliz|chz",
+    "DeXe",
+    "GEODNET|geod",
+    "AIOZ Network|aioz",
+    "Grass",
+    "BUILDon",
+    "1inch|1 inch|one inch",
+    "Golem|glm|gnt",
+    "edgeX",
+    "SafePal|sfp",
+    "ZKsync|zk",
+    "Reserve Rights|rsr",
+    "Sonic|fantom|ftm",
+    "Plume",
+    "SuperVerse",
+    "Useless Coin",
+    "Aethir|ath",
+    "MultiversX|egld|elrond",
+    "DeepBook|deep",
+    "Dog (Bitcoin)|dog go to the moon",
+    "Horizen|zen|zencash",
+    "Qtum",
+    "0x|zrx|0x protocol",
+    "Livepeer|lpt",
+    "dYdX|dydx",
+    "RedStone",
+    "Walrus|wal",
+    "Yearn|yfi|yearn finance",
+    "Wrapped Bitcoin|wbtc",
+    "Wrapped Ether|weth",
+    "Lido Staked ETH|steth",
+    "USDS|sky dollar",
+    "Coinbase Wrapped BTC|cbbtc",
+    "WhiteBIT Coin|wbt",
+    "USDT0",
+    "USDY|ondo us dollar yield",
+    "HTX|htx dao",
+    "Rain",
+    "Stable",
+    "Vision",
+    "Cap",
+    "Bitway|btw",
+    "RYO Coin|ryo",
+    "USDGO",
+    "BFUSD",
+    "Open USD|ousd",
+    "Falcon USD|usdf",
+    "Savings Dai|sdai",
+    "Syrup USDC|syrupusdc",
+    "Namecoin|nmc",
+    "Peercoin|ppc|ppcoin",
+    "Gridcoin|grc",
+    "Auroracoin|aur",
+    "MazaCoin",
+    "Titcoin",
+    "Verge|xvg",
+    "Vertcoin|vtc",
+    "Nano|xno|raiblocks",
+    "Firo|zcoin|xzc",
+    "Nervos|ckb|nervos network",
+    "DeSo|bitclout",
+    "SafeMoon",
+    "AmbaCoin",
+    "Arkham|arkm",
+    "Coinye|coinye west",
+    "OneCoin",
+    "BitConnect|bcc",
+    "KodakCoin",
+    "Petro",
+    "PlusToken"
+  ],
+  "ambiguous": [],
+  "notes": "Proxy: market capitalisation on the 20 Nov 2026 snapshot and public fame. Fat Tail fact: https://en.wikipedia.org/wiki/Primecoin and https://bitcoinmagazine.com/business/primecoin-the-cryptocurrency-whose-mining-is-actually-useful-1373298534"
+}

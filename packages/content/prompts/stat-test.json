@@ -1,0 +1,392 @@
+{
+  "id": "stat-test",
+  "slot": 7,
+  "text": "Name a statistical test.",
+  "label": "Statistical test",
+  "category": "Statistics",
+  "scope": "Named hypothesis tests. The word \"test\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 100,
+  "strip": {
+    "prefix": [],
+    "suffix": ["test", "tests"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_statistical_tests",
+    "https://docs.scipy.org/doc/scipy/reference/stats.html",
+    "https://reference.wolfram.com/language/guide/HypothesisTests.html"
+  ],
+  "answers": [
+    {
+      "display": "t-test",
+      "aliases": [
+        "t",
+        "student",
+        "student t",
+        "students t",
+        "student's t",
+        "independent t-test",
+        "two sample t-test",
+        "one sample t-test"
+      ],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "Chi-squared test",
+      "aliases": [
+        "chi squared",
+        "chi square",
+        "chi-square",
+        "chisq",
+        "pearson chi squared",
+        "pearson's chi square",
+        "goodness of fit",
+        "chi square test of independence"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "F-test",
+      "aliases": ["f"],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "Z-test",
+      "aliases": ["z", "one sample z", "two sample z"],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "ANOVA",
+      "aliases": ["analysis of variance", "one way anova", "two way anova", "f anova"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Kolmogorov-Smirnov",
+      "aliases": ["ks", "k-s", "kolmogorov", "smirnov"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Shapiro-Wilk",
+      "aliases": ["shapiro", "shapiro wilks"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Paired t-test",
+      "aliases": ["paired t", "paired difference", "dependent t-test"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Welch's t-test",
+      "aliases": ["welch", "welch t", "welchs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mann-Whitney U",
+      "aliases": ["mann whitney", "u test", "mann whitney wilcoxon", "wilcoxon rank sum", "rank sum"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wilcoxon signed-rank",
+      "aliases": ["wilcoxon", "signed rank", "wilcoxon signed rank"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kruskal-Wallis",
+      "aliases": ["kruskal", "kruskal wallis h", "h test"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Augmented Dickey-Fuller",
+      "aliases": ["adf", "augmented dickey fuller"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fisher's exact test",
+      "aliases": ["fisher exact", "fisher's exact", "fishers exact", "fisher"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Binomial test",
+      "aliases": ["binomial", "exact binomial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jarque-Bera",
+      "aliases": ["jarque bera", "jb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Durbin-Watson",
+      "aliases": ["durbin watson", "dw"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Likelihood-ratio test",
+      "aliases": ["likelihood ratio", "lr test", "lrt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "A/B test",
+      "aliases": ["ab test", "split test"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dickey-Fuller",
+      "aliases": ["df test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sign test",
+      "aliases": ["sign"],
+      "tier": "edge"
+    },
+    {
+      "display": "McNemar's test",
+      "aliases": ["mcnemar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Friedman test",
+      "aliases": ["friedman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Levene's test",
+      "aliases": ["levene"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bartlett's test",
+      "aliases": ["bartlett"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tukey's HSD",
+      "aliases": ["tukey", "tukey hsd", "hsd", "honestly significant difference", "tukey range"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anderson-Darling",
+      "aliases": ["anderson darling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Granger causality",
+      "aliases": ["granger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Permutation test",
+      "aliases": ["permutation", "randomization", "randomisation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wald test",
+      "aliases": ["wald"],
+      "tier": "edge"
+    },
+    {
+      "display": "Log-rank test",
+      "aliases": ["log rank", "logrank", "mantel cox"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bonferroni correction",
+      "aliases": ["bonferroni"],
+      "tier": "edge"
+    },
+    {
+      "display": "MANOVA",
+      "aliases": ["multivariate analysis of variance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pearson correlation test",
+      "aliases": ["pearson", "pearson r", "correlation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spearman rank correlation",
+      "aliases": ["spearman", "spearman rho"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kwiatkowski-Phillips-Schmidt-Shin",
+      "aliases": ["kpss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Phillips-Perron",
+      "aliases": ["phillips perron", "pp test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ljung-Box",
+      "aliases": ["ljung box", "ljung"],
+      "tier": "edge"
+    },
+    {
+      "display": "Breusch-Pagan",
+      "aliases": ["breusch pagan"],
+      "tier": "edge"
+    },
+    {
+      "display": "White test",
+      "aliases": ["white"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hausman test",
+      "aliases": ["hausman", "durbin wu hausman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Johansen test",
+      "aliases": ["johansen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chow test",
+      "aliases": ["chow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tukey's quick test",
+      "aliases": ["tukey duckworth", "tukey quick", "quick test"],
+      "tier": "fattail",
+      "fact": "John Tukey built it to be run from memory: compare the end counts with 7, 10 and 13."
+    },
+    {
+      "display": "Cochran's Q",
+      "aliases": ["cochran q", "cochran"],
+      "noFuzzy": true
+    },
+    {
+      "display": "ANCOVA",
+      "aliases": ["analysis of covariance"],
+      "noFuzzy": true
+    },
+    {
+      "display": "G-test",
+      "aliases": ["g", "likelihood ratio g"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Kendall's W",
+      "aliases": ["kendall w", "concordance"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Score test",
+      "aliases": ["score", "lagrange multiplier", "lm test", "rao score"],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Brown-Forsythe|brown forsythe",
+    "Hartley's Fmax|hartley|fmax",
+    "Cochran's C|cochran c",
+    "Fligner-Killeen|fligner|fligner killeen",
+    "Ansari-Bradley|ansari",
+    "Mood's median test|mood median|median",
+    "Mood's scale test|mood|mood scale",
+    "Siegel-Tukey|siegel tukey",
+    "Conover test|conover|squared ranks",
+    "Klotz test|klotz",
+    "Dunnett's test|dunnett",
+    "Scheffé's method|scheffe",
+    "Šidák correction|sidak",
+    "Holm-Bonferroni|holm",
+    "Duncan's multiple range|duncan|duncan mrt",
+    "Newman-Keuls|student newman keuls|snk|newman keuls",
+    "Games-Howell|games howell",
+    "Dunn's test|dunn",
+    "Nemenyi test|nemenyi",
+    "Fisher's LSD|lsd|least significant difference",
+    "Repeated measures ANOVA|rm anova",
+    "Hotelling's T-squared|hotelling|hotellings t2|t squared",
+    "Wilks' lambda|wilks|wilks lambda",
+    "Pillai's trace|pillai",
+    "Box's M|box m",
+    "Mauchly's sphericity test|mauchly|sphericity",
+    "Alexander-Govern|alexander govern",
+    "Page's trend test|page|page trend",
+    "Jonckheere-Terpstra|jonckheere",
+    "Cochran-Armitage|cochran armitage|armitage|trend test",
+    "Mantel-Haenszel|cochran mantel haenszel|cmh|mantel haenszel",
+    "Breslow-Day|breslow day",
+    "Barnard's exact test|barnard",
+    "Boschloo's test|boschloo",
+    "Multinomial test|multinomial",
+    "Poisson means test|e test|poisson",
+    "Quantile test|quantile",
+    "Runs test|runs|wald wolfowitz|wald-wolfowitz",
+    "Median runs test",
+    "Lilliefors",
+    "Shapiro-Francia|shapiro francia",
+    "D'Agostino's K-squared|dagostino|d'agostino pearson|omnibus|k squared|normality",
+    "Skewness test|skew",
+    "Kurtosis test|kurtosis",
+    "Cramér-von Mises|cramer von mises",
+    "Kuiper's test|kuiper",
+    "Watson's U-squared|watson u2|watson",
+    "Mardia's test|mardia",
+    "Henze-Zirkler|henze zirkler",
+    "Ryan-Joiner|ryan joiner",
+    "Baringhaus-Henze|baringhaus henze|bhep",
+    "Epps-Singleton|epps singleton",
+    "Baumgartner-Weiss-Schindler|bws",
+    "Brunner-Munzel|brunner munzel",
+    "Grubbs' test|grubbs|grubbs's",
+    "Dixon's Q|dixon|q test|dixon q",
+    "Chauvenet's criterion|chauvenet",
+    "Rosner's test|rosner|generalized esd",
+    "Tietjen-Moore|tietjen moore",
+    "Kendall's tau|kendall|kendall tau",
+    "Goodman-Kruskal gamma|goodman kruskal|gamma",
+    "Hoeffding's D|hoeffding",
+    "Blomqvist's beta|blomqvist",
+    "Point-biserial correlation|point biserial",
+    "Chatterjee's xi|chatterjee",
+    "Distance correlation test|distance correlation|dcor",
+    "Mantel test|mantel",
+    "Zivot-Andrews|zivot andrews",
+    "Elliott-Rothenberg-Stock|ers|dfgls|df-gls",
+    "Variance ratio test|lo mackinlay|variance ratio",
+    "Box-Pierce|box pierce|portmanteau",
+    "Breusch-Godfrey|breusch godfrey",
+    "Goldfeld-Quandt|goldfeld quandt",
+    "Glejser test|glejser",
+    "Park test|park",
+    "ARCH-LM test|arch|engle arch|lagrange multiplier arch",
+    "Sargan test|sargan",
+    "Hansen J-test|j test|hansen|overidentification",
+    "Engle-Granger|engle granger|cointegration",
+    "Phillips-Ouliaris|phillips ouliaris",
+    "Ramsey RESET|reset|ramsey",
+    "CUSUM test|cusum",
+    "Quandt-Andrews|quandt andrews|qlr",
+    "Bai-Perron|bai perron",
+    "Diebold-Mariano|diebold mariano",
+    "Vuong test|vuong",
+    "Cox test|cox non nested",
+    "Hosmer-Lemeshow|hosmer lemeshow",
+    "Pesaran CD test|pesaran",
+    "BDS test|bds|brock dechert scheinkman",
+    "Im-Pesaran-Shin|ips",
+    "Levin-Lin-Chu|llc",
+    "Hadri test|hadri",
+    "Gibbons-Ross-Shanken|grs",
+    "Kupiec test|kupiec|pof test",
+    "Christoffersen test|christoffersen",
+    "Henriksson-Merton|henriksson merton",
+    "Sequential probability ratio test|sprt|wald sequential",
+    "TOST|two one-sided tests|equivalence"
+  ],
+  "ambiguous": [],
+  "notes": "Head ranked by frequency in introductory statistics and econometrics courses. Multiple-comparison procedures are accepted as tests. Fat Tail sources: https://en.wikipedia.org/wiki/Tukey%E2%80%93Duckworth_test https://www.qimacros.com/hypothesis-testing/tukey-quick-test-excel/"
+}

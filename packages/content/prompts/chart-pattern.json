@@ -1,0 +1,255 @@
+{
+  "id": "chart-pattern",
+  "slot": 4,
+  "text": "Name a chart pattern.",
+  "label": "Chart pattern",
+  "category": "Technicals",
+  "scope": "Named multi-bar price formations. Bullish, bearish and inverse versions count once. Candlestick patterns do not count here.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 60,
+  "strip": {
+    "prefix": ["bullish", "bearish"],
+    "suffix": ["pattern", "patterns", "formation", "chart pattern", "chart", "reversal", "continuation"]
+  },
+  "sources": [
+    "https://chartschool.stockcharts.com/table-of-contents/chart-analysis/chart-patterns",
+    "https://en.wikipedia.org/wiki/Chart_pattern",
+    "https://www.thepatternsite.com/visualcpindex.html",
+    "https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/harmonic-patterns"
+  ],
+  "answers": [
+    {
+      "display": "Head and shoulders",
+      "aliases": [
+        "inverse head and shoulders",
+        "inverted head and shoulders",
+        "h&s",
+        "head & shoulder",
+        "reverse head and shoulders",
+        "head and shoulders top",
+        "head and shoulders bottom"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Double top",
+      "aliases": ["m top", "m pattern"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Double bottom",
+      "aliases": ["w bottom", "w pattern"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Flag",
+      "aliases": ["bull flag", "bear flag", "flags"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cup and handle",
+      "aliases": ["cup with handle", "inverse cup and handle", "inverted cup and handle", "cup & handle", "cup"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Dead cat bounce",
+      "aliases": ["inverted dead cat bounce"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Diamond",
+      "aliases": ["diamond top", "diamond bottom"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Ascending triangle",
+      "aliases": ["rising triangle"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Descending triangle",
+      "aliases": ["falling triangle"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Symmetrical triangle",
+      "aliases": ["symmetric triangle", "triangle", "coil"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pennant",
+      "aliases": ["bull pennant", "bear pennant"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rising wedge",
+      "aliases": ["ascending wedge"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Falling wedge",
+      "aliases": ["descending wedge"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Triple top",
+      "tier": "offindex"
+    },
+    {
+      "display": "Triple bottom",
+      "tier": "offindex"
+    },
+    {
+      "display": "Rectangle",
+      "aliases": ["trading range", "box", "range"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Channel",
+      "aliases": ["price channel", "ascending channel", "descending channel", "parallel channel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rounding bottom",
+      "aliases": ["saucer", "saucer bottom", "rounded bottom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rounding top",
+      "aliases": ["rounded top", "inverted saucer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Broadening formation",
+      "aliases": ["broadening top", "broadening bottom", "megaphone", "expanding triangle", "broadening wedge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gartley",
+      "aliases": ["gartley 222"],
+      "tier": "edge"
+    },
+    {
+      "display": "Butterfly",
+      "aliases": ["harmonic butterfly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bat",
+      "aliases": ["harmonic bat", "alt bat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crab",
+      "aliases": ["harmonic crab", "deep crab"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elliott wave",
+      "aliases": ["elliot wave", "elliott waves"],
+      "tier": "edge"
+    },
+    {
+      "display": "Island reversal",
+      "aliases": ["island top", "island bottom"],
+      "tier": "edge"
+    },
+    {
+      "display": "V bottom",
+      "aliases": ["v top", "v reversal", "v shaped recovery", "v shape", "spike reversal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gap",
+      "aliases": ["breakaway gap", "runaway gap", "exhaustion gap", "common gap", "measuring gap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wyckoff accumulation",
+      "aliases": ["accumulation", "wyckoff"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bull trap",
+      "tier": "edge"
+    },
+    {
+      "display": "Bear trap",
+      "tier": "edge"
+    },
+    {
+      "display": "Measured move",
+      "aliases": ["measured move up", "measured move down"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diving board",
+      "aliases": ["the diving board"],
+      "tier": "fattail",
+      "fact": "Thomas Bulkowski named it in 2010: a flat base, a plunge and a rebound that reminded him of diving off a board."
+    }
+  ],
+  "tail": [
+    "Wyckoff distribution|distribution",
+    "Shark|harmonic shark",
+    "Cypher|harmonic cypher",
+    "AB=CD|abcd|ab cd",
+    "Three drives|3 drives",
+    "Five-O|5-0|5 0 pattern",
+    "Wolfe wave|wolfe waves",
+    "Bump and run|bump-and-run reversal|barr",
+    "Adam and Eve|eve and adam|adam and adam|eve and eve|adam & eve",
+    "Three peaks and domed house|domed house|domed house and three peaks",
+    "Three rising valleys|three rising bottoms",
+    "Three falling peaks|three descending peaks",
+    "Pipe bottom|pipes|pipe top",
+    "Ascending scallop|scallop|scallops|descending scallop|inverted scallop",
+    "High and tight flag|high tight flag|htf",
+    "Flat base|flat bottom base",
+    "Big M",
+    "Big W",
+    "Quasimodo|qm|over and under",
+    "Horn|horn top|horn bottom|horns",
+    "Pothole",
+    "Volatility contraction|vcp|volatility contraction pattern",
+    "Darvas box",
+    "Ascending base|base on base",
+    "Key reversal|key reversal bar|key reversal day",
+    "Inside day|inside bar",
+    "Outside day|outside bar|outside reversal",
+    "One-day reversal|one day reversal",
+    "NR7|narrow range 7",
+    "NR4|narrow range 4",
+    "Pivot point reversal",
+    "Weekly reversal",
+    "Open-close reversal",
+    "Wide ranging day",
+    "Spike|tail|price spike",
+    "Swing failure|swing failure pattern|sfp",
+    "Fakeout|false breakout|head fake",
+    "Breakout",
+    "Parabolic curve|parabola|parabolic move|parabolic rise",
+    "Blow-off top|blowoff top",
+    "Selling climax|capitulation",
+    "1-2-3 reversal|123|123 reversal|123 pattern",
+    "2B|2b reversal|2b top",
+    "Turtle soup",
+    "Bollinger squeeze|squeeze",
+    "Shark-32|shark 32",
+    "Three Little Indians|three indians",
+    "Complex head and shoulders|multiple head and shoulders",
+    "Gap2H",
+    "3L-R|three l r",
+    "Simple ABC correction|abc correction|zigzag correction",
+    "Ending diagonal|diagonal triangle|leading diagonal",
+    "Cloud bank|cloudbank"
+  ],
+  "ambiguous": [
+    {
+      "text": "wedge",
+      "answers": ["rising-wedge", "falling-wedge"]
+    }
+  ],
+  "notes": "Head ranked by prominence in StockCharts and Wikipedia chart-pattern lists (textbook frequency). Fat tail sources: https://www.thepatternsite.com/DivingBoard.html and https://store.traders.com/stcov362dibo.html"
+}

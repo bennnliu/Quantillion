@@ -1,0 +1,591 @@
+{
+ "id": "quant-model",
+ "slot": 7,
+ "text": "Name a model from quantitative finance.",
+ "label": "Quant model",
+ "category": "Quant",
+ "scope": "Named pricing, rates, volatility and portfolio models. \"Model\" is optional; authors in any order.",
+ "asOf": "2026-11-30",
+ "difficulty": 3,
+ "target": 70,
+ "strip": {
+  "prefix": [],
+  "suffix": [
+   "model",
+   "models",
+   "framework",
+   "formula"
+  ]
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Short-rate_model",
+  "https://en.wikipedia.org/wiki/LIBOR_market_model",
+  "https://en.wikipedia.org/wiki/Local_volatility",
+  "https://en.wikipedia.org/wiki/Louis_Bachelier",
+  "https://mathshistory.st-andrews.ac.uk/Biographies/Bachelier/"
+ ],
+ "answers": [
+  {
+   "display": "Black-Scholes",
+   "aliases": [
+    "black scholes merton",
+    "scholes black",
+    "bsm",
+    "bs",
+    "black and scholes"
+   ],
+   "tier": "consensus"
+  },
+  {
+   "display": "CAPM",
+   "aliases": [
+    "capital asset pricing",
+    "capital asset pricing model"
+   ],
+   "tier": "consensus"
+  },
+  {
+   "display": "Heston",
+   "aliases": [
+    "heston stochastic volatility"
+   ],
+   "tier": "consensus"
+  },
+  {
+   "display": "Vasicek",
+   "aliases": [
+    "vasicheck",
+    "vacisek"
+   ],
+   "tier": "consensus"
+  },
+  {
+   "display": "Monte Carlo",
+   "aliases": [
+    "monte carlo simulation"
+   ],
+   "tier": "consensus"
+  },
+  {
+   "display": "Binomial tree",
+   "aliases": [
+    "binomial",
+    "binomial options pricing",
+    "cox ross rubinstein",
+    "crr",
+    "binomial lattice"
+   ],
+   "tier": "consensus"
+  },
+  {
+   "display": "SABR",
+   "aliases": [
+    "stochastic alpha beta rho"
+   ],
+   "tier": "crowded"
+  },
+  {
+   "display": "Hull-White",
+   "aliases": [
+    "extended vasicek",
+    "white hull"
+   ],
+   "tier": "crowded"
+  },
+  {
+   "display": "GARCH",
+   "aliases": [
+    "generalized autoregressive conditional heteroskedasticity"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Fama-French",
+   "aliases": [
+    "fama french three factor",
+    "three factor",
+    "french fama"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Cox-Ingersoll-Ross",
+   "aliases": [
+    "cir",
+    "cox ingersoll ross"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Black-Litterman",
+   "aliases": [
+    "litterman black"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Heath-Jarrow-Morton",
+   "aliases": [
+    "hjm"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Black 76",
+   "aliases": [
+    "black model",
+    "black",
+    "black 1976"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Markowitz",
+   "aliases": [
+    "mean variance",
+    "mean-variance optimization",
+    "modern portfolio theory",
+    "mpt",
+    "markowitz portfolio"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Geometric Brownian motion",
+   "aliases": [
+    "gbm",
+    "brownian motion"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "LIBOR market model",
+   "aliases": [
+    "lmm",
+    "bgm",
+    "brace gatarek musiela",
+    "libor market"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Merton jump diffusion",
+   "aliases": [
+    "jump diffusion",
+    "merton jump"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Arbitrage pricing theory",
+   "aliases": [
+    "apt"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Dupire",
+   "aliases": [
+    "local volatility",
+    "local vol",
+    "dupire local volatility"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Ho-Lee",
+   "aliases": [
+    "lee ho"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Black-Derman-Toy",
+   "aliases": [
+    "bdt"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Black-Karasinski",
+   "aliases": [
+    "karasinski black"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Merton",
+   "aliases": [
+    "merton structural",
+    "merton credit",
+    "structural"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Trinomial tree",
+   "aliases": [
+    "trinomial"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Gaussian copula",
+   "aliases": [
+    "copula",
+    "li copula"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Nelson-Siegel",
+   "aliases": [
+    "siegel nelson"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Variance gamma",
+   "aliases": [
+    "vg"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Carhart",
+   "aliases": [
+    "carhart four factor",
+    "four factor"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Almgren-Chriss",
+   "aliases": [
+    "chriss almgren"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Avellaneda-Stoikov",
+   "aliases": [
+    "stoikov avellaneda"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Kyle",
+   "aliases": [
+    "kyle lambda"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Dividend discount",
+   "aliases": [
+    "ddm",
+    "gordon growth",
+    "gordon"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "EWMA",
+   "aliases": [
+    "exponentially weighted moving average"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "ARCH",
+   "aliases": [
+    "autoregressive conditional heteroskedasticity"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Longstaff-Schwartz",
+   "aliases": [
+    "lsm",
+    "least squares monte carlo"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Discounted cash flow",
+   "aliases": [
+    "dcf"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Fama-French five-factor",
+   "aliases": [
+    "five factor"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Bates",
+   "aliases": [
+    "bates stochastic volatility jump"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Rough volatility",
+   "aliases": [
+    "rough vol"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Ornstein-Uhlenbeck",
+   "aliases": [
+    "ou process",
+    "ou"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Bachelier",
+   "aliases": [
+    "bachelier normal",
+    "normal model"
+   ],
+   "tier": "fattail",
+   "fact": "Louis Bachelier priced options with Brownian motion in his 1900 thesis, five years before Einstein studied it."
+  },
+  {
+   "display": "Rough Bergomi",
+   "aliases": [
+    "rbergomi",
+    "rough bergomi volatility"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "CEV",
+   "aliases": [
+    "constant elasticity of variance"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "SVI",
+   "aliases": [
+    "stochastic volatility inspired",
+    "gatheral svi"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Stochastic volatility",
+   "tier": "offindex"
+  },
+  {
+   "display": "ARIMA",
+   "tier": "offindex"
+  },
+  {
+   "display": "Random walk",
+   "tier": "offindex"
+  },
+  {
+   "display": "Jump diffusion with stochastic volatility",
+   "aliases": [
+    "svj"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Garman-Kohlhagen",
+   "aliases": [
+    "kohlhagen garman"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Finite difference",
+   "aliases": [
+    "crank nicolson"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Jarrow-Turnbull",
+   "tier": "edge"
+  },
+  {
+   "display": "Nelson-Siegel-Svensson",
+   "aliases": [
+    "svensson"
+   ],
+   "tier": "edge"
+  },
+  {
+   "display": "Kelly criterion",
+   "aliases": [
+    "kelly"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Risk parity",
+   "aliases": [
+    "equal risk contribution"
+   ],
+   "tier": "offindex"
+  },
+  {
+   "display": "Modigliani-Miller",
+   "aliases": [
+    "mm"
+   ],
+   "tier": "offindex"
+  }
+ ],
+ "tail": [
+  "Rendleman-Bartter",
+  "Dothan",
+  "Kalotay-Williams-Fabozzi|kwf",
+  "Salomon Brothers",
+  "CIR++",
+  "CIR 2++|g2++|two factor hull white",
+  "Chen",
+  "Shadow rate|black shadow rate",
+  "Bergomi",
+  "Rough Heston",
+  "3/2|three halves",
+  "Hagan",
+  "Kou|double exponential jump diffusion",
+  "CGMY",
+  "NIG|normal inverse gaussian",
+  "Hyperbolic Levy",
+  "Lévy process|levy",
+  "Madan-Seneta",
+  "Displaced diffusion|shifted lognormal",
+  "Shifted SABR",
+  "SSVI",
+  "Stochastic local volatility|slv",
+  "Uncertain volatility",
+  "Hull-White stochastic volatility",
+  "Stein-Stein",
+  "Scott",
+  "Schöbel-Zhu",
+  "Heston-Nandi",
+  "EGARCH",
+  "GJR-GARCH|gjr",
+  "TGARCH",
+  "IGARCH",
+  "FIGARCH",
+  "APARCH",
+  "DCC|dynamic conditional correlation",
+  "BEKK",
+  "HAR|har rv|heterogeneous autoregressive",
+  "ARMA",
+  "VAR|vector autoregression",
+  "Cointegration|engle granger",
+  "Kalman filter",
+  "Hidden Markov",
+  "Regime switching|hamilton regime switching",
+  "Margrabe",
+  "Kirk|kirk approximation",
+  "Barone-Adesi Whaley|baw",
+  "Bjerksund-Stensland",
+  "Roll-Geske-Whaley",
+  "Turnbull-Wakeman",
+  "Levy approximation",
+  "Kemna-Vorst",
+  "Goldman-Sosin-Gatto",
+  "Rubinstein-Reiner",
+  "Vanna-Volga",
+  "Breeden-Litzenberger",
+  "Derman-Kani",
+  "Leland",
+  "Jarrow-Rudd",
+  "Leisen-Reimer",
+  "Tian",
+  "Boyle",
+  "Fourier pricing|carr madan",
+  "COS",
+  "Duffie-Singleton",
+  "Black-Cox",
+  "KMV|moodys kmv",
+  "CreditMetrics",
+  "CreditRisk+|credit risk plus",
+  "Reduced form|intensity|hazard rate",
+  "Student t copula",
+  "Vasicek credit|asrf|vasicek single factor",
+  "Smith-Wilson",
+  "Cubic spline",
+  "Bootstrapping|curve bootstrapping",
+  "ATSM|affine term structure",
+  "Duffie-Kan",
+  "Fong-Vasicek",
+  "Balduzzi",
+  "Cheyette",
+  "Ritchken-Sankarasubramanian",
+  "Markov functional",
+  "Swap market|jamshidian swap market",
+  "Jamshidian",
+  "Pelsser",
+  "Flesaker-Hughston",
+  "Potential approach",
+  "Quadratic Gaussian",
+  "FMM|forward market",
+  "Jarrow-Yildirim",
+  "Schwartz one factor|schwartz commodity",
+  "Schwartz-Smith",
+  "Gibson-Schwartz",
+  "Clewlow-Strickland",
+  "Lucia-Schwartz",
+  "Barra|barra risk",
+  "Fama-MacBeth",
+  "Single index|sharpe single index|market model",
+  "Consumption CAPM|ccapm",
+  "Intertemporal CAPM|icapm",
+  "Zero-beta CAPM|black capm",
+  "Conditional CAPM",
+  "Q-factor|hou xue zhang",
+  "Pastor-Stambaugh",
+  "Treynor-Black",
+  "Hierarchical risk parity|hrp",
+  "Minimum variance",
+  "Maximum diversification",
+  "Robust optimization",
+  "Historical simulation",
+  "Extreme value theory|evt",
+  "Residual income|ohlson",
+  "Fed model",
+  "Taylor rule",
+  "Mundell-Fleming",
+  "Glosten-Milgrom|milgrom glosten",
+  "Roll|roll spread",
+  "Ho-Stoll|stoll",
+  "Glosten-Harris",
+  "Obizhaeva-Wang",
+  "Bertsimas-Lo",
+  "Gueant-Lehalle-Fernandez-Tapia|glft",
+  "Square root impact|square root law",
+  "Propagator|transient impact",
+  "Hawkes process|hawkes",
+  "PIN|probability of informed trading",
+  "Amihud",
+  "Hasbrouck",
+  "Cont-Stoikov-Talreja",
+  "Zero intelligence",
+  "Ising",
+  "Santa Fe",
+  "Sornette|lppl|log periodic power law",
+  "Stochastic discount factor|sdf|pricing kernel",
+  "Arrow-Debreu",
+  "Lintner",
+  "Real options",
+  "Mean reversion",
+  "Lattice",
+  "Libor market with SABR|sabr lmm"
+ ],
+ "ambiguous": [],
+ "notes": "Head ranked by frequency in standard derivatives and portfolio textbooks (judgement). Fat Tail fact: https://en.wikipedia.org/wiki/Louis_Bachelier and https://mathshistory.st-andrews.ac.uk/Biographies/Bachelier/."
+}

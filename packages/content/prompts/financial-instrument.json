@@ -1,0 +1,629 @@
+{
+  "id": "financial-instrument",
+  "slot": 3,
+  "text": "Name a financial instrument or type of security.",
+  "label": "Financial instrument",
+  "category": "Instruments",
+  "scope": "Kinds of tradable contract or security, from shares to swaps. Types, not individual tickers.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "contract",
+      "contracts",
+      "agreement"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Security_(finance)",
+    "https://en.wikipedia.org/wiki/Category:Derivatives_(finance)",
+    "https://en.wikipedia.org/wiki/Tontine"
+  ],
+  "answers": [
+    {
+      "display": "Stock",
+      "aliases": [
+        "share",
+        "equity",
+        "common stock",
+        "ordinary share",
+        "common share"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bond",
+      "aliases": [
+        "fixed income",
+        "debt security"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Option",
+      "aliases": [
+        "stock option"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Futures",
+      "aliases": [
+        "future",
+        "futures contract"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Exchange-traded fund",
+      "aliases": [
+        "etf"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Swap",
+      "tier": "consensus"
+    },
+    {
+      "display": "Forward",
+      "aliases": [
+        "forward contract"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Mutual fund",
+      "aliases": [
+        "unit trust"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Credit default swap",
+      "aliases": [
+        "cds",
+        "credit default swaps"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Collateralized debt obligation",
+      "aliases": [
+        "cdo",
+        "collateralised debt obligation"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Derivative",
+      "tier": "offindex"
+    },
+    {
+      "display": "Warrant",
+      "tier": "offindex"
+    },
+    {
+      "display": "Treasury bill",
+      "aliases": [
+        "t bill",
+        "tbill",
+        "t-bill"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Treasury note",
+      "aliases": [
+        "t note",
+        "t-note"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Call option",
+      "aliases": [
+        "call"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Put option",
+      "aliases": [
+        "put"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Certificate of deposit",
+      "aliases": [
+        "cd"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Commercial paper",
+      "aliases": [
+        "cp"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Preferred stock",
+      "aliases": [
+        "preference share",
+        "preferred share",
+        "preferreds",
+        "pref"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Index fund",
+      "tier": "offindex"
+    },
+    {
+      "display": "REIT",
+      "aliases": [
+        "real estate investment trust"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Contract for difference",
+      "aliases": [
+        "cfd"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mortgage-backed security",
+      "aliases": [
+        "mbs",
+        "mortgage backed securities"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Convertible bond",
+      "aliases": [
+        "convertible",
+        "convert"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Government bond",
+      "aliases": [
+        "treasury",
+        "treasuries",
+        "sovereign bond",
+        "gilt"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Corporate bond",
+      "tier": "offindex"
+    },
+    {
+      "display": "Repurchase agreement",
+      "aliases": [
+        "repo",
+        "repos"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Reverse repo",
+      "aliases": [
+        "reverse repurchase agreement"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Interest rate swap",
+      "aliases": [
+        "irs"
+      ],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Currency swap",
+      "aliases": [
+        "cross currency swap",
+        "fx swap",
+        "foreign exchange swap"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Total return swap",
+      "aliases": [
+        "trs"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Municipal bond",
+      "aliases": [
+        "muni"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Zero-coupon bond",
+      "aliases": [
+        "zero coupon",
+        "zeros"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Junk bond",
+      "aliases": [
+        "high yield bond"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Asset-backed security",
+      "aliases": [
+        "abs",
+        "asset backed securities"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Collateralized loan obligation",
+      "aliases": [
+        "clo"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Collateralized mortgage obligation",
+      "aliases": [
+        "cmo"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "American depositary receipt",
+      "aliases": [
+        "adr"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Depositary receipt",
+      "aliases": [
+        "dr"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Global depositary receipt",
+      "aliases": [
+        "gdr"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Swaption",
+      "tier": "edge"
+    },
+    {
+      "display": "Forward rate agreement",
+      "aliases": [
+        "fra"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Exchange-traded note",
+      "aliases": [
+        "etn"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Money market fund",
+      "aliases": [
+        "money market"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Hedge fund",
+      "tier": "edge"
+    },
+    {
+      "display": "Structured note",
+      "aliases": [
+        "structured product"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Cryptocurrency",
+      "aliases": [
+        "crypto"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Currency",
+      "aliases": [
+        "foreign exchange",
+        "forex",
+        "fx"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Commodity",
+      "tier": "edge"
+    },
+    {
+      "display": "Loan",
+      "aliases": [
+        "syndicated loan"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Annuity",
+      "tier": "edge"
+    },
+    {
+      "display": "Catastrophe bond",
+      "aliases": [
+        "cat bond"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Inflation-linked bond",
+      "aliases": [
+        "tips",
+        "linker"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Perpetual bond",
+      "aliases": [
+        "perpetual",
+        "consol"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Perpetual future",
+      "aliases": [
+        "perp",
+        "perpetual swap",
+        "perps"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Right",
+      "aliases": [
+        "rights issue",
+        "subscription right"
+      ],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Note",
+      "aliases": [
+        "promissory note"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Debenture",
+      "tier": "edge"
+    },
+    {
+      "display": "Savings bond",
+      "tier": "edge"
+    },
+    {
+      "display": "Variance swap",
+      "tier": "edge"
+    },
+    {
+      "display": "Callable bond",
+      "tier": "edge"
+    },
+    {
+      "display": "Green bond",
+      "tier": "edge"
+    },
+    {
+      "display": "Floating rate note",
+      "aliases": [
+        "frn",
+        "floater"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Leveraged loan",
+      "tier": "edge"
+    },
+    {
+      "display": "Stablecoin",
+      "tier": "edge"
+    },
+    {
+      "display": "Binary option",
+      "aliases": [
+        "digital option"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Private equity",
+      "tier": "edge"
+    },
+    {
+      "display": "Insurance",
+      "aliases": [
+        "insurance policy"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Tontine",
+      "tier": "fattail",
+      "fact": "Investors pool money for income, and each death boosts the payouts of those who survive."
+    },
+    {
+      "display": "Cap",
+      "aliases": [
+        "interest rate cap"
+      ],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Bill of exchange",
+    "Banker's acceptance|bankers acceptance|ba",
+    "Letter of credit",
+    "Cheque|check",
+    "Treasury bond|t bond|t-bond",
+    "Agency bond|agency security",
+    "Covered bond",
+    "Sukuk|islamic bond",
+    "Samurai bond",
+    "Yankee bond",
+    "Bulldog bond",
+    "Eurobond",
+    "Foreign bond",
+    "Puttable bond|putable bond",
+    "Step-up bond",
+    "Payment-in-kind bond|pik bond|pik",
+    "Contingent convertible|coco|coco bond|cocos",
+    "Exchangeable bond",
+    "Income bond",
+    "Revenue bond",
+    "General obligation bond|go bond",
+    "War bond",
+    "Century bond",
+    "Deferred interest bond",
+    "Social impact bond",
+    "Sustainability-linked bond",
+    "Death bond",
+    "Bowie bond|celebrity bond",
+    "Brady bond",
+    "STRIPS",
+    "Commercial mortgage-backed security|cmbs",
+    "Residential mortgage-backed security|rmbs",
+    "Synthetic CDO",
+    "CDO squared|cdo^2",
+    "Collateralized bond obligation|cbo",
+    "Credit-linked note|cln",
+    "Equity-linked note|eln",
+    "Reverse convertible",
+    "Autocallable|autocall",
+    "Capital protected note|principal protected note",
+    "Accumulator",
+    "Exotic option",
+    "European option",
+    "American option",
+    "Bermudan option",
+    "Asian option",
+    "Barrier option",
+    "Lookback option",
+    "Cliquet|ratchet option",
+    "Chooser option",
+    "Compound option",
+    "Rainbow option",
+    "Basket option",
+    "Quanto|quanto option",
+    "Spread option",
+    "Real option",
+    "Weather derivative",
+    "Freight forward agreement|ffa",
+    "Credit derivative",
+    "Equity swap",
+    "Commodity swap",
+    "Inflation swap",
+    "Overnight index swap|ois",
+    "Basis swap",
+    "Dividend swap",
+    "Volatility swap",
+    "Correlation swap",
+    "Constant maturity swap|cms",
+    "Credit index|cdx|itraxx",
+    "Floor|interest rate floor",
+    "Collar",
+    "Caplet",
+    "Non-deliverable forward|ndf",
+    "Spot|spot contract",
+    "Index future|stock index future",
+    "Single-stock future|single stock future",
+    "Bond future",
+    "Interest rate future",
+    "Currency future|fx future",
+    "Commodity future",
+    "Index option",
+    "Currency option|fx option",
+    "Futures option|option on future",
+    "LEAPS|long term equity anticipation securities",
+    "Employee stock option|esop",
+    "Restricted stock unit|rsu",
+    "Contingent value right|cvr",
+    "Tracking stock",
+    "Penny stock",
+    "Blue chip stock|blue chip",
+    "Common equity",
+    "Treasury stock",
+    "Convertible preferred",
+    "Cumulative preferred",
+    "Unit",
+    "Closed-end fund|investment trust|cef",
+    "Open-end fund",
+    "UCITS",
+    "Unit investment trust|uit",
+    "Venture capital",
+    "SAFE|simple agreement for future equity",
+    "Convertible note",
+    "Term loan",
+    "Revolving credit facility|revolver",
+    "Mortgage",
+    "Lease",
+    "Securities lending",
+    "Money market instrument",
+    "Federal funds|fed funds",
+    "Eurodollar",
+    "SPAC|blank check company",
+    "Master limited partnership|mlp",
+    "Carbon credit|emission allowance|carbon allowance",
+    "Non-fungible token|nft",
+    "Life settlement",
+    "Insurance-linked security|ils",
+    "Deposit|term deposit|fixed deposit",
+    "Guaranteed investment certificate|gic",
+    "Shared appreciation note",
+    "Warehouse receipt",
+    "Bill of lading",
+    "Indexed certificate|certificate|tracker certificate",
+    "Turbo certificate|turbo|knock out certificate",
+    "Covered warrant",
+    "Structured investment vehicle|siv",
+    "Auction rate security",
+    "Variable rate demand note",
+    "Medium-term note|mtn"
+  ],
+  "ambiguous": [],
+  "notes": "Proxy: frequency in introductory finance texts and public familiarity. Fat Tail fact: https://en.wikipedia.org/wiki/Tontine and https://www.kitces.com/blog/tontine-agreement-instead-of-annuity-lifetime-income-mortality-credits-and-book-review-of-milevsky-king-williams-tontine/"
+}

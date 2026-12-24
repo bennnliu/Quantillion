@@ -1,0 +1,283 @@
+{
+  "id": "option-strategy",
+  "slot": 4,
+  "text": "Name an options strategy.",
+  "label": "Options strategy",
+  "category": "Derivatives",
+  "scope": "Named option structures. Long, short, call and put versions count once unless the name differs.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 55,
+  "strip": {
+    "prefix": ["long", "short"],
+    "suffix": ["strategy", "option strategy", "options strategy", "option", "options", "spread", "trade"]
+  },
+  "sources": [
+    "https://www.optionseducation.org/strategies/all-strategies-en",
+    "https://www.macroption.com/all-option-strategies/",
+    "https://en.wikipedia.org/wiki/Option_spread"
+  ],
+  "answers": [
+    {
+      "display": "Covered call",
+      "aliases": ["buy write", "buy-write", "covered call writing"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Straddle",
+      "tier": "consensus"
+    },
+    {
+      "display": "Strangle",
+      "aliases": ["long combination"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Iron condor",
+      "aliases": ["condor iron"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Butterfly",
+      "aliases": ["butterfly spread", "call butterfly", "put butterfly", "fly"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Protective put",
+      "aliases": ["married put", "protective puts"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Box spread",
+      "aliases": ["box"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Collar",
+      "aliases": ["protective collar", "zero cost collar", "costless collar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Iron butterfly",
+      "aliases": ["iron fly"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Condor",
+      "aliases": ["condor spread", "call condor", "put condor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Calendar spread",
+      "aliases": ["calendar", "time spread", "horizontal spread", "call calendar", "put calendar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vertical spread",
+      "aliases": ["vertical"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bull call spread",
+      "aliases": ["call debit spread", "debit call spread", "bull call"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bear put spread",
+      "aliases": ["put debit spread", "debit put spread", "bear put"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cash-secured put",
+      "aliases": ["cash secured puts", "cash covered put"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wheel",
+      "aliases": ["the wheel", "wheel strategy", "triple income strategy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bull put spread",
+      "aliases": ["put credit spread", "credit put spread", "bull put"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bear call spread",
+      "aliases": ["call credit spread", "credit call spread", "bear call"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diagonal spread",
+      "aliases": ["diagonal", "call diagonal", "put diagonal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ratio spread",
+      "aliases": ["ratio call spread", "ratio put spread", "call ratio spread", "put ratio spread", "1x2"],
+      "tier": "edge"
+    },
+    {
+      "display": "Backspread",
+      "aliases": [
+        "ratio backspread",
+        "call ratio backspread",
+        "put ratio backspread",
+        "call backspread",
+        "put backspread"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Risk reversal",
+      "aliases": ["risk reversals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Naked put",
+      "aliases": ["uncovered put", "short put"],
+      "tier": "edge"
+    },
+    {
+      "display": "Naked call",
+      "aliases": ["uncovered call", "short call"],
+      "tier": "edge"
+    },
+    {
+      "display": "Long call",
+      "aliases": ["buy a call", "buying calls", "call"],
+      "tier": "edge"
+    },
+    {
+      "display": "Long put",
+      "aliases": ["buy a put", "buying puts", "put"],
+      "tier": "edge"
+    },
+    {
+      "display": "Synthetic long stock",
+      "aliases": ["synthetic long", "synthetic stock", "synthetic future"],
+      "tier": "edge"
+    },
+    {
+      "display": "Poor man's covered call",
+      "aliases": ["pmcc", "poor mans covered call"],
+      "tier": "edge"
+    },
+    {
+      "display": "LEAPS",
+      "aliases": ["leap", "long dated options"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit spread",
+      "tier": "edge"
+    },
+    {
+      "display": "Debit spread",
+      "tier": "edge"
+    },
+    {
+      "display": "Broken wing butterfly",
+      "aliases": ["bwb", "skip strike butterfly", "broken wing fly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jade lizard",
+      "aliases": ["jade lizzard"],
+      "tier": "fattail",
+      "fact": "Sell it for more credit than the call spread is wide and a jade lizard has no risk to the upside."
+    },
+    {
+      "display": "Strip",
+      "aliases": [],
+      "noFuzzy": true
+    },
+    {
+      "display": "Strap",
+      "aliases": [],
+      "noFuzzy": true
+    },
+    {
+      "display": "Synthetic straddle",
+      "aliases": [],
+      "noFuzzy": true
+    },
+    {
+      "display": "Synthetic strangle",
+      "aliases": [],
+      "noFuzzy": true
+    },
+    {
+      "display": "Covered strangle",
+      "aliases": ["covered combination"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Covered straddle",
+      "aliases": ["covered short straddle"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Calendar straddle",
+      "aliases": [],
+      "noFuzzy": true
+    },
+    {
+      "display": "Calendar strangle",
+      "aliases": [],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Bull spread",
+    "Bear spread",
+    "Seagull",
+    "Fence",
+    "Guts|gut spread",
+    "Christmas tree|xmas tree|christmas tree spread",
+    "Ladder|call ladder|put ladder|bull call ladder|bear call ladder|bull put ladder|bear put ladder",
+    "Conversion",
+    "Reversal|reverse conversion",
+    "Jelly roll",
+    "Synthetic short stock|synthetic short",
+    "Synthetic long call",
+    "Synthetic long put",
+    "Synthetic covered call",
+    "Covered put",
+    "Covered ratio spread|stock repair|stock repair strategy",
+    "Covered collar",
+    "Double diagonal",
+    "Double calendar",
+    "Double butterfly|double fly",
+    "Double condor",
+    "Double bull spread",
+    "Double bear spread|combination bear spread",
+    "Reverse iron condor|inverse iron condor",
+    "Reverse iron butterfly|inverse iron butterfly",
+    "Big lizard",
+    "Twisted sister|reverse jade lizard",
+    "Zebra|zero extrinsic back ratio",
+    "Broken wing condor|skip strike condor",
+    "Unbalanced butterfly|unbalanced fly",
+    "Batman",
+    "Front ratio spread|front spread",
+    "Albatross|albatross spread|long albatross",
+    "Iron albatross",
+    "Dispersion trade|dispersion|dispersion trading",
+    "Gamma scalping|delta neutral scalping|gamma scalp",
+    "Volatility arbitrage|vol arb|vol arbitrage",
+    "Delta neutral|delta hedging|delta hedge",
+    "Overwriting|overwrite|call overwriting|call overwrite",
+    "Put writing|putwrite|put write",
+    "Stock replacement|stock replacement strategy",
+    "Long combo|combo|combination",
+    "Index collar",
+    "Diagonal calendar",
+    "Zero cost cylinder|cylinder",
+    "Cash-secured call|cash backed call|fiduciary call",
+    "Protective call|married call",
+    "Split strike conversion"
+  ],
+  "ambiguous": [],
+  "notes": "Head ranked by frequency in OIC and broker strategy menus. Fat tail sources: https://www.tastylive.com/concepts-strategies/jade-lizard and https://spotgamma.com/jade-lizard-strategy/"
+}
