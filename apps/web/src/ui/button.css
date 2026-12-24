@@ -1,0 +1,147 @@
+@layer reset, base, ui;
+@layer ui {
+  .q-icon {
+    display: inline-block;
+    flex: none;
+  }
+
+  .q-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    min-height: 48px;
+    padding: 0 20px;
+    border-radius: var(--radius);
+    font: 600 14px / 20px var(--mono);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-align: center;
+    transition:
+      background-color var(--fast) var(--ease),
+      color var(--fast) var(--ease),
+      border-color var(--fast) var(--ease);
+  }
+  .q-btn--full {
+    width: 100%;
+  }
+  .q-btn__key {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    height: 24px;
+    padding: 0 5px;
+    border: 1px solid currentColor;
+    border-radius: var(--radius);
+    font-size: 11px;
+    line-height: 1;
+    letter-spacing: 0.04em;
+  }
+
+  /* Primary: blue glass, with drafted edges that run past the corners. */
+  .q-btn--primary {
+    background: var(--blue);
+    color: var(--card);
+  }
+  .q-btn--primary:has(.q-btn__key) {
+    padding-right: 13px;
+  }
+  .q-btn--primary .q-btn__key {
+    border-color: color-mix(in srgb, var(--card) 55%, transparent);
+  }
+  .q-btn--primary::before,
+  .q-btn--primary::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    border: 0 solid var(--ink);
+    transition: inset var(--med) var(--ease);
+  }
+  .q-btn--primary::before {
+    inset: -1px -6px;
+    border-block-width: 1px;
+  }
+  .q-btn--primary::after {
+    inset: -6px -1px;
+    border-inline-width: 1px;
+  }
+
+  .q-btn--secondary {
+    background: var(--card);
+    color: var(--ink);
+    border: 1px solid var(--rule);
+  }
+  .q-btn--secondary .q-btn__key {
+    border-color: var(--rule);
+    color: var(--ink-2);
+  }
+
+  .q-btn--quiet {
+    min-height: 44px;
+    padding: 0 4px;
+    color: var(--blue);
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .q-btn--quiet .q-btn__label {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+  }
+
+  .q-btn--sm {
+    min-height: 36px;
+    padding: 0 12px;
+    gap: 10px;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+  .q-btn--sm .q-btn__key {
+    min-width: 20px;
+    height: 20px;
+  }
+  /* 44 px touch target without growing the drawing. */
+  .q-btn--sm.q-btn--secondary::after {
+    content: "";
+    position: absolute;
+    inset: -5px 0;
+  }
+
+  @media (hover: hover) {
+    .q-btn--primary:where(:not([aria-disabled="true"], :disabled)):hover {
+      background: var(--blue-deep);
+    }
+    .q-btn--primary:where(:not([aria-disabled="true"], :disabled)):hover::before {
+      inset: -1px -12px;
+    }
+    .q-btn--primary:where(:not([aria-disabled="true"], :disabled)):hover::after {
+      inset: -12px -1px;
+    }
+    .q-btn--secondary:where(:not([aria-disabled="true"], :disabled)):hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+    .q-btn--quiet:hover .q-btn__label {
+      text-decoration-thickness: 2px;
+    }
+  }
+  .q-btn--primary:where(:not([aria-disabled="true"], :disabled)):active {
+    background: var(--blue-deep);
+  }
+  .q-btn--secondary:where(:not([aria-disabled="true"], :disabled)):active {
+    background: var(--paper);
+  }
+  .q-btn--primary:where([aria-disabled="true"], :disabled) {
+    background: color-mix(in srgb, var(--blue) 78%, var(--card));
+  }
+  .q-btn--secondary:where([aria-disabled="true"], :disabled) {
+    color: var(--ink-3);
+  }
+  .q-btn--primary:focus-visible {
+    outline-offset: 3px;
+  }
+}

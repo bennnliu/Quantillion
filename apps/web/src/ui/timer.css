@@ -1,0 +1,128 @@
+@layer reset, base, ui;
+@layer ui {
+  .q-timer {
+    --f: 1;
+    --line: 1.5px;
+    --c: var(--ink);
+    /* The extension lines land on the strip's drafted edges, 3 px outside it. */
+    margin-inline: -3px;
+  }
+  .q-timer[data-urgent="true"] {
+    --c: var(--vermilion);
+    --line: 3px;
+  }
+  .q-timer__draw {
+    display: flex;
+    align-items: center;
+    height: 32px;
+  }
+  .q-timer__label {
+    flex: none;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 10px;
+    min-width: 76px;
+    padding: 0 12px;
+    color: var(--c);
+    white-space: nowrap;
+  }
+  .q-timer__num {
+    font: 600 20px / 32px var(--mono);
+  }
+  .q-timer__lead {
+    font: 600 12px / 32px var(--mono);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-2);
+  }
+
+  .q-timer__half {
+    position: relative;
+    flex: 1 1 0;
+    height: 100%;
+    container-type: inline-size;
+  }
+  /* Track: what has already run out stays as a faint pencil line. */
+  .q-timer__half::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    border-top: 1px solid var(--grid-major);
+  }
+  .q-timer__tick {
+    position: absolute;
+    top: calc(50% - 4px);
+    width: 1px;
+    height: 9px;
+    background: var(--rule);
+    opacity: 0.6;
+  }
+  .q-timer__half--l .q-timer__tick {
+    right: calc(var(--at) * 100%);
+    margin-right: -1px;
+  }
+  .q-timer__half--r .q-timer__tick {
+    left: calc(var(--at) * 100%);
+    margin-left: -1px;
+  }
+  /* The outermost ticks are the extension lines that drop toward the strip. */
+  .q-timer__half .q-timer__tick:nth-last-of-type(3) {
+    top: 5px;
+    height: 27px;
+    opacity: 1;
+  }
+
+  .q-timer__bar {
+    position: absolute;
+    top: calc(50% - var(--line) / 2 + 0.5px);
+    left: 0;
+    right: 0;
+    height: var(--line);
+    background: var(--c);
+    transform: scaleX(var(--f));
+  }
+  .q-timer__half--l .q-timer__bar {
+    transform-origin: 100% 50%;
+  }
+  .q-timer__half--r .q-timer__bar {
+    transform-origin: 0 50%;
+  }
+  /* 45 degree dimension tick riding on the end of the line */
+  .q-timer__slash {
+    position: absolute;
+    top: 50%;
+    width: 14px;
+    height: max(1.5px, calc(var(--line) * 0.8));
+    margin-top: -0.5px;
+    background: var(--c);
+  }
+  .q-timer__half--l .q-timer__slash {
+    right: -7px;
+    transform: translateX(calc(var(--f) * -100cqi)) rotate(-45deg);
+  }
+  .q-timer__half--r .q-timer__slash {
+    left: -7px;
+    transform: translateX(calc(var(--f) * 100cqi)) rotate(-45deg);
+  }
+
+  @media (max-width: 767.98px) {
+    .q-timer__draw {
+      height: 28px;
+    }
+    .q-timer__num {
+      font-size: 18px;
+      line-height: 28px;
+    }
+    .q-timer__lead {
+      letter-spacing: 0.08em;
+      line-height: 28px;
+    }
+    .q-timer__half .q-timer__tick:nth-last-of-type(3) {
+      top: 4px;
+      height: 24px;
+    }
+  }
+}

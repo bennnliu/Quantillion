@@ -1,0 +1,144 @@
+import { SCORING_TIER_IDS, TIER_IDS, TIERS } from '@quantillion/shared';
+import { describe, expect, it } from 'vitest';
+import { PANE_DARK, PANE_LIT, SPIRE_BPS, towerGeometry } from './geometry';
+import { FRAME_BPS, shortCaption, skylineLayout, spread } from './layout';
+import { specimenTowers } from './Skyline';
+import { ease, inkWindow, revealMs, T } from './timeline';
+
+const SEEDS = ['1a2b3c4d', '9f04e7d1', '5ce81b07', '00000000', 'ffffffff'];
+const make = (tier: (typeof TIER_IDS)[number], seed = SEEDS[0]!, u = 3.2, lod: 1 | 2 | 3 = 3, pitch = 149) =>
+  towerGeometry({ tier, seed, u, pitch, lod });
+
+describe('tower geometry', () => {
+  it('puts the front roof exactly at the score, at every size', () => {
+    for (const tier of SCORING_TIER_IDS)
+      for (const seed of SEEDS)
+        for (const [u, lod] of [
+          [3.2, 3],
+          [1.754, 2],
+          [0.4, 1],
+        ] as const) {
+          const g = make(tier, seed, u, lod);
+          const { bps, floors } = TIERS[tier];
+          expect(g.roofY).toBeCloseTo(-bps * u, 9);
+          expect(Math.max(...g.masses.map((m) => m.f1))).toBe(floors);
+          expect(Math.min(...g.glazing.flatMap((z) => z.ys))).toBeCloseTo(-bps * u, 9);
+        }
+  });
+
+  it('draws the front roof line within half a pixel of the score', () => {
+    for (const tier of SCORING_TIER_IDS) {
+      const g = make(tier);
+      const outline = g.ink
+        .filter((p) => p.cls === 'L1')
+        .map((p) => p.d)
+        .join('');
+      const level = [...outline.matchAll(/M(-?[\d.]+) (-?[\d.]+)C[^M]*? (-?[\d.]+) (-?[\d.]+)(?=M|$)/g)].filter(
+        (m) =>
+          Math.abs(Number(m[2]) - g.roofY) < 0.5 &&
+          Math.abs(Number(m[4]) - g.roofY) < 0.5 &&
+          Number(m[3]) - Number(m[1]) > 20,
+      );
+      expect(level.length, tier).toBeGreaterThan(0);
+    }
+  });
+
+  it('is deterministic, and seeds differ', () => {
+    for (const tier of SCORING_TIER_IDS) {
+      expect(make(tier)).toEqual(make(tier));
+      expect(make(tier, SEEDS[1]).ink).not.toEqual(make(tier).ink);
+    }
+  });
+
+  it('has one pane per bay and storey', () => {
+    for (const tier of SCORING_TIER_IDS)
+      for (const z of make(tier).glazing) {
+        const n = z.mass.bays * (z.mass.f1 - z.mass.f0);
+        expect(z.kind).toHaveLength(n);
+        expect(z.tone).toHaveLength(n);
+      }
+    expect(make('none').glazing).toHaveLength(0);
+  });
+
+  it('keeps the identity cues', () => {
+    for (const seed of SEEDS) {
+      const kinds = make('darkpool', seed).glazing.flatMap((z) => z.kind);
+      expect(kinds.filter((k) => k === PANE_DARK).length / kinds.length).toBeGreaterThanOrEqual(0.3);
+      const lit = make('fattail', seed)
+        .glazing.flatMap((z) => z.kind)
+        .filter((k) => k === PANE_LIT).length;
+      expect(lit).toBeGreaterThanOrEqual(5);
+      expect(lit).toBeLessThanOrEqual(9);
+    }
+    const ft = make('fattail');
+    expect(ft.topY).toBeCloseTo(-(100 + SPIRE_BPS) * 3.2, 6);
+    expect(-ft.topY).toBeGreaterThan(FRAME_BPS * 3.2);
+    expect(make('crowded').ink.some((p) => p.cls === 'P')).toBe(true);
+  });
+
+  it('stays inside its plot', () => {
+    for (const tier of TIER_IDS)
+      for (const seed of SEEDS) {
+        const g = make(tier, seed);
+        expect(g.left).toBeGreaterThan(-149 / 2);
+        expect(g.right).toBeLessThan(149 / 2 + 12);
+      }
+  });
+});
+
+describe('layout', () => {
+  it('uses real pixels and keeps the spire on the sheet', () => {
+    for (const [size, w, h] of [
+      ['full', 1200, 488],
+      ['full', 768, 300],
+      ['compact', 390, 230],
+      ['mini', 390, 56],
+    ] as const) {
+      const l = skylineLayout(size, w, h);
+      expect(l.cx).toHaveLength(7);
+      expect(l.axisX + l.axisW).toBeLessThanOrEqual(w + 8);
+      expect(l.groundY - 125 * l.u).toBeGreaterThanOrEqual(0);
+    }
+  });
+  it('spreads labels by their gaps and moves them as little as possible', () => {
+    const ys = spread([
+      { y: 0, gap: 12 },
+      { y: 5, gap: 12 },
+      { y: 100, gap: 12 },
+    ]);
+    expect(ys).toEqual([-3.5, 8.5, 100]);
+  });
+  it('shortens captions', () => {
+    expect(shortCaption('Tristan da Cunha dollar')).toBe('Tristan da Cunh…');
+    expect(shortCaption('Gold')).toBe('Gold');
+  });
+});
+
+describe('timeline', () => {
+  it('ends every ink stroke before the build ends', () => {
+    for (const tier of TIER_IDS) {
+      const g = make(tier);
+      for (const p of g.ink) {
+        const [a, b] = inkWindow(p, tier, g.storeys, 20);
+        expect(b).toBeGreaterThan(a);
+        expect(b).toBeLessThanOrEqual(revealMs(tier));
+      }
+    }
+    expect(T.end).toBeLessThanOrEqual(1800);
+    expect(T.ftEnd).toBeLessThanOrEqual(2800);
+    expect(T.specimenEnd).toBeLessThanOrEqual(1600);
+  });
+  it('eases from 0 to 1 without going back', () => {
+    let last = 0;
+    for (let i = 0; i <= 50; i++) {
+      const v = ease(i / 50);
+      expect(v).toBeGreaterThanOrEqual(last);
+      last = v;
+    }
+    expect(last).toBe(1);
+  });
+  it('gives the same specimen all day', () => {
+    expect(specimenTowers('2026-12-24')).toEqual(specimenTowers('2026-12-24'));
+    expect(specimenTowers('2026-12-24')).toHaveLength(7);
+  });
+});

@@ -39,7 +39,11 @@ export interface TowerHeroProps {
   heightPx: number;
 }
 /** Small tower icon (16-32 px) for legends, table rows and chips. Pure SVG, no canvas. */
-export interface TierGlyphProps { tier: TierId; size: number; title?: string }
+export interface TierGlyphProps {
+  tier: TierId;
+  size: number;
+  title?: string;
+}
 // export function Skyline(p: SkylineProps): JSX.Element
 // export function TowerHero(p: TowerHeroProps): JSX.Element
 // export function TierGlyph(p: TierGlyphProps): JSX.Element

@@ -1,0 +1,81 @@
+@layer reset, base, ui;
+@layer ui {
+  .q-status {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    height: var(--status-h);
+    /* Clears the drafted lines around the strip: it sits above on desktop, below on phones. */
+    padding-top: 12px;
+    font: 400 15px / 20px var(--mono);
+    color: var(--ink-2);
+  }
+  .q-status[data-tone="note"] {
+    color: var(--ink);
+  }
+  .q-status[data-tone="error"] {
+    color: var(--vermilion);
+  }
+  .q-status__text {
+    min-width: 0;
+  }
+  .q-status__text strong {
+    font-weight: 600;
+  }
+  .q-status__actions {
+    flex: none;
+    display: flex;
+    gap: 8px;
+  }
+  .q-quoted {
+    white-space: nowrap;
+  }
+  .q-quoted__text {
+    display: inline-block;
+    max-width: 32ch;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    vertical-align: bottom;
+    white-space: pre;
+  }
+
+  @media (max-width: 767.98px) {
+    .q-status {
+      padding: 0 0 10px;
+      gap: 12px;
+      font-size: 13px;
+      line-height: 18px;
+    }
+    .q-quoted__text {
+      max-width: 18ch;
+    }
+    .q-status__full {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+    .q-status[data-actions="beside"] {
+      justify-content: space-between;
+    }
+    .q-status[data-actions="below"] {
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: center;
+      gap: 4px;
+    }
+    .q-status[data-actions="below"] .q-status__text {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .q-status[data-actions="below"] .q-status__actions {
+      overflow-x: auto;
+      scrollbar-width: none;
+      margin-inline: calc(var(--gutter) * -1);
+      padding: 2px var(--gutter);
+    }
+  }
+}

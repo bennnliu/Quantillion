@@ -1,0 +1,22 @@
+@layer reset, base, ui;
+@layer ui {
+  .q-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 52px;
+    padding: 8px 8px 8px 16px;
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    background: var(--card);
+    font: 400 14px / 20px var(--mono);
+    color: var(--ink);
+  }
+  .q-banner[data-tone="error"] {
+    border-color: var(--vermilion);
+  }
+  .q-banner[data-tone="error"] .q-banner__text {
+    color: var(--vermilion);
+  }
+}

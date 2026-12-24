@@ -1,0 +1,102 @@
+/* Quantillion design tokens. Source: PLAN-visual.md section 3. Tier inks and washes live in @quantillion/shared TIERS. */
+:root {
+  /* Sheet */
+  --paper: #f6f4ee;
+  --card: #fffdf8;
+  --ink: #132238;
+  --ink-2: #48586e;
+  --ink-3: #5b6b82;
+  --rule: #76869d; /* non-text */
+  --grid: #d9dfe5; /* decorative */
+  --grid-major: #c5ced8; /* decorative */
+  --blue: #1552c4;
+  --blue-deep: #0f409c; /* hover and press of the primary button */
+  --vermilion: #b8401f;
+  --amber-ink: #8a5300;
+  --pencil: #4f7fae; /* non-text */
+
+  /* Command strip: the only dark object. These colours appear nowhere else. */
+  --strip: #0f1b2d;
+  --strip-line: #2b3b54;
+  --strip-amber: #ffb000;
+  --strip-text: #fff3d6;
+  --strip-dim: #93a4bc;
+  --strip-err: #ff8a66;
+
+  /* Fat Tail only */
+  --bloom-peach: #f2b38a;
+  --bloom-rose: #ee9db0;
+  --bloom-lilac: #b8a1de;
+  --window-light: #ffc857;
+
+  /* Families */
+  --serif: "Newsreader Variable", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --hand: "Architects Daughter", "Segoe Print", cursive;
+
+  /* Type scale (phone first) */
+  --fs-prompt: 26px;
+  --lh-prompt: 31px;
+  --fs-total: 72px;
+  --fs-bps: 44px;
+  --fs-verdict: 19px;
+  --fs-scope: 13px;
+  --lh-scope: 18px;
+  --fs-body: 14px;
+  --fs-kicker: 12px;
+  --fs-axis: 11px;
+
+  /* Space: 8 px base */
+  --s-half: 4px;
+  --s-1: 8px;
+  --s-2: 16px;
+  --s-3: 24px;
+  --s-4: 32px;
+  --s-5: 40px;
+  --s-6: 48px;
+  --s-8: 64px;
+  --gutter: 16px;
+
+  --radius: 2px;
+  --strip-h: 56px;
+  --status-h: 68px;
+  --over: 6px; /* how far drafted lines run past a corner */
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --fast: 120ms;
+  --med: 200ms;
+
+  /* Visual viewport height, kept current by useVisualViewport(). */
+  --vvh: 100dvh;
+  --vvt: 0px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --fs-prompt: 36px;
+    --lh-prompt: 42px;
+    --fs-total: 96px;
+    --fs-bps: 56px;
+    --fs-verdict: 22px;
+    --fs-scope: 14px;
+    --lh-scope: 20px;
+    --gutter: 32px;
+    --strip-h: 64px;
+    --status-h: 56px;
+    --over: 10px;
+  }
+}
+@media (min-width: 1200px) {
+  :root {
+    --fs-prompt: 44px;
+    --lh-prompt: 50px;
+  }
+}
+/* Phone with the keyboard open (set by useVisualViewport). */
+:root[data-keyboard="open"] {
+  --fs-prompt: 22px;
+  --lh-prompt: 26px;
+  --fs-scope: 12px;
+  --lh-scope: 16px;
+}

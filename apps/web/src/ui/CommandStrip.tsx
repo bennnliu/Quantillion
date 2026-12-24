@@ -1,0 +1,250 @@
+import { type Ref, useEffect, useImperativeHandle, useRef, useState } from 'react';
+import './strip.css';
+import { EnterIcon } from './icons';
+
+/** Matches MAX_ANSWER_CHARS in @quantillion/shared. */
+const MAX_CHARS = 60;
+
+export type StripMode =
+  /** Landing: the whole strip is the Start button. */
+  | 'start'
+  /** Countdown: accepts typing, Enter does nothing yet. */
+  | 'ready'
+  /** Round: Enter submits. */
+  | 'live'
+  /** Clock at zero or order limit reached: read-only. */
+  | 'closed'
+  /** Reveal: shows the stamped answer. */
+  | 'stamped';
+
+export interface StripStamp {
+  /** Canonical answer; shown in capitals. */
+  text: string;
+  bps: number;
+}
+
+/** A one-shot reaction. Change `token` to play it. nudge: small shake. reject: shake, and the prompt glyph shows a cross. */
+export interface StripSignal {
+  token: number;
+  kind: 'nudge' | 'reject';
+}
+
+export interface CommandStripHandle {
+  /** Focuses the Start button in start mode, otherwise the input. */
+  focus(): void;
+  /** Always the input. Call synchronously in a tap handler so iOS opens the keyboard. */
+  focusInput(): void;
+  selectAll(): void;
+  caretToEnd(): void;
+  blur(): void;
+  readonly input: HTMLInputElement | null;
+}
+
+export interface CommandStripProps {
+  mode: StripMode;
+  value: string;
+  onChange: (value: string) => void;
+  /** Called with the typed text, only in live mode and only when it is not blank. */
+  onSubmit: (value: string) => void;
+  onEscape?: () => void;
+  onStart?: () => void;
+  /** A start or answer request is in flight: the keycap dims and ignores presses. */
+  busy?: boolean;
+  placeholder?: string;
+  /** Accessible name of the input: the prompt text. */
+  label: string;
+  /** Id of the status line. */
+  describedBy?: string;
+  stamp?: StripStamp | null;
+  signal?: StripSignal | null;
+  id?: string;
+  ref?: Ref<CommandStripHandle>;
+}
+
+const reduced = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
+
+/**
+ * The one input of the game. The <input> is mounted once and stays mounted in every mode;
+ * the start button and the stamp are layers above it.
+ */
+export function CommandStrip({
+  mode,
+  value,
+  onChange,
+  onSubmit,
+  onEscape,
+  onStart,
+  busy = false,
+  placeholder = 'Type one answer',
+  label,
+  describedBy,
+  stamp,
+  signal,
+  id,
+  ref,
+}: CommandStripProps) {
+  const body = useRef<HTMLDivElement>(null);
+  const input = useRef<HTMLInputElement>(null);
+  const start = useRef<HTMLButtonElement>(null);
+  const [crossed, setCrossed] = useState(false);
+
+  useImperativeHandle(
+    ref,
+    () => ({
+      focus: () => (start.current ?? input.current)?.focus({ preventScroll: true }),
+      focusInput: () => input.current?.focus({ preventScroll: true }),
+      selectAll: () => input.current?.select(),
+      caretToEnd: () => {
+        const el = input.current;
+        el?.setSelectionRange(el.value.length, el.value.length);
+      },
+      blur: () => input.current?.blur(),
+      get input() {
+        return input.current;
+      },
+    }),
+    [],
+  );
+
+  const shake = () => {
+    if (reduced()) return;
+    body.current?.animate?.(
+      [0, -5, 4, -2, 0].map((x) => ({ transform: `translateX(${x}px)` })),
+      { duration: 120, easing: 'ease-out' },
+    );
+  };
+
+  const token = signal?.token;
+  const kind = signal?.kind;
+  // biome-ignore lint/correctness/useExhaustiveDependencies: a signal plays once per token.
+  useEffect(() => {
+    if (token === undefined) return;
+    shake();
+    if (kind !== 'reject') return;
+    setCrossed(true);
+    const t = setTimeout(() => setCrossed(false), 600);
+    return () => {
+      clearTimeout(t);
+      setCrossed(false);
+    };
+  }, [token]);
+
+  const covered = mode === 'start' || mode === 'stamped';
+  const armed = mode === 'live' && value.trim() !== '' && !busy;
+  const left = MAX_CHARS - value.length;
+
+  return (
+    <form
+      id={id}
+      className="q-strip"
+      data-mode={mode}
+      data-armed={armed || undefined}
+      data-busy={busy || undefined}
+      noValidate
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (mode !== 'live' || busy) return;
+        if (value.trim() === '') shake();
+        else onSubmit(value);
+      }}
+      onMouseDown={(e) => {
+        // A press anywhere on the strip keeps or moves focus to the input, so the phone keyboard never drops.
+        if (covered || e.target === input.current) return;
+        e.preventDefault();
+        input.current?.focus({ preventScroll: true });
+      }}
+    >
+      <div className="q-strip__body" ref={body}>
+        <span className="q-strip__glyph" data-crossed={crossed || undefined} aria-hidden="true">
+          {crossed ? '×' : '>'}
+        </span>
+        <input
+          ref={input}
+          className="q-strip__input"
+          type="text"
+          name="q-answer"
+          value={value}
+          placeholder={covered ? '' : placeholder}
+          aria-label={label}
+          aria-describedby={describedBy}
+          aria-hidden={covered || undefined}
+          tabIndex={covered ? -1 : undefined}
+          // Never read-only while covered: iOS opens no keyboard for a read-only input.
+          readOnly={mode === 'closed'}
+          maxLength={MAX_CHARS}
+          autoComplete="off"
+          autoCorrect="off"
+          autoCapitalize="off"
+          spellCheck={false}
+          enterKeyHint="go"
+          data-1p-ignore=""
+          data-lpignore="true"
+          data-form-type="other"
+          onChange={(e) => onChange(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.nativeEvent.isComposing) return;
+            if (e.key === 'Escape') onEscape?.();
+            // A held Enter key must not fire a burst of orders.
+            if (e.key === 'Enter' && e.repeat) e.preventDefault();
+          }}
+        />
+        {!covered && left <= 10 ? (
+          <span className="q-strip__count" aria-hidden="true">
+            {left}
+          </span>
+        ) : null}
+        {mode === 'ready' || mode === 'live' ? (
+          <button
+            type="submit"
+            className="q-strip__key"
+            aria-label="Submit answer"
+            aria-disabled={mode !== 'live' || busy || undefined}
+          >
+            <span className="only-wide">ENTER</span>
+            <EnterIcon size={16} />
+          </button>
+        ) : null}
+
+        {mode === 'start' ? (
+          <button
+            ref={start}
+            type="button"
+            className="q-strip__start"
+            aria-label="Break ground: start today's sheet"
+            aria-disabled={busy || undefined}
+            onClick={() => {
+              if (!busy) onStart?.();
+            }}
+          >
+            <span className="q-strip__glyph" aria-hidden="true">
+              &gt;
+            </span>
+            <span className="q-strip__cta">
+              <span className="only-wide">
+                Press <kbd>ENTER</kbd> to break ground
+              </span>
+              <span className="only-phone">Break ground</span>
+              <i className="q-strip__cursor" />
+            </span>
+            <span className="q-strip__key" aria-hidden="true">
+              START
+              <EnterIcon size={16} />
+            </span>
+          </button>
+        ) : null}
+
+        {mode === 'stamped' && stamp ? (
+          <div className="q-strip__stamp" key={stamp.text}>
+            <span className="q-strip__glyph" aria-hidden="true">
+              &gt;
+            </span>
+            <span className="q-strip__answer" data-long={stamp.text.length > 24 || undefined} title={stamp.text}>
+              {stamp.text}
+            </span>
+            <span className="q-strip__fill">+{stamp.bps} bps</span>
+          </div>
+        ) : null}
+      </div>
+    </form>
+  );
+}

@@ -1,0 +1,535 @@
+import { hash8, ROUNDS, TIERS, type TierId } from '@quantillion/shared';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { Axis } from './Axis';
+import { type TowerGeometry, towerGeometry } from './geometry';
+import { FRAME_BPS, shortCaption, type SkylineLayout, skylineLayout } from './layout';
+import { deviceRatio, paintRising, paintStatic, type Placed, sizeCanvas } from './paintCanvas';
+import { Bubble, Dimension, Entourage, Footprint, Ground, HALO, Note, RoofLabel, TowerInk } from './parts';
+import { mulberry32, seedNumber } from './rng';
+import { revealMs, T } from './timeline';
+import { BLUE, HAND, INK, INK2, MONO, PENCIL } from './tokens';
+import type { SkylineProps, SkylineTower } from './types';
+import { useBuild } from './useBuild';
+import { bloomReady, warmOne, washReady } from './wash';
+
+/** Composed by eye: tall and low alternate and the spire stands off-centre. */
+const SPECIMENS: ReadonlyArray<readonly TierId[]> = [
+  ['consensus', 'edge', 'offindex', 'darkpool', 'crowded', 'fattail', 'consensus'],
+  ['offindex', 'crowded', 'darkpool', 'consensus', 'fattail', 'edge', 'crowded'],
+  ['edge', 'consensus', 'fattail', 'crowded', 'offindex', 'darkpool', 'consensus'],
+  ['crowded', 'darkpool', 'consensus', 'edge', 'fattail', 'offindex', 'consensus'],
+];
+export function specimenTowers(dayId: string): SkylineTower[] {
+  const seed = hash8(`specimen|${dayId}`);
+  const r = mulberry32(seedNumber(seed));
+  const set = SPECIMENS[Math.floor(r() * SPECIMENS.length)]!;
+  return set.map((tier, index) => ({ index, state: 'built', tier, seed: hash8(`${seed}|${index}`) }));
+}
+
+function useBox(ref: React.RefObject<HTMLElement | null>) {
+  const [box, setBox] = useState<{ w: number; h: number } | null>(null);
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const read = () => {
+      const w = Math.round(el.clientWidth);
+      const h = Math.round(el.clientHeight);
+      if (w > 0 && h > 0) setBox((b) => (b && b.w === w && b.h === h ? b : { w, h }));
+    };
+    read();
+    // Repaint once a drag settles: washes are costly, a stretched frame is not.
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const ro = new ResizeObserver(() => {
+      clearTimeout(timer);
+      timer = setTimeout(read, 90);
+    });
+    ro.observe(el);
+    return () => {
+      clearTimeout(timer);
+      ro.disconnect();
+    };
+  }, [ref]);
+  return box;
+}
+
+function describe(towers: readonly SkylineTower[], average: number | null): string {
+  const parts = towers.map((t) => {
+    const n = `Prompt ${t.index + 1}: `;
+    if (t.state === 'built' && t.tier) {
+      const d = TIERS[t.tier];
+      return `${n}${d.bps} bps, ${d.name}${t.caption ? `, ${t.caption}` : ''}`;
+    }
+    return n + (t.state === 'active' ? 'in progress' : 'not built yet');
+  });
+  return `Skyline of ${towers.length} plots. ${parts.join('. ')}.${average === null ? '' : ` Average ${Math.round(average)} bps.`}`;
+}
+
+/** The Fat Tail sky may run this far above the box; it fades out before the edge. */
+const BLEED = 48;
+
+const isBuilt = (t: SkylineTower) => t.state === 'built' && t.tier !== undefined;
+
+export function Skyline(p: SkylineProps) {
+  // The specimen fades away under the empty plots when the run starts.
+  const [ghost, setGhost] = useState<string | null>(null);
+  const day = p.specimen?.dayId ?? null;
+  const lastDay = useRef(day);
+  useEffect(() => {
+    const was = lastDay.current;
+    lastDay.current = day;
+    if (was === null || day !== null || p.reducedMotion) return;
+    setGhost(was);
+    const id = setTimeout(() => setGhost(null), 320);
+    return () => {
+      clearTimeout(id);
+      setGhost(null);
+    };
+  }, [day, p.reducedMotion]);
+
+  return (
+    <div
+      style={{
+        position: 'relative',
+        width: '100%',
+        height: '100%',
+        maxWidth: 1200,
+        marginInline: 'auto',
+        overflow: 'visible',
+      }}
+    >
+      {day !== null ? (
+        <Drawing {...p} key="specimen" towers={specimenTowers(day)} revealIndex={null} average={null} />
+      ) : (
+        <Drawing {...p} key="run" />
+      )}
+      {ghost !== null && day === null && (
+        <div ref={fadeOut} style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }} aria-hidden>
+          <Drawing
+            {...p}
+            specimen={{ dayId: ghost }}
+            towers={specimenTowers(ghost)}
+            revealIndex={null}
+            average={null}
+            reducedMotion
+            bare
+          />
+        </div>
+      )}
+    </div>
+  );
+}
+const fadeOut = (el: HTMLDivElement | null) => {
+  el?.animate?.([{ opacity: 1 }, { opacity: 0 }], { duration: 300, easing: 'ease-out', fill: 'forwards' });
+};
+
+function Drawing(p: SkylineProps & { bare?: boolean }) {
+  const { towers, size, average } = p;
+  const root = useRef<HTMLDivElement>(null);
+  const svg = useRef<SVGSVGElement>(null);
+  const canvas = useRef<HTMLCanvasElement>(null);
+  const box = useBox(root);
+  const l = useMemo(() => (box ? skylineLayout(size, box.w, box.h) : null), [box, size]);
+
+  // Geometry depends only on what is built, not on the identity of the props.
+  const sig = towers.map((t) => (isBuilt(t) ? `${t.tier}:${t.seed ?? '0'}` : '-')).join('|');
+  const geos = useMemo<Array<TowerGeometry | null>>(() => {
+    if (!l) return [];
+    return sig.split('|').map((s) => {
+      if (s === '-') return null;
+      const [tier, seed] = s.split(':') as [TierId, string];
+      return towerGeometry({
+        tier,
+        seed,
+        u: l.u,
+        pitch: l.size === 'mini' ? Math.min(l.P, l.u * 64) : l.P,
+        lod: l.lod,
+      });
+    });
+  }, [sig, l]);
+
+  const specimen = p.specimen ?? null;
+  const ri = p.revealIndex;
+  const revealing = !specimen && ri !== null && geos[ri] ? ri : null;
+  const key = specimen
+    ? p.bare
+      ? null
+      : `specimen|${specimen.dayId}`
+    : revealing !== null
+      ? `${revealing}|${towers[revealing]!.tier}|${towers[revealing]!.seed}`
+      : null;
+  const duration = specimen ? T.specimenEnd : revealing !== null ? revealMs(towers[revealing]!.tier!) : 0;
+  const plan = (i: number) => {
+    const tier = towers[i]?.tier ?? 'none';
+    if (!specimen) return { delay: 0, rate: 1 };
+    const delay = i * 115;
+    return { delay, rate: revealMs(tier) / (T.specimenEnd - delay) };
+  };
+
+  const placed = useMemo<Array<Placed | null>>(
+    () => (l ? geos.map((g, i) => (g ? { g, x: l.cx[i]!, y: l.groundY } : null)) : []),
+    [geos, l],
+  );
+  const job = useRef(0);
+  useEffect(() => () => cancelAnimationFrame(job.current), []);
+  const still = useRef<{ sig: string; c: HTMLCanvasElement } | null>(null);
+
+  const paint = (t: number | null) => {
+    const c = canvas.current;
+    if (!c || !l) return;
+    const dpr = deviceRatio();
+    const ctx = sizeCanvas(c, l.w, l.h, dpr, BLEED);
+    if (!ctx) return;
+    const all = placed.filter((q): q is Placed => q !== null);
+    cancelAnimationFrame(job.current);
+    const gs = all.map((q) => q.g);
+    if (t === null) {
+      // Ink is on screen first; missing washes follow one per frame, so nothing blocks.
+      const step = () => {
+        const more = warmOne(gs, dpr);
+        const cx = sizeCanvas(c, l.w, l.h, dpr, BLEED);
+        if (cx) paintStatic(cx, all, dpr, true);
+        if (more) job.current = requestAnimationFrame(step);
+      };
+      if (gs.every((g) => washReady(g, dpr) && bloomReady(g, dpr))) paintStatic(ctx, all, dpr);
+      else {
+        paintStatic(ctx, all, dpr, true);
+        job.current = requestAnimationFrame(step);
+      }
+      return;
+    }
+    // Mix the paints during the pencil phase, one tower a frame.
+    if (t > 0) warmOne(gs, dpr);
+    if (specimen) {
+      placed.forEach((q, i) => {
+        if (!q) return;
+        const { delay, rate } = plan(i);
+        paintRising(ctx, q, dpr, (t - delay) * rate);
+      });
+      return;
+    }
+    // Finished towers are composited once and copied each frame.
+    const id = `${sig}|${l.w}x${l.h}|${revealing}|${dpr}`;
+    if (still.current?.sig !== id) {
+      const b = document.createElement('canvas');
+      const bx = sizeCanvas(b, l.w, l.h, dpr, BLEED);
+      if (bx)
+        paintStatic(
+          bx,
+          placed.filter((q, i): q is Placed => q !== null && i !== revealing),
+          dpr,
+        );
+      still.current = { sig: id, c: b };
+    }
+    ctx.drawImage(still.current.c, 0, -BLEED, l.w, l.h + BLEED);
+    if (revealing !== null && placed[revealing]) paintRising(ctx, placed[revealing]!, dpr, t);
+  };
+
+  useBuild({
+    key,
+    ready: l !== null,
+    layout: geos,
+    duration,
+    skipToken: p.skipToken,
+    reducedMotion: p.reducedMotion,
+    root: svg,
+    paint,
+    onDone: () => {
+      if (revealing !== null) p.onRevealDone?.(revealing);
+    },
+  });
+
+  const others = towers.filter((t) => isBuilt(t) && t.index !== revealing);
+  const prevAverage = others.length ? others.reduce((n, t) => n + TIERS[t.tier!].bps, 0) / others.length : null;
+
+  return (
+    <div ref={root} style={{ position: 'absolute', inset: 0 }}>
+      <canvas
+        ref={canvas}
+        aria-hidden
+        style={{
+          position: 'absolute',
+          left: 0,
+          top: -BLEED,
+          width: l?.w ?? 0,
+          height: (l?.h ?? 0) + BLEED,
+          pointerEvents: 'none',
+        }}
+      />
+      {l && (
+        <svg
+          ref={svg}
+          width={l.w}
+          height={l.h}
+          viewBox={`0 0 ${l.w} ${l.h}`}
+          role="img"
+          aria-label={specimen ? 'Specimen skyline: an example, not your score.' : describe(towers, average)}
+          style={{ position: 'absolute', inset: 0, overflow: 'visible', display: 'block' }}
+        >
+          <Sheet l={l} geos={geos} towers={towers} bare={p.bare ?? false} average={average} prevAverage={prevAverage} />
+          {geos.map((g, i) => {
+            if (!g) return null;
+            const pl = plan(i);
+            const t = towers[i]!;
+            const building = specimen !== null || i === revealing;
+            return (
+              <g
+                key={t.index}
+                {...(building ? { 'data-build': '', 'data-delay': pl.delay, 'data-rate': pl.rate } : {})}
+              >
+                <g transform={`translate(${l.cx[i]} ${l.groundY})`}>
+                  <TowerInk g={g} />
+                </g>
+              </g>
+            );
+          })}
+          {average !== null && size !== 'mini' && (
+            <g {...(revealing !== null ? { 'data-build': '' } : {})}>
+              <Axis part="average" l={l} average={average} prevAverage={revealing === null ? null : prevAverage} />
+            </g>
+          )}
+          {/* Lettering last, so no line runs through a number. */}
+          {size !== 'mini' &&
+            geos.map((g, i) => {
+              if (!g) return null;
+              const pl = plan(i);
+              return (
+                <g
+                  key={towers[i]!.index}
+                  {...(specimen || i === revealing
+                    ? { 'data-build': '', 'data-delay': pl.delay, 'data-rate': pl.rate }
+                    : {})}
+                >
+                  {i === revealing && <Crosshair l={l} x={l.cx[i]!} g={g} />}
+                  <g transform={`translate(${l.cx[i]} ${l.groundY})`}>
+                    {size === 'full' && <Dimension g={g} />}
+                    <RoofLabel g={g} size={size} />
+                  </g>
+                </g>
+              );
+            })}
+          {size === 'full' && !specimen && (
+            <g {...(revealing !== null && geos[revealing]?.tier === 'fattail' ? { 'data-build': '' } : {})}>
+              <SpireNote l={l} geos={geos} />
+            </g>
+          )}
+          {specimen && size !== 'mini' && <Stamp l={l} geos={geos} />}
+        </svg>
+      )}
+    </div>
+  );
+}
+
+/** Everything that is on the sheet before a tower goes up. */
+function Sheet({
+  l,
+  geos,
+  towers,
+  bare,
+  average,
+  prevAverage,
+}: {
+  l: SkylineLayout;
+  geos: Array<TowerGeometry | null>;
+  towers: SkylineTower[];
+  bare: boolean;
+  average: number | null;
+  prevAverage: number | null;
+}) {
+  const full = l.size === 'full';
+  const mini = l.size === 'mini';
+  const y100 = l.groundY - 100 * l.u;
+  const yF = l.groundY - FRAME_BPS * l.u;
+  const right = mini ? l.w - 10 : l.axisX;
+  const br = full ? 11.5 : 7.5;
+  const by = l.groundY + (full ? 28 : 17);
+  const built = towers
+    .filter(isBuilt)
+    .map((t) => (l.cx[t.index]! - l.P * 0.2).toFixed(0))
+    .join(',');
+  const extras = l.lod === 3 && !bare ? entourage(l, geos) : [];
+  if (bare) return null;
+  return (
+    <>
+      {full && (
+        <g stroke={INK} fill="none" opacity={0.75}>
+          <path d={`M${l.left - 12} ${yF}H${right + 6}`} strokeWidth={0.9} />
+          <path d={`M${l.left - 8} ${yF - 3}H${right + 2}`} strokeWidth={0.5} />
+        </g>
+      )}
+      <Axis part="levels" l={l} average={average} prevAverage={prevAverage} />
+      {/* Plot centre-lines: the wick of each candle runs up to the sheet high. */}
+      {!mini && (
+        <g fill="none" strokeLinecap="round">
+          {towers.map((t) => {
+            const g = geos[t.index];
+            const x = l.cx[t.index]!;
+            const top = y100 - 9;
+            const from = g
+              ? l.groundY + (g.tier === 'none' ? -42 : g.topY - (full ? 34 : 20))
+              : l.groundY - (t.state === 'active' ? 44 : 0);
+            const on = t.state === 'active';
+            return (
+              <g key={t.index} stroke={on ? BLUE : PENCIL} strokeWidth={on ? 1.2 : 0.8} opacity={on ? 0.95 : 0.85}>
+                {from > top + 6 && <path d={`M${x} ${from}V${top}`} strokeDasharray="12 3 2 3" />}
+                {g?.tier !== 'fattail' && <path d={`M${x - 5} ${y100}h10`} strokeWidth={1} />}
+                <path d={`M${x} ${l.groundY + 3}V${by - br - 1}`} />
+              </g>
+            );
+          })}
+        </g>
+      )}
+      {extras.map((e) => (
+        <Entourage key={`${e.kind}${e.x}`} {...e} y={l.groundY} />
+      ))}
+      {towers.map((t) =>
+        geos[t.index] ? null : (
+          <g key={t.index} transform={`translate(${l.cx[t.index]} ${l.groundY})`}>
+            <Footprint P={l.P} active={t.state === 'active'} lod={l.lod} />
+          </g>
+        ),
+      )}
+      <Ground x0={mini ? 8 : l.left - 14} x1={right} y={l.groundY} lod={l.lod} spots={mini ? '' : built} />
+      {!mini &&
+        towers.map((t) => (
+          <Bubble
+            key={t.index}
+            x={l.cx[t.index]!}
+            y={by}
+            r={br}
+            n={t.index + 1}
+            mode={t.state === 'active' ? 'active' : isBuilt(t) ? 'built' : 'empty'}
+          />
+        ))}
+      {full &&
+        towers.map((t) =>
+          t.caption && isBuilt(t) ? (
+            <text
+              key={t.index}
+              x={l.cx[t.index]}
+              y={by + 30}
+              textAnchor="middle"
+              fontFamily={MONO}
+              fontSize={l.P < 118 ? 11 : 12}
+              fill={INK2}
+            >
+              {shortCaption(t.caption, Math.min(16, Math.floor(l.P / 7)))}
+            </text>
+          ) : null,
+        )}
+    </>
+  );
+}
+
+/** Trees and figures go only where two neighbours leave room, at most five a sheet. */
+function entourage(l: SkylineLayout, geos: Array<TowerGeometry | null>) {
+  const out: Array<{ x: number; kind: 'tree' | 'people'; seed: number }> = [];
+  for (let i = 0; i < geos.length && out.length < 5; i++) {
+    const g = geos[i];
+    if (!g || g.tier === 'none') continue;
+    const n = geos[i + 1];
+    const a = l.cx[i]! + g.right;
+    const b = i + 1 < geos.length ? l.cx[i + 1]! + (n ? n.dimX - 6 : -l.P * 0.3) : l.axisX - 8;
+    const room = b - a;
+    const seed = seedNumber(g.seed) ^ i;
+    if (room >= 17)
+      out.push({ x: a + room * 0.5, kind: out.filter((e) => e.kind === 'tree').length < 3 ? 'tree' : 'people', seed });
+    else if (room >= 11) out.push({ x: a + room * 0.5, kind: 'people', seed });
+  }
+  return out;
+}
+
+function Crosshair({ l, x, g }: { l: SkylineLayout; x: number; g: TowerGeometry }) {
+  if (g.tier === 'none') return null;
+  const ft = g.tier === 'fattail';
+  const y = l.groundY + g.roofY;
+  const tm = ft ? [T.ftCrossA, T.ftCrossB, T.ftCrossC, T.ftCrossD] : [T.crossA, T.crossB, T.crossC, T.crossD];
+  const tx = l.axisX + (l.size === 'full' ? 19 : 13);
+  const w = l.size === 'full' ? 33 : l.w - tx;
+  return (
+    <g data-k="cross" data-a={tm[0]} data-b={tm[1]} data-c={tm[2]} data-d={tm[3]} visibility="hidden">
+      <path
+        d={`M${l.left - 10} ${y}H${l.axisX}M${x} ${l.groundY + 8}V${y}`}
+        stroke={BLUE}
+        strokeWidth={1.1}
+        strokeDasharray="5 3"
+        fill="none"
+      />
+      <circle cx={x} cy={y} r={4.5} fill="none" stroke={BLUE} strokeWidth={1.5} />
+      <path d={`M${l.axisX} ${y}l${tx - l.axisX - 4} -9h${w}v18h-${w}z`} fill={BLUE} />
+      <text x={tx} y={y + 4} fontFamily={MONO} fontSize={12} fontWeight={600} fill="#FFFDF8">
+        {TIERS[g.tier].bps}
+      </text>
+    </g>
+  );
+}
+
+function SpireNote({ l, geos }: { l: SkylineLayout; geos: Array<TowerGeometry | null> }) {
+  const i = geos.findIndex((g) => g?.tier === 'fattail');
+  if (i < 0 || l.P < 112) return null;
+  const x = l.cx[i]!;
+  const y = l.groundY - FRAME_BPS * l.u;
+  // Behind the finished drawing only: appears with the tower's own label.
+  return (
+    <g data-k="fade" data-a={T.ftNameA} data-b={T.ftNameB}>
+      <Note
+        x={x + 30}
+        y={y - 9}
+        to={`M${x + 27} ${y - 12}C${x + 19} ${y - 13} ${x + 13} ${y - 9} ${x + 6} ${y - 2}M${x + 11} ${y - 3}l-5 1.4l1.4 -5`}
+      >
+        through the frame
+      </Note>
+    </g>
+  );
+}
+
+function Stamp({ l, geos }: { l: SkylineLayout; geos: Array<TowerGeometry | null> }) {
+  // Where the sky is emptiest: over the lowest pair of neighbours.
+  let best = 0;
+  let low = Number.POSITIVE_INFINITY;
+  for (let i = 0; i < geos.length - 1; i++) {
+    const h = Math.max(-(geos[i]?.topY ?? 0), -(geos[i + 1]?.topY ?? 0));
+    const near =
+      Math.max(-(geos[i - 1]?.topY ?? 0), -(geos[i + 2]?.topY ?? 0)) * 0.1 +
+      (geos[i - 1]?.tier === 'fattail' || geos[i + 2]?.tier === 'fattail' ? 40 * l.u : 0);
+    if (h + near < low) {
+      low = h + near;
+      best = i;
+    }
+  }
+  const full = l.size === 'full';
+  const x = (l.cx[best]! + l.cx[best + 1]!) / 2;
+  const y = l.groundY - (full ? 88 : 84) * l.u;
+  const s = full ? Math.min(1, l.P / 140) : 0.5;
+  return (
+    <g transform={`translate(${x} ${y}) rotate(-5) scale(${s})`}>
+      <g opacity={0.82}>
+        <rect x={-92} y={-21} width={184} height={40} fill="none" stroke="#B8401F" strokeWidth={2.2} />
+        <rect x={-88} y={-17} width={176} height={32} fill="none" stroke="#B8401F" strokeWidth={0.8} />
+        <text
+          y={7}
+          textAnchor="middle"
+          fontFamily={MONO}
+          fontSize={23}
+          fontWeight={600}
+          letterSpacing="5"
+          fill="#B8401F"
+        >
+          SPECIMEN
+        </text>
+      </g>
+      <text
+        x={0}
+        y={42}
+        textAnchor="middle"
+        fontFamily={HAND}
+        fontSize={16 / Math.max(0.8, s)}
+        fill="#3F6A95"
+        {...HALO}
+      >
+        not your score
+      </text>
+    </g>
+  );
+}
+
+export const PLOT_COUNT = ROUNDS;
