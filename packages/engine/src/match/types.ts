@@ -1,7 +1,15 @@
-import type { PromptData, ScoringTierId } from '@quantillion/shared';
+import type { ScoringTierId } from '@quantillion/shared';
 
-export interface IndexedAnswer { id: string; display: string; tier: ScoringTierId; fact?: string }
-export interface FuzzyEntry { key: string; answerId: string }
+export interface IndexedAnswer {
+  id: string;
+  display: string;
+  tier: ScoringTierId;
+  fact?: string;
+}
+export interface FuzzyEntry {
+  key: string;
+  answerId: string;
+}
 export interface PromptIndex {
   promptId: string;
   answers: Map<string, IndexedAnswer>;
