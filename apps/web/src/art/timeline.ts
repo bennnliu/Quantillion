@@ -67,6 +67,10 @@ export function ease(x: number): number {
 }
 export const span = (t: number, a: number, b: number) => clamp((t - a) / (b - a), 0, 1);
 
+/** Strength of the finished towers while a new one of `duration` ms goes up: they step back, then the sheet is whole. */
+export const rest = (t: number, duration: number) =>
+  duration < 1000 ? 1 : 1 - 0.6 * ease(span(t, 0, 260)) * (1 - span(t, duration - 420, duration - 20));
+
 /** When an ink group is drawn. Storeys stack from the ground; the spire waits for the crown. */
 export function inkWindow(p: InkPath, tier: TierId, storeys: number, lastStorey: number): [number, number] {
   if (tier === 'none') return [p.s * 110, 200 + p.e * 90];

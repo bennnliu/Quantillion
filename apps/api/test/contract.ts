@@ -21,6 +21,7 @@ import {
   newPlayer,
   openRound,
   playRounds,
+  timeOut,
   ROUND_MS,
   todaysPrompts,
   typoFor,
@@ -68,7 +69,7 @@ export function describeCore(name: string, bundle: ContentBundle, makeStore?: ()
         w.clock.now += 4_000;
         const answer = answers[n];
         if (!answer) {
-          expect((await guest.close(runId, n)).body.rounds[n]!.result).toMatchObject({
+          expect((await timeOut(w, guest, runId, n)).body.rounds[n]!.result).toMatchObject({
             tier: 'none',
             reason: 'timeout',
           });
@@ -298,7 +299,7 @@ export function describeFull(name: string, bundle: ContentBundle): void {
           attemptsLeft: 0,
           serverNow: w.clock.now,
         });
-        expect((await guest.close(runId, 0)).body.rounds[0]!.status).toBe('done');
+        expect((await timeOut(w, guest, runId, 0)).body.rounds[0]!.status).toBe('done');
       });
 
       it('final scores an exact match and closes the round otherwise', async () => {
@@ -312,6 +313,7 @@ export function describeFull(name: string, bundle: ContentBundle): void {
           result: { elapsedMs: ROUND_MS },
         });
         await openRound(w, guest, runId, 1);
+        w.clock.now += ROUND_MS;
         const late = await guest.answer(runId, 1, NONSENSE, { final: true });
         expect(late).toMatchObject({ status: 200, body: { status: 'late', result: { tier: 'none', answer: null } } });
       });
@@ -371,8 +373,34 @@ export function describeFull(name: string, bundle: ContentBundle): void {
             body: { error: { code: 'ROUND_NOT_AVAILABLE' }, run: { phase: 'answering', roundIndex: 0 } },
           });
         }
-        await guest.close(runId, 0);
+        await timeOut(w, guest, runId, 0);
         expect((await guest.start(runId, 0)).body.error.code).toBe('ROUND_NOT_AVAILABLE');
+      });
+
+      it('refuses to end a round before its time, and loses nothing by it', async () => {
+        const w = world();
+        const { guest, runId } = await newPlayer(w);
+        const right = todaysPrompts(w)[0]!.answers[0]!.display;
+        const { deadlineAt } = (await openRound(w, guest, runId, 0)).current!;
+        for (const now of [w.clock.now + 2_000, deadlineAt - 1]) {
+          w.clock.now = now;
+          // An exact match too: at zero the box may hold the beginning of a longer answer.
+          for (const reply of [
+            await guest.close(runId, 0),
+            await guest.answer(runId, 0, NONSENSE, { final: true }),
+            await guest.answer(runId, 0, right, { final: true }),
+          ]) {
+            expect(reply).toMatchObject({
+              status: 409,
+              body: {
+                error: { code: 'ROUND_NOT_AVAILABLE' },
+                run: { phase: 'answering', current: { index: 0, deadlineAt, attemptsLeft: 40 } },
+              },
+            });
+          }
+        }
+        w.clock.now = deadlineAt;
+        expect((await guest.answer(runId, 0, right, { final: true })).body.status).toBe('accepted');
       });
 
       it('settles an abandoned round on any read', async () => {
@@ -417,7 +445,7 @@ export function describeFull(name: string, bundle: ContentBundle): void {
       w.clock.now = opened.current!.startsAt;
       await guest.answer(runId, 0, NONSENSE);
       await reload('answering');
-      await guest.close(runId, 0);
+      await timeOut(w, guest, runId, 0);
       await reload('idle');
       await playRounds(w, guest, runId, 1, 7);
       await reload('finished');
@@ -544,7 +572,7 @@ export function describeFull(name: string, bundle: ContentBundle): void {
           await guest.run(runId);
           expect(scanned).toBeGreaterThan(8);
           guest.onReply = () => {};
-          await guest.close(runId, n);
+          await timeOut(w, guest, runId, n);
         }
         expect((await guest.sheet(runId, 0)).status).toBe(200);
       }

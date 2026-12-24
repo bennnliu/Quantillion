@@ -1,33 +1,105 @@
 # Quantillion
 
-A trading and quant trivia game for the browser. Seven prompts, 25 seconds each, one accepted answer per prompt. The rarer your answer, the more **basis points of alpha** it earns and the taller the tower it builds. Seven towers make a skyline that is also your price chart.
+A daily trivia game about markets, money and quantitative finance, played in the browser. Seven prompts, 25 seconds each, one scoring answer per prompt. The rarer your answer, the more basis points it earns and the taller the tower it builds.
 
-> **Status:** in active development.
+![The landing page: the six tiers, the command strip and an example skyline](docs/images/landing.jpg)
 
-## How it plays
+## How to play
 
-1. Each round asks for one broad thing: "Name a currency", "Name a chart pattern".
-2. Type an answer and press Enter. Wrong or unlisted answers cost only time.
-3. The first accepted answer locks in and is scored by how crowded it is, from Consensus (10 bps) to Fat Tail (100 bps).
-4. Everyone gets the same sheet each day. It resets at midnight, New York time.
+1. Each round asks for one thing from a broad list, such as "Name a currency in circulation."
+2. Type an answer and press Enter. An answer that is not on the list costs only time. A near miss may bring a "did you mean" question.
+3. The first accepted answer locks in and builds a tower. Its height is your score.
+4. After seven rounds you have a score out of 700 basis points (bps), a rank and a skyline to share.
+
+| Tier | bps |
+|---|---|
+| Consensus | 10 |
+| Crowded Trade | 15 |
+| Off-Index | 30 |
+| Edge | 60 |
+| Dark Pool | 85 |
+| Fat Tail (one answer per prompt) | 100 |
+
+Tiers are editors' judgements of how common an answer is, not measurements from play. Everyone gets the same sheet each day, and a new one starts at midnight, New York time. Practice sheets do not count. There are no accounts: one anonymous cookie keeps your place.
+
+| The reveal | The finished sheet |
+|---|---|
+| ![A Fat Tail answer and its tower](docs/images/reveal.jpg) | ![Results: score, rank, answers and the seven towers](docs/images/results.jpg) |
+
+## Run it locally
+
+You need Git and Node.js 22.22.2 or later on the 22 line, or 24.15 or later. The commands are the same on Windows, macOS and Linux.
+
+```sh
+git clone https://github.com/bennnliu/Quantillion.git
+cd Quantillion
+npm ci
+npm run build
+npm start
+```
+
+Then open <http://localhost:8080>. Set the `PORT` environment variable to use another port. Games are held in memory and are lost when the server stops.
+
+For development, `npm run dev` runs the server with reload and Vite at <http://localhost:5173>.
+
+## Test
+
+```sh
+npm run typecheck
+npm run lint
+npm test
+npm run content:check
+```
+
+The browser tests play the built game, so build first and install Chromium once:
+
+```sh
+npx playwright install chromium
+npm run build
+npm run standalone
+npm run e2e
+npm run standalone:verify
+```
+
+On a fresh Linux machine, use `npx playwright install --with-deps chromium`.
+
+| Command | What it does |
+|---|---|
+| `npm run standalone` | Builds the whole game, answers included, as one HTML file: `apps/standalone/dist/quantillion.html` |
+| `npm run check:leak` | Fails if answers have reached the web build |
+| `npm run synth` | Generates the AWS template without contacting AWS |
+| `npm run readme:shots` | Retakes the pictures above from the current build |
+
+## Add or edit a prompt
+
+Each prompt is a JSON file in `packages/content/prompts/`. After editing one:
+
+```sh
+npm run content:check -- currency
+npm run content:try -- currency "yen" "yne"
+```
+
+A new prompt also needs an entry in `packages/content/src/plan.ts`, test answers and a new schedule. [docs/CONTENT.md](docs/CONTENT.md) has the full steps and the rules for tiers.
+
+## Deploy to AWS
+
+The stack in `infra/` puts CloudFront in front of S3 for the page and API Gateway, Lambda and DynamoDB for the game. **It has not yet been deployed to a real AWS account.** It is synthesised and covered by tests, so treat a first deployment as its first real test. [docs/AWS.md](docs/AWS.md) goes from a new account to a custom domain, automatic deploys, alarms, cost and teardown.
 
 ## Layout
 
 | Path | What it holds |
 |---|---|
-| `packages/shared` | Types, API schemas, tiers, ranks, New York calendar |
+| `packages/shared` | Types, API schemas, tiers, ranks, the New York calendar |
 | `packages/engine` | Answer matching and the run state machine, as pure functions |
 | `packages/content` | The question bank, its validator and the daily schedule |
 | `apps/api` | The game server (Hono), with in-memory and DynamoDB storage |
 | `apps/web` | The game client (React, hand-built SVG and canvas) |
+| `apps/standalone` | The single-file build |
 | `infra` | The AWS stack (CDK) |
+| `e2e` | Browser tests (Playwright) |
 
-## Run it locally
+## Documentation
 
-Needs Node 22.
-
-```sh
-npm ci
-npm run build
-npm start
-```
+- [docs/AWS.md](docs/AWS.md): hosting, cost and operations
+- [docs/CONTENT.md](docs/CONTENT.md): the prompt bank and answer matching
+- [docs/ART.md](docs/ART.md): how the skyline is drawn

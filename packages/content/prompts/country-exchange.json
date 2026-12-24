@@ -4,7 +4,7 @@
   "text": "Name a country that has a stock exchange.",
   "label": "Exchange country",
   "category": "World",
-  "scope": "Sovereign states with an operating stock exchange as of 30 Nov 2026. Members of a shared regional exchange count.",
+  "scope": "Sovereign countries with a working stock exchange, including a shared regional one.",
   "asOf": "2026-11-30",
   "difficulty": 1,
   "target": 125,
@@ -37,7 +37,7 @@
     },
     {
       "display": "China",
-      "aliases": ["prc"],
+      "aliases": ["prc", "peoples republic of china", "mainland china"],
       "tier": "consensus"
     },
     {
@@ -77,7 +77,7 @@
     },
     {
       "display": "South Korea",
-      "aliases": ["korea", "republic of korea"],
+      "aliases": ["korea", "republic of korea", "s korea"],
       "tier": "offindex"
     },
     {
@@ -130,7 +130,7 @@
     },
     {
       "display": "Norway",
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Denmark",
@@ -142,7 +142,7 @@
     },
     {
       "display": "Ireland",
-      "tier": "edge",
+      "tier": "offindex",
       "noFuzzy": true
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "display": "Poland",
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Portugal",
@@ -168,7 +168,7 @@
     {
       "display": "New Zealand",
       "aliases": ["nz"],
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Indonesia",
@@ -208,7 +208,7 @@
     },
     {
       "display": "Argentina",
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Chile",
@@ -304,6 +304,82 @@
     },
     {
       "display": "Mongolia"
+    },
+    {
+      "display": "Bulgaria",
+      "tier": "edge"
+    },
+    {
+      "display": "Serbia",
+      "tier": "edge"
+    },
+    {
+      "display": "Slovakia",
+      "tier": "edge"
+    },
+    {
+      "display": "Slovenia",
+      "tier": "edge"
+    },
+    {
+      "display": "Cyprus",
+      "tier": "edge"
+    },
+    {
+      "display": "Malta",
+      "tier": "edge"
+    },
+    {
+      "display": "Kazakhstan",
+      "tier": "edge"
+    },
+    {
+      "display": "Lebanon",
+      "tier": "edge"
+    },
+    {
+      "display": "Jordan",
+      "tier": "edge"
+    },
+    {
+      "display": "Oman",
+      "tier": "edge"
+    },
+    {
+      "display": "Bahrain",
+      "tier": "edge"
+    },
+    {
+      "display": "Ecuador",
+      "tier": "edge"
+    },
+    {
+      "display": "Panama",
+      "tier": "edge"
+    },
+    {
+      "display": "Uruguay",
+      "tier": "edge"
+    },
+    {
+      "display": "Nepal",
+      "tier": "edge"
+    },
+    {
+      "display": "Iraq",
+      "tier": "edge"
+    },
+    {
+      "display": "Estonia",
+      "tier": "edge"
+    },
+    {
+      "display": "Lithuania",
+      "tier": "edge"
+    },
+    {
+      "display": "Latvia",
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -314,14 +390,12 @@
     "Armenia",
     "Azerbaijan",
     "Bahamas",
-    "Bahrain",
     "Barbados",
     "Belarus",
     "Benin",
     "Bolivia",
     "Bosnia and Herzegovina|bosnia|bosnia herzegovina",
     "Botswana",
-    "Bulgaria",
     "Burkina Faso|burkina",
     "Cambodia",
     "Cameroon",
@@ -330,13 +404,10 @@
     "Chad",
     "Costa Rica",
     "Côte d'Ivoire|ivory coast",
-    "Cyprus",
     "Dominica",
     "Dominican Republic",
-    "Ecuador",
     "El Salvador",
     "Equatorial Guinea",
-    "Estonia",
     "Eswatini|swaziland",
     "Ethiopia",
     "Fiji",
@@ -347,32 +418,22 @@
     "Guinea-Bissau",
     "Guyana",
     "Honduras",
-    "Iraq",
-    "Jordan",
-    "Kazakhstan",
     "Kyrgyzstan",
-    "Latvia",
-    "Lebanon",
     "Lesotho",
     "Libya",
-    "Lithuania",
     "Malawi",
     "Maldives",
     "Mali",
-    "Malta",
     "Mauritius",
     "Moldova",
     "Montenegro",
     "Mozambique",
     "Myanmar|burma",
     "Namibia",
-    "Nepal",
     "Nicaragua",
     "Niger",
     "North Macedonia|macedonia",
-    "Oman",
     "Palestine",
-    "Panama",
     "Papua New Guinea|png",
     "Paraguay",
     "Republic of the Congo|congo|congo brazzaville",
@@ -381,10 +442,7 @@
     "Saint Lucia|st lucia",
     "Saint Vincent and the Grenadines|st vincent and the grenadines|saint vincent|st vincent",
     "Senegal",
-    "Serbia",
     "Seychelles",
-    "Slovakia",
-    "Slovenia",
     "Somalia",
     "Sudan",
     "Suriname",
@@ -395,7 +453,6 @@
     "Trinidad and Tobago|trinidad",
     "Tunisia",
     "Uganda",
-    "Uruguay",
     "Uzbekistan",
     "Zambia",
     "Zimbabwe"

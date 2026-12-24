@@ -29,7 +29,9 @@
         "independent t-test",
         "two sample t-test",
         "one sample t-test",
-        "gosset"
+        "gosset",
+        "two sample",
+        "two sample t"
       ],
       "tier": "consensus",
       "noFuzzy": true
@@ -45,7 +47,9 @@
         "pearson's chi square",
         "goodness of fit",
         "chi square test of independence",
-        "independence"
+        "independence",
+        "chi2",
+        "x2"
       ],
       "tier": "consensus"
     },
@@ -132,11 +136,6 @@
       "tier": "offindex"
     },
     {
-      "display": "A/B test",
-      "aliases": ["ab test", "split test"],
-      "tier": "offindex"
-    },
-    {
       "display": "Dickey-Fuller",
       "aliases": ["df test"],
       "tier": "edge"
@@ -194,11 +193,6 @@
     {
       "display": "Log-rank test",
       "aliases": ["log rank", "logrank", "mantel cox"],
-      "tier": "edge"
-    },
-    {
-      "display": "Bonferroni correction",
-      "aliases": ["bonferroni"],
       "tier": "edge"
     },
     {
@@ -301,11 +295,6 @@
       "tier": "edge"
     },
     {
-      "display": "Benjamini-Hochberg",
-      "aliases": ["bh", "fdr", "false discovery rate"],
-      "tier": "edge"
-    },
-    {
       "display": "Bootstrap test",
       "aliases": ["bootstrap", "bootstrapping"],
       "tier": "edge"
@@ -319,7 +308,8 @@
     {
       "display": "Cochran's Q",
       "aliases": ["cochran q", "cochran"],
-      "noFuzzy": true
+      "noFuzzy": true,
+      "tier": "edge"
     },
     {
       "display": "ANCOVA",
@@ -342,30 +332,103 @@
       "aliases": ["score", "lagrange multiplier", "lm test", "rao score"],
       "noFuzzy": true,
       "tier": "edge"
+    },
+    {
+      "display": "Hosmer-Lemeshow",
+      "aliases": ["hosmer lemeshow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grubbs' test",
+      "aliases": ["grubbs", "grubbs's"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dixon's Q",
+      "aliases": ["dixon", "q test", "dixon q"],
+      "tier": "edge"
+    },
+    {
+      "display": "Breusch-Godfrey",
+      "aliases": ["breusch godfrey"],
+      "tier": "edge"
+    },
+    {
+      "display": "MANCOVA",
+      "tier": "edge"
+    },
+    {
+      "display": "Mood's median test",
+      "aliases": ["mood median", "median"],
+      "tier": "edge"
+    },
+    {
+      "display": "Variance ratio test",
+      "aliases": ["lo mackinlay", "variance ratio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brown-Forsythe",
+      "aliases": ["brown forsythe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diebold-Mariano",
+      "aliases": ["diebold mariano"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hotelling's T-squared",
+      "aliases": ["hotelling", "hotellings t2", "t squared"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scheffé's method",
+      "aliases": ["scheffe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Box-Pierce",
+      "aliases": ["box pierce", "portmanteau"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barnard's exact test",
+      "aliases": ["barnard"],
+      "tier": "edge"
+    },
+    {
+      "display": "Newman-Keuls",
+      "aliases": ["student newman keuls", "snk", "newman keuls"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dunn's test",
+      "aliases": ["dunn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sequential probability ratio test",
+      "aliases": ["sprt", "wald sequential"],
+      "tier": "edge"
     }
   ],
   "tail": [
-    "Brown-Forsythe|brown forsythe",
     "Hartley's Fmax|hartley|fmax",
     "Cochran's C|cochran c",
     "Fligner-Killeen|fligner|fligner killeen",
     "Ansari-Bradley|ansari",
-    "Mood's median test|mood median|median",
     "Mood's scale test|mood|mood scale",
     "Siegel-Tukey|siegel tukey",
     "Conover test|conover|squared ranks",
     "Klotz test|klotz",
-    "Scheffé's method|scheffe",
     "Šidák correction|sidak",
     "Holm-Bonferroni|holm",
     "Duncan's multiple range|duncan|duncan mrt",
-    "Newman-Keuls|student newman keuls|snk|newman keuls",
     "Games-Howell|games howell",
-    "Dunn's test|dunn",
     "Nemenyi test|nemenyi",
     "Fisher's LSD|lsd|least significant difference",
     "Repeated measures ANOVA|rm anova",
-    "Hotelling's T-squared|hotelling|hotellings t2|t squared",
     "Wilks' lambda|wilks|wilks lambda",
     "Pillai's trace|pillai",
     "Box's M|box m",
@@ -375,7 +438,6 @@
     "Jonckheere-Terpstra|jonckheere",
     "Cochran-Armitage|cochran armitage|armitage",
     "Breslow-Day|breslow day",
-    "Barnard's exact test|barnard",
     "Boschloo's test|boschloo",
     "Multinomial test|multinomial",
     "Poisson means test|e test|poisson",
@@ -394,8 +456,6 @@
     "Epps-Singleton|epps singleton",
     "Baumgartner-Weiss-Schindler|bws",
     "Brunner-Munzel|brunner munzel",
-    "Grubbs' test|grubbs|grubbs's",
-    "Dixon's Q|dixon|q test|dixon q",
     "Chauvenet's criterion|chauvenet",
     "Rosner's test|rosner|generalized esd",
     "Tietjen-Moore|tietjen moore",
@@ -408,9 +468,6 @@
     "Mantel test|mantel",
     "Zivot-Andrews|zivot andrews",
     "Elliott-Rothenberg-Stock|ers|dfgls|df-gls",
-    "Variance ratio test|lo mackinlay|variance ratio",
-    "Box-Pierce|box pierce|portmanteau",
-    "Breusch-Godfrey|breusch godfrey",
     "Goldfeld-Quandt|goldfeld quandt",
     "Glejser test|glejser",
     "Park test|park",
@@ -421,10 +478,8 @@
     "CUSUM test|cusum",
     "Quandt-Andrews|quandt andrews|qlr",
     "Bai-Perron|bai perron",
-    "Diebold-Mariano|diebold mariano",
     "Vuong test|vuong",
     "Cox test|cox non nested",
-    "Hosmer-Lemeshow|hosmer lemeshow",
     "Pesaran CD test|pesaran",
     "BDS test|bds|brock dechert scheinkman",
     "Im-Pesaran-Shin|ips",
@@ -434,7 +489,6 @@
     "Kupiec test|kupiec|pof test",
     "Christoffersen test|christoffersen",
     "Henriksson-Merton|henriksson merton",
-    "Sequential probability ratio test|sprt|wald sequential",
     "TOST|two one-sided tests|equivalence",
     "White's reality check|whites reality check|reality check",
     "Hansen's SPA|spa|superior predictive ability",
@@ -444,7 +498,6 @@
     "Pettitt test|pettitt",
     "DeLong test|delong",
     "Tajima's D|tajima",
-    "MANCOVA",
     "Hardy-Weinberg test|hardy weinberg"
   ],
   "ambiguous": [],

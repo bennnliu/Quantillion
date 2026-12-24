@@ -32,7 +32,8 @@
         "salary tax",
         "wage tax",
         "income taxes",
-        "earned income tax"
+        "earned income tax",
+        "irpf"
       ],
       "tier": "consensus"
     },
@@ -43,7 +44,7 @@
     },
     {
       "display": "Value added tax",
-      "aliases": ["vat", "value-added"],
+      "aliases": ["vat", "value-added", "iva", "tva", "mwst", "mehrwertsteuer"],
       "tier": "consensus"
     },
     {
@@ -95,7 +96,7 @@
     },
     {
       "display": "Poll tax",
-      "aliases": ["poll", "head tax", "capitation", "community charge"],
+      "aliases": ["poll", "head tax", "capitation", "community charge", "kopfsteuer"],
       "tier": "crowded"
     },
     {
@@ -123,7 +124,7 @@
     },
     {
       "display": "Stamp duty",
-      "aliases": ["stamp", "stamp tax", "sdlt", "stamp duty land tax", "stamp duty reserve tax"],
+      "aliases": ["stamp", "stamp tax", "sdlt", "stamp duty land tax", "stamp duty reserve tax", "stamp act"],
       "tier": "offindex"
     },
     {
@@ -274,7 +275,7 @@
     },
     {
       "display": "Financial transaction tax",
-      "aliases": ["ftt", "financial transactions"],
+      "aliases": ["ftt", "financial transactions", "transaction tax"],
       "tier": "edge"
     },
     {
@@ -519,7 +520,7 @@
     },
     {
       "display": "Solidarity surcharge",
-      "aliases": ["solidarity tax"],
+      "aliases": ["solidarity tax", "solidaritätszuschlag"],
       "tier": "edge"
     },
     {
@@ -566,6 +567,53 @@
       "aliases": ["urine", "vectigal urinae", "pee tax", "piss tax", "urine levy"],
       "tier": "fattail",
       "fact": "Rome's emperor Vespasian taxed the urine trade, which gave us the saying that money does not stink."
+    },
+    {
+      "display": "Diverted profits tax",
+      "aliases": ["google tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inflation tax",
+      "aliases": ["seigniorage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stealth tax",
+      "aliases": ["hidden tax", "fiscal drag"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vacancy tax",
+      "aliases": ["empty homes tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Severance tax",
+      "aliases": ["severance", "resource extraction tax", "oil tax", "mining tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pasty tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Landfill tax",
+      "aliases": ["landfill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fringe benefits tax",
+      "aliases": ["fbt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Meat tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Robot tax",
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -582,14 +630,11 @@
     "Parcel tax",
     "Special assessment|betterment levy",
     "Development impact fee|impact fee",
-    "Vacancy tax|empty homes tax",
     "Speculation tax",
     "Unrealized gains tax|mark to market tax",
     "Automated payment transaction tax|apt tax",
     "Insurance premium tax|ipt",
-    "Landfill tax|landfill",
     "Climate change levy",
-    "Severance tax|severance|resource extraction tax|oil tax|mining tax",
     "Mining royalty|royalty|resource rent tax",
     "Petroleum revenue tax",
     "Sulfur tax|sulphur tax",
@@ -598,7 +643,6 @@
     "Amusement tax|entertainment tax|entertainments duty",
     "Telephone excise tax|telephone tax",
     "Internet tax",
-    "Robot tax",
     "Bit tax",
     "Link tax",
     "Jock tax",
@@ -654,7 +698,6 @@
     "Portorium",
     "Tributum",
     "Annona",
-    "Inflation tax|seigniorage",
     "Anti-dumping duty|antidumping",
     "Countervailing duty",
     "Border adjustment tax|border adjustment",
@@ -668,26 +711,21 @@
     "Octroi de mer|dock dues",
     "Stock transaction tax|securities transaction tax|stt",
     "Minimum alternate tax|mat",
-    "Fringe benefits tax|fbt",
     "Luxury car tax",
     "Medical device excise tax|medical device tax",
     "Tanning tax|tan tax",
     "Net investment income tax|niit",
     "Generation-skipping transfer tax|generation skipping",
     "Marriage duty|marriage tax",
-    "Stealth tax|hidden tax|fiscal drag",
     "Rain tax|stormwater fee",
-    "Pasty tax",
     "Saladin tithe",
     "Purchase tax",
     "Supertax",
-    "Diverted profits tax|google tax",
     "Aggregates levy",
     "Community infrastructure levy|cil",
     "Annual tax on enveloped dwellings|ated",
     "Capital transfer tax",
     "Selective employment tax",
-    "Meat tax",
     "Electricity tax|electricity duty|energy tax",
     "Health and social care levy|health levy",
     "Legacy duty",
@@ -715,6 +753,10 @@
     "First fruits and tenths|annates",
     "Poor rate|poor tax",
     "Lighter duty|mechanical lighters duty",
-    "Streaming tax|netflix tax"
+    "Streaming tax|netflix tax",
+    "Canadian provincial sales tax|pst|provincial sales tax",
+    "Hut tax",
+    "Education tax",
+    "Gas guzzler tax|gas guzzler"
   ]
 }

@@ -4,7 +4,7 @@
   "text": "Name a chart pattern.",
   "label": "Chart pattern",
   "category": "Technicals",
-  "scope": "Named multi-bar price formations. Bullish, bearish and inverse versions count once. Candlestick patterns do not count here.",
+  "scope": "Multi-bar price patterns. Bull, bear and inverse count once. No candlestick patterns.",
   "asOf": "2026-11-30",
   "difficulty": 2,
   "target": 60,
@@ -155,7 +155,8 @@
         "u shaped",
         "bowl",
         "round bottom",
-        "u pattern"
+        "u pattern",
+        "frying pan bottom"
       ],
       "tier": "offindex"
     },
@@ -202,7 +203,7 @@
     },
     {
       "display": "Death cross",
-      "aliases": ["death crossover"],
+      "aliases": ["death crossover", "dead cross"],
       "tier": "offindex"
     },
     {
@@ -341,24 +342,49 @@
       "aliases": ["the diving board"],
       "tier": "fattail",
       "fact": "Thomas Bulkowski named it in 2010: a flat base, a plunge and a rebound that reminded him of diving off a board."
+    },
+    {
+      "display": "Key reversal",
+      "aliases": ["key reversal bar", "key reversal day"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bump and run",
+      "aliases": ["bump-and-run reversal", "barr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flat base",
+      "aliases": ["flat bottom base"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pipe bottom",
+      "aliases": ["pipes", "pipe top"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bart pattern",
+      "aliases": ["bart simpson", "bart", "barting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Order block",
+      "tier": "edge"
     }
   ],
   "tail": [
     "Wyckoff distribution|distribution",
     "Five-O|5-0|5 0 pattern",
-    "Bump and run|bump-and-run reversal|barr",
-    "Three peaks and domed house|domed house|domed house and three peaks",
+    "Three peaks and domed house|domed house|domed house and three peaks|three peaks",
     "Three rising valleys|three rising bottoms",
     "Three falling peaks|three descending peaks",
-    "Pipe bottom|pipes|pipe top",
     "Ascending scallop|scallop|scallops|descending scallop|inverted scallop",
-    "Flat base|flat bottom base",
     "Big M",
     "Big W",
     "Horn|horn top|horn bottom|horns",
     "Pothole",
     "Ascending base|base on base",
-    "Key reversal|key reversal bar|key reversal day",
     "Outside day|outside bar|outside reversal",
     "One-day reversal",
     "NR7|narrow range 7",
@@ -368,7 +394,7 @@
     "Open-close reversal",
     "Wide ranging day",
     "Swing failure|swing failure pattern|sfp",
-    "Parabolic curve|parabola|parabolic move|parabolic rise",
+    "Parabolic curve|parabola|parabolic move|parabolic rise|parabolic",
     "Selling climax|capitulation",
     "1-2-3 reversal|123|123 pattern",
     "2B|2b reversal|2b top",
@@ -383,7 +409,6 @@
     "Dragon pattern|dragon",
     "Nen star",
     "Alternate bat|alt bat",
-    "Bart pattern|bart simpson|bart|barting",
     "Wyckoff spring|spring|upthrust",
     "Hook reversal|j hook|hook",
     "Busted pattern|busted double top",
@@ -391,11 +416,12 @@
     "Ascending broadening wedge",
     "Descending broadening wedge",
     "Ugly double bottom",
-    "Order block",
     "Shakeout",
     "Leonardo pattern|leonardo",
     "Navarro 200",
-    "121 pattern|harmonic 121"
+    "121 pattern|harmonic 121",
+    "Ross hook",
+    "Opening range breakout|orb"
   ],
   "ambiguous": [
     {

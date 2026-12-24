@@ -4,7 +4,7 @@ import { act, cleanup, createEvent, fireEvent, render, screen } from '@testing-l
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { type GameState, initialState } from '../../state';
-import { RevealPanel } from './index';
+import { heroHeight, RevealPanel } from './RevealPanel';
 import { aliasOf } from './verdict';
 
 // jsdom has no layout: the strokes and towers are looked at in the browser.
@@ -170,6 +170,30 @@ describe('verdict', () => {
     expect(container.textContent).toContain('Named by 12 of 2,400 daily players.');
     expect(container.textContent).toContain('It has a very deep metro.');
     expect(next().textContent).toContain('See results');
+  });
+
+  it('never cuts what the player typed', () => {
+    const typed = 'michigan consumer sentiment';
+    const r = result('offindex', { typed, answer: { display: 'University of Michigan Consumer Sentiment' } });
+    const { container } = show(state(r, { animating: false }));
+    const note = container.querySelector('.rv-alias')!;
+    expect(note.textContent).toBe(`“${typed}” counts as University of Michigan Consumer Sentiment.`);
+    expect(note.querySelector('.q-quoted__text')).toBeNull();
+  });
+
+  it('gives a hero the height its window allows, and never less than a tower needs', () => {
+    expect(heroHeight(358, 400)).toBeGreaterThan(270);
+    expect(heroHeight(288, 224)).toBeGreaterThan(150);
+    expect(heroHeight(288, 60)).toBe(128);
+    expect(heroHeight(0, 0)).toBe(0);
+  });
+
+  it('marks 0, 100 and the score on the scale', () => {
+    const { container } = show(state(result('edge'), { animating: false }));
+    const scale = container.querySelector('.rv-reading')!;
+    expect(scale.firstElementChild!.textContent).toBe('0');
+    expect(scale.lastElementChild!.textContent).toBe('100');
+    expect(scale.querySelector<HTMLElement>('[data-on]')!.style.getPropertyValue('--at')).toBe('0.6');
   });
 
   it('a miss is stated plainly', () => {

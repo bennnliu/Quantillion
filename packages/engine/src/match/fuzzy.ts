@@ -1,9 +1,20 @@
+import { isOrdinaryKey } from './words';
+
 const MIN_FUZZY_LENGTH = 5;
 const TWO_EDIT_LENGTH = 9;
+const LONGER_LENGTH = 8;
 
 /** Typo tolerance never applies to short keys or to keys with a digit (tickers, codes, years). */
 export function isFuzzyKey(key: string): boolean {
   return key.length >= MIN_FUZZY_LENGTH && !/[0-9]/.test(key);
+}
+
+/**
+ * May this typed key be read as a misspelling? Not when it is a word the player meant as typed ("money" is not
+ * Monkey), and not when its length only comes from a spelled-out "&" ("s&j").
+ */
+export function isTypable(key: string): boolean {
+  return isFuzzyKey(key) && !isOrdinaryKey(key) && !/^[a-z]and[a-z]$/.test(key);
 }
 
 /**
@@ -58,4 +69,10 @@ export function isNear(a: string, b: string): boolean {
   if (a[0] !== b[0]) return false;
   const max = Math.min(a.length, b.length) >= TWO_EDIT_LENGTH ? 2 : 1;
   return Math.abs(a.length - b.length) <= max && editDistance(a, b, max) <= max;
+}
+
+/** Two edits from eight characters up, when the first two letters agree (Ichimuko, Ichimoku). See match.ts. */
+export function isNearLonger(a: string, b: string): boolean {
+  if (a[0] !== b[0] || a[1] !== b[1] || Math.min(a.length, b.length) < LONGER_LENGTH) return false;
+  return Math.abs(a.length - b.length) <= 2 && editDistance(a, b, 2) <= 2;
 }

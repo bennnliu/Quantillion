@@ -5,6 +5,7 @@
 .results {
   --view-w: 76px;
   --n-w: 26px;
+  --answer-w: auto;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 20px;
@@ -75,7 +76,26 @@
 .results__error {
   color: var(--vermilion);
 }
+.results__copy {
+  position: relative;
+  display: grid;
+}
 .results__fallback {
+  position: absolute;
+  z-index: 6;
+  top: calc(100% + 10px);
+  left: 0;
+  display: grid;
+  gap: 10px;
+  width: 340px;
+  max-width: calc(100vw - 2 * var(--gutter));
+  padding: 12px 14px 14px;
+  background: var(--card);
+  border: 1px solid var(--ink);
+  outline: 1px solid var(--rule);
+  outline-offset: 3px;
+}
+.results__fallback label {
   display: grid;
   gap: 6px;
 }
@@ -119,7 +139,7 @@
 .results-note__label {
   flex: 0 0 100%;
 }
-.results-view {
+.results .results-view {
   min-height: 28px;
   padding-inline: 0;
   letter-spacing: 0;
@@ -184,6 +204,11 @@
     display: none;
   }
 }
+@media (max-width: 767.98px), (pointer: coarse) {
+  .results .results-view {
+    min-height: 44px;
+  }
+}
 @media (max-width: 767.98px) {
   /* The schedule is its own strip of paper, edge to edge. */
   .results__table {
@@ -202,20 +227,19 @@
     padding: 5px var(--gutter);
     overflow-x: auto;
     scrollbar-width: none;
+    /* A chip that is cut fades out: there is more this way. */
+    mask-image: linear-gradient(to right, transparent 0, #000 var(--gutter), #000 calc(100% - 40px), transparent 100%);
   }
   .results-tools {
     gap: 6px;
-  }
-  /* The keyboard leaves room for the search box and the list only. */
-  :root[data-keyboard="open"] .results-chips,
-  :root[data-keyboard="open"] .q-dialog__titles .t-caption {
-    display: none;
   }
 }
 
 .stage-summary.results--wide {
   --view-w: 144px;
   --n-w: 32px;
+  /* Room for nearly every answer on two lines; a prompt's label may take two as well. */
+  --answer-w: 38%;
   grid-template: "score actions" auto "table table" auto / minmax(0, 1fr) 300px;
   gap: 20px 32px;
   padding-bottom: 16px;
@@ -250,13 +274,6 @@
 /* Columns share the width by whole words. */
 .results--wide .results__table .q-table tbody :is(td, th) {
   overflow-wrap: break-word;
-}
-/* Two lines at most, so the longest titles cannot push the drawing off the page. "View all answers" has the full name. */
-.results--wide .results-answer {
-  display: -webkit-box;
-  overflow: hidden;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
 }
 .results--wide .results__last .q-btn {
   margin-left: -4px;
@@ -327,5 +344,52 @@
     padding-block: 2px;
     font-size: 13px;
     line-height: 16px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1239.98px) {
+  .results--wide .results__fallback {
+    right: 0;
+    left: auto;
+  }
+}
+@media (min-width: 1240px) {
+  .stage-summary.results--wide {
+    --view-w: 80px;
+  }
+  .results--wide .results-view__more {
+    display: none;
+  }
+}
+
+/* Low windows (zoom, landscape phones): the whole dialog scrolls, so that nothing has to be left out. */
+@media (max-height: 519.98px) {
+  .q-dialog .q-dialog__head {
+    padding-block: 10px;
+  }
+  .q-dialog .q-dialog__head .t-heading {
+    font-size: 19px;
+    line-height: 23px;
+  }
+  .q-dialog .q-dialog__toolbar {
+    padding-block: 8px;
+  }
+  .results-tools {
+    gap: 6px;
+  }
+  .results-chips {
+    flex-wrap: nowrap;
+    padding-block: 3px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+}
+@media (max-height: 399.98px) {
+  .q-dialog .q-dialog__sheet {
+    overflow-y: auto;
+  }
+  .q-dialog .q-dialog__body {
+    flex: none;
+    overflow: visible;
   }
 }

@@ -15,8 +15,12 @@ export const PERCENTILE_MIN_SAMPLE = 100;
 export const MAX_BPS_PER_ROUND = 100;
 export const MAX_BPS = ROUNDS * MAX_BPS_PER_ROUND;
 export const TIME_ZONE = 'America/New_York';
-/** Calendar day (New York) of Sheet No. 1. */
-export const SHEET_EPOCH_DAY = '2026-12-24';
+/** Your launch day (New York): it becomes Sheet No. 1. This is the only line to change for a launch. */
+const LAUNCH_DAY = '2026-12-24';
+/** Set by Vitest in its workers and in the servers they start. There is no `process` in the browser. */
+const UNDER_TEST = !!(globalThis as { process?: { env: Record<string, string | undefined> } }).process?.env.VITEST;
+/** Calendar day (New York) of Sheet No. 1. Tests number sheets from a fixed day, so that a launch does not break them. */
+export const SHEET_EPOCH_DAY = UNDER_TEST ? '2026-12-24' : LAUNCH_DAY;
 /** All fact lists are frozen to this date and the UI prints it in each scope line. */
 export const CONTENT_AS_OF = '2026-11-30';
 export const COOKIE_NAME = 'qid';

@@ -14,6 +14,8 @@ export interface DialogProps {
   width?: 'narrow' | 'wide';
   /** Focused on open. Default: the dialog heading, so the text is read from the top. */
   initialFocus?: RefObject<HTMLElement | null>;
+  /** Asked on close: what gets the focus instead of the opener, if anything. */
+  returnFocus?: () => HTMLElement | null;
 }
 
 const FOCUSABLE =
@@ -29,10 +31,13 @@ export function Dialog({
   children,
   width = 'narrow',
   initialFocus,
+  returnFocus,
 }: DialogProps) {
   const dialog = useRef<HTMLDialogElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   const titleId = useId();
+  const returnTo = useRef(returnFocus);
+  returnTo.current = returnFocus;
 
   // biome-ignore lint/correctness/useExhaustiveDependencies: runs once per opening; refs are read at that moment.
   useEffect(() => {
@@ -52,9 +57,15 @@ export function Dialog({
       Object.assign(page.style, before);
       if (typeof el.close === 'function') el.close();
       else el.removeAttribute('open');
-      opener?.focus?.({ preventScroll: true });
+      (returnTo.current?.() ?? opener)?.focus?.({ preventScroll: true });
     };
   }, [open]);
+
+  // The focused control can go away while the dialog is open (a RETRY that is replaced by "Loading"). The page
+  // behind is inert, so the focus would be nowhere.
+  useEffect(() => {
+    if (open && document.activeElement === document.body) heading.current?.focus({ preventScroll: true });
+  });
 
   if (!open) return null;
   return (

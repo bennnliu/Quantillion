@@ -3,7 +3,8 @@
   animation: landing-in 320ms var(--ease) both;
 }
 .landing-title {
-  font: 500 clamp(36px, min(6.2vw, 7.2vh), 66px) / 1.06 var(--serif);
+  --title: clamp(36px, min(6.2vw, 7.2vh), 92px);
+  font: 500 calc(var(--title) * var(--shrink, 1)) / 1.06 var(--serif);
   font-optical-sizing: auto;
   letter-spacing: -0.022em;
   text-wrap: balance;
@@ -94,42 +95,71 @@
   }
 }
 
+@media (min-width: 1600px) and (min-height: 1000px) {
+  .landing-sub {
+    margin-top: 10px;
+    font-size: 17px;
+    line-height: 26px;
+  }
+  .landing-lead .q-legend {
+    margin-top: 24px;
+  }
+  .landing-lead .q-legend__item {
+    padding: 8px 20px;
+  }
+  .landing-under {
+    font-size: 15px;
+    line-height: 22px;
+  }
+}
+
+/* What the words give up when their row is too low, in this order (useFit): size, names in the legend, the legend. */
+.landing-lead:is([data-fit="1"], [data-fit="2"]) {
+  --shrink: 0.9;
+}
+.landing-lead:is([data-fit="3"], [data-fit="4"], [data-fit="5"]) {
+  --shrink: 0.82;
+}
+.landing-lead:is([data-fit="6"], [data-fit="7"], [data-fit="8"], [data-fit="9"]) {
+  --shrink: 0.74;
+}
+.landing-lead[data-fit="9"] .landing-sub {
+  display: none;
+}
+
 /* ---------- Phone: everything reads from the left edge ---------- */
 
-[data-layout="phone"] .landing-title,
-[data-layout="keyboard"] .landing-title {
-  font-size: clamp(38px, 11.4vw, 56px);
+:is([data-layout="phone"], [data-layout="keyboard"]) .landing-title {
+  --title: clamp(34px, 11.4vw, 56px);
   line-height: 1.02;
 }
-[data-layout="phone"] .landing-title em {
+[data-split] .landing-title {
+  --title: clamp(24px, 4.9vw, 44px);
+}
+[data-bar] .landing-title {
+  --title: 30px;
+}
+:is([data-layout="phone"], [data-split]) .landing-title em {
   display: block;
 }
-[data-layout="phone"] .landing-sub {
-  margin-top: 10px;
+:is([data-layout="phone"], [data-layout="keyboard"]) .landing-sub {
+  margin-top: 8px;
   text-wrap: pretty;
 }
-[data-layout="phone"] .landing-lead .q-legend,
-[data-layout="keyboard"] .landing-lead .q-legend {
+:is([data-layout="phone"], [data-layout="keyboard"]) .landing-lead .q-legend {
+  flex: none;
   width: 100%;
+  margin-top: 12px;
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 /* Silhouette beside its name; a two-word name takes two lines. */
-[data-layout="phone"] .landing-lead .q-legend__item {
+:is([data-layout="phone"], [data-layout="keyboard"]) .landing-lead .q-legend__item {
   grid-template-columns: 20px minmax(0, max-content);
-  grid-template-areas: "glyph name" "glyph bps";
   justify-content: center;
-  justify-items: start;
   column-gap: 4px;
   padding: 6px 1px;
-  text-align: left;
 }
-[data-layout="phone"] .landing-lead .q-legend__item:nth-child(3n + 1) {
-  border-left: 0;
-}
-[data-layout="phone"] .landing-lead .q-legend__item:nth-child(n + 4) {
-  border-top: 1px solid var(--grid-major);
-}
-[data-layout="phone"] .landing-lead .q-legend svg {
+:is([data-layout="phone"], [data-layout="keyboard"]) .landing-lead .q-legend svg {
   width: 20px;
   height: 20px;
 }
@@ -143,62 +173,102 @@
   justify-content: space-between;
   gap: 10px;
   height: 44px;
-  font-size: 11px;
+  font-size: 12px;
   line-height: 15px;
   white-space: normal;
 }
-
-/* Short phones: a smaller headline, and the legend turns its silhouettes sideways. */
 [data-layout="phone"][data-short] .landing-title {
-  font-size: clamp(28px, 8.6vw, 38px);
+  --title: clamp(28px, 9.4vw, 38px);
 }
-[data-layout="phone"][data-short] .landing-sub {
-  margin-top: 6px;
+:is([data-layout="phone"][data-short], [data-layout="keyboard"]) .landing-sub {
+  margin-top: 5px;
   font-size: 13px;
   line-height: 17px;
 }
 [data-layout="phone"][data-short] .landing-lead .q-legend {
   margin-top: 8px;
 }
-/* No room for silhouettes: name and number carry the tier, and How it works has the drawings. */
 [data-layout="phone"][data-short] .landing-lead .q-legend__item {
-  display: block;
-  justify-items: normal;
-  padding: 2px 1px;
-  text-align: center;
+  grid-template-columns: 16px minmax(0, max-content);
+  padding: 3px 0;
 }
 [data-layout="phone"][data-short] .landing-lead .q-legend svg {
-  display: none;
+  width: 16px;
+  height: 16px;
 }
-[data-layout="phone"][data-short] .landing-lead .q-legend__name {
-  display: block;
-  font-size: 11px;
+:is([data-layout="phone"][data-short], [data-layout="keyboard"]) .landing-lead :is(.q-legend__name, .q-legend__bps) {
   line-height: 14px;
-  letter-spacing: -0.02em;
-  white-space: nowrap;
-}
-[data-layout="phone"][data-short] .landing-lead .q-legend__bps {
-  font-size: 11px;
-  line-height: 14px;
-}
-[data-layout="phone"][data-short] .landing-under {
-  font-size: 12px;
-  line-height: 16px;
+  letter-spacing: -0.03em;
 }
 
-/* A very low window: the headline and the way in are what matter. */
-[data-layout="keyboard"] .landing-title {
-  font-size: 28px;
-}
+/* One row: silhouette over number. The names stay for screen readers, and How it works has them all. */
 [data-layout="keyboard"] .landing-lead .q-legend,
+[data-layout="phone"] .landing-lead:not([data-fit="0"], [data-fit="1"], [data-fit="2"]) .q-legend {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  margin-top: 8px;
+}
+[data-layout="keyboard"] .landing-lead .q-legend__item,
+[data-layout="phone"] .landing-lead:not([data-fit="0"], [data-fit="1"], [data-fit="2"]) .q-legend__item {
+  display: grid;
+  grid-template: "glyph" auto "bps" auto / auto;
+  justify-items: center;
+  row-gap: 1px;
+  padding: 3px 0;
+  border-top: 0;
+}
+[data-layout="keyboard"] .landing-lead .q-legend__item + .q-legend__item,
+[data-layout="phone"]
+  .landing-lead:not([data-fit="0"], [data-fit="1"], [data-fit="2"])
+  .q-legend__item
+  + .q-legend__item {
+  border-left: 1px solid var(--grid-major);
+}
+[data-layout="keyboard"] .landing-lead .q-legend__name,
+[data-layout="phone"] .landing-lead:not([data-fit="0"], [data-fit="1"], [data-fit="2"]) .q-legend__name {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+[data-layout="keyboard"]
+  .landing-lead:is([data-fit="5"], [data-fit="6"], [data-fit="7"], [data-fit="8"], [data-fit="9"])
+  .q-legend {
+  display: none;
+}
+
+/* A low window: the headline and the way in are what matter. */
 [data-layout="keyboard"] .landing-foot {
   display: none;
 }
+[data-bar] .landing-under .landing-same {
+  display: none;
+}
+[data-layout="keyboard"] .landing-under {
+  align-items: flex-start;
+  text-align: left;
+}
 
+/* Beside a small drawing the clock takes two lines. */
+@media (max-width: 719.98px) {
+  [data-split] .landing-same {
+    display: none;
+  }
+  [data-split] .landing-reset {
+    letter-spacing: -0.06em;
+  }
+}
 @media (max-width: 359.98px) {
-  .landing-reset {
+  [data-layout="phone"] .landing-foot {
     font-size: 11px;
-    letter-spacing: -0.02em;
+    line-height: 14px;
+  }
+  .landing-reset {
+    letter-spacing: -0.05em;
+  }
+  .landing-reset,
+  .landing-same {
+    font-size: 12px;
   }
 }
 

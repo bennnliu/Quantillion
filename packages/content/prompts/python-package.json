@@ -4,7 +4,7 @@
   "text": "Name a Python package.",
   "label": "Python package",
   "category": "Code",
-  "scope": "Our list of about 800 third-party packages on PyPI, as of 30 Nov 2026. Install name or import name. The standard library (random, math, os) does not count.",
+  "scope": "About 800 third-party PyPI packages, by install or import name. No standard library.",
   "asOf": "2026-11-30",
   "difficulty": 2,
   "target": 300,
@@ -1002,6 +1002,96 @@
     {
       "display": "Dataset",
       "noFuzzy": true
+    },
+    {
+      "display": "yt-dlp",
+      "tier": "edge"
+    },
+    {
+      "display": "PyPortfolioOpt",
+      "tier": "edge"
+    },
+    {
+      "display": "pyfolio",
+      "tier": "edge"
+    },
+    {
+      "display": "Prefect",
+      "tier": "edge"
+    },
+    {
+      "display": "Dagster",
+      "tier": "edge"
+    },
+    {
+      "display": "dbt-core",
+      "aliases": ["dbt"],
+      "tier": "edge"
+    },
+    {
+      "display": "tiktoken",
+      "tier": "edge"
+    },
+    {
+      "display": "vLLM",
+      "tier": "edge"
+    },
+    {
+      "display": "PEFT",
+      "tier": "edge"
+    },
+    {
+      "display": "Accelerate",
+      "tier": "edge"
+    },
+    {
+      "display": "Pyomo",
+      "tier": "edge"
+    },
+    {
+      "display": "kubernetes",
+      "tier": "edge"
+    },
+    {
+      "display": "xlrd",
+      "tier": "edge"
+    },
+    {
+      "display": "marshmallow",
+      "tier": "edge"
+    },
+    {
+      "display": "pandas-datareader",
+      "tier": "edge"
+    },
+    {
+      "display": "sktime",
+      "tier": "edge"
+    },
+    {
+      "display": "peewee",
+      "tier": "edge"
+    },
+    {
+      "display": "feedparser",
+      "tier": "edge"
+    },
+    {
+      "display": "nasdaq-data-link",
+      "aliases": ["quandl"],
+      "tier": "edge"
+    },
+    {
+      "display": "pandas-ta",
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperopt",
+      "tier": "edge"
+    },
+    {
+      "display": "einops",
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -1083,7 +1173,6 @@
     "msgpack",
     "cloudpickle",
     "distlib",
-    "tiktoken",
     "threadpoolctl",
     "tokenizers",
     "execnet",
@@ -1109,7 +1198,6 @@
     "azure-core",
     "azure-identity",
     "azure-storage-blob",
-    "kubernetes",
     "docker-compose",
     "PyNaCl|nacl",
     "argon2-cffi",
@@ -1133,7 +1221,6 @@
     "oracledb",
     "sqlparse",
     "SQLGlot",
-    "peewee",
     "Tortoise ORM|tortoise-orm",
     "pony",
     "MongoEngine",
@@ -1149,13 +1236,9 @@
     "Dramatiq",
     "APScheduler",
     "schedule",
-    "Prefect",
-    "Dagster",
     "Luigi",
-    "dbt-core|dbt",
     "Great Expectations|great_expectations",
     "Pandera",
-    "marshmallow",
     "cerberus",
     "voluptuous",
     "msgspec",
@@ -1241,7 +1324,6 @@
     "pdfminer.six|pdfminer",
     "fpdf2",
     "WeasyPrint",
-    "xlrd",
     "xlwt",
     "pyxlsb",
     "odfpy",
@@ -1258,24 +1340,19 @@
     "face-recognition",
     "dlib",
     "torchaudio",
-    "Accelerate",
-    "PEFT",
     "TRL",
     "safetensors",
     "SentencePiece",
     "timm",
-    "einops",
     "Flax",
     "Optax",
     "Haiku|dm-haiku",
-    "Hyperopt",
     "BentoML",
     "onnxruntime",
     "TensorFlow Probability",
     "MXNet",
     "Chainer",
     "PaddlePaddle",
-    "vLLM",
     "llama-cpp-python",
     "LiteLLM",
     "Instructor",
@@ -1294,7 +1371,6 @@
     "category-encoders",
     "Featuretools",
     "tsfresh",
-    "sktime",
     "Darts",
     "NeuralProphet",
     "pmdarima|auto arima",
@@ -1312,10 +1388,9 @@
     "Cirq",
     "PennyLane",
     "CVXOPT",
-    "Pyomo",
     "python-constraint",
     "DEAP",
-    "Stable-Baselines3",
+    "Stable-Baselines3|stable baselines|sb3",
     "PettingZoo",
     "mpmath",
     "gmpy2",
@@ -1399,7 +1474,6 @@
     "slack-bolt",
     "aiogram",
     "SendGrid",
-    "feedparser",
     "newspaper3k",
     "trafilatura",
     "MechanicalSoup",
@@ -1489,20 +1563,16 @@
     "Brownie|eth-brownie",
     "bitcoinlib",
     "python-binance",
-    "alpaca-py",
-    "pandas-ta",
+    "alpaca-py|alpaca",
     "ta|technical analysis",
     "mplfinance",
     "backtesting|backtesting.py",
     "bt",
-    "PyPortfolioOpt",
     "Riskfolio|riskfolio-lib",
-    "pyfolio",
     "quantstats",
     "empyrical",
     "alphalens",
     "Qlib|pyqlib",
-    "pandas-datareader",
     "fredapi",
     "OpenBB",
     "nsepy",
@@ -1512,7 +1582,6 @@
     "FinancePy",
     "rateslib",
     "polygon-api-client",
-    "nasdaq-data-link|quandl",
     "exchange-calendars",
     "pandas-market-calendars",
     "holidays",
@@ -1602,7 +1671,18 @@
     "Transcrypt",
     "Pyodide-build|pyodide",
     "Kedro",
-    "ib_async"
+    "ib_async",
+    "nautilus_trader|nautilus",
+    "ibapi",
+    "alpaca-trade-api",
+    "gurobipy|gurobi",
+    "pycrypto",
+    "youtube-dl",
+    "Whoosh",
+    "bitsandbytes",
+    "DeepSpeed",
+    "ffn",
+    "azure"
   ],
   "ambiguous": [],
   "notes": "Head ranked by PyPI download ranking (hugovk) blended with developer familiarity. Every entry checked to resolve at https://pypi.org/pypi/<name>/json. Standard library modules excluded. Fat Tail fact: https://pypi.org/project/cowsay/ and https://github.com/VaasuDevanS/cowsay-python (a talking ASCII cow ported from the Unix tool)."

@@ -22,7 +22,7 @@ Answers stay on the server. Never import a prompt file or the bundle into the we
   "text": "Name a currency in circulation.",
   "label": "Currency",
   "category": "World",
-  "scope": "What counts and what does not, as players see it.",
+  "scope": "What counts and what does not, in 95 characters or fewer.",
   "asOf": "2026-11-30",
   "difficulty": 1,
   "target": 150,
@@ -39,8 +39,9 @@ Answers stay on the server. Never import a prompt file or the bundle into the we
 ```
 
 - `tail` is shorthand for Dark Pool answers: the display name, then aliases, separated by `|`.
+- `scope` is one plain line of at most 95 characters. Longer lines are cut off on a phone with the keyboard open.
 - `strip` lists words that are optional across the prompt, such as "capital" in hedge fund names.
-- `ambiguous` makes the game ask which answer the player meant. It may never list the jackpot.
+- `ambiguous` makes the game ask which answer the player meant. Players see at most 4 options, so list the best known. It may never list the jackpot.
 - `noFuzzy: true` turns off typo suggestions for an answer that is easily confused with another real one.
 
 ## Tiers
@@ -56,11 +57,11 @@ Tiers are editors' judgements of how common an answer is. They are not measured 
 | none, or in `tail` | 85 | Every other valid answer |
 | `fattail` | 100 | The jackpot: exactly one, with a `fact` |
 
-A household name should never sit in the tail. A bare generic name ("dollar") belongs to its best-known holder.
+A household name should never sit in the tail. A bare name shared by several answers of similar fame ("peso", "krone", "Bernoulli") goes in `ambiguous`, not on one of them. If one holder is far better known than the rest ("Graham" for Benjamin Graham), make the name an alias of that one.
 
 ## How matching works
 
-Matching ignores case, accents, punctuation, spacing, a leading "the" and simple plurals, so do not add aliases that differ only in those. Do add tickers, acronyms, former names and short forms. A name can belong to only one answer. An exact name always beats a typo match. Near misses of longer names produce a suggestion, and near misses of the jackpot never reveal it.
+Matching ignores case, accents, punctuation, spacing, a leading "the" and simple plurals, so do not add aliases that differ only in those. Do add tickers, acronyms, former names and short forms. Two names for one thing are one answer with an alias, never two answers. A name can belong to only one answer. An exact name always beats a typo match. Near misses of longer names produce a suggestion, and near misses of the jackpot never reveal it.
 
 ## Edit a prompt
 
@@ -70,7 +71,7 @@ Matching ignores case, accents, punctuation, spacing, a leading "the" and simple
 4. Run `npm run content:panel -- <id>`. Accept every rejected answer that is valid.
 5. Run `npm run content:build` and restart the API.
 
-Company, index and exchange lists go out of date. When you move `asOf`, look for mergers, delistings and renames first, and update the date in the scope line too.
+Company, index and exchange lists go out of date. When you move `asOf`, look for mergers, delistings and renames first, and check that `notes` still describes the list.
 
 ## Add a prompt
 

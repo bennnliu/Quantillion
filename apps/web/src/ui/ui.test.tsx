@@ -2,7 +2,8 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { useState } from 'react';
 import { describe, expect, it, vi } from 'vitest';
-import { CommandStrip, type CommandStripProps, Dialog, TimerLine } from './index';
+import { Banner, CommandStrip, type CommandStripProps, Dialog, TimerLine } from './index';
+import { clip, Quoted } from './StatusLine';
 
 function Harness(props: Partial<CommandStripProps> & Pick<CommandStripProps, 'mode'>) {
   const [value, setValue] = useState('');
@@ -77,7 +78,55 @@ describe('CommandStrip', () => {
   });
 });
 
+describe('CommandStrip focus', () => {
+  it('hands the focus back to the Start button when a start fails', () => {
+    const { container, rerender } = render(<Harness mode="start" />);
+    expect(document.activeElement).toBe(document.body);
+    container.querySelector('input')?.focus();
+    rerender(<Harness mode="start" busy />);
+    rerender(<Harness mode="start" />);
+    expect(document.activeElement).toBe(screen.getByRole('button', { name: /break ground/i }));
+  });
+
+  it('treats invisible characters as an empty box', async () => {
+    const onSubmit = vi.fn();
+    render(<Harness mode="live" onSubmit={onSubmit} />);
+    const input = screen.getByLabelText('Name a river');
+    fireEvent.change(input, { target: { value: '\u200b\u200b' } });
+    fireEvent.keyDown(input, { key: 'Enter' });
+    expect(onSubmit).not.toHaveBeenCalled();
+  });
+});
+
+describe('Banner', () => {
+  it('puts the focus on its action when that is the thing to do, and keeps it while busy', async () => {
+    const onClick = vi.fn();
+    const banner = (busy: boolean) => (
+      <Banner tone="error" autoFocus action={{ label: 'Retry', onClick, busy }}>
+        Connection lost.
+      </Banner>
+    );
+    const { rerender } = render(banner(false));
+    await userEvent.setup().keyboard('{Enter}');
+    expect(onClick).toHaveBeenCalledTimes(1);
+    rerender(banner(true));
+    expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Retry' }));
+  });
+});
+
 describe('Dialog', () => {
+  it('keeps the focus inside when the focused control goes away', () => {
+    const page = (retry: boolean) => (
+      <Dialog open onClose={() => {}} title="Answers">
+        {retry ? <button type="button">Retry</button> : <p>Loading</p>}
+      </Dialog>
+    );
+    const { rerender } = render(page(true));
+    screen.getByRole('button', { name: 'Retry' }).focus();
+    rerender(page(false));
+    expect(document.activeElement).toBe(screen.getByRole('heading', { name: 'Answers' }));
+  });
+
   it('keeps Tab inside, closes on Escape and returns focus', async () => {
     render(<Page />);
     const user = userEvent.setup();
@@ -99,5 +148,20 @@ describe('TimerLine', () => {
     rerender(<TimerLine phase="running" endsAt={5_000} durationMs={25_000} now={now} />);
     expect(screen.getByText('5 s')).toBeTruthy();
     expect(container.querySelector('.q-timer')?.getAttribute('data-urgent')).toBe('true');
+  });
+});
+
+describe('player text in a message', () => {
+  it('keeps the beginning, cuts by visible characters and leaves no gap before the quote', () => {
+    expect(clip('gold', 18)).toBe('gold');
+    expect(clip('michigan consumer sentiment', 18)).toBe('michigan consumer…');
+    expect(clip('👩‍👩‍👧'.repeat(5), 4)).toBe(`${'👩‍👩‍👧'.repeat(3)}…`);
+  });
+
+  it('isolates right-to-left text', () => {
+    render(<Quoted>{'مرحبا بكم في السوق المالية اليوم '.repeat(2)}</Quoted>);
+    const text = document.querySelector('bdi')?.textContent ?? '';
+    expect(text.startsWith('مرحبا')).toBe(true);
+    expect(text).toMatch(/\S…$/);
   });
 });

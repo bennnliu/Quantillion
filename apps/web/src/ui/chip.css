@@ -24,6 +24,14 @@
     position: absolute;
     inset: -5px -1px;
   }
+  @media (max-width: 767.98px), (pointer: coarse) {
+    .q-chip {
+      height: 44px;
+    }
+    .q-chip::after {
+      inset: -1px;
+    }
+  }
   .q-chip__count {
     color: var(--ink-3);
     font-size: 13px;

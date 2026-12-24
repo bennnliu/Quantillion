@@ -180,7 +180,14 @@ export function AnswersDialog({ prompt, load, onClose }: AnswersDialogProps) {
           />
           <div className="results-more">
             <p className="t-caption" role="status" tabIndex={-1} ref={showing}>
-              {found.length ? `Showing ${count(rows.length)} of ${count(found.length)}` : ''}
+              {found.length ? (
+                `Showing ${count(rows.length)} of ${count(found.length)}`
+              ) : (
+                // The table says it to the eye; only a live region says it aloud.
+                <span className="visually-hidden">
+                  {wanted.trim() ? `No answer matches ${wanted.trim()}.` : 'No answers in this tier.'}
+                </span>
+              )}
             </p>
             {rows.length < found.length ? (
               <KeycapButton onClick={more}>Show {Math.min(PAGE, found.length - rows.length)} more</KeycapButton>

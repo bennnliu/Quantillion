@@ -1,11 +1,11 @@
 import { TIERS, type TierId } from '@quantillion/shared';
 import { memo, useMemo } from 'react';
 import type { TowerGeometry } from './geometry';
-import type { LabelPlace, LabelSize } from './labels';
+import { type LabelPlace, type LabelSize, nameSize } from './labels';
 import { Pen, type LineClass } from './pen';
 import { mulberry32, range } from './rng';
 import { inkWindow, T } from './timeline';
-import { BLUE, HAND, INK, INK2, MONO, PAPER, PENCIL, SERIF } from './tokens';
+import { BLUE, INK, INK2, MONO, PAPER, PENCIL, SERIF } from './tokens';
 
 interface Stroke {
   stroke: string;
@@ -134,7 +134,7 @@ export function RoofLabel({ g, size, at }: { g: TowerGeometry; size: LabelSize; 
       <g {...appears}>
         <text
           x={at.x}
-          y={at.y - lines * 12 - (size === 'hero' && lines ? 3 : 0)}
+          y={at.y - lines * at.line - (size === 'hero' && lines ? 3 : 0)}
           fontFamily={SERIF}
           fontSize={at.big}
           fontWeight={500}
@@ -161,9 +161,9 @@ export function RoofLabel({ g, size, at }: { g: TowerGeometry; size: LabelSize; 
           <text
             key={w}
             x={at.x}
-            y={at.y - (lines - 1 - i) * 12}
+            y={at.y - (lines - 1 - i) * at.line}
             fontFamily={MONO}
-            fontSize={size === 'hero' ? 13 : 11}
+            fontSize={nameSize(g, size)}
             fontWeight={600}
             fill={ft ? '#54298C' : def.ink}
             {...halo}
@@ -304,39 +304,5 @@ export const Ground = memo(function Ground({
     </g>
   );
 });
-
-/** Handwritten margin note with a short leader. */
-export function Note({
-  x,
-  y,
-  children,
-  to,
-  anchor = 'start',
-}: {
-  x: number;
-  y: number;
-  children: string;
-  to?: string;
-  anchor?: 'start' | 'middle' | 'end';
-}) {
-  return (
-    <g>
-      {to && <path d={to} fill="none" stroke={PENCIL} strokeWidth={0.8} strokeLinecap="round" />}
-      <text
-        x={x}
-        y={y}
-        textAnchor={anchor}
-        fontFamily={HAND}
-        fontSize={14}
-        fill="#3F6A95"
-        transform={`rotate(-3 ${x} ${y})`}
-        {...HALO}
-        strokeWidth={3}
-      >
-        {children}
-      </text>
-    </g>
-  );
-}
 
 export const tierBps = (t: TierId) => TIERS[t].bps;

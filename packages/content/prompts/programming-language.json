@@ -836,6 +836,74 @@
     {
       "display": "PromQL",
       "noFuzzy": true
+    },
+    {
+      "display": "SPSS",
+      "aliases": ["spss syntax"],
+      "tier": "edge"
+    },
+    {
+      "display": "HCL",
+      "aliases": ["terraform", "hashicorp configuration language"],
+      "tier": "edge"
+    },
+    {
+      "display": "DAX",
+      "tier": "edge"
+    },
+    {
+      "display": "M",
+      "aliases": ["power query m", "m formula language", "power query"],
+      "tier": "edge"
+    },
+    {
+      "display": "GW-BASIC",
+      "aliases": ["gwbasic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maple",
+      "tier": "edge"
+    },
+    {
+      "display": "SuperCollider",
+      "tier": "edge"
+    },
+    {
+      "display": "MQL5",
+      "tier": "edge"
+    },
+    {
+      "display": "EasyLanguage",
+      "aliases": ["easy language"],
+      "tier": "edge"
+    },
+    {
+      "display": "thinkScript",
+      "aliases": ["thinkscript"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cypher",
+      "aliases": ["cypher query language"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sed",
+      "tier": "edge"
+    },
+    {
+      "display": "Max",
+      "aliases": ["max msp"],
+      "tier": "edge"
+    },
+    {
+      "display": "AMPL",
+      "tier": "edge"
+    },
+    {
+      "display": "GAMS",
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -856,7 +924,6 @@
     "Alma-0",
     "AmbientTalk",
     "Amiga E",
-    "AMPL",
     "Analitik",
     "AngelScript",
     "Pig Latin|apache pig|pig",
@@ -915,7 +982,6 @@
     "Curl",
     "Cybil",
     "Cyclone",
-    "Cypher|cypher query language",
     "F star",
     "Fantom",
     "FAUST",
@@ -938,7 +1004,6 @@
     "Franz Lisp",
     "Futhark",
     "Game Maker Language|gml",
-    "GAMS",
     "GAP",
     "G-code|gcode",
     "GEORGE",
@@ -954,17 +1019,14 @@
     "GraphTalk",
     "GRASS",
     "Grasshopper",
-    "M|power query m|m formula language",
     "M4",
     "MAD|michigan algorithm decoder",
     "Magik",
     "Magma",
-    "Maple",
     "MAPPER",
     "MARK IV",
     "Mary",
     "Maude",
-    "Max|max msp",
     "Maxima|macsyma",
     "MaxScript",
     "MEL|maya embedded language",
@@ -1051,7 +1113,6 @@
     "Sather",
     "Sawzall",
     "Scilab",
-    "Sed",
     "Seed7",
     "Self",
     "SenseTalk",
@@ -1080,7 +1141,6 @@
     "Strongtalk",
     "Structured Text",
     "Subtext",
-    "SuperCollider",
     "SuperTalk",
     "SYCL",
     "T",
@@ -1113,7 +1173,6 @@
     "Draco",
     "DRAKON",
     "DYNAMO",
-    "DAX",
     "E",
     "Easytrieve",
     "eC",
@@ -1183,7 +1242,6 @@
     "zsh|z shell",
     "sh|bourne shell",
     "Batch|batch file|dos batch",
-    "GW-BASIC|gwbasic",
     "BBC BASIC",
     "Sinclair BASIC",
     "PureBasic",
@@ -1195,9 +1253,6 @@
     "Halide",
     "BUGS|winbugs",
     "JAGS",
-    "MQL5",
-    "EasyLanguage|easy language",
-    "thinkScript|thinkscript",
     "AFL|amibroker formula language",
     "OPL",
     "Yul",
@@ -1244,8 +1299,20 @@
     "Cow",
     "BQN",
     "Uiua",
-    "HCL|terraform|hashicorp configuration language",
-    "PL/pgSQL|plpgsql"
+    "PL/pgSQL|plpgsql",
+    "BCPL",
+    "B",
+    "X10",
+    "TLA+",
+    "MiniZinc",
+    "Typst",
+    "EViews",
+    "GAUSS",
+    "Alloy",
+    "SageMath|sage",
+    "Make|makefile",
+    "CMake",
+    "Regular expressions|regex|regexp"
   ],
   "ambiguous": [],
   "notes": "Head ranked by common popularity in developer surveys and textbooks (judgement). Stylesheet and markup languages (HTML, CSS, XML, Markdown, LaTeX) left out. Fat Tail fact: https://en.wikipedia.org/wiki/Malbolge and https://esolangs.org/wiki/Malbolge (first program found by beam search). LaTeX is accepted as TeX, which is a macro language; HTML and CSS stay out."

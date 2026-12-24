@@ -1,4 +1,4 @@
-import { ease, span } from './timeline';
+import { ease, rest, span } from './timeline';
 
 /**
  * Drives one build animation by writing straight to the DOM (no React renders per frame).
@@ -8,6 +8,7 @@ import { ease, span } from './timeline';
  *   data-k="cross" data-a data-b data-c data-d   in between a and b, out between c and d
  *   data-k="move"  data-a data-b data-y   slides from y px away
  *   data-k="count" data-a data-b data-v   counts up to v
+ *   data-k="rest"  data-a                 pale while another tower of a build lasting `a` ms goes up
  *   data-k="wipe"  data-a data-b data-v   grows the width attribute (a clip) to v
  */
 type Item = { el: SVGElement; k: string; a: number; b: number; c: number; d: number; v: number };
@@ -15,18 +16,21 @@ type Item = { el: SVGElement; k: string; a: number; b: number; c: number; d: num
 export class Reveal {
   private items: Item[];
   constructor(root: Element) {
-    this.items = [...root.querySelectorAll<SVGElement>('[data-k]')].map((el) => {
-      const n = (name: string) => Number(el.dataset[name] ?? 0);
-      return {
-        el,
-        k: el.dataset.k!,
-        a: n('a'),
-        b: n('b'),
-        c: n('c'),
-        d: n('d'),
-        v: Number(el.dataset.l ?? el.dataset.y ?? el.dataset.v ?? 0),
-      };
-    });
+    this.items = [...root.querySelectorAll<SVGElement>('[data-k]')]
+      // The ink of a finished tower is not drawn again.
+      .filter((el) => !el.parentElement?.closest('[data-k="rest"]'))
+      .map((el) => {
+        const n = (name: string) => Number(el.dataset[name] ?? 0);
+        return {
+          el,
+          k: el.dataset.k!,
+          a: n('a'),
+          b: n('b'),
+          c: n('c'),
+          d: n('d'),
+          v: Number(el.dataset.l ?? el.dataset.y ?? el.dataset.v ?? 0),
+        };
+      });
   }
 
   apply(t: number) {
@@ -62,6 +66,9 @@ export class Reveal {
           s.transform = m === 0 ? '' : `translateY(${m}px)`;
           break;
         }
+        case 'rest':
+          s.opacity = String(rest(t, it.a));
+          break;
         case 'wipe':
           it.el.setAttribute('width', String(it.v * (1 - (1 - q) ** 1.7)));
           break;

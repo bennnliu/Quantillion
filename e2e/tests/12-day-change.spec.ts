@@ -1,8 +1,9 @@
-import { BASE_PORT, PINNED_SHEET, spawnServer } from '../helpers/server';
+import { nextResetAt } from '../../packages/shared/src/time';
+import { BASE_PORT, PINNED_NOW, PINNED_SHEET, spawnServer } from '../helpers/server';
 import { expect, test } from '../helpers/test';
 
 /** Midnight in New York at the end of the pinned day. */
-const MIDNIGHT = Date.parse('2027-01-16T05:00:00Z');
+const MIDNIGHT = nextResetAt(PINNED_NOW);
 const DAY = 86_400_000;
 const sheet = (n: number) => new RegExp(`Sheet No\\. ${n}\\b`, 'i');
 

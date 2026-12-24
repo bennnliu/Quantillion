@@ -4,22 +4,63 @@ interface Sample {
 }
 
 const KEEP = 5;
+/** Above this, the two device clocks did not merely drift: the time was changed or the device slept. */
+const JUMP_MS = 500;
 
-/** Estimates the server clock from response timestamps. The sample with the smallest round trip wins. */
+const epochStart = Date.now() - performance.now();
+/** Milliseconds that only ever run forward, whatever happens to the device's date and time. */
+const steadyNow = (): number => epochStart + performance.now();
+
+/**
+ * Estimates the server clock from response timestamps. The sample with the smallest round trip wins.
+ *
+ * Time between samples is measured on the page's steady clock, never on Date, so changing the device time changes
+ * nothing. That steady clock may stand still while the device sleeps, though. Date does not, so a gap between the
+ * two marks the estimate as stale, and the game then asks the server for the time again.
+ */
 export class ServerClock {
   private samples: Sample[] = [];
+  private staleSince: number | null = null;
+  private gap: number;
+  private readonly steady: () => number;
+  private readonly wall: () => number;
 
-  constructor(private readonly localNow: () => number = Date.now) {}
+  /** `now` replaces both device clocks (tests, lab). */
+  constructor(now?: () => number) {
+    this.steady = now ?? steadyNow;
+    this.wall = now ?? Date.now;
+    this.gap = this.wall() - this.steady();
+  }
 
+  /** Device time for the stamps given to add(). */
   local(): number {
-    return this.localNow();
+    this.check();
+    return this.steady();
+  }
+
+  /** Looks for a jump since the last look. Returns true while the estimate cannot be trusted. */
+  check(): boolean {
+    const gap = this.wall() - this.steady();
+    if (Math.abs(gap - this.gap) > JUMP_MS) this.staleSince = this.steady();
+    this.gap = gap;
+    return this.staleSince !== null;
   }
 
   add(sentAt: number, receivedAt: number, serverNow: number): void {
-    // A negative round trip means the device clock was changed while the request was in flight.
     if (!Number.isFinite(serverNow) || receivedAt < sentAt) return;
+    if (this.staleSince !== null) {
+      // The jump happened while this request was out: its round trip is not known.
+      if (sentAt < this.staleSince) return;
+      this.staleSince = null;
+      this.samples = [];
+    }
     this.samples.push({ rtt: receivedAt - sentAt, offset: serverNow - (sentAt + receivedAt) / 2 });
     if (this.samples.length > KEEP) this.samples.shift();
+  }
+
+  /** The server has contradicted the estimate: only its latest word counts. */
+  trustLatest(): void {
+    this.samples = this.samples.slice(-1);
   }
 
   get offset(): number {
@@ -29,6 +70,6 @@ export class ServerClock {
   }
 
   now(): number {
-    return this.localNow() + this.offset;
+    return this.steady() + this.offset;
   }
 }

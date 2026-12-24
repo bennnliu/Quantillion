@@ -52,10 +52,16 @@ export class ApiClient {
 
   constructor(
     private readonly transport: Transport,
-    localNow: () => number = Date.now,
+    /** Replaces the device clocks (tests, lab). */
+    localNow?: () => number,
     private readonly noTimeouts = false,
   ) {
     this.clock = new ServerClock(localNow);
+  }
+
+  /** The smallest request there is. Its reply carries the server time, like every other. */
+  syncClock(): Promise<unknown> {
+    return this.send('GET', '/health', undefined, ANSWER_TIMEOUT_MS);
   }
 
   session(): Promise<SessionResponse> {

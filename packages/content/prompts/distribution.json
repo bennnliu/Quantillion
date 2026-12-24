@@ -10,7 +10,7 @@
   "target": 110,
   "strip": {
     "prefix": [],
-    "suffix": ["distribution", "distributions"]
+    "suffix": ["distribution", "distributions", "dist", "dist.", "random variable"]
   },
   "sources": [
     "https://en.wikipedia.org/wiki/List_of_probability_distributions",
@@ -70,7 +70,7 @@
     {
       "display": "Chi-squared",
       "tier": "consensus",
-      "aliases": ["chi square", "x2 chi"]
+      "aliases": ["chi square", "x2 chi", "chi2"]
     },
     {
       "display": "Geometric",
@@ -160,7 +160,7 @@
     {
       "display": "Generalized extreme value",
       "tier": "edge",
-      "aliases": ["gev", "fisher-tippett"]
+      "aliases": ["gev", "fisher-tippett", "extreme value"]
     },
     {
       "display": "Generalized Pareto",
@@ -353,6 +353,53 @@
       "display": "Burr",
       "tier": "edge",
       "aliases": ["burr type 12", "singh-maddala"]
+    },
+    {
+      "display": "Hotelling's T-squared",
+      "aliases": ["hotelling", "t squared"],
+      "tier": "edge"
+    },
+    {
+      "display": "Empirical",
+      "tier": "edge"
+    },
+    {
+      "display": "PERT",
+      "aliases": ["beta-pert"],
+      "tier": "edge"
+    },
+    {
+      "display": "Generalized hyperbolic",
+      "aliases": ["ghd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gibbs",
+      "aliases": ["boltzmann-gibbs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tukey lambda",
+      "tier": "edge"
+    },
+    {
+      "display": "Marchenko-Pastur",
+      "aliases": ["marcenko pastur"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wigner semicircle",
+      "aliases": ["semicircle", "semi circle law", "sato-tate", "wigner"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lomax",
+      "aliases": ["pareto type 2"],
+      "tier": "edge"
+    },
+    {
+      "display": "Planck",
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -377,21 +424,18 @@
     "Zero-inflated Poisson|zip",
     "Yule-Simon|yule",
     "Modified half-normal",
-    "PERT|beta-pert",
     "Irwin-Hall|uniform sum",
     "Bates",
     "Kent|fisher-bingham",
     "Metalog|meta-logistic",
     "Logit metalog",
     "Log metalog",
-    "Marchenko-Pastur|marcenko pastur",
     "Raised cosine",
     "Reciprocal|log uniform",
     "Trapezoidal",
-    "U-quadratic",
+    "U-quadratic|u shaped",
     "Von Mises-Fisher|vmf",
     "Bingham",
-    "Wigner semicircle|semicircle|semi circle law|sato-tate|wigner",
     "Continuous Bernoulli",
     "Wrapped normal",
     "Wrapped Cauchy",
@@ -408,10 +452,8 @@
     "Generalized gamma|stacy",
     "Gamma-Gompertz",
     "Hartman-Watson",
-    "Hotelling's T-squared|hotelling|t squared",
     "Log-Cauchy",
     "Log-Laplace",
-    "Lomax|pareto type 2",
     "Mittag-Leffler",
     "Nakagami|nakagami-m",
     "Pearson|pearson family",
@@ -425,7 +467,6 @@
     "Exponentially modified Gaussian|exgaussian|emg",
     "Fisher's z|fisher z",
     "Skewed generalized t",
-    "Generalized hyperbolic|ghd",
     "Generalized logistic",
     "Generalized normal|generalized gaussian|exponential power|subbotin",
     "Geometric stable|linnik geometric",
@@ -438,7 +479,6 @@
     "Normal-exponential-gamma",
     "Champernowne",
     "Chen",
-    "Tukey lambda",
     "Rectified Gaussian",
     "Ewens sampling formula|ewens",
     "Balding-Nichols",
@@ -472,8 +512,6 @@
     "Slash",
     "Wilks' lambda|wilks",
     "Porter-Thomas",
-    "Gibbs|boltzmann-gibbs",
-    "Planck",
     "Zero-inflated|zero inflated model",
     "Elliptical",
     "Matrix gamma",
@@ -485,6 +523,7 @@
     "Half-Cauchy",
     "Horseshoe",
     "Spike-and-slab|spike slab",
-    "Empirical"
+    "Studentized range",
+    "Bimodal"
   ]
 }

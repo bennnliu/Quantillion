@@ -4,7 +4,7 @@
   "text": "Name a financial ratio or valuation multiple.",
   "label": "Financial ratio",
   "category": "Fundamentals",
-  "scope": "Accounting, valuation and performance ratios with a standard formula. Many spellings count: P/E, PE, price to earnings.",
+  "scope": "Accounting, valuation or performance ratios. Short forms count: P/E, PE, price to earnings.",
   "asOf": "2026-11-30",
   "difficulty": 2,
   "target": 80,
@@ -81,7 +81,7 @@
     },
     {
       "display": "Return on capital employed",
-      "aliases": ["roce"],
+      "aliases": ["roce", "roace", "return on average capital employed"],
       "tier": "offindex"
     },
     {
@@ -169,7 +169,7 @@
     },
     {
       "display": "Interest coverage",
-      "aliases": ["interest cover", "times interest earned", "icr"],
+      "aliases": ["interest cover", "times interest earned", "icr", "tie"],
       "tier": "offindex"
     },
     {
@@ -203,7 +203,7 @@
     },
     {
       "display": "EV/EBIT",
-      "aliases": ["enterprise value to ebit", "acquirers multiple"],
+      "aliases": ["enterprise value to ebit", "acquirers multiple", "ev to ebit"],
       "tier": "edge",
       "noFuzzy": true
     },
@@ -326,7 +326,7 @@
     },
     {
       "display": "Altman Z-score",
-      "aliases": ["z score"],
+      "aliases": ["z score", "altman z"],
       "tier": "edge"
     },
     {
@@ -391,6 +391,78 @@
       "display": "Burn multiple",
       "tier": "fattail",
       "fact": "Popularised by investor David Sacks: the net cash a startup burns for each new dollar of annual recurring revenue."
+    },
+    {
+      "display": "CET1 ratio",
+      "aliases": ["common equity tier 1", "cet1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tier 1 capital ratio",
+      "aliases": ["tier 1 ratio", "tier one capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Book value per share",
+      "aliases": ["bvps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Equity multiplier",
+      "aliases": ["financial leverage ratio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Receivables turnover",
+      "aliases": ["accounts receivable turnover", "debtors turnover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fixed charge coverage",
+      "aliases": ["fccr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Piotroski F-score",
+      "aliases": ["f score", "piotroski score", "piotroski"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rule of 40",
+      "tier": "edge"
+    },
+    {
+      "display": "Retention ratio",
+      "aliases": ["plowback ratio", "retention rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Short interest ratio",
+      "aliases": ["days to cover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loss ratio",
+      "tier": "edge"
+    },
+    {
+      "display": "Price-to-tangible book",
+      "aliases": ["p/tbv", "price to tbv", "price to tangible book value"],
+      "tier": "edge"
+    },
+    {
+      "display": "LTV/CAC",
+      "aliases": ["ltv to cac", "ltv cac ratio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Solvency ratio",
+      "tier": "edge"
+    },
+    {
+      "display": "Loan-to-deposit",
+      "aliases": ["ldr", "loans to deposits"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -401,11 +473,9 @@
     "Long-term debt to equity",
     "Long-term debt to assets",
     "Debt-to-capital|debt to total capital|debt to capitalisation",
-    "Equity multiplier|financial leverage ratio",
     "Capital gearing",
     "Cash flow to debt|cfo to debt",
     "Funds from operations to debt|ffo to debt",
-    "Fixed charge coverage|fccr",
     "Cash coverage",
     "Asset coverage",
     "EBITDA coverage",
@@ -414,7 +484,6 @@
     "Net working capital to sales|nwc to sales",
     "Working capital turnover",
     "Fixed asset turnover",
-    "Receivables turnover|accounts receivable turnover|debtors turnover",
     "Payables turnover|accounts payable turnover|creditors turnover",
     "Cash conversion ratio|cash conversion",
     "Capital intensity",
@@ -439,25 +508,17 @@
     "EV per subscriber|ev/subscriber",
     "Trailing P/E",
     "Relative P/E",
-    "Price-to-tangible book|p/tbv|price to tbv|price to tangible book value",
     "Price-to-research|price to research ratio|prr",
-    "Retention ratio|plowback ratio|retention rate",
-    "Sustainable growth rate|sgr",
+    "Sustainable growth rate|sgr|sustainable growth",
     "Buyback yield",
     "Shareholder yield",
-    "Book value per share|bvps",
     "Cash flow per share|cfps",
     "Dividends per share|dps",
     "Sales per share|revenue per share",
-    "Loan-to-deposit|ldr|loans to deposits",
-    "CET1 ratio|common equity tier 1|cet1",
-    "Tier 1 capital ratio|tier 1 ratio|tier one capital",
     "Liquidity coverage ratio|lcr",
     "Net stable funding ratio|nsfr",
     "Non-performing loan ratio|npl ratio|npl",
     "Provision coverage ratio",
-    "Loss ratio",
-    "Solvency ratio",
     "Loan-to-cost|ltc",
     "Debt yield",
     "Occupancy rate",
@@ -467,7 +528,6 @@
     "Operating expense ratio|oer",
     "Total expense ratio|ter",
     "Turnover ratio|portfolio turnover",
-    "Short interest ratio|days to cover",
     "Advance-decline ratio|advance decline",
     "Gold-silver ratio|gold silver",
     "Modigliani ratio|m2|m squared",
@@ -477,8 +537,6 @@
     "Profit factor",
     "Capture ratio|up capture|down capture",
     "Return over maximum drawdown|romad",
-    "LTV/CAC|ltv to cac|ltv cac ratio",
-    "Piotroski F-score|f score|piotroski score",
     "Beneish M-score|m score",
     "Accrual ratio|sloan ratio",
     "Pre-tax margin",
@@ -494,9 +552,14 @@
     "Current yield",
     "Texas ratio",
     "Price-to-dividend|price dividend",
-    "Rule of 40",
     "Berry ratio",
-    "Cash flow margin|operating cash flow margin"
+    "Cash flow margin|operating cash flow margin",
+    "Degree of financial leverage|dfl",
+    "Multiple on invested capital|moic",
+    "TVPI|total value to paid in",
+    "DPI|distributions to paid in",
+    "Cash-on-cash return|cash on cash",
+    "Churn rate|churn"
   ],
   "ambiguous": [],
   "notes": "Head ranked by frequency in textbooks and terminal menus. Fat Tail fact sources: https://medium.com/craft-ventures/applying-the-burn-multiple-to-marketplace-business-models-6b8e9e4f8c94 ; https://www.netsuite.com/portal/resource/articles/accounting/burn-rate-arr.shtml"

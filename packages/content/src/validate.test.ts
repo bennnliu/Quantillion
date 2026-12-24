@@ -208,6 +208,7 @@ describe('validatePrompt', () => {
       edit((f) => void f.tail.push(`Vatu|${Array.from({ length: 31 }, (_, i) => `v${i}`).join('|')}`)),
     ],
     ['empty strip', 'error EMPTY_STRIP', edit((f) => void f.strip.suffix.push('-'))],
+    ['unknown strip placeholder', 'error STRIP_PLACEHOLDER', edit((f) => void f.strip.prefix.push('{city}'))],
     ['alias collision', 'error ALIAS_COLLISION', edit((f) => void f.tail.push('Vatu|BTN'))],
     ['empty key', 'error EMPTY_KEY', edit((f) => void f.tail.push('Vatu|???'))],
     [

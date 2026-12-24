@@ -4,7 +4,7 @@
   "text": "Name an order type or order instruction.",
   "label": "Order type",
   "category": "Execution",
-  "scope": "Order types, time-in-force instructions and execution algorithms that brokers or exchanges accept.",
+  "scope": "Order types, time-in-force terms and execution algos that brokers or exchanges accept.",
   "asOf": "2026-11-30",
   "difficulty": 2,
   "target": 60,
@@ -101,7 +101,7 @@
     },
     {
       "display": "Market on close",
-      "aliases": ["moc"],
+      "aliases": ["moc", "at close"],
       "tier": "offindex"
     },
     {
@@ -148,7 +148,7 @@
     },
     {
       "display": "Buy stop",
-      "aliases": ["buy stop order"],
+      "aliases": ["buy stop order", "stop entry"],
       "tier": "offindex"
     },
     {
@@ -213,7 +213,7 @@
     },
     {
       "display": "Hidden order",
-      "aliases": ["hidden", "non-displayed"],
+      "aliases": ["hidden", "non-displayed", "hidden limit"],
       "tier": "edge"
     },
     {
@@ -268,7 +268,7 @@
     },
     {
       "display": "Discretionary order",
-      "aliases": ["discretionary"],
+      "aliases": ["discretionary", "d quote"],
       "tier": "edge"
     },
     {
@@ -355,14 +355,43 @@
     {
       "display": "Cross order",
       "aliases": ["cross", "crossing order"],
-      "noFuzzy": true
+      "noFuzzy": true,
+      "tier": "edge"
+    },
+    {
+      "display": "Arrival price",
+      "aliases": ["arrival"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market to limit",
+      "aliases": ["mtl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Intermarket sweep order",
+      "aliases": ["iso", "intermarket sweep"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sniper",
+      "aliases": ["sniper algo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Good this week",
+      "aliases": ["gtw", "good for week"],
+      "tier": "edge"
+    },
+    {
+      "display": "Auction order",
+      "aliases": ["auction", "at auction"],
+      "tier": "edge"
     }
   ],
   "tail": [
     "Good after time|gat|good after date",
-    "Good this week|gtw|good for week",
     "Good till month|gtm|good for month",
-    "Auction order|auction|at auction",
     "One triggers OCO|otoco",
     "Primary peg|relative|pegged to primary",
     "Market peg|pegged to market",
@@ -371,10 +400,8 @@
     "Not held|market not held|nh",
     "Held order|held",
     "Minimum quantity|min qty|minimum fill",
-    "Market to limit|mtl",
     "Market with protection|protected market",
     "Stop with protection",
-    "Intermarket sweep order|iso|intermarket sweep",
     "Box top",
     "Snap to market|snap",
     "Snap to midpoint",
@@ -385,14 +412,12 @@
     "Do not increase|dni",
     "Cancel and replace|cancel replace|modify",
     "Notional order|notional|dollar based order",
-    "Arrival price|arrival",
     "Adaptive algo|adaptive",
     "Accumulate distribute|accumulate and distribute",
     "Close price algo|close price",
     "Dark ice",
     "Minimise impact|minimize impact|minimal impact",
     "Balance impact and risk",
-    "Sniper|sniper algo",
     "Guerrilla|guerrilla algo",
     "Liquidity seeking|liquidity seeker",
     "Dark sweep|dark pool order|dark order",

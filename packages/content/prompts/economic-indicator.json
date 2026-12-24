@@ -4,7 +4,7 @@
   "text": "Name an economic indicator or data release.",
   "label": "Economic indicator",
   "category": "Macro",
-  "scope": "Statistics and surveys that markets watch, from any country. Country prefixes are ignored: US CPI is CPI.",
+  "scope": "Data or surveys that markets watch, any country. No need to say US, UK and so on.",
   "asOf": "2026-11-30",
   "difficulty": 2,
   "target": 130,
@@ -37,7 +37,92 @@
       "monthly",
       "weekly",
       "quarterly",
-      "annual"
+      "annual",
+      "united states",
+      "united kingdom",
+      "euro zone",
+      "euro",
+      "france",
+      "french",
+      "italy",
+      "italian",
+      "spain",
+      "spanish",
+      "korea",
+      "korean",
+      "south korea",
+      "south korean",
+      "brazil",
+      "brazilian",
+      "mexico",
+      "mexican",
+      "russia",
+      "russian",
+      "turkey",
+      "turkish",
+      "netherlands",
+      "dutch",
+      "sweden",
+      "swedish",
+      "norway",
+      "norwegian",
+      "denmark",
+      "danish",
+      "new zealand",
+      "nz",
+      "switzerland",
+      "poland",
+      "polish",
+      "hong kong",
+      "taiwan",
+      "taiwanese",
+      "indonesia",
+      "indonesian",
+      "south africa",
+      "south african",
+      "singapore",
+      "ireland",
+      "irish",
+      "portugal",
+      "portuguese",
+      "greece",
+      "greek",
+      "belgium",
+      "belgian",
+      "austria",
+      "austrian",
+      "finland",
+      "finnish",
+      "israel",
+      "israeli",
+      "argentina",
+      "argentine",
+      "chile",
+      "chilean",
+      "malaysia",
+      "malaysian",
+      "thailand",
+      "thai",
+      "vietnam",
+      "vietnamese",
+      "saudi",
+      "egypt",
+      "egyptian",
+      "nigeria",
+      "nigerian",
+      "pakistan",
+      "pakistani",
+      "philippines",
+      "philippine",
+      "hungary",
+      "hungarian",
+      "czech",
+      "romania",
+      "romanian",
+      "colombia",
+      "colombian",
+      "global",
+      "world"
     ],
     "suffix": [
       "index",
@@ -127,13 +212,14 @@
         "fed rate",
         "benchmark rate",
         "key rate",
-        "repo rate"
+        "repo rate",
+        "fed funds"
       ],
       "tier": "consensus"
     },
     {
       "display": "Purchasing Managers' Index",
-      "aliases": ["pmi", "purchasing managers", "purchasing manager index"],
+      "aliases": ["pmi", "purchasing managers", "purchasing manager index", "flash pmi"],
       "tier": "consensus"
     },
     {
@@ -148,7 +234,13 @@
     },
     {
       "display": "Consumer confidence index",
-      "aliases": ["consumer confidence", "cci", "conference board consumer confidence", "consumer confidence survey"],
+      "aliases": [
+        "consumer confidence",
+        "cci",
+        "conference board consumer confidence",
+        "consumer confidence survey",
+        "conference board"
+      ],
       "tier": "consensus"
     },
     {
@@ -214,7 +306,14 @@
     },
     {
       "display": "University of Michigan Consumer Sentiment",
-      "aliases": ["consumer sentiment", "michigan sentiment", "umich", "michigan consumer sentiment"],
+      "aliases": [
+        "consumer sentiment",
+        "michigan sentiment",
+        "umich",
+        "michigan consumer sentiment",
+        "michigan",
+        "uom"
+      ],
       "tier": "offindex"
     },
     {
@@ -324,7 +423,8 @@
         "government spending",
         "fiscal deficit",
         "budget surplus",
-        "federal deficit"
+        "federal deficit",
+        "fiscal balance"
       ],
       "tier": "offindex"
     },
@@ -420,7 +520,7 @@
     },
     {
       "display": "ISM Services Index",
-      "aliases": ["ism services", "non-manufacturing index"],
+      "aliases": ["ism services", "non-manufacturing index", "nmi", "non-manufacturing pmi"],
       "tier": "edge"
     },
     {
@@ -455,7 +555,7 @@
     },
     {
       "display": "Tankan",
-      "aliases": ["boj tankan"],
+      "aliases": ["boj tankan", "reuters tankan"],
       "tier": "edge"
     },
     {
@@ -525,7 +625,15 @@
     },
     {
       "display": "Crude oil inventories",
-      "aliases": ["eia inventories", "eia petroleum status", "oil inventories"],
+      "aliases": [
+        "eia inventories",
+        "eia petroleum status",
+        "oil inventories",
+        "crude inventories",
+        "eia",
+        "api inventories",
+        "crude stocks"
+      ],
       "tier": "edge"
     },
     {
@@ -679,7 +787,7 @@
     },
     {
       "display": "Breakeven inflation rate",
-      "aliases": ["breakeven inflation", "tips breakeven"],
+      "aliases": ["breakeven inflation", "tips breakeven", "breakevens"],
       "tier": "edge"
     },
     {
@@ -710,7 +818,7 @@
     },
     {
       "display": "Foreign exchange reserves",
-      "aliases": ["fx reserves", "forex reserves"],
+      "aliases": ["fx reserves", "forex reserves", "foreign reserves"],
       "tier": "edge"
     },
     {
@@ -890,7 +998,7 @@
     "Cass Freight Index|cass freight",
     "Truck tonnage index|truck tonnage",
     "Harpex|harpex shipping index",
-    "Rig count|baker hughes rig count",
+    "Rig count|baker hughes rig count|baker hughes",
     "Natural gas storage|eia natural gas",
     "Air passenger traffic|tsa throughput",
     "New business applications|business formation",
@@ -909,7 +1017,7 @@
     "Copper-gold ratio|copper to gold ratio",
     "Vehicle miles traveled",
     "Labor cost index|labour cost index",
-    "Machinery orders|core machinery orders",
+    "Machinery orders|core machinery orders|machine orders",
     "Tourism arrivals|tourist arrivals",
     "Money velocity|velocity of money|m2 velocity",
     "Industrial profits",

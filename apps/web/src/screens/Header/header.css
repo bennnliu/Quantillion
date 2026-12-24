@@ -61,9 +61,6 @@
       color: var(--blue);
     }
   }
-  .q-header[data-collapsed] {
-    height: 36px;
-  }
   @media (min-width: 768px) {
     .q-header {
       height: 64px;
@@ -71,6 +68,19 @@
       padding-inline: 48px;
       border-bottom: 0;
     }
+  }
+  .q-header[data-collapsed] {
+    height: 36px;
+  }
+  .stage[data-layout="keyboard"] .q-header {
+    padding-inline: var(--gutter);
+  }
+  .stage[data-bar] .q-header:not([data-collapsed]) {
+    height: 44px;
+  }
+  /* The title block in the corner of the sheet has the date. */
+  .stage[data-layout="wide"]:not([data-low]) :is(.q-header__dot, .q-header__date) {
+    display: none;
   }
   @media (max-width: 479.98px) {
     .q-header {
@@ -81,20 +91,28 @@
       letter-spacing: 0.14em;
       gap: 8px;
     }
-    /* No room for the date; the number is enough here. */
-    .q-header__date {
+    /* Number over date, like the title block of a drawing. */
+    .q-header__sheet {
+      font-size: 12px;
+      line-height: 16px;
+      letter-spacing: 0.02em;
+    }
+    .q-header__dot {
       display: none;
+    }
+    .q-header__date {
+      display: block;
+      color: var(--ink-3);
     }
   }
   @media (max-width: 359.98px) {
     .q-header__mark {
       font-size: 12px;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.06em;
       gap: 6px;
     }
     .q-header__sheet {
-      font-size: 12px;
-      letter-spacing: 0.02em;
+      letter-spacing: -0.02em;
     }
   }
 }

@@ -1,0 +1,11 @@
+/* Forced colours leave a drawing alone. It then needs its own sheet of paper, or its ink lies on a black page. */
+@media (forced-colors: active) {
+  .q-art {
+    forced-color-adjust: none;
+    background: #f6f4ee;
+  }
+  /* It would lie half under that sheet, and only repeats the masthead. */
+  .q-title-block {
+    display: none;
+  }
+}

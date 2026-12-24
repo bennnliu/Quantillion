@@ -118,3 +118,41 @@ it('glyph is hidden from assistive tech unless titled', () => {
   expect(container.querySelectorAll('[aria-hidden]').length).toBe(1);
   expect(screen.getByRole('img', { name: 'Edge' })).toBeTruthy();
 });
+
+it('says whose average the line is', () => {
+  const { rerender } = render(<Skyline {...base} />);
+  expect(screen.getByText('YOUR AVG 30')).toBeTruthy();
+  rerender(<Skyline {...base} size="compact" />);
+  expect(screen.getByText('AVG 30')).toBeTruthy();
+});
+
+it('draws and plays nothing while it is hidden', () => {
+  vi.spyOn(HTMLElement.prototype, 'clientHeight', 'get').mockReturnValue(0);
+  const done = vi.fn();
+  const { container, rerender } = render(<Skyline {...base} revealIndex={1} onRevealDone={done} />);
+  rerender(<Skyline {...base} revealIndex={1} onRevealDone={done} skipToken={1} />);
+  expect(container.querySelector('svg')).toBeNull();
+  expect(done).not.toHaveBeenCalled();
+});
+
+it('measures again when a reveal gives it more height', () => {
+  const { container, rerender } = render(<Skyline {...base} />);
+  vi.spyOn(HTMLElement.prototype, 'clientHeight', 'get').mockReturnValue(560);
+  rerender(<Skyline {...base} revealIndex={1} />);
+  expect(container.querySelector('svg')!.getAttribute('viewBox')).toBe('0 0 1200 560');
+});
+
+it('prints the specimen stamp on clean paper, at full strength', () => {
+  const { container } = render(<Skyline {...base} size="compact" specimen={{ dayId: '2026-12-24' }} average={null} />);
+  const stamp = screen.getByText('SPECIMEN').parentElement!;
+  expect(stamp.getAttribute('opacity')).toBeNull();
+  expect(Number(stamp.querySelector('rect')!.getAttribute('fill-opacity'))).toBeGreaterThanOrEqual(0.9);
+  expect(container.querySelector('.q-art')).not.toBeNull();
+});
+
+it('sets the finished towers back during a reveal without drawing them again', () => {
+  const { container } = render(<Skyline {...base} revealIndex={1} />);
+  const old = container.querySelector('[data-k="rest"]')!;
+  expect(old.querySelectorAll('[data-k="draw"]').length).toBeGreaterThan(0);
+  expect(old.querySelectorAll('[style*="hidden"], [style*="dash"]')).toHaveLength(0);
+});

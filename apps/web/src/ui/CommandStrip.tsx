@@ -1,5 +1,6 @@
 import { type Ref, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import './strip.css';
+import { isBlank } from '../state/blank';
 import { EnterIcon } from './icons';
 
 /** Matches MAX_ANSWER_CHARS in @quantillion/shared. */
@@ -129,12 +130,22 @@ export function CommandStrip({
     };
   }, [token]);
 
+  // A start request borrows the focus for the phone keyboard. When it fails, the button gets it back.
+  const wasBusy = useRef(false);
+  useEffect(() => {
+    const failed = wasBusy.current && !busy && mode === 'start';
+    wasBusy.current = busy;
+    if (!failed) return;
+    const at = document.activeElement;
+    if (at === input.current || at === document.body) start.current?.focus({ preventScroll: true });
+  }, [busy, mode]);
+
   const covered = mode === 'start' || mode === 'stamped';
-  const armed = mode === 'live' && value.trim() !== '' && !busy;
+  const armed = mode === 'live' && !isBlank(value) && !busy;
 
   const submit = () => {
     if (mode !== 'live' || busy) return;
-    if (value.trim() === '') shake();
+    if (isBlank(value)) shake();
     else onSubmit(value);
   };
   const left = MAX_CHARS - value.length;

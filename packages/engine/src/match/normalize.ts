@@ -1,26 +1,52 @@
+import { isKnownWord } from './words';
+
 /** Letters that NFKD does not decompose. Applied after lower-casing. */
 const LETTERS: Record<string, string> = { ł: 'l', ø: 'o', ß: 'ss', æ: 'ae', đ: 'd', ı: 'i' };
-const ARTICLES = new Set(['the', 'a', 'an']);
 
-/** Splits raw text into lower-case ASCII tokens. `+` and `#` survive only straight after a letter or digit (c++, f#). */
-export function tokenize(text: string): string[] {
+/**
+ * Splits raw text into lower-case ASCII words. A possessive keeps its mark ("gauss's"), so that keys.ts can read
+ * it both ways; every other apostrophe is gone. Signs survive only where they are part of a name: `+` and `#`
+ * straight after a letter or digit (c++, f#), `*` after a single letter (A*).
+ */
+export function splitWords(text: string): string[] {
   const clean = text
     .normalize('NFKD')
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .replace(/[łøßæđı]/g, (c) => LETTERS[c] ?? c)
-    .replace(/['’‘"“”`]/g, '')
+    // From here on "’" only stands for a possessive.
+    .replace(/([a-z0-9])['’‘`]s(?![a-z0-9])/g, '$1’s')
+    .replace(/['‘"“”`]|(?<![a-z0-9])’|’(?!s(?![a-z0-9]))/g, '')
     .replace(/&/g, ' and ')
     // "C #", "C ++" and "F #" are the language names typed with a space.
     .replace(/\b([cf])\s+(#|\+\+)(?![a-z0-9+#])/g, '$1$2')
-    // A run of + or # is kept when it follows [a-z0-9]; anything else that is not [a-z0-9] is a separator.
-    .replace(/([a-z0-9][+#]*)|[^a-z0-9]/g, (_, kept: string | undefined) => kept ?? ' ');
+    // Dotted or slashed initials are one word: A.I.G., N.V., U.S., S/A, P/E.
+    .replace(/(?<![a-z0-9])[a-z](?:(?:\.\s?|\/)[a-z](?![a-z0-9+#*’]))+/g, (run) => run.replace(/[^a-z]/g, ''))
+    // An "a" tied to the next word by a sign is part of the name, not an article: A.NET, A-0, A-Mark.
+    .replace(/(?<![a-z0-9])a[^a-z0-9\s*+#’]+(?=[a-z0-9])/g, 'a')
+    // Signs are kept where described above; anything else that is not [a-z0-9] is a separator.
+    .replace(
+      /((?<![a-z0-9])[a-z]\*(?![a-z0-9*])|[a-z0-9][+#]*|’)|[^a-z0-9]/g,
+      (_, kept: string | undefined) => kept ?? ' ',
+    )
+    .replaceAll('’', "'");
   const tokens = clean.split(' ').filter(Boolean);
-  return tokens.length > 1 && ARTICLES.has(tokens[0]!) ? tokens.slice(1) : tokens;
+  return tokens.length > 1 && tokens[0] === 'the' ? tokens.slice(1) : tokens;
 }
 
+/** Lower-case ASCII tokens, without a leading "the". "a" and "an" stay: they may be initials (see keys.ts). */
+export function tokenize(text: string): string[] {
+  return splitWords(text).map((word) => word.replace("'", ''));
+}
+
+/** The literal key of a text: its tokens joined. */
 export function normalize(text: string): string {
   return tokenize(text).join('');
+}
+
+/** Nothing a person could see: spaces, controls, zero-width and other invisible characters only. */
+export function isBlank(text: string): boolean {
+  return /^[\p{White_Space}\p{Default_Ignorable_Code_Point}\p{Cc}\p{Cf}\u2800]*$/u.test(text);
 }
 
 function singular(token: string): string {
@@ -45,4 +71,15 @@ export function stemKeepingE(tokens: string[]): string[] | null {
   const last = tokens.at(-1);
   if (last === undefined || last.length < 4 || !/[sz]es$/.test(last)) return null;
   return [...tokens.slice(0, -1), last.slice(0, -1)];
+}
+
+/**
+ * The plurals that `stem` leaves alone because most words in -is and -us are not plurals (basis, status):
+ * CPIs, kiwis, leus, and codes that end in a digit (M2s). Only for typed text, as a last reading: a name must
+ * never be indexed under "basi". null for any other token, for short codes (BIS is not BI) and for real words.
+ */
+export function stemBareS(tokens: string[]): string[] | null {
+  const last = tokens.at(-1);
+  if (last === undefined || !/^(?:.{2,}[iu]|.+[0-9])s$/.test(last) || /[sx]is$/.test(last)) return null;
+  return isKnownWord(last) ? null : [...tokens.slice(0, -1), last.slice(0, -1)];
 }

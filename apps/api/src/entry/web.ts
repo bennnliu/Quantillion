@@ -1,5 +1,6 @@
 /** What the Node process adds around the API: the built web app, security headers and the test hooks. */
 import { existsSync } from 'node:fs';
+import { createServer, type RequestListener, type ServerOptions } from 'node:http';
 import path from 'node:path';
 import { serveStatic } from '@hono/node-server/serve-static';
 import { API_BASE } from '@quantillion/shared';
@@ -24,6 +25,13 @@ export const SECURITY_HEADERS = {
   'x-frame-options': 'DENY',
   'referrer-policy': 'same-origin',
 } as const;
+
+/** For serve(): the adapter answers a malformed address by itself, before the app could add the headers. */
+export const createServerWithHeaders = ((options: ServerOptions, listener: RequestListener) =>
+  createServer(options, (req, res) => {
+    for (const [name, value] of Object.entries(SECURITY_HEADERS)) res.setHeader(name, value);
+    listener(req, res);
+  })) as typeof createServer;
 
 export interface TestHooks {
   setClockOffset(ms: number): void;

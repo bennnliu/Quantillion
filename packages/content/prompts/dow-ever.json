@@ -133,7 +133,8 @@
         "standard oil of new jersey",
         "standard oil co of new jersey",
         "esso",
-        "standard oil"
+        "standard oil",
+        "mobil"
       ],
       "tier": "offindex"
     },
@@ -247,7 +248,7 @@
     },
     {
       "display": "Walgreens Boots Alliance",
-      "aliases": ["walgreens", "wba", "walgreen"],
+      "aliases": ["walgreens", "wba", "walgreen", "walgreen boots"],
       "tier": "edge"
     },
     {
@@ -290,7 +291,7 @@
     },
     {
       "display": "Kraft Foods",
-      "aliases": ["kraft"],
+      "aliases": ["kraft", "mondelez", "mondelez international"],
       "tier": "edge"
     },
     {
@@ -305,7 +306,8 @@
     },
     {
       "display": "Bethlehem Steel",
-      "tier": "edge"
+      "tier": "edge",
+      "aliases": ["bethlehem"]
     },
     {
       "display": "U.S. Steel",
@@ -371,7 +373,8 @@
     },
     {
       "display": "American Tobacco",
-      "tier": "edge"
+      "tier": "edge",
+      "aliases": ["american brands"]
     },
     {
       "display": "Paramount",
@@ -383,14 +386,35 @@
       "aliases": ["cotton oil trust"],
       "tier": "fattail",
       "fact": "One of the original 12 Dow stocks, its business became Best Foods, which Unilever later bought."
+    },
+    {
+      "display": "American Can",
+      "aliases": ["primerica"],
+      "tier": "edge"
+    },
+    {
+      "display": "International Harvester",
+      "aliases": ["navistar", "navistar international"],
+      "tier": "edge"
+    },
+    {
+      "display": "Johns-Manville",
+      "aliases": ["manville", "johns manville"],
+      "tier": "edge"
+    },
+    {
+      "display": "Owens-Illinois",
+      "aliases": ["owens illinois"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loew's",
+      "aliases": ["loews", "loew's theatres", "loews theatres"],
+      "tier": "edge"
     }
   ],
   "tail": [
-    "American Can|primerica",
-    "Johns-Manville|manville|johns manville",
-    "International Harvester|navistar|navistar international",
     "Inco|international nickel",
-    "Owens-Illinois|owens illinois",
     "Continental Tobacco",
     "National Distillers|national distillers products",
     "Swift & Company|swift|swift and company|esmark",
@@ -399,8 +423,8 @@
     "Utah Copper",
     "Amalgamated Copper|amalgamated copper mining",
     "American Smelting & Refining|american smelting|asarco|american smelting and refining",
-    "Colorado Fuel & Iron|colorado fuel and iron|cf&i",
-    "Tennessee Coal, Iron and Railroad|tennessee coal and iron|tennessee coal iron & railroad|tci",
+    "Colorado Fuel & Iron|colorado fuel and iron|cf&i|colorado fuel",
+    "Tennessee Coal, Iron and Railroad|tennessee coal and iron|tennessee coal iron & railroad|tci|tennessee coal",
     "Federal Steel",
     "American Steel & Wire|american steel and wire",
     "Republic Iron & Steel|republic iron and steel|republic steel",
@@ -409,7 +433,7 @@
     "American Beet Sugar",
     "Distilling & Cattle Feeding|distilling and cattle feeding|american spirits manufacturing|whiskey trust",
     "Chicago Gas|chicago gas light and coke|peoples gas|peoples gas light and coke",
-    "Laclede Gas|laclede gas light",
+    "Laclede Gas|laclede gas light|laclede",
     "National Lead|nl industries",
     "North American Company|north american",
     "U.S. Leather|united states leather|us leather",
@@ -428,15 +452,14 @@
     "Remington Typewriter|remington",
     "Mack Trucks|mack",
     "Nash Motors|nash|nash kelvinator",
-    "Hudson Motor|hudson motor car",
-    "Wright Aeronautical",
+    "Hudson Motor|hudson motor car|hudson",
+    "Wright Aeronautical|wright",
     "Curtiss-Wright|curtiss wright",
     "General Railway Signal",
     "Texas Gulf Sulphur|texas gulf sulfur",
     "Atlantic Refining",
     "Borden",
     "Liggett & Myers|liggett and myers|liggett",
-    "Loew's|loews|loew's theatres|loews theatres",
     "National Cash Register|ncr",
     "International Shoe"
   ],

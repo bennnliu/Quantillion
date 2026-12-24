@@ -104,6 +104,11 @@
     min-width: 20px;
     height: 20px;
   }
+  @media (max-width: 767.98px), (pointer: coarse) {
+    .q-btn--sm {
+      min-height: 44px;
+    }
+  }
   /* 44 px touch target without growing the drawing. */
   .q-btn--sm.q-btn--secondary::after {
     content: "";

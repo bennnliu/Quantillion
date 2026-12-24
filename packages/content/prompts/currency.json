@@ -4,7 +4,7 @@
   "text": "Name a currency in circulation.",
   "label": "Currency",
   "category": "World",
-  "scope": "Official currencies of countries and currency unions in ISO 4217, as of 30 Nov 2026. No crypto, metals or retired currencies.",
+  "scope": "Official currencies used today (ISO 4217). No crypto, metals or retired money.",
   "asOf": "2026-11-30",
   "difficulty": 1,
   "target": 150,
@@ -21,14 +21,12 @@
       "display": "US dollar",
       "aliases": [
         "usd",
-        "dollar",
         "american dollar",
         "united states dollar",
         "greenback",
         "buck",
         "us dollars",
         "bucks",
-        "dollars",
         "american dollars"
       ],
       "tier": "consensus"
@@ -47,7 +45,6 @@
       "display": "Pound sterling",
       "aliases": [
         "gbp",
-        "pound",
         "sterling",
         "british pound",
         "uk pound",
@@ -62,7 +59,7 @@
     },
     {
       "display": "Swiss franc",
-      "aliases": ["chf", "franc", "swissie"],
+      "aliases": ["chf", "swissie"],
       "tier": "consensus"
     },
     {
@@ -72,12 +69,12 @@
     },
     {
       "display": "Indian rupee",
-      "aliases": ["rupee", "inr"],
+      "aliases": ["inr"],
       "tier": "consensus"
     },
     {
       "display": "Mexican peso",
-      "aliases": ["peso", "mxn"],
+      "aliases": ["mxn"],
       "tier": "consensus"
     },
     {
@@ -97,12 +94,12 @@
     },
     {
       "display": "Australian dollar",
-      "aliases": ["aud", "aussie", "aussie dollar"],
+      "aliases": ["aud", "aussie", "aussie dollar", "australia dollar", "ozzie"],
       "tier": "offindex"
     },
     {
       "display": "Canadian dollar",
-      "aliases": ["cad", "loonie"],
+      "aliases": ["cad", "loonie", "canada dollar"],
       "tier": "offindex"
     },
     {
@@ -127,12 +124,12 @@
     },
     {
       "display": "Swedish krona",
-      "aliases": ["krona", "sek", "swedish crown", "kronor", "crown"],
+      "aliases": ["sek", "swedish crown"],
       "tier": "offindex"
     },
     {
       "display": "Norwegian krone",
-      "aliases": ["krone", "nok", "norwegian crown", "kroner", "nokkie"],
+      "aliases": ["nok", "norwegian crown", "nokkie"],
       "tier": "offindex"
     },
     {
@@ -162,12 +159,12 @@
     },
     {
       "display": "Saudi riyal",
-      "aliases": ["riyal", "sar"],
+      "aliases": ["sar"],
       "tier": "offindex"
     },
     {
       "display": "UAE dirham",
-      "aliases": ["dirham", "aed", "emirati dirham", "united arab emirates dirham", "dubai dirham"],
+      "aliases": ["aed", "emirati dirham", "united arab emirates dirham", "dubai dirham"],
       "tier": "offindex"
     },
     {
@@ -177,12 +174,12 @@
     },
     {
       "display": "Kenyan shilling",
-      "aliases": ["shilling", "kes"],
+      "aliases": ["kes"],
       "tier": "offindex"
     },
     {
       "display": "Kuwaiti dinar",
-      "aliases": ["dinar", "kwd"],
+      "aliases": ["kwd"],
       "tier": "offindex"
     },
     {
@@ -247,7 +244,7 @@
     },
     {
       "display": "Romanian leu",
-      "aliases": ["leu", "ron", "lei"],
+      "aliases": ["ron"],
       "tier": "edge"
     },
     {
@@ -277,7 +274,7 @@
     },
     {
       "display": "Iranian rial",
-      "aliases": ["rial", "irr", "toman"],
+      "aliases": ["irr", "toman"],
       "tier": "edge"
     },
     {
@@ -312,7 +309,7 @@
     },
     {
       "display": "Zimbabwe Gold",
-      "aliases": ["zwg", "zig", "zimbabwean dollar", "zimbabwe dollar"],
+      "aliases": ["zwg", "zig", "zimbabwean gold"],
       "tier": "edge"
     },
     {
@@ -354,7 +351,7 @@
     "Angolan kwanza|kwanza|aoa",
     "Armenian dram|dram|amd",
     "Aruban florin|florin|awg|aruban guilder",
-    "Azerbaijani manat|manat|azn",
+    "Azerbaijani manat|azn",
     "Bahamian dollar|bsd",
     "Bahraini dinar|bhd",
     "Barbados dollar|bbd|barbadian dollar|bajan dollar",
@@ -369,7 +366,7 @@
     "Cambodian riel|riel|khr",
     "Cape Verdean escudo|escudo|cve|cabo verde escudo",
     "Cayman Islands dollar|kyd|cayman dollar",
-    "CFA franc BCEAO|xof|cfa|cfa franc|west african franc|west african cfa franc",
+    "CFA franc BCEAO|xof|west african franc|west african cfa franc",
     "Comorian franc|kmf|comoros franc",
     "Congolese franc|cdf",
     "Costa Rican colón|colon|crc|colones",
@@ -390,7 +387,7 @@
     "Honduran lempira|lempira|hnl",
     "Jordanian dinar|jod",
     "Kazakhstani tenge|tenge|kzt",
-    "Kyrgyz som|som|kgs",
+    "Kyrgyz som|kgs",
     "Lao kip|kip|lak",
     "Lebanese pound|lbp|lebanese lira",
     "Lesotho loti|loti|lsl|maloti",
@@ -415,9 +412,9 @@
     "Paraguayan guaraní|guarani|pyg",
     "Qatari riyal|qar",
     "Rwandan franc|rwf|rwanda franc",
-    "Saint Helena pound|shp",
+    "Saint Helena pound|shp|st helena pound",
     "Samoan tālā|tala|wst",
-    "São Tomé dobra|dobra|stn|sao tome and principe dobra",
+    "São Tomé dobra|dobra|stn|sao tome and principe dobra|sao tome dobra",
     "Serbian dinar|rsd",
     "Seychellois rupee|scr|seychelles rupee",
     "Sierra Leonean leone|leone|sle",
@@ -431,7 +428,7 @@
     "Tajikistani somoni|somoni|tjs",
     "Tanzanian shilling|tzs",
     "Tongan paʻanga|paanga|top",
-    "Trinidad and Tobago dollar|ttd|trinidad dollar",
+    "Trinidad and Tobago dollar|ttd|trinidad dollar|tt dollar",
     "Tunisian dinar|tnd",
     "Turkmenistani manat|tmt|turkmen manat",
     "Ugandan shilling|ugx|uganda shilling",
@@ -439,8 +436,97 @@
     "Uzbekistani som|uzs|sum|uzbek sum|soum|uzbek som",
     "Vanuatu vatu|vatu|vuv",
     "Yemeni rial|yer",
-    "Zambian kwacha|kwacha|zmw"
+    "Zambian kwacha|zmw"
   ],
-  "ambiguous": [],
-  "notes": "Snapshot from Wikipedia circulating list, cross-checked with ISO 4217 (iso-codes package). Head ranked by share of global FX turnover (BIS triennial ordering, editorial). Bare 'dollar', 'pound', 'franc', 'peso', 'rupee', 'dinar', 'won', 'leu', 'som', 'manat' map to the best-known holder. Zimbabwe: 'zimbabwe dollar' maps to Zimbabwe's current unit. Excluded: retired codes (BGN, HRK, ANG, SLL, CUC, ZWL), fund and metal codes, non-ISO notes (Manx, Jersey). Fat Tail sources: https://en.wikipedia.org/wiki/Khoums https://en.wikipedia.org/wiki/Mauritanian_ouguiya 'Krona' and 'krone' are one letter apart but both are exact names, so the near-neighbour warning is accepted."
+  "ambiguous": [
+    {
+      "text": "dollar",
+      "answers": ["us-dollar", "canadian-dollar", "australian-dollar", "singapore-dollar"]
+    },
+    {
+      "text": "pound",
+      "answers": ["pound-sterling", "egyptian-pound", "lebanese-pound", "syrian-pound"]
+    },
+    {
+      "text": "franc",
+      "answers": ["swiss-franc", "cfa-franc-bceao", "cfp-franc", "rwandan-franc"]
+    },
+    {
+      "text": "peso",
+      "answers": ["mexican-peso", "argentine-peso", "philippine-peso", "chilean-peso"]
+    },
+    {
+      "text": "rupee",
+      "answers": ["indian-rupee", "pakistani-rupee", "sri-lankan-rupee", "nepalese-rupee"]
+    },
+    {
+      "text": "krone",
+      "answers": ["norwegian-krone", "danish-krone"]
+    },
+    {
+      "text": "kroner",
+      "answers": ["norwegian-krone", "danish-krone"]
+    },
+    {
+      "text": "krona",
+      "answers": ["swedish-krona", "icelandic-krona"]
+    },
+    {
+      "text": "kronor",
+      "answers": ["swedish-krona", "icelandic-krona"]
+    },
+    {
+      "text": "crown",
+      "answers": ["swedish-krona", "norwegian-krone", "danish-krone", "czech-koruna"]
+    },
+    {
+      "text": "dinar",
+      "answers": ["kuwaiti-dinar", "iraqi-dinar", "serbian-dinar", "jordanian-dinar"]
+    },
+    {
+      "text": "riyal",
+      "answers": ["saudi-riyal", "qatari-riyal"]
+    },
+    {
+      "text": "rial",
+      "answers": ["iranian-rial", "omani-rial", "yemeni-rial"]
+    },
+    {
+      "text": "dirham",
+      "answers": ["uae-dirham", "moroccan-dirham"]
+    },
+    {
+      "text": "shilling",
+      "answers": ["kenyan-shilling", "ugandan-shilling", "tanzanian-shilling", "somali-shilling"]
+    },
+    {
+      "text": "leu",
+      "answers": ["romanian-leu", "moldovan-leu"]
+    },
+    {
+      "text": "lei",
+      "answers": ["romanian-leu", "moldovan-leu"]
+    },
+    {
+      "text": "manat",
+      "answers": ["azerbaijani-manat", "turkmenistani-manat"]
+    },
+    {
+      "text": "som",
+      "answers": ["kyrgyz-som", "uzbekistani-som"]
+    },
+    {
+      "text": "kwacha",
+      "answers": ["zambian-kwacha", "malawian-kwacha"]
+    },
+    {
+      "text": "cfa franc",
+      "answers": ["cfa-franc-bceao", "cfa-franc-beac"]
+    },
+    {
+      "text": "cfa",
+      "answers": ["cfa-franc-bceao", "cfa-franc-beac"]
+    }
+  ],
+  "notes": "Snapshot from Wikipedia circulating list, cross-checked with ISO 4217 (iso-codes package). Head ranked by share of global FX turnover (BIS triennial ordering, editorial). Excluded: retired codes (BGN, HRK, ANG, SLL, CUC, ZWL), fund and metal codes, non-ISO notes (Manx, Jersey). Fat Tail sources: https://en.wikipedia.org/wiki/Khoums https://en.wikipedia.org/wiki/Mauritanian_ouguiya 'Krona' and 'krone' are one letter apart but both are exact names, so the near-neighbour warning is accepted. Bare unit names shared by several listed currencies (dollar, pound, franc, peso, rupee, krone, dinar and so on) are ambiguous and ask the player to choose; this replaces the earlier mapping to the best-known holder. The Zimbabwe dollar is retired, so it is not accepted."
 }

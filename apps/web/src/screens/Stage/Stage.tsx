@@ -1,5 +1,11 @@
 import { TIERS } from '@quantillion/shared';
-import { useEffect, useLayoutEffect, useRef } from 'react';
+import {
+  type CSSProperties,
+  type KeyboardEvent as ReactKeyboardEvent,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+} from 'react';
 import { PaperSheet, Skyline } from '../../art';
 import {
   averageBps,
@@ -21,19 +27,20 @@ import { RevealPanel } from '../Reveal';
 import { RoundPanel, RoundStatus, STATUS_ID } from '../Round';
 import { BootView, FatalView, SystemBanner } from '../System';
 import { useStageLayout } from './layout';
+import { Massing } from './Massing';
 import './stage.css';
 
 type Screen = 'boot' | 'fatal' | 'landing' | 'round' | 'reveal' | 'results';
 
 /** The prompt sits on clean paper: where the grid stops, per layout. */
 const CLEAR = {
-  wide: { y: 'var(--clear-y)', w: '620px', h: '190px' },
+  wide: { y: 'var(--clear-y)', w: 'max(720px, 46vw)', h: 'max(230px, 24vh)' },
   phone: { y: '190px', w: '125%', h: '190px' },
   keyboard: { y: '100px', w: '125%', h: '150px' },
 } as const;
 
 export function Stage({ game, actions }: { game: GameState; actions: GameActions }) {
-  const { layout, short, low, tiny } = useStageLayout();
+  const { layout, height, short, low, split, tiny, bar, sky } = useStageLayout();
   const reducedMotion = usePrefersReducedMotion();
   const root = useRef<HTMLDivElement>(null);
   const strip = useRef<CommandStripHandle>(null);
@@ -104,11 +111,22 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
     };
   }, [screen]);
 
+  // Beside the words a low window still has room for a chart with its axis.
+  const roomy = split && (screen === 'landing' || height >= 360);
   let size: 'full' | 'compact' | 'mini' = wide ? 'full' : 'compact';
   if (wide && low) size = 'compact';
-  if (!wide && screen !== 'results' && (low || screen === 'reveal')) size = 'mini';
+  if (!wide && screen !== 'results' && ((low && !roomy) || screen === 'reveal')) size = 'mini';
+  const towers = skylineTowers(game);
 
   /* ---------- The strip ---------- */
+
+  const toConfirm = (e: ReactKeyboardEvent) => {
+    if (e.key !== 'Tab' || e.shiftKey || e.target !== strip.current?.input || game.feedback.kind !== 'suggest') return;
+    const confirm = root.current?.querySelector<HTMLElement>('.stage-status button');
+    if (!confirm) return;
+    e.preventDefault();
+    confirm.focus();
+  };
 
   const locked = game.feedback.kind === 'locked';
   let mode: StripMode = 'stamped';
@@ -133,7 +151,16 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
           data-layout={layout}
           data-short={short || undefined}
           data-low={low || undefined}
+          data-split={split || undefined}
           data-tiny={tiny || undefined}
+          data-bar={bar || undefined}
+          style={
+            {
+              '--sky-fill-w': `${sky.width}px`,
+              '--sky-fill-h': `${sky.height}px`,
+              '--sky-zoom': sky.zoom,
+            } as CSSProperties
+          }
         >
           <div className="stage-header">
             <Header game={game} actions={actions} />
@@ -159,8 +186,11 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
           </div>
 
           <div className="stage-sky" hidden={screen === 'fatal' && compact}>
+            {screen === 'round' || (screen === 'reveal' && size !== 'mini') ? (
+              <Massing towers={towers} size={size} />
+            ) : null}
             <Skyline
-              towers={skylineTowers(game)}
+              towers={towers}
               size={size}
               revealIndex={revealIndex(game)}
               skipToken={game.skipToken}
@@ -179,7 +209,8 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
           {screen === 'round' ? <RoundPanel game={game} actions={actions} /> : null}
           {screen === 'reveal' ? <h1 className="stage-question">{prompt?.text}</h1> : null}
 
-          <div className="stage-strip" data-hidden={stripShown ? undefined : ''}>
+          {/* biome-ignore lint/a11y/noStaticElementInteractions: Tab from the box goes to Confirm, not to the box's own key. */}
+          <div className="stage-strip" data-hidden={stripShown ? undefined : ''} onKeyDown={toConfirm}>
             <CommandStrip
               ref={strip}
               mode={mode}

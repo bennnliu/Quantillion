@@ -31,7 +31,8 @@
         "sovereign debt",
         "government debt",
         "federal",
-        "federal bond"
+        "federal bond",
+        "gov"
       ],
       "tier": "consensus"
     },
@@ -426,19 +427,85 @@
       "display": "Rhino bond",
       "aliases": ["rhino", "wildlife conservation bond", "rhinoceros", "rhino impact", "black rhino bond"],
       "tier": "fattail",
-      "fact": "The World Bank's 2022 rhino bond paid investors according to how fast South Africa's black rhino numbers grew."
+      "fact": "The World Bank's 2022 rhino bond ties investors' extra payout to how fast black rhino numbers grow in two South African reserves."
     },
     {
       "display": "Serial bond",
       "aliases": ["serial"],
       "noFuzzy": true
+    },
+    {
+      "display": "Commercial paper",
+      "aliases": ["cp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Schatz",
+      "tier": "edge"
+    },
+    {
+      "display": "Bobl",
+      "tier": "edge"
+    },
+    {
+      "display": "Tax-exempt bond",
+      "aliases": ["tax exempt", "tax free"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bullet bond",
+      "aliases": ["bullet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exchangeable bond",
+      "aliases": ["exchangeable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inverse floater",
+      "aliases": ["reverse floater"],
+      "tier": "edge"
+    },
+    {
+      "display": "Climate bond",
+      "aliases": ["climate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commercial mortgage-backed security",
+      "aliases": ["cmbs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infrastructure bond",
+      "aliases": ["infrastructure"],
+      "tier": "edge"
+    },
+    {
+      "display": "Medium-term note",
+      "aliases": ["medium term", "mtn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Distressed bond",
+      "aliases": ["distressed", "defaulted bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pfandbrief",
+      "aliases": ["pfandbriefe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Local currency bond",
+      "aliases": ["local currency"],
+      "tier": "edge"
     }
   ],
   "tail": [
     "Supranational bond|supranational|supra",
-    "Exchangeable bond|exchangeable",
     "Sustainability-linked bond|sustainability linked|slb|kpi linked",
-    "Climate bond|climate",
     "Transition bond|transition",
     "Social impact bond|social impact|impact bond|pay for success|sib",
     "Vaccine bond|vaccine",
@@ -453,12 +520,10 @@
     "Deferred coupon bond|deferred interest",
     "Deep discount bond|deep discount",
     "Amortising bond|amortizing|amortising|amortizing bond",
-    "Bullet bond|bullet",
     "Sinking fund bond|sinking fund",
     "Term bond|term",
     "Extendible bond|extendible|extendable",
     "Retractable bond|retractable",
-    "Inverse floater|reverse floater",
     "Dual-currency bond|dual currency",
     "Reverse convertible|reverse convertible note",
     "Credit-linked note|credit linked|cln",
@@ -468,9 +533,7 @@
     "Adjustment bond|adjustment",
     "Equipment trust certificate|equipment trust",
     "Collateral trust bond|collateral trust",
-    "Distressed bond|distressed|defaulted bond",
     "Global bond|global",
-    "Local currency bond|local currency",
     "Hard currency bond|hard currency",
     "Kauri bond|kauri",
     "Kimchi bond|kimchi",
@@ -501,32 +564,40 @@
     "GDP-linked bond|gdp linked|gdp warrant",
     "Commodity-linked bond|commodity linked|gold bond",
     "Flower bond|flower",
-    "Tax-exempt bond|tax exempt|tax free",
     "Taxable municipal bond|taxable muni|taxable municipal",
     "Insured bond|insured",
     "School bond|school",
     "Railroad bond|railroad|railway bond",
-    "Bobl",
-    "Schatz",
-    "Pfandbrief|pfandbriefe",
-    "Commercial mortgage-backed security|cmbs",
     "Residential mortgage-backed security|rmbs",
     "Housing bond|housing",
     "Equity-linked bond|equity linked|bond with warrants",
     "Discount note",
-    "Medium-term note|medium term|mtn",
     "Promissory note|promissory",
     "Mortality bond|mortality",
     "Nature bond|nature|biodiversity bond",
     "Forest bond|forest",
-    "Infrastructure bond|infrastructure",
     "Bank bond|bank|financial bond",
     "Non-callable bond|non callable|bullet non call",
     "Development bond|development|world bank bond",
     "First mortgage bond|first mortgage",
-    "Accrual bond|accrual",
+    "Accrual bond|accrual|z-bond",
     "Improvement bond|improvement",
-    "Land grant bond|land grant"
+    "Land grant bond|land grant",
+    "Indian government bond|g-sec|gsec|india government bond",
+    "China government bond|cgb|chinese government bond",
+    "Korea Treasury bond|ktb|korean treasury bond",
+    "OFZ|russian government bond",
+    "Project bond",
+    "Rising star",
+    "Private placement bond|private placement|rule 144a",
+    "Kiwi bond",
+    "Water bond",
+    "Retail bond",
+    "Mini-bond",
+    "Swedish government bond|sgb",
+    "Canada bond|government of canada bond|canadian government bond",
+    "Collateralized mortgage obligation|cmo",
+    "Airline bond"
   ],
   "ambiguous": [],
   "notes": "Head ranked by how often the type appears in introductory fixed-income material. Fat Tail sources: https://www.worldbank.org/en/news/press-release/2022/03/23/wildlife-conservation-bond-boosts-south-africa-s-efforts-to-protect-black-rhinos-and-support-local-communities https://www.bloomberg.com/news/articles/2022-03-24/rhino-bond-is-sold-by-world-bank-in-first-issuance-of-its-kind Bail, surety and performance bonds are guarantees, not fixed income, so they are not accepted."

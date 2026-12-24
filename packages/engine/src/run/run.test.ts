@@ -17,7 +17,8 @@ const matchAnswer = vi.hoisted(() =>
     return { kind: 'unknown' };
   }),
 );
-vi.mock('../match', () => ({
+vi.mock('../match', async () => ({
+  isBlank: (await import('../match/normalize')).isBlank,
   matchAnswer,
   normalize: (t: string) =>
     t
@@ -58,6 +59,9 @@ const indexOf = (promptId: string): PromptIndex => ({
   promptId,
   answers: new Map(ANSWERS.map(({ id, display, tier, fact }) => [id, { id, display, tier, fact }])),
   exact: new Map(ANSWERS.flatMap((a) => [a.id, a.display.toLowerCase(), ...a.aliases].map((k) => [k, a.id] as const))),
+  shortened: new Map(),
+  needsContext: new Map(),
+  contested: new Set(),
   ambiguous: new Map([['crown', ['ouguiya', 'koruna', 'krona', 'krone', 'dollar']]]),
   fuzzy: [],
   strip: { prefix: [], suffix: [] },
@@ -297,6 +301,12 @@ describe('submitAnswer: other outcomes', () => {
   });
   it('unknown: does not log text that normalises to nothing', () => {
     expect(send(opened(), { text: '🚀' })).toMatchObject({ outcome: { status: 'unknown' }, effects: [] });
+  });
+  it('invisible characters only: no attempt, no log, unless it is the final request', () => {
+    const t = send(opened(), { text: '\u200b\u200b' });
+    expect(t).toMatchObject({ outcome: { status: 'unknown' }, effects: [], changed: false });
+    expect(t.run.rounds[0]!.attempts).toBe(0);
+    expect(send(opened(), { text: '\u200b', final: true }).outcome).toEqual({ status: 'late' });
   });
   it('close: reveals nothing', () => {
     const t = send(opened(), { text: 'nearly' });

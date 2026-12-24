@@ -4,7 +4,7 @@
   "text": "Name a film or TV series about money, markets or business.",
   "label": "Finance film or series",
   "category": "Screen",
-  "scope": "Features, documentaries and series in which finance or business drives the story, released by 30 Nov 2026.",
+  "scope": "Films and TV series, documentaries included, where money or business drives the story.",
   "asOf": "2026-11-30",
   "difficulty": 1,
   "target": 110,
@@ -29,7 +29,8 @@
     },
     {
       "display": "Wall Street",
-      "tier": "consensus"
+      "tier": "consensus",
+      "aliases": ["wall st"]
     },
     {
       "display": "Succession",
@@ -406,12 +407,106 @@
       "tier": "edge"
     },
     {
-      "display": "Tulip Fever",
-      "tier": "fattail",
-      "fact": "Its story unfolds during the 1630s Dutch tulip mania, when the rarest bulbs could fetch the price of a fine house."
+      "display": "Tulip Fever"
     },
     {
       "display": "The Billion Dollar Code"
+    },
+    {
+      "display": "Landman",
+      "tier": "edge"
+    },
+    {
+      "display": "Michael Clayton",
+      "tier": "edge"
+    },
+    {
+      "display": "The Insider",
+      "tier": "edge"
+    },
+    {
+      "display": "Erin Brockovich",
+      "tier": "edge"
+    },
+    {
+      "display": "Uncut Gems",
+      "tier": "edge"
+    },
+    {
+      "display": "Pawn Stars",
+      "tier": "edge"
+    },
+    {
+      "display": "Storage Wars",
+      "tier": "edge"
+    },
+    {
+      "display": "Kitchen Nightmares",
+      "tier": "edge"
+    },
+    {
+      "display": "A Christmas Carol",
+      "aliases": ["christmas carol", "scrooge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Network",
+      "tier": "edge"
+    },
+    {
+      "display": "Dopesick",
+      "tier": "edge"
+    },
+    {
+      "display": "Ferrari",
+      "tier": "edge"
+    },
+    {
+      "display": "Equity",
+      "tier": "edge"
+    },
+    {
+      "display": "Pirates of Silicon Valley",
+      "aliases": ["pirates of the silicon valley"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dynasty",
+      "tier": "edge"
+    },
+    {
+      "display": "You've Got Mail",
+      "tier": "edge"
+    },
+    {
+      "display": "Tommy Boy",
+      "tier": "edge"
+    },
+    {
+      "display": "Nine to Five",
+      "aliases": ["9 to 5"],
+      "tier": "edge"
+    },
+    {
+      "display": "American Greed",
+      "tier": "edge"
+    },
+    {
+      "display": "The Informant",
+      "tier": "edge"
+    },
+    {
+      "display": "The Wizard of Lies",
+      "tier": "edge"
+    },
+    {
+      "display": "Mad Money",
+      "tier": "edge"
+    },
+    {
+      "display": "Brewster's Millions",
+      "tier": "fattail",
+      "fact": "Richard Pryor's character must spend $30 million in 30 days, and own nothing at the end, to inherit $300 million."
     }
   ],
   "tail": [
@@ -422,7 +517,7 @@
     "The Flaw",
     "The Warning",
     "The Love of Money",
-    "The Last Days of Lehman Brothers|the last day of lehman brothers",
+    "The Last Days of Lehman Brothers|the last day of lehman brothers|the last days of lehman",
     "Goldman Sachs: Power and Peril",
     "Money for Nothing",
     "Quants: The Alchemists of Wall Street|quants|alchemists of wall street|the quants",
@@ -445,15 +540,11 @@
     "Commanding Heights",
     "Money, Explained",
     "How to Get Rich",
-    "The Wizard of Lies",
-    "Equity",
     "Cosmopolis",
     "The Hummingbird Project",
     "Fair Play",
     "Casino Jack",
     "Owning Mahowny",
-    "The Informant",
-    "Michael Clayton",
     "The International",
     "Tower Heist",
     "Fun with Dick and Jane",
@@ -464,7 +555,6 @@
     "House of Lies",
     "The Playlist",
     "Mr. Selfridge",
-    "Dynasty",
     "The Hudsucker Proxy",
     "The Secret of My Success",
     "How to Succeed in Business Without Really Trying|how to succeed in business",
@@ -472,19 +562,16 @@
     "Executive Suite",
     "Patterns",
     "The Man in the Gray Flannel Suit",
-    "Network",
     "Rollover",
     "Quicksilver",
     "Head Office",
     "Tucker: The Man and His Dream|tucker",
     "Disclosure",
     "Antitrust",
-    "Pirates of Silicon Valley",
     "The Hucksters",
     "American Madness",
     "L'Argent",
     "A Good Year",
-    "Brewster's Millions",
     "The Associate",
     "Boom Town",
     "Giant",
@@ -495,8 +582,6 @@
     "Gafla",
     "Corporate",
     "Thank You for Smoking",
-    "The Insider",
-    "Erin Brockovich",
     "The Men Who Built America",
     "The Wall Street Code",
     "Banking on Bitcoin",
@@ -525,28 +610,16 @@
     "Self Made",
     "Loot",
     "Riches",
-    "Tommy Boy",
     "Kinky Boots",
     "The Profit",
     "Million Dollar Listing",
     "Generation Wealth",
-    "Mad Money",
     "The Merchant of Venice|merchant of venice",
-    "A Christmas Carol|christmas carol|scrooge",
     "Mr. Deeds Goes to Town",
-    "You've Got Mail",
-    "American Greed",
-    "Dopesick",
     "The Food That Built America|food that built america",
     "The Toys That Made Us",
-    "Ferrari",
     "Pain Hustlers",
     "Biggest Heist Ever|razzlekhan",
-    "Uncut Gems",
-    "Pawn Stars",
-    "Storage Wars",
-    "Kitchen Nightmares",
-    "Nine to Five|9 to 5",
     "Sorry to Bother You",
     "The Pitch",
     "Something Ventured",
@@ -555,10 +628,17 @@
     "I.O.U.S.A.",
     "Maxed Out",
     "Billion Dollar Day",
-    "Playing with FIRE"
+    "Playing with FIRE",
+    "Exit",
+    "King of Stonks",
+    "Scam 2003: The Telgi Story|scam 2003",
+    "The Beanie Bubble|beanie bubble",
+    "Flamin' Hot|flamin hot",
+    "Unfrosted",
+    "Lucky Baskhar|lucky bhaskar"
   ],
   "ambiguous": [],
-  "notes": "Head ranked by popularity of the title among general audiences. Fat Tail fact sources: https://EN.wikipedia.com/wiki/Tulip_Fever ; https://www.history.com/news/tulip-mania-financial-crash-holland",
+  "notes": "Head ranked by popularity of the title among general audiences. Tulip Fever was the jackpot until 24 Dec 2026; it moved to Dark Pool because the romance, not the tulip trade, drives its story. Fat Tail fact sources: https://en.wikipedia.org/wiki/Brewster%27s_Millions_(1985_film) https://www.tvinsider.com/1343020/brewsters-millions-richard-pryor-fun-facts/",
   "strip": {
     "prefix": [],
     "suffix": ["movie", "film", "documentary", "tv series", "tv show"]

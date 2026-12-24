@@ -1,4 +1,4 @@
-import { closeRound, type PromptIndex, startRound, submitAnswer, type Transition } from '@quantillion/engine';
+import { closeRound, type PromptIndex, RunError, startRound, submitAnswer, type Transition } from '@quantillion/engine';
 import {
   type AnswerRequest,
   AnswerRequestSchema,
@@ -41,9 +41,15 @@ export function roundRoutes(deps: AppDeps, service: Service, guests: Guests): Ho
     let run: RunRecord;
     let outcome: AttemptOutcome;
     try {
-      ({ run, outcome } = await service.update(guestId, runId, now, (settled) =>
-        submitAnswer(settled, n, req, now, { cfg: config, index: indexOf(settled, n), newId: () => deps.newId() }),
-      ));
+      ({ run, outcome } = await service.update(guestId, runId, now, (settled) => {
+        // What was in the box at zero, half typed perhaps. Before zero it is not an answer yet.
+        if (req.final) refuseEarly(settled, n, now);
+        return submitAnswer(settled, n, req, now, {
+          cfg: config,
+          index: indexOf(settled, n),
+          newId: () => deps.newId(),
+        });
+      }));
     } catch (error) {
       if (!(error instanceof Refusal)) throw error;
       // The clock beat this answer: not an error for the player, the round simply closed.
@@ -80,7 +86,10 @@ export function roundRoutes(deps: AppDeps, service: Service, guests: Guests): Ho
       const [runId, n] = [runIdParam(c), roundParam(c)];
       await readBody(c, EmptyBodySchema);
       const now = deps.now();
-      return c.json(await advance(guestId, runId, now, (run) => closeRound(run, n, now, config)));
+      return c.json(await advance(guestId, runId, now, (run) => {
+          refuseEarly(run, n, now);
+          return closeRound(run, n, now, config);
+        }));
     })
     .get('/runs/:runId/rounds/:n/sheet', async (c) => {
       const guestId = await guests.require(c);
@@ -92,6 +101,17 @@ export function roundRoutes(deps: AppDeps, service: Service, guests: Guests): Ho
       const prompt = promptOf(run, n);
       return c.json(buildSheet(run, n, prompt, await service.figures.tallies(prompt.id), now));
     });
+}
+
+/**
+ * A browser with a wrong clock may believe that the time is up. Only the server's clock ends a round: the refusal
+ * carries the run, so the browser can go on with the time that is really left.
+ */
+function refuseEarly(run: RunRecord, n: number, now: number): void {
+  const round = run.rounds[n]!;
+  if (round.status === 'open' && now < round.deadlineAt!) {
+    throw new RunError('ROUND_NOT_AVAILABLE', 'The clock of this round is still running.');
+  }
 }
 
 function available<T>(value: T | undefined): T {

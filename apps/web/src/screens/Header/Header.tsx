@@ -39,7 +39,7 @@ export function Header({ game }: { game: GameState; actions: GameActions }) {
               // One element: text that a translator has moved cannot be removed piece by piece.
               <span>
                 Sheet No. {sheetNo}
-                <span className="q-header__date" aria-hidden="true">
+                <span className="q-header__dot" aria-hidden="true">
                   {' · '}
                 </span>
                 <span className="q-header__date">{dayLabel(dayId)}</span>

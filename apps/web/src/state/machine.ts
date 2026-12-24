@@ -13,6 +13,7 @@ import {
   type SessionResponse,
   type SuggestionView,
 } from '@quantillion/shared';
+import { isBlank } from './blank';
 
 /**
  * Presentation state on top of the server snapshot. `reduce` is pure; the controller performs every effect.
@@ -42,6 +43,11 @@ export type NetState = 'ok' | 'retrying' | 'down';
 /** start: "Couldn't open the prompt. Try again."; rate: "Too many requests. Wait a moment and try again." */
 export type GameError = 'start' | 'rate';
 
+/**
+ * Why the player is not where they were. lost: the server no longer has the run. newDay: midnight in New York passed.
+ */
+export type Notice = 'lost' | 'newDay';
+
 export interface GameState {
   phase: Phase;
   day: DayInfo | null;
@@ -67,9 +73,13 @@ export interface GameState {
   /** Goes up when the strip should nudge (empty or unknown answer). */
   nudge: number;
   net: NetState;
+  /** RETRY on the "Connection lost" banner was pressed and has no answer yet. */
+  reconnecting: boolean;
   /** The browser reports no network. */
   offline: boolean;
   error: GameError | null;
+  /** One sentence for a screen the player did not ask for. Gone with the next start. */
+  notice: Notice | null;
   /** The page opened on a daily run that was already finished: "You have filled today's sheet." */
   alreadyPlayed: boolean;
   /** Midnight in New York has passed since `day` was fetched. Results can offer the new sheet. */
@@ -78,7 +88,7 @@ export interface GameState {
 
 export type GameEvent =
   | { type: 'BOOT' }
-  | { type: 'SESSION_OK'; session: SessionResponse }
+  | { type: 'SESSION_OK'; session: SessionResponse; notice?: Notice | null }
   | { type: 'SESSION_FAIL' }
   | { type: 'START' }
   | { type: 'START_FAIL'; error: GameError }
@@ -94,6 +104,7 @@ export type GameEvent =
   | { type: 'RESPONSE'; attemptId: string; response: AnswerResponse }
   | { type: 'SEND_FAIL'; attemptId: string; error: GameError | null }
   | { type: 'NET'; net: NetState }
+  | { type: 'RECONNECT' }
   | { type: 'OFFLINE'; offline: boolean }
   | { type: 'ANIM_END' }
   | { type: 'SKIP' }
@@ -126,8 +137,10 @@ export const initialState: GameState = {
   skipToken: 0,
   nudge: 0,
   net: 'ok',
+  reconnecting: false,
   offline: false,
   error: null,
+  notice: null,
   alreadyPlayed: false,
   newDay: false,
 };
@@ -148,6 +161,7 @@ export function resume(state: GameState, run: RunSnapshot): GameState {
     run,
     daily: run.mode === 'daily' ? run : state.daily,
     net: 'ok',
+    reconnecting: false,
     error: null,
   };
   const sameRun = state.run?.runId === run.runId;
@@ -250,7 +264,9 @@ export function reduce(state: GameState, event: GameEvent): GameState {
         run: null,
         round: 0,
         net: 'ok',
+        reconnecting: false,
         error: null,
+        notice: event.notice ?? null,
         newDay: false,
       };
       const run = runToResume(event.session);
@@ -263,7 +279,7 @@ export function reduce(state: GameState, event: GameEvent): GameState {
 
     case 'START':
       if (state.phase !== 'landing' && state.phase !== 'reveal' && state.phase !== 'results') return state;
-      return { ...state, ...freshRound, phase: 'starting', startingFrom: state.phase, error: null };
+      return { ...state, ...freshRound, phase: 'starting', startingFrom: state.phase, error: null, notice: null };
 
     case 'START_FAIL':
       if (state.phase !== 'starting') return state;
@@ -317,8 +333,11 @@ export function reduce(state: GameState, event: GameEvent): GameState {
       return { ...state, pending: null, feedback: NONE, net: 'ok', error: event.error };
 
     case 'NET':
-      if (event.net === 'down') return { ...state, net: 'down', pending: null, feedback: NONE };
+      if (event.net === 'down') return { ...state, net: 'down', reconnecting: false, pending: null, feedback: NONE };
       return { ...state, net: event.net };
+
+    case 'RECONNECT':
+      return state.net === 'down' ? { ...state, reconnecting: true } : state;
 
     case 'OFFLINE':
       return { ...state, offline: event.offline };
@@ -336,7 +355,7 @@ export function reduce(state: GameState, event: GameEvent): GameState {
 
     case 'SHOW_DAILY':
       if (state.phase !== 'results' || !state.daily) return state;
-      return { ...state, run: state.daily, error: null };
+      return { ...state, run: state.daily, error: null, notice: null };
 
     case 'NEW_DAY':
       return { ...state, newDay: true };
@@ -347,7 +366,7 @@ export function reduce(state: GameState, event: GameEvent): GameState {
 export function closingRequest(state: GameState): { kind: 'final'; text: string } | { kind: 'close' } {
   const text = state.input.trim();
   const locked = state.run?.current?.attemptsLeft === 0;
-  return text && !locked && !state.rejected.includes(text) ? { kind: 'final', text } : { kind: 'close' };
+  return !isBlank(text) && !locked && !state.rejected.includes(text) ? { kind: 'final', text } : { kind: 'close' };
 }
 
 /* ---------- Selectors ---------- */

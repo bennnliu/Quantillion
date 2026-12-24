@@ -3,6 +3,7 @@ import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { type FakeOptions, FakeServer } from '../../api/fake';
 import { useGame } from '../../state';
+import { stageMetrics } from './layout';
 import { Stage } from './Stage';
 
 const OPEN = { elapsedMs: 5_000 };
@@ -142,6 +143,18 @@ describe('round', () => {
     expect(document.activeElement).not.toBe(input());
   });
 
+  it('goes from the box straight to Confirm with Tab, and back', async () => {
+    const user = userEvent.setup();
+    inRound();
+    await ready();
+    await user.keyboard('Pariss{Enter}');
+    const confirm = await screen.findByRole('button', { name: /confirm/i });
+    await user.tab();
+    expect(document.activeElement).toBe(confirm);
+    await user.tab({ shift: true });
+    expect(document.activeElement).toBe(input());
+  });
+
   it('submits an option chip', async () => {
     const user = userEvent.setup();
     const server = inRound();
@@ -160,5 +173,51 @@ describe('round', () => {
     expect(document.querySelector<HTMLElement>('.stage-status')?.hidden).toBe(true);
     fireEvent(window, new Event('online'));
     await waitFor(() => expect(screen.queryByText('You are offline.')).toBeNull());
+  });
+});
+
+describe('one layout for every window', () => {
+  const FLAGS = ['short', 'low', 'tiny', 'bar'] as const;
+
+  it('gives things up in a fixed order as a window gets lower', () => {
+    for (const width of [320, 390, 767, 768, 844, 1280, 2560]) {
+      let given = 0;
+      for (let height = 1440; height >= 195; height--) {
+        const m = stageMetrics(width, height);
+        const flags = FLAGS.map((f) => m[f]);
+        // Beside the words, the drawing is not in anyone's way.
+        if (m.split) flags[2] = false;
+        const n = flags.lastIndexOf(true) + 1;
+        expect(n, `${width}x${height}`).toBeGreaterThanOrEqual(given);
+        given = n;
+      }
+      expect(given).toBe(4);
+    }
+  });
+
+  it('puts the drawing beside the words in a low landscape window', () => {
+    expect(stageMetrics(844, 390)).toMatchObject({ layout: 'keyboard', split: true, tiny: false });
+    expect(stageMetrics(568, 320)).toMatchObject({ split: true, tiny: false });
+    expect(stageMetrics(844, 240)).toMatchObject({ split: false, tiny: true, bar: true });
+    expect(stageMetrics(390, 430)).toMatchObject({ split: false, tiny: false });
+  });
+
+  it('gives the room of tall and large windows to the skyline', () => {
+    const at = (w: number, h: number) => stageMetrics(w, h).sky;
+    expect(at(1440, 900).zoom).toBe(1);
+    expect(at(1920, 1080).height).toBeGreaterThan(520);
+    expect(at(1920, 1080).zoom).toBeGreaterThan(1.1);
+    expect(at(2560, 1440).width).toBeGreaterThan(1800);
+    for (const [w, h] of [
+      [768, 1024],
+      [1024, 1366],
+      [1440, 900],
+      [1920, 1080],
+      [2560, 1440],
+    ] as const) {
+      expect(at(w, h).width).toBeLessThan(w);
+      // Masthead, prompt, clock, strip and message keep at least this much.
+      expect(h - at(w, h).height).toBeGreaterThanOrEqual(500);
+    }
   });
 });

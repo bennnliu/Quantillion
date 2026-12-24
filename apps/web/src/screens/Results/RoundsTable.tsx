@@ -12,9 +12,12 @@ export function RoundsTable({ rounds, onOpen }: { rounds: readonly RoundView[]; 
     {
       key: 'answer',
       header: 'Your answer',
+      width: 'var(--answer-w)',
       cell: (r) =>
         r.result?.answer ? (
-          <span className="results-answer">{r.result.answer.display}</span>
+          <span className="results-answer" title={r.result.answer.display}>
+            {r.result.answer.display}
+          </span>
         ) : (
           <span className="results-dim">No answer</span>
         ),

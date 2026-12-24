@@ -66,7 +66,7 @@
     },
     {
       "display": "Binary tree",
-      "tier": "consensus"
+      "tier": "offindex"
     },
     {
       "display": "Bogosort",
@@ -75,7 +75,7 @@
     },
     {
       "display": "Queue",
-      "tier": "offindex",
+      "tier": "consensus",
       "aliases": ["fifo"]
     },
     {
@@ -287,7 +287,7 @@
     },
     {
       "display": "Sieve of Eratosthenes",
-      "aliases": ["eratosthenes sieve"],
+      "aliases": ["eratosthenes sieve", "sieve"],
       "tier": "edge"
     },
     {
@@ -330,7 +330,7 @@
     },
     {
       "display": "Dictionary",
-      "aliases": ["associative array"],
+      "aliases": ["associative array", "map"],
       "tier": "edge"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "display": "Floyd's cycle-finding",
-      "aliases": ["floyd cycle detection", "tortoise and hare"],
+      "aliases": ["floyd cycle detection", "tortoise and hare", "floyd cycle"],
       "tier": "edge"
     },
     {
@@ -452,7 +452,7 @@
     },
     {
       "display": "Voronoi diagram",
-      "aliases": ["fortune's algorithm"],
+      "aliases": ["fortune's algorithm", "voronoi"],
       "tier": "edge"
     },
     {
@@ -718,7 +718,8 @@
     },
     {
       "display": "R-tree",
-      "noFuzzy": true
+      "noFuzzy": true,
+      "tier": "edge"
     },
     {
       "display": "R+ tree",
@@ -727,6 +728,42 @@
     {
       "display": "BK-tree",
       "noFuzzy": true
+    },
+    {
+      "display": "Viterbi",
+      "tier": "edge"
+    },
+    {
+      "display": "Strassen's algorithm",
+      "aliases": ["strassen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reservoir sampling",
+      "tier": "edge"
+    },
+    {
+      "display": "CRC",
+      "aliases": ["cyclic redundancy check"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suffix array",
+      "tier": "edge"
+    },
+    {
+      "display": "Bresenham's line algorithm",
+      "aliases": ["bresenham"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lempel-Ziv-Welch",
+      "aliases": ["lzw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Soundex",
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -755,7 +792,6 @@
     "Hill climbing",
     "Bron-Kerbosch",
     "Bitap|shift or",
-    "Soundex",
     "Damerau-Levenshtein",
     "Hamming distance",
     "Longest increasing subsequence|lis",
@@ -764,15 +800,13 @@
     "Boyer-Moore majority vote|majority vote",
     "Z algorithm|z function",
     "Manacher's algorithm|manacher",
-    "Suffix array",
     "Suffix automaton",
     "Ukkonen's algorithm|ukkonen",
     "Burrows-Wheeler transform|bwt",
     "Run-length encoding|rle",
-    "Lempel-Ziv-Welch|lzw",
     "LZ77",
     "LZ78",
-    "DEFLATE",
+    "DEFLATE|gzip",
     "Arithmetic coding",
     "Shannon-Fano coding",
     "Delta encoding",
@@ -799,7 +833,6 @@
     "Sorting network",
     "External sort|external merge sort",
     "Median of medians",
-    "Reservoir sampling",
     "Miller-Rabin|miller rabin primality test",
     "AKS primality test|aks",
     "Lucas-Lehmer",
@@ -813,7 +846,6 @@
     "Exponentiation by squaring|fast exponentiation|square and multiply",
     "Toom-Cook",
     "Schönhage-Strassen",
-    "Strassen's algorithm|strassen",
     "Coppersmith-Winograd",
     "Booth's algorithm|booth",
     "Horner's method|horner",
@@ -855,7 +887,6 @@
     "Luhn algorithm|luhn",
     "Verhoeff algorithm",
     "Damm algorithm",
-    "CRC|cyclic redundancy check",
     "Adler-32",
     "Fletcher's checksum",
     "Geohash",
@@ -870,7 +901,7 @@
     "Blowfish",
     "Twofish",
     "ElGamal",
-    "Elliptic curve cryptography|ecc",
+    "Elliptic curve cryptography|ecc|elliptic curve",
     "Vigenère cipher",
     "One-time pad",
     "HMAC",
@@ -891,7 +922,6 @@
     "Metropolis-Hastings",
     "Gibbs sampling",
     "VEGAS",
-    "Viterbi",
     "Baum-Welch",
     "Forward-backward",
     "RANSAC",
@@ -948,7 +978,6 @@
     "Token bucket",
     "Nagle's algorithm|nagle",
     "Exponential backoff",
-    "Bresenham's line algorithm|bresenham",
     "Xiaolin Wu's algorithm",
     "Midpoint circle",
     "Marching cubes",
@@ -962,7 +991,7 @@
     "Phong shading",
     "Slerp",
     "Summed-area table|integral image",
-    "Jarvis march|gift wrapping",
+    "Jarvis march|gift wrapping|jarvis",
     "Quickhull",
     "Chan's algorithm",
     "Sweep line|sweep and prune|line sweep",
@@ -1093,7 +1122,13 @@
     "Wave function collapse",
     "Boids|flocking",
     "Zobrist hashing",
-    "Negamax"
+    "Negamax",
+    "Memoization|memoisation",
+    "Convex hull algorithm|convex hull",
+    "Neural network",
+    "Cache",
+    "Checksum",
+    "Monte Carlo tree search|mcts"
   ],
   "ambiguous": [],
   "notes": "Head ranked by frequency in introductory algorithms courses and textbooks (judgement). Fat Tail fact: https://en.wikipedia.org/wiki/Pancake_sorting and https://www.npr.org/transcripts/92236781."

@@ -116,7 +116,7 @@
     {
       "display": "Fundamental theorem of arithmetic",
       "tier": "offindex",
-      "aliases": ["unique factorization theorem", "unique factorization"]
+      "aliases": ["unique factorization theorem", "unique factorization", "arithmetic"]
     },
     {
       "display": "Chinese remainder theorem",
@@ -751,13 +751,122 @@
       "display": "Heisenberg uncertainty principle",
       "tier": "edge",
       "aliases": ["uncertainty principle", "heisenberg"]
+    },
+    {
+      "display": "Tychonoff's theorem",
+      "aliases": ["tychonoff", "tikhonov"],
+      "tier": "edge"
+    },
+    {
+      "display": "Urysohn's lemma",
+      "aliases": ["urysohn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Riesz representation theorem",
+      "aliases": ["riesz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Abel-Ruffini theorem",
+      "aliases": ["abel ruffini", "abel impossibility theorem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Modularity theorem",
+      "aliases": ["taniyama-shimura", "taniyama shimura weil", "taniyama"],
+      "tier": "edge"
+    },
+    {
+      "display": "Green-Tao theorem",
+      "aliases": ["green tao"],
+      "tier": "edge"
+    },
+    {
+      "display": "Szemerédi's theorem",
+      "aliases": ["szemeredi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Envelope theorem",
+      "aliases": ["envelope"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parseval's theorem",
+      "aliases": ["parseval", "parseval identity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rice's theorem",
+      "aliases": ["rice"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ceva's theorem",
+      "aliases": ["ceva"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kuratowski's theorem",
+      "aliases": ["kuratowski"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cauchy's integral theorem",
+      "aliases": ["cauchy integral theorem", "cauchy goursat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mercer's theorem",
+      "aliases": ["mercer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Donsker's theorem",
+      "aliases": ["donsker", "invariance principle", "functional central limit theorem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kakutani fixed-point theorem",
+      "aliases": ["kakutani"],
+      "tier": "edge"
+    },
+    {
+      "display": "Convolution theorem",
+      "aliases": ["convolution"],
+      "tier": "edge"
+    },
+    {
+      "display": "Virial theorem",
+      "aliases": ["virial"],
+      "tier": "edge"
+    },
+    {
+      "display": "No-cloning theorem",
+      "aliases": ["no cloning"],
+      "tier": "edge"
+    },
+    {
+      "display": "Glivenko-Cantelli theorem",
+      "aliases": ["glivenko cantelli", "fundamental theorem of statistics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Borsuk-Ulam theorem",
+      "aliases": ["borsuk ulam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Riemann mapping theorem",
+      "aliases": ["riemann mapping"],
+      "tier": "edge"
     }
   ],
   "tail": [
-    "Glivenko-Cantelli theorem|glivenko cantelli|fundamental theorem of statistics",
     "Continuous mapping theorem|mann-wald theorem",
     "Kolmogorov extension theorem|kolmogorov consistency theorem|daniell-kolmogorov",
-    "Kolmogorov zero-one law|zero one law|0-1 law",
+    "Kolmogorov zero-one law|zero one law|0-1 law|kolmogorov zero one|kolmogorov's zero one law",
     "Kolmogorov three-series theorem|three series",
     "Tonelli's theorem|tonelli",
     "Lévy's continuity theorem|levy continuity",
@@ -766,8 +875,7 @@
     "Lyapunov central limit theorem|lyapunov|liapunov",
     "De Moivre-Laplace theorem|de moivre laplace",
     "Poisson limit theorem|law of rare events",
-    "Donsker's theorem|donsker|invariance principle|functional central limit theorem",
-    "Law of the iterated logarithm|iterated logarithm|lil",
+    "Law of the iterated logarithm|iterated logarithm|lil|law of iterated logarithm",
     "Law of total variance|eve's law",
     "Lehmann-Scheffé theorem|lehmann scheffe",
     "Basu's theorem|basu",
@@ -796,7 +904,6 @@
     "Wold's decomposition|wold theorem",
     "Wiener-Khinchin theorem|wiener khintchine",
     "Frisch-Waugh-Lovell theorem|fwl|frisch waugh",
-    "Envelope theorem|envelope",
     "Rybczynski theorem",
     "Stolper-Samuelson theorem|stolper samuelson",
     "Heckscher-Ohlin theorem|heckscher ohlin",
@@ -807,15 +914,13 @@
     "Revelation principle",
     "Myerson-Satterthwaite theorem|myerson satterthwaite",
     "Sonnenschein-Mantel-Debreu theorem|smd",
-    "Kakutani fixed-point theorem|kakutani",
     "Folk theorem",
     "Aumann's agreement theorem|agreement theorem|aumann",
     "No-trade theorem|milgrom stokey",
-    "Mutual fund separation theorem|two fund separation|separation theorem|tobin separation",
+    "Mutual fund separation theorem|two fund separation|separation theorem|tobin separation|mutual fund theorem|two fund theorem",
     "Fisher separation theorem",
     "Hansen-Jagannathan bound|hansen jagannathan",
     "Euler characteristic theorem|polyhedron formula|euler polyhedron formula",
-    "Ceva's theorem|ceva",
     "Menelaus's theorem|menelaus",
     "Stewart's theorem|stewart",
     "Apollonius's theorem|apollonius",
@@ -840,7 +945,6 @@
     "Carathéodory's theorem|caratheodory",
     "Radon's theorem",
     "Isoperimetric theorem|isoperimetric",
-    "Borsuk-Ulam theorem|borsuk ulam",
     "Geometrization theorem|thurston geometrization",
     "Theorema Egregium|remarkable theorem",
     "Poincaré-Hopf theorem|poincare hopf",
@@ -849,8 +953,6 @@
     "Heine-Cantor theorem|uniform continuity theorem",
     "Arzelà-Ascoli theorem|arzela ascoli|ascoli",
     "Baire category theorem|baire",
-    "Tychonoff's theorem|tychonoff|tikhonov",
-    "Urysohn's lemma|urysohn",
     "Tietze extension theorem|tietze",
     "Cantor-Bernstein theorem|schroder-bernstein|schroeder bernstein|cantor schroder bernstein",
     "Cantor's intersection theorem",
@@ -860,7 +962,6 @@
     "Compactness theorem|compactness",
     "Gödel's completeness theorem|completeness",
     "Tarski's undefinability theorem|tarski",
-    "Rice's theorem|rice",
     "Cook-Levin theorem|cook levin|cook theorem",
     "Savitch's theorem|savitch",
     "Kleene's theorem|kleene|recursion theorem",
@@ -870,9 +971,7 @@
     "Gauss's lemma",
     "Hensel's lemma|hensel",
     "Dirichlet's theorem on arithmetic progressions|dirichlet",
-    "Green-Tao theorem|green tao",
     "Catalan-Mihăilescu theorem|mihailescu|catalan theorem|catalan conjecture",
-    "Modularity theorem|taniyama-shimura|taniyama shimura weil",
     "Bertrand's postulate|bertrand|chebyshev theorem on primes",
     "Lucas's theorem|lucas",
     "Legendre's theorem|legendre",
@@ -880,14 +979,12 @@
     "Mordell-Weil theorem|mordell weil",
     "Faltings's theorem|mordell conjecture|faltings",
     "Roth's theorem|roth|thue siegel roth",
-    "Szemerédi's theorem|szemeredi",
     "Van der Waerden's theorem|van der waerden",
     "Dilworth's theorem|dilworth",
     "Sperner's theorem|sperner lemma|sperner",
     "König's theorem|konig|konigs",
     "Menger's theorem|menger",
     "Turán's theorem|turan",
-    "Kuratowski's theorem|kuratowski",
     "Wagner's theorem|wagner",
     "Robertson-Seymour theorem|graph minor theorem|robertson seymour",
     "Five color theorem|five colour theorem",
@@ -915,7 +1012,6 @@
     "Orbit-stabilizer theorem|orbit stabilizer",
     "Classification of finite simple groups|enormous theorem|cfsg",
     "Feit-Thompson theorem|odd order theorem|feit thompson",
-    "Abel-Ruffini theorem|abel ruffini|abel impossibility theorem",
     "Hilbert's basis theorem|hilbert basis",
     "Hilbert's Nullstellensatz|nullstellensatz",
     "Wedderburn's little theorem|wedderburn",
@@ -926,8 +1022,6 @@
     "Eckart-Young theorem|eckart young|eckart young mirsky",
     "Courant-Fischer theorem|min max theorem courant|courant fischer",
     "Singular value decomposition theorem|svd",
-    "Mercer's theorem|mercer",
-    "Riesz representation theorem|riesz",
     "Riesz-Fischer theorem|riesz fischer",
     "Lax-Milgram theorem|lax milgram",
     "Open mapping theorem|banach-schauder|open mapping",
@@ -937,9 +1031,7 @@
     "Krein-Milman theorem|krein milman",
     "Schauder fixed-point theorem|schauder",
     "Hilbert projection theorem|projection theorem",
-    "Parseval's theorem|parseval|parseval identity",
     "Plancherel theorem|plancherel",
-    "Convolution theorem|convolution",
     "Fourier inversion theorem|fourier|fourier theorem",
     "Carleson's theorem|carleson",
     "Paley-Wiener theorem|paley wiener",
@@ -956,9 +1048,7 @@
     "Nash embedding theorem|nash embedding",
     "Atiyah-Singer index theorem|atiyah singer|index theorem",
     "Riemann-Roch theorem|riemann roch",
-    "Riemann mapping theorem|riemann mapping",
     "Uniformization theorem|uniformization",
-    "Cauchy's integral theorem|cauchy integral theorem|cauchy goursat",
     "Cauchy's integral formula|cauchy integral formula",
     "Morera's theorem|morera",
     "Rouché's theorem|rouche",
@@ -981,10 +1071,8 @@
     "Separating hyperplane theorem|separating hyperplane",
     "Bellman's principle of optimality|principle of optimality",
     "Pontryagin maximum principle|pontryagin",
-    "Virial theorem|virial",
     "Equipartition theorem|equipartition",
     "Fluctuation-dissipation theorem|fluctuation dissipation",
-    "No-cloning theorem|no cloning",
     "Thévenin's theorem|thevenin",
     "Norton's theorem|norton",
     "Superposition theorem|superposition",
@@ -1073,6 +1161,10 @@
     "Nakayama's lemma|nakayama",
     "Hinge theorem|hinge",
     "Sprague-Grundy theorem|sprague grundy",
-    "Bohr-Mollerup theorem|bohr mollerup"
+    "Bohr-Mollerup theorem|bohr mollerup",
+    "Work-energy theorem|work energy",
+    "Okishio's theorem|okishio",
+    "Representer theorem",
+    "Fundamental theorem of Galois theory|galois"
   ]
 }

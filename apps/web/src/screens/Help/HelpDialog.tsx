@@ -17,9 +17,19 @@ const RULES = [
 /** `?` opens help where no one is typing against the clock. */
 const KEY_SCREENS = new Set(['landing', 'reveal', 'results']);
 
+/** Where Enter does the one thing to do on each screen. Results have no such control. */
+const PRIMARY: Partial<Record<ReturnType<typeof screenOf>, string>> = {
+  landing: '.q-strip__start',
+  countdown: '.q-strip__input',
+  answering: '.q-strip__input',
+  closing: '.q-system .q-btn, .q-strip__input',
+  reveal: '[data-reveal-next]',
+};
+
 export function HelpDialog({ game }: { game: GameState; actions: GameActions }) {
   const open = useHelpOpen();
-  const listens = KEY_SCREENS.has(screenOf(game));
+  const screen = screenOf(game);
+  const listens = KEY_SCREENS.has(screen);
 
   useEffect(() => {
     if (!listens) return;
@@ -40,7 +50,13 @@ export function HelpDialog({ game }: { game: GameState; actions: GameActions }) 
   useEffect(() => closeHelp, []);
 
   return (
-    <Dialog open={open} onClose={closeHelp} title="How it works">
+    <Dialog
+      open={open}
+      onClose={closeHelp}
+      title="How it works"
+      // Back to the game rather than to "?": otherwise typing is lost and Enter opens this dialog again.
+      returnFocus={() => document.querySelector<HTMLElement>(PRIMARY[screen] ?? 'none')}
+    >
       <div className="q-help">
         <ol className="q-help__rules">
           {RULES.map((rule) => (

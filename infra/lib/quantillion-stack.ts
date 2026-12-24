@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url';
 import {
   Annotations,
   CfnOutput,
+  type CfnResource,
   CfnRule,
   CustomResource,
   Duration,
@@ -230,6 +231,8 @@ export class QuantillionStack extends Stack {
       serviceTimeout: Duration.minutes(2),
       properties: { SecretArn: secret.secretArn },
     });
+    // CDK writes this number as a string, which CloudFormation validation warns about on every synth.
+    (resource.node.defaultChild as CfnResource).addPropertyOverride('ServiceTimeout', 120);
     // The role's policy is a separate resource; without this the function could run before it may read the secret.
     resource.node.addDependency(handler);
     return resource;

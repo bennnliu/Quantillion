@@ -2,10 +2,11 @@ import { SCORING_TIER_IDS, TIER_IDS, TIERS } from '@quantillion/shared';
 import { describe, expect, it } from 'vitest';
 import { DRY_SHARE, PANE_DARK, PANE_DRY, PANE_LIT, SPIRE_BPS, towerGeometry } from './geometry';
 import { axisLabels } from './Axis';
-import { placeLabels } from './labels';
-import { FRAME_BPS, hits, lineAround, shortCaption, skylineLayout, spread, wrapCaption } from './layout';
+import { labelOptions, placeLabels } from './labels';
+import { hits, lineAround, shortCaption, skylineLayout, spread, wrapCaption } from './layout';
 import { specimenTowers } from './Skyline';
-import { ease, inkWindow, revealMs, T } from './timeline';
+import { heroSize } from './TowerHero';
+import { ease, inkWindow, rest, revealMs, T } from './timeline';
 
 const SEEDS = ['1a2b3c4d', '9f04e7d1', '5ce81b07', '00000000', 'ffffffff'];
 const make = (tier: (typeof TIER_IDS)[number], seed = SEEDS[0]!, u = 3.2, lod: 1 | 2 | 3 = 3, pitch = 149) =>
@@ -97,7 +98,6 @@ describe('tower geometry', () => {
     }
     const ft = make('fattail');
     expect(ft.topY).toBeCloseTo(-(100 + SPIRE_BPS) * 3.2, 6);
-    expect(-ft.topY).toBeGreaterThan(FRAME_BPS * 3.2);
     expect(make('crowded').ink.some((p) => p.cls === 'P')).toBe(true);
   });
 
@@ -167,6 +167,34 @@ describe('layout', () => {
       }
     }
   });
+  it('writes the tier on one line above seven jackpots, inside the sheet', () => {
+    for (const [w, h] of [
+      [1200, 500],
+      [1200, 400],
+      [1060, 380],
+      [1060, 300],
+    ] as const) {
+      const l = skylineLayout('full', w, h);
+      const geos = l.cx.map((_, i) => towerGeometry({ tier: 'fattail', seed: `${i}`, u: l.u, pitch: l.P, lod: l.lod }));
+      const { places, boxes } = placeLabels(l, geos);
+      for (const p of places) expect(p!.words, `${w}x${h}`).toEqual(['Fat Tail']);
+      expect(boxes.at(-1)!.x1).toBeLessThan(l.axisX);
+      expect(boxes[0]!.x0).toBeGreaterThan(-60);
+    }
+  });
+  it('keeps the lettering of a small hero inside its box', () => {
+    for (const h of [128, 131, 150, 200, 290])
+      for (const tier of ['darkpool', 'edge'] as const) {
+        const { u, P, h: box } = heroSize(h);
+        const g = towerGeometry({ tier, seed: 'b7a90e15', u, pitch: P, lod: u >= 1.5 ? 3 : 2 });
+        expect(box - 18 + labelOptions(g, 'hero')[0]!.box.y0, `${tier} ${h}`).toBeGreaterThanOrEqual(0);
+      }
+  });
+  it('gives a tall sheet to the towers', () => {
+    // Reveal at 1440x900: the jackpot is at least 320 px tall.
+    expect(skylineLayout('full', 1200, 500).u * 100).toBeGreaterThanOrEqual(320);
+    expect(skylineLayout('full', 1375, 672).u * 100).toBeGreaterThan(450);
+  });
   it('breaks a line around boxes', () => {
     const box = (x0: number, x1: number) => ({ x0, x1, y0: 0, y1: 10 });
     expect(lineAround(0, 100, 5, [box(60, 70), box(20, 30)], 5)).toEqual([
@@ -189,6 +217,12 @@ describe('layout', () => {
 });
 
 describe('timeline', () => {
+  it('sets the finished towers back while a new one goes up, and ends with a whole sheet', () => {
+    expect(rest(0, T.end)).toBe(1);
+    expect(rest(900, T.end)).toBeCloseTo(0.4);
+    expect(rest(T.end - 20, T.end)).toBe(1);
+    expect(rest(200, T.noneEnd)).toBe(1);
+  });
   it('ends every ink stroke before the build ends', () => {
     for (const tier of TIER_IDS) {
       const g = make(tier);

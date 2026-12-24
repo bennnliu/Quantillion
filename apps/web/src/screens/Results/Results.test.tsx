@@ -44,6 +44,19 @@ describe('Results', () => {
     expect(document.body.textContent).not.toContain('Higher than');
   });
 
+  it('says how far the next rank is, and nothing at the top', async () => {
+    await open();
+    expect(document.body.textContent).toContain('100 bps to Alpha Hunter');
+    cleanup();
+    await open({ done: Array.from({ length: 7 }, () => 'fattail' as const) });
+    expect(document.body.textContent).not.toMatch(/bps to /);
+  });
+
+  it('shows the whole answer in the table', async () => {
+    await open();
+    expect(screen.getByTitle('Turk’s Head').textContent).toBe('Turk’s Head');
+  });
+
   it('shows the percentile only when the server sends one', async () => {
     await open({ percentile: { below: 1034, sample: 1240 } });
     expect(document.body.textContent).toContain('Higher than 83% of 1,240 players today.');
@@ -70,6 +83,10 @@ describe('Results', () => {
     expect(box.readOnly).toBe(true);
     expect(box.value.slice(box.selectionStart, box.selectionEnd)).toBe(box.value);
     expect(box.value).toContain('300 bps');
+    // It lies over the page and goes away again.
+    fireEvent.keyDown(box, { key: 'Escape' });
+    expect(screen.queryByLabelText('Copy this:')).toBeNull();
+    expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Copy result' }));
   });
 
   it('opens a prompt’s answers and returns focus to the button that opened them', async () => {
@@ -147,6 +164,7 @@ describe('AnswersDialog', () => {
     await waitFor(() => expect(rows()).toBe(1));
     await user.click(screen.getByRole('button', { name: /Dark Pool/ }));
     await waitFor(() => expect(document.body.textContent).toContain('No answer matches “sao p”.'));
+    expect(screen.getByRole('status').textContent).toBe('No answer matches sao p.');
     await user.clear(box);
     await waitFor(() => expect(screen.getByText('Showing 100 of 149')).toBeTruthy());
     expect(screen.getByRole<HTMLButtonElement>('button', { name: /Consensus/ }).disabled).toBe(true);

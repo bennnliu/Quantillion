@@ -48,6 +48,12 @@ async function type(game: GameController, text: string) {
   await flush();
 }
 
+/** A clock that a change of the system time does not move. */
+const steady = () => {
+  const start = performance.now();
+  return () => T0 + performance.now() - start;
+};
+
 const sent = (server: FakeServer, action: string) => server.requests.filter((r) => r.path.endsWith(action));
 const answers = (server: FakeServer) => sent(server, '/answer').map((r) => r.body as AnswerRequest);
 const isAnswer = (r: TransportRequest) => r.path.endsWith('/answer');
@@ -137,12 +143,15 @@ describe('answering', () => {
     expect(resultOf(state())).toMatchObject({ tier: 'darkpool', typed: 'Port Louis' });
   });
 
-  it('nudges on an empty box without a request', async () => {
-    const { game, state, server } = await inRound();
-    await type(game, '   ');
-    expect(state()).toMatchObject({ nudge: 1, feedback: { kind: 'none' } });
-    expect(answers(server)).toHaveLength(0);
-  });
+  it.each(['   ', '\u200b\u200b', ' \u200d\ufeff\u3164'])(
+    'nudges on an empty box without a request (%j)',
+    async (text) => {
+      const { game, state, server } = await inRound();
+      await type(game, text);
+      expect(state()).toMatchObject({ nudge: 1, feedback: { kind: 'none' } });
+      expect(answers(server)).toHaveLength(0);
+    },
+  );
 
   it('confirms a suggestion with Enter', async () => {
     const { game, state, server } = await inRound();
@@ -245,6 +254,82 @@ describe('zero', () => {
     await flush(600);
     expect(sent(server, '/close')).toHaveLength(1);
     expect(state().phase).toBe('reveal');
+  });
+});
+
+describe('the device clock', () => {
+  const step = (ms: number) => vi.setSystemTime(Date.now() + ms);
+
+  it.each([600_000, -600_000, -30_000])('may be moved by %i ms in the middle of a round', async (ms) => {
+    // The server keeps its own time.
+    const { game, state, server } = await inRound({ now: steady() });
+    game.setInput('half typ');
+    step(ms);
+    document.dispatchEvent(new Event('visibilitychange'));
+    await flush(14_000);
+    expect(state()).toMatchObject({ phase: 'answering', input: 'half typ' });
+    expect(state().run!.current!.deadlineAt - game.serverNow()).toBeCloseTo(1_000, 0);
+    expect(answers(server)).toHaveLength(0);
+    await flush(1_000);
+    expect(state().phase).toBe('reveal');
+  });
+
+  it('asks for the time after a sleep and catches up', async () => {
+    const { state, server } = await inRound();
+    // The page's own clock stands still while the device sleeps; Date and the server go on.
+    step(12_000);
+    await flush(250);
+    expect(sent(server, '/health')).toHaveLength(1);
+    await flush(2_700);
+    expect(state().phase).toBe('answering');
+    await flush(100);
+    expect(state().phase).toBe('reveal');
+  });
+});
+
+describe('the server has the last word on zero', () => {
+  /** The first reply is slow one way, so the estimate runs ahead of the server. */
+  async function ahead(ms: number) {
+    const game = await inRound();
+    game.server.skew = -ms;
+    return game;
+  }
+
+  it('goes on with the round when a close comes far too early', async () => {
+    const { state, server, input } = await ahead(8_000);
+    await flush(15_000);
+    expect(sent(server, '/close')).toHaveLength(1);
+    expect(state()).toMatchObject({ phase: 'answering', round: 3 });
+    expect(document.activeElement).toBe(input);
+    await flush(7_900);
+    expect(state().phase).toBe('answering');
+    await flush(100);
+    expect(sent(server, '/close')).toHaveLength(2);
+    expect(state().phase).toBe('reveal');
+  });
+
+  it('does not lock in half a word, and keeps it in the box', async () => {
+    const { game, state, server } = await ahead(8_000);
+    game.setInput('Lima');
+    await flush(15_000);
+    expect(answers(server)).toHaveLength(1);
+    expect(state()).toMatchObject({ phase: 'answering', input: 'Lima', pending: null });
+    await flush(8_000);
+    expect(resultOf(state())?.answer?.display).toBe('Lima');
+  });
+
+  it('waits quietly when it is only a moment early', async () => {
+    const { game, state, server } = await ahead(300);
+    game.setInput('Lima');
+    const phases = new Set<string>();
+    await flush(14_999);
+    game.subscribe(() => phases.add(state().phase));
+    await flush(1);
+    expect(state().phase).toBe('closing');
+    await flush(400);
+    expect(answers(server)).toHaveLength(2);
+    expect(resultOf(state())?.answer?.display).toBe('Lima');
+    expect([...phases]).toEqual(['closing', 'reveal']);
   });
 });
 
@@ -355,6 +440,31 @@ describe('network trouble', () => {
     expect(resultOf(state())?.tier).toBe('none');
   });
 
+  it('keeps the banner while RETRY is on its way, and lets Enter press it', async () => {
+    const { game, state, server } = await inRound({ fault: (r) => (r.path === '/session' ? undefined : 'network') });
+    await type(game, 'cairo');
+    await flush(17_500);
+    server.fault = () => 'hang';
+    const before = server.requests.length;
+    game.submit();
+    game.submit();
+    expect(state()).toMatchObject({ net: 'down', reconnecting: true });
+    expect(server.requests).toHaveLength(before + 1);
+    await flush(8_000);
+    expect(state()).toMatchObject({ net: 'down', reconnecting: false });
+  });
+
+  it('gives the focus back when a start fails', async () => {
+    const { game, state, input } = await boot({ fault: (r) => (r.path === '/runs' ? 'network' : undefined) });
+    const button = document.body.appendChild(document.createElement('button'));
+    button.focus();
+    game.start();
+    expect(document.activeElement).toBe(input);
+    await flush();
+    expect(state()).toMatchObject({ phase: 'landing', error: 'start' });
+    expect(document.activeElement).toBe(button);
+  });
+
   it('settles again when the retry finds the round still open', async () => {
     const { game, state, server } = await inRound({ fault: (r) => (isAnswer(r) ? 'network' : undefined) });
     await type(game, 'cairo');
@@ -375,6 +485,7 @@ describe('network trouble', () => {
     expect(state()).toMatchObject({ phase: 'reveal', round: 3 });
     expect(resultOf(state())?.answer?.display).toBe('Lima');
     await other('4/start', {});
+    server.skew += 30_000;
     await other('4/close', {});
     await flush(500);
     game.advance();
@@ -397,6 +508,60 @@ describe('network trouble', () => {
     expect(state().offline).toBe(true);
     window.dispatchEvent(new Event('online'));
     expect(state().offline).toBe(false);
+  });
+});
+
+describe('a sheet that is gone', () => {
+  const FINISHED = { done: ['edge', 'edge', 'edge', 'edge', 'edge', 'edge', 'edge'] } satisfies FakeOptions;
+
+  it.each(['submit', 'next', 'retry'] as const)('says so after %s', async (action) => {
+    const { game, state, server, input } = await inRound();
+    if (action === 'next') {
+      await type(game, 'paris');
+      await flush(400);
+      game.revealDone();
+    }
+    if (action === 'retry') {
+      server.fault = () => 'network';
+      await flush(20_000);
+      expect(state().net).toBe('down');
+      server.fault = undefined;
+    }
+    server.forget();
+    if (action === 'submit') await type(game, 'paris');
+    if (action === 'next') game.advance();
+    if (action === 'retry') game.retry();
+    await flush();
+    expect(state()).toMatchObject({ phase: 'landing', notice: 'lost' });
+    expect(document.activeElement).not.toBe(input);
+    game.start();
+    await flush();
+    expect(state()).toMatchObject({ phase: 'countdown', notice: null });
+  });
+
+  it('says so when the answers of a finished sheet cannot be found', async () => {
+    const { game, state, server } = await boot(FINISHED);
+    server.forget();
+    await expect(game.loadSheet(0)).rejects.toMatchObject({ code: 'NOT_FOUND' });
+    await flush();
+    expect(state()).toMatchObject({ phase: 'landing', notice: 'lost' });
+  });
+
+  it('says that midnight has passed when practice is asked for on the old results', async () => {
+    const { game, state } = await boot(FINISHED);
+    await flush(nextResetAt(T0) - T0 + 100);
+    game.practice();
+    await flush();
+    expect(state()).toMatchObject({ phase: 'landing', notice: 'newDay', day: { sheetNo: 13 } });
+  });
+
+  it('says nothing on an ordinary visit or when the new sheet was asked for', async () => {
+    const { game, state } = await boot(FINISHED);
+    expect(state().notice).toBeNull();
+    await flush(nextResetAt(T0) - T0 + 100);
+    game.reload();
+    await flush();
+    expect(state()).toMatchObject({ phase: 'landing', notice: null });
   });
 });
 

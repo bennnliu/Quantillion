@@ -19,20 +19,19 @@ const DEPTH = [0, 1, 1.05, 1, 0.95, 1.25, 0.8];
 export interface StrokeSpec {
   def: TierDef;
   seed: string;
-  /** CSS px: the stroke itself, the free run past its end, and the canvas height. */
+  /** CSS px: the stroke itself and the canvas height. */
   length: number;
-  spill: number;
   height: number;
   dpr: number;
 }
 
 /**
  * One pull of a flat brush in the tier's own pigment, mixed like the towers (art/wash.ts): density per pixel,
- * colour = pigment ^ density, a dark rim where the paint dried and a dry end. The Fat Tail grows fatter toward its
- * end and runs out into the warm sky.
+ * colour = pigment ^ density, a dark rim where the paint dried and a dry end. The Fat Tail grows a little fatter and
+ * turns warm toward its end. No paint lies past `length`: the end is a reading.
  */
-export function paintStroke(canvas: HTMLCanvasElement, { def, seed, length, spill, height, dpr }: StrokeSpec) {
-  const w = Math.round((length + spill) * dpr);
+export function paintStroke(canvas: HTMLCanvasElement, { def, seed, length, height, dpr }: StrokeSpec) {
+  const w = Math.round(length * dpr);
   const h = Math.round(height * dpr);
   canvas.width = w;
   canvas.height = h;
@@ -53,26 +52,23 @@ export function paintStroke(canvas: HTMLCanvasElement, { def, seed, length, spil
     const x = (i + 0.5) / dpr;
     const f = x / Math.max(1, length);
     const tail = ft ? clamp((f - 0.62) / 0.38, 0, 1.2) : 0;
-    const half = ft ? 5 + (mid - 9) * tail ** 1.7 : 5.5;
-    const sway = (at(A, x * 0.22 + ox, oy) - 0.5) * 3.2;
+    const half = ft ? 2.6 + 3 * tail ** 1.7 : 2.9;
+    const sway = (at(A, x * 0.22 + ox, oy) - 0.5) * 1.8;
     for (let j = 0; j < h; j++) {
       const y = (j + 0.5) / dpr;
       const n = at(A, x * 1.3 + ox, y * 1.7 + oy) - 0.5;
       const m = at(B, x * 0.5 + oy, y * 0.8 + ox);
       const grain = at(G, x * 1.9, y * 1.9);
       // Distance to the edge of the paint, bent by the paper.
-      const rough = ft ? 3 + tail * 13 : 3.2;
+      const rough = ft ? 1.8 + tail * 3 : 1.9;
       const dy = half - Math.abs(y - mid - sway) + n * rough;
-      // The warm end dries as a rounded puddle; the others stop where the brush lifts.
-      const bow = ((y - mid) / mid) ** 2 * 26;
-      const dEnd = (ft ? length + spill * 0.8 - bow : length - 3) - x + n * (ft ? 46 : 12);
-      const d = Math.min(dy, dEnd * (ft ? 0.4 : 0.8), x + 2 + n * 5);
+      const d = Math.min(dy, (length - x) * 1.6, x + 2 + n * 3);
       if (d <= 0) continue;
       // Streaks left by the bristles get longer toward the dry end.
       const bristle = 0.75 * streak(G, x * 0.06 + ox, y * 0.9 + oy) + 0.25 * grain;
-      const dry = ft ? 0 : clamp(1 - (length - x) / 90, 0, 1) * 0.56;
+      const dry = ft ? 0 : clamp(1 - (length - x) / 60, 0, 1) * 0.42;
       const hold = dry === 0 ? 1 : clamp((bristle - dry) * 7 + 0.5, 0, 1);
-      const rim = Math.exp(-d * 1.1) * 0.55;
+      const rim = Math.exp(-d * 1.6) * 0.45;
       let v = depth * (0.62 + 0.62 * m + rim) + (grain - 0.5) * 0.22;
       const k = clamp(f * 0.9 + (m - 0.5) * 0.9, 0, 1);
       const q = clamp((at(B, x * 0.33 + 90, y * 0.6 + oy) - 0.52) * 3.4, 0, 0.75);

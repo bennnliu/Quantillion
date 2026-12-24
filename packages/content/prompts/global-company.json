@@ -4,7 +4,7 @@
   "text": "Name a listed company based outside the United States.",
   "label": "Non-US company",
   "category": "Equities",
-  "scope": "Our list of about 1,300 of the largest and best-known listed companies headquartered outside the US, as of 30 Nov 2026.",
+  "scope": "About 1,300 large or well-known listed companies with headquarters outside the US.",
   "asOf": "2026-11-30",
   "difficulty": 1,
   "target": 350,
@@ -265,7 +265,7 @@
     },
     {
       "display": "JD.com",
-      "aliases": ["jingdong"],
+      "aliases": ["jingdong", "jd"],
       "tier": "offindex"
     },
     {
@@ -305,7 +305,7 @@
     },
     {
       "display": "Richemont",
-      "aliases": ["compagnie financiere richemont", "cfr"],
+      "aliases": ["compagnie financiere richemont", "cfr", "cartier"],
       "tier": "offindex"
     },
     {
@@ -446,7 +446,7 @@
     },
     {
       "display": "AstraZeneca",
-      "aliases": ["azn"],
+      "aliases": ["azn", "az"],
       "tier": "offindex"
     },
     {
@@ -688,7 +688,8 @@
     },
     {
       "display": "Pernod Ricard",
-      "tier": "edge"
+      "tier": "edge",
+      "aliases": ["pernod"]
     },
     {
       "display": "Publicis",
@@ -1347,11 +1348,6 @@
       "tier": "edge"
     },
     {
-      "display": "Seagate",
-      "aliases": ["stx"],
-      "tier": "edge"
-    },
-    {
       "display": "Sharp",
       "tier": "edge"
     },
@@ -1420,7 +1416,7 @@
     },
     {
       "display": "London Stock Exchange Group",
-      "aliases": ["lseg"],
+      "aliases": ["lseg", "lse"],
       "tier": "edge"
     },
     {
@@ -1634,19 +1630,452 @@
     {
       "display": "Lindt",
       "aliases": ["lindt and sprungli"],
-      "noFuzzy": true
+      "noFuzzy": true,
+      "tier": "edge"
+    },
+    {
+      "display": "Christian Dior",
+      "aliases": ["dior"],
+      "tier": "edge"
+    },
+    {
+      "display": "ASUS",
+      "aliases": ["asustek"],
+      "tier": "edge"
+    },
+    {
+      "display": "Acer",
+      "tier": "edge"
+    },
+    {
+      "display": "ASOS",
+      "tier": "edge"
+    },
+    {
+      "display": "Dr. Martens",
+      "aliases": ["dr martens", "doc martens"],
+      "tier": "edge"
+    },
+    {
+      "display": "Samsonite",
+      "tier": "edge"
+    },
+    {
+      "display": "Alstom",
+      "tier": "edge"
+    },
+    {
+      "display": "BioNTech",
+      "tier": "edge"
+    },
+    {
+      "display": "ABN AMRO",
+      "tier": "edge"
+    },
+    {
+      "display": "Adani Enterprises",
+      "aliases": ["adani"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air China",
+      "tier": "edge"
+    },
+    {
+      "display": "Anglo American",
+      "aliases": ["aal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Asics",
+      "tier": "edge"
+    },
+    {
+      "display": "Axis Bank",
+      "tier": "edge"
+    },
+    {
+      "display": "Birkenstock",
+      "tier": "edge"
+    },
+    {
+      "display": "Bilibili",
+      "tier": "edge"
+    },
+    {
+      "display": "Bombardier",
+      "tier": "edge"
+    },
+    {
+      "display": "Borussia Dortmund",
+      "aliases": ["bvb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canadian National Railway",
+      "aliases": ["cn rail", "cnr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canadian Tire",
+      "tier": "edge"
+    },
+    {
+      "display": "Capcom",
+      "tier": "edge"
+    },
+    {
+      "display": "CK Hutchison",
+      "aliases": ["hutchison"],
+      "tier": "edge"
+    },
+    {
+      "display": "CRH",
+      "tier": "edge"
+    },
+    {
+      "display": "Delivery Hero",
+      "tier": "edge"
+    },
+    {
+      "display": "Seiko Epson",
+      "aliases": ["epson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fortescue",
+      "aliases": ["fmg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Greggs",
+      "tier": "edge"
+    },
+    {
+      "display": "Grupo Bimbo",
+      "aliases": ["bimbo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hanwha Aerospace",
+      "aliases": ["hanwha"],
+      "tier": "edge"
+    },
+    {
+      "display": "HKEX",
+      "aliases": ["hong kong exchanges", "hong kong exchanges and clearing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hybe",
+      "tier": "edge"
+    },
+    {
+      "display": "InterContinental Hotels Group",
+      "aliases": ["ihg", "ihg hotels and resorts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Japan Tobacco",
+      "aliases": ["jt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Juventus",
+      "tier": "edge"
+    },
+    {
+      "display": "Julius Baer",
+      "tier": "edge"
+    },
+    {
+      "display": "Kikkoman",
+      "tier": "edge"
+    },
+    {
+      "display": "Kubota",
+      "tier": "edge"
+    },
+    {
+      "display": "Loblaw",
+      "aliases": ["loblaws"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lukoil",
+      "tier": "edge"
+    },
+    {
+      "display": "Maruti Suzuki",
+      "aliases": ["maruti"],
+      "tier": "edge"
+    },
+    {
+      "display": "Merck KGaA",
+      "aliases": ["merck", "merck germany"],
+      "tier": "edge"
+    },
+    {
+      "display": "MTR",
+      "aliases": ["mtr corporation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mahindra & Mahindra",
+      "aliases": ["mahindra"],
+      "tier": "edge"
+    },
+    {
+      "display": "Medtronic",
+      "tier": "edge"
+    },
+    {
+      "display": "OCBC",
+      "tier": "edge"
+    },
+    {
+      "display": "United Overseas Bank",
+      "aliases": ["uob"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ocado",
+      "tier": "edge"
+    },
+    {
+      "display": "On Holding",
+      "aliases": ["on running", "on"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oriental Land",
+      "tier": "edge"
+    },
+    {
+      "display": "Pearson",
+      "aliases": ["pson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pirelli",
+      "tier": "edge"
+    },
+    {
+      "display": "Pop Mart",
+      "tier": "edge"
+    },
+    {
+      "display": "Recruit",
+      "tier": "edge"
+    },
+    {
+      "display": "Saint-Gobain",
+      "aliases": ["saint gobain"],
+      "tier": "edge"
+    },
+    {
+      "display": "SMIC",
+      "aliases": ["semiconductor manufacturing international"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sberbank",
+      "tier": "edge"
+    },
+    {
+      "display": "Sega Sammy",
+      "aliases": ["sega"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seven & i",
+      "aliases": ["seven and i", "7-eleven", "seven eleven"],
+      "tier": "edge"
+    },
+    {
+      "display": "Singtel",
+      "aliases": ["singapore telecommunications"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sodexo",
+      "tier": "edge"
+    },
+    {
+      "display": "Square Enix",
+      "tier": "edge"
+    },
+    {
+      "display": "Swisscom",
+      "tier": "edge"
+    },
+    {
+      "display": "Telus",
+      "tier": "edge"
+    },
+    {
+      "display": "Turkish Airlines",
+      "aliases": ["thy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Weibo",
+      "tier": "edge"
+    },
+    {
+      "display": "Wizz Air",
+      "tier": "edge"
+    },
+    {
+      "display": "Xero",
+      "tier": "edge"
+    },
+    {
+      "display": "Yamaha Motor",
+      "tier": "edge"
+    },
+    {
+      "display": "Yandex",
+      "tier": "edge"
+    },
+    {
+      "display": "ZTE",
+      "tier": "edge"
+    },
+    {
+      "display": "ANA",
+      "aliases": ["all nippon airways"],
+      "tier": "edge"
+    },
+    {
+      "display": "AkzoNobel",
+      "aliases": ["akzo"],
+      "tier": "edge"
+    },
+    {
+      "display": "KPN",
+      "tier": "edge"
+    },
+    {
+      "display": "Chow Tai Fook",
+      "tier": "edge"
+    },
+    {
+      "display": "Wix",
+      "tier": "edge"
+    },
+    {
+      "display": "Check Point",
+      "aliases": ["check point software"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aon",
+      "tier": "edge"
+    },
+    {
+      "display": "Jet2",
+      "tier": "edge"
+    },
+    {
+      "display": "Haier",
+      "aliases": ["haier smart home"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kingfisher",
+      "aliases": ["kgf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coles",
+      "tier": "edge"
+    },
+    {
+      "display": "MTN",
+      "tier": "edge"
+    },
+    {
+      "display": "Shoprite",
+      "tier": "edge"
+    },
+    {
+      "display": "Rosneft",
+      "tier": "edge"
+    },
+    {
+      "display": "Japan Post",
+      "tier": "edge"
+    },
+    {
+      "display": "Epiroc",
+      "tier": "edge"
+    },
+    {
+      "display": "Nexon",
+      "tier": "edge"
+    },
+    {
+      "display": "Wesfarmers",
+      "aliases": ["bunnings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Murata",
+      "aliases": ["murata manufacturing"],
+      "tier": "edge"
+    },
+    {
+      "display": "TDK",
+      "tier": "edge"
+    },
+    {
+      "display": "NEC",
+      "tier": "edge"
+    },
+    {
+      "display": "Ricoh",
+      "tier": "edge"
+    },
+    {
+      "display": "Isuzu",
+      "tier": "edge"
+    },
+    {
+      "display": "Mitsubishi Motors",
+      "tier": "edge"
+    },
+    {
+      "display": "Korean Air",
+      "tier": "edge"
+    },
+    {
+      "display": "KB Financial",
+      "aliases": ["kb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eternal",
+      "aliases": ["zomato"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jollibee",
+      "tier": "edge"
+    },
+    {
+      "display": "Vedanta",
+      "tier": "edge"
     }
   ],
   "tail": [
     "Chubb",
-    "Medtronic",
     "Eaton",
     "3i|iii",
     "Aberdeen Group|abdn",
     "Admiral Group|admiral|adm",
     "Airtel Africa|aaf",
     "Alliance Witan|alw",
-    "Anglo American|aal",
     "Antofagasta|anto",
     "Autotrader|auto trader",
     "Babcock International|babcock",
@@ -1668,18 +2097,15 @@
     "Hiscox",
     "Howdens|howdens joinery",
     "ICG|intermediate capital group",
-    "InterContinental Hotels Group|ihg|ihg hotels and resorts",
     "IMI",
     "Informa",
     "Intertek",
     "Investec",
     "Lion Finance Group|bank of georgia",
-    "Kingfisher|kgf",
     "Land Securities|landsec",
     "LondonMetric",
     "Melrose|melrose industries",
     "Metlen|metlen energy and metals",
-    "Pearson|pson",
     "Pershing Square Holdings|psh",
     "Persimmon",
     "Polar Capital Technology Trust",
@@ -1704,7 +2130,6 @@
     "Fresenius Medical Care",
     "GEA|gea group",
     "Hannover Re",
-    "Merck KGaA|merck|merck germany",
     "MTU Aero Engines|mtu",
     "Qiagen",
     "Scout24",
@@ -1717,7 +2142,6 @@
     "Bilfinger",
     "Carl Zeiss Meditec|zeiss",
     "CTS Eventim|eventim",
-    "Delivery Hero",
     "Evonik",
     "Evotec",
     "Fraport",
@@ -1751,7 +2175,6 @@
     "Eurofins|eurofins scientific",
     "Euronext",
     "Legrand",
-    "Saint-Gobain|saint gobain",
     "Unibail-Rodamco-Westfield|unibail",
     "Veolia",
     "Arkema",
@@ -1763,24 +2186,19 @@
     "Rémy Cointreau|remy martin",
     "Rexel",
     "Sartorius Stedim Biotech|sartorius",
-    "Sodexo",
     "Soitec",
     "Valeo",
-    "ABN AMRO",
     "Aegon",
-    "AkzoNobel|akzo",
-    "ASM International",
+    "ASM International|asm",
     "ASR Nederland",
     "BE Semiconductor|besi",
     "DSM-Firmenich|dsm|firmenich",
     "Exor",
     "IMCD",
-    "KPN",
     "NN Group",
     "Randstad",
     "Wolters Kluwer",
     "Lonza",
-    "Swisscom",
     "Givaudan",
     "Alcon",
     "Sika",
@@ -1846,7 +2264,6 @@
     "Alfa Laval",
     "Assa Abloy",
     "Boliden",
-    "Epiroc",
     "EQT",
     "Essity",
     "Evolution AB|evolution gaming|evolution",
@@ -1976,10 +2393,6 @@
     "Immofinanz",
     "Strabag",
     "DO & CO",
-    "ANA|all nippon airways",
-    "Isuzu",
-    "Mitsubishi Motors",
-    "Yamaha Motor",
     "Aozora Bank",
     "Fukuoka Financial",
     "Resona",
@@ -2014,24 +2427,17 @@
     "Kioxia",
     "Lasertec",
     "MinebeaMitsumi",
-    "Murata|murata manufacturing",
-    "NEC",
     "Omron",
     "Renesas",
-    "Ricoh",
     "Rohm",
     "SCREEN Holdings|screen",
-    "Seiko Epson|epson",
     "Socionext",
     "Taiyo Yuden",
-    "TDK",
     "Yaskawa",
     "Yokogawa",
     "Chubu Electric",
     "Kansai Electric",
     "Ajinomoto",
-    "Japan Tobacco|jt",
-    "Kikkoman",
     "Meiji",
     "NH Foods|nippon ham",
     "Nichirei",
@@ -2056,7 +2462,6 @@
     "IHI",
     "Japan Steel Works",
     "JTEKT",
-    "Kubota",
     "Mitsubishi Heavy Industries",
     "NSK",
     "NTN",
@@ -2107,7 +2512,6 @@
     "J. Front Retailing",
     "Nitori",
     "Pan Pacific International|don quijote",
-    "Seven & i|seven and i|7-eleven|seven eleven",
     "Takashimaya",
     "ZOZO",
     "Yokohama Rubber",
@@ -2116,14 +2520,10 @@
     "CyberAgent",
     "DeNA",
     "Dentsu",
-    "Japan Post",
     "LY Corporation|line yahoo|z holdings",
     "Mercari",
     "M3",
-    "Nexon",
     "Nomura Research Institute",
-    "Oriental Land",
-    "Recruit",
     "Secom",
     "SHIFT",
     "Toho",
@@ -2157,9 +2557,7 @@
     "CK Asset",
     "China Resources Mixc Lifestyle",
     "Wharf REIC|wharf",
-    "CK Hutchison|hutchison",
-    "Galaxy Entertainment",
-    "MTR|mtr corporation",
+    "Galaxy Entertainment|galaxy",
     "Alibaba Health",
     "CITIC",
     "BYD Electronic",
@@ -2174,7 +2572,6 @@
     "Zhongsheng",
     "CNOOC",
     "Xinyi Solar",
-    "SMIC|semiconductor manufacturing international",
     "Hengan",
     "China Shenhua|shenhua energy",
     "CSPC",
@@ -2183,7 +2580,6 @@
     "China Hongqiao",
     "Budweiser APAC|budweiser brewing apac",
     "Sands China",
-    "Chow Tai Fook",
     "Anta|anta sports",
     "ZTO Express",
     "WuXi Biologics",
@@ -2196,11 +2592,8 @@
     "Zijin Mining",
     "Hansoh",
     "JD Health",
-    "Haier|haier smart home",
     "Haidilao",
     "Nongfu Spring",
-    "Pop Mart",
-    "HKEX|hong kong exchanges|hong kong exchanges and clearing",
     "BOC Hong Kong",
     "China Merchants Bank|cmb",
     "Bank of Communications|bocom",
@@ -2261,23 +2654,19 @@
     "Hana Financial",
     "Hankook Tire|hankook",
     "Hanmi Pharm",
-    "Hanwha Aerospace|hanwha",
     "Hanwha Ocean",
     "HD Hyundai",
     "HD Hyundai Heavy Industries|hyundai heavy",
     "HMM",
-    "Hybe",
     "Hyundai Engineering & Construction|hyundai e&c",
     "Hyundai Glovis",
     "Hyundai Mobis",
     "Hyundai Steel",
     "Industrial Bank of Korea",
     "KakaoBank",
-    "KB Financial|kb",
     "KEPCO|korea electric power",
     "Korea Gas",
     "Korea Zinc",
-    "Korean Air",
     "Krafton",
     "KT",
     "KT&G",
@@ -2306,11 +2695,9 @@
     "SK Telecom",
     "S-Oil|s oil",
     "Woori Financial|woori",
-    "Adani Enterprises|adani",
     "Adani Ports",
     "Apollo Hospitals",
     "Asian Paints",
-    "Axis Bank",
     "Bajaj Auto",
     "Bajaj Finance",
     "Bajaj Finserv",
@@ -2319,7 +2706,6 @@
     "Coal India",
     "Dr. Reddy's Laboratories|dr reddys",
     "Eicher Motors|royal enfield",
-    "Eternal|zomato",
     "Grasim",
     "HDFC Life",
     "Hindalco",
@@ -2329,8 +2715,6 @@
     "Jio Financial",
     "JSW Steel",
     "Kotak Mahindra Bank|kotak",
-    "Mahindra & Mahindra|mahindra",
-    "Maruti Suzuki|maruti",
     "Max Healthcare",
     "Nestlé India",
     "NTPC",
@@ -2344,10 +2728,7 @@
     "Trent",
     "UltraTech Cement",
     "Jio Platforms|jio",
-    "OCBC",
-    "United Overseas Bank|uob",
     "Singapore Exchange|sgx",
-    "Singtel|singapore telecommunications",
     "ST Engineering|singapore technologies engineering",
     "CapitaLand|capitaland investment",
     "CapitaLand Ascendas REIT",
@@ -2381,13 +2762,11 @@
     "Thai Union",
     "True Corporation|true",
     "Agnico Eagle|agnico",
-    "BCE|bell canada",
+    "BCE|bell canada|bell",
     "CAE",
     "Cameco",
-    "Canadian National Railway|cn rail|cnr",
-    "Canadian Natural Resources|cnq",
+    "Canadian Natural Resources|cnq|canadian natural",
     "Canadian Pacific Kansas City|cpkc|canadian pacific",
-    "Canadian Tire",
     "CCL Industries",
     "Celestica",
     "Cenovus",
@@ -2406,7 +2785,6 @@
     "Imperial Oil",
     "Intact Financial|intact",
     "Kinross",
-    "Loblaw|loblaws",
     "Magna",
     "Metro Inc|metro",
     "National Bank of Canada",
@@ -2417,19 +2795,16 @@
     "Sun Life",
     "TC Energy|transcanada",
     "Teck|teck resources",
-    "Telus",
     "Tourmaline",
     "Waste Connections",
-    "Wheaton Precious Metals",
+    "Wheaton Precious Metals|wheaton",
     "WSP",
     "Aristocrat|aristocrat leisure",
     "Brambles",
     "CAR Group|carsales",
     "Cochlear",
-    "Coles",
     "Computershare",
     "Evolution Mining",
-    "Fortescue|fmg",
     "Fisher & Paykel Healthcare|fisher and paykel",
     "Goodman",
     "Insurance Australia Group",
@@ -2449,11 +2824,9 @@
     "Soul Patts|washington h soul pattinson",
     "Santos",
     "Transurban",
-    "Wesfarmers|bunnings",
     "Woodside",
-    "Xero",
     "Absa",
-    "AngloGold Ashanti",
+    "AngloGold Ashanti|anglogold",
     "Aspen Pharmacare",
     "Bidcorp",
     "Bidvest",
@@ -2461,11 +2834,10 @@
     "Clicks",
     "Discovery Ltd|discovery",
     "Exxaro",
-    "FirstRand",
+    "FirstRand|fnb",
     "Gold Fields",
     "Growthpoint",
     "Implats|impala platinum",
-    "MTN",
     "Mr Price",
     "Mondi",
     "Nedbank",
@@ -2476,7 +2848,6 @@
     "Remgro",
     "Sanlam",
     "Sasol",
-    "Shoprite",
     "Valterra Platinum|anglo american platinum|amplats",
     "Vodacom",
     "BTG Pactual",
@@ -2498,8 +2869,7 @@
     "Azul",
     "Grupo México|grupo mexico",
     "Walmex|walmart de mexico",
-    "FEMSA",
-    "Grupo Bimbo|bimbo",
+    "FEMSA|oxxo",
     "Banorte",
     "Arca Continental",
     "Coca-Cola FEMSA",
@@ -2533,41 +2903,18 @@
     "Almarai",
     "Kingdom Holding",
     "International Holding Company|ihc",
-    "Bombardier",
     "Kerry Group",
     "Bank of Ireland",
     "AIB|allied irish banks",
-    "CRH",
-    "Greggs",
     "Taylor Wimpey",
     "Berkeley Group|berkeley",
-    "Ocado",
     "Adecco",
     "Barry Callebaut",
-    "Julius Baer",
-    "On Holding|on running|on",
-    "Birkenstock",
-    "Juventus",
-    "Borussia Dortmund|bvb",
     "Securitas",
     "YPF",
     "Globant",
-    "Asics",
-    "Square Enix",
-    "Capcom",
-    "Sega Sammy|sega",
-    "Bilibili",
-    "Weibo",
     "Vipshop",
-    "ZTE",
-    "Air China",
     "Ferragamo|salvatore ferragamo",
-    "Pirelli",
-    "Rosneft",
-    "Lukoil",
-    "Sberbank",
-    "Yandex",
-    "Turkish Airlines|thy",
     "Koç Holding|koc",
     "Emaar|emaar properties",
     "e&|etisalat",
@@ -2577,13 +2924,10 @@
     "SQM",
     "LATAM Airlines|latam",
     "Pick n Pay",
-    "Vedanta",
     "Tata Power",
     "Paytm|one97",
     "Vodafone Idea",
     "Garuda Indonesia|garuda",
-    "Check Point|check point software",
-    "Wix",
     "monday.com|monday",
     "Rightmove",
     "Unite Group|unite",
@@ -2592,13 +2936,9 @@
     "Ithaca Energy",
     "Balfour Beatty",
     "Trustpilot",
-    "Wizz Air",
-    "Jet2",
     "Malayan Banking|maybank",
     "Bank Central Asia|bca",
-    "Jollibee",
     "San Miguel",
-    "Aon",
     "NXP|nxp semiconductors|nxpi",
     "Johnson Controls|jci",
     "TE Connectivity",
@@ -2606,19 +2946,78 @@
     "Willis Towers Watson|wtw|willis",
     "Aptiv",
     "LyondellBasell",
-    "Smurfit Westrock|smurfit kappa",
+    "Smurfit Westrock|smurfit kappa|smurfit",
     "Steris",
     "Allegion",
     "Arch Capital",
     "Everest Group|everest",
     "Kokusai Electric",
     "Lundbeck",
-    "Signify"
+    "Signify",
+    "Dassault Aviation",
+    "Tencent Music|tencent music entertainment|tme",
+    "HTC",
+    "JD Wetherspoon|wetherspoon|wetherspoons",
+    "Fever-Tree",
+    "GoTo|gojek|tokopedia",
+    "AirAsia",
+    "Shimano",
+    "Citizen Watch|citizen",
+    "Mizuno",
+    "Hapag-Lloyd|hapag",
+    "Proximus",
+    "Galapagos",
+    "Jerónimo Martins",
+    "EDP|energias de portugal",
+    "Galp|galp energia",
+    "Millennium BCP|banco comercial portugues|bcp",
+    "Alpha Bank",
+    "Eurobank",
+    "OTP Bank|otp",
+    "MOL Group|mol hungary",
+    "Gedeon Richter|richter",
+    "ČEZ",
+    "Kingspan",
+    "ICON plc|icon",
+    "Jazz Pharmaceuticals|jazz",
+    "Canopy Growth",
+    "Ivanhoe Mines|ivanhoe",
+    "WiseTech Global|wisetech",
+    "Fonterra",
+    "a2 Milk",
+    "Vinamilk",
+    "VinFast",
+    "Vietcombank",
+    "BDO Unibank|bdo",
+    "Telkom Indonesia|telkom",
+    "Bank Rakyat Indonesia|bri",
+    "Qatar National Bank|qnb",
+    "Commercial International Bank|cib egypt",
+    "Equity Group|equity bank",
+    "Grupo Galicia|galicia|banco galicia",
+    "Falabella",
+    "Bancolombia|grupo cibest",
+    "Credicorp",
+    "Copa Airlines|copa",
+    "PagBank|pagseguro",
+    "StoneCo|stone",
+    "XP Inc.|xp investimentos|xp",
+    "CSN|companhia siderurgica nacional",
+    "Swire Pacific|swire",
+    "Mizrahi Tefahot"
   ],
   "ambiguous": [
     {
       "text": "Tata",
       "answers": ["tata-consultancy-services", "tata-motors", "tata-steel"]
+    },
+    {
+      "text": "Bajaj",
+      "answers": ["bajaj-finance", "bajaj-auto", "bajaj-finserv"]
+    },
+    {
+      "text": "Dassault",
+      "answers": ["dassault-systemes", "dassault-aviation"]
     }
   ],
   "notes": "Snapshot merged from the listed index constituent pages and market-value lists. Head ranked by market value and household recognition. 'Outside the US' follows headquarters; Linde and Accenture are Irish-domiciled. Common group suffixes are stripped. Unlisted firms (Huawei, Trafigura, State Grid) left out. The list is far longer than the planned 350, so more real answers are accepted. Takeovers up to 30 Nov 2026 checked against the FTSE history, JPX delisting list and news: Schroders is out (delisted October 2026); Iveco, Intertek, Teck, Mediobanca and easyJet were still listed. Companies whose head office is in the US are out even with a foreign listing (Newmont, News Corp, ResMed, Block). Fat Tail sources: https://www.bloomberg.com/news/articles/2024-12-04/warhammer-maker-ascends-to-ftse-100-index-as-retailers-drop-out https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2024/ftse-uk-index-series-review-december-2024"

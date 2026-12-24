@@ -14,7 +14,7 @@ import {
   type RunRecord,
   TIERS,
 } from '@quantillion/shared';
-import { type IndexedAnswer, matchAnswer, normalize, type PromptIndex } from '../match';
+import { type IndexedAnswer, isBlank, matchAnswer, normalize, type PromptIndex } from '../match';
 import { RunError, type SubmitDeps, type Transition } from './types';
 
 /*
@@ -117,6 +117,11 @@ export function submitAnswer(
   }
   if (index.promptId !== round.promptId) {
     throw new Error(`submitAnswer: round ${n} uses prompt ${round.promptId}, got index ${index.promptId}`);
+  }
+
+  // Invisible characters get past the API's empty check. An empty box is not a guess, so it costs no attempt.
+  if (req.suggestionId === undefined && !req.final && isBlank(req.text)) {
+    return { ...unchanged(run), outcome: { status: 'unknown' } };
   }
 
   const verdict = judge(round, req, deps);

@@ -2,7 +2,7 @@ import { TIERS } from '@quantillion/shared';
 import { type CSSProperties, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { heroSize, revealMs, TowerHero } from '../../art';
 import { type GameActions, type GameState, resultOf } from '../../state';
-import { KeycapButton, Quoted, usePrefersReducedMotion } from '../../ui';
+import { KeycapButton, usePrefersReducedMotion } from '../../ui';
 import { useStageLayout } from '../Stage/layout';
 import { CountUp } from './CountUp';
 import { Reading } from './Reading';
@@ -20,8 +20,10 @@ const count = (n: number) => n.toLocaleString('en-US');
 /**
  * The verdict, in the Stage's `.stage-reveal` slot below the command strip.
  *
- * Wide: one band between the strip and the skyline, where the tower goes up.
- * Phone and keyboard layouts: TowerHero, the verdict, a gap for the Stage's mini skyline, and the button.
+ * Wide: one band between the strip and the skyline, where the tower goes up. The band is as low as the words allow,
+ * and the skyline takes the rest of the sheet.
+ * Phone and keyboard layouts: TowerHero as large as the window allows, the verdict and the button. There is no second,
+ * tiny skyline. What does not fit scrolls under the button.
  *
  * It owns the keys, the taps and the focus of the reveal while `screenOf(game)` is 'reveal'.
  */
@@ -131,10 +133,12 @@ export function RevealPanel({ game, actions }: RevealPanelProps) {
           <h2 className="rv-name">{def.name}</h2>
           <p className="t-verdict rv-line">{def.line}</p>
           {alias && display ? (
-            <p className="rv-note">
-              <Quoted>{alias}</Quoted> counts as {display}.
+            <p className="rv-note rv-alias">
+              “<bdi>{alias}</bdi>” counts as <bdi>{display}</bdi>.
             </p>
           ) : null}
+        </div>
+        <div className="rv-notes">
           {fact ? (
             <aside className="rv-fact" aria-label={`About ${display}`}>
               <p>{fact}</p>
@@ -153,35 +157,35 @@ export function RevealPanel({ game, actions }: RevealPanelProps) {
   );
 }
 
-/** Below this height of the 100 bps level a tower is no longer worth drawing at full detail. */
-const MIN_HERO = 50;
+/**
+ * Height of the 100 bps level for a cell of this size. It never looks at the tier: every tower of a window is drawn on
+ * the same scale, so a Fat Tail is always taller than a Dark Pool.
+ */
+export function heroHeight(width: number, height: number): number {
+  // Jsdom, or a sheet that is not laid out yet.
+  if (width <= 0 || height <= 0) return 0;
+  let h = Math.min(420, Math.max(128, Math.floor((height - 22) / 1.29)));
+  while (h > 128 && heroSize(h).w > width) h -= 2;
+  return h;
+}
 
-/** The new tower, as large as the free space allows. */
+/** The new tower. Its cell has a height that depends on the window alone (`--rv-hero` in reveal.css). */
 function Hero({ game, reduced, onDone }: { game: GameState; reduced: boolean; onDone: () => void }) {
   const cell = useRef<HTMLDivElement>(null);
   const [heightPx, setHeightPx] = useState(0);
   const result = resultOf(game);
-  const bps = result?.bps ?? 0;
   // A resumed or already finished reveal is drawn complete.
   const [animate] = useState(game.animating);
 
   useLayoutEffect(() => {
     const el = cell.current;
     if (!el) return;
-    const read = () => {
-      // The label above the roof has a fixed size: on a short phone it needs more than heroSize leaves.
-      const roof = Math.max(10, bps);
-      const cap = ((el.clientHeight - 18 - (roof === 100 ? 0 : 66)) / roof) * 100;
-      let h = Math.floor(Math.min(300, (el.clientHeight - 22) / 1.29, cap));
-      while (h >= MIN_HERO && heroSize(h).w > el.clientWidth) h -= 4;
-      // Too little room (landscape phones): the Stage's mini skyline shows the build alone.
-      setHeightPx(h >= MIN_HERO ? h : 0);
-    };
+    const read = () => setHeightPx(heroHeight(el.clientWidth, el.clientHeight));
     read();
     const ro = new ResizeObserver(read);
     ro.observe(el);
     return () => ro.disconnect();
-  }, [bps]);
+  }, []);
 
   return (
     <div className="rv-hero" ref={cell}>

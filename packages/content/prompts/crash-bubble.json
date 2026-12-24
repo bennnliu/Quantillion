@@ -4,7 +4,7 @@
   "text": "Name a market crash, panic or bubble.",
   "label": "Crash or bubble",
   "category": "History",
-  "scope": "Named historical episodes up to 30 Nov 2026. A year alone counts when that is how the event is known.",
+  "scope": "Named crashes, panics or bubbles. A year alone counts if that is the event's usual name.",
   "asOf": "2026-11-30",
   "difficulty": 2,
   "target": 75,
@@ -194,7 +194,7 @@
     },
     {
       "display": "Flash Crash",
-      "aliases": ["2010 flash crash", "2010", "may 2010", "flash crash of 2010"],
+      "aliases": ["2010 flash crash", "2010", "may 2010", "flash crash of 2010", "flash crash 2010"],
       "tier": "offindex"
     },
     {
@@ -400,12 +400,12 @@
     },
     {
       "display": "Volmageddon",
-      "aliases": ["vix spike 2018", "xiv collapse"],
+      "aliases": ["vix spike 2018", "xiv collapse", "xiv"],
       "tier": "edge"
     },
     {
       "display": "Florida land boom",
-      "aliases": ["florida real estate bubble", "florida land bubble"],
+      "aliases": ["florida real estate bubble", "florida land bubble", "florida"],
       "tier": "edge"
     },
     {
@@ -449,7 +449,7 @@
     },
     {
       "display": "Quant quake",
-      "aliases": ["2007 quant meltdown", "quant meltdown"],
+      "aliases": ["2007 quant meltdown", "quant meltdown", "august 2007"],
       "tier": "edge"
     },
     {
@@ -459,12 +459,19 @@
     },
     {
       "display": "Chinese stock market crash of 2015",
-      "aliases": ["2015 china crash", "china 2015", "chinese stock market crash", "china crash", "2015"],
+      "aliases": [
+        "2015 china crash",
+        "china 2015",
+        "chinese stock market crash",
+        "china crash",
+        "2015",
+        "chinese stock market 2015"
+      ],
       "tier": "edge"
     },
     {
       "display": "Negative oil prices",
-      "aliases": ["2020 oil crash", "wti below zero"],
+      "aliases": ["2020 oil crash", "wti below zero", "negative oil"],
       "tier": "edge"
     },
     {
@@ -474,7 +481,7 @@
     },
     {
       "display": "Terra Luna collapse",
-      "aliases": ["luna crash", "terra collapse", "terrausd"],
+      "aliases": ["luna crash", "terra collapse", "terrausd", "terra luna"],
       "tier": "edge"
     },
     {
@@ -484,7 +491,7 @@
     },
     {
       "display": "2022 gilt crisis",
-      "aliases": ["uk gilt crisis", "ldi crisis", "mini budget crisis"],
+      "aliases": ["uk gilt crisis", "ldi crisis", "mini budget crisis", "gilt crisis", "liz truss"],
       "tier": "edge"
     },
     {
@@ -520,7 +527,10 @@
         "black monday 2024",
         "yen carry trade",
         "carry trade unwind",
-        "2024"
+        "2024",
+        "yen carry unwind",
+        "yen carry",
+        "japan 2024"
       ],
       "tier": "edge"
     },
@@ -564,7 +574,8 @@
         "warsh shock",
         "gold and silver crash",
         "silver crash 2026",
-        "metals meltdown"
+        "metals meltdown",
+        "silver 2026"
       ],
       "tier": "edge"
     },
@@ -583,10 +594,109 @@
       "aliases": ["poseidon", "nickel boom", "poseidon nickel"],
       "tier": "fattail",
       "fact": "Shares in Poseidon, an Australian nickel explorer, went from about 80 cents to 280 dollars in five months."
+    },
+    {
+      "display": "Mt. Gox collapse",
+      "aliases": ["mt gox", "mtgox"],
+      "tier": "edge"
+    },
+    {
+      "display": "Volkswagen short squeeze",
+      "aliases": ["volkswagen squeeze", "vw squeeze"],
+      "tier": "edge"
+    },
+    {
+      "display": "Enron collapse",
+      "aliases": ["enron", "enron scandal"],
+      "tier": "edge"
+    },
+    {
+      "display": "DeepSeek selloff",
+      "aliases": ["deepseek", "deepseek crash"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dubai debt crisis",
+      "aliases": ["dubai world", "dubai debt standstill", "2009 dubai", "dubai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cannabis stock bubble",
+      "aliases": ["pot stock bubble", "weed bubble", "cannabis", "weed stocks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Uranium bubble",
+      "tier": "edge"
+    },
+    {
+      "display": "Irish banking crisis",
+      "aliases": ["irish property bubble", "celtic tiger crash"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spanish property bubble",
+      "aliases": ["spanish financial crisis", "spanish housing bubble"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swiss franc shock",
+      "aliases": ["frankenshock", "2015 franc unpeg", "snb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kennedy Slide",
+      "aliases": ["1962", "flash crash of 1962", "kennedy slide of 1962"],
+      "tier": "edge"
+    },
+    {
+      "display": "August 2011 market fall",
+      "aliases": ["2011 crash", "black monday 2011", "us downgrade crash", "downgrade"],
+      "tier": "edge"
+    },
+    {
+      "display": "Q4 2018 selloff",
+      "aliases": ["december 2018 selloff"],
+      "tier": "edge"
+    },
+    {
+      "display": "Celsius collapse",
+      "tier": "edge"
+    },
+    {
+      "display": "Three Arrows Capital collapse",
+      "aliases": ["3ac"],
+      "tier": "edge"
+    },
+    {
+      "display": "Biotech bubble",
+      "tier": "edge"
+    },
+    {
+      "display": "1980s oil glut",
+      "aliases": ["oil glut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Panic of 1825",
+      "aliases": ["1825"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bond bubble",
+      "tier": "edge"
+    },
+    {
+      "display": "Unicorn bubble",
+      "tier": "edge"
+    },
+    {
+      "display": "Souk Al-Manakh crash",
+      "aliases": ["souk al manakh", "kuwaiti stock bubble", "souk", "kuwait souk al manakh"],
+      "tier": "edge"
     }
   ],
   "tail": [
-    "Panic of 1825|1825",
     "Panic of 1847|1847",
     "Panic of 1866|overend gurney|1866",
     "Panic of 1884|1884",
@@ -613,17 +723,14 @@
     "Depression of 1920-21|1920 recession|forgotten depression",
     "Shōwa financial crisis|showa crisis|1927",
     "Recession of 1937-38|1937|roosevelt recession",
-    "Kennedy Slide|1962|flash crash of 1962|kennedy slide of 1962",
     "Brazilian stock market crash of 1971|1971 brazil crash",
     "Secondary banking crisis|uk banking crisis of 1973",
-    "1980s oil glut|oil glut",
-    "Souk Al-Manakh crash|souk al manakh|kuwaiti stock bubble",
     "1983 Israel bank stock crisis|israel bank stock crisis",
     "Friday the 13th mini-crash|1989 mini crash|1989",
     "1989 Rio stock exchange crash|rio crash",
     "Comic book bubble|comics speculation bubble|comic bubble|comics|comic books",
     "Early 1990s recession",
-    "Nordic banking crisis|swedish banking crisis|finnish banking crisis|1990s swedish crisis",
+    "Nordic banking crisis|swedish banking crisis|finnish banking crisis|1990s swedish crisis|nordic|scandinavian banking crisis",
     "Norwegian banking crisis",
     "1991 Indian economic crisis|indian balance of payments crisis",
     "Cuban Special Period|special period",
@@ -636,38 +743,25 @@
     "2002 stock market downturn|2002 bear market",
     "Uruguay banking crisis|2002 uruguay crisis",
     "Chinese stock bubble of 2007|2007 china bubble",
-    "Uranium bubble",
-    "Irish banking crisis|irish property bubble|celtic tiger crash",
-    "Spanish property bubble|spanish financial crisis|spanish housing bubble",
     "Latvian financial crisis",
     "Ukrainian financial crisis",
-    "Dubai debt crisis|dubai world|dubai debt standstill|2009 dubai|dubai",
     "Portuguese financial crisis",
     "Cypriot financial crisis|cyprus crisis",
-    "August 2011 market fall|2011 crash|black monday 2011|us downgrade crash",
-    "Swiss franc shock|frankenshock|2015 franc unpeg",
     "2014 Russian ruble crisis|2014 russian financial crisis",
     "2015-16 market selloff|2016 selloff",
     "Brazilian economic crisis of 2014",
-    "Venezuelan economic crisis|venezuelan hyperinflation",
+    "Venezuelan economic crisis|venezuelan hyperinflation|venezuela",
     "Lebanese liquidity crisis|lebanon crisis",
     "Sri Lankan economic crisis",
     "Pakistani economic crisis",
     "Turkish currency crisis of 2018|turkish lira crisis",
     "Argentine monetary crisis of 2018|2018 argentine crisis",
-    "Q4 2018 selloff|december 2018 selloff",
-    "Celsius collapse",
-    "Three Arrows Capital collapse|3ac",
     "2022 Russian stock market crash",
     "2024 China stock market crash",
-    "Cannabis stock bubble|pot stock bubble|weed bubble|cannabis|weed stocks",
     "3D printing bubble",
     "Clean energy bubble|green bubble",
-    "Biotech bubble",
-    "Unicorn bubble",
     "Carbon bubble",
     "Corporate debt bubble",
-    "Bond bubble",
     "China warrants bubble",
     "Hong Kong 1973 crash|1973 hong kong crash",
     "Taiwan bubble of 1990|taiwan stock bubble",
@@ -676,7 +770,7 @@
     "Metallgesellschaft collapse",
     "Orange County bankruptcy",
     "Amaranth collapse|amaranth",
-    "Nickel squeeze of 2022|lme nickel crisis",
+    "Nickel squeeze of 2022|lme nickel crisis|nickel squeeze",
     "Gold crash of 2013",
     "October 2025 crypto crash|october 10 crypto crash|10/10|10/10 crash|2025 crypto crash",
     "2026 Iran war oil shock|iran war|hormuz crisis|strait of hormuz crisis|2026 oil shock",
@@ -693,6 +787,11 @@
     "Auto industry crisis|automotive industry crisis",
     "Early 2000s recession",
     "Tobacco depression|great tobacco depression",
-    "Nixon shock|1971"
+    "Nixon shock|1971",
+    "Treasury flash crash of 2014|treasury flash crash",
+    "2019 repo crisis|repo crisis|repo spike",
+    "Piggly Wiggly squeeze|piggly wiggly|piggly wiggly corner",
+    "Albanian pyramid schemes|albanian pyramid",
+    "Rubber boom of 1910|rubber boom|rubber bubble"
   ]
 }

@@ -10,52 +10,18 @@
   text-wrap: balance;
   margin-top: var(--lead-gap);
 }
-/* Long texts give up the category or a little size, never a line. */
-[data-layout="phone"]:not([data-short]) .round-lead[data-long] {
-  --fs-prompt: 26px;
-  --lh-prompt: 30px;
-}
-[data-layout="wide"] .round-lead[data-long] {
-  --fs-prompt: 36px;
-  --lh-prompt: 42px;
-}
-[data-layout="wide"][data-short] .round-lead[data-long] {
-  --fs-prompt: 30px;
-  --lh-prompt: 34px;
-  --lead-gap: 6px;
-}
-[data-layout="phone"][data-short] .round-lead[data-long] .round-kicker,
+/* Long texts give up the category before they get small. */
+[data-layout="wide"] .round-lead:is([data-fit="6"], [data-fit="7"], [data-fit="8"], [data-fit="9"]) .round-kicker,
+[data-layout="phone"] .round-lead:is([data-fit="7"], [data-fit="8"], [data-fit="9"]) .round-kicker,
 [data-layout="keyboard"] .round-kicker {
   display: none;
 }
-/* With the keyboard open the scope has two lines (PLAN.md 1.12). Screen readers still get all of it. */
 [data-layout="keyboard"] .round-scope {
-  display: -webkit-box;
-  flex: none;
-  overflow: hidden;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  line-clamp: 2;
   letter-spacing: -0.02em;
-  text-wrap: wrap;
+  text-wrap: pretty;
 }
 @keyframes round-in {
   from {
     opacity: 0;
   }
-}
-[data-layout="wide"][data-short] .round-lead[data-long] .round-scope {
-  max-width: none;
-}
-
-/* No room for the question above the chips; screen readers still get it. */
-.stage[data-tiny] .q-status[data-actions="below"] .q-status__text {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-}
-.stage[data-tiny] .q-status {
-  padding-bottom: 0;
 }

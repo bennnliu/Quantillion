@@ -102,8 +102,8 @@ a {
     animation-duration: 1ms !important;
     animation-delay: 0ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 1ms !important;
-    transition-delay: 0ms !important;
+    /* Not 1 ms: with that, every property of every element would arrive a frame late. */
+    transition: none !important;
     scroll-behavior: auto !important;
   }
 }

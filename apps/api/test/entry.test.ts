@@ -2,7 +2,7 @@
 import { type ChildProcess, spawn } from 'node:child_process';
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:http';
-import type { AddressInfo } from 'node:net';
+import { type AddressInfo, connect } from 'node:net';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -91,6 +91,20 @@ describe('web server', () => {
   });
 });
 
+/** Status line and headers for a request line that fetch() would tidy up first. */
+function raw(base: string, target: string): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const socket = connect(Number(new URL(base).port), 'localhost', () => {
+      socket.write(`GET ${target} HTTP/1.1\r\nhost: localhost\r\nconnection: close\r\n\r\n`);
+    });
+    let text = '';
+    socket.setEncoding('utf8').on('data', (chunk) => {
+      text += chunk;
+    });
+    socket.on('end', () => resolve(text.split('\r\n\r\n')[0]!.toLowerCase())).on('error', reject);
+  });
+}
+
 describe('Node entry', () => {
   let child: ChildProcess | undefined;
   afterEach(() => {
@@ -144,6 +158,13 @@ describe('Node entry', () => {
     const accepted = await call(`/runs/${run.runId}/rounds/0/answer`, { text: 'violet', attemptId: 'attempt-1' });
     expect(accepted.body).toMatchObject({ status: 'accepted', result: { answer: { display: 'Purple' }, bps: 30 } });
     expect((await call('/runs', { mode: 'daily', pad: 'x'.repeat(20_000) })).status).toBe(400);
+
+    // The adapter refuses these before the app sees them.
+    for (const target of ['/%2e%2e/%2e%2e/packages/content/dist/bundle.json', '/..\\..\\package.json', '//']) {
+      const refused = await raw(url!, target);
+      expect(refused, target).toContain(`content-security-policy: ${CONTENT_SECURITY_POLICY}`);
+      expect(refused.match(/x-content-type-options: nosniff/g), target).toHaveLength(1);
+    }
 
     expect((await call('/__test/clock', { offsetMs: 86_400_000 })).status).toBe(200);
     const tomorrow = (await call('/session')).body as SessionResponse;

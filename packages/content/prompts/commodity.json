@@ -4,7 +4,7 @@
   "text": "Name a commodity traded on a futures exchange.",
   "label": "Commodity",
   "category": "Commodities",
-  "scope": "Physical commodities with a listed futures contract anywhere, as of 30 Nov 2026. Grades count once: Brent and WTI are both crude oil.",
+  "scope": "Physical goods with futures listed anywhere. Grades count once: Brent and WTI are both oil.",
   "asOf": "2026-11-30",
   "difficulty": 1,
   "target": 85,
@@ -49,7 +49,7 @@
     },
     {
       "display": "Wheat",
-      "aliases": ["milling wheat", "feed wheat"],
+      "aliases": ["milling wheat", "feed wheat", "durum wheat", "durum", "winter wheat", "spring wheat"],
       "tier": "consensus"
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "display": "Cattle",
-      "aliases": ["live cattle", "feeder cattle", "beef", "cows", "cow", "livestock"],
+      "aliases": ["live cattle", "feeder cattle", "beef", "cows", "cow", "livestock", "steers"],
       "tier": "offindex"
     },
     {
@@ -157,7 +157,7 @@
     },
     {
       "display": "Lithium",
-      "aliases": ["lithium carbonate", "lithium hydroxide"],
+      "aliases": ["lithium carbonate", "lithium hydroxide", "spodumene", "spodumene concentrate"],
       "tier": "offindex"
     },
     {
@@ -188,12 +188,12 @@
     },
     {
       "display": "Soybean oil",
-      "aliases": ["soyoil", "bean oil", "soya oil"],
+      "aliases": ["soyoil", "bean oil", "soya oil", "soy oil"],
       "tier": "edge"
     },
     {
       "display": "Soybean meal",
-      "aliases": ["soymeal", "soya meal"],
+      "aliases": ["soymeal", "soya meal", "soy meal"],
       "tier": "edge"
     },
     {
@@ -306,6 +306,54 @@
       "display": "PVC",
       "aliases": ["polyvinyl chloride"],
       "noFuzzy": true
+    },
+    {
+      "display": "Stainless steel",
+      "tier": "edge"
+    },
+    {
+      "display": "Pulp",
+      "aliases": ["wood pulp", "woodpulp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Urea",
+      "aliases": ["fertilizer", "fertiliser"],
+      "tier": "edge"
+    },
+    {
+      "display": "Silicon",
+      "aliases": ["industrial silicon", "silicon metal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Black pepper",
+      "aliases": ["pepper"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sunflower seeds",
+      "aliases": ["sunflower"],
+      "tier": "edge"
+    },
+    {
+      "display": "Skim milk powder",
+      "aliases": ["nonfat dry milk", "non-fat dry milk", "milk powder"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coking coal",
+      "aliases": ["metallurgical coal", "met coal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Naphtha",
+      "tier": "edge"
+    },
+    {
+      "display": "Polyethylene",
+      "aliases": ["lldpe", "plastic", "plastics"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -315,7 +363,6 @@
     "Molybdenum",
     "Butadiene rubber|synthetic rubber",
     "Steel rebar|rebar|reinforcing bar",
-    "Stainless steel",
     "Steel scrap|scrap metal|ferrous scrap",
     "Wire rod",
     "Alumina",
@@ -323,20 +370,15 @@
     "Bitumen|asphalt",
     "Butane",
     "Ethane",
-    "Naphtha",
     "Methanol",
-    "Coking coal|metallurgical coal|met coal",
     "Whey|dry whey",
-    "Skim milk powder|nonfat dry milk|non-fat dry milk|milk powder",
     "Whole milk powder",
     "Anhydrous milk fat|milk fat",
     "Cotton yarn",
     "Polyester fibre|polyester|polyester staple fiber|polyester staple fibre",
     "Sorghum|milo",
-    "Sunflower seeds|sunflower",
     "Jujube|red dates|chinese dates|jujubes|dates",
     "Adzuki beans|azuki beans|red beans|adzuki",
-    "Black pepper|pepper",
     "Cardamom",
     "Turmeric",
     "Cumin|jeera",
@@ -346,7 +388,6 @@
     "Castor seed|castor",
     "Cottonseed oilcake|cottonseed|cotton seed oil cake",
     "Corn starch|cornstarch|maize starch",
-    "Pulp|wood pulp|woodpulp",
     "Paper|printing paper|offset paper",
     "Logs|log",
     "Fibreboard|fiberboard|mdf",
@@ -354,18 +395,15 @@
     "Glass|flat glass",
     "Soda ash|sodium carbonate",
     "Caustic soda|sodium hydroxide|lye",
-    "Urea|fertilizer|fertiliser",
     "Diammonium phosphate|dap",
     "Urea ammonium nitrate|uan",
     "Ethylene glycol|meg",
     "Styrene|styrene monomer",
-    "Polyethylene|lldpe|plastic|plastics",
     "Polypropylene",
     "Benzene",
     "Paraxylene|p-xylene",
     "Propylene",
     "PET resin|pet|polyethylene terephthalate",
-    "Silicon|industrial silicon|silicon metal",
     "Polysilicon",
     "Ferrosilicon",
     "Silicomanganese|manganese|manganese silicon",

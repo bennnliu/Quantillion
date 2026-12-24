@@ -131,6 +131,9 @@ describe('CloudFront', () => {
     const resource = Object.values(base.findResources('AWS::CloudFront::Distribution'))[0]!;
     expect(resource.DependsOn).toContain('OriginVerify');
   });
+  it('gives the custom resource a numeric timeout, so that synth raises no validation warning', () => {
+    base.hasResourceProperties('AWS::CloudFormation::CustomResource', { ServiceTimeout: 120 });
+  });
   it('reads the bucket through origin access control only', () => {
     base.resourceCountIs('AWS::CloudFront::OriginAccessControl', 1);
     base.resourceCountIs('AWS::CloudFront::CloudFrontOriginAccessIdentity', 0);

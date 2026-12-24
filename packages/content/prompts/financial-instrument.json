@@ -4,7 +4,7 @@
   "text": "Name a financial instrument or type of security.",
   "label": "Financial instrument",
   "category": "Instruments",
-  "scope": "Kinds of tradable contract, security or investment product, from shares to swaps. Types, not individual tickers.",
+  "scope": "Types of contract, security or investment product, from shares to swaps. No single tickers.",
   "asOf": "2026-11-30",
   "difficulty": 1,
   "target": 110,
@@ -73,7 +73,7 @@
     },
     {
       "display": "Credit default swap",
-      "aliases": ["cds", "credit default swaps", "credit swap"],
+      "aliases": ["credit swap", "credit default swaps"],
       "tier": "crowded"
     },
     {
@@ -127,7 +127,8 @@
     },
     {
       "display": "Index fund",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["tracker", "index tracker", "tracker fund"]
     },
     {
       "display": "REIT",
@@ -508,7 +509,7 @@
     },
     {
       "display": "Prediction market contract",
-      "aliases": ["event contract"],
+      "aliases": ["event contract", "prediction contract"],
       "tier": "edge"
     },
     {
@@ -520,11 +521,92 @@
       "display": "Tontine",
       "tier": "fattail",
       "fact": "Investors pool money for income, and each death boosts the payouts of those who survive."
+    },
+    {
+      "display": "Private equity fund",
+      "aliases": ["private equity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Venture capital fund",
+      "aliases": ["venture capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Collar",
+      "tier": "edge"
+    },
+    {
+      "display": "Closed-end fund",
+      "aliases": ["investment trust", "cef"],
+      "tier": "edge"
+    },
+    {
+      "display": "Banker's acceptance",
+      "aliases": ["ba"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carbon credit",
+      "aliases": ["emission allowance", "carbon allowance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Contingent convertible",
+      "aliases": ["coco", "coco bond", "cocos"],
+      "tier": "edge"
+    },
+    {
+      "display": "Restricted stock unit",
+      "aliases": ["rsu"],
+      "tier": "edge"
+    },
+    {
+      "display": "SAFE",
+      "aliases": ["simple agreement for future equity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Synthetic CDO",
+      "tier": "edge"
+    },
+    {
+      "display": "Bill of exchange",
+      "tier": "edge"
+    },
+    {
+      "display": "UCITS",
+      "tier": "edge"
+    },
+    {
+      "display": "Unit investment trust",
+      "aliases": ["uit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Weather derivative",
+      "tier": "edge"
+    },
+    {
+      "display": "Spread bet",
+      "aliases": ["spread betting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Index option",
+      "tier": "edge"
+    },
+    {
+      "display": "Master limited partnership",
+      "aliases": ["mlp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Single-stock future",
+      "tier": "edge"
     }
   ],
   "tail": [
-    "Bill of exchange",
-    "Banker's acceptance|ba",
     "Sukuk|islamic bond",
     "Samurai bond",
     "Yankee bond",
@@ -533,7 +615,6 @@
     "Puttable bond|putable bond",
     "Step-up bond",
     "Payment-in-kind bond|pik bond|pik",
-    "Contingent convertible|coco|coco bond|cocos",
     "Exchangeable bond",
     "Income bond",
     "Revenue bond",
@@ -548,7 +629,6 @@
     "STRIPS",
     "Commercial mortgage-backed security|cmbs",
     "Residential mortgage-backed security|rmbs",
-    "Synthetic CDO",
     "CDO squared|cdo^2",
     "Collateralized bond obligation|cbo",
     "Credit-linked note|cln",
@@ -566,7 +646,6 @@
     "Basket option",
     "Quanto|quanto option",
     "Spread option",
-    "Weather derivative",
     "Forward freight agreement|ffa|Freight forward agreement",
     "Equity swap",
     "Commodity swap",
@@ -574,35 +653,25 @@
     "Overnight index swap|ois",
     "Basis swap",
     "Dividend swap",
-    "Volatility swap",
+    "Volatility swap|vol swap",
     "Correlation swap",
     "Constant maturity swap|cms",
     "Credit index|cdx|itraxx",
-    "Collar",
     "Caplet",
-    "Single-stock future",
     "Bond future",
     "Interest rate future",
-    "Index option",
-    "Restricted stock unit|rsu",
     "Contingent value right|cvr",
     "Tracking stock",
     "Convertible preferred",
     "Cumulative preferred",
     "Unit",
-    "Closed-end fund|investment trust|cef",
     "Open-end fund",
-    "UCITS",
-    "Unit investment trust|uit",
-    "SAFE|simple agreement for future equity",
     "Convertible note",
     "Term loan",
     "Revolving credit facility|revolver",
     "Lease",
     "Federal funds|fed funds",
     "Eurodollar",
-    "Master limited partnership|mlp",
-    "Carbon credit|emission allowance|carbon allowance",
     "Life settlement",
     "Insurance-linked security|ils",
     "Guaranteed investment certificate|gic",
@@ -633,7 +702,6 @@
     "Equity default swap",
     "Amortizing swap",
     "Exchange-traded commodity|etc|exchange traded product|etp",
-    "Spread bet|spread betting",
     "Baby bond",
     "Discount note",
     "Supranational bond",
@@ -647,8 +715,23 @@
     "Pfandbrief",
     "TBA|to be announced",
     "Interest-only strip|io strip|interest only",
-    "Principal-only strip|po strip|principal only"
+    "Principal-only strip|po strip|principal only",
+    "Business development company|bdc",
+    "SICAV",
+    "OEIC|open-ended investment company",
+    "Income trust",
+    "Royalty trust",
+    "Tranche",
+    "Phantom stock",
+    "Fund of funds",
+    "Mini future",
+    "Viatical settlement|viatical"
   ],
-  "ambiguous": [],
+  "ambiguous": [
+    {
+      "text": "CDs",
+      "answers": ["certificate-of-deposit", "credit-default-swap"]
+    }
+  ],
   "notes": "Proxy: frequency in introductory finance texts and public familiarity. Fat Tail fact: https://en.wikipedia.org/wiki/Tontine and https://www.kitces.com/blog/tontine-agreement-instead-of-annuity-lifetime-income-mortality-credits-and-book-review-of-milevsky-king-williams-tontine/ Private equity, venture capital, pensions and tax wrappers (401k, ISA) are asset classes or accounts, not instruments."
 }

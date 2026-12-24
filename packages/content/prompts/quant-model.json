@@ -4,7 +4,7 @@
   "text": "Name a model from quantitative finance.",
   "label": "Quant model",
   "category": "Quant",
-  "scope": "Named pricing, rates, volatility and portfolio models. \"Model\" is optional; authors in any order.",
+  "scope": "Pricing, rates, volatility and portfolio models. \"Model\" is optional; any author order.",
   "asOf": "2026-11-30",
   "difficulty": 3,
   "target": 70,
@@ -67,7 +67,15 @@
     },
     {
       "display": "Fama-French",
-      "aliases": ["fama french three factor", "three factor", "french fama", "3 factor"],
+      "aliases": [
+        "fama french three factor",
+        "three factor",
+        "french fama",
+        "3 factor",
+        "fama french 3 factor",
+        "fama french 3-factor",
+        "ff3"
+      ],
       "tier": "offindex"
     },
     {
@@ -213,7 +221,7 @@
     },
     {
       "display": "Fama-French five-factor",
-      "aliases": ["five factor"],
+      "aliases": ["five factor", "fama french 5 factor", "ff5"],
       "tier": "edge"
     },
     {
@@ -238,7 +246,7 @@
     },
     {
       "display": "Bachelier",
-      "aliases": ["bachelier normal"],
+      "aliases": ["bachelier normal", "normal model"],
       "tier": "edge"
     },
     {
@@ -376,6 +384,78 @@
       "display": "CGMY",
       "tier": "fattail",
       "fact": "The name is just its four authors in a row: Carr, Geman, Madan and Yor."
+    },
+    {
+      "display": "Hierarchical risk parity",
+      "aliases": ["hrp"],
+      "tier": "edge"
+    },
+    {
+      "display": "CreditMetrics",
+      "tier": "edge"
+    },
+    {
+      "display": "Regime switching",
+      "aliases": ["hamilton regime switching"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cointegration",
+      "aliases": ["engle granger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Consumption CAPM",
+      "aliases": ["ccapm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Intertemporal CAPM",
+      "aliases": ["icapm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Single index",
+      "aliases": ["sharpe single index", "market model"],
+      "tier": "edge"
+    },
+    {
+      "display": "Margrabe",
+      "tier": "edge"
+    },
+    {
+      "display": "Barone-Adesi Whaley",
+      "aliases": ["baw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Glosten-Milgrom",
+      "aliases": ["milgrom glosten"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stochastic local volatility",
+      "aliases": ["slv"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fed model",
+      "tier": "edge"
+    },
+    {
+      "display": "NIG",
+      "aliases": ["normal inverse gaussian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kou",
+      "aliases": ["double exponential jump diffusion"],
+      "tier": "edge"
+    },
+    {
+      "display": "G2++",
+      "aliases": ["two factor hull white", "two factor gaussian"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -387,13 +467,10 @@
     "Chen",
     "Shadow rate|black shadow rate",
     "3/2|three halves",
-    "Kou|double exponential jump diffusion",
-    "NIG|normal inverse gaussian",
     "Hyperbolic Levy",
     "Displaced diffusion|shifted lognormal",
     "Shifted SABR",
     "SSVI",
-    "Stochastic local volatility|slv",
     "Uncertain volatility",
     "Hull-White stochastic volatility",
     "Stein-Stein",
@@ -409,11 +486,7 @@
     "BEKK",
     "HAR|har rv|heterogeneous autoregressive",
     "ARMA",
-    "Cointegration|engle granger",
-    "Regime switching|hamilton regime switching",
-    "Margrabe",
     "Kirk|kirk approximation",
-    "Barone-Adesi Whaley|baw",
     "Bjerksund-Stensland",
     "Roll-Geske-Whaley",
     "Turnbull-Wakeman",
@@ -433,7 +506,6 @@
     "COS",
     "Duffie-Singleton",
     "Black-Cox",
-    "CreditMetrics",
     "CreditRisk+|credit risk plus",
     "Reduced form|intensity|hazard rate",
     "Student t copula",
@@ -462,22 +534,16 @@
     "Clewlow-Strickland",
     "Lucia-Schwartz",
     "Fama-MacBeth",
-    "Single index|sharpe single index|market model",
-    "Consumption CAPM|ccapm",
-    "Intertemporal CAPM|icapm",
     "Zero-beta CAPM|black capm",
     "Conditional CAPM",
     "Q-factor|hou xue zhang",
     "Pastor-Stambaugh",
     "Treynor-Black",
-    "Hierarchical risk parity|hrp",
     "Minimum variance",
     "Maximum diversification",
     "Robust optimization",
     "Extreme value theory|evt",
     "Residual income|ohlson",
-    "Fed model",
-    "Glosten-Milgrom|milgrom glosten",
     "Roll|roll spread",
     "Ho-Stoll|stoll",
     "Glosten-Harris",
@@ -499,7 +565,9 @@
     "Real options",
     "Lattice",
     "Libor market with SABR|sabr lmm",
-    "G2++|two factor hull white|two factor gaussian"
+    "Brennan-Schwartz",
+    "Rubinstein implied tree|rubinstein",
+    "Pairs trading"
   ],
   "ambiguous": [],
   "notes": "Head ranked by frequency in standard derivatives and portfolio textbooks (judgement). Fat Tail fact: https://en.wikipedia.org/wiki/Louis_Bachelier and https://mathshistory.st-andrews.ac.uk/Biographies/Bachelier/. Bachelier is Edge because quants name it often. Fat Tail fact source: https://core.ac.uk/download/7136.pdf (Carr, Geman, Madan, Yor: \"called the CGMY model, after the authors of this article\") ; https://staff.fnwi.uva.nl/a.khedher/winterschool/3CGMY.pdf"

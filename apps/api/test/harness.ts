@@ -141,6 +141,14 @@ export async function openRound(world: World, guest: Client, runId: string, n: n
   return body;
 }
 
+/** Lets the clock of the open round n run out and closes it, as the browser does at zero. */
+export async function timeOut(world: World, guest: Client, runId: string, n: number) {
+  world.clock.now = (await guest.run(runId)).body.current!.deadlineAt;
+  const reply = await guest.close(runId, n);
+  expect(reply.status).toBe(200);
+  return reply;
+}
+
 /** Plays rounds [from, to). `pick` returns the text to answer with, or null to let the round close. */
 export async function playRounds(
   world: World,
@@ -156,7 +164,7 @@ export async function playRounds(
     world.clock.now += 5_000;
     const text = pick(world.content.prompt(opened.rounds[n]!.prompt!.id)!, n);
     if (text === null) {
-      last = (await guest.close(runId, n)).body;
+      last = (await timeOut(world, guest, runId, n)).body;
     } else {
       const { body } = await guest.answer(runId, n, text);
       expect(body.status, text).toBe('accepted');

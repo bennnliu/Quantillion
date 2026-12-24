@@ -24,7 +24,7 @@ function useCopy(text: string) {
       setCopy('blocked');
     }
   };
-  return [copy, run] as const;
+  return [copy, run, () => setCopy('idle')] as const;
 }
 
 export function ResultActions({
@@ -40,7 +40,8 @@ export function ResultActions({
   const practice = run.mode === 'practice';
   const busy = game.phase === 'starting';
   const text = shareText(run, game.config.standalone ? null : window.location.origin);
-  const [copy, copyResult] = useCopy(text);
+  const [copy, copyResult, dismiss] = useCopy(text);
+  const copyRef = useRef<HTMLButtonElement>(null);
   // Beside the schedule there is room for one long label a row: the way back becomes a link.
   const wide = useStageLayout().layout === 'wide';
   const box = useRef<HTMLTextAreaElement>(null);
@@ -66,14 +67,43 @@ export function ResultActions({
     return () => window.removeEventListener('keydown', onKey);
   }, [practice, busy, play, heading]);
 
-  const copyButton = (
+  const close = () => {
+    dismiss();
+    copyRef.current?.focus();
+  };
+  const button = (
     <KeycapButton
+      ref={copyRef}
       variant={practice ? (wide ? 'secondary' : 'quiet') : 'primary'}
       keycap={copy === 'copied' ? 'check' : undefined}
       onClick={copyResult}
     >
       {copy === 'copied' ? 'Copied' : 'Copy result'}
     </KeycapButton>
+  );
+  // Over the sheet, not in it: the buttons and the drawing stay where they are.
+  const copyButton = (
+    <div className="results__copy">
+      {button}
+      {copy === 'blocked' ? (
+        // biome-ignore lint/a11y/noStaticElementInteractions: Esc closes the box from the text inside it.
+        <div className="results__fallback" onKeyDown={(e) => e.key === 'Escape' && close()}>
+          <label>
+            <span className="t-scope">Copy this:</span>
+            <textarea
+              ref={box}
+              readOnly
+              rows={text.split('\n').length}
+              value={text}
+              onFocus={(e) => e.currentTarget.select()}
+            />
+          </label>
+          <KeycapButton size="sm" onClick={close}>
+            Close
+          </KeycapButton>
+        </div>
+      ) : null}
+    </div>
   );
 
   const backButton = game.daily ? (
@@ -104,18 +134,6 @@ export function ResultActions({
       <span className="visually-hidden" role="status">
         {copy === 'copied' ? 'Result copied' : ''}
       </span>
-      {copy === 'blocked' ? (
-        <label className="results__fallback">
-          <span className="t-scope">Copy this:</span>
-          <textarea
-            ref={box}
-            readOnly
-            rows={text.split('\n').length}
-            value={text}
-            onFocus={(e) => e.currentTarget.select()}
-          />
-        </label>
-      ) : null}
       {game.error === 'start' ? (
         <p className="t-scope results__error" role="alert">
           Couldn’t open the prompt. Try again.

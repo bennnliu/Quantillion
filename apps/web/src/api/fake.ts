@@ -109,17 +109,26 @@ export class FakeServer implements Transport {
     version: 'fake',
   };
   fault: FakeOptions['fault'];
+  /** Moves the server's clock against the device's. */
+  skew = 0;
   private readonly now: () => number;
   private readonly runs = new Map<string, FakeRun>();
   private practiceId: string | null = null;
   private nextId = 1;
 
   constructor(private readonly options: FakeOptions = {}) {
-    this.now = options.now ?? Date.now;
+    const now = options.now ?? Date.now;
+    this.now = () => now() + this.skew;
     this.fault = options.fault;
     const { mode = 'daily', done = [], open } = options;
     if (mode === 'practice') this.seed('daily', FINISHED_DAY);
     if (mode === 'practice' || done.length || open) this.seed(mode, done, open);
+  }
+
+  /** A restart of the memory store: every run is gone. */
+  forget(): void {
+    this.runs.clear();
+    this.practiceId = null;
   }
 
   async request(req: TransportRequest): Promise<TransportResponse> {
@@ -151,6 +160,7 @@ export class FakeServer implements Transport {
 
   private handle({ method, path, body }: TransportRequest): unknown {
     for (const run of this.runs.values()) this.settle(run);
+    if (path === '/health') return { ok: true, serverNow: this.now() };
     if (path === '/session') return this.session();
     if (path === '/runs' && method === 'POST') return this.create((body as { mode: RunMode }).mode);
     const [, , runId = '', , n = '', action] = path.split('/');
@@ -201,6 +211,7 @@ export class FakeServer implements Transport {
   private close(run: FakeRun, n: number): RunSnapshot {
     const round = run.rounds[n]!;
     if (round.status === 'pending') throw new FakeError('ROUND_NOT_OPEN', this.snapshot(run));
+    this.refuseEarly(run, round);
     if (round.status === 'open') this.resolve(round, null, null);
     return this.snapshot(run);
   }
@@ -210,9 +221,16 @@ export class FakeServer implements Transport {
     if (round.last.response && round.last.attemptId === req.attemptId) return round.last.response;
     if (round.status === 'done' && round.result?.reason === 'timeout') return this.settled(run, round, 'late');
     if (round.status !== 'open') throw new FakeError('ROUND_NOT_OPEN', this.snapshot(run));
+    if (req.final) this.refuseEarly(run, round);
     const response = this.judge(run, round, req);
     round.last = { attemptId: req.attemptId, response };
     return response;
+  }
+
+  /** Only the server's own clock ends a round. */
+  private refuseEarly(run: FakeRun, round: FakeRound): void {
+    if (round.status !== 'open' || this.now() >= round.startsAt + this.config.roundMs) return;
+    throw new FakeError('ROUND_NOT_AVAILABLE', this.snapshot(run));
   }
 
   private judge(run: FakeRun, round: FakeRound, req: AnswerRequest): AnswerResponse {

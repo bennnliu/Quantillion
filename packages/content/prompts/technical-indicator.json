@@ -4,7 +4,7 @@
   "text": "Name a technical indicator.",
   "label": "Technical indicator",
   "category": "Technicals",
-  "scope": "Indicators and overlays found in charting platforms. Settings are ignored: a 50-day SMA is an SMA.",
+  "scope": "Chart indicators and overlays. Settings are ignored: a 50-day SMA counts as SMA.",
   "asOf": "2026-11-30",
   "difficulty": 2,
   "target": 150,
@@ -162,7 +162,16 @@
     },
     {
       "display": "Ichimoku Cloud",
-      "aliases": ["ichimoku", "ichimoku kinko hyo", "kumo cloud", "cloud", "ichimoku clouds", "ichi"],
+      "aliases": [
+        "ichimoku",
+        "ichimoku kinko hyo",
+        "kumo cloud",
+        "cloud",
+        "ichimoku clouds",
+        "ichi",
+        "ichimuko",
+        "ichimoko"
+      ],
       "tier": "crowded"
     },
     {
@@ -493,7 +502,7 @@
     },
     {
       "display": "Chandelier exit",
-      "aliases": ["chandelier stop"],
+      "aliases": ["chandelier stop", "chandelier"],
       "tier": "edge"
     },
     {
@@ -508,7 +517,7 @@
     },
     {
       "display": "Cumulative volume delta",
-      "aliases": ["cvd", "volume delta"],
+      "aliases": ["cvd", "volume delta", "cumulative delta", "delta"],
       "tier": "edge"
     },
     {
@@ -538,7 +547,7 @@
     },
     {
       "display": "Bollinger Band width",
-      "aliases": ["bbw", "bandwidth", "bb width"],
+      "aliases": ["bbw", "bandwidth", "bb width", "bollinger width", "bollinger bandwidth"],
       "tier": "edge"
     },
     {
@@ -558,7 +567,7 @@
     },
     {
       "display": "TD Sequential",
-      "aliases": ["demark sequential", "demark", "tom demark sequential", "td9"],
+      "aliases": ["demark sequential", "demark", "tom demark sequential", "td9", "td"],
       "tier": "edge"
     },
     {
@@ -595,7 +604,77 @@
     {
       "display": "Bollinger %B",
       "aliases": ["percent b", "%b"],
-      "noFuzzy": true
+      "noFuzzy": true,
+      "tier": "edge"
+    },
+    {
+      "display": "Renko",
+      "aliases": ["renko chart", "renko bars"],
+      "tier": "edge"
+    },
+    {
+      "display": "Point and figure",
+      "aliases": ["p&f", "point and figure chart"],
+      "tier": "edge"
+    },
+    {
+      "display": "CNN Fear & Greed Index",
+      "aliases": ["fear and greed", "fear and greed index"],
+      "tier": "edge"
+    },
+    {
+      "display": "Time-weighted average price",
+      "aliases": ["twap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elder ray",
+      "aliases": ["elder ray index", "bull power", "bear power", "bull bear power", "bull and bear power"],
+      "tier": "edge"
+    },
+    {
+      "display": "Connors RSI",
+      "aliases": ["crsi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mass index",
+      "tier": "edge"
+    },
+    {
+      "display": "Moving average ribbon",
+      "aliases": ["ema ribbon", "ribbon", "ma ribbon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Footprint chart",
+      "aliases": ["footprint"],
+      "tier": "edge"
+    },
+    {
+      "display": "Detrended price oscillator",
+      "aliases": ["dpo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Guppy multiple moving average",
+      "aliases": ["gmma", "guppy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Price volume trend",
+      "aliases": ["pvt", "volume price trend", "vpt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Balance of power",
+      "aliases": ["bop"],
+      "tier": "edge"
+    },
+    {
+      "display": "McGinley Dynamic",
+      "aliases": ["mcginley"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -603,17 +682,13 @@
     "Triangular moving average|trima|tma",
     "Zero-lag exponential moving average|zlema|zero lag ema",
     "Arnaud Legoux moving average|alma",
-    "McGinley Dynamic|mcginley",
     "Fractal adaptive moving average|frama",
     "MESA adaptive moving average|mama",
     "Variable index dynamic average|vidya",
     "Least squares moving average|lsma|end point moving average",
     "T3 moving average|t3|tillson t3",
     "Symmetrically weighted moving average|swma",
-    "Guppy multiple moving average|gmma|guppy",
-    "Moving average ribbon|ema ribbon|ribbon",
     "Moving average channel",
-    "Time-weighted average price|twap",
     "Gator oscillator|gator",
     "Accelerator oscillator|accelerator decelerator oscillator",
     "Market facilitation index|bw mfi|marketfi",
@@ -634,35 +709,28 @@
     "Chande momentum oscillator|cmo",
     "Chande trend meter|ctm",
     "Chop zone",
-    "Mass index",
     "Ulcer index",
     "Vertical horizontal filter|vhf",
     "Special K|pring special k",
-    "Detrended price oscillator|dpo",
     "Absolute price oscillator|apo|price oscillator",
     "Percentage volume oscillator|pvo",
     "Volume oscillator",
     "Klinger oscillator|klinger volume oscillator|kvo",
     "Negative volume index|nvi",
     "Positive volume index|pvi",
-    "Price volume trend|pvt|volume price trend|vpt",
     "Net volume",
     "Volume rate of change|vroc",
-    "Footprint chart|footprint",
-    "Elder ray|elder ray index|bull power|bear power",
     "Elder impulse system|impulse system",
     "Elder thermometer|market thermometer",
     "SafeZone stop|safezone",
-    "Balance of power|bop",
     "Intraday momentum index|imi",
     "Stochastic momentum index|smi",
     "SMI ergodic|ergodic oscillator",
-    "Connors RSI|crsi",
     "Laguerre RSI|lrsi",
     "KDJ|kdj stochastic",
     "Fisher transform|fisher",
     "Inverse Fisher transform",
-    "Schaff trend cycle|stc",
+    "Schaff trend cycle|stc|schaff",
     "WaveTrend|wave trend oscillator",
     "QStick",
     "Psychological line|psy",
@@ -758,7 +826,9 @@
     "Average volume|volume moving average",
     "Volume weighted MACD",
     "Range filter",
-    "Gann Hi-Lo|gann hilo activator"
+    "Gann Hi-Lo|gann hilo activator",
+    "Kagi|kagi chart",
+    "Order flow"
   ],
   "ambiguous": [],
   "notes": "Head ranked by frequency in charting platform menus (TradingView, StockCharts). Fat tail sources: https://en.wikipedia.org/wiki/Coppock_curve and https://www.themarketreporter.co.uk/companies/news/1012465/the-coppock-curve-timing-the-bottom-of-the-market-is-like-a-bereavement-1012465.html"

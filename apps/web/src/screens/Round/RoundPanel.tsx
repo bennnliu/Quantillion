@@ -1,5 +1,7 @@
+import { useRef } from 'react';
 import { type GameActions, type GameState, promptOf } from '../../state';
 import { Chip, KeycapButton, Quoted, StatusLine, type StatusLineProps, TimerLine } from '../../ui';
+import { useFit } from '../Stage/layout';
 import './round.css';
 
 export const STATUS_ID = 'round-status';
@@ -13,16 +15,13 @@ interface Props {
 export function RoundPanel({ game, actions }: Props) {
   const prompt = promptOf(game);
   const current = game.run?.current;
+  const lead = useRef<HTMLElement>(null);
+  useFit(lead, prompt ? prompt.text + prompt.scope : '');
   if (!prompt) return null;
   const phase = game.phase === 'countdown' ? 'countdown' : game.phase === 'closing' ? 'closed' : 'running';
   return (
     <>
-      <section
-        className="stage-lead round-lead"
-        key={game.round}
-        data-long={prompt.text.length > 55 || prompt.text.length + prompt.scope.length > 165 || undefined}
-        aria-label={`Prompt ${game.round + 1}`}
-      >
+      <section className="stage-lead round-lead" key={game.round} ref={lead} aria-label={`Prompt ${game.round + 1}`}>
         <p className="t-kicker round-kicker">{prompt.category}</p>
         <h1 className="t-prompt">{prompt.text}</h1>
         <p className="t-scope round-scope">{prompt.scope}</p>
@@ -131,7 +130,14 @@ export function RoundStatus({ game, actions }: Props) {
       className="stage-status"
       hidden={banner}
       onKeyDown={(e) => {
-        if (e.key === 'Escape' && game.feedback.kind === 'suggest') actions.dismiss();
+        if (game.feedback.kind !== 'suggest') return;
+        if (e.key === 'Escape') actions.dismiss();
+        // The way back from Confirm: past the strip's own key, to the box.
+        if (e.key !== 'Tab' || !e.shiftKey) return;
+        const box = document.querySelector<HTMLElement>('.stage-strip input');
+        if (!box) return;
+        e.preventDefault();
+        box.focus();
       }}
     >
       <StatusLine id={STATUS_ID} {...(banner ? {} : message({ game, actions }))} />

@@ -1,5 +1,5 @@
 import { SCORING_TIER_IDS, TIERS } from '@quantillion/shared';
-import { type Box, lineAround, type SkylineLayout, spreadAbove } from './layout';
+import { type Box, lineAround, NAMES_FROM, type SkylineLayout, spreadAbove } from './layout';
 import { HALO } from './parts';
 import { T } from './timeline';
 import { AMBER_INK, INK, INK3, MONO, PENCIL, RULE } from './tokens';
@@ -10,7 +10,7 @@ const n2 = (v: number) => v.toFixed(2);
 /** Label heights beside the axis: one per level, then the average tag. They never touch and never pass zero. */
 export function axisLabels(l: SkylineLayout, average: number | null): number[] {
   const yOf = (b: number) => l.groundY - b * l.u;
-  const items = LEVELS.map((t) => ({ y: yOf(t.bps), gap: l.size === 'full' ? 13.5 : 12.5 }));
+  const items = LEVELS.map((t) => ({ y: yOf(t.bps), gap: l.size === 'full' ? 14.5 : 12.5 }));
   if (average !== null) items.push({ y: yOf(average), gap: l.size === 'full' ? 20 : 17 });
   return spreadAbove(items, { y: l.groundY, gap: 12 });
 }
@@ -28,6 +28,7 @@ export function Axis({
 }) {
   if (l.size === 'mini') return null;
   const full = l.size === 'full';
+  const names = full && l.w >= NAMES_FROM;
   const yOf = (b: number) => l.groundY - b * l.u;
   const x = l.axisX;
   const tx = x + (full ? 19 : 13);
@@ -37,7 +38,7 @@ export function Axis({
     LEVELS.map((t, i) => `M${x + 4} ${n2(yOf(t.bps))}L${tx - 5} ${n2(ys[i]!)}`).join('');
   const moved = LEVELS.some((_, i) => Math.abs(now[i]! - was[i]!) > 0.5);
   return (
-    <g fontFamily={MONO} fontSize={11}>
+    <g fontFamily={MONO} fontSize={full ? 13 : 11}>
       <path d={`M${x} ${l.groundY + 8}V${yOf(100) - 14}`} stroke={RULE} strokeWidth={1} />
       <path
         d={LEVELS.map((t) => `M${l.left - 6} ${n2(yOf(t.bps))}H${x}`).join('')}
@@ -73,21 +74,21 @@ export function Axis({
           <tspan fill={INK} fontWeight={600}>
             {t.bps}
           </tspan>
-          {full && (
-            <tspan x={tx + 28} fill={INK3}>
+          {names && (
+            <tspan x={tx + 32} fill={INK3}>
               {t.name}
             </tspan>
           )}
         </text>
       ))}
       <text x={tx} y={l.groundY + 3.8} fill={INK3}>
-        0{full && <tspan x={tx + 28}>bps</tspan>}
+        0{names && <tspan x={tx + 32}>bps</tspan>}
       </text>
     </g>
   );
 }
 
-/** Dashed last-value line with its tag. It breaks around the lettering on the sheet. */
+/** The player's own average so far: a dashed last-value line with its tag. It breaks around the lettering on the sheet. */
 export function AverageLine({
   l,
   average,
@@ -106,12 +107,15 @@ export function AverageLine({
   const y = l.groundY - average * l.u;
   const ys = axisLabels(l, average);
   const tagY = ys[ys.length - 1]!;
-  const right = l.w - 2;
+  const right = l.w - 1;
+  // Whose average it is has to be said: a bare number reads as other players' result.
+  const words = `${full ? 'YOUR AVG' : 'AVG'} ${Math.round(average)}`;
+  const wide = words.length * (full ? 7.2 : 6.6);
   const d = lineAround(l.left - 6, x, y, avoid)
     .map(([a, b]) => `M${n2(a)} ${n2(y)}H${n2(b)}`)
     .join('');
   return (
-    <g fontFamily={MONO} fontSize={11} fontWeight={600} fill="#FFFDF8">
+    <g fontFamily={MONO} fontSize={full ? 12 : 11} fontWeight={600} fill="#FFFDF8">
       <path
         d={d}
         stroke={AMBER_INK}
@@ -125,14 +129,13 @@ export function AverageLine({
         <path
           d={
             full
-              ? `M${tx - 9} ${n2(tagY)}l6 -8.5H${Math.min(right, tx + 52)}v17H${tx - 3}z`
-              : `M${tx - 9} ${n2(tagY)}l5 -7H${Math.min(right, tx + 24)}v14H${tx - 4}z`
+              ? `M${tx - 9} ${n2(tagY)}l6 -8.5H${Math.min(right, tx + wide + 6)}v17H${tx - 3}z`
+              : `M${tx - 9} ${n2(tagY)}l5 -7H${Math.min(right, tx + wide + 3)}v14H${tx - 4}z`
           }
           fill={AMBER_INK}
         />
         <text x={full ? tx : tx - 1} y={tagY + 3.9}>
-          {full ? 'AVG ' : ''}
-          {Math.round(average)}
+          {words}
         </text>
       </g>
     </g>

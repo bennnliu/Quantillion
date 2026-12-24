@@ -13,6 +13,14 @@
 
 `Skyline` options worth knowing: `drawAverage` draws the average line across once when it turns true (results). `specimen` stamps the sheet at every size, `mini` included. A change of `size` is measured before the next paint, so no fade is needed to hide a stretched frame.
 
+While a tower goes up the finished ones step back to 40% (`rest` in `timeline.ts`) and return at the end. A change of screen that gives `Skyline` another height stretches them to the new scale from the ground. A `Skyline` with no size (`display: none`) draws and plays nothing.
+
+## The reveal
+
+- **One scale per window.** `--rv-hero` and `--rv-band` in `screens/Reveal/reveal.css` depend on the window, never on the tier. A Fat Tail is always taller than a Dark Pool.
+- **The tower gets what the words leave.** Wide: the band under the strip has a fixed height and the skyline fills the rest. Phones: `TowerHero` replaces the skyline. Under 700 px the masthead and the question go too. After that the notes scroll behind the button. The tower never shrinks below 128 px for 100 bps.
+- **The brush stroke is a scale.** It ends at the score, between a marked 0 and 100.
+
 ## Rules
 
 - **Height is the score.** The front roof line sits at `groundY - bps * u`. Roof depth, plant, scaffold and spire are drawn above it and never count.

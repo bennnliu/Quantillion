@@ -2,13 +2,14 @@ import { type ChildProcess, spawn } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { SHEET_EPOCH_DAY } from '../../packages/shared/src/constants';
 
 export const ROOT = fileURLToPath(new URL('../..', import.meta.url));
 export const BASE_PORT = Number(process.env.E2E_PORT) || 8090;
 
-/** Noon in New York on Sheet No. 23. Tests never run near midnight, whatever the real time is. */
-export const PINNED_NOW = Date.parse('2027-01-15T17:00:00Z');
 export const PINNED_SHEET = 23;
+/** Midday in New York on Sheet No. 23. Tests never run near midnight, whatever the real time or the launch day is. */
+export const PINNED_NOW = Date.parse(`${SHEET_EPOCH_DAY}T17:00:00Z`) + (PINNED_SHEET - 1) * 86_400_000;
 
 export interface ServerOptions {
   roundMs: number;

@@ -1,7 +1,7 @@
 import type { PromptData } from '@quantillion/shared';
 import { isFuzzyKey, isNear } from './fuzzy';
-import { keySet } from './keys';
-import { normalize, tokenize } from './normalize';
+import { namesNothing, readings, stripSequences } from './keys';
+import { normalize } from './normalize';
 import type { FuzzyEntry, IndexIssue, PromptIndex } from './types';
 
 function addTo(map: Map<string, Set<string>>, key: string, answerId: string): void {
@@ -9,8 +9,6 @@ function addTo(map: Map<string, Set<string>>, key: string, answerId: string): vo
   if (ids) ids.add(answerId);
   else map.set(key, new Set([answerId]));
 }
-
-const tokenLists = (texts: string[]): string[][] => texts.map(tokenize).filter((tokens) => tokens.length > 0);
 
 /** One warning per pair of answers, however many of their keys are close. */
 function nearNeighbours(fuzzy: FuzzyEntry[]): IndexIssue[] {
@@ -40,34 +38,46 @@ function nearNeighbours(fuzzy: FuzzyEntry[]): IndexIssue[] {
 }
 
 /**
- * Builds the lookup index of one prompt. Always returns a usable index: on an ALIAS_COLLISION the answer
- * listed first keeps the key, and faulty ambiguous entries are left out.
+ * Builds the lookup index of one prompt. Every display and alias is filed under its literal key (`exact`), its
+ * folded keys (`exact`, unless another name is literally that) and the keys left after removing optional words
+ * (`shortened`, or `needsContext` when the rest says too little). A folded or shortened key that two answers share is `contested` and matches neither.
+ * Always returns a usable index: on an ALIAS_COLLISION the answer listed first keeps the key, and faulty
+ * ambiguous entries are left out.
  */
 export function buildIndex(prompt: PromptData): { index: PromptIndex; issues: IndexIssue[] } {
   const issues: IndexIssue[] = [];
-  const strip = { prefix: tokenLists(prompt.strip.prefix), suffix: tokenLists(prompt.strip.suffix) };
+  const strip = { prefix: stripSequences(prompt.strip.prefix), suffix: stripSequences(prompt.strip.suffix) };
   const answers: PromptIndex['answers'] = new Map();
-  const primary = new Map<string, Set<string>>();
-  const derived = new Map<string, Set<string>>();
+  const literal = new Map<string, Set<string>>();
+  const folded = new Map<string, Set<string>>();
+  const cut = new Map<string, Set<string>>();
+  const hollow = new Map<string, Set<string>>();
   const noFuzzy = new Set<string>();
 
   for (const { id, display, aliases, tier, fact, noFuzzy: exactOnly } of prompt.answers) {
     answers.set(id, fact === undefined ? { id, display, tier } : { id, display, tier, fact });
     if (exactOnly) noFuzzy.add(id);
-    for (const alias of [display, ...aliases]) {
-      const keys = keySet(alias, strip);
-      if (keys.primary === '') {
-        issues.push({ level: 'error', code: 'EMPTY_KEY', answer: id, alias });
+    for (const [i, name] of [display, ...aliases].entries()) {
+      const all = readings(name, strip, 'listed');
+      if (all.length === 0) {
+        issues.push({ level: 'error', code: 'EMPTY_KEY', answer: id, alias: name });
         continue;
       }
-      addTo(primary, keys.primary, id);
-      for (const key of keys.all) if (key !== keys.primary) addTo(derived, key, id);
+      const primary = all[0]!.key;
+      addTo(literal, primary, id);
+      for (const reading of all) {
+        for (const key of [reading.key, ...reading.folded]) {
+          if (key === primary) continue;
+          if (!namesNothing(key, i === 0)) addTo(reading.whole ? folded : cut, key, id);
+          else if (!reading.whole) addTo(hollow, key, id);
+        }
+      }
     }
   }
 
   const exact: PromptIndex['exact'] = new Map();
   const fuzzy: FuzzyEntry[] = [];
-  for (const [key, ids] of primary) {
+  for (const [key, ids] of literal) {
     const [owner] = ids;
     exact.set(key, owner!);
     if (ids.size > 1) issues.push({ level: 'error', code: 'ALIAS_COLLISION', key, answers: [...ids] });
@@ -84,7 +94,7 @@ export function buildIndex(prompt: PromptData): { index: PromptIndex; issues: In
     }
     if (key === '') {
       issues.push({ level: 'error', code: 'EMPTY_KEY', answer: entry.answers[0] ?? '', alias: entry.text });
-    } else if (primary.has(key)) {
+    } else if (literal.has(key)) {
       issues.push({ level: 'error', code: 'AMBIGUOUS_SHADOWS_EXACT', key });
     } else {
       const ids = new Set([...(ambiguous.get(key) ?? []), ...entry.answers.filter((id) => answers.has(id))]);
@@ -92,14 +102,30 @@ export function buildIndex(prompt: PromptData): { index: PromptIndex; issues: In
     }
   }
 
-  for (const [key, ids] of derived) {
-    // A primary key wins over a derived one, and so does an explicit "this is ambiguous" from the author.
-    if (primary.has(key) || ambiguous.has(key)) continue;
-    const [owner] = ids;
-    if (ids.size > 1) issues.push({ level: 'warn', code: 'DERIVED_KEY_DROPPED', key, answers: [...ids] });
-    else exact.set(key, owner!);
+  const shortened: PromptIndex['shortened'] = new Map();
+  const needsContext: PromptIndex['needsContext'] = new Map();
+  const contested: PromptIndex['contested'] = new Set();
+  for (const [from, to] of [
+    [folded, exact],
+    [cut, shortened],
+    [hollow, needsContext],
+  ] as const) {
+    for (const [key, ids] of from) {
+      // The more literal use of a key wins, and so does an explicit "this is ambiguous" from the author.
+      if (exact.has(key) || shortened.has(key) || contested.has(key) || ambiguous.has(key)) continue;
+      const [owner] = ids;
+      if (ids.size === 1) {
+        to.set(key, owner!);
+        continue;
+      }
+      contested.add(key);
+      issues.push({ level: 'warn', code: 'DERIVED_KEY_DROPPED', key, answers: [...ids] });
+    }
   }
 
   issues.push(...nearNeighbours(fuzzy));
-  return { index: { promptId: prompt.id, answers, exact, ambiguous, fuzzy, strip }, issues };
+  return {
+    index: { promptId: prompt.id, answers, exact, shortened, needsContext, contested, ambiguous, fuzzy, strip },
+    issues,
+  };
 }

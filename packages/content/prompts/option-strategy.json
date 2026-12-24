@@ -191,7 +191,8 @@
         "call ratio backspread",
         "put ratio backspread",
         "call backspread",
-        "put backspread"
+        "put backspread",
+        "back ratio"
       ],
       "tier": "edge"
     },
@@ -219,7 +220,7 @@
     },
     {
       "display": "Broken wing butterfly",
-      "aliases": ["bwb", "skip strike butterfly", "broken wing fly"],
+      "aliases": ["bwb", "skip strike butterfly", "broken wing fly", "broken wing"],
       "tier": "edge"
     },
     {
@@ -316,7 +317,8 @@
     {
       "display": "Covered strangle",
       "aliases": ["covered combination"],
-      "noFuzzy": true
+      "noFuzzy": true,
+      "tier": "edge"
     },
     {
       "display": "Covered straddle",
@@ -330,12 +332,33 @@
     {
       "display": "Calendar strangle",
       "noFuzzy": true
+    },
+    {
+      "display": "0DTE",
+      "aliases": ["zero dte", "zero days to expiration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Synthetic short stock",
+      "aliases": ["synthetic short"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jelly roll",
+      "tier": "edge"
+    },
+    {
+      "display": "Big lizard",
+      "tier": "edge"
+    },
+    {
+      "display": "Zebra",
+      "aliases": ["zero extrinsic back ratio"],
+      "tier": "edge"
     }
   ],
   "tail": [
     "Fence",
-    "Jelly roll",
-    "Synthetic short stock|synthetic short",
     "Synthetic long call",
     "Synthetic long put",
     "Synthetic covered call",
@@ -345,9 +368,7 @@
     "Double bull spread",
     "Double bear spread|combination bear spread",
     "Reverse iron butterfly|inverse iron butterfly",
-    "Big lizard",
     "Twisted sister|reverse jade lizard",
-    "Zebra|zero extrinsic back ratio",
     "Broken wing condor|skip strike condor",
     "Unbalanced butterfly|unbalanced fly",
     "Batman",
@@ -368,7 +389,11 @@
     "Synthetic put|synthetic protective put",
     "1-3-2 butterfly",
     "Bear ratio spread",
-    "Bull ratio spread"
+    "Bull ratio spread",
+    "Dividend arbitrage|dividend play",
+    "Put spread collar",
+    "Three-way collar|three way",
+    "Tail hedge|tail risk hedge"
   ],
   "ambiguous": [],
   "notes": "Head ranked by frequency in OIC and broker strategy menus. Fat tail sources: https://www.tastylive.com/concepts-strategies/jade-lizard and https://spotgamma.com/jade-lizard-strategy/ 0DTE is an expiry choice, not a structure, so it is not accepted."

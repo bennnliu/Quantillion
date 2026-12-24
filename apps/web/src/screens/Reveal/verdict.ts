@@ -4,7 +4,7 @@ import { T } from '../../art/timeline';
 
 /** Moments of the verdict, ms from the first frame. They follow the drawing (art/timeline.ts). */
 export interface Beats {
-  /** The figure climbs and the stroke is pulled while the storeys rise and fill. */
+  /** The figure climbs and the stroke is pulled while the storeys fill, and stop just before the tier is named. */
   countA: number;
   countB: number;
   /** Tier name and colour. */
@@ -20,9 +20,9 @@ export function beatsOf(tier: RoundResult['tier']): Beats {
   const end = revealMs(tier);
   if (tier === 'none') return { countA: 0, countB: 0, name: 60, line: 120, notes: 160, next: 200, end };
   if (tier === 'fattail') {
-    return { countA: T.inkA, countB: T.washB, name: T.ftNameA, line: 2250, notes: 2350, next: 2450, end };
+    return { countA: T.washA, countB: T.washB, name: T.ftNameA, line: 2250, notes: 2350, next: 2450, end };
   }
-  return { countA: T.inkA, countB: T.washB, name: T.nameA, line: 1470, notes: 1530, next: 1560, end };
+  return { countA: T.washA, countB: T.washB, name: T.nameA, line: 1470, notes: 1530, next: 1560, end };
 }
 
 /** Letters, digits and the signs that tell C from C++ and C#. */

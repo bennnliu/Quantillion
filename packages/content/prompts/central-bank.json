@@ -4,7 +4,7 @@
   "text": "Name a central bank.",
   "label": "Central bank",
   "category": "World",
-  "scope": "Monetary authorities of countries and currency unions, as of 30 Nov 2026. \"Central bank of\" a listed country counts. Commercial banks do not.",
+  "scope": "Central banks of countries or currency unions. \"Central bank of X\" counts. Not retail banks.",
   "asOf": "2026-11-30",
   "difficulty": 2,
   "target": 170,
@@ -38,7 +38,8 @@
         "federal reserve bank of new york",
         "new york fed",
         "usa central bank",
-        "american federal reserve"
+        "american federal reserve",
+        "us fed"
       ],
       "tier": "consensus"
     },
@@ -139,7 +140,8 @@
         "norwegian central bank",
         "norway central bank",
         "norwegian national bank",
-        "national bank of norway"
+        "national bank of norway",
+        "norges"
       ],
       "tier": "crowded"
     },
@@ -332,7 +334,8 @@
         "israel central bank",
         "israeli central bank",
         "israeli national bank",
-        "national bank of israel"
+        "national bank of israel",
+        "boi"
       ],
       "tier": "offindex"
     },
@@ -359,7 +362,8 @@
         "bank of netherlands",
         "national bank of netherlands",
         "bank of the netherlands",
-        "nederlandsche bank"
+        "nederlandsche bank",
+        "central bank of the netherlands"
       ],
       "tier": "edge"
     },
@@ -420,7 +424,9 @@
         "danish national bank",
         "danish central bank",
         "bank of denmark",
-        "national bank of denmark"
+        "national bank of denmark",
+        "danmarks",
+        "nationalbanken"
       ],
       "tier": "edge"
     },
@@ -525,7 +531,8 @@
         "thailand central bank",
         "thai central bank",
         "thai national bank",
-        "national bank of thailand"
+        "national bank of thailand",
+        "bot"
       ],
       "tier": "edge"
     },
@@ -561,7 +568,7 @@
     },
     {
       "display": "Central Bank of Egypt",
-      "aliases": ["egypt central bank", "egyptian central bank"],
+      "aliases": ["egypt central bank", "egyptian central bank", "cbe"],
       "tier": "edge"
     },
     {
@@ -703,7 +710,7 @@
     },
     {
       "display": "Central Bank of Kenya",
-      "aliases": ["kenya central bank", "kenyan central bank", "kenyan national bank", "bank of kenya"],
+      "aliases": ["kenya central bank", "kenyan central bank", "kenyan national bank", "bank of kenya", "cbk"],
       "tier": "edge"
     },
     {
@@ -743,7 +750,7 @@
     },
     {
       "display": "Qatar Central Bank",
-      "aliases": ["central bank of qatar", "bank of qatar", "national bank of qatar"],
+      "aliases": ["central bank of qatar", "bank of qatar", "national bank of qatar", "qcb"],
       "tier": "edge"
     },
     {
@@ -840,12 +847,96 @@
         "bank of serbia"
       ],
       "noFuzzy": true
+    },
+    {
+      "display": "Eastern Caribbean Central Bank",
+      "aliases": [
+        "eccb",
+        "central bank of grenada",
+        "central bank of st lucia",
+        "central bank of saint lucia",
+        "central bank of dominica",
+        "central bank of antigua",
+        "central bank of antigua and barbuda",
+        "central bank of st kitts",
+        "central bank of saint kitts and nevis",
+        "central bank of anguilla",
+        "central bank of montserrat",
+        "central bank of saint vincent and the grenadines",
+        "central bank of saint vincent",
+        "central bank of st vincent"
+      ]
+    },
+    {
+      "display": "Bank of Lithuania",
+      "aliases": [
+        "central bank of lithuania",
+        "lithuania central bank",
+        "lithuanian central bank",
+        "lithuanian national bank",
+        "national bank of lithuania"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Latvia",
+      "aliases": [
+        "central bank of latvia",
+        "latvia central bank",
+        "latvijas banka",
+        "latvian central bank",
+        "latvian national bank",
+        "national bank of latvia"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Slovenia",
+      "aliases": [
+        "central bank of slovenia",
+        "slovenia central bank",
+        "slovenian central bank",
+        "slovenian national bank",
+        "national bank of slovenia"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Tanzania",
+      "aliases": [
+        "central bank of tanzania",
+        "tanzania central bank",
+        "tanzanian central bank",
+        "tanzanian national bank"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Uganda",
+      "aliases": [
+        "central bank of uganda",
+        "uganda central bank",
+        "ugandan central bank",
+        "ugandan national bank",
+        "national bank of uganda"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Zambia",
+      "aliases": [
+        "central bank of zambia",
+        "zambia central bank",
+        "zambian central bank",
+        "zambian national bank",
+        "national bank of zambia"
+      ],
+      "tier": "edge"
     }
   ],
   "tail": [
-    "Eastern Caribbean Central Bank|eccb|central bank of grenada|central bank of st lucia|central bank of saint lucia|central bank of dominica|central bank of antigua|central bank of antigua and barbuda|central bank of st kitts|central bank of saint kitts and nevis|central bank of anguilla|central bank of montserrat",
     "Central Bank of West African States|bceao|west african central bank|central bank of senegal|central bank of ivory coast|central bank of mali|central bank of burkina faso|central bank of niger|central bank of togo|central bank of benin|central bank of guinea bissau|central bank of cote divoire|banque centrale des etats de l'afrique de l'ouest",
-    "Bank of Central African States|beac|central african central bank|central bank of cameroon|central bank of chad|central bank of gabon|central bank of central african republic|central bank of equatorial guinea|central bank of republic of congo|central bank of central african states",
+    "Bank of Central African States|beac|central african central bank|central bank of cameroon|central bank of chad|central bank of gabon|central bank of central african republic|central bank of equatorial guinea|central bank of republic of congo|central bank of central african states|central bank of the republic of the congo",
     "Central Bank of Curaçao and Sint Maarten|cbcs|central bank of curacao|central bank of sint maarten",
     "Overseas Issuing Institute|ieom|institut demission doutre mer|central bank of new caledonia|central bank of french polynesia",
     "Banque du Liban|bdl|central bank of lebanon|bank of lebanon|lebanon central bank|lebanese central bank|lebanese national bank|national bank of lebanon",
@@ -876,7 +967,7 @@
     "National Bank of Cambodia|central bank of cambodia|cambodia central bank|cambodian central bank|cambodian national bank|bank of cambodia",
     "Bank of Cape Verde|central bank of cape verde|cape verde central bank|central bank of cabo verde|bank of cabo verde|national bank of cape verde",
     "Central Bank of the Comoros|comoros central bank|central bank of comoros|bank of comoros|national bank of comoros",
-    "Central Bank of the Congo|central bank of democratic republic of congo|democratic republic of congo central bank|central bank of congo|congo central bank|bank of congo|national bank of congo",
+    "Central Bank of the Congo|central bank of democratic republic of congo|democratic republic of congo central bank|central bank of congo|congo central bank|bank of congo|national bank of congo|central bank of drc|central bank of dr congo",
     "Central Bank of Costa Rica|costa rica central bank",
     "Central Bank of Djibouti|djibouti central bank|bank of djibouti|national bank of djibouti",
     "Central Bank of the Dominican Republic|dominican republic central bank|central bank of dominican republic|dominican central bank|bank of the dominican republic",
@@ -900,11 +991,9 @@
     "Central Bank of Kosovo|kosovo central bank|national bank of kosovo",
     "National Bank of the Kyrgyz Republic|central bank of kyrgyzstan|kyrgyzstan central bank|national bank of kyrgyzstan|bank of kyrgyzstan",
     "Bank of the Lao PDR|central bank of laos|laos central bank|bank of lao|central bank of the lao pdr|bank of laos|national bank of laos",
-    "Bank of Latvia|central bank of latvia|latvia central bank|latvijas banka|latvian central bank|latvian national bank|national bank of latvia",
     "Central Bank of Lesotho|lesotho central bank|bank of lesotho|national bank of lesotho",
     "Central Bank of Liberia|liberia central bank|bank of liberia|national bank of liberia",
     "Central Bank of Libya|libya central bank|libyan central bank|libyan national bank|bank of libya|national bank of libya",
-    "Bank of Lithuania|central bank of lithuania|lithuania central bank|lithuanian central bank|lithuanian national bank|national bank of lithuania",
     "Central Bank of Madagascar|madagascar central bank|bank of madagascar|national bank of madagascar",
     "Reserve Bank of Malawi|central bank of malawi|malawi central bank|bank of malawi",
     "Central Bank of Malta|malta central bank|maltese central bank|maltese national bank|bank of malta|national bank of malta",
@@ -919,7 +1008,7 @@
     "Central Bank of Nicaragua|nicaragua central bank|bank of nicaragua|national bank of nicaragua",
     "National Bank of North Macedonia|central bank of north macedonia|north macedonia central bank|central bank of macedonia|bank of north macedonia",
     "Central Bank of Oman|oman central bank|bank of oman",
-    "Bank of Papua New Guinea|central bank of papua new guinea|papua new guinea central bank|national bank of papua new guinea|central bank of png",
+    "Bank of Papua New Guinea|central bank of papua new guinea|papua new guinea central bank|national bank of papua new guinea|central bank of png|bank of png",
     "Central Bank of Paraguay|paraguay central bank|paraguayan central bank|paraguayan national bank|bank of paraguay|national bank of paraguay",
     "National Bank of Rwanda|central bank of rwanda|rwanda central bank|rwandan central bank|rwandan national bank|bank of rwanda",
     "Central Bank of Samoa|samoa central bank|bank of samoa|national bank of samoa",
@@ -928,7 +1017,6 @@
     "Central Bank of Seychelles|seychelles central bank|bank of seychelles|national bank of seychelles",
     "Bank of Sierra Leone|central bank of sierra leone|sierra leone central bank|national bank of sierra leone",
     "National Bank of Slovakia|central bank of slovakia|slovakia central bank|slovak central bank|slovak national bank|bank of slovakia",
-    "Bank of Slovenia|central bank of slovenia|slovenia central bank|slovenian central bank|slovenian national bank|national bank of slovenia",
     "Central Bank of Solomon Islands|solomon islands central bank|central bank of the solomon islands|bank of solomon islands|national bank of solomon islands",
     "Central Bank of Somalia|somalia central bank|somali central bank|somali national bank|bank of somalia|national bank of somalia",
     "Bank of Somaliland|central bank of somaliland|somaliland central bank|national bank of somaliland",
@@ -938,21 +1026,18 @@
     "Central Bank of Suriname|suriname central bank|bank of suriname|national bank of suriname",
     "Central Bank of Syria|syria central bank|syrian central bank|syrian national bank|national bank of syria",
     "National Bank of Tajikistan|central bank of tajikistan|tajikistan central bank|bank of tajikistan",
-    "Bank of Tanzania|central bank of tanzania|tanzania central bank|tanzanian central bank|tanzanian national bank",
     "Timor-Leste Central Bank|central bank of timor-leste|central bank of east timor",
     "National Reserve Bank of Tonga|central bank of tonga|tonga central bank|bank of tonga|national bank of tonga",
     "Transnistrian Republican Bank|central bank of transnistria|transnistria central bank|bank of transnistria|national bank of transnistria",
     "Central Bank of Trinidad and Tobago|central bank of trinidad|trinidad central bank|bank of trinidad|national bank of trinidad",
     "Central Bank of Tunisia|tunisia central bank|tunisian central bank|tunisian national bank|bank of tunisia|national bank of tunisia",
     "Central Bank of Turkmenistan|turkmenistan central bank|bank of turkmenistan|national bank of turkmenistan",
-    "Bank of Uganda|central bank of uganda|uganda central bank|ugandan central bank|ugandan national bank|national bank of uganda",
     "Central Bank of Uruguay|uruguay central bank|uruguayan central bank|uruguayan national bank|bank of uruguay|national bank of uruguay",
     "Central Bank of Uzbekistan|uzbekistan central bank|central bank of the republic of uzbekistan|uzbek central bank|uzbek national bank|bank of uzbekistan",
     "Reserve Bank of Vanuatu|central bank of vanuatu|vanuatu central bank|bank of vanuatu|national bank of vanuatu",
     "Central Bank of Yemen|yemen central bank|bank of yemen",
-    "Bank of Zambia|central bank of zambia|zambia central bank|zambian central bank|zambian national bank|national bank of zambia",
     "Central Bank of the Turkish Republic of Northern Cyprus|central bank of northern cyprus|northern cyprus central bank"
   ],
   "ambiguous": [],
-  "notes": "Head ranked by size of economy and FX turnover. All entries checked against the Wikipedia list on 24 Dec 2026. \"Bank of X\" is an alias unless a commercial bank has that name (Bank of China, India, Ireland, Cyprus, Georgia, Jordan...). Answers with noFuzzy are ones a commercial bank name would otherwise be offered as. Near-neighbour warnings are country names a typo apart (Ireland/Iceland, China/Chile/Ghana, Gambia/Zambia); both exact forms match, so they are accepted. Fat Tail fact: https://en.wikipedia.org/wiki/Botswana_pula https://bankofbotswana.bw/content/history-botswana-currency"
+  "notes": "Head ranked by size of economy and FX turnover. All entries checked against the Wikipedia list on 24 Dec 2026. \"Bank of X\" is an alias unless a commercial bank has that name (Bank of China, India, Ireland, Cyprus, Georgia, Jordan...). Answers with noFuzzy are ones a commercial bank name would otherwise be offered as. Near-neighbour warnings are country names a typo apart (Ireland/Iceland, China/Chile/Ghana, Gambia/Zambia); both exact forms match, so they are accepted. Fat Tail fact: https://en.wikipedia.org/wiki/Botswana_pula https://bankofbotswana.bw/content/history-botswana-currency Panama has no central bank (Banco Nacional de Panama is a state commercial bank and fiscal agent), so it is not accepted."
 }

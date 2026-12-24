@@ -117,6 +117,8 @@ export function validatePrompt(id: string, raw: unknown, options: ValidateOption
     for (const s of prompt.strip[kind]) {
       if (!/[\p{L}\p{N}]/u.test(s))
         add('error', 'EMPTY_STRIP', `strip.${kind} has an entry with no letters or digits: ${q(s)}.`);
+      if (/[{}]/.test(s) && s.trim() !== '{country}')
+        add('error', 'STRIP_PLACEHOLDER', `strip.${kind} has ${q(s)}; the only placeholder is "{country}".`);
     }
   }
   checkIndex(prompt, add);

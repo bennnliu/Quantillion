@@ -14,6 +14,7 @@
   --bottom: 0px;
   /* Tops, from the upper edge of the visual viewport. */
   --sky-y: calc(var(--vvh) - var(--sky-b) - var(--sky-h));
+  --fs-max: 26px;
   position: relative;
   height: var(--vvh);
   transform: translateY(var(--vvt));
@@ -21,20 +22,25 @@
 
 /* ---------- Coordinates ---------- */
 
+/*
+ * One order for every window. As a sheet gets lower it gives up, in this order: air (short), the full chart (low),
+ * the drawing (tiny), the clock's own row (bar). A landscape window puts the drawing beside the words instead
+ * (split). As it gets larger the drawing takes the room, then grows with its lettering (--sky-zoom). The flags are
+ * set in layout.ts; rows below only add up what is left. The words choose their own size last: see [data-fit].
+ */
+
 /* The prompt sits on clean paper: where the grid and the clouds open (CLEAR in Stage.tsx). */
 .stage-page:has([data-layout="wide"]) {
-  --clear-y: calc((var(--vvh) * 0.57 - 100px) / 2);
+  --clear-y: calc((var(--vvh) * 0.57 - 60px) / 2);
 }
 .stage[data-layout="wide"] {
-  /* On very tall windows the drawing keeps together instead of stretching. */
-  --slack: max(0px, (var(--vvh) - 1100px) / 2.4);
   --head-y: 12px;
   --head-h: 64px;
-  --progress-y: calc(78px + var(--slack));
+  --progress-y: 78px;
   --progress-h: 32px;
-  --sky-b: calc(32px + var(--slack));
-  --sky-h: min(clamp(300px, var(--vvh) * 0.43, 520px), var(--vvh) - 486px);
-  --sky-w: min(1200px, 100vw - 220px);
+  --sky-b: 32px;
+  --sky-h: var(--sky-fill-h);
+  --sky-w: var(--sky-fill-w);
   --sky-gap: 10px;
   --strip-y: calc(var(--sky-y) - var(--sky-gap) - var(--status-h) - var(--strip-h));
   --lead-y: calc(var(--progress-y) + var(--progress-h));
@@ -42,10 +48,31 @@
   --status-y: calc(var(--strip-y) + var(--strip-h));
   --reveal-foot: 0px;
   --reveal-sky: 48px;
+  --fs-max: 44px;
+}
+.stage[data-layout="wide"]:not([data-low]) .stage-sky > * {
+  zoom: var(--sky-zoom);
+}
+@media (min-width: 1600px) and (min-height: 1000px) {
+  .stage[data-layout="wide"] {
+    --col: 1120px;
+    --strip-h: 72px;
+    --fs-max: 54px;
+    --fs-scope: 16px;
+    --lh-scope: 24px;
+  }
+}
+@media (min-width: 2200px) and (min-height: 1200px) {
+  .stage[data-layout="wide"] {
+    --col: 1360px;
+    --strip-h: 80px;
+    --fs-max: 68px;
+    --fs-scope: 18px;
+    --lh-scope: 27px;
+  }
 }
 .stage[data-layout="wide"][data-short] {
-  --fs-prompt: 36px;
-  --lh-prompt: 42px;
+  --fs-max: 36px;
   --status-h: 48px;
   --lead-gap: 8px;
   --head-y: 8px;
@@ -81,26 +108,24 @@
   --status-y: calc(var(--strip-y) - var(--status-h) - 8px);
   --sky-w: 100vw;
   /* The drawing takes what the longest prompt leaves, so a short one stands in an even margin, not over a hole. */
-  --sky-h: clamp(150px, var(--vvh) - 544px, 360px);
+  --sky-h: clamp(150px, var(--vvh) - 520px, 460px);
   --sky-b: calc(var(--end) + var(--strip-h) + var(--status-h) + 8px);
-  --fs-prompt: 32px;
-  --lh-prompt: 36px;
+  --fs-max: 32px;
   --fs-scope: 14px;
   --lh-scope: 20px;
-  --lead-y: 112px;
+  --lead-y: 92px;
   --timer-h: 34px;
   --reveal-foot: calc(72px + env(safe-area-inset-bottom));
   --reveal-sky: 0px;
 }
 .stage[data-layout="phone"][data-short] {
-  --fs-prompt: 22px;
-  --lh-prompt: 26px;
-  --fs-scope: 12px;
-  --lh-scope: 16px;
+  --fs-max: 27px;
+  --fs-scope: 13px;
+  --lh-scope: 17px;
   --lead-gap: 6px;
   --progress-y: 52px;
-  --lead-y: 88px;
-  --sky-h: clamp(96px, var(--vvh) - 468px, 200px);
+  --lead-y: 86px;
+  --sky-h: clamp(96px, var(--vvh) - 456px, 200px);
 }
 .stage[data-layout="keyboard"] {
   --head-y: 0px;
@@ -108,38 +133,52 @@
   --progress-y: 0px;
   --progress-h: 36px;
   --strip-h: 56px;
-  --status-h: 60px;
+  --status-h: 66px;
   --lead-gap: 5px;
   --strip-y: calc(var(--vvh) - 10px - var(--strip-h));
   --status-y: calc(var(--strip-y) - var(--status-h) - 6px);
   --sky-w: min(560px, 100vw);
   --sky-h: 56px;
-  --sky-b: calc(16px + var(--strip-h) + var(--status-h));
-  --lead-y: 42px;
+  --sky-b: calc(20px + var(--strip-h) + var(--status-h));
+  --lead-y: 40px;
   --timer-h: 30px;
   --reveal-foot: 64px;
   --reveal-sky: 0px;
+  --fs-max: 25px;
+  --fs-scope: 13px;
+  --lh-scope: 17px;
 }
-/* An open keyboard on a common phone leaves room for a prompt that can be read at arm's length. */
-@media (min-width: 360px) {
-  .stage[data-screen="round"][data-layout="keyboard"]:not([data-tiny]) .stage-lead:not([data-long]) {
-    --fs-prompt: 25px;
-    --lh-prompt: 29px;
-  }
+/* The drawing beside the words. */
+.stage[data-split]:is([data-screen="round"], [data-screen="landing"]) {
+  --sky-w: calc(var(--col) * 0.43);
+  --sky-h: calc(var(--vvh) - var(--sky-b) - var(--lead-y));
+  --fs-max: 32px;
+}
+.stage[data-split]:is([data-screen="round"], [data-screen="landing"]) .stage-sky {
+  left: auto;
+  right: calc(50% - var(--col) / 2);
+  margin-left: 0;
+}
+.stage[data-split]:is([data-screen="round"], [data-screen="landing"]) .stage-lead {
+  width: calc(var(--col) * 0.54);
 }
 .stage[data-screen="round"][data-tiny] {
-  --fs-prompt: 20px;
-  --lh-prompt: 23px;
-  --lh-scope: 15px;
+  --fs-max: 22px;
   --lead-gap: 4px;
   --lead-y: 38px;
-  --status-h: 40px;
-  --status-y: calc(var(--strip-y) - var(--status-h) - 4px);
   --sky-h: 0px;
-  --sky-b: calc(14px + var(--strip-h) + var(--status-h));
 }
 .stage[data-screen="round"][data-tiny] .stage-sky {
   visibility: hidden;
+}
+/* The clock stands between the counter and the score. */
+.stage[data-screen="round"][data-bar] {
+  --timer-h: 0px;
+  --status-h: 62px;
+  --strip-h: 48px;
+  --sky-b: calc(12px + var(--strip-h) + var(--status-h));
+  --status-y: calc(var(--strip-y) - var(--status-h) - 4px);
+  --strip-y: calc(var(--vvh) - 8px - var(--strip-h));
 }
 /* Landing has neither progress nor clock: its text may use their rows. */
 .stage[data-screen="landing"] {
@@ -147,11 +186,34 @@
   --timer-h: 14px;
 }
 .stage[data-screen="landing"]:not([data-layout="wide"]) {
-  --lead-y: calc(var(--head-h) + var(--lead-gap) + 6px);
+  --lead-y: calc(var(--head-h) + var(--lead-gap) + 2px);
   --timer-h: 6px;
+}
+.stage[data-screen="landing"][data-layout="phone"] {
+  --sky-h: clamp(130px, var(--vvh) - 536px, 420px);
+}
+.stage[data-screen="landing"][data-layout="phone"][data-short] {
+  --status-h: 44px;
+  --sky-h: clamp(90px, var(--vvh) - 460px, 260px);
 }
 .stage[data-screen="landing"][data-layout="keyboard"] {
   --head-h: 52px;
+  --status-h: 40px;
+  --sky-h: max(0px, var(--vvh) - 354px);
+}
+.stage[data-screen="landing"][data-tiny] {
+  --sky-h: 0px;
+}
+.stage[data-screen="landing"][data-tiny] .stage-sky {
+  visibility: hidden;
+}
+.stage[data-screen="landing"][data-bar] {
+  --head-h: 44px;
+  --status-h: 20px;
+}
+.stage[data-screen="landing"][data-split] {
+  --sky-h: calc(var(--vvh) - var(--strip-h) - var(--head-h) - 28px);
+  --sky-b: calc(18px + var(--strip-h));
 }
 .stage[data-screen="results"]:not([data-layout="wide"]) {
   --sky-h: 220px;
@@ -215,10 +277,14 @@
 /* The smallest phones: the counter must not push the score off the sheet. */
 @media (max-width: 359.98px) {
   .stage-progress .q-progress {
-    gap: 10px;
+    gap: 8px;
   }
   .stage-progress .q-progress__label {
-    letter-spacing: 0.02em;
+    letter-spacing: 0;
+  }
+  .stage-progress .q-pip {
+    width: 8px;
+    height: 8px;
   }
   .stage-progress .q-progress__unit {
     display: none;
@@ -252,6 +318,66 @@
 }
 .stage-timer {
   top: calc(var(--strip-y) - var(--timer-h));
+}
+.stage-massing {
+  position: absolute;
+  inset: 0;
+  left: 50%;
+  width: min(100%, 1200px);
+  translate: -50% 0;
+  animation: massing-in 700ms var(--ease) both;
+}
+.stage-massing svg {
+  overflow: visible;
+}
+@keyframes massing-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Every line of a prompt is shown: the block takes the first size of this ladder that fits its row (useFit). */
+.stage-lead {
+  --fs-prompt: var(--fs-max);
+  --lh-prompt: calc(var(--fs-prompt) * 1.15);
+}
+.stage-lead[data-fit="1"] {
+  --fs-prompt: min(var(--fs-max), 44px);
+}
+.stage-lead[data-fit="2"] {
+  --fs-prompt: min(var(--fs-max), 38px);
+}
+.stage-lead[data-fit="3"] {
+  --fs-prompt: min(var(--fs-max), 34px);
+}
+.stage-lead[data-fit="4"] {
+  --fs-prompt: min(var(--fs-max), 31px);
+}
+.stage-lead[data-fit="5"] {
+  --fs-prompt: min(var(--fs-max), 28px);
+}
+.stage-lead[data-fit="6"] {
+  --fs-prompt: min(var(--fs-max), 25px);
+}
+.stage-lead[data-fit="7"] {
+  --fs-prompt: min(var(--fs-max), 22px);
+}
+.stage-lead[data-fit="8"] {
+  --fs-prompt: min(var(--fs-max), 20px);
+  --fs-scope: 13px;
+  --lh-scope: 16px;
+}
+.stage-lead[data-fit="9"] {
+  --fs-prompt: 18px;
+  --fs-scope: 12px;
+  --lh-scope: 15px;
+  --lead-gap: 2px;
+}
+.stage[data-screen][data-layout] .stage-lead[data-long] {
+  justify-content: flex-start;
+  overflow-y: auto;
+  padding-bottom: 12px;
+  mask-image: linear-gradient(to top, transparent, #000 18px);
 }
 .stage-status,
 .stage-under {
@@ -302,6 +428,11 @@
 }
 .stage-banner:has(.q-banner) ~ .stage-under {
   visibility: hidden;
+}
+/* On phones it stands on the strip and grows upwards, clear of the frame drawn round it. */
+.stage:not([data-layout="wide"]):is([data-screen="round"], [data-screen="landing"]) .stage-banner {
+  top: calc(var(--strip-y) - 8px);
+  translate: 0 -100%;
 }
 /* The reveal has no message row: progress and question make room for a moment. */
 .stage[data-screen="reveal"] .stage-banner {
@@ -365,6 +496,40 @@
 }
 .stage:not([data-layout="wide"]) .stage-timer {
   top: calc(var(--sky-y) - var(--timer-h));
+}
+.stage[data-split][data-screen="round"] .stage-timer {
+  top: calc(var(--status-y) - var(--timer-h));
+}
+.stage[data-screen="round"][data-split] {
+  --sky-b: calc(16px + var(--strip-h) + var(--status-h) + var(--timer-h));
+}
+.stage[data-screen="round"][data-split] .stage-lead {
+  height: calc(var(--status-y) - var(--timer-h) - var(--lead-y));
+}
+.stage[data-screen="landing"][data-split] :is(.stage-lead, .stage-under) {
+  width: calc(var(--col) * 0.54);
+}
+.stage[data-screen="landing"][data-split] .stage-lead {
+  height: calc(var(--status-y) - var(--lead-y));
+}
+.stage[data-screen="round"][data-bar] .stage-timer {
+  z-index: 1;
+  top: 2px;
+  left: 200px;
+  width: calc(100% - 200px - 72px);
+  margin-left: 0;
+}
+@media (max-width: 767.98px) {
+  .stage[data-screen="round"][data-bar] .stage-timer {
+    left: 140px;
+    width: calc(100% - 140px - 56px);
+  }
+  .stage[data-bar] .q-timer :is(.q-timer__half, .q-timer__lead) {
+    display: none;
+  }
+  .stage[data-bar] .q-timer__draw {
+    justify-content: center;
+  }
 }
 .stage[data-layout="phone"] .stage-foot {
   bottom: env(safe-area-inset-bottom);
@@ -432,4 +597,39 @@
 .stage[data-screen="fatal"] .stage-header,
 .stage[data-screen="boot"] .stage-header {
   z-index: 1;
+}
+/* A narrow sheet: score, schedule and drawing on one page. */
+@media (max-width: 999.98px) {
+  .stage[data-screen="results"][data-layout="wide"]:not([data-low]) {
+    --sky-h: clamp(260px, var(--vvh) - 768px, 484px);
+  }
+}
+/* A low landscape window: the drawing beside the score, as in the rounds. */
+.stage[data-screen="results"][data-split] {
+  --sky-w: calc(var(--col) * 0.5);
+  --sky-h: clamp(200px, var(--vvh) - 120px, 300px);
+  display: grid;
+  grid-template: "head head" auto "banner banner" auto "score sky" auto "list list" auto / 1fr var(--sky-w);
+  align-content: start;
+  align-items: center;
+  width: var(--col);
+  margin-inline: auto;
+}
+.stage[data-screen="results"][data-split] .stage-header {
+  grid-area: head;
+  width: 100vw;
+  margin-inline: calc(50% - 50vw);
+}
+.stage[data-screen="results"][data-split] .stage-banner {
+  grid-area: banner;
+}
+.stage[data-screen="results"][data-split] .stage-summary {
+  grid-area: score;
+  width: auto;
+}
+.stage[data-screen="results"][data-split] .stage-sky {
+  grid-area: sky;
+}
+.stage[data-screen="results"][data-split] .stage-schedule {
+  grid-area: list;
 }

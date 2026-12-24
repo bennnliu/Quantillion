@@ -8,8 +8,8 @@
     min-height: 32px;
   }
   .q-progress__label {
-    font: 600 12px / 16px var(--mono);
-    letter-spacing: 0.14em;
+    font: 600 13px / 16px var(--mono);
+    letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--ink-2);
     white-space: nowrap;
@@ -60,6 +60,22 @@
   }
   .q-progress[data-compact] .q-progress__alpha b {
     font-size: 16px;
+  }
+  /* System colours have no fills to spare: a done box is solid text colour, the current one is highlighted. */
+  @media (forced-colors: active) {
+    .q-pip {
+      forced-color-adjust: none;
+      border-color: CanvasText;
+      background: Canvas;
+    }
+    .q-pip[data-state="done"] {
+      background: CanvasText;
+      border-color: CanvasText;
+    }
+    .q-pip[data-state="active"] {
+      border: 3px solid Highlight;
+      background: Canvas;
+    }
   }
   @media (max-width: 767.98px) {
     .q-progress {

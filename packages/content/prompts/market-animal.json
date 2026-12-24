@@ -4,7 +4,7 @@
   "text": "Name an animal used in market or finance slang.",
   "label": "Market animal",
   "category": "Slang",
-  "scope": "The animal in an established finance expression, such as a bull market. The full expression counts too.",
+  "scope": "An animal from a finance expression, as in \"bull market\". The full expression counts too.",
   "asOf": "2026-11-30",
   "difficulty": 1,
   "target": 45,
@@ -36,7 +36,17 @@
     },
     {
       "display": "Bear",
-      "aliases": ["bear market", "bearish", "bear raid", "bear trap", "bear hug", "bears", "bear spread"],
+      "aliases": [
+        "bear market",
+        "bearish",
+        "bear raid",
+        "bear trap",
+        "bear hug",
+        "bears",
+        "bear spread",
+        "baby bear",
+        "grizzly bear"
+      ],
       "tier": "consensus"
     },
     {
@@ -52,11 +62,11 @@
     {
       "display": "Cat",
       "aliases": ["dead cat", "dead cat bounce", "fat cat", "fat cats", "roaring kitty", "kitty", "cats"],
-      "tier": "consensus"
+      "tier": "offindex"
     },
     {
       "display": "Black swan",
-      "aliases": ["swan", "black swan event"],
+      "aliases": ["swan", "black swan event", "green swan", "white swan", "grey swan", "gray swan"],
       "tier": "consensus"
     },
     {
@@ -71,7 +81,18 @@
     },
     {
       "display": "Pig",
-      "aliases": ["hog", "pigs get slaughtered", "piggy bank", "pigs", "hogs", "piggy"],
+      "aliases": [
+        "hog",
+        "pigs get slaughtered",
+        "piggy bank",
+        "pigs",
+        "hogs",
+        "piggy",
+        "piigs",
+        "pigs countries",
+        "hog cycle",
+        "pork"
+      ],
       "tier": "offindex"
     },
     {
@@ -81,7 +102,7 @@
     },
     {
       "display": "Dog",
-      "aliases": ["dogs of the dow", "underdog", "dog stock", "cats and dogs"],
+      "aliases": ["dogs of the dow", "underdog", "dog stock", "cats and dogs", "doge", "dogecoin", "puppy"],
       "tier": "offindex"
     },
     {
@@ -101,7 +122,7 @@
     },
     {
       "display": "Lame duck",
-      "aliases": ["duck"],
+      "aliases": ["duck", "ducks", "sitting duck"],
       "tier": "offindex"
     },
     {
@@ -131,13 +152,13 @@
     },
     {
       "display": "Elephant",
-      "aliases": ["elephant hunting", "elephant trade", "white elephant"],
-      "tier": "edge"
+      "aliases": ["elephant hunting", "elephant trade", "white elephant", "elephant in the room"],
+      "tier": "offindex"
     },
     {
       "display": "Vulture",
       "aliases": ["vulture fund", "vulture capitalist"],
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Cockroach",
@@ -152,11 +173,11 @@
     {
       "display": "Monkey",
       "aliases": ["monkey with a dartboard", "blindfolded monkey"],
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Cash cow",
-      "aliases": ["cow", "cows", "milk cow"],
+      "aliases": ["cow", "cows", "milk cow", "sacred cow"],
       "tier": "edge"
     },
     {
@@ -166,8 +187,8 @@
     },
     {
       "display": "Butterfly",
-      "aliases": ["butterfly spread", "iron butterfly", "fly", "broken wing butterfly"],
-      "tier": "edge"
+      "aliases": ["butterfly spread", "iron butterfly", "fly", "broken wing butterfly", "butterfly effect"],
+      "tier": "offindex"
     },
     {
       "display": "Condor",
@@ -176,7 +197,7 @@
     },
     {
       "display": "Tiger",
-      "aliases": ["tiger cubs", "asian tigers", "tiger cub", "four asian tigers"],
+      "aliases": ["tiger cubs", "asian tigers", "tiger cub", "four asian tigers", "celtic tiger"],
       "tier": "edge"
     },
     {
@@ -218,13 +239,42 @@
       "aliases": ["porcupine provision", "porcupine amendment"],
       "tier": "fattail",
       "fact": "A porcupine provision is a charter or bylaw clause that makes a company painfully prickly to take over."
+    },
+    {
+      "display": "Herring",
+      "aliases": ["red herring"],
+      "tier": "edge"
+    },
+    {
+      "display": "Panda",
+      "aliases": ["panda bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canary",
+      "aliases": ["canary call", "canary in a coal mine", "canary in the coal mine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Goose",
+      "aliases": ["golden goose"],
+      "tier": "edge"
+    },
+    {
+      "display": "Goldbug",
+      "aliases": ["gold bug", "bug"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gorilla",
+      "aliases": ["800 pound gorilla", "gorilla stock"],
+      "tier": "edge"
     }
   ],
   "tail": [
     "Gazelle|gazelle company",
     "Zebra|zebra company",
-    "Alligator|alligator spread|crocodile|crocodile spread",
-    "Panda|panda bond",
+    "Alligator|alligator spread|crocodile|crocodile spread|alligator jaws",
     "Komodo|komodo dragon|komodo bond",
     "Bulldog|bulldog bond",
     "Snake|currency snake|snake in the tunnel",
@@ -235,12 +285,8 @@
     "Phoenix|phoenix company",
     "Minotaur",
     "Owl|monetary owl",
-    "Canary|canary call|canary in a coal mine",
-    "Goldbug|gold bug|bug",
     "Bee|killer bees|killer bee|bees",
-    "Goose|golden goose",
     "Sardine|trading sardines|sardines",
-    "Gorilla|800 pound gorilla|gorilla stock",
     "Albatross|albatross spread",
     "Seagull|seagull spread|seagull option",
     "Lobster|lobster trap",
@@ -258,7 +304,8 @@
     "Wildcat|wildcat bank|wildcat banking",
     "Hamster|hamsterkauf",
     "Skunk|skunkworks|skunk works",
-    "Donkey"
+    "Donkey",
+    "Shiba Inu|shiba"
   ],
   "ambiguous": [],
   "notes": "Head ranked by frequency in market commentary. Includes legendary creatures (unicorn, dragon, phoenix, minotaur) and option, chart and candlestick names containing an animal. Fat Tail sources: https://kalkinemedia.com/us/news/stock-market/understanding-porcupine-provisions-in-corporate-defense https://www.dictionary.com/browse/porcupine-provisions"

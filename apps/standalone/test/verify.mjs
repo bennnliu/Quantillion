@@ -1,9 +1,13 @@
-// node test/verify.mjs — plays the built file from file:// and inside a sandboxed iframe. Needs `npm run build`.
-import { mkdirSync, mkdtempSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+// npm run standalone:verify — plays the built file from file:// and inside a sandboxed iframe. Needs `npm run standalone`.
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { chromium } from 'playwright';
+
+// The dev container ships its Chromium here. CI and other machines use the default.
+if (!process.env.CI && !process.env.PLAYWRIGHT_BROWSERS_PATH && existsSync('/opt/pw-browsers'))
+  process.env.PLAYWRIGHT_BROWSERS_PATH = '/opt/pw-browsers';
+const { chromium } = await import('playwright');
 
 const file = fileURLToPath(new URL('../dist/quantillion.html', import.meta.url));
 const bundle = JSON.parse(readFileSync(new URL('../../../packages/content/dist/bundle.json', import.meta.url), 'utf8'));

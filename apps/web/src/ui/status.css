@@ -44,24 +44,12 @@
   .q-quoted {
     white-space: nowrap;
   }
-  .q-quoted__text {
-    display: inline-block;
-    max-width: 32ch;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    vertical-align: bottom;
-    white-space: pre;
-  }
-
   @media (max-width: 767.98px) {
     .q-status {
       padding: 0 0 10px;
       gap: 12px;
       font-size: 13px;
       line-height: 18px;
-    }
-    .q-quoted__text {
-      max-width: 18ch;
     }
     .q-status__full {
       position: absolute;
@@ -81,13 +69,46 @@
       padding-bottom: 0;
     }
     .q-status[data-actions="below"] .q-status__text {
+      line-height: 16px;
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
     }
     .q-status[data-actions="below"] .q-status__actions {
+      flex: none;
       margin: 0 calc(var(--gutter) * -1);
-      padding: 5px var(--gutter);
+      padding: 2px var(--gutter);
+    }
+    /* The row clips what stands outside it. */
+    .q-status[data-actions="below"] .q-chip:focus-visible {
+      outline-offset: -3px;
+    }
+  }
+  /* Options that run past the edge fade out there, so a cut one reads as "more this way". */
+  @media (max-width: 767.98px) {
+    .q-status[data-actions="below"] .q-status__actions {
+      gap: 6px;
+      mask-image: linear-gradient(
+        to right,
+        transparent 0,
+        #000 var(--gutter),
+        #000 calc(100% - 28px),
+        transparent 100%
+      );
+    }
+    .q-status__actions .q-btn--sm {
+      min-height: 44px;
+    }
+  }
+  @media (max-width: 359.98px) {
+    .q-status {
+      line-height: 16px;
+    }
+    .q-status__actions .q-btn--sm {
+      padding-inline: 10px;
+    }
+    .q-status__actions .q-btn__key {
+      display: none;
     }
   }
 }

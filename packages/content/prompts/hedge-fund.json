@@ -36,7 +36,7 @@
   "answers": [
     {
       "display": "Bridgewater Associates",
-      "aliases": ["bridgewater"],
+      "aliases": ["bridgewater", "pure alpha"],
       "tier": "consensus"
     },
     {
@@ -56,7 +56,7 @@
     },
     {
       "display": "Renaissance Technologies",
-      "aliases": ["renaissance", "rentech", "ren tech", "medallion", "medallion fund", "renaissance tech"],
+      "aliases": ["renaissance", "rentech", "ren tech", "medallion", "medallion fund", "renaissance tech", "rentec"],
       "tier": "crowded"
     },
     {
@@ -66,7 +66,7 @@
     },
     {
       "display": "D. E. Shaw",
-      "aliases": ["de shaw", "d e shaw", "deshaw", "shaw", "d.e. shaw and co"],
+      "aliases": ["de shaw", "d e shaw", "deshaw", "shaw", "d.e. shaw and co", "desco"],
       "tier": "offindex"
     },
     {
@@ -87,17 +87,17 @@
     },
     {
       "display": "Man Group",
-      "aliases": ["man", "man ahl", "ahl", "man glg"],
+      "aliases": ["man", "man ahl", "ahl", "man glg", "man numeric", "numeric"],
       "tier": "offindex"
     },
     {
       "display": "Pershing Square",
-      "aliases": ["pershing square capital"],
+      "aliases": ["pershing square capital", "pershing"],
       "tier": "offindex"
     },
     {
       "display": "Elliott Management",
-      "aliases": ["elliott", "elliott investment management"],
+      "aliases": ["elliott", "elliott investment management", "elliot management"],
       "tier": "offindex"
     },
     {
@@ -211,7 +211,7 @@
     },
     {
       "display": "ExodusPoint",
-      "aliases": ["exodus point", "exoduspoint"],
+      "aliases": ["exodus point", "exoduspoint", "exodus"],
       "tier": "edge"
     },
     {
@@ -226,7 +226,8 @@
     },
     {
       "display": "Davidson Kempner",
-      "tier": "edge"
+      "tier": "edge",
+      "aliases": ["dk"]
     },
     {
       "display": "Farallon",
@@ -319,7 +320,7 @@
     },
     {
       "display": "High-Flyer",
-      "aliases": ["high flyer", "highflyer"],
+      "aliases": ["high flyer", "highflyer", "huanfang"],
       "tier": "edge"
     },
     {
@@ -481,7 +482,8 @@
     {
       "display": "Gotham Capital",
       "aliases": ["gotham"],
-      "noFuzzy": true
+      "noFuzzy": true,
+      "tier": "edge"
     },
     {
       "display": "AKO Capital",
@@ -491,6 +493,97 @@
     {
       "display": "Marin Capital",
       "noFuzzy": true
+    },
+    {
+      "display": "Highland Capital",
+      "tier": "edge"
+    },
+    {
+      "display": "Princeton Newport Partners",
+      "aliases": ["princeton-newport"],
+      "tier": "edge"
+    },
+    {
+      "display": "Engine No. 1",
+      "tier": "edge"
+    },
+    {
+      "display": "Highbridge Capital",
+      "aliases": ["highbridge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Omega Advisors",
+      "aliases": ["omega"],
+      "tier": "edge"
+    },
+    {
+      "display": "Magnetar Capital",
+      "aliases": ["magnetar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canyon Capital",
+      "aliases": ["canyon"],
+      "tier": "edge"
+    },
+    {
+      "display": "York Capital",
+      "aliases": ["york"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lansdowne Partners",
+      "aliases": ["lansdowne"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kynikos Associates",
+      "aliases": ["kynikos", "chanos and co"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aspect Capital",
+      "aliases": ["aspect"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eton Park",
+      "tier": "edge"
+    },
+    {
+      "display": "JANA Partners",
+      "aliases": ["jana"],
+      "tier": "edge"
+    },
+    {
+      "display": "Element Capital",
+      "aliases": ["element"],
+      "tier": "edge"
+    },
+    {
+      "display": "Whale Rock Capital",
+      "aliases": ["whale rock"],
+      "tier": "edge"
+    },
+    {
+      "display": "CQS",
+      "tier": "edge"
+    },
+    {
+      "display": "Odey Asset Management",
+      "aliases": ["odey"],
+      "tier": "edge"
+    },
+    {
+      "display": "Glenview Capital",
+      "aliases": ["glenview"],
+      "tier": "edge"
+    },
+    {
+      "display": "HBK Investments",
+      "aliases": ["hbk"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -507,28 +600,22 @@
     "Baker Brothers Advisors|baker brothers|baker bros",
     "Beach Point Capital|beach point",
     "Bracebridge Capital|bracebridge",
-    "Canyon Capital|canyon",
     "Capstone Investment Advisors|capstone",
     "Deerfield Management|deerfield",
-    "Discovery Capital|discovery",
+    "Discovery Capital|discovery|citrone",
     "Dragoneer|dragoneer investment group",
     "Ellington Management|ellington",
     "Engineers Gate",
     "Garda Capital|garda",
     "GCM Grosvenor|grosvenor",
-    "Glenview Capital|glenview",
     "GoldenTree|golden tree|goldentree asset management",
     "Gramercy|gramercy funds",
     "Harbinger Capital|harbinger",
-    "HBK Investments|hbk",
-    "Highbridge Capital|highbridge",
     "Highfields Capital|highfields",
     "Himalaya Capital|himalaya",
     "Hudson Bay Capital|hudson bay",
-    "JANA Partners|jana",
     "K2 Advisors|k2",
     "Lighthouse Investment Partners|lighthouse",
-    "Magnetar Capital|magnetar",
     "Marathon Asset Management|marathon",
     "OrbiMed",
     "Ospraie",
@@ -547,7 +634,6 @@
     "Waterfall Asset Management|waterfall",
     "Wellington Management|wellington",
     "Wynnefield Capital|wynnefield",
-    "York Capital|york",
     "BFAM Partners|bfam",
     "Dymon Asia|dymon",
     "Greenwoods Asset Management|greenwoods",
@@ -566,13 +652,10 @@
     "Ubiquant",
     "Value Partners",
     "Yanfu|yanfu investments",
-    "Aspect Capital|aspect",
     "Cheyne Capital|cheyne",
-    "CQS",
     "Egerton Capital|egerton",
     "Eisler Capital|eisler",
     "GSA Capital|gsa",
-    "Lansdowne Partners|lansdowne",
     "LMR Partners|lmr",
     "Pharo Management|pharo",
     "Ruffer",
@@ -580,8 +663,6 @@
     "Toscafund|tosca",
     "Anchorage Capital|anchorage",
     "Steinhardt Partners|steinhardt",
-    "Omega Advisors|omega",
-    "Kynikos Associates|kynikos|chanos and co",
     "Cantab Capital|cantab",
     "Transtrend",
     "Chesapeake Capital|chesapeake",
@@ -600,10 +681,8 @@
     "Corvex|corvex management",
     "Marcato|marcato capital",
     "Hayman Capital|hayman",
-    "Odey Asset Management|odey",
     "Autonomy Capital|autonomy",
     "Haidar Capital|haidar",
-    "Element Capital|element",
     "Hite Hedge|hite",
     "Kepos Capital|kepos",
     "Quantitative Investment Management|qim",
@@ -615,7 +694,6 @@
     "Weiss Asset Management",
     "Numerai",
     "Tiger Asia|tiger asia management",
-    "Eton Park",
     "Perry Capital|perry",
     "Soroban Capital|soroban",
     "Mudrick Capital|mudrick",
@@ -634,14 +712,60 @@
     "Commodities Corporation",
     "Taula Capital|taula",
     "Matrix Capital|matrix",
-    "Whale Rock Capital|whale rock",
     "Mulvaney Capital|mulvaney",
     "Dunn Capital|dunn",
     "Crabel Capital|crabel",
     "Boothbay|boothbay fund management",
     "Centiva Capital|centiva",
     "Durable Capital|durable",
-    "Nephila Capital|nephila"
+    "Nephila Capital|nephila",
+    "Symmetry Investments",
+    "Boussard & Gavaudan|boussard",
+    "Cevian Capital",
+    "Algebris",
+    "Brummer & Partners|brummer",
+    "Lynx Asset Management",
+    "Nektar",
+    "Taconic Capital",
+    "Tremblant Capital",
+    "Citron Capital",
+    "North Rock Capital",
+    "Arini",
+    "Halcyon",
+    "Mason Capital",
+    "Monarch Alternative Capital|monarch",
+    "Kirkoswald",
+    "Astenbeck",
+    "Andurand Capital",
+    "Abrams Capital",
+    "Solus",
+    "Suvretta Capital",
+    "Select Equity",
+    "Steadfast Capital",
+    "Two Creeks",
+    "IKOS",
+    "BlueMountain Capital",
+    "Brigade Capital",
+    "Sprott",
+    "Polygon",
+    "Parvus",
+    "Pentwater Capital",
+    "P. Schoenfeld|psam",
+    "Honeycomb",
+    "Atticus Capital",
+    "Scoggin",
+    "Sloane Robinson",
+    "Tykhe Capital",
+    "Visium",
+    "Wexford Capital",
+    "Ziff Brothers Investments|ziff brothers",
+    "Sandell",
+    "Platinum Partners",
+    "GAM",
+    "BlueBay",
+    "Relational Investors|relational",
+    "Impala",
+    "Roystone"
   ],
   "ambiguous": [],
   "notes": "Proxy: assets under management and press fame. Fat Tail fact: https://en.wikipedia.org/wiki/Alfred_Winslow_Jones and https://moneyweek.com/443539/great-investors-in-history-alfred-winslow-jones Not accepted on purpose: proprietary traders and market makers (Jane Street, XTX, Radix, Citadel Securities), Berkshire Hathaway, and the fictional Axe Capital."

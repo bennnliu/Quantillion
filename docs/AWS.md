@@ -82,7 +82,7 @@ Everything is in the `us-east-1` region (N. Virginia), because CloudFront requir
 
 | Tool | Windows | macOS / Linux | Check |
 |---|---|---|---|
-| Node.js **22** | Installer from <https://nodejs.org/en/download> | Same page | `node --version` → `v22.12` or later |
+| Node.js **22** | Installer from <https://nodejs.org/en/download> | Same page | `node --version` → `v22.22.2` or later (or `v24.15` or later) |
 | Git | Installer from <https://git-scm.com/downloads> | Often present already | `git --version` |
 | AWS CLI v2, **2.32 or later** | See below | See below | `aws --version` |
 
@@ -435,7 +435,7 @@ Games in progress survive an update.
 - [ ] The AWS account is on the **paid plan** (step 2).
 - [ ] The alarm email is confirmed (7.5).
 - [ ] WAF is on, through `freePlan` or `enableWaf`.
-- [ ] `SHEET_EPOCH_DAY` in `packages/shared/src/constants.ts` is your launch day. That day becomes Sheet No. 1. Do not change it later.
+- [ ] `LAUNCH_DAY` in `packages/shared/src/constants.ts` is your launch day. That day becomes Sheet No. 1. Do not change it later.
 - [ ] **Lambda concurrency.** New accounts have a reduced limit; people report 10 instead of the standard 1,000. Check yours:
 
   ```powershell

@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { useIsPhone } from './hooks';
 import './status.css';
 
 export interface StatusLineProps {
@@ -36,11 +37,25 @@ export function StatusLine({ id, tone = 'quiet', children, short, actions, actio
   );
 }
 
-/** Player text inside a message, in curly quotes; very long text is cut with an ellipsis. */
+/** The start of a text, at most `max` characters as a reader counts them. The cut never leaves a space before the dots. */
+export function clip(text: string, max: number): string {
+  const chars =
+    typeof Intl.Segmenter === 'function'
+      ? Array.from(new Intl.Segmenter().segment(text), (s) => s.segment)
+      : Array.from(text);
+  if (chars.length <= max) return text;
+  return `${chars
+    .slice(0, max - 1)
+    .join('')
+    .trimEnd()}…`;
+}
+
+/** Player text inside a message, in curly quotes; very long text is cut in the text itself, so its beginning always shows. */
 export function Quoted({ children }: { children: string }) {
+  const max = useIsPhone() ? 18 : 32;
   return (
     <span className="q-quoted">
-      “<span className="q-quoted__text">{children}</span>”
+      “<bdi>{clip(children.trim(), max)}</bdi>”
     </span>
   );
 }

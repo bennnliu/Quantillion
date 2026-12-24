@@ -1,4 +1,4 @@
-import { rankFor } from '@quantillion/shared';
+import { RANKS, rankFor } from '@quantillion/shared';
 import { useEffect, useRef, useState } from 'react';
 import './results.css';
 import { type GameActions, type GameState, percentHigherThan } from '../../state';
@@ -36,6 +36,7 @@ export function Results({ game, actions }: ResultsProps) {
   const practice = run.mode === 'practice';
   const rank = rankFor(run.total);
   const { percentile } = run;
+  const next = RANKS.find((r) => r.min > run.total);
 
   const score = (
     <div className="results__score">
@@ -59,6 +60,11 @@ export function Results({ game, actions }: ResultsProps) {
       </p>
       <h2 className="results__rank">{rank.name}</h2>
       <p className="t-verdict">{rank.line}</p>
+      {next ? (
+        <p className="t-scope results__note">
+          <b>{next.min - run.total} bps</b> to {next.name}
+        </p>
+      ) : null}
       {percentile ? (
         <p className="t-scope results__note">
           Higher than <b>{percentHigherThan(percentile)}%</b> of {percentile.sample.toLocaleString('en-US')} players

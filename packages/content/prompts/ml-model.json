@@ -25,7 +25,7 @@
     },
     {
       "display": "Logistic regression",
-      "aliases": ["logit", "logistic reg", "logit regression"],
+      "aliases": ["logit", "logistic reg", "logit regression", "logreg"],
       "tier": "consensus"
     },
     {
@@ -43,7 +43,9 @@
         "neural networks",
         "deep neural network",
         "dnn",
-        "deep learning"
+        "deep learning",
+        "feedforward",
+        "feedforward network"
       ],
       "tier": "consensus"
     },
@@ -130,7 +132,7 @@
     },
     {
       "display": "Genetic algorithm",
-      "aliases": ["genetic algorithms"],
+      "aliases": ["genetic algorithms", "evolutionary algorithm"],
       "tier": "offindex"
     },
     {
@@ -219,7 +221,7 @@
     },
     {
       "display": "LightGBM",
-      "aliases": ["light gbm"],
+      "aliases": ["light gbm", "lgbm"],
       "tier": "offindex"
     },
     {
@@ -289,7 +291,7 @@
     },
     {
       "display": "Gaussian process",
-      "aliases": ["gaussian process regression", "gp regression"],
+      "aliases": ["gaussian process regression", "gp regression", "gp"],
       "tier": "edge"
     },
     {
@@ -309,7 +311,7 @@
     },
     {
       "display": "Boosting",
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Stacking",
@@ -319,7 +321,7 @@
     {
       "display": "ResNet",
       "aliases": ["residual network"],
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "PPO",
@@ -342,7 +344,8 @@
     },
     {
       "display": "ARIMA",
-      "tier": "edge"
+      "tier": "edge",
+      "aliases": ["arma", "sarima"]
     },
     {
       "display": "Word2vec",
@@ -372,24 +375,24 @@
     },
     {
       "display": "Llama",
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "DeepSeek",
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Stable Diffusion",
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "DALL-E",
       "aliases": ["dalle"],
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "YOLO",
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "AlphaFold",
@@ -402,7 +405,7 @@
     },
     {
       "display": "Markov chain",
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Ensemble learning",
@@ -440,7 +443,7 @@
     },
     {
       "display": "Midjourney",
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Wake-sleep algorithm",
@@ -450,7 +453,7 @@
     },
     {
       "display": "Self-organizing map",
-      "aliases": ["som", "kohonen map", "kohonen network"],
+      "aliases": ["som", "kohonen map", "kohonen network", "kohonen"],
       "tier": "edge"
     },
     {
@@ -460,7 +463,7 @@
     },
     {
       "display": "AlphaGo",
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Multi-armed bandit",
@@ -477,7 +480,8 @@
     },
     {
       "display": "Hopfield network",
-      "tier": "edge"
+      "tier": "edge",
+      "aliases": ["hopfield", "hopfield net"]
     },
     {
       "display": "Vision transformer",
@@ -514,7 +518,8 @@
     },
     {
       "display": "AlphaZero",
-      "noFuzzy": true
+      "noFuzzy": true,
+      "tier": "edge"
     },
     {
       "display": "Semi-supervised learning",
@@ -527,6 +532,238 @@
     {
       "display": "Transformer-XL",
       "noFuzzy": true
+    },
+    {
+      "display": "Whisper",
+      "tier": "edge"
+    },
+    {
+      "display": "AlexNet",
+      "tier": "edge"
+    },
+    {
+      "display": "CLIP",
+      "tier": "edge"
+    },
+    {
+      "display": "Mistral",
+      "tier": "edge"
+    },
+    {
+      "display": "T5",
+      "tier": "edge"
+    },
+    {
+      "display": "VGG",
+      "aliases": ["vggnet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inception",
+      "aliases": ["googlenet"],
+      "tier": "edge"
+    },
+    {
+      "display": "U-Net",
+      "aliases": ["unet"],
+      "tier": "edge"
+    },
+    {
+      "display": "R-CNN",
+      "aliases": ["rcnn"],
+      "tier": "edge"
+    },
+    {
+      "display": "GloVe",
+      "tier": "edge"
+    },
+    {
+      "display": "fastText",
+      "tier": "edge"
+    },
+    {
+      "display": "RLHF",
+      "aliases": ["reinforcement learning from human feedback"],
+      "tier": "edge"
+    },
+    {
+      "display": "LoRA",
+      "tier": "edge"
+    },
+    {
+      "display": "CART",
+      "aliases": ["classification and regression tree"],
+      "tier": "edge"
+    },
+    {
+      "display": "GARCH",
+      "tier": "edge"
+    },
+    {
+      "display": "PageRank",
+      "tier": "edge"
+    },
+    {
+      "display": "Restricted Boltzmann machine",
+      "aliases": ["rbm"],
+      "tier": "edge"
+    },
+    {
+      "display": "SARSA",
+      "tier": "edge"
+    },
+    {
+      "display": "Actor-critic",
+      "aliases": ["a2c", "a3c"],
+      "tier": "edge"
+    },
+    {
+      "display": "Policy gradient",
+      "tier": "edge"
+    },
+    {
+      "display": "Generalized linear model",
+      "aliases": ["glm"],
+      "tier": "edge"
+    },
+    {
+      "display": "HDBSCAN",
+      "tier": "edge"
+    },
+    {
+      "display": "Extra trees",
+      "aliases": ["extremely randomized trees"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seq2seq",
+      "aliases": ["sequence to sequence"],
+      "tier": "edge"
+    },
+    {
+      "display": "Independent component analysis",
+      "aliases": ["ica"],
+      "tier": "edge"
+    },
+    {
+      "display": "Non-negative matrix factorization",
+      "aliases": ["nmf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Collaborative filtering",
+      "tier": "edge"
+    },
+    {
+      "display": "Matrix factorization",
+      "aliases": ["als", "alternating least squares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Simulated annealing",
+      "tier": "edge"
+    },
+    {
+      "display": "Sora",
+      "tier": "edge"
+    },
+    {
+      "display": "RoBERTa",
+      "tier": "edge"
+    },
+    {
+      "display": "Qwen",
+      "tier": "edge"
+    },
+    {
+      "display": "Newton's method",
+      "tier": "edge"
+    },
+    {
+      "display": "Factor analysis",
+      "tier": "edge"
+    },
+    {
+      "display": "MobileNet",
+      "tier": "edge"
+    },
+    {
+      "display": "EfficientNet",
+      "tier": "edge"
+    },
+    {
+      "display": "StyleGAN",
+      "tier": "edge"
+    },
+    {
+      "display": "CycleGAN",
+      "tier": "edge"
+    },
+    {
+      "display": "Particle swarm optimization",
+      "aliases": ["pso"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expert system",
+      "tier": "edge"
+    },
+    {
+      "display": "Fuzzy logic",
+      "tier": "edge"
+    },
+    {
+      "display": "TF-IDF",
+      "tier": "edge"
+    },
+    {
+      "display": "VAR",
+      "aliases": ["vector autoregression"],
+      "tier": "edge"
+    },
+    {
+      "display": "One-class SVM",
+      "tier": "edge"
+    },
+    {
+      "display": "Deep belief network",
+      "aliases": ["dbn"],
+      "tier": "edge"
+    },
+    {
+      "display": "K-means++",
+      "tier": "edge"
+    },
+    {
+      "display": "Poisson regression",
+      "tier": "edge"
+    },
+    {
+      "display": "Quadratic discriminant analysis",
+      "aliases": ["qda"],
+      "tier": "edge"
+    },
+    {
+      "display": "LeNet",
+      "aliases": ["lenet-5"],
+      "tier": "edge"
+    },
+    {
+      "display": "Self-supervised learning",
+      "tier": "edge"
+    },
+    {
+      "display": "Quantile regression",
+      "tier": "edge"
+    },
+    {
+      "display": "RMSProp",
+      "tier": "edge"
+    },
+    {
+      "display": "State space model",
+      "aliases": ["ssm"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -545,7 +782,6 @@
     "Local outlier factor|lof",
     "LogitBoost",
     "Multiple kernel learning",
-    "Non-negative matrix factorization|nmf",
     "Quickprop",
     "Radial basis function network|rbf|rbf network",
     "Rprop",
@@ -553,8 +789,6 @@
     "Temporal difference learning|td learning",
     "Stepwise regression",
     "Canonical correlation analysis|cca",
-    "Factor analysis",
-    "Independent component analysis|ica",
     "Multidimensional scaling|mds",
     "Partial least squares|pls|pls regression",
     "Principal component regression|pcr",
@@ -564,16 +798,13 @@
     "Inductive logic programming",
     "Gaussian naive Bayes",
     "Multinomial naive Bayes",
-    "CART|classification and regression tree",
     "ID3",
     "C4.5",
     "C5.0",
     "CHAID",
-    "AlexNet",
     "AlphaGo Zero",
     "MuZero",
     "Latent semantic analysis|lsa|latent semantic indexing",
-    "Particle swarm optimization|pso",
     "Evolution strategy",
     "CMA-ES",
     "Ant colony optimization|aco",
@@ -586,12 +817,8 @@
     "Baum-Welch",
     "Locality-sensitive hashing|lsh",
     "MinHash",
-    "PageRank",
     "Upper confidence bound|ucb",
-    "SARSA",
-    "Actor-critic|a2c|a3c",
     "REINFORCE",
-    "Policy gradient",
     "TRPO|trust region policy optimization",
     "SAC|soft actor critic",
     "DDPG|deep deterministic policy gradient",
@@ -601,69 +828,45 @@
     "Dynamic programming",
     "Inverse reinforcement learning",
     "Imitation learning",
-    "RLHF|reinforcement learning from human feedback",
     "DPO|direct preference optimization",
-    "Restricted Boltzmann machine|rbm",
-    "Deep belief network|dbn",
     "Echo state network|esn",
     "Liquid state machine",
     "Reservoir computing",
     "Extreme learning machine",
     "Neocognitron",
-    "LeNet|lenet-5",
-    "VGG|vggnet",
-    "Inception|googlenet",
     "DenseNet",
-    "EfficientNet",
-    "MobileNet",
-    "U-Net|unet",
-    "R-CNN|rcnn",
     "Fast R-CNN",
     "Faster R-CNN",
     "Mask R-CNN",
     "SSD|single shot detector",
-    "CLIP",
-    "Mistral",
-    "Qwen",
     "PaLM",
-    "T5",
     "ELMo",
-    "RoBERTa",
     "DistilBERT",
     "XLNet",
     "ALBERT",
-    "GloVe",
-    "fastText",
-    "Seq2seq|sequence to sequence",
     "Encoder-decoder",
     "Neural Turing machine",
     "Memory network",
-    "Capsule network|capsnet",
+    "Capsule network|capsnet|capsule",
     "Graph convolutional network|gcn",
     "Graph attention network|gat",
-    "Siamese network",
+    "Siamese network|siamese",
     "Contrastive learning",
     "SimCLR",
-    "Self-supervised learning",
     "Active learning",
     "Online learning",
     "Federated learning",
     "Meta-learning",
     "Few-shot learning",
     "Voting classifier",
-    "Extra trees|extremely randomized trees",
     "Rotation forest",
     "HistGradientBoosting",
     "NGBoost",
     "Relevance vector machine|rvm",
-    "One-class SVM",
     "Kernel method|kernel trick",
     "Kernel ridge regression",
-    "Quantile regression",
-    "Poisson regression",
     "Probit|probit regression",
     "Softmax regression|multinomial logistic regression",
-    "Generalized linear model|glm",
     "Generalized additive model|gam",
     "Bayesian linear regression",
     "Least-angle regression|lars",
@@ -686,15 +889,11 @@
     "Affinity propagation",
     "K-medoids|pam|partitioning around medoids",
     "K-medians",
-    "K-means++",
     "Fuzzy c-means",
-    "HDBSCAN",
     "Eclat",
     "FP-growth",
     "Association rule learning|association rules",
     "Truncated SVD",
-    "Matrix factorization",
-    "Collaborative filtering",
     "Isomap",
     "Locally linear embedding|lle",
     "Laplacian eigenmaps",
@@ -705,32 +904,26 @@
     "Energy-based model",
     "NeRF|neural radiance field",
     "Neural ODE",
-    "State space model",
     "Perceiver",
     "WaveNet",
     "Temporal convolutional network|tcn",
     "N-BEATS",
-    "Temporal fusion transformer",
+    "Temporal fusion transformer|tft",
     "DeepAR",
-    "GARCH",
     "Exponential smoothing|holt-winters",
-    "VAR|vector autoregression",
     "Particle filter",
     "Variational inference",
     "Gibbs sampling",
     "Metropolis-Hastings",
     "Hamiltonian Monte Carlo|hmc",
-    "Simulated annealing",
     "Hill climbing",
     "Nelder-Mead",
-    "Newton's method",
     "BFGS",
     "L-BFGS",
     "Conjugate gradient",
     "Coordinate descent",
     "Mini-batch gradient descent",
     "Momentum",
-    "RMSProp",
     "AdaGrad",
     "AdaDelta",
     "AdamW",
@@ -750,34 +943,31 @@
     "OneR",
     "ZeroR",
     "Case-based reasoning",
-    "Fuzzy logic",
-    "Expert system",
     "Bayes classifier",
-    "Quadratic discriminant analysis|qda",
     "Nearest centroid",
     "Rocchio",
-    "TF-IDF",
     "BM25",
     "Beam search",
     "A* search",
     "Knowledge distillation",
-    "LoRA",
     "Neural architecture search|nas",
     "Hierarchical temporal memory",
     "Spiking neural network|snn",
     "Bidirectional LSTM|bilstm",
     "Highway network",
     "BigGAN",
-    "StyleGAN",
-    "CycleGAN",
     "DCGAN",
     "Wasserstein GAN|wgan",
     "Conditional GAN",
     "Pix2pix",
-    "Sora",
     "Flow matching",
     "Gaussian splatting",
-    "AlphaTensor"
+    "AlphaTensor",
+    "Dropout",
+    "TabNet",
+    "TabPFN",
+    "Linear classifier",
+    "Triplet network"
   ],
   "ambiguous": [],
   "notes": "Head ranked by frequency in standard ML textbooks and courses (judgement). Libraries (PyTorch) and metrics excluded. Fat Tail fact: https://en.wikipedia.org/wiki/Wake-sleep_algorithm and https://www.cs.toronto.edu/~hinton/absps/ws.htm."

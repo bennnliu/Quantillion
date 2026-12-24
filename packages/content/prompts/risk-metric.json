@@ -26,7 +26,7 @@
     },
     {
       "display": "Value at Risk",
-      "aliases": ["var"],
+      "aliases": ["var", "historical var", "parametric var", "var 99", "historical value at risk"],
       "tier": "consensus"
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "display": "Alpha",
-      "aliases": ["jensen's alpha", "jensen alpha", "regression alpha"],
+      "aliases": ["jensen's alpha", "jensen alpha", "regression alpha", "jensen"],
       "tier": "consensus"
     },
     {
@@ -67,7 +67,11 @@
         "conditional var",
         "expected tail loss",
         "etl",
-        "average value at risk"
+        "average value at risk",
+        "tail var",
+        "tail value at risk",
+        "tvar",
+        "tail conditional expectation"
       ],
       "tier": "crowded"
     },
@@ -312,11 +316,6 @@
       "tier": "edge"
     },
     {
-      "display": "Tail value at risk",
-      "aliases": ["tvar", "tail conditional expectation"],
-      "tier": "edge"
-    },
-    {
       "display": "Specific risk",
       "aliases": ["idiosyncratic risk", "residual risk", "idiosyncratic volatility"],
       "tier": "edge"
@@ -340,6 +339,74 @@
       "aliases": ["ulcer"],
       "tier": "fattail",
       "fact": "Peter Martin's 1987 drawdown gauge is named for the stomach ulcers that losses can give."
+    },
+    {
+      "display": "Credit value adjustment",
+      "aliases": ["cva"],
+      "tier": "edge"
+    },
+    {
+      "display": "Potential future exposure",
+      "aliases": ["pfe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expected loss",
+      "tier": "edge"
+    },
+    {
+      "display": "Exposure at default",
+      "aliases": ["ead"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marginal VaR",
+      "aliases": ["marginal value at risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Incremental VaR",
+      "aliases": ["incremental value at risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stressed VaR",
+      "aliases": ["stressed value at risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "MAR ratio",
+      "aliases": ["mar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expectancy",
+      "tier": "edge"
+    },
+    {
+      "display": "Appraisal ratio",
+      "aliases": ["treynor black ratio"],
+      "tier": "edge"
+    },
+    {
+      "display": "RAROC",
+      "aliases": ["risk adjusted return on capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Time-weighted return",
+      "aliases": ["twr", "twrr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Deflated Sharpe ratio",
+      "aliases": ["dsr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Payoff ratio",
+      "aliases": ["win loss ratio"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -356,14 +423,10 @@
     "CPC index",
     "Serenity index",
     "Recovery factor",
-    "Payoff ratio|win loss ratio",
-    "MAR ratio|mar",
     "K-ratio",
-    "Appraisal ratio|treynor black ratio",
     "Modified Treynor ratio",
     "Adjusted Sharpe ratio",
     "Probabilistic Sharpe ratio|psr",
-    "Deflated Sharpe ratio|dsr",
     "Smart Sharpe",
     "Omega-Sharpe ratio",
     "Total risk",
@@ -375,21 +438,18 @@
     "Variability skewness",
     "d ratio",
     "Downside frequency",
-    "Mean absolute deviation|average absolute deviation",
+    "Mean absolute deviation|average absolute deviation|mad",
     "Interquartile range|iqr",
     "Gini mean difference",
     "Range",
-    "Entropic value at risk|evar",
+    "Entropic value at risk|evar|entropic var",
     "Spectral risk measure",
     "Distortion risk measure",
     "Entropic risk measure",
     "Wang transform",
     "Expectile",
     "Range value at risk|rvar",
-    "Marginal VaR|marginal value at risk",
     "Component VaR|component value at risk",
-    "Incremental VaR|incremental value at risk",
-    "Stressed VaR|stressed value at risk",
     "Cornish-Fisher VaR|modified var|modified value at risk",
     "Drawdown at risk|dar",
     "Conditional drawdown at risk|cdar",
@@ -398,13 +458,8 @@
     "Earnings at risk|ear",
     "Economic capital",
     "Lower partial moment|lpm",
-    "Exposure at default|ead",
-    "Expected loss",
     "Unexpected loss",
-    "Potential future exposure|pfe",
-    "Expected exposure|expected positive exposure",
-    "Credit value adjustment|cva",
-    "RAROC|risk adjusted return on capital",
+    "Expected exposure|expected positive exposure|epe",
     "RORAC|return on risk adjusted capital",
     "Return on economic capital",
     "Sharpe-Israelsen|israelsen ratio",
@@ -424,10 +479,18 @@
     "Down capture ratio|downside capture",
     "Autocorrelation",
     "Hurst exponent",
-    "Time-weighted return|twr|twrr",
     "Money-weighted return|mwr|mwrr|dollar weighted return",
-    "Expectancy",
-    "System quality number|sqn"
+    "System quality number|sqn",
+    "Gain-loss ratio|gain loss",
+    "Gross exposure",
+    "Net exposure",
+    "Distance to default",
+    "Active share",
+    "Liquidity coverage ratio|lcr",
+    "Herfindahl index|hhi|herfindahl",
+    "XVA",
+    "Portfolio turnover|turnover",
+    "Gini coefficient|gini"
   ],
   "ambiguous": [
     {

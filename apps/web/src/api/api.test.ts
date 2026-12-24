@@ -43,6 +43,40 @@ describe('ServerClock', () => {
   });
 });
 
+describe('ServerClock on the device', () => {
+  beforeEach(() => {
+    vi.useFakeTimers({ now: 1_000_000 });
+  });
+  afterEach(() => {
+    vi.useRealTimers();
+  });
+
+  it.each([600_000, -600_000])('does not follow a change of the device time by %i ms', (step) => {
+    const clock = new ServerClock();
+    clock.add(clock.local(), clock.local(), 5_000_000);
+    vi.advanceTimersByTime(1_000);
+    vi.setSystemTime(Date.now() + step);
+    expect(clock.now()).toBe(5_001_000);
+    expect(clock.check()).toBe(true);
+    clock.add(clock.local(), clock.local(), 5_001_000);
+    expect(clock.check()).toBe(false);
+    expect(clock.now()).toBe(5_001_000);
+  });
+
+  it('distrusts replies to requests from before a sleep, and drops the old samples after it', () => {
+    const clock = new ServerClock();
+    clock.add(clock.local(), clock.local(), 5_000_000);
+    const before = clock.local();
+    // Asleep for an hour: the steady clock stood still, Date did not.
+    vi.advanceTimersByTime(10);
+    vi.setSystemTime(Date.now() + 3_600_000);
+    clock.add(before, clock.local(), 5_000_005);
+    expect(clock.check()).toBe(true);
+    clock.add(clock.local(), clock.local(), 8_600_010);
+    expect(clock.now()).toBe(8_600_010);
+  });
+});
+
 describe('createHttpTransport', () => {
   it('sends the CSRF header and JSON, and survives a body that is not JSON', async () => {
     const fetch = vi.fn(async (_url: string, _init: RequestInit) => new Response('<h1>Blocked</h1>', { status: 403 }));

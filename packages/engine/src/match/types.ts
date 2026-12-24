@@ -13,8 +13,17 @@ export interface FuzzyEntry {
 export interface PromptIndex {
   promptId: string;
   answers: Map<string, IndexedAnswer>;
-  /** normalised key -> answer id */
+  /** key of a listed name, as written or with a plural, possessive or article undone -> answer id */
   exact: Map<string, string>;
+  /** key of a listed name without the prompt's optional words -> answer id. Looser than `exact`. */
+  shortened: Map<string, string>;
+  /**
+   * shortened keys that say nothing by themselves ("china", "company") -> answer id. They count only for a text
+   * that lost optional words too: "China exchange", not "China".
+   */
+  needsContext: Map<string, string>;
+  /** folded or shortened keys that two answers share: they match neither, and end the lookup */
+  contested: Set<string>;
   /** normalised key -> answer ids (declared ambiguous) */
   ambiguous: Map<string, string[]>;
   /** keys eligible for typo tolerance (length >= 5, no digit, answer not noFuzzy) */

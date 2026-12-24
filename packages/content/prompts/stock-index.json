@@ -33,7 +33,8 @@
         "standard and poors",
         "spy",
         "us500",
-        "inx"
+        "inx",
+        "sp"
       ],
       "tier": "consensus"
     },
@@ -51,7 +52,8 @@
         "dow jones industrial",
         "dow industrials",
         "us30",
-        "industrial average"
+        "industrial average",
+        "dj30"
       ],
       "tier": "consensus"
     },
@@ -72,7 +74,16 @@
     },
     {
       "display": "DAX",
-      "aliases": ["dax 40", "gdaxi", "dax 30", "ger40", "germany 40", "deutscher aktienindex", "dax index"],
+      "aliases": [
+        "dax 40",
+        "gdaxi",
+        "dax 30",
+        "ger40",
+        "germany 40",
+        "deutscher aktienindex",
+        "dax index",
+        "german dax"
+      ],
       "tier": "consensus"
     },
     {
@@ -211,7 +222,7 @@
     },
     {
       "display": "IPC",
-      "aliases": ["mexbol", "indice de precios y cotizaciones", "ipc mexico", "s&p bmv ipc", "bmv ipc"],
+      "aliases": ["mexbol", "indice de precios y cotizaciones", "ipc mexico", "s&p bmv ipc", "bmv ipc", "bmv"],
       "tier": "offindex"
     },
     {
@@ -322,12 +333,12 @@
     },
     {
       "display": "Dow Jones Transportation Average",
-      "aliases": ["dow transports", "djta"],
+      "aliases": ["dow transports", "djta", "transports", "dow jones transportation"],
       "tier": "edge"
     },
     {
       "display": "Dow Jones Utility Average",
-      "aliases": ["dow utilities", "djua"],
+      "aliases": ["dow utilities", "djua", "utilities"],
       "tier": "edge"
     },
     {
@@ -371,7 +382,7 @@
     },
     {
       "display": "KSE 100",
-      "aliases": ["karachi 100"],
+      "aliases": ["karachi 100", "kse"],
       "tier": "edge"
     },
     {
@@ -415,7 +426,7 @@
     },
     {
       "display": "ALL ORDINARIES",
-      "aliases": ["all ords", "aord"],
+      "aliases": ["all ords", "aord", "asx all ordinaries"],
       "tier": "edge"
     },
     {
@@ -454,7 +465,7 @@
     },
     {
       "display": "QE Index",
-      "aliases": ["qatar exchange", "dsm 200", "qe general"],
+      "aliases": ["qatar exchange", "dsm 200", "qe general", "qatar"],
       "tier": "edge"
     },
     {
@@ -464,12 +475,12 @@
     },
     {
       "display": "MASI",
-      "aliases": ["moroccan all shares"],
+      "aliases": ["moroccan all shares", "casablanca"],
       "tier": "edge"
     },
     {
       "display": "NGX All-Share",
-      "aliases": ["nse all share", "nigeria all share", "ngx asi"],
+      "aliases": ["nse all share", "nigeria all share", "ngx asi", "ngx", "nigerian stock exchange"],
       "tier": "edge"
     },
     {
@@ -513,13 +524,13 @@
     },
     {
       "display": "Athens General",
-      "aliases": ["athex composite", "asex", "athens composite"],
+      "aliases": ["athex composite", "asex", "athens composite", "athex", "athens"],
       "tier": "edge",
       "noFuzzy": true
     },
     {
       "display": "S&P 500 Equal Weight",
-      "aliases": ["equal weight s&p"],
+      "aliases": ["equal weight s&p", "equal weight"],
       "tier": "edge"
     },
     {
@@ -571,12 +582,12 @@
     },
     {
       "display": "KBW Bank",
-      "aliases": ["bkx"],
+      "aliases": ["bkx", "kbw"],
       "tier": "edge"
     },
     {
       "display": "Nasdaq Biotechnology",
-      "aliases": ["nbi"],
+      "aliases": ["nbi", "nasdaq biotech"],
       "tier": "edge"
     },
     {
@@ -680,6 +691,30 @@
       "display": "TTSE Composite",
       "aliases": ["trinidad composite"],
       "noFuzzy": true
+    },
+    {
+      "display": "NYSE FANG+",
+      "aliases": ["fang+", "fang plus", "faang", "fang"],
+      "tier": "edge"
+    },
+    {
+      "display": "NYSE American Composite",
+      "aliases": ["amex composite", "xax", "amex", "nyse american"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cboe SKEW",
+      "aliases": ["skew"],
+      "tier": "edge"
+    },
+    {
+      "display": "S&P Global 100",
+      "tier": "edge"
+    },
+    {
+      "display": "Euronext 100",
+      "aliases": ["n100"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -687,7 +722,6 @@
     "The Global Dow",
     "Dow Jones U.S. Total Market|dow jones total market",
     "Wilshire 4500",
-    "S&P Global 100",
     "S&P Global 1200",
     "S&P Europe 350",
     "S&P Asia 50",
@@ -700,7 +734,7 @@
     "MSCI KLD 400 Social|domini social",
     "FTSE SmallCap",
     "FTSE Fledgling",
-    "FTSE AIM All-Share|aim all share|ftse aim",
+    "FTSE AIM All-Share|aim all share|ftse aim|aim",
     "FTSE AIM 100",
     "FTSE Eurotop 100",
     "FTSEurofirst 300|eurofirst 300",
@@ -718,7 +752,6 @@
     "Russell 3000 Growth",
     "Russell 3000 Value",
     "Russell Global",
-    "NYSE American Composite|amex composite|xax|amex|nyse american",
     "NYSE Arca Major Market|major market index|xmi",
     "Amex Oil",
     "Arca Gold BUGS|hui",
@@ -739,7 +772,7 @@
     "S&P/ASX 20",
     "TOPIX Core 30",
     "TOPIX 100",
-    "Nikkei 400|jpx nikkei 400",
+    "Nikkei 400|jpx nikkei 400|jpx 400",
     "Nikkei 500",
     "JASDAQ",
     "Tokyo Mothers|mothers",
@@ -825,7 +858,6 @@
     "SBF 250",
     "CAC All-Tradable",
     "CAC Mid 60",
-    "Euronext 100|n100",
     "Next 150",
     "AMX|amsterdam midcap",
     "AScX",
@@ -887,7 +919,7 @@
     "IGPA",
     "MSCI COLCAP|colcap",
     "IGBC",
-    "S&P/BVL Peru General|bvl|igbvl|lima general",
+    "S&P/BVL Peru General|bvl|igbvl|lima general|lima",
     "IBC|ibvc|caracas general|bursatil caracas",
     "ECUINDEX|ecuador",
     "BVPSI|panama",
@@ -902,7 +934,6 @@
     "NASDAQ OMX 100",
     "STOXX Global 1800",
     "SET50",
-    "NYSE FANG+|fang+|fang plus|faang",
     "Dow Jones Islamic Market|dow jones islamic",
     "FTSE Developed|ftse developed markets",
     "FTSE Nareit|nareit",
@@ -926,7 +957,6 @@
     "DAX 50 ESG",
     "CAC Small",
     "Nifty Smallcap 100|nifty smallcap",
-    "Cboe SKEW|skew",
     "VVIX|vix of vix",
     "VXD|cboe djia volatility",
     "RVX|russell 2000 volatility",
@@ -938,7 +968,8 @@
     "Milanka Price Index|milanka",
     "EURO STOXX Banks|sx7e",
     "STOXX Europe 600 Banks|sx7p",
-    "MSCI Emerging Markets Asia|msci em asia"
+    "MSCI Emerging Markets Asia|msci em asia",
+    "Bloomberg Magnificent 7|magnificent 7|mag 7|magnificent seven"
   ],
   "ambiguous": [],
   "notes": "Head ranked by global prominence: tracked assets and media coverage (judgement). Fat Tail fact: https://en.wikipedia.org/wiki/Vancouver_Stock_Exchange and https://nolongerset.com/vse-rounding-in-vba/."

@@ -4,7 +4,7 @@ import { ERROR_CODES, type ErrorCode } from '@quantillion/shared';
 import { describe, expect, it } from 'vitest';
 import { createCookieSigner } from '../src/auth/cookie';
 import { MemoryStore } from '../src/store/memory';
-import { createWorld, NOON, newPlayer, openRound, type Reply, SECRET } from './harness';
+import { createWorld, NOON, newPlayer, openRound, type Reply, SECRET, timeOut } from './harness';
 
 const bundle = loadFixtureBundle();
 
@@ -204,7 +204,7 @@ describe('input', () => {
     for (const id of ['x', 'd-2026', 'p-short', 'META', 'd-2026-12-24%00', "p-'%20or%201=1--%20------"]) {
       expectError(await guest.run(id), 'BAD_REQUEST');
     }
-    for (const n of ['7', '-1', '1.5', 'x', '1e9']) {
+    for (const n of ['7', '-1', '1.5', 'x', '1e9', '%20', '0x0', '0e5', '+0', '%2B0', '-0', '00', '0.0', '%D9%A0']) {
       expectError(await guest.send('GET', `/runs/d-2026-12-24/rounds/${n}/sheet`), 'BAD_REQUEST');
     }
     expectError(await guest.run('d-2026-12-24'), 'NOT_FOUND');
@@ -272,7 +272,7 @@ describe('round conflicts', () => {
       });
     }
     await openRound(w, guest, runId, 0);
-    const closed = (await guest.close(runId, 0)).body;
+    const closed = (await timeOut(w, guest, runId, 0)).body;
     expect((await guest.close(runId, 0)).body).toEqual(closed);
   });
 });

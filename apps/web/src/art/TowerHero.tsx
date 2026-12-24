@@ -62,7 +62,7 @@ export function TowerHero(p: TowerHeroProps) {
   const label = ft && ry < 45 ? 'compact' : 'hero';
   return (
     // The sky may spill sideways to the edge of the parent, never past it (no horizontal scroll).
-    <div style={{ width: '100%', overflowX: 'clip', overflowY: 'visible' }}>
+    <div className="q-art" style={{ width: '100%', overflowX: 'clip', overflowY: 'visible' }}>
       <div style={{ position: 'relative', width: w, height: h, marginInline: 'auto' }}>
         <canvas
           ref={canvas}

@@ -19,14 +19,15 @@ export interface SkylineLayout {
   lod: Lod;
 }
 export const PLOTS = 7;
-/** Top rule of the drawing, in bps. Only the Fat Tail spire crosses it. */
-export const FRAME_BPS = 119;
+/** Narrower charts leave the tier names to the roofs and give the axis' room to the towers. */
+export const NAMES_FROM = 860;
 
 export function skylineLayout(size: SkylineSize, w: number, h: number): SkylineLayout {
-  const axisW = size === 'full' ? 132 : size === 'compact' ? 44 : 0;
+  const axisW = size === 'full' ? (w < NAMES_FROM ? 104 : 152) : size === 'compact' ? 58 : 0;
   const below = size === 'full' ? 72 : size === 'compact' ? 30 : 6;
-  const u = clamp((h - below) / 130, 0.4, 3.2);
-  const P = Math.max(20, Math.min(150, (w - axisW - 24) / PLOTS));
+  const u = clamp((h - below) / 130, 0.4, 5.4);
+  // Tall sheets get wider plots, so the towers keep their proportions.
+  const P = Math.max(20, Math.min(clamp(u * 46, 150, 200), (w - axisW - 24) / PLOTS));
   const left = Math.max(12, (w - axisW - PLOTS * P) / 2);
   return {
     w,

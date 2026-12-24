@@ -1,3 +1,5 @@
+import './art.css';
+
 export { at, fields } from './noise';
 export { PaperSheet, type PaperSheetProps } from './PaperSheet';
 export { deviceRatio } from './paintCanvas';

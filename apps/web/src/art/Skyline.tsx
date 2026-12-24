@@ -3,12 +3,12 @@ import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 're
 import { AverageLine, Axis } from './Axis';
 import { type TowerGeometry, towerGeometry } from './geometry';
 import { placeLabels } from './labels';
-import { FRAME_BPS, type SkylineLayout, skylineLayout, wrapCaption } from './layout';
+import { type SkylineLayout, skylineLayout, wrapCaption } from './layout';
 import { deviceRatio, paintRising, paintStatic, type Placed, sizeCanvas } from './paintCanvas';
-import { Bubble, Dimension, Footprint, Ground, HALO, Note, RoofLabel, TowerInk } from './parts';
+import { Bubble, Dimension, Footprint, Ground, HALO, RoofLabel, TowerInk } from './parts';
 import { mulberry32, seedNumber } from './rng';
-import { revealMs, T } from './timeline';
-import { BLUE, HAND, INK2, MONO, PAPER, PENCIL, RULE } from './tokens';
+import { rest, revealMs, T } from './timeline';
+import { BLUE, HAND, INK2, MONO, PAPER, PENCIL } from './tokens';
 import type { SkylineProps, SkylineTower } from './types';
 import { useBuild } from './useBuild';
 import { bloomReady, warmOne, washReady } from './wash';
@@ -27,10 +27,13 @@ export function specimenTowers(dayId: string): SkylineTower[] {
   return set.map((tier, index) => ({ index, state: 'built', tier, seed: hash8(`${seed}|${index}`) }));
 }
 
-/** Size of the drawing. A drag of the window is read once it settles; a change of `size` before the next paint. */
-function useBox(ref: React.RefObject<HTMLElement | null>, size: SkylineProps['size']) {
+/**
+ * Size of the drawing. A drag of the window is read once it settles; a change of screen (`when`) before the next paint.
+ * A hidden drawing has no size: it draws nothing and plays nothing.
+ */
+function useBox(ref: React.RefObject<HTMLElement | null>, when: string) {
   const [box, setBox] = useState<{ w: number; h: number } | null>(null);
-  // biome-ignore lint/correctness/useExhaustiveDependencies: `size` changes the box from outside.
+  // biome-ignore lint/correctness/useExhaustiveDependencies: a new `when` changes the box from outside.
   useLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
@@ -38,6 +41,7 @@ function useBox(ref: React.RefObject<HTMLElement | null>, size: SkylineProps['si
       const w = Math.round(el.clientWidth);
       const h = Math.round(el.clientHeight);
       if (w > 0 && h > 0) setBox((b) => (b && b.w === w && b.h === h ? b : { w, h }));
+      else setBox(null);
     };
     read();
     // Repaint once a drag settles: washes are costly, a stretched frame is not.
@@ -51,7 +55,7 @@ function useBox(ref: React.RefObject<HTMLElement | null>, size: SkylineProps['si
       clearTimeout(timer);
       ro.disconnect();
     };
-  }, [ref, size]);
+  }, [ref, when]);
   return box;
 }
 
@@ -95,7 +99,7 @@ export function Skyline(p: SkylineProps) {
         position: 'relative',
         width: '100%',
         height: '100%',
-        maxWidth: 1200,
+        maxWidth: 1580,
         marginInline: 'auto',
         overflow: 'visible',
       }}
@@ -130,8 +134,20 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
   const root = useRef<HTMLDivElement>(null);
   const svg = useRef<SVGSVGElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
-  const box = useBox(root, size);
+  const box = useBox(root, `${size}|${p.revealIndex !== null}`);
   const l = useMemo(() => (box ? skylineLayout(size, box.w, box.h) : null), [box, size]);
+
+  // When a screen gives the sheet more or less height, the finished towers stretch to the new scale from the ground.
+  const lastScale = useRef<SkylineLayout | null>(null);
+  useLayoutEffect(() => {
+    const was = lastScale.current;
+    lastScale.current = l;
+    if (!l || !was || was.size !== l.size || was.w !== l.w || was.u === l.u || p.reducedMotion) return;
+    root.current?.animate?.([{ transform: `scaleY(${was.u / l.u})` }, { transform: 'none' }], {
+      duration: 320,
+      easing: 'cubic-bezier(.2,.8,.2,1)',
+    });
+  }, [l, p.reducedMotion]);
 
   // Geometry depends only on what is built, not on the identity of the props.
   const sig = towers.map((t) => (isBuilt(t) ? `${t.tier}:${t.seed ?? '0'}` : '-')).join('|');
@@ -183,7 +199,7 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
   );
   const job = useRef(0);
   useEffect(() => () => cancelAnimationFrame(job.current), []);
-  const still = useRef<{ sig: string; c: HTMLCanvasElement } | null>(null);
+  const still = useRef<{ sig: string; c: HTMLCanvasElement; whole: boolean } | null>(null);
 
   const swept = useRef<unknown>(null);
   const paint = (t: number | null) => {
@@ -217,7 +233,8 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
       return;
     }
     // Mix the paints during the pencil phase, one tower a frame.
-    if (t > 0) warmOne(gs, dpr);
+    const first = revealing === null ? null : geos[revealing];
+    if (t > 0) warmOne(first ? [first, ...gs] : gs, dpr);
     if (specimen) {
       placed.forEach((q, i) => {
         if (!q) return;
@@ -228,18 +245,18 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
     }
     // Finished towers are composited once and copied each frame.
     const id = `${sig}|${l.w}x${l.h}|${revealing}|${dpr}`;
-    if (still.current?.sig !== id) {
-      const b = document.createElement('canvas');
+    if (still.current?.sig !== id || !still.current.whole) {
+      const b = still.current?.sig === id ? still.current.c : document.createElement('canvas');
       const bx = sizeCanvas(b, l.w, l.h, dpr, BLEED);
-      if (bx)
-        paintStatic(
-          bx,
-          placed.filter((q, i): q is Placed => q !== null && i !== revealing),
-          dpr,
-        );
-      still.current = { sig: id, c: b };
+      const rest = placed.filter((q, i): q is Placed => q !== null && i !== revealing);
+      // At a scale not seen before, their paint is mixed one bitmap a frame, never all at once.
+      const whole = rest.every((q) => washReady(q.g, dpr) && bloomReady(q.g, dpr));
+      if (bx) paintStatic(bx, rest, dpr, !whole);
+      still.current = { sig: id, c: b, whole };
     }
+    ctx.globalAlpha = rest(t, duration);
     ctx.drawImage(still.current.c, 0, -BLEED, l.w, l.h + BLEED);
+    ctx.globalAlpha = 1;
     if (revealing !== null && placed[revealing]) paintRising(ctx, placed[revealing]!, dpr, t);
   };
 
@@ -263,7 +280,11 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
   const prevAverage = others.length ? others.reduce((n, t) => n + TIERS[t.tier!].bps, 0) / others.length : null;
 
   return (
-    <div ref={root} style={{ position: 'absolute', inset: 0 }}>
+    <div
+      ref={root}
+      className="q-art"
+      style={{ position: 'absolute', inset: 0, transformOrigin: `50% ${l?.groundY ?? 0}px` }}
+    >
       <canvas
         ref={canvas}
         aria-hidden
@@ -301,12 +322,16 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
             const pl = plan(i);
             const t = towers[i]!;
             const building = specimen !== null || i === revealing;
+            const aside = !building && revealing !== null && !p.reducedMotion;
             return (
               <g
                 key={t.index}
-                {...(building ? { 'data-build': '', 'data-delay': pl.delay, 'data-rate': pl.rate } : {})}
+                {...(building || aside ? { 'data-build': '', 'data-delay': pl.delay, 'data-rate': pl.rate } : {})}
               >
-                <g transform={`translate(${l.cx[i]} ${l.groundY})`}>
+                <g
+                  transform={`translate(${l.cx[i]} ${l.groundY})`}
+                  {...(aside ? { 'data-k': 'rest', 'data-a': duration } : {})}
+                >
                   <TowerInk g={g} />
                 </g>
               </g>
@@ -358,11 +383,6 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
                 </g>
               );
             })}
-          {size === 'full' && !specimen && (
-            <g {...(revealing !== null && geos[revealing]?.tier === 'fattail' ? { 'data-build': '' } : {})}>
-              <SpireNote l={l} geos={geos} />
-            </g>
-          )}
           {specimen && !p.bare && <Stamp l={l} geos={geos} />}
         </svg>
       )}
@@ -389,21 +409,16 @@ function Sheet({
   const full = l.size === 'full';
   const mini = l.size === 'mini';
   const y100 = l.groundY - 100 * l.u;
-  const yF = l.groundY - FRAME_BPS * l.u;
   const right = mini ? l.w - 10 : l.axisX;
   const br = full ? 11.5 : 7.5;
   const by = l.groundY + (full ? 26 : 17);
-  const type = l.P < 118 ? 11 : 12;
+  const type = l.P < 104 ? 12 : 13;
   const built = towers
     .filter(isBuilt)
     .map((t) => (l.cx[t.index]! - l.P * 0.2).toFixed(0))
     .join(',');
   return (
     <>
-      {full && (
-        // The edge of the drawing. Only a spire crosses it.
-        <path d={`M${l.left - 12} ${yF}H${right + 6}`} stroke={RULE} strokeWidth={0.8} opacity={0.55} fill="none" />
-      )}
       <g {...(building ? { 'data-build': '' } : {})}>
         <Axis l={l} average={average} prevAverage={prevAverage} />
       </g>
@@ -461,7 +476,7 @@ function Sheet({
             >
               {wrapCaption(t.caption, Math.floor((l.P + 3) / (type * 0.6))).map((line, k) => (
                 // biome-ignore lint/suspicious/noArrayIndexKey: "Bora Bora" has two equal lines.
-                <tspan key={k} x={l.cx[t.index]} dy={k ? 13 : 0}>
+                <tspan key={k} x={l.cx[t.index]} dy={k ? 14 : 0}>
                   {line}
                 </tspan>
               ))}
@@ -497,28 +512,6 @@ function Crosshair({ l, x, g }: { l: SkylineLayout; x: number; g: TowerGeometry 
   );
 }
 
-function SpireNote({ l, geos }: { l: SkylineLayout; geos: Array<TowerGeometry | null> }) {
-  const i = geos.findIndex((g) => g?.tier === 'fattail');
-  if (i < 0 || l.P < 112) return null;
-  const x = l.cx[i]!;
-  const y = l.groundY - FRAME_BPS * l.u;
-  // Written toward the middle of the sheet, away from the axis.
-  const k = i > 4 ? -1 : 1;
-  const at = (v: number) => x + v * k;
-  return (
-    <g data-k="fade" data-a={T.ftNameA} data-b={T.ftNameB}>
-      <Note
-        x={at(30)}
-        y={y - 9}
-        anchor={k > 0 ? 'start' : 'end'}
-        to={`M${at(27)} ${y - 12}C${at(19)} ${y - 13} ${at(13)} ${y - 9} ${at(6)} ${y - 2}M${at(11)} ${y - 3}L${at(6)} ${y - 1.6}L${at(7.4)} ${y - 6.6}`}
-      >
-        through the frame
-      </Note>
-    </g>
-  );
-}
-
 function Stamp({ l, geos }: { l: SkylineLayout; geos: Array<TowerGeometry | null> }) {
   // Where the sky is emptiest: over the lowest pair of neighbours.
   const top = (i: number) => -(geos[i]?.topY ?? 0);
@@ -545,7 +538,7 @@ function Stamp({ l, geos }: { l: SkylineLayout; geos: Array<TowerGeometry | null
     const y = l.groundY - Math.min(l.groundY - 9, Math.max(top(best), top(best + 1)) + 14);
     return (
       <g transform={`translate(${x} ${y}) rotate(-3)`} opacity={0.9}>
-        <rect x={-36} y={-7.5} width={72} height={15} fill={PAPER} fillOpacity={0.8} stroke={red} strokeWidth={1.1} />
+        <rect x={-36} y={-7.5} width={72} height={15} fill={PAPER} fillOpacity={0.92} stroke={red} strokeWidth={1.1} />
         <text
           x={0.5}
           y={3.8}
@@ -564,19 +557,28 @@ function Stamp({ l, geos }: { l: SkylineLayout; geos: Array<TowerGeometry | null
   const y = l.groundY - (full ? 88 : 84) * l.u;
   return (
     <g transform={`translate(${x} ${y}) rotate(-5) scale(${s})`}>
-      <g opacity={0.82}>
-        <rect x={-92} y={-21} width={184} height={40} fill="none" stroke={red} strokeWidth={2.2} />
+      <g>
+        {/* On a scrap of clean paper: the sky of a Fat Tail may be right behind it. */}
+        <rect x={-92} y={-21} width={184} height={40} fill={PAPER} fillOpacity={0.9} stroke={red} strokeWidth={2.2} />
         <rect x={-88} y={-17} width={176} height={32} fill="none" stroke={red} strokeWidth={0.8} />
         <text y={7} textAnchor="middle" fontFamily={MONO} fontSize={23} fontWeight={600} letterSpacing="5" fill={red}>
           SPECIMEN
         </text>
       </g>
+      <rect
+        x={(full ? -56 : -48) / s}
+        y={full ? 26 : 32}
+        width={(full ? 112 : 96) / s}
+        height={18 / s}
+        fill={PAPER}
+        fillOpacity={0.86}
+      />
       <text
         x={0}
-        y={42}
+        y={full ? 41 : 60}
         textAnchor="middle"
         fontFamily={HAND}
-        fontSize={16 / Math.max(0.8, s)}
+        fontSize={(full ? 15 : 13) / s}
         fill="#3F6A95"
         {...HALO}
       >

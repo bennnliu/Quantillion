@@ -22,7 +22,12 @@ export async function readBody<T>(c: Context, schema: z.ZodType<T>): Promise<T> 
 }
 
 export const runIdParam = (c: Context): string => check(RunIdSchema, c.req.param('runId'));
-export const roundParam = (c: Context): number => check(RoundIndexSchema, c.req.param('n'));
+/** One digit as written: the schema alone would also read "%20", "0x0" and "+0" as 0. */
+export const roundParam = (c: Context): number => {
+  const n = c.req.param('n') ?? '';
+  if (!/^\d$/.test(n)) throw new ApiFault('BAD_REQUEST', 'Invalid request: the round is a number from 0 to 6.');
+  return check(RoundIndexSchema, n);
+};
 
 function check<T>(schema: z.ZodType<T>, value: unknown): T {
   const parsed = schema.safeParse(value);

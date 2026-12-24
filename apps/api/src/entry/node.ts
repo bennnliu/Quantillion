@@ -6,7 +6,7 @@ import { createApp } from '../app';
 import { readPort, readTestSettings } from '../config';
 import { MemoryStore } from '../store/memory';
 import { createDeps, log } from './runtime';
-import { createWebServer } from './web';
+import { createServerWithHeaders, createWebServer } from './web';
 
 const env = process.env;
 
@@ -38,7 +38,7 @@ async function start() {
     hooks: test.hooks ? hooks : null,
   });
 
-  const server = serve({ fetch: app.fetch, port }, (info) => {
+  const server = serve({ fetch: app.fetch, port, createServer: createServerWithHeaders }, (info) => {
     console.log(
       `Quantillion is running at http://localhost:${info.port} (${env.Q_TABLE ? 'DynamoDB' : 'memory'} store)`,
     );

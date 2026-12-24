@@ -4,7 +4,7 @@
   "text": "Name a cryptocurrency or token.",
   "label": "Cryptocurrency",
   "category": "Digital assets",
-  "scope": "Coins and tokens on our list of about 300 of the largest and best known, living or dead, as of 30 Nov 2026. Name or ticker.",
+  "scope": "Name or ticker. About 300 of the best-known coins and tokens, living or dead.",
   "asOf": "2026-11-30",
   "difficulty": 1,
   "target": 200,
@@ -72,12 +72,12 @@
     },
     {
       "display": "BNB",
-      "aliases": ["binance coin", "bnb coin"],
+      "aliases": ["binance coin", "bnb coin", "binance"],
       "tier": "offindex"
     },
     {
       "display": "USDC",
-      "aliases": ["usd coin", "usd"],
+      "aliases": ["usd coin", "usd", "circle"],
       "tier": "offindex"
     },
     {
@@ -240,7 +240,7 @@
     },
     {
       "display": "Cronos",
-      "aliases": ["cro"],
+      "aliases": ["cro", "crypto.com", "crypto.com coin"],
       "tier": "edge"
     },
     {
@@ -458,7 +458,8 @@
     },
     {
       "display": "Gala",
-      "noFuzzy": true
+      "noFuzzy": true,
+      "tier": "edge"
     },
     {
       "display": "Holo",
@@ -495,6 +496,146 @@
     {
       "display": "Nxt",
       "noFuzzy": true
+    },
+    {
+      "display": "Flow",
+      "tier": "edge"
+    },
+    {
+      "display": "Jupiter",
+      "aliases": ["jup"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bittensor",
+      "aliases": ["tao"],
+      "tier": "edge"
+    },
+    {
+      "display": "Curve DAO Token",
+      "aliases": ["curve", "crv"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lido DAO",
+      "aliases": ["ldo", "lido"],
+      "tier": "edge"
+    },
+    {
+      "display": "Compound",
+      "aliases": ["comp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sonic",
+      "aliases": ["fantom", "ftm"],
+      "tier": "edge"
+    },
+    {
+      "display": "SushiSwap",
+      "aliases": ["sushi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yearn",
+      "aliases": ["yfi", "yearn finance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Immutable",
+      "aliases": ["imx", "immutable x"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quant",
+      "aliases": ["qnt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pudgy Penguins",
+      "aliases": ["pengu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pump.fun",
+      "aliases": ["pumpfun"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ondo",
+      "aliases": ["ondo finance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Verge",
+      "aliases": ["xvg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Siacoin",
+      "aliases": ["sc", "sia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Waves",
+      "tier": "edge"
+    },
+    {
+      "display": "NEM",
+      "aliases": ["xem"],
+      "tier": "edge"
+    },
+    {
+      "display": "OneCoin",
+      "tier": "edge"
+    },
+    {
+      "display": "Squid Game Token",
+      "aliases": ["squid", "squid game"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peanut the Squirrel",
+      "aliases": ["pnut", "peanut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Binance USD",
+      "aliases": ["busd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bitcoin Gold",
+      "aliases": ["btg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Starknet",
+      "aliases": ["strk"],
+      "tier": "edge"
+    },
+    {
+      "display": "BitTorrent",
+      "aliases": ["btt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ravencoin",
+      "aliases": ["rvn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peercoin",
+      "aliases": ["ppc", "ppcoin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Popcat",
+      "tier": "edge"
+    },
+    {
+      "display": "Moo Deng",
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -505,25 +646,20 @@
     "World Liberty Financial USD|usd1",
     "Tether Gold|xaut",
     "Global Dollar|usdg",
-    "Bittensor|tao",
     "MemeCore",
-    "Quant|qnt",
     "OKB",
     "United Stables",
     "USDD",
     "World Liberty Financial|wlfi",
     "Aster",
-    "Ondo|ondo finance",
     "Ethena|ena",
     "Mantle|mnt",
     "JUST|jst",
-    "Pump.fun|pumpfun",
     "Bitget Token|bgb",
     "Venice Token|vvv",
     "Pieverse",
     "Morpho",
     "KuCoin Token|kcs",
-    "Jupiter|jup",
     "Midnight|night",
     "GateToken|gt",
     "Lighter",
@@ -537,22 +673,15 @@
     "Pyth Network|pyth",
     "Falcon Finance",
     "Raydium|ray",
-    "BitTorrent|btt",
-    "Curve DAO Token|curve|crv",
     "Artificial Superintelligence Alliance|fet|fetch.ai|asi",
     "First Digital USD|fdusd",
-    "Pudgy Penguins|pengu",
     "Virtuals Protocol|virtual|virtuals",
     "SPX6900|spx",
     "Gnosis|gno",
-    "Starknet|strk",
     "Pendle",
     "Plasma|xpl",
-    "Lido DAO|ldo|lido",
     "Kaia|klaytn|klay",
-    "Immutable|imx|immutable x",
     "Decred|dcr",
-    "Compound|comp",
     "Beam",
     "SOON",
     "THORChain|thor chain|rune",
@@ -593,7 +722,6 @@
     "SafePal|sfp",
     "ZKsync|zk",
     "Reserve Rights|rsr",
-    "Sonic|fantom|ftm",
     "Plume",
     "SuperVerse",
     "Useless Coin",
@@ -608,7 +736,6 @@
     "dYdX|dydx",
     "RedStone",
     "Walrus|wal",
-    "Yearn|yfi|yearn finance",
     "Wrapped Ether|weth",
     "Lido Staked ETH|steth",
     "USDS|sky dollar",
@@ -626,11 +753,9 @@
     "Falcon USD|usdf",
     "Savings Dai|sdai",
     "Syrup USDC|syrupusdc",
-    "Peercoin|ppc|ppcoin",
     "Gridcoin|grc",
     "Auroracoin|aur",
     "MazaCoin",
-    "Verge|xvg",
     "Vertcoin|vtc",
     "Firo|zcoin|xzc",
     "Nervos|ckb|nervos network",
@@ -638,21 +763,15 @@
     "AmbaCoin",
     "Arkham|arkm",
     "Coinye|coinye west",
-    "OneCoin",
     "KodakCoin",
     "Petro",
     "PlusToken",
-    "Ravencoin|rvn",
     "DigiByte|dgb",
-    "Siacoin|sc|sia",
-    "NEM|xem",
-    "Waves",
     "Lisk|lsk",
     "ICON|icx",
     "Zilliqa|zil",
     "Harmony",
     "Enjin Coin|enj|enjin",
-    "SushiSwap|sushi",
     "Synthetix|snx",
     "Kusama|ksm",
     "Celo",
@@ -671,20 +790,15 @@
     "Feathercoin|ftc",
     "Dentacoin|dcn",
     "Hex",
-    "Binance USD|busd",
     "Gemini Dollar|gusd",
     "Frax",
-    "Pax Dollar|usdp",
+    "Pax Dollar|usdp|pax",
     "Baby Doge Coin|baby doge|babydoge",
     "Dogelon Mars|dogelon|elon",
     "Mog Coin|mog",
-    "Popcat",
     "Turbo",
     "Brett",
-    "Peanut the Squirrel|pnut|peanut",
-    "Moo Deng",
     "Goatseus Maximus|goat",
-    "Squid Game Token|squid|squid game",
     "STEPN|gmt|green metaverse token",
     "Wormhole",
     "Blur",
@@ -699,11 +813,36 @@
     "Smooth Love Potion|slp",
     "MyNeighborAlice|alice",
     "Illuvium|ilv",
-    "Bitcoin Gold|btg",
     "Bytecoin|bcn",
     "Electroneum|etn",
     "Liquity|lqty",
-    "Gods Unchained|gods"
+    "Gods Unchained|gods",
+    "Ronin|ron",
+    "Storj",
+    "Amp",
+    "Notcoin|not",
+    "Hamster Kombat|hmstr",
+    "Berachain|bera",
+    "Story|story protocol",
+    "Scroll|scr",
+    "Blast",
+    "Movement|move",
+    "Garlicoin",
+    "Potcoin",
+    "Reddcoin|rdd",
+    "MobileCoin|mob",
+    "LIBRA|libra coin",
+    "Celsius|cel",
+    "IoTeX|iotx",
+    "Numeraire|nmr|numerai",
+    "Ontology|ont",
+    "Band Protocol|band",
+    "Book of Meme|bome",
+    "Cat in a dogs world|mew",
+    "Civic|cvc",
+    "Linea",
+    "Manta Network|manta",
+    "JPM Coin|jpmd|jpmorgan coin"
   ],
   "ambiguous": [],
   "notes": "Proxy: market capitalisation on the 20 Nov 2026 snapshot and public fame. Fat Tail fact: https://en.wikipedia.org/wiki/Primecoin and https://bitcoinmagazine.com/business/primecoin-the-cryptocurrency-whose-mining-is-actually-useful-1373298534"

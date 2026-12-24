@@ -4,7 +4,7 @@
   "text": "Name a stock or derivatives exchange.",
   "label": "Exchange",
   "category": "Venues",
-  "scope": "Exchanges for shares, futures or options as of 30 Nov 2026, plus well-known former ones. Crypto-only venues do not count.",
+  "scope": "Stock, futures or options exchanges, including famous closed ones. No crypto-only venues.",
   "asOf": "2026-11-30",
   "difficulty": 2,
   "target": 150,
@@ -83,7 +83,15 @@
     },
     {
       "display": "CME Group",
-      "aliases": ["cme", "chicago mercantile exchange", "chicago mercantile", "chicago merc", "the merc"],
+      "aliases": [
+        "cme",
+        "chicago mercantile exchange",
+        "chicago mercantile",
+        "chicago merc",
+        "the merc",
+        "globex",
+        "cme globex"
+      ],
       "tier": "consensus"
     },
     {
@@ -119,7 +127,8 @@
         "brazil stock exchange",
         "brazilian stock exchange",
         "sao paulo",
-        "brazil"
+        "brazil",
+        "bm&f"
       ],
       "tier": "offindex"
     },
@@ -311,7 +320,8 @@
         "klse",
         "malaysia stock exchange",
         "malaysian stock exchange",
-        "kuala lumpur"
+        "kuala lumpur",
+        "bursa"
       ],
       "tier": "offindex"
     },
@@ -448,7 +458,7 @@
     },
     {
       "display": "Dalian Commodity Exchange",
-      "aliases": ["dce"],
+      "aliases": ["dce", "dalian"],
       "tier": "edge"
     },
     {
@@ -458,7 +468,7 @@
     },
     {
       "display": "Zhengzhou Commodity Exchange",
-      "aliases": ["zce", "czce"],
+      "aliases": ["zce", "czce", "zhengzhou"],
       "tier": "edge"
     },
     {
@@ -618,6 +628,90 @@
       "aliases": ["dojima", "dojima exchange", "osaka rice exchange"],
       "tier": "fattail",
       "fact": "Japan's shogunate licensed this Osaka rice market for futures trading in 1730."
+    },
+    {
+      "display": "Pacific Exchange",
+      "aliases": ["pacific stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "MEMX",
+      "aliases": ["members exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "JASDAQ",
+      "tier": "edge"
+    },
+    {
+      "display": "SIMEX",
+      "aliases": ["singapore international monetary exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kansas City Board of Trade",
+      "aliases": ["kcbt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minneapolis Grain Exchange",
+      "aliases": ["mgex", "miax futures", "minneapolis"],
+      "tier": "edge"
+    },
+    {
+      "display": "New York Board of Trade",
+      "aliases": ["nybot"],
+      "tier": "edge"
+    },
+    {
+      "display": "International Petroleum Exchange",
+      "aliases": ["ipe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bermuda Stock Exchange",
+      "aliases": ["bsx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Casablanca Stock Exchange",
+      "aliases": ["bourse de casablanca", "moroccan stock exchange", "morocco stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "European Energy Exchange",
+      "aliases": ["eex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Long-Term Stock Exchange",
+      "aliases": ["ltse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tehran Stock Exchange",
+      "aliases": ["iran stock exchange", "iranian stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lima Stock Exchange",
+      "aliases": ["bvl", "bolsa de valores de lima", "peru stock exchange", "peruvian stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Colombia Stock Exchange",
+      "aliases": ["bvc", "bolsa de valores de colombia", "bogota stock exchange", "colombian stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kazakhstan Stock Exchange",
+      "aliases": ["kase", "almaty stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boursa Kuwait",
+      "aliases": ["kuwait stock exchange"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -627,15 +721,8 @@
     "Nasdaq Vilnius|vilnius stock exchange",
     "Nasdaq Nordic|omx|nasdaq omx",
     "Nasdaq Dubai",
-    "International Petroleum Exchange|ipe",
-    "Kansas City Board of Trade|kcbt",
-    "Minneapolis Grain Exchange|mgex|miax futures",
-    "New York Board of Trade|nybot",
     "NYSE National|cincinnati stock exchange|national stock exchange us",
-    "Pacific Exchange|pacific stock exchange",
     "MIAX|miami international securities exchange|miami international holdings|miax options",
-    "MEMX|members exchange",
-    "Long-Term Stock Exchange|ltse",
     "BOX Options Exchange|box|boston options exchange",
     "Cboe EDGX|edgx",
     "Direct Edge",
@@ -648,8 +735,6 @@
     "Winnipeg Commodity Exchange",
     "BIVA|bolsa institucional de valores",
     "Rosario Stock Exchange",
-    "Colombia Stock Exchange|bvc|bolsa de valores de colombia|bogota stock exchange|colombian stock exchange",
-    "Lima Stock Exchange|bvl|bolsa de valores de lima|peru stock exchange|peruvian stock exchange",
     "Caracas Stock Exchange|venezuela stock exchange",
     "Montevideo Stock Exchange|uruguay stock exchange",
     "Quito Stock Exchange",
@@ -661,8 +746,7 @@
     "Trinidad and Tobago Stock Exchange",
     "Barbados Stock Exchange",
     "Bahamas Securities Exchange",
-    "Bermuda Stock Exchange|bsx",
-    "Cayman Islands Stock Exchange",
+    "Cayman Islands Stock Exchange|cayman",
     "Eastern Caribbean Securities Exchange|ecse",
     "Guyana Stock Exchange",
     "Rio de Janeiro Stock Exchange|bvrj",
@@ -683,7 +767,7 @@
     "The International Stock Exchange|tise|channel islands stock exchange",
     "Chisinau Stock Exchange|moldova stock exchange",
     "Belarusian Currency and Stock Exchange|bcse",
-    "Saint Petersburg Stock Exchange|spb exchange",
+    "Saint Petersburg Stock Exchange|spb exchange|st petersburg stock exchange|st petersburg",
     "MICEX|moscow interbank currency exchange",
     "RTS|russian trading system",
     "PFTS|pfts ukraine",
@@ -711,8 +795,7 @@
     "Nagoya Stock Exchange",
     "Fukuoka Stock Exchange",
     "Sapporo Stock Exchange",
-    "Tokyo Financial Exchange|tfx",
-    "JASDAQ",
+    "Tokyo Financial Exchange|tfx|tiffe",
     "Kosdaq",
     "Taipei Exchange|gretai",
     "Taiwan Futures Exchange|taifex",
@@ -725,8 +808,7 @@
     "Yangon Stock Exchange|myanmar stock exchange",
     "Cambodia Securities Exchange|csx",
     "Lao Securities Exchange|lsx",
-    "Mongolian Stock Exchange",
-    "Kazakhstan Stock Exchange|kase|almaty stock exchange",
+    "Mongolian Stock Exchange|mongolia",
     "Astana International Exchange|aix",
     "Kyrgyz Stock Exchange",
     "Tashkent Stock Exchange",
@@ -741,7 +823,6 @@
     "Nepal Stock Exchange|nepse",
     "Royal Securities Exchange of Bhutan",
     "Maldives Stock Exchange",
-    "Tehran Stock Exchange|iran stock exchange|iranian stock exchange",
     "Iran Mercantile Exchange",
     "Iraq Stock Exchange|baghdad stock exchange",
     "Damascus Securities Exchange|syrian stock exchange|damascus stock exchange",
@@ -749,11 +830,9 @@
     "Amman Stock Exchange|jordan stock exchange",
     "Palestine Exchange|palestine securities exchange",
     "Dubai Gold and Commodities Exchange|dgcx",
-    "Boursa Kuwait|kuwait stock exchange",
     "Bahrain Bourse|bahrain stock exchange",
     "Muscat Stock Exchange|muscat securities market|msx",
     "Alexandria Stock Exchange",
-    "Casablanca Stock Exchange|bourse de casablanca|moroccan stock exchange|morocco stock exchange",
     "Bourse de Tunis|tunis stock exchange|tunisia stock exchange",
     "Algiers Stock Exchange|algeria stock exchange",
     "Libyan Stock Market",
@@ -804,7 +883,6 @@
     "Uruguay Futures Exchange",
     "Mercado Abierto Electrónico|mae",
     "European Climate Exchange|ecx",
-    "European Energy Exchange|eex",
     "Energy Exchange Austria|exaa",
     "Imarex",
     "Baltic Exchange",
@@ -817,7 +895,6 @@
     "Turkish Derivatives Exchange|turkdex",
     "Nepal Derivative Exchange",
     "Mercantile Exchange Nepal|mex nepal",
-    "SIMEX|singapore international monetary exchange",
     "Sydney Futures Exchange|sfe|asx 24",
     "New York Cotton Exchange",
     "Coffee, Sugar and Cocoa Exchange|csce",
@@ -843,7 +920,14 @@
     "Nxchange",
     "The Integrated Exchange|equity express",
     "ALTX East Africa Exchange|altx",
-    "NASD OTC Securities Exchange|nasd otc|nasd nigeria"
+    "NASD OTC Securities Exchange|nasd otc|nasd nigeria",
+    "IDEM|italian derivatives market",
+    "Turquoise",
+    "Gulf Mercantile Exchange|dme|gme|dubai mercantile exchange",
+    "gettex",
+    "Nord Pool",
+    "OTC Markets|pink sheets|otc",
+    "Spimex|st petersburg international mercantile exchange"
   ],
   "ambiguous": [
     {

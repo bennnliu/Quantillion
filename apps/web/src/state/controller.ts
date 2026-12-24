@@ -1,18 +1,22 @@
 import type { AnswerRequest, AnswerResponse, RunMode, RunSnapshot, SheetResponse } from '@quantillion/shared';
 import { ApiClient, ApiError } from '../api/client';
 import { createHttpTransport, type Transport } from '../api/transport';
+import { isBlank } from './blank';
 import { closingRequest, type GameEvent, type GameState, initialState, reduce } from './machine';
 
 export const SLOW_AFTER_MS = 400;
 export const REVEAL_GUARD_MS = 400;
 export const RETRY_DELAYS_MS = [500, 1_000, 2_000] as const;
 const TICK_MS = 250;
+/** Refused at zero with no more than this left: the round waits in "closing" instead of coming back to life. */
+const LAST_MOMENT_MS = 1_000;
+const SYNC_PAUSE_MS = 1_000;
 const RESET_TICK_MS = 30_000;
 
 export interface GameOptions {
   /** Default: fetch on /api. */
   transport?: Transport;
-  /** Device clock. The lab passes a clock that can stand still. */
+  /** Replaces the device clocks. The lab passes one that can stand still. */
   now?: () => number;
   /** The API runs inside this page: being offline changes nothing. */
   standalone?: boolean;
@@ -39,7 +43,7 @@ export interface GameActions {
   /** RETRY on the first-load failure and on the "Connection lost" banner. */
   retry(): void;
   setInput(text: string): void;
-  /** Enter: submits the box, or confirms the suggestion that is showing. */
+  /** Enter: submits the box, confirms the suggestion that is showing, or presses RETRY on the banner. */
   submit(): void;
   /** Ambiguous chip: submits that option. */
   submitOption(option: string): void;
@@ -77,6 +81,11 @@ export class GameController implements GameActions {
   private queued = false;
   private revealedAt = 0;
   private inputEl: HTMLInputElement | null = null;
+  /** What had the focus when a start request took it for the phone keyboard. */
+  private opener: Element | null = null;
+  /** The day the player was on when the server turned out not to have their run. */
+  private movedFrom: string | null = null;
+  private syncedAt = Number.NEGATIVE_INFINITY;
   /** Practice run created but not opened yet, so a failed start does not create another. */
   private unopened: RunSnapshot | null = null;
   private readonly sheets = new Map<string, Promise<SheetResponse>>();
@@ -176,6 +185,7 @@ export class GameController implements GameActions {
 
   private readonly tick = (): void => {
     if (!this.running) return;
+    if (this.api.clock.check()) void this.syncClock();
     const at = this.boundary();
     if (at === null) return;
     if (this.serverNow() < at) {
@@ -204,6 +214,18 @@ export class GameController implements GameActions {
     }
   };
 
+  /** The device slept or its time was changed: ask the server what time it is. */
+  private async syncClock(): Promise<void> {
+    if (performance.now() - this.syncedAt < SYNC_PAUSE_MS) return;
+    this.syncedAt = performance.now();
+    try {
+      await this.api.syncClock();
+      this.tick();
+    } catch {
+      // The next tick or the next reply sets it right, and the server judges by its own clock anyway.
+    }
+  }
+
   /* ---------- Loading ---------- */
 
   private async boot(): Promise<void> {
@@ -214,8 +236,13 @@ export class GameController implements GameActions {
       const session = await this.api.session();
       if (epoch !== this.epoch) return;
       this.unopened = null;
-      this.dispatch({ type: 'SESSION_OK', session });
+      const from = this.movedFrom;
+      this.movedFrom = null;
+      const notice = from === null ? null : session.day.dayId === from ? 'lost' : 'newDay';
+      this.dispatch({ type: 'SESSION_OK', session, notice });
       if (this.state.phase === 'answering' || this.state.phase === 'countdown') this.focusInput();
+      // Out of a round that is gone: on this screen the input is hidden, and Enter there would do nothing.
+      else if (this.state.phase !== 'starting' && document.activeElement === this.inputEl) this.inputEl?.blur();
       if (this.state.phase === 'starting' && session.practice) {
         this.unopened = session.practice;
         await this.open('practice', epoch);
@@ -223,6 +250,12 @@ export class GameController implements GameActions {
     } catch {
       if (epoch === this.epoch) this.dispatch({ type: 'SESSION_FAIL' });
     }
+  }
+
+  /** The server does not have the run on screen, or its day is over: load what there is and say why. */
+  private relocate(): void {
+    this.movedFrom = this.state.day?.dayId ?? null;
+    void this.boot();
   }
 
   /** Midnight passed on the landing page: show the new sheet number without a loading screen. */
@@ -247,6 +280,7 @@ export class GameController implements GameActions {
   }
 
   reload(): void {
+    this.movedFrom = null;
     void this.boot();
   }
 
@@ -259,19 +293,20 @@ export class GameController implements GameActions {
     const runId = this.state.run?.runId;
     if (!runId) return this.boot();
     const epoch = ++this.epoch;
-    this.dispatch({ type: 'NET', net: 'retrying' });
+    this.dispatch({ type: 'RECONNECT' });
     try {
       const run = await this.api.getRun(runId);
       if (epoch === this.epoch) this.adopt(run);
     } catch (err) {
       if (epoch !== this.epoch) return;
-      if (err instanceof ApiError && err.code === 'NOT_FOUND') return this.boot();
+      if (err instanceof ApiError && err.code === 'NOT_FOUND') return this.relocate();
       this.dispatch({ type: 'NET', net: 'down' });
     }
   }
 
   private readonly onOnline = (): void => {
     this.dispatch({ type: 'OFFLINE', offline: false });
+    this.tick();
     this.wake?.();
     this.retry();
   };
@@ -292,6 +327,7 @@ export class GameController implements GameActions {
 
   private play(mode: RunMode): void {
     // Before any await, or iOS keeps the keyboard closed.
+    this.opener = document.activeElement;
     this.focusInput();
     this.dispatch({ type: 'START' });
     void this.open(mode, ++this.epoch);
@@ -332,12 +368,16 @@ export class GameController implements GameActions {
       }
       // The server does not know this run or its day has moved on: load the session again.
       if (err.code === 'NOT_FOUND' || err.code === 'DAILY_NOT_FINISHED') {
-        void this.boot();
+        this.relocate();
         return;
       }
     }
     const rate = err instanceof ApiError && err.code === 'RATE_LIMITED';
     this.dispatch({ type: 'START_FAIL', error: rate ? 'rate' : 'start' });
+    // The input is hidden on this screen: Enter there would do nothing.
+    if (document.activeElement !== this.inputEl) return;
+    this.inputEl?.blur();
+    if (this.opener instanceof HTMLElement && this.opener !== this.inputEl) this.opener.focus({ preventScroll: true });
   }
 
   advance(repeat = false): void {
@@ -371,7 +411,11 @@ export class GameController implements GameActions {
     if (!sheet) {
       sheet = this.api.sheet(runId, round);
       this.sheets.set(key, sheet);
-      sheet.catch(() => this.sheets.delete(key));
+      sheet.catch((err: unknown) => {
+        this.sheets.delete(key);
+        const lost = err instanceof ApiError && err.code === 'NOT_FOUND';
+        if (lost && this.state.phase === 'results' && this.state.run?.runId === runId) this.relocate();
+      });
     }
     return sheet;
   }
@@ -395,14 +439,18 @@ export class GameController implements GameActions {
   }
 
   submit(): void {
-    const { phase, feedback, input, pending } = this.state;
+    const { phase, feedback, input, pending, net, reconnecting } = this.state;
+    if (net === 'down') {
+      if (!reconnecting) this.retry();
+      return;
+    }
     if (phase !== 'answering' || feedback.kind === 'locked') return;
     if (feedback.kind === 'suggest') {
       void this.send({ text: '', suggestionId: feedback.suggestion.id }, feedback.text);
       return;
     }
     const text = input.trim();
-    if (!text) this.dispatch({ type: 'NUDGE' });
+    if (isBlank(text)) this.dispatch({ type: 'NUDGE' });
     else if (pending) this.queued = text !== pending.text;
     else void this.send({ text }, text);
   }
@@ -490,14 +538,31 @@ export class GameController implements GameActions {
     });
   }
 
+  /**
+   * The round was closed here before its time on the server, which refused. The server is right: forget the old
+   * estimate, and settle again when the last moments have passed. False if more is left: then the round goes on.
+   */
+  private waitForServer(run: RunSnapshot): boolean {
+    const { phase, round } = this.state;
+    if (phase !== 'closing' || run.current?.index !== round) return false;
+    this.api.clock.trustLatest();
+    const left = run.current.deadlineAt - run.serverNow;
+    if (left > LAST_MOMENT_MS) return false;
+    const epoch = this.epoch;
+    void this.pause(Math.max(0, left) + 10).then(() => {
+      if (epoch === this.epoch && this.state.phase === 'closing') void this.settle();
+    });
+    return true;
+  }
+
   private answerFailed(err: unknown, attemptId: string | null): void {
     if (err instanceof ApiError) {
       if (err.run) {
-        this.adopt(err.run);
+        if (!this.waitForServer(err.run)) this.adopt(err.run);
         return;
       }
       if (err.code === 'NOT_FOUND' || err.code === 'NO_SESSION') {
-        void this.boot();
+        this.relocate();
         return;
       }
       // Text the server cannot read is not on the sheet either.

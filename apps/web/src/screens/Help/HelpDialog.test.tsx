@@ -43,6 +43,29 @@ describe('HelpDialog', () => {
     expect(document.activeElement).toBe(opener);
   });
 
+  it.each([
+    ['landing', 'q-strip__start'],
+    ['answering', 'q-strip__input'],
+    ['reveal', 'next'],
+    ['results', 'opener'],
+  ] as const)('gives the focus on %s to %s', async (phase, target) => {
+    render(
+      <>
+        <button type="button" className="q-strip__start" />
+        <input className="q-strip__input" />
+        <button type="button" className="next" data-reveal-next="" />
+        <button type="button" className="opener" onClick={openHelp}>
+          ?
+        </button>
+        <HelpDialog game={inPhase(phase)} actions={actions} />
+      </>,
+    );
+    const user = userEvent.setup();
+    await user.click(screen.getByRole('button', { name: '?' }));
+    await user.keyboard('{Escape}');
+    expect(document.activeElement?.className).toBe(target);
+  });
+
   it('says where the game keeps things: a cookie on the web, nothing sent in the single file', () => {
     act(openHelp);
     const { rerender } = render(<HelpDialog game={inPhase('landing')} actions={actions} />);

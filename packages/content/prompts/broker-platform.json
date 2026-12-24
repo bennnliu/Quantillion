@@ -4,7 +4,7 @@
   "text": "Name a broker or trading platform.",
   "label": "Broker or platform",
   "category": "Sell side",
-  "scope": "Retail and professional brokers, trading apps and terminals, operating or defunct, as of 30 Nov 2026.",
+  "scope": "Brokers, trading apps and terminals, retail or professional, past or present.",
   "asOf": "2026-11-30",
   "difficulty": 1,
   "target": 100,
@@ -49,7 +49,7 @@
     },
     {
       "display": "Bloomberg Terminal",
-      "aliases": ["bloomberg", "bbg", "bberg"],
+      "aliases": ["bloomberg", "bbg", "bberg", "emsx"],
       "tier": "crowded"
     },
     {
@@ -103,7 +103,7 @@
     },
     {
       "display": "Trading 212",
-      "aliases": ["trading212"],
+      "aliases": ["trading212", "t212"],
       "tier": "offindex"
     },
     {
@@ -214,7 +214,7 @@
     },
     {
       "display": "NinjaTrader",
-      "aliases": ["ninja trader"],
+      "aliases": ["ninja trader", "ninja"],
       "tier": "edge"
     },
     {
@@ -357,7 +357,7 @@
     },
     {
       "display": "Goldman Sachs",
-      "aliases": ["marquee"],
+      "aliases": ["marquee", "goldman"],
       "tier": "edge"
     },
     {
@@ -456,27 +456,143 @@
       "aliases": ["quotron systems"],
       "tier": "fattail",
       "fact": "This 1980s Wall Street quote screen was so iconic that Citicorp bought the whole company."
+    },
+    {
+      "display": "cTrader",
+      "aliases": ["c trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Koyfin",
+      "tier": "edge"
+    },
+    {
+      "display": "IC Markets",
+      "tier": "edge"
+    },
+    {
+      "display": "Exness",
+      "tier": "edge"
+    },
+    {
+      "display": "AvaTrade",
+      "aliases": ["ava trade"],
+      "tier": "edge"
+    },
+    {
+      "display": "XM",
+      "tier": "edge"
+    },
+    {
+      "display": "Scalable Capital",
+      "aliases": ["scalable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Comdirect",
+      "tier": "edge"
+    },
+    {
+      "display": "Flatex",
+      "tier": "edge"
+    },
+    {
+      "display": "Trading Technologies",
+      "aliases": ["tt", "x trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sierra Chart",
+      "tier": "edge"
+    },
+    {
+      "display": "QuantConnect",
+      "aliases": ["quant connect"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alpaca",
+      "tier": "edge"
+    },
+    {
+      "display": "Tradier",
+      "tier": "edge"
+    },
+    {
+      "display": "TradeZero",
+      "aliases": ["trade zero"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tradeweb",
+      "tier": "edge"
+    },
+    {
+      "display": "MarketAxess",
+      "aliases": ["market axess"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nordnet",
+      "tier": "edge"
+    },
+    {
+      "display": "MF Global",
+      "tier": "edge"
+    },
+    {
+      "display": "Refco",
+      "tier": "edge"
+    },
+    {
+      "display": "Instinet",
+      "tier": "edge"
+    },
+    {
+      "display": "BitMEX",
+      "aliases": ["bit mex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Deribit",
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperliquid",
+      "tier": "edge"
+    },
+    {
+      "display": "IQ Option",
+      "tier": "edge"
+    },
+    {
+      "display": "Upbit",
+      "tier": "edge"
+    },
+    {
+      "display": "Smith Barney",
+      "tier": "edge"
+    },
+    {
+      "display": "Lightspeed Trading",
+      "aliases": ["lightspeed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quantopian",
+      "tier": "edge"
     }
   ],
   "tail": [
-    "cTrader|c trader",
     "Electronic Broking Services|ebs|ebs direct|ebs market",
     "FinecoBank|fineco",
     "FxPro|fx pro",
-    "IQ Option",
-    "Lightspeed Trading|lightspeed",
     "MultiCharts|multi charts",
-    "Nordnet",
     "Sharesies",
     "Stake",
-    "Scalable Capital|scalable",
     "BUX",
     "Lightyear",
     "Admirals|admiral markets",
-    "AvaTrade|ava trade",
-    "Exness",
-    "XM",
-    "IC Markets",
     "FBS",
     "HotForex|hfm|hf markets",
     "Capital.com",
@@ -513,14 +629,10 @@
     "Syfe",
     "Endowus",
     "BDSwiss",
-    "Pocket Option",
     "Gate.io|gate",
     "MEXC",
     "Bitget",
     "HTX|huobi",
-    "BitMEX|bit mex",
-    "Deribit",
-    "Hyperliquid",
     "dYdX",
     "BlockFi",
     "Poloniex",
@@ -531,18 +643,15 @@
     "Mercado Bitcoin",
     "XP Investimentos|xp",
     "GBM",
-    "Tradier",
-    "Alpaca",
     "Lime|lime financial",
     "Cobra Trading",
     "CenterPoint Securities|centerpoint",
-    "TradeZero|trade zero",
     "Speedtrader",
     "Zacks Trade",
     "Choice Trade",
     "Capital One Investing|sharebuilder",
     "OptionsHouse|options house",
-    "TradeKing|trade king",
+    "TradeKing|trade king|zecco",
     "optionsXpress|optionsxpress|options express",
     "Siebert Financial|muriel siebert|siebert",
     "Ameriprise",
@@ -551,9 +660,7 @@
     "BMO InvestorLine|investorline",
     "Scotia iTrade|itrade",
     "CIBC Investor's Edge|investors edge",
-    "Comdirect",
     "Consorsbank|cortal consors",
-    "Flatex",
     "ING",
     "Boursorama|boursobank",
     "Directa",
@@ -563,24 +670,16 @@
     "BGC Partners|bgc group|bgc",
     "Marex",
     "StoneX|intl fcstone",
-    "MF Global",
-    "Refco",
     "Peregrine Financial|pfgbest",
     "Drexel Burnham Lambert|drexel",
     "E.F. Hutton|ef hutton",
     "Dean Witter|dean witter reynolds",
     "PaineWebber|paine webber",
-    "Smith Barney",
     "Salomon Brothers",
     "Prudential Securities|prudential bache|bache",
-    "Instinet",
-    "MarketAxess|market axess",
-    "Tradeweb",
     "Liquidnet",
-    "Trading Technologies|tt|x trader",
     "Sterling Trader|sterling",
     "DAS Trader|das",
-    "Sierra Chart",
     "ATAS",
     "Bookmap",
     "Jigsaw",
@@ -589,7 +688,6 @@
     "AmiBroker",
     "MetaStock",
     "eSignal",
-    "Koyfin",
     "TC2000|worden",
     "StockCharts|stock charts",
     "Autobahn",
@@ -597,11 +695,8 @@
     "360T",
     "Currenex",
     "Hotspot",
-    "QuantConnect|quant connect",
-    "Quantopian",
     "ITG|investment technology group",
     "REDI|rediplus|redi plus",
-    "Upbit",
     "Bithumb",
     "bitFlyer",
     "Coincheck",
@@ -623,7 +718,6 @@
     "InvestEngine",
     "Qtrade",
     "Longbridge",
-    "Olymp Trade",
     "Oppenheimer",
     "Piper Sandler",
     "Shearson|shearson lehman|shearson lehman hutton",
@@ -638,8 +732,29 @@
     "Bullish",
     "Phemex",
     "BingX",
-    "Quotex",
-    "HSBC InvestDirect|hsbc"
+    "HSBC InvestDirect|hsbc",
+    "Tradovate",
+    "AMP Futures|amp|amp global",
+    "Optimus Futures",
+    "GAIN Capital",
+    "FP Markets",
+    "easyMarkets",
+    "Rithmic",
+    "ProRealTime",
+    "TrendSpider",
+    "Trade Ideas",
+    "Bourse Direct",
+    "Disnat",
+    "Luno",
+    "DriveWealth",
+    "Apex Clearing|apex",
+    "Lind-Waldock",
+    "tastyfx",
+    "Fidessa",
+    "FlexTrade",
+    "PredictIt",
+    "LYNX Broker|lynx",
+    "CapTrader"
   ],
   "ambiguous": [],
   "notes": "Proxy: retail user numbers and fame. Crypto exchanges count as trading platforms. Fat Tail fact: https://en.wikipedia.org/wiki/Quotron and https://www.americanbanker.com/news/ibm-tie-could-help-citicorp-sell-quotron"
