@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import type { Page } from '@playwright/test';
-import { FakeServer, type FakeOptions } from '../../apps/web/src/api/fake';
+import { type FakeOptions, FakeServer } from '../../apps/web/src/api/fake';
 import { FAKE_SHEET } from '../../apps/web/src/api/fake-sheet';
 import type { TransportRequest, TransportResponse } from '../../apps/web/src/api/transport';
 import { ROOT } from './server';
@@ -131,6 +131,15 @@ export const STATES: Record<string, State> = {
       ...ambiguous(['Daniel Bernoulli', 'Jacob Bernoulli', 'Johann Bernoulli', 'Nicolaus Bernoulli']),
     },
     play: type('Bernoulli'),
+    ready: '.q-status__actions .q-chip',
+  },
+  'round-ambiguous-quote': {
+    server: {
+      done: RICH,
+      open,
+      ...ambiguous(['Wall Street Crash of 1929', 'Black Monday', 'Black Tuesday', 'Black Thursday']),
+    },
+    play: type('a stock market crash'),
     ready: '.q-status__actions .q-chip',
   },
   'round-ambiguous-cds': {

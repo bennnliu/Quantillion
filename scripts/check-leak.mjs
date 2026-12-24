@@ -12,6 +12,9 @@ const TAIL_SAMPLE = 200;
 const TEXT_FILE = /\.(html|js|mjs|cjs|css|json|map|svg|txt|webmanifest|xml)$/i;
 const SOURCE_FILE = /\.(ts|tsx|js|jsx|mjs|cjs|html)$/i;
 const SKIP_DIRS = new Set(['node_modules', 'dist']);
+// Answers that are also words of the page itself or of React: a key name, a tag, a tier name, a label. A real leak
+// would bring other answers with it.
+const PAGE_WORDS = new Set(['F5', 'Edge', 'Yours', 'P', 'S', 'h2', 'mouse', 'retrying']);
 const FORBIDDEN_KEYS = [/(["'`])(tail|aliases)\1/, /\baliases:\[/];
 // from '…', import '…', import('…'), require('…')
 const IMPORT = /(?:\bfrom\s*|\bimport\s*\(?\s*|\brequire\s*\(\s*)(["'`])([^"'`\n]+)\1/g;
@@ -68,7 +71,9 @@ export function checkLeak(root) {
   const answers = bundle.prompts.flatMap((prompt) => prompt.answers);
   const jackpots = answers.filter((a) => a.tier === 'fattail').map((a) => a.display);
   // The default tier is what the compact "tail" of a prompt file expands to.
-  const tail = [...new Set(answers.filter((a) => a.tier === 'darkpool').map((a) => a.display))];
+  const tail = [...new Set(answers.filter((a) => a.tier === 'darkpool').map((a) => a.display))].filter(
+    (display) => !PAGE_WORDS.has(display),
+  );
   if (jackpots.length === 0 || tail.length === 0)
     return ['content bundle has no Fat Tail or tail answers to search for'];
 

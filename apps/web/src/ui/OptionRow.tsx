@@ -6,7 +6,7 @@ const FADE = 28;
 
 /**
  * The options of a question, on one row of a fixed height. When they are wider than the row, it gives up in this order:
- * chips on one line, the long wording of the question (only where that stands beside them), and last the full view:
+ * chips on one line, the long wording of the question (beside them, or when it is itself too long), and last the full view:
  * then the row scrolls (swipe, wheel, Tab) and a button at its end goes on, and from the end back to the start.
  * The button has a place of its own, so a press too many never lands on an answer.
  */
@@ -31,6 +31,9 @@ export function OptionRow({ children }: { children: ReactNode }) {
       line.removeAttribute('data-two-line');
       if (wide()) line.setAttribute('data-two-line', '');
       if (wide() && getComputedStyle(line).flexDirection === 'row') line.setAttribute('data-brief', '');
+      // Above the chips, on a narrow phone, a long quote or wide letters leave no room for the long wording either.
+      const text = line.firstElementChild;
+      if (text && text.scrollWidth > text.clientWidth + 1) line.setAttribute('data-brief', '');
       if (wide()) box.setAttribute('data-scrolls', '');
       if (el.scrollLeft !== at) el.scrollLeft = at;
       ends();

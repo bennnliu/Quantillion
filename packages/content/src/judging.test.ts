@@ -16,6 +16,12 @@ function judge(id: string) {
 }
 
 const CASES: [prompt: string, text: string, expected: string | string[]][] = [
+  ['economic-indicator', 'prices', ['Consumer Price Index', 'Producer Price Index', 'House prices', 'Stock market']],
+  ['economic-indicator', 'growth', ['Gross domestic product', 'Population growth', 'Loan growth']],
+  ['economic-indicator', 'deficit', ['Federal budget balance', 'Trade balance', 'Current account']],
+  ['economic-indicator', 'spending', ['Consumer spending', 'Government spending', 'Construction spending']],
+  ['order-type', 'dark pool', 'unknown'],
+  ['programming-language', 'LaTeX', 'unknown'],
   ['algorithm', 'A* search', 'A*'],
   ['algorithm', 'search', 'unknown'],
   ['bond-type', 'bank', 'unknown'],

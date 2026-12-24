@@ -32,7 +32,15 @@
     "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
     "https://fortune.com/2023/02/15/alan-greenspan-mens-underwear-index-us-economy-inflation/"
   ],
-  "ambiguous": [],
+  "ambiguous": [
+    {
+      "text": "prices",
+      "answers": ["consumer-price-index", "producer-price-index", "house-prices", "stock-market"]
+    },
+    { "text": "growth", "answers": ["gross-domestic-product", "population-growth", "loan-growth"] },
+    { "text": "deficit", "answers": ["federal-budget-balance", "trade-balance", "current-account"] },
+    { "text": "spending", "answers": ["consumer-spending", "government-spending", "construction-spending"] }
+  ],
   "notes": "Head ranked by market-moving prominence on economic calendars. \"Term spread\" and \"TED spread\" are a typo apart but are different real spreads, so both stay. Fat Tail fact: https://en.wikipedia.org/wiki/Men%27s_underwear_index and https://fortune.com/2023/02/15/alan-greenspan-mens-underwear-index-us-economy-inflation/",
   "answers": [
     {
@@ -42,7 +50,6 @@
         "gdp growth",
         "economic growth",
         "gdp growth rate",
-        "growth",
         "growth rate",
         "gross domestic product growth"
       ],
@@ -60,7 +67,6 @@
         "headline inflation",
         "headline cpi",
         "inflation data",
-        "prices",
         "ipca"
       ],
       "tier": "consensus"
@@ -327,7 +333,6 @@
       "aliases": [
         "budget deficit",
         "budget balance",
-        "deficit",
         "treasury statement",
         "fiscal deficit",
         "budget surplus",
@@ -355,7 +360,6 @@
         "personal consumption expenditures",
         "household spending",
         "household consumption",
-        "spending",
         "consumption"
       ],
       "tier": "offindex"
