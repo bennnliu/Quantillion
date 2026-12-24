@@ -460,7 +460,8 @@ function Sheet({
               fill={INK2}
             >
               {wrapCaption(t.caption, Math.floor((l.P + 3) / (type * 0.6))).map((line, k) => (
-                <tspan key={line} x={l.cx[t.index]} dy={k ? 13 : 0}>
+                // biome-ignore lint/suspicious/noArrayIndexKey: "Bora Bora" has two equal lines.
+                <tspan key={k} x={l.cx[t.index]} dy={k ? 13 : 0}>
                   {line}
                 </tspan>
               ))}

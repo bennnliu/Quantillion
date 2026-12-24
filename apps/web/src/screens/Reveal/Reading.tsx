@@ -1,7 +1,6 @@
 import { SCORING_TIER_IDS, TIERS, type TierId } from '@quantillion/shared';
 import { type CSSProperties, useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { deviceRatio } from '../../art/paintCanvas';
-import { ease, span } from '../../art/timeline';
+import { deviceRatio, ease, span } from '../../art';
 import { paintStroke } from './paintStroke';
 import { beatsOf, climb } from './verdict';
 

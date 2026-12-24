@@ -131,6 +131,12 @@ export function CommandStrip({
 
   const covered = mode === 'start' || mode === 'stamped';
   const armed = mode === 'live' && value.trim() !== '' && !busy;
+
+  const submit = () => {
+    if (mode !== 'live' || busy) return;
+    if (value.trim() === '') shake();
+    else onSubmit(value);
+  };
   const left = MAX_CHARS - value.length;
 
   return (
@@ -141,11 +147,11 @@ export function CommandStrip({
       data-armed={armed || undefined}
       data-busy={busy || undefined}
       noValidate
+      // Only a fallback: a frame sandboxed without allow-forms never sends this event, so Enter and the keycap
+      // do their own work and cancel it.
       onSubmit={(e) => {
         e.preventDefault();
-        if (mode !== 'live' || busy) return;
-        if (value.trim() === '') shake();
-        else onSubmit(value);
+        submit();
       }}
       onMouseDown={(e) => {
         // A press anywhere on the strip keeps or moves focus to the input, so the phone keyboard never drops.
@@ -182,10 +188,13 @@ export function CommandStrip({
           data-form-type="other"
           onChange={(e) => onChange(e.target.value)}
           onKeyDown={(e) => {
-            if (e.nativeEvent.isComposing) return;
+            // 229: Safari has already ended the composition when it reports the Enter that ended it.
+            if (e.nativeEvent.isComposing || e.keyCode === 229) return;
             if (e.key === 'Escape') onEscape?.();
+            if (e.key !== 'Enter') return;
+            e.preventDefault();
             // A held Enter key must not fire a burst of orders.
-            if (e.key === 'Enter' && e.repeat) e.preventDefault();
+            if (!e.repeat) submit();
           }}
         />
         {!covered && left <= 10 ? (
@@ -195,11 +204,12 @@ export function CommandStrip({
         ) : null}
         {mode === 'ready' || mode === 'live' ? (
           <button
-            type="submit"
+            type="button"
             className="q-strip__key"
-            aria-label="Submit answer"
             aria-disabled={mode !== 'live' || busy || undefined}
+            onClick={submit}
           >
+            <span className="visually-hidden">Submit answer</span>
             <span className="only-wide">ENTER</span>
             <EnterIcon size={16} />
           </button>
@@ -210,7 +220,6 @@ export function CommandStrip({
             ref={start}
             type="button"
             className="q-strip__start"
-            aria-label="Break ground: start today's sheet"
             aria-disabled={busy || undefined}
             onClick={() => {
               if (!busy) onStart?.();
@@ -224,6 +233,7 @@ export function CommandStrip({
                 Press <kbd>ENTER</kbd> to break ground
               </span>
               <span className="only-phone">Break ground</span>
+              <span className="visually-hidden">: start today's sheet</span>
               <i className="q-strip__cursor" />
             </span>
             <span className="q-strip__key" aria-hidden="true">

@@ -43,6 +43,16 @@ describe('HelpDialog', () => {
     expect(document.activeElement).toBe(opener);
   });
 
+  it('says where the game keeps things: a cookie on the web, nothing sent in the single file', () => {
+    act(openHelp);
+    const { rerender } = render(<HelpDialog game={inPhase('landing')} actions={actions} />);
+    expect(dialog()?.textContent).toContain('One anonymous cookie keeps your place.');
+    const game = inPhase('landing');
+    rerender(<HelpDialog game={{ ...game, config: { ...game.config, standalone: true } }} actions={actions} />);
+    expect(dialog()?.textContent).toContain('Nothing leaves this device');
+    expect(dialog()?.textContent).not.toMatch(/cookie|our server/);
+  });
+
   it('closes from the Close button', async () => {
     render(<Page />);
     act(openHelp);

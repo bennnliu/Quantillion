@@ -34,6 +34,12 @@
   },
   "overrides": [
     {
+      // The rule compares the last part of each selector only. Our layouts and screens are exclusive states of an
+      // ancestor ([data-layout], [data-screen]), so the pairs it reports never match the same element.
+      "includes": ["apps/web/**/*.css"],
+      "linter": { "rules": { "style": { "noDescendingSpecificity": "off" } } }
+    },
+    {
       "includes": [
         "apps/web/**"
       ],

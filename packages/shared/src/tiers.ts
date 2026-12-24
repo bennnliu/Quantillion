@@ -29,7 +29,7 @@ export interface TierDef {
 export const TIERS: Record<TierId, TierDef> = {
   none:      { id: 'none',      order: 0, name: 'No Fill',       bps: 0,   floors: 0,  structure: 'Vacant lot',  glyph: '·', ink: '#5B6B82', wash: ['#E4E7EA', '#C9CFD6'], line: 'The clock closed before an answer filled.' },
   consensus: { id: 'consensus', order: 1, name: 'Consensus',     bps: 10,  floors: 2,  structure: 'Pavilion',    glyph: '▁', ink: '#3A6F8C', wash: ['#DCEEF6', '#B9DDED'], line: 'The answer the whole street gives.' },
-  crowded:   { id: 'crowded',   order: 2, name: 'Crowded Trade', bps: 15,  floors: 3,  structure: 'Scaffold',    glyph: '▂', ink: '#8A5300', wash: ['#DDE3E8', '#BFCAD4'], line: 'It felt contrarian. Everyone else felt it too.' },
+  crowded:   { id: 'crowded',   order: 2, name: 'Crowded Trade', bps: 15,  floors: 3,  structure: 'Scaffold',    glyph: '▂', ink: '#8A5300', wash: ['#EDE3D0', '#CFBA9C'], line: 'It felt contrarian. Everyone else felt it too.' },
   offindex:  { id: 'offindex',  order: 3, name: 'Off-Index',     bps: 30,  floors: 6,  structure: 'Low-rise',    glyph: '▃', ink: '#1F6FB5', wash: ['#A9D8EE', '#6FBBE2'], line: 'A step away from the benchmark.' },
   edge:      { id: 'edge',      order: 4, name: 'Edge',          bps: 60,  floors: 12, structure: 'Mid-rise',    glyph: '▅', ink: '#1552C4', wash: ['#5FAEE0', '#2B7FD0'], line: 'Few desks carry this position.' },
   darkpool:  { id: 'darkpool',  order: 5, name: 'Dark Pool',     bps: 85,  floors: 17, structure: 'High-rise',   glyph: '▇', ink: '#1B2F7A', wash: ['#2F6FCB', '#123A8C'], line: 'Almost nobody saw this print.' },

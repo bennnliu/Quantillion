@@ -43,9 +43,27 @@ describe('CommandStrip', () => {
     await user.type(input, 'nile{Enter}');
     rerender(<Harness mode="live" busy onSubmit={onSubmit} />);
     await user.type(input, '{Enter}');
-    await user.click(screen.getByRole('button', { name: 'Submit answer' }));
+    await user.click(screen.getByRole('button', { name: /^Submit answer/ }));
     expect(input.value).toBe('nile');
     expect(onSubmit).not.toHaveBeenCalled();
+  });
+
+  it('sends each order once, also where a sandbox keeps the form from submitting', async () => {
+    const onSubmit = vi.fn();
+    const { container } = render(<Harness mode="live" onSubmit={onSubmit} />);
+    const native = vi.fn();
+    container.querySelector('form')?.addEventListener('submit', native);
+    const user = userEvent.setup();
+    const input = screen.getByLabelText('Name a river');
+    await user.type(input, 'nile{Enter}');
+    expect(onSubmit).toHaveBeenCalledTimes(1);
+    await user.click(screen.getByRole('button', { name: /^Submit answer/ }));
+    expect(onSubmit).toHaveBeenCalledTimes(2);
+    expect(native).not.toHaveBeenCalled();
+    fireEvent.keyDown(input, { key: 'Enter', repeat: true });
+    // Safari: the Enter that ends a composition.
+    fireEvent.keyDown(input, { key: 'Enter', keyCode: 229 });
+    expect(onSubmit).toHaveBeenCalledTimes(2);
   });
 
   it('keeps one input element through every mode, read-only only when closed', () => {

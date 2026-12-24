@@ -1,7 +1,5 @@
 import type { TierDef } from '@quantillion/shared';
-import { at, fields } from '../../art/noise';
-import { clamp, stream } from '../../art/rng';
-import { ACCENT } from '../../art/tokens';
+import { ACCENT, at, clamp, fields, stream } from '../../art';
 
 type Ln = readonly [number, number, number];
 const ln = (hex: string): Ln =>

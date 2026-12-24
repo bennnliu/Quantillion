@@ -1,4 +1,4 @@
-import { type ReactNode, type RefObject, useEffect, useId, useRef } from 'react';
+import { type ReactNode, type RefObject, useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import './dialog.css';
 import { KeycapButton } from './KeycapButton';
 
@@ -98,13 +98,43 @@ export function Dialog({
             </h2>
             {subtitle ? <p className="t-caption">{subtitle}</p> : null}
           </div>
-          <KeycapButton size="sm" keycap="ESC" onClick={onClose} aria-label="Close">
+          <KeycapButton size="sm" keycap="ESC" onClick={onClose}>
             Close
           </KeycapButton>
         </header>
         {toolbar ? <div className="q-dialog__toolbar">{toolbar}</div> : null}
-        <div className="q-dialog__body">{children}</div>
+        <DialogBody titleId={titleId}>{children}</DialogBody>
       </div>
     </dialog>
+  );
+}
+
+/** Joins the tab order while there is more than fits, so that the keyboard can scroll a page of plain text. */
+function DialogBody({ titleId, children }: { titleId: string; children: ReactNode }) {
+  const body = useRef<HTMLDivElement>(null);
+  const content = useRef<HTMLDivElement>(null);
+  const [scrolls, setScrolls] = useState(false);
+
+  useLayoutEffect(() => {
+    const el = body.current;
+    if (!el || !content.current) return;
+    const read = () => setScrolls(el.scrollHeight > el.clientHeight);
+    read();
+    // jsdom has none.
+    if (typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(read);
+    ro.observe(el);
+    ro.observe(content.current);
+    return () => ro.disconnect();
+  }, []);
+
+  return (
+    <div
+      ref={body}
+      className="q-dialog__body"
+      {...(scrolls ? { tabIndex: 0, role: 'region', 'aria-labelledby': titleId } : {})}
+    >
+      <div ref={content}>{children}</div>
+    </div>
   );
 }

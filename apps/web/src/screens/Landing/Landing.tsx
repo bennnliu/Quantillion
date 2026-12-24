@@ -8,7 +8,7 @@ import './landing.css';
  * the Stage keeps both mounted from screen to screen.
  */
 export function Landing({ game, actions }: { game: GameState; actions: GameActions }) {
-  const { day, error } = game;
+  const { day, error, config } = game;
   return (
     <>
       <section className="stage-lead landing-lead" aria-labelledby="landing-title">
@@ -35,7 +35,11 @@ export function Landing({ game, actions }: { game: GameState; actions: GameActio
       </div>
 
       <footer className="stage-foot landing-foot">
-        <p>No account. One anonymous cookie keeps your place.</p>
+        <p>
+          {config.standalone
+            ? 'No account. Nothing leaves this device.'
+            : 'No account. One anonymous cookie keeps your place.'}
+        </p>
         <KeycapButton variant="quiet" aria-haspopup="dialog" onClick={openHelp}>
           How it works
         </KeycapButton>

@@ -36,7 +36,6 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
   const { layout, short, low, tiny } = useStageLayout();
   const reducedMotion = usePrefersReducedMotion();
   const root = useRef<HTMLDivElement>(null);
-  const sky = useRef<HTMLDivElement>(null);
   const strip = useRef<CommandStripHandle>(null);
 
   const phase = screenOf(game);
@@ -108,13 +107,6 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
   let size: 'full' | 'compact' | 'mini' = wide ? 'full' : 'compact';
   if (wide && low) size = 'compact';
   if (!wide && screen !== 'results' && (low || screen === 'reveal')) size = 'mini';
-  // The skyline measures its new box a moment after a change of size: fade over that moment.
-  const lastSize = useRef(size);
-  useLayoutEffect(() => {
-    if (lastSize.current === size) return;
-    lastSize.current = size;
-    sky.current?.animate?.([{ opacity: 0 }, { opacity: 0, offset: 0.4 }, { opacity: 1 }], { duration: 300 });
-  }, [size]);
 
   /* ---------- The strip ---------- */
 
@@ -166,7 +158,7 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
             <SystemBanner game={game} actions={actions} />
           </div>
 
-          <div className="stage-sky" ref={sky} hidden={screen === 'fatal' && compact}>
+          <div className="stage-sky" hidden={screen === 'fatal' && compact}>
             <Skyline
               towers={skylineTowers(game)}
               size={size}
@@ -174,6 +166,8 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
               skipToken={game.skipToken}
               onRevealDone={actions.revealDone}
               average={run ? averageBps(run) : null}
+              // For the moment a sheet is finished, like the count of the total.
+              drawAverage={screen === 'results' && !game.alreadyPlayed}
               specimen={screen === 'landing' && dayId ? { dayId } : null}
               reducedMotion={reducedMotion}
             />

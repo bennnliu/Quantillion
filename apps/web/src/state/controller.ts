@@ -14,6 +14,8 @@ export interface GameOptions {
   transport?: Transport;
   /** Device clock. The lab passes a clock that can stand still. */
   now?: () => number;
+  /** The API runs inside this page: being offline changes nothing. */
+  standalone?: boolean;
   /** Lab only: requests that never answer do not time out, so "Checking…" and friends hold still. */
   holdRequests?: boolean;
   /** Runs once after connect(): the lab uses it to drive the game into a state. */
@@ -62,6 +64,7 @@ export class GameController implements GameActions {
   private readonly listeners = new Set<() => void>();
   private readonly api: ApiClient;
   private readonly script: GameOptions['script'];
+  private readonly standalone: boolean;
   private running = false;
   private scripted = false;
   /** Goes up when the state is redrawn from the server: replies to older requests are dropped. */
@@ -81,6 +84,7 @@ export class GameController implements GameActions {
   constructor(options: GameOptions = {}) {
     this.api = new ApiClient(options.transport ?? createHttpTransport(), options.now, options.holdRequests);
     this.script = options.script;
+    this.standalone = options.standalone ?? false;
     // Actions are passed around as plain functions.
     this.start = this.start.bind(this);
     this.advance = this.advance.bind(this);
@@ -111,10 +115,12 @@ export class GameController implements GameActions {
   connect(): void {
     if (this.running) return;
     this.running = true;
-    window.addEventListener('online', this.onOnline);
-    window.addEventListener('offline', this.onOffline);
     document.addEventListener('visibilitychange', this.tick);
-    this.dispatch({ type: 'OFFLINE', offline: navigator.onLine === false });
+    if (!this.standalone) {
+      window.addEventListener('online', this.onOnline);
+      window.addEventListener('offline', this.onOffline);
+      this.dispatch({ type: 'OFFLINE', offline: navigator.onLine === false });
+    }
     void this.boot();
     if (this.script && !this.scripted) {
       this.scripted = true;

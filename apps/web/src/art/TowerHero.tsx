@@ -58,6 +58,8 @@ export function TowerHero(p: TowerHeroProps) {
   const ft = p.tier === 'fattail';
   const tm = ft ? [T.ftCrossA, T.ftCrossB, T.ftCrossC, T.ftCrossD] : [T.crossA, T.crossB, T.crossC, T.crossD];
   const ry = gy + g.roofY;
+  // Figure and name need 45 px above the roof. A small Fat Tail has less: then the figure alone, in the small size.
+  const label = ft && ry < 45 ? 'compact' : 'hero';
   return (
     // The sky may spill sideways to the edge of the parent, never past it (no horizontal scroll).
     <div style={{ width: '100%', overflowX: 'clip', overflowY: 'visible' }}>
@@ -112,7 +114,7 @@ export function TowerHero(p: TowerHeroProps) {
           <g transform={`translate(${cx} ${gy})`}>
             <TowerInk g={g} />
             <Dimension g={g} number />
-            <RoofLabel g={g} size="hero" at={labelOptions(g, 'hero')[0]!} />
+            <RoofLabel g={g} size={label} at={labelOptions(g, label)[0]!} />
           </g>
           {def.bps > 0 && (
             <g data-k="cross" data-a={tm[0]} data-b={tm[1]} data-c={tm[2]} data-d={tm[3]} visibility="hidden">

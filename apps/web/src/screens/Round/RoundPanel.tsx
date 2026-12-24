@@ -43,7 +43,10 @@ export function RoundPanel({ game, actions }: Props) {
 const either = (options: readonly string[]) =>
   options.length > 1 ? `${options.slice(0, -1).join(', ')} or ${options.at(-1)}` : options.join('');
 
-/** Exact copy from PLAN.md 1.5, 1.6 and 1.11. */
+/**
+ * Exact copy from PLAN.md 1.5, 1.6 and 1.11. Each message is one keyed element, never loose text beside elements:
+ * translators move text nodes, and React then fails to remove them ("removeChild … is not a child of this node").
+ */
 function message({ game, actions }: Props): StatusLineProps {
   if (game.phase === 'closing') return { children: 'Clock closed. Settling…', tone: 'note' };
   if (game.net === 'retrying') return { children: 'Connection lost. Retrying…', tone: 'error' };
@@ -57,18 +60,18 @@ function message({ game, actions }: Props): StatusLineProps {
       return {
         tone: 'note',
         children: (
-          <>
+          <span key="unknown">
             <Quoted>{feedback.text}</Quoted> is not on this sheet. Try another.
-          </>
+          </span>
         ),
       };
     case 'close':
       return {
         tone: 'note',
         children: (
-          <>
+          <span key="close">
             Close. Check the spelling of <Quoted>{feedback.text}</Quoted>.
-          </>
+          </span>
         ),
       };
     case 'suggest': {
@@ -76,14 +79,14 @@ function message({ game, actions }: Props): StatusLineProps {
       return {
         tone: 'note',
         children: (
-          <>
+          <span key="suggest">
             Did you mean <strong>{display}</strong>? Press Enter to confirm, or keep typing.
-          </>
+          </span>
         ),
         short: (
-          <>
+          <span key="suggest">
             Did you mean <strong>{display}</strong>?
-          </>
+          </span>
         ),
         actions: (
           <KeycapButton size="sm" keycap="enter" onClick={() => actions.submit()}>
@@ -97,14 +100,14 @@ function message({ game, actions }: Props): StatusLineProps {
         tone: 'note',
         // The options are printed once, on the chips. Screen readers get the whole sentence.
         children: (
-          <>
+          <span key="ambiguous">
             <span className="visually-hidden">
               “{feedback.text}” could be {either(feedback.options)}. Type the one you mean.
             </span>
             <span aria-hidden="true">
               Which <Quoted>{feedback.text}</Quoted> do you mean?
             </span>
-          </>
+          </span>
         ),
         actions: feedback.options.map((option) => (
           <Chip key={option} onClick={() => actions.submitOption(option)}>

@@ -19,20 +19,9 @@
   transform: translateY(var(--vvt));
 }
 
-/* The prompt sits on clean paper: the clouds open where the grid does, and keep their shape on a tall phone. */
-.stage-page .q-paper > div:first-of-type > canvas {
-  object-fit: cover;
-  mask-image: radial-gradient(ellipse 560px 170px at 50% var(--clear-y), transparent 0 50%, #000 100%);
-}
-.stage-page:has([data-layout="phone"]) {
-  --clear-y: 190px;
-}
-.stage-page:has([data-layout="keyboard"]) {
-  --clear-y: 100px;
-}
-
 /* ---------- Coordinates ---------- */
 
+/* The prompt sits on clean paper: where the grid and the clouds open (CLEAR in Stage.tsx). */
 .stage-page:has([data-layout="wide"]) {
   --clear-y: calc((var(--vvh) * 0.57 - 100px) / 2);
 }
@@ -136,8 +125,6 @@
   .stage[data-screen="round"][data-layout="keyboard"]:not([data-tiny]) .stage-lead:not([data-long]) {
     --fs-prompt: 25px;
     --lh-prompt: 29px;
-    --fs-scope: 13px;
-    --lh-scope: 17px;
   }
 }
 .stage[data-screen="round"][data-tiny] {
@@ -324,7 +311,8 @@
 .stage[data-screen="reveal"]:has(.stage-banner .q-banner) :is(.stage-progress, .stage-question) {
   visibility: hidden;
 }
-/* Results flows: the banner is its first row and stays in view. */
+/* Results flows: the banner is its first row and stays in view. On a sheet that fits the window (results.css) it lies
+   on the masthead, between the name and the date, and takes no height. */
 .stage[data-screen="results"] .stage-banner {
   position: sticky;
   order: 0;
@@ -335,6 +323,18 @@
 }
 .stage[data-screen="results"] .stage-banner:has(.q-banner) {
   margin-block: 8px;
+}
+@media (min-width: 1240px) {
+  .stage[data-screen="results"][data-layout="wide"] .stage-banner:has(.q-banner) {
+    align-self: center;
+    width: 500px;
+    height: 0;
+    margin-block: -54px 54px;
+  }
+  .stage[data-screen="results"][data-layout="wide"] .stage-banner .q-banner {
+    min-height: 44px;
+    padding-block: 3px;
+  }
 }
 .stage-banner .q-system {
   position: static;

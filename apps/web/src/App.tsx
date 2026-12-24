@@ -2,7 +2,7 @@ import { type ComponentType, lazy, Suspense } from 'react';
 import { Stage } from './screens/Stage';
 import { type GameOptions, useGame } from './state';
 
-function Game({ options }: { options?: GameOptions }) {
+function Game({ options }: { options?: GameOptions | undefined }) {
   const { game, actions } = useGame(options);
   return <Stage game={game} actions={actions} />;
 }
@@ -16,12 +16,19 @@ const LabGame: ComponentType | null =
       })
     : null;
 
-export function App() {
+export interface AppProps {
+  /** Read on the first render only. */
+  options?: GameOptions;
+  /** The game's server runs inside this page: no cookie, no connection to lose. */
+  standalone?: boolean;
+}
+
+export function App({ options, standalone = false }: AppProps) {
   return LabGame ? (
     <Suspense>
       <LabGame />
     </Suspense>
   ) : (
-    <Game />
+    <Game options={{ ...options, standalone }} />
   );
 }

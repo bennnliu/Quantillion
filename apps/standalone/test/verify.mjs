@@ -82,9 +82,9 @@ async function advance({ app, page }) {
 async function fullRun(name, sandboxed, { reload = false } = {}) {
   const ctx = await open({ sandboxed });
   const { app, page, problems } = ctx;
-  await app.getByRole('button', { name: /Break ground/ }).waitFor();
+  await app.getByRole('button', { name: /Break ground/i }).waitFor();
   await page.screenshot({ path: join(shots, `${name}-landing.png`) });
-  await app.getByRole('button', { name: /Break ground/ }).click();
+  await app.getByRole('button', { name: /Break ground/i }).click();
   for (let n = 0; n < 7; n++) {
     const { answer } = await playRound(ctx, n, { byClick: n === 1 });
     if (n === 0) {
@@ -127,7 +127,7 @@ async function fullRun(name, sandboxed, { reload = false } = {}) {
 async function midRound() {
   const ctx = await open({ sandboxed: false, viewport: { width: 390, height: 780 } });
   const { app, page, problems } = ctx;
-  await app.getByRole('button', { name: /Break ground/ }).click();
+  await app.getByRole('button', { name: /Break ground/i }).click();
   await app.locator('form.q-strip[data-mode="live"]').waitFor({ timeout: 15_000 });
   const before = (await currentPrompt(app)).id;
   await page.reload();

@@ -120,14 +120,21 @@ const sheetOf = (n: number): SheetResponse => ({
 const rows = () => document.querySelectorAll('tbody tr').length;
 
 describe('AnswersDialog', () => {
+  // The button is found by its text and clicked directly: looking it up by role computes the name of every one of
+  // 1,200 rows eleven times, which took longer than the dialog itself. The time limit stays at its default.
   it('shows 100 of 1,200 rows, more on request, and keeps the focus at the end', async () => {
-    const user = userEvent.setup();
     render(<AnswersDialog prompt={PROMPT} load={async () => sheetOf(1200)} onClose={() => {}} />);
     expect(await screen.findByText('Showing 100 of 1,200')).toBeTruthy();
     expect(rows()).toBe(PAGE);
     expect(document.querySelector('tbody tr')?.textContent).toContain('Yours');
-    for (let i = 0; i < 11; i++) await user.click(screen.getByRole('button', { name: /^Show 100 more/ }));
+    const first = document.querySelector('tbody tr');
+    for (let shown = PAGE; shown < 1200; shown += PAGE) {
+      expect(rows()).toBe(shown);
+      fireEvent.click(screen.getByText('Show 100 more'));
+    }
     expect(rows()).toBe(1200);
+    // More rows are added to the list; it is not built again.
+    expect(document.querySelector('tbody tr')).toBe(first);
     expect(document.activeElement?.textContent).toBe('Showing 1,200 of 1,200');
   });
 

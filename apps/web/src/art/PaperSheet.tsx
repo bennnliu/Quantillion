@@ -129,7 +129,7 @@ export function PaperSheet({ children, dayId, sheetLabel, clear, frame = true }:
       <div aria-hidden style={{ ...layer, zIndex: -1, overflow: 'hidden' }}>
         <canvas
           ref={canvas}
-          style={{ ...layer, width: '100%', height: 'min(100%, 900px)', maskImage: sky, WebkitMaskImage: sky }}
+          style={{ ...layer, width: '100%', height: 'min(100%, 900px)', objectFit: 'cover', maskImage: sky, WebkitMaskImage: sky }}
         />
         <div
           style={{

@@ -28,6 +28,17 @@
 [data-layout="keyboard"] .round-kicker {
   display: none;
 }
+/* With the keyboard open the scope has two lines (PLAN.md 1.12). Screen readers still get all of it. */
+[data-layout="keyboard"] .round-scope {
+  display: -webkit-box;
+  flex: none;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  letter-spacing: -0.02em;
+  text-wrap: wrap;
+}
 @keyframes round-in {
   from {
     opacity: 0;

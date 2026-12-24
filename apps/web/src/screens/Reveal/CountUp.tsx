@@ -1,6 +1,6 @@
 import { TIERS, type TierId } from '@quantillion/shared';
 import { useLayoutEffect, useRef } from 'react';
-import { span } from '../../art/timeline';
+import { span } from '../../art';
 import { beatsOf, climb } from './verdict';
 
 /** The score, climbing in fives (one storey each) while the tower goes up. Written straight to the DOM. */

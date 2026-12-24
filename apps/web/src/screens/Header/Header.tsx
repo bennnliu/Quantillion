@@ -36,11 +36,14 @@ export function Header({ game }: { game: GameState; actions: GameActions }) {
             {practice ? (
               'Practice sheet'
             ) : dayId && sheetNo ? (
-              <>
+              // One element: text that a translator has moved cannot be removed piece by piece.
+              <span>
                 Sheet No. {sheetNo}
-                <span aria-hidden="true"> · </span>
+                <span className="q-header__date" aria-hidden="true">
+                  {' · '}
+                </span>
                 <span className="q-header__date">{dayLabel(dayId)}</span>
-              </>
+              </span>
             ) : null}
           </p>
           <button

@@ -53,10 +53,17 @@ export function HelpDialog({ game }: { game: GameState; actions: GameActions }) 
           sheet.
         </p>
         <p>Tiers are set by our editors, not by live voting. Counts of players, where shown, are real.</p>
-        <p>
-          No account. One anonymous cookie keeps your place. Answers are checked on our server; unrecognised ones are
-          logged without identity to improve the lists.
-        </p>
+        {game.config.standalone ? (
+          <p>
+            No account. Nothing leaves this device: answers are checked inside this page, and your place is kept here if
+            the browser allows it.
+          </p>
+        ) : (
+          <p>
+            No account. One anonymous cookie keeps your place. Answers are checked on our server; unrecognised ones are
+            logged without identity to improve the lists.
+          </p>
+        )}
       </div>
     </Dialog>
   );

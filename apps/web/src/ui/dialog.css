@@ -62,6 +62,9 @@
     overflow-y: auto;
     overscroll-behavior: contain;
   }
+  .q-dialog__body:focus-visible {
+    outline-offset: -4px;
+  }
   @media (max-width: 767.98px) {
     .q-dialog {
       padding: 0;

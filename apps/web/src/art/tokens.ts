@@ -25,11 +25,11 @@ export const ACCENT: Record<TierId, readonly [string, string]> = {
   fattail: ['#1F78D2', '#8A3FA6'],
 };
 
-/** Glass pigments, light to deep. Crowded Trade is mixed with buff here: plain grey reads as switched off. */
+/** Glass pigments, light to deep. */
 export const PIGMENT: Record<TierId, readonly [string, string]> = {
   none: TIERS.none.wash,
   consensus: TIERS.consensus.wash,
-  crowded: ['#EDE3D0', '#CFBA9C'],
+  crowded: TIERS.crowded.wash,
   offindex: TIERS.offindex.wash,
   edge: TIERS.edge.wash,
   darkpool: TIERS.darkpool.wash,
