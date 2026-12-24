@@ -60,13 +60,13 @@ describe('tower geometry', () => {
         expect(z.kind).toHaveLength(n);
         expect(z.tone).toHaveLength(n);
       }
-    expect(make('miss').glazing).toHaveLength(0);
+    expect(make('none').glazing).toHaveLength(0);
   });
 
   it('leaves about one pane in eight as paper, and more of them in the upper half', () => {
     let up = 0;
     let all = 0;
-    for (const tier of ['uncommon', 'rare', 'veryrare', 'jackpot'] as const)
+    for (const tier of ['offindex', 'edge', 'darkpool', 'fattail'] as const)
       for (let s = 0; s < 40; s++) {
         const g = make(tier, (s * 0x9e3779b).toString(16));
         const kinds = g.glazing.flatMap((z) => z.kind);
@@ -83,22 +83,22 @@ describe('tower geometry', () => {
   });
 
   it('stops the scaffold clear of the $300 datum', () => {
-    for (const seed of SEEDS) expect(-make('popular', seed).topY / 0.32).toBeLessThan(290);
+    for (const seed of SEEDS) expect(-make('crowded', seed).topY / 0.32).toBeLessThan(290);
   });
 
   it('keeps the identity cues', () => {
     for (const seed of SEEDS) {
-      const kinds = make('veryrare', seed).glazing.flatMap((z) => z.kind);
+      const kinds = make('darkpool', seed).glazing.flatMap((z) => z.kind);
       expect(kinds.filter((k) => k === PANE_DARK).length / kinds.length).toBeGreaterThanOrEqual(0.3);
-      const lit = make('jackpot', seed)
+      const lit = make('fattail', seed)
         .glazing.flatMap((z) => z.kind)
         .filter((k) => k === PANE_LIT).length;
       expect(lit).toBeGreaterThanOrEqual(5);
       expect(lit).toBeLessThanOrEqual(9);
     }
-    const spire = make('jackpot');
+    const spire = make('fattail');
     expect(spire.topY).toBeCloseTo(-(1_000 + SPIRE_RISE) * 0.32, 6);
-    expect(make('popular').ink.some((p) => p.cls === 'P')).toBe(true);
+    expect(make('crowded').ink.some((p) => p.cls === 'P')).toBe(true);
   });
 
   it('stays inside its plot', () => {
@@ -145,11 +145,11 @@ describe('layout', () => {
     ] as const) {
       const l = skylineLayout(size, w, h);
       for (let k = 0; k < 120; k++) {
-        // One Jackpot at most: several in a row have a test of their own.
+        // One Fat Tail at most: several in a row have a test of their own.
         const jackpot = k % 8;
         const geos = l.cx.map((_, i) =>
           towerGeometry({
-            tier: i === jackpot ? 'jackpot' : ids[(k * 7 + i * (1 + (k % 5))) % 5]!,
+            tier: i === jackpot ? 'fattail' : ids[(k * 7 + i * (1 + (k % 5))) % 5]!,
             seed: `${k}${i}`,
             u: l.u,
             pitch: l.P,
@@ -177,9 +177,9 @@ describe('layout', () => {
       [1060, 300],
     ] as const) {
       const l = skylineLayout('full', w, h);
-      const geos = l.cx.map((_, i) => towerGeometry({ tier: 'jackpot', seed: `${i}`, u: l.u, pitch: l.P, lod: l.lod }));
+      const geos = l.cx.map((_, i) => towerGeometry({ tier: 'fattail', seed: `${i}`, u: l.u, pitch: l.P, lod: l.lod }));
       const { places, boxes } = placeLabels(l, geos);
-      for (const p of places) expect(p!.words, `${w}x${h}`).toEqual(['Jackpot']);
+      for (const p of places) expect(p!.words, `${w}x${h}`).toEqual(['Fat Tail']);
       expect(boxes.at(-1)!.x1).toBeLessThan(l.axisX);
       expect(boxes[0]!.x0).toBeGreaterThan(-60);
     }
@@ -187,14 +187,14 @@ describe('layout', () => {
   it('fits "$1,000" beside every spire of a perfect sheet on the narrowest phone', () => {
     for (const w of [320, 390]) {
       const l = skylineLayout('compact', w, 200);
-      const geos = l.cx.map((_, i) => towerGeometry({ tier: 'jackpot', seed: `${i}`, u: l.u, pitch: l.P, lod: l.lod }));
+      const geos = l.cx.map((_, i) => towerGeometry({ tier: 'fattail', seed: `${i}`, u: l.u, pitch: l.P, lod: l.lod }));
       const { boxes } = placeLabels(l, geos);
       for (let i = 1; i < boxes.length; i++) expect(hits(boxes[i - 1]!, boxes[i]!), `${w} ${i}`).toBe(false);
     }
   });
   it('keeps the lettering of a small hero inside its box', () => {
     for (const h of [128, 131, 150, 200, 290])
-      for (const tier of ['veryrare', 'rare'] as const) {
+      for (const tier of ['darkpool', 'edge'] as const) {
         const { u, P, h: box } = heroSize(h);
         const g = towerGeometry({ tier, seed: 'b7a90e15', u, pitch: P, lod: u >= 0.15 ? 3 : 2 });
         expect(box - 18 + labelOptions(g, 'hero')[0]!.box.y0, `${tier} ${h}`).toBeGreaterThanOrEqual(0);
@@ -231,7 +231,7 @@ describe('timeline', () => {
     expect(rest(0, T.end)).toBe(1);
     expect(rest(900, T.end)).toBeCloseTo(0.4);
     expect(rest(T.end - 20, T.end)).toBe(1);
-    expect(rest(200, T.missEnd)).toBe(1);
+    expect(rest(200, T.noneEnd)).toBe(1);
   });
   it('ends every ink stroke before the build ends', () => {
     for (const tier of TIER_IDS) {
@@ -243,10 +243,10 @@ describe('timeline', () => {
       }
     }
     expect(T.countB).toBeLessThanOrEqual(T.nameA);
-    expect(T.jackpotCountB).toBeLessThanOrEqual(T.jackpotNameA);
-    expect(Math.max(T.crossD - T.end, T.jackpotCrossD - T.jackpotEnd)).toBeLessThan(0);
+    expect(T.ftCountB).toBeLessThanOrEqual(T.ftNameA);
+    expect(Math.max(T.crossD - T.end, T.ftCrossD - T.ftEnd)).toBeLessThan(0);
     expect(T.end).toBeLessThanOrEqual(1800);
-    expect(T.jackpotEnd).toBeLessThanOrEqual(2800);
+    expect(T.ftEnd).toBeLessThanOrEqual(2800);
     expect(T.specimenEnd).toBeLessThanOrEqual(1600);
   });
   it('eases from 0 to 1 without going back', () => {

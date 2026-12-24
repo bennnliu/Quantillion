@@ -78,7 +78,7 @@
     {
       "display": "RSI",
       "aliases": ["relative strength index", "relative strength indicator", "rsi 14", "relative strength"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "MACD",
@@ -90,7 +90,7 @@
         "macd signal line",
         "macd crossover"
       ],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Simple moving average",
@@ -112,17 +112,17 @@
         "20ma",
         "day ma"
       ],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Bollinger Bands",
       "aliases": ["bollinger", "bbands", "bollies", "bb", "bolinger bands", "bolinger", "bollinger bands squeeze"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "VWAP",
       "aliases": ["volume weighted average price", "volume weighted average"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Exponential moving average",
@@ -137,12 +137,12 @@
         "exponential ma",
         "exp moving average"
       ],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Volume",
       "aliases": ["trading volume", "volume bars", "vol"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Stochastic oscillator",
@@ -158,7 +158,7 @@
         "stochastic fast",
         "stochastics oscillator"
       ],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Ichimoku Cloud",
@@ -172,7 +172,7 @@
         "ichimuko",
         "ichimoko"
       ],
-      "tier": "popular"
+      "tier": "crowded"
     },
     {
       "display": "Fibonacci retracement",
@@ -188,17 +188,17 @@
         "golden ratio",
         "golden pocket"
       ],
-      "tier": "popular"
+      "tier": "crowded"
     },
     {
       "display": "Average true range",
       "aliases": ["atr", "true range average"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "On-balance volume",
       "aliases": ["obv"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Average directional index",
@@ -212,88 +212,88 @@
         "dx",
         "average directional movement"
       ],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Parabolic SAR",
       "aliases": ["sar", "psar", "parabolic stop and reverse", "parabolic", "stop and reverse"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Commodity channel index",
       "aliases": ["cci"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Williams %R",
       "aliases": ["williams percent r", "%r", "willr", "williams", "williams range"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Money flow index",
       "aliases": ["mfi", "money flow"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Rate of change",
       "aliases": ["roc"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Momentum",
       "aliases": ["mom", "momentum oscillator"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Pivot points",
       "aliases": ["pivot", "pivot point", "pivots", "floor pivots"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Standard deviation",
       "aliases": ["stddev"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Accumulation/Distribution",
       "aliases": ["accumulation distribution line", "adl", "ad line", "accumulation", "a/d", "distribution line"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Weighted moving average",
       "aliases": ["wma", "linear weighted moving average", "lwma"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Keltner Channels",
       "aliases": ["keltner", "keltner bands", "keltner channel"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Donchian Channels",
       "aliases": ["donchian", "donchian bands", "turtle channels"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Aroon",
       "aliases": ["aroon oscillator"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Chaikin Money Flow",
       "aliases": ["cmf"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Stochastic RSI",
       "aliases": ["stochrsi"],
-      "tier": "uncommon",
+      "tier": "offindex",
       "noFuzzy": true
     },
     {
       "display": "SuperTrend",
       "aliases": ["supertrend line"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Volume profile",
@@ -305,106 +305,106 @@
         "visible range volume profile",
         "session volume profile"
       ],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Put/call ratio",
       "aliases": ["pcr"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "VIX",
       "aliases": ["volatility index", "fear index", "volatility indices", "cboe vix"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Beta",
       "aliases": ["beta coefficient"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Heikin-Ashi",
       "aliases": ["heiken ashi"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Trendline",
       "aliases": ["trendlines", "trend"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Support and resistance",
       "aliases": ["support resistance", "s/r", "support", "resistance"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Golden cross",
       "aliases": ["death cross", "golden crossover"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Chaikin oscillator",
       "aliases": ["chaikin a/d oscillator"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Awesome oscillator",
       "aliases": ["ao", "awesome"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "TRIX",
       "aliases": ["triple exponential oscillator"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Ultimate oscillator",
       "aliases": ["ultosc"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Hull moving average",
       "aliases": ["hma", "hull"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "ZigZag",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Elder's Force Index",
       "aliases": ["force index", "efi"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Ease of movement",
       "aliases": ["emv", "arms ease of movement"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Percentage price oscillator",
       "aliases": ["ppo"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "True strength index",
       "aliases": ["tsi", "true strength indicator"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Advance-decline line",
       "aliases": ["a/d breadth", "advance decline", "advance/decline ratio"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "McClellan oscillator",
       "aliases": ["mcclellan"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Correlation coefficient",
       "aliases": ["correlation", "correl"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Linear regression",
@@ -418,182 +418,182 @@
         "linear regression forecast",
         "linear regression intercept"
       ],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Arms Index",
       "aliases": ["trin", "arms"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Double exponential moving average",
       "aliases": ["dema", "double ema"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Triple exponential moving average",
       "aliases": ["tema", "triple ema"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Kaufman adaptive moving average",
       "aliases": ["kama", "adaptive moving average", "ama", "kaufman"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Vortex indicator",
       "aliases": ["vortex"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Choppiness index",
       "aliases": ["chop"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Know Sure Thing",
       "aliases": ["kst", "pring kst"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Volume weighted moving average",
       "aliases": ["vwma"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Moving average envelope",
       "aliases": ["envelopes", "envelope", "ma envelope"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Moving average crossover",
       "aliases": ["ma cross", "ema cross"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Anchored VWAP",
       "aliases": ["avwap"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Williams Alligator",
       "aliases": ["alligator"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Williams Fractal",
       "aliases": ["fractals", "fractal"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Andrews' pitchfork",
       "aliases": ["pitchfork", "median line"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Gann angles",
       "aliases": ["gann fan", "gann"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Fibonacci extension",
       "aliases": ["fib extension"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Chandelier exit",
       "aliases": ["chandelier stop", "chandelier"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Relative volume",
       "aliases": ["rvol"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Open interest",
       "aliases": ["oi"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Cumulative volume delta",
       "aliases": ["cvd", "volume delta", "cumulative delta", "delta"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Market profile",
       "aliases": ["tpo", "time price opportunity", "market profile tpo"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Tick index",
       "aliases": ["tick", "nyse tick"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Squeeze momentum",
       "aliases": ["sqzmom", "ttm squeeze", "squeeze"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Relative strength comparison",
       "aliases": ["price relative", "comparative relative strength"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Historical volatility",
       "aliases": ["hv", "realized volatility"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Bollinger Band width",
       "aliases": ["bbw", "bandwidth", "bb width", "bollinger width", "bollinger bandwidth"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Implied volatility",
       "aliases": ["iv"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Bullish percent index",
       "aliases": ["bpi"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "McClellan summation index",
       "aliases": ["summation index"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "TD Sequential",
       "aliases": ["demark sequential", "demark", "tom demark sequential", "td9", "td"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Commitment of Traders",
       "aliases": ["cot", "cot report"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Short interest",
       "aliases": ["short interest ratio", "days to cover"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Sharpe ratio",
       "aliases": ["sharpe"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Elliott Wave Oscillator",
       "aliases": ["ewo", "elliott wave", "elliot wave"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Coppock curve",
       "aliases": ["coppock", "coppock guide"],
-      "tier": "jackpot",
+      "tier": "fattail",
       "fact": "Its 11 and 14 month spans come from church bishops, who told its inventor how long people take to mourn."
     },
     {
@@ -605,76 +605,76 @@
       "display": "Bollinger %B",
       "aliases": ["percent b", "%b"],
       "noFuzzy": true,
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Renko",
       "aliases": ["renko chart", "renko bars"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Point and figure",
       "aliases": ["p&f", "point and figure chart"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "CNN Fear & Greed Index",
       "aliases": ["fear and greed", "fear and greed index"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Time-weighted average price",
       "aliases": ["twap"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Elder ray",
       "aliases": ["elder ray index", "bull power", "bear power", "bull bear power", "bull and bear power"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Connors RSI",
       "aliases": ["crsi"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Mass index",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Moving average ribbon",
       "aliases": ["ema ribbon", "ribbon", "ma ribbon"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Footprint chart",
       "aliases": ["footprint"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Detrended price oscillator",
       "aliases": ["dpo"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Guppy multiple moving average",
       "aliases": ["gmma", "guppy"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Price volume trend",
       "aliases": ["pvt", "volume price trend", "vpt"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Balance of power",
       "aliases": ["bop"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "McGinley Dynamic",
       "aliases": ["mcginley"],
-      "tier": "rare"
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -831,5 +831,5 @@
     "Order flow"
   ],
   "ambiguous": [],
-  "notes": "Head ranked by frequency in charting platform menus (TradingView, StockCharts). Jackpot sources: https://en.wikipedia.org/wiki/Coppock_curve and https://www.themarketreporter.co.uk/companies/news/1012465/the-coppock-curve-timing-the-bottom-of-the-market-is-like-a-bereavement-1012465.html"
+  "notes": "Head ranked by frequency in charting platform menus (TradingView, StockCharts). Fat tail sources: https://en.wikipedia.org/wiki/Coppock_curve and https://www.themarketreporter.co.uk/companies/news/1012465/the-coppock-curve-timing-the-bottom-of-the-market-is-like-a-bereavement-1012465.html"
 }

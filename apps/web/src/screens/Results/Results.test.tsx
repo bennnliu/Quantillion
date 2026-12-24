@@ -9,7 +9,7 @@ import { AnswersDialog, PAGE } from './AnswersDialog';
 import { filterAnswers, indexAnswers } from './filterAnswers';
 import { Results } from './Results';
 
-const DONE: FakeOptions['done'] = ['uncommon', 'obvious', 'rare', 'veryrare', 'popular', 'miss', 'jackpot'];
+const DONE: FakeOptions['done'] = ['offindex', 'consensus', 'edge', 'darkpool', 'crowded', 'none', 'fattail'];
 let live: { game: GameState; actions: GameActions };
 
 function Page({ options }: { options: FakeOptions }) {
@@ -48,7 +48,7 @@ describe('Results', () => {
     await open();
     expect(document.body.textContent).toContain('$1,000 more to reach Alpha Hunter');
     cleanup();
-    await open({ done: Array.from({ length: 7 }, () => 'jackpot' as const) });
+    await open({ done: Array.from({ length: 7 }, () => 'fattail' as const) });
     expect(document.body.textContent).not.toMatch(/more to reach/);
   });
 
@@ -112,7 +112,7 @@ describe('Results', () => {
 const make = (n: number): SheetAnswer[] =>
   Array.from({ length: n }, (_, i) => ({
     display: i === 0 ? 'São Paulo' : `Answer ${i}`,
-    tier: i === 0 ? 'jackpot' : 'veryrare',
+    tier: i === 0 ? 'fattail' : 'darkpool',
     profit: i === 0 ? 1_000 : 850,
     ...(i === 0 && { fact: 'A fact.' }),
     ...(i === n - 1 && { yours: true }),
@@ -130,7 +130,7 @@ const sheetOf = (n: number): SheetResponse => ({
   index: 0,
   prompt: PROMPT,
   answers: make(n),
-  tierCounts: { obvious: 0, popular: 0, uncommon: 0, rare: 0, veryrare: n - 1, jackpot: 1 },
+  tierCounts: { consensus: 0, crowded: 0, offindex: 0, edge: 0, darkpool: n - 1, fattail: 1 },
   total: null,
   serverNow: 0,
 });
@@ -162,12 +162,12 @@ describe('AnswersDialog', () => {
     const box = screen.getByRole('searchbox');
     await user.type(box, 'sao p');
     await waitFor(() => expect(rows()).toBe(1));
-    await user.click(screen.getByRole('button', { name: /Very rare/ }));
+    await user.click(screen.getByRole('button', { name: /Dark Pool/ }));
     await waitFor(() => expect(document.body.textContent).toContain('No answer matches “sao p”.'));
     expect(screen.getByRole('status').textContent).toBe('No answer matches sao p.');
     await user.clear(box);
     await waitFor(() => expect(screen.getByText('Showing 100 of 149')).toBeTruthy());
-    expect(screen.getByRole<HTMLButtonElement>('button', { name: /Obvious/ }).disabled).toBe(true);
+    expect(screen.getByRole<HTMLButtonElement>('button', { name: /Consensus/ }).disabled).toBe(true);
   });
 
   it('offers a retry when the answers do not load', async () => {
@@ -179,7 +179,7 @@ describe('AnswersDialog', () => {
   });
 
   it('finds + and # but nothing for bare punctuation', () => {
-    const index = indexAnswers(['C', 'C++', 'C#'].map((display) => ({ display, tier: 'rare', profit: 600 })));
+    const index = indexAnswers(['C', 'C++', 'C#'].map((display) => ({ display, tier: 'edge', profit: 600 })));
     expect(filterAnswers(index, 'c#', null)).toHaveLength(1);
     expect(filterAnswers(index, '?!', null)).toHaveLength(0);
     expect(filterAnswers(index, ' ', null)).toHaveLength(3);

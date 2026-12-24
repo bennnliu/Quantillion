@@ -10,7 +10,7 @@ test('7a. dropped answer requests are retried with the same attempt id', async (
   await page.route('**/answer', (route) => (drops-- > 0 ? route.abort() : route.continue()));
   await game.say('Teal');
   await expect(game.status('Connection lost. Retrying…')).toBeVisible();
-  await game.expectVerdict('Popular', 'Teal', 150);
+  await game.expectVerdict('Crowded Trade', 'Teal', 150);
   await expect(game.status('Connection lost.')).toHaveCount(0);
   const ids = requests.filter(isAnswer).map((r) => r.postDataJSON().attemptId);
   expect(ids).toHaveLength(3);
@@ -28,7 +28,7 @@ test('7b. a lost reply never scores twice', async ({ page, game, problems }) => 
     await route.abort();
   });
   await game.say('Magenta');
-  await game.expectVerdict('Rare', 'Magenta', 600);
+  await game.expectVerdict('Edge', 'Magenta', 600);
   const { daily } = await game.session();
   expect(daily).toMatchObject({ total: 600, roundIndex: 1 });
 });
@@ -44,7 +44,7 @@ test('7c. offline during a round, then back', async ({ page, game, context, prob
   await expect(game.verdict).toBeHidden();
   await context.setOffline(false);
   await expect(banner).toBeHidden();
-  await game.expectVerdict('Obvious', 'Red', 100);
+  await game.expectVerdict('Consensus', 'Red', 100);
 });
 
 test('7d. a failed start says so in place, and the next try works', async ({ page, game, problems }) => {
@@ -89,7 +89,7 @@ test('7e. a 401 in the middle of a round is repaired silently', async ({ page, g
     return route.fulfill({ status: 401, json: { error: { code: 'NO_SESSION', message: 'x' }, serverNow: PINNED_NOW } });
   });
   await game.say('Red');
-  await game.expectVerdict('Obvious', 'Red', 100);
+  await game.expectVerdict('Consensus', 'Red', 100);
   expect(requests.map((r) => new URL(r.url()).pathname.split('/').at(-1))).toEqual(['answer', 'session', 'answer']);
 });
 
@@ -114,7 +114,7 @@ test('7h. too many requests: a message, and the round goes on', async ({ page, g
   await expect(banner).toBeVisible();
   await expect(game.input).toHaveValue('Red');
   await page.keyboard.press('Enter');
-  await game.expectVerdict('Obvious', 'Red', 100);
+  await game.expectVerdict('Consensus', 'Red', 100);
   await expect(banner).toBeHidden();
 });
 

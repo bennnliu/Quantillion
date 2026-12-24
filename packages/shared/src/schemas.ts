@@ -43,9 +43,9 @@ export const AnswerFileSchema = z
     id: slug.optional(),
     display: z.string().min(1).max(80),
     aliases: z.array(z.string().min(1).max(MAX_ANSWER_CHARS)).max(30).default([]),
-    /** Omit for the prompt's default tier (veryrare). */
+    /** Omit for the prompt's default tier (darkpool). */
     tier: scoringTier.optional(),
-    /** Required on the jackpot answer, forbidden elsewhere. One verifiable sentence. */
+    /** Required on the fattail answer, forbidden elsewhere. One verifiable sentence. */
     fact: z.string().min(20).max(160).optional(),
     noFuzzy: z.boolean().optional(),
   })

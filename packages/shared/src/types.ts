@@ -185,7 +185,7 @@ export interface SheetAnswer {
 export interface SheetResponse {
   index: number;
   prompt: PromptPublic;
-  /** Sorted by tier (jackpot first), then display A-Z. */
+  /** Sorted by tier (fattail first), then display A-Z. */
   answers: SheetAnswer[];
   tierCounts: Record<ScoringTierId, number>;
   /** Daily players who completed this prompt. null below TALLY_MIN_SAMPLE. */

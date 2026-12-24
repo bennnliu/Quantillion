@@ -1,12 +1,12 @@
-export const SCORING_TIER_IDS = ['obvious', 'popular', 'uncommon', 'rare', 'veryrare', 'jackpot'] as const;
+export const SCORING_TIER_IDS = ['consensus', 'crowded', 'offindex', 'edge', 'darkpool', 'fattail'] as const;
 export type ScoringTierId = (typeof SCORING_TIER_IDS)[number];
 /** Ascending by profit. */
-export const TIER_IDS = ['miss', ...SCORING_TIER_IDS] as const;
+export const TIER_IDS = ['none', ...SCORING_TIER_IDS] as const;
 export type TierId = (typeof TIER_IDS)[number];
 
 export interface TierDef {
   id: TierId;
-  /** 0 (miss) to 6 (jackpot). Sort key and tower-type index. */
+  /** 0 (none) to 6 (fattail). Sort key and tower-type index. */
   order: number;
   /** Player-facing name. The only name used anywhere in the UI. */
   name: string;
@@ -27,10 +27,10 @@ export interface TierDef {
 }
 
 export const TIERS: Record<TierId, TierDef> = {
-  miss: {
-    id: 'miss',
+  none: {
+    id: 'none',
     order: 0,
-    name: 'Miss',
+    name: 'No Fill',
     profit: 0,
     floors: 0,
     structure: 'Vacant lot',
@@ -39,10 +39,10 @@ export const TIERS: Record<TierId, TierDef> = {
     wash: ['#E4E7EA', '#C9CFD6'],
     line: 'The clock closed before an answer landed.',
   },
-  obvious: {
-    id: 'obvious',
+  consensus: {
+    id: 'consensus',
     order: 1,
-    name: 'Obvious',
+    name: 'Consensus',
     profit: 100,
     floors: 2,
     structure: 'Pavilion',
@@ -51,10 +51,10 @@ export const TIERS: Record<TierId, TierDef> = {
     wash: ['#DCEEF6', '#B9DDED'],
     line: 'The answer the whole street gives.',
   },
-  popular: {
-    id: 'popular',
+  crowded: {
+    id: 'crowded',
     order: 2,
-    name: 'Popular',
+    name: 'Crowded Trade',
     profit: 150,
     floors: 3,
     structure: 'Scaffold',
@@ -63,10 +63,10 @@ export const TIERS: Record<TierId, TierDef> = {
     wash: ['#EDE3D0', '#CFBA9C'],
     line: 'It felt clever. Everyone else thought so too.',
   },
-  uncommon: {
-    id: 'uncommon',
+  offindex: {
+    id: 'offindex',
     order: 3,
-    name: 'Uncommon',
+    name: 'Off-Index',
     profit: 300,
     floors: 6,
     structure: 'Low-rise',
@@ -75,10 +75,10 @@ export const TIERS: Record<TierId, TierDef> = {
     wash: ['#A9D8EE', '#6FBBE2'],
     line: 'A step away from the crowd.',
   },
-  rare: {
-    id: 'rare',
+  edge: {
+    id: 'edge',
     order: 4,
-    name: 'Rare',
+    name: 'Edge',
     profit: 600,
     floors: 12,
     structure: 'Mid-rise',
@@ -87,10 +87,10 @@ export const TIERS: Record<TierId, TierDef> = {
     wash: ['#5FAEE0', '#2B7FD0'],
     line: 'Few people think of this one.',
   },
-  veryrare: {
-    id: 'veryrare',
+  darkpool: {
+    id: 'darkpool',
     order: 5,
-    name: 'Very rare',
+    name: 'Dark Pool',
     profit: 850,
     floors: 17,
     structure: 'High-rise',
@@ -99,23 +99,23 @@ export const TIERS: Record<TierId, TierDef> = {
     wash: ['#2F6FCB', '#123A8C'],
     line: 'Almost nobody says this.',
   },
-  jackpot: {
-    id: 'jackpot',
+  fattail: {
+    id: 'fattail',
     order: 6,
-    name: 'Jackpot',
+    name: 'Fat Tail',
     profit: 1_000,
     floors: 20,
     structure: 'Spire',
     glyph: '█',
     ink: '#6A3FA0',
     wash: ['#1D47A6', '#5B2E86'],
-    line: 'The one answer worth the most. You found it.',
+    line: 'The rarest answer of all.',
   },
 };
 
 /** Tier given to every listed answer that the author did not rank by hand. */
-export const DEFAULT_TIER: ScoringTierId = 'veryrare';
-export const JACKPOT_TIER: ScoringTierId = 'jackpot';
+export const DEFAULT_TIER: ScoringTierId = 'darkpool';
+export const JACKPOT_TIER: ScoringTierId = 'fattail';
 
 export function isTierId(v: unknown): v is TierId {
   return typeof v === 'string' && (TIER_IDS as readonly string[]).includes(v);

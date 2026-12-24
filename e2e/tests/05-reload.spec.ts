@@ -31,15 +31,15 @@ test('5b. reload while answering: the clock runs on from the server deadline', a
   expect(Math.abs(shown - left)).toBeLessThan(1.6);
   expect(shown).toBeLessThanOrEqual(24);
   await game.say('Red');
-  await game.expectVerdict('Obvious', 'Red', 100);
+  await game.expectVerdict('Consensus', 'Red', 100);
 });
 
 test('5c. reload on the verdict and between rounds', async ({ page, game }) => {
   await game.begin();
   await game.say('Magenta');
-  await game.expectVerdict('Rare', 'Magenta', 600);
+  await game.expectVerdict('Edge', 'Magenta', 600);
   await page.reload();
-  await game.expectVerdict('Rare', 'Magenta', 600);
+  await game.expectVerdict('Edge', 'Magenta', 600);
   await expect(game.nextButton).toBeFocused();
   // Between rounds there is no clock.
   await page.waitForTimeout(500);
@@ -67,11 +67,11 @@ test('5e. two tabs follow the same server', async ({ page, game, context, proble
   await other.goto('/');
   await expect(other.getByRole('textbox', { name: 'Name a colour.' })).toBeEditable();
   await game.say('Red');
-  await game.expectVerdict('Obvious', 'Red', 100);
+  await game.expectVerdict('Consensus', 'Red', 100);
   await other.keyboard.type('Magenta');
   await other.keyboard.press('Enter');
   const verdict = other.getByRole('region', { name: 'Result', exact: true });
-  await expect(verdict.getByRole('heading', { name: 'Obvious' })).toBeVisible();
+  await expect(verdict.getByRole('heading', { name: 'Consensus' })).toBeVisible();
   expect((await game.session()).daily!.total).toBe(100);
   await page.bringToFront();
   await game.advance();

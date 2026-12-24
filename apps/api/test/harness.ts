@@ -178,7 +178,7 @@ export async function playRounds(
 export function typoFor(world: World, prompt: PromptData, kind: 'suggest' | 'close'): string | null {
   const index = world.content.index(prompt.id)!;
   for (const answer of prompt.answers) {
-    if (kind === 'close' && answer.tier !== 'jackpot') continue;
+    if (kind === 'close' && answer.tier !== 'fattail') continue;
     for (const name of [answer.display, ...answer.aliases]) {
       for (const at of [name.length - 2, 2]) {
         if (at < 1) continue;

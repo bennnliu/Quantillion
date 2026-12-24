@@ -36,7 +36,7 @@ export function RevealPanel({ game, actions }: RevealPanelProps) {
   const waiting = game.phase === 'starting';
   const animating = game.phase === 'reveal' && game.animating;
   const playing = animating && !reduced;
-  const tier = result?.tier ?? 'miss';
+  const tier = result?.tier ?? 'none';
   const { revealDone } = actions;
 
   useAdvance({ active: game.phase === 'reveal' && result !== null, animating, advance: actions.advance });
@@ -66,7 +66,7 @@ export function RevealPanel({ game, actions }: RevealPanelProps) {
   const display = result?.answer?.display;
   useEffect(() => {
     const words = display
-      ? `${display}. ${def.name}. Plus ${speakMoney(def.profit)}. Total ${speakMoney(total)}.`
+      ? `${display}. ${def.name}. ${def.line} Plus ${speakMoney(def.profit)}. Total ${speakMoney(total)}.`
       : `${def.name}. ${def.line} Total ${speakMoney(total)}.`;
     // Once the live region exists and the focus has moved.
     const id = setTimeout(() => setSpoken(words), 120);
@@ -158,7 +158,7 @@ export function RevealPanel({ game, actions }: RevealPanelProps) {
 
 /**
  * Height of the $1,000 level for a cell of this size. It never looks at the tier: every tower of a window is drawn on
- * the same scale, so a Jackpot is always taller than a Very rare answer.
+ * the same scale, so a Fat Tail is always taller than a Dark Pool answer.
  */
 export function heroHeight(width: number, height: number): number {
   // Jsdom, or a sheet that is not laid out yet.

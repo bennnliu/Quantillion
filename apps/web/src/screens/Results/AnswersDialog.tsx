@@ -157,6 +157,11 @@ export function AnswersDialog({ prompt, load, onClose }: AnswersDialogProps) {
               </Chip>
             ))}
           </div>
+          {tier ? (
+            <p className="t-caption">
+              {TIERS[tier].name}, {formatMoney(TIERS[tier].profit)}. {TIERS[tier].line}
+            </p>
+          ) : null}
         </div>
       }
     >

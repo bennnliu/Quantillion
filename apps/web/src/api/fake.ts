@@ -80,7 +80,7 @@ class FakeError extends Error {
   }
 }
 
-const FINISHED_DAY: TierId[] = ['rare', 'obvious', 'uncommon', 'veryrare', 'miss', 'rare', 'jackpot'];
+const FINISHED_DAY: TierId[] = ['edge', 'consensus', 'offindex', 'darkpool', 'none', 'edge', 'fattail'];
 
 const norm = (text: string) =>
   text
@@ -259,7 +259,7 @@ export class FakeServer implements Transport {
     if (key === norm(ambiguous.text)) return { status: 'ambiguous', options: ambiguous.options, ...reply };
     const near = answers.find((a) => nearlyEqual(norm(a.display), key));
     if (!near || round.suggestionsUsed >= MAX_SUGGESTIONS_PER_ROUND) return { status: 'unknown', ...reply };
-    if (near.tier === 'jackpot') return { status: 'close', ...reply };
+    if (near.tier === 'fattail') return { status: 'close', ...reply };
     round.suggestion = { id: `suggestion-${this.nextId++}`, answer: near };
     round.suggestionsUsed++;
     return { status: 'suggest', suggestion: { id: round.suggestion.id, display: near.display }, ...reply };
@@ -270,12 +270,12 @@ export class FakeServer implements Transport {
     const { prompt, result } = run.rounds[index]!;
     const { answers, ambiguous: _, ...pub } = prompt;
     const tierCounts: Record<ScoringTierId, number> = {
-      obvious: 0,
-      popular: 0,
-      uncommon: 0,
-      rare: 0,
-      veryrare: 0,
-      jackpot: 0,
+      consensus: 0,
+      crowded: 0,
+      offindex: 0,
+      edge: 0,
+      darkpool: 0,
+      fattail: 0,
     };
     for (const a of answers) tierCounts[a.tier]++;
     const { tally } = this.options;
@@ -352,7 +352,7 @@ export class FakeServer implements Transport {
 
   private resolve(round: FakeRound, answer: FakeAnswer | null, typed: string | null, viaSuggestion = false): void {
     const now = this.now();
-    const tier = answer?.tier ?? 'miss';
+    const tier = answer?.tier ?? 'none';
     const { tally } = this.options;
     round.status = 'done';
     round.resolvedAt = now;
@@ -366,7 +366,7 @@ export class FakeServer implements Transport {
       viaSuggestion,
       elapsedMs: answer ? Math.min(this.config.roundMs, Math.max(0, now - round.startsAt)) : null,
       attempts: round.attempts,
-      seed: hash8(`${round.prompt.id}:${answer?.display ?? 'miss'}`),
+      seed: hash8(`${round.prompt.id}:${answer?.display ?? 'none'}`),
       ...(tally && answer && { tally }),
     };
   }

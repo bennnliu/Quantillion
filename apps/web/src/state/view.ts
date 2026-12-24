@@ -13,7 +13,7 @@ export function skylineTowers(state: GameState): SkylineTower[] {
         state: 'built',
         tier: result.tier,
         seed: result.seed,
-        caption: result.answer?.display ?? TIERS.miss.name,
+        caption: result.answer?.display ?? TIERS.none.name,
       };
     }
     return { index, state: playing && index === state.round ? 'active' : 'empty' };

@@ -35,164 +35,164 @@
         "ordinary shares",
         "stock share"
       ],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Bond",
       "aliases": ["fixed income", "debt security", "bonds", "debt", "debt instrument"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Option",
       "aliases": ["stock option", "options", "options contract", "stock options", "equity option"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Futures",
       "aliases": ["future", "futures contract", "futures contracts"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Exchange-traded fund",
       "aliases": ["etf", "exchange traded funds"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Swap",
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Forward",
       "aliases": ["forward contract", "currency forward", "fx forward", "forwards"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Mutual fund",
       "aliases": ["unit trust", "fund", "investment fund"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Credit default swap",
       "aliases": ["credit swap", "credit default swaps"],
-      "tier": "popular"
+      "tier": "crowded"
     },
     {
       "display": "Collateralized debt obligation",
       "aliases": ["cdo", "collateralised debt obligation", "collateralized debt obligations"],
-      "tier": "popular"
+      "tier": "crowded"
     },
     {
       "display": "Derivative",
       "aliases": ["derivatives", "derivative contract"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Warrant",
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Treasury bill",
       "aliases": ["t bill"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Treasury note",
       "aliases": ["t note"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Call option",
       "aliases": ["call", "calls", "call options"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Put option",
       "aliases": ["put", "puts", "put options"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Certificate of deposit",
       "aliases": ["cd", "certificates of deposit"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Commercial paper",
       "aliases": ["cp"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Preferred stock",
       "aliases": ["preference share", "preferred share", "preferreds", "pref", "preferred"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Index fund",
-      "tier": "uncommon",
+      "tier": "offindex",
       "aliases": ["tracker", "index tracker", "tracker fund"]
     },
     {
       "display": "REIT",
       "aliases": ["real estate investment trust", "reits", "real estate fund"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Contract for difference",
       "aliases": ["cfd", "contracts for difference"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Mortgage-backed security",
       "aliases": ["mbs", "mortgage backed securities", "mortgage bond"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Convertible bond",
       "aliases": ["convertible", "convert"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Government bond",
       "aliases": ["sovereign bond", "gilt"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Corporate bond",
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Repurchase agreement",
       "aliases": ["repo", "repos"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Interest rate swap",
       "aliases": ["irs"],
-      "tier": "uncommon",
+      "tier": "offindex",
       "noFuzzy": true
     },
     {
       "display": "Municipal bond",
       "aliases": ["muni"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Junk bond",
       "aliases": ["high yield bond"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Money market fund",
       "aliases": ["money market"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Hedge fund",
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Cryptocurrency",
       "aliases": ["crypto", "digital currency", "digital asset", "token"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Currency",
@@ -206,404 +206,404 @@
         "currencies",
         "currency pair"
       ],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Commodity",
       "aliases": ["commodities"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Loan",
       "aliases": ["syndicated loan", "personal loan", "business loan", "bank loan"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Annuity",
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Insurance",
       "aliases": ["insurance policy", "insurance contract", "life insurance"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Treasury bond",
       "aliases": ["t bond", "treasury", "treasuries", "us treasury", "treasury security", "treasury securities"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Reverse repo",
       "aliases": ["reverse repurchase agreement"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Currency swap",
       "aliases": ["cross currency swap", "fx swap", "foreign exchange swap"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Total return swap",
       "aliases": ["trs"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Zero-coupon bond",
       "aliases": ["zero coupon", "zeros"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Asset-backed security",
       "aliases": ["abs", "asset backed securities"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Collateralized loan obligation",
       "aliases": ["clo"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Collateralized mortgage obligation",
       "aliases": ["cmo"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "American depositary receipt",
       "aliases": ["adr"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Depositary receipt",
       "aliases": ["dr"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Global depositary receipt",
       "aliases": ["gdr"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Swaption",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Forward rate agreement",
       "aliases": ["fra"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Exchange-traded note",
       "aliases": ["etn"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Structured note",
       "aliases": ["structured product"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Catastrophe bond",
       "aliases": ["cat bond"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Inflation-linked bond",
       "aliases": ["tips", "linker"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Perpetual bond",
       "aliases": ["perpetual", "consol"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Perpetual future",
       "aliases": ["perp", "perpetual swap", "perps"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Right",
       "aliases": ["rights issue", "subscription right"],
-      "tier": "rare",
+      "tier": "edge",
       "noFuzzy": true
     },
     {
       "display": "Note",
       "aliases": ["promissory note"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Debenture",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Savings bond",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Variance swap",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Callable bond",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Green bond",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Floating rate note",
       "aliases": ["frn", "floater"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Leveraged loan",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Stablecoin",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Binary option",
       "aliases": ["digital option"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Cap",
       "aliases": ["interest rate cap"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Letter of credit",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Cheque",
       "aliases": ["check"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Agency bond",
       "aliases": ["agency security"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Covered bond",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Eurobond",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "War bond",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Exotic option",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "European option",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "American option",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Asian option",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Barrier option",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Credit derivative",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Floor",
       "aliases": ["interest rate floor"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Non-deliverable forward",
       "aliases": ["ndf"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Spot",
       "aliases": ["spot contract"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Index future",
       "aliases": ["stock index future", "index futures", "e-mini", "stock index futures"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Currency future",
       "aliases": ["fx future"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Commodity future",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Currency option",
       "aliases": ["fx option"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Futures option",
       "aliases": ["option on future"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "LEAPS",
       "aliases": ["long term equity anticipation securities"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Employee stock option",
       "aliases": ["esop"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Penny stock",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Blue chip stock",
       "aliases": ["blue chip"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Mortgage",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "SPAC",
       "aliases": ["blank check company"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Non-fungible token",
       "aliases": ["nft"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Deposit",
       "aliases": ["term deposit", "fixed deposit", "savings account", "bank deposit", "time deposit"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Inverse floater",
       "aliases": ["inverse floating rate note", "reverse floater"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Prediction market contract",
       "aliases": ["event contract", "prediction contract"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Leveraged ETF",
       "aliases": ["inverse etf"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Tontine",
-      "tier": "jackpot",
+      "tier": "fattail",
       "fact": "Investors pool money for income, and each death boosts the payouts of those who survive."
     },
     {
       "display": "Private equity fund",
       "aliases": ["private equity"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Venture capital fund",
       "aliases": ["venture capital"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Collar",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Closed-end fund",
       "aliases": ["investment trust", "cef"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Banker's acceptance",
       "aliases": ["ba"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Carbon credit",
       "aliases": ["emission allowance", "carbon allowance"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Contingent convertible",
       "aliases": ["coco", "coco bond", "cocos"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Restricted stock unit",
       "aliases": ["rsu"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "SAFE",
       "aliases": ["simple agreement for future equity"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Synthetic CDO",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Bill of exchange",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "UCITS",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Unit investment trust",
       "aliases": ["uit"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Weather derivative",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Spread bet",
       "aliases": ["spread betting"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Index option",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Master limited partnership",
       "aliases": ["mlp"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Single-stock future",
-      "tier": "rare"
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -733,5 +733,5 @@
       "answers": ["certificate-of-deposit", "credit-default-swap"]
     }
   ],
-  "notes": "Proxy: frequency in introductory finance texts and public familiarity. Jackpot fact: https://en.wikipedia.org/wiki/Tontine and https://www.kitces.com/blog/tontine-agreement-instead-of-annuity-lifetime-income-mortality-credits-and-book-review-of-milevsky-king-williams-tontine/ Private equity, venture capital, pensions and tax wrappers (401k, ISA) are asset classes or accounts, not instruments."
+  "notes": "Proxy: frequency in introductory finance texts and public familiarity. Fat Tail fact: https://en.wikipedia.org/wiki/Tontine and https://www.kitces.com/blog/tontine-agreement-instead-of-annuity-lifetime-income-mortality-credits-and-book-review-of-milevsky-king-williams-tontine/ Private equity, venture capital, pensions and tax wrappers (401k, ISA) are asset classes or accounts, not instruments."
 }

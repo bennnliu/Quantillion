@@ -15,10 +15,10 @@ const word = (i: number) => {
 /** A valid `currency` file: 160 answers with every tier inside its band. */
 function valid(): PromptFile {
   const tiers = [
-    ...Array(6).fill('obvious'),
-    ...Array(2).fill('popular'),
-    ...Array(20).fill('uncommon'),
-    ...Array(30).fill('rare'),
+    ...Array(6).fill('consensus'),
+    ...Array(2).fill('crowded'),
+    ...Array(20).fill('offindex'),
+    ...Array(30).fill('edge'),
   ];
   return {
     id: 'currency',
@@ -34,7 +34,7 @@ function valid(): PromptFile {
     sources: ['https://example.com/list'],
     answers: [
       ...tiers.map((tier, i) => ({ display: word(i), aliases: [], tier })),
-      { display: 'Ngultrum', aliases: ['btn'], tier: 'jackpot', fact: 'It is pegged one to one to the Indian rupee.' },
+      { display: 'Ngultrum', aliases: ['btn'], tier: 'fattail', fact: 'It is pegged one to one to the Indian rupee.' },
     ],
     tail: Array.from({ length: 101 }, (_, i) => word(100 + i)),
     ambiguous: [],
@@ -56,7 +56,7 @@ describe('expand', () => {
       id: 'samoan-tala',
       display: 'Samoan tālā',
       aliases: ['tala', 'wst'],
-      tier: 'veryrare',
+      tier: 'darkpool',
     });
   });
 
@@ -65,12 +65,12 @@ describe('expand', () => {
       edit((f) => {
         f.answers.unshift(
           { display: 'C++', aliases: [] },
-          { id: 'own', display: 'X', aliases: [], tier: 'rare', noFuzzy: true },
+          { id: 'own', display: 'X', aliases: [], tier: 'edge', noFuzzy: true },
         );
       }),
     );
-    expect(p.answers[0]).toEqual({ id: 'c-plus-plus', display: 'C++', aliases: [], tier: 'veryrare' });
-    expect(p.answers[1]).toEqual({ id: 'own', display: 'X', aliases: [], tier: 'rare', noFuzzy: true });
+    expect(p.answers[0]).toEqual({ id: 'c-plus-plus', display: 'C++', aliases: [], tier: 'darkpool' });
+    expect(p.answers[1]).toEqual({ id: 'own', display: 'X', aliases: [], tier: 'edge', noFuzzy: true });
     expect(p.answers).toHaveLength(162);
     for (const key of ['target', 'sources', 'notes', 'tail']) expect(p).not.toHaveProperty(key);
   });
@@ -170,7 +170,7 @@ describe('validatePrompt', () => {
       'two jackpots',
       'error JACKPOT_COUNT',
       edit((f) => {
-        f.answers[0]!.tier = 'jackpot';
+        f.answers[0]!.tier = 'fattail';
       }),
     ],
     ['jackpot without fact', 'error JACKPOT_FACT', edit((f) => void delete jackpot(f).fact)],
@@ -186,20 +186,20 @@ describe('validatePrompt', () => {
       'warn JACKPOT_LENGTH',
       edit((f) => void Object.assign(jackpot(f), { display: 'One two three four', aliases: [] })),
     ],
-    ['too few obvious', 'error OBVIOUS_COUNT', edit((f) => void f.answers.splice(0, 4))],
-    ['obvious band', 'warn OBVIOUS_BAND', edit((f) => void f.answers.splice(0, 3))],
+    ['too few consensus', 'error CONSENSUS_COUNT', edit((f) => void f.answers.splice(0, 4))],
+    ['consensus band', 'warn CONSENSUS_BAND', edit((f) => void f.answers.splice(0, 3))],
     [
-      'popular band',
-      'warn POPULAR_BAND',
+      'crowded band',
+      'warn CROWDED_BAND',
       edit((f) =>
         f.answers.slice(8, 11).forEach((a) => {
-          a.tier = 'popular';
+          a.tier = 'crowded';
         }),
       ),
     ],
-    ['very rare share', 'error VERYRARE_SHARE', edit((f) => void f.tail.splice(10))],
-    ['uncommon band', 'warn UNCOMMON_BAND', edit((f) => void f.answers.splice(8, 15))],
-    ['rare band', 'warn RARE_BAND', edit((f) => void f.answers.splice(30, 25))],
+    ['dark pool share', 'error DARKPOOL_SHARE', edit((f) => void f.tail.splice(10))],
+    ['off-index band', 'warn OFFINDEX_BAND', edit((f) => void f.answers.splice(8, 15))],
+    ['edge band', 'warn EDGE_BAND', edit((f) => void f.answers.splice(30, 25))],
     ['duplicate id', 'error DUPLICATE_ID', edit((f) => void f.tail.push('Ngultrum'))],
     ['blank display', 'error EMPTY_DISPLAY', edit((f) => void f.tail.push('|alias'))],
     ['blank alias', 'error EMPTY_ALIAS', edit((f) => void f.tail.push('Vatu||vuv'))],

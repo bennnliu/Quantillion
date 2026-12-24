@@ -70,7 +70,7 @@ export function describeCore(name: string, bundle: ContentBundle, makeStore?: ()
         const answer = answers[n];
         if (!answer) {
           expect((await timeOut(w, guest, runId, n)).body.rounds[n]!.result).toMatchObject({
-            tier: 'miss',
+            tier: 'none',
             reason: 'timeout',
           });
           continue;
@@ -89,7 +89,7 @@ export function describeCore(name: string, bundle: ContentBundle, makeStore?: ()
           },
           run: { total: expected },
         });
-        expect((body as Accepted).result.answer!.fact).toBe(answer.tier === 'jackpot' ? answer.fact : undefined);
+        expect((body as Accepted).result.answer!.fact).toBe(answer.tier === 'fattail' ? answer.fact : undefined);
       }
 
       const finished = (await guest.run(runId)).body;
@@ -111,7 +111,7 @@ export function describeCore(name: string, bundle: ContentBundle, makeStore?: ()
         expect(body.answers.filter((a) => a.yours).map((a) => a.display)).toEqual(
           answers[n] ? [answers[n]!.display] : [],
         );
-        expect(body.answers.filter((a) => a.fact)).toEqual([expect.objectContaining({ tier: 'jackpot' })]);
+        expect(body.answers.filter((a) => a.fact)).toEqual([expect.objectContaining({ tier: 'fattail' })]);
         const orders = body.answers.map((a) => TIERS[a.tier].order);
         expect(orders).toEqual([...orders].sort((a, b) => b - a));
         expect(Object.values(body.tierCounts).reduce((a, b) => a + b)).toBe(prompt.answers.length);
@@ -143,7 +143,7 @@ export function describeCore(name: string, bundle: ContentBundle, makeStore?: ()
       const { guest, runId } = await newPlayer(w);
       await openRound(w, guest, runId, 0);
       const [prompt] = todaysPrompts(w);
-      const answer = prompt!.answers.find((a) => a.tier === 'rare')!;
+      const answer = prompt!.answers.find((a) => a.tier === 'edge')!;
       const before = await w.store.getTallies(prompt!.id);
       const same = { attemptId: attemptId() };
       const replies = await Promise.all(Array.from({ length: 20 }, () => guest.answer(runId, 0, answer.display, same)));
@@ -315,7 +315,7 @@ export function describeFull(name: string, bundle: ContentBundle): void {
         await openRound(w, guest, runId, 1);
         w.clock.now += ROUND_MS;
         const late = await guest.answer(runId, 1, NONSENSE, { final: true });
-        expect(late).toMatchObject({ status: 200, body: { status: 'late', result: { tier: 'miss', answer: null } } });
+        expect(late).toMatchObject({ status: 200, body: { status: 'late', result: { tier: 'none', answer: null } } });
       });
 
       it('replays an attempt, also after the round is done', async () => {
@@ -351,7 +351,7 @@ export function describeFull(name: string, bundle: ContentBundle): void {
           status: 200,
           body: {
             status: 'late',
-            result: { tier: 'miss', profit: 0, reason: 'timeout' },
+            result: { tier: 'none', profit: 0, reason: 'timeout' },
             run: { phase: 'idle', roundIndex: 2 },
           },
         });
@@ -532,7 +532,7 @@ export function describeFull(name: string, bundle: ContentBundle): void {
         const prompts = todaysPrompts(w);
         for (let n = 0; n < 7; n++) {
           const prompt = prompts[n]!;
-          const jackpot = prompt.answers.find((a) => a.tier === 'jackpot')!.display;
+          const jackpot = prompt.answers.find((a) => a.tier === 'fattail')!.display;
           let allowed: string[] = [];
           let scanned = 0;
           guest.onReply = (reply) => {

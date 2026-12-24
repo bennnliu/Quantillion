@@ -32,7 +32,7 @@ export const HALO = { paintOrder: 'stroke', stroke: PAPER, strokeWidth: 4, strok
 /** Ink of one tower, in tower coordinates (0,0 = centre-line on the ground). */
 export const TowerInk = memo(function TowerInk({ g }: { g: TowerGeometry }) {
   const paths = useMemo(() => {
-    const last = Math.max(1, ...g.ink.filter((p) => g.tier !== 'jackpot' || p.s < g.storeys).map((p) => p.e));
+    const last = Math.max(1, ...g.ink.filter((p) => g.tier !== 'fattail' || p.s < g.storeys).map((p) => p.e));
     return [...g.ink]
       .sort((a, b) => ORDER.indexOf(a.cls) - ORDER.indexOf(b.cls))
       .map((p) => ({ p, win: inkWindow(p, g.tier, g.storeys, last) }));
@@ -100,20 +100,20 @@ export function Dimension({ g, number = false }: { g: TowerGeometry; number?: bo
 /** Tier name and score above the roof. The name waits until the figure has stopped. */
 export function RoofLabel({ g, size, at }: { g: TowerGeometry; size: LabelSize; at: LabelPlace }) {
   const def = TIERS[g.tier];
-  const jackpot = g.tier === 'jackpot';
-  const miss = g.tier === 'miss';
-  const a = miss ? 200 : jackpot ? T.jackpotCountA : T.countA;
-  const b = miss ? 380 : jackpot ? T.jackpotCountB : T.countB;
-  const appears = { 'data-k': 'fade', 'data-a': a, 'data-b': miss ? b : a + 160 } as const;
-  const named = miss
+  const ft = g.tier === 'fattail';
+  const none = g.tier === 'none';
+  const a = none ? 200 : ft ? T.ftCountA : T.countA;
+  const b = none ? 380 : ft ? T.ftCountB : T.countB;
+  const appears = { 'data-k': 'fade', 'data-a': a, 'data-b': none ? b : a + 160 } as const;
+  const named = none
     ? appears
     : ({
         'data-k': 'fade',
-        'data-a': jackpot ? T.jackpotNameA : T.nameA,
-        'data-b': jackpot ? T.jackpotNameB : T.nameB,
+        'data-a': ft ? T.ftNameA : T.nameA,
+        'data-b': ft ? T.ftNameB : T.nameB,
       } as const);
-  const count = miss ? {} : ({ 'data-k': 'count', 'data-a': a, 'data-b': b, 'data-v': def.profit } as const);
-  const halo = jackpot
+  const count = none ? {} : ({ 'data-k': 'count', 'data-a': a, 'data-b': b, 'data-v': def.profit } as const);
+  const halo = ft
     ? ({ ...HALO, stroke: '#FBEFF0', strokeWidth: 3, strokeOpacity: 0.55 } as const)
     : ({ ...HALO, strokeWidth: 3.5 } as const);
   if (size === 'compact') {
@@ -154,11 +154,11 @@ export function RoofLabel({ g, size, at }: { g: TowerGeometry; size: LabelSize; 
         </text>
       </g>
       <g {...named}>
-        {miss && (
+        {none && (
           // A small site board on two legs.
           <g transform="rotate(-1.2)" textAnchor="middle">
-            <path d="M-14 -21V-3M14 -21V-2" stroke={INK2} strokeWidth={0.9} />
-            <rect x={-22} y={-40} width={44} height={19} fill={PAPER} stroke={def.ink} strokeWidth={1} />
+            <path d="M-20 -21V-3M20 -21V-2" stroke={INK2} strokeWidth={0.9} />
+            <rect x={-31} y={-40} width={62} height={19} fill={PAPER} stroke={def.ink} strokeWidth={1} />
             <text y={-26} fontFamily={MONO} fontSize={13} fontWeight={600} fill={def.ink}>
               {def.name}
             </text>
@@ -172,7 +172,7 @@ export function RoofLabel({ g, size, at }: { g: TowerGeometry; size: LabelSize; 
             fontFamily={MONO}
             fontSize={NAME_SIZE}
             fontWeight={600}
-            fill={jackpot ? '#54298C' : def.ink}
+            fill={ft ? '#54298C' : def.ink}
             {...halo}
           >
             {w}

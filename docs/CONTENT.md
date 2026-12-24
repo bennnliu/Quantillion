@@ -29,8 +29,8 @@ Answers stay on the server. Never import a prompt file or the bundle into the we
   "strip": { "prefix": [], "suffix": [] },
   "sources": ["https://…"],
   "answers": [
-    { "display": "Euro", "aliases": ["eur"], "tier": "obvious" },
-    { "display": "Mauritanian ouguiya", "aliases": ["ouguiya"], "tier": "jackpot", "fact": "One sentence." }
+    { "display": "Euro", "aliases": ["eur"], "tier": "consensus" },
+    { "display": "Mauritanian ouguiya", "aliases": ["ouguiya"], "tier": "fattail", "fact": "One sentence." }
   ],
   "tail": ["Samoan tālā|tala|wst"],
   "ambiguous": [],
@@ -38,7 +38,7 @@ Answers stay on the server. Never import a prompt file or the bundle into the we
 }
 ```
 
-- `tail` is shorthand for Very rare answers: the display name, then aliases, separated by `|`.
+- `tail` is shorthand for Dark Pool answers: the display name, then aliases, separated by `|`.
 - `scope` is one plain line of at most 95 characters. Longer lines are cut off on a phone with the keyboard open, so the check refuses them.
 - `strip` lists words that are optional across the prompt: `prefix` at the start of an answer, `suffix` at the end, such as "capital" in hedge fund names. The entry `{country}` stands for every country, nationality and city state, so `"prefix": ["{country}"]` makes "Japanese CPI" count as "CPI". It is the only placeholder.
 - `ambiguous` makes the game ask which answer the player meant. Players see at most 4 options, so list the best known. It may never list the jackpot.
@@ -50,12 +50,12 @@ Tiers are editors' judgements of how common an answer is. They are not measured 
 
 | Tier | Profit | Use it for |
 |---|---|---|
-| `obvious` | $100 | The first things most people say. At least 3 |
-| `popular` | $150 | The clever pick that many people make. 0 to 4 |
-| `uncommon` | $300 | Well known, but not first to mind |
-| `rare` | $600 | Known to enthusiasts and practitioners |
-| `veryrare`: leave `tier` out, or use `tail` | $850 | Every other valid answer |
-| `jackpot` | $1,000 | Exactly one, with a `fact` |
+| `consensus` | $100 | The first things most people say. At least 3 |
+| `crowded` | $150 | The clever pick that many people make. 0 to 4 |
+| `offindex` | $300 | Well known, but not first to mind |
+| `edge` | $600 | Known to enthusiasts and practitioners |
+| `darkpool`: leave `tier` out, or use `tail` | $850 | Every other valid answer |
+| `fattail` | $1,000 | Exactly one, with a `fact` |
 
 A household name should never sit in the tail. A bare name shared by several answers of similar fame ("peso", "krone", "Bernoulli") goes in `ambiguous`, not on one of them. If one holder is far better known than the rest ("Graham" for Benjamin Graham), make the name an alias of that one.
 
@@ -90,7 +90,7 @@ Company, index and exchange lists go out of date. When you move `asOf`, look for
 ## Add a prompt
 
 1. Choose an id. It is permanent: never rename a released prompt or move it to another slot.
-2. Add it to `src/plan.ts`, then create `prompts/<id>.json` with at least 40 answers, 3 of them Obvious and at least a quarter Very rare.
+2. Add it to `src/plan.ts`, then create `prompts/<id>.json` with at least 40 answers, 3 of them Consensus and at least a quarter Dark Pool.
 3. Confirm the jackpot fact in two independent sources and put both links in `notes`.
 4. If it overlaps a prompt in another slot, add the pair to `conflicts.json`.
 5. Add 15 answers for it to each file in `panel/`, written before the author sees the list.

@@ -48,9 +48,9 @@ for (const blocked of [false, true]) {
           await page.reload();
           await game.running();
         }
-        const answer = realAnswer(await game.prompt.innerText(), 'veryrare');
+        const answer = realAnswer(await game.prompt.innerText(), 'darkpool');
         await game.say(answer);
-        await game.expectVerdict('Very rare', answer, 850);
+        await game.expectVerdict('Dark Pool', answer, 850);
         await game.advance();
       }
       await expect(game.complete).toBeVisible();

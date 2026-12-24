@@ -18,7 +18,7 @@ const url = `http://127.0.0.1:${port}`;
 /** Noon in New York on a fixed day, so that two runs show the same sheet. */
 const NOW = Date.parse('2027-01-15T17:00:00Z');
 /** The tier of the answer in each round: a mixed skyline that ends on the tallest tower. */
-const TIERS = ['rare', 'popular', 'veryrare', 'obvious', 'jackpot', 'rare', 'jackpot'];
+const TIERS = ['edge', 'crowded', 'darkpool', 'consensus', 'fattail', 'edge', 'fattail'];
 /** The round whose reveal is pictured (from 0). */
 const REVEAL_ROUND = 4;
 

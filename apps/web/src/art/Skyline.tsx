@@ -15,10 +15,10 @@ import { bloomReady, warmOne, washReady } from './wash';
 
 /** Composed by eye: tall and low alternate and the spire stands off-centre. */
 const SPECIMENS: ReadonlyArray<readonly TierId[]> = [
-  ['obvious', 'rare', 'uncommon', 'veryrare', 'popular', 'jackpot', 'obvious'],
-  ['uncommon', 'popular', 'veryrare', 'obvious', 'jackpot', 'rare', 'popular'],
-  ['rare', 'obvious', 'jackpot', 'popular', 'uncommon', 'veryrare', 'obvious'],
-  ['popular', 'veryrare', 'obvious', 'rare', 'jackpot', 'uncommon', 'obvious'],
+  ['consensus', 'edge', 'offindex', 'darkpool', 'crowded', 'fattail', 'consensus'],
+  ['offindex', 'crowded', 'darkpool', 'consensus', 'fattail', 'edge', 'crowded'],
+  ['edge', 'consensus', 'fattail', 'crowded', 'offindex', 'darkpool', 'consensus'],
+  ['crowded', 'darkpool', 'consensus', 'edge', 'fattail', 'offindex', 'consensus'],
 ];
 export function specimenTowers(dayId: string): SkylineTower[] {
   const seed = hash8(`specimen|${dayId}`);
@@ -71,7 +71,7 @@ function describe(towers: readonly SkylineTower[], average: number | null): stri
   return `Skyline of ${towers.length} plots. ${parts.join('. ')}.${average === null ? '' : ` Your average ${formatMoney(average)}.`}`;
 }
 
-/** The Jackpot sky may run this far above the box; it fades out before the edge. */
+/** The Fat Tail sky may run this far above the box; it fades out before the edge. */
 const BLEED = 48;
 
 const isBuilt = (t: SkylineTower) => t.state === 'built' && t.tier !== undefined;
@@ -190,7 +190,7 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
         ? T.avgDraw
         : 0;
   const plan = (i: number) => {
-    const tier = towers[i]?.tier ?? 'miss';
+    const tier = towers[i]?.tier ?? 'none';
     if (!specimen) return { delay: 0, rate: 1 };
     const delay = i * 115;
     return { delay, rate: revealMs(tier) / (T.specimenEnd - delay) };
@@ -454,13 +454,13 @@ function Sheet({
             const x = l.cx[t.index]!;
             const top = y100 - 9;
             const from = g
-              ? l.groundY + (g.tier === 'miss' ? (full ? -68 : -34) : g.topY - (full ? 34 : 20))
+              ? l.groundY + (g.tier === 'none' ? (full ? -68 : -34) : g.topY - (full ? 34 : 20))
               : l.groundY - (t.state === 'active' ? 44 : 0);
             const on = t.state === 'active';
             return (
               <g key={t.index} stroke={on ? BLUE : PENCIL} strokeWidth={on ? 1.2 : 0.8} opacity={on ? 0.95 : 0.85}>
                 {from > top + 6 && <path d={`M${x} ${from}V${top}`} strokeDasharray="12 3 2 3" />}
-                {g?.tier !== 'jackpot' && <path d={`M${x - 3.5} ${y100}h7`} strokeWidth={0.7} opacity={0.7} />}
+                {g?.tier !== 'fattail' && <path d={`M${x - 3.5} ${y100}h7`} strokeWidth={0.7} opacity={0.7} />}
                 <path d={`M${x} ${l.groundY + 3}V${by - br - 1}`} />
               </g>
             );
@@ -512,13 +512,11 @@ function Sheet({
 }
 
 function Crosshair({ l, x, g }: { l: SkylineLayout; x: number; g: TowerGeometry }) {
-  if (g.tier === 'miss') return null;
-  const jackpot = g.tier === 'jackpot';
+  if (g.tier === 'none') return null;
+  const ft = g.tier === 'fattail';
   const y = l.groundY + g.roofY;
   const full = l.size === 'full';
-  const tm = jackpot
-    ? [T.jackpotCrossA, T.jackpotCrossB, T.jackpotCrossC, T.jackpotCrossD]
-    : [T.crossA, T.crossB, T.crossC, T.crossD];
+  const tm = ft ? [T.ftCrossA, T.ftCrossB, T.ftCrossC, T.ftCrossD] : [T.crossA, T.crossB, T.crossC, T.crossD];
   const tx = l.axisX + (l.size === 'full' ? 19 : 13);
   const w = full ? 57 : l.w - tx;
   return (
@@ -548,7 +546,7 @@ function Stamp({ l, geos }: { l: SkylineLayout; geos: Array<TowerGeometry | null
     const h = Math.max(top(i), top(i + 1));
     const near =
       Math.max(top(i - 1), top(i + 2)) * 0.1 +
-      (geos[i - 1]?.tier === 'jackpot' || geos[i + 2]?.tier === 'jackpot' ? 400 * l.u : 0);
+      (geos[i - 1]?.tier === 'fattail' || geos[i + 2]?.tier === 'fattail' ? 400 * l.u : 0);
     if (h + near < low) {
       low = h + near;
       best = i;
@@ -556,8 +554,8 @@ function Stamp({ l, geos }: { l: SkylineLayout; geos: Array<TowerGeometry | null
   }
   const mini = l.size === 'mini';
   const full = l.size === 'full';
-  // Out of the coloured sky of a Jackpot next door.
-  const shy = geos[best - 1]?.tier === 'jackpot' ? 0.36 : geos[best + 2]?.tier === 'jackpot' ? -0.36 : 0;
+  // Out of the coloured sky of a Fat Tail next door.
+  const shy = geos[best - 1]?.tier === 'fattail' ? 0.36 : geos[best + 2]?.tier === 'fattail' ? -0.36 : 0;
   const s = full ? Math.min(1, l.P / 140) : 0.5;
   // And clear of the figures on the axis.
   const x = Math.min((l.cx[best]! + l.cx[best + 1]!) / 2 + shy * l.P, l.axisX - 108 * s);
@@ -586,7 +584,7 @@ function Stamp({ l, geos }: { l: SkylineLayout; geos: Array<TowerGeometry | null
   return (
     <g transform={`translate(${x} ${y}) rotate(-5) scale(${s})`}>
       <g>
-        {/* On a scrap of clean paper: the sky of a Jackpot may be right behind it. */}
+        {/* On a scrap of clean paper: the sky of a Fat Tail may be right behind it. */}
         <rect x={-92} y={-21} width={184} height={40} fill={PAPER} fillOpacity={0.9} stroke={red} strokeWidth={2.2} />
         <rect x={-88} y={-17} width={176} height={32} fill="none" stroke={red} strokeWidth={0.8} />
         <text y={7} textAnchor="middle" fontFamily={MONO} fontSize={23} fontWeight={600} letterSpacing="5" fill={red}>

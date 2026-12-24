@@ -56,23 +56,23 @@ function place(
 /** Every position a label may take, best first. */
 export function labelOptions(g: TowerGeometry, size: LabelSize): LabelPlace[] {
   const name = TIERS[g.tier].name;
-  if (g.tier === 'miss') {
+  if (g.tier === 'none') {
     if (size === 'compact') return [place(g, size, [], 0, 'middle', -17)];
     // The site board carries the name; the figure stands on it.
     const p = place(g, size, [], 0, 'middle', -46);
-    return [{ ...p, box: { ...p.box, x0: -24, x1: 24, y1: -20 } }];
+    return [{ ...p, box: { ...p.box, x0: -33, x1: 33, y1: -20 } }];
   }
-  const jackpot = g.tier === 'jackpot';
+  const ft = g.tier === 'fattail';
   if (size === 'compact') {
-    return jackpot
-      ? // Beside the spire, and one line higher when jackpots stand side by side.
+    return ft
+      ? // Beside the spire, and one line higher when Fat Tails stand side by side.
         [5, 22].flatMap((up) => [
           place(g, size, [], -7, 'end', g.roofY - up),
           place(g, size, [], 9, 'start', g.roofY - up),
         ])
       : [place(g, size, [], 0, 'middle', g.topY - 5)];
   }
-  if (jackpot) {
+  if (ft) {
     const off = 11 + 35 * g.u ** 0.5;
     const y = g.roofY - 6;
     // Higher up the spire when a tall neighbour's label or the axis is in the way.
@@ -88,11 +88,11 @@ export function labelOptions(g: TowerGeometry, size: LabelSize): LabelPlace[] {
   const one = place(g, size, [name], 0, 'middle', y);
   if (split.length === 1) return [one];
   const two = place(g, size, split, 0, 'middle', y);
-  return [one, two];
+  return g.pitch < 120 && name.length > 10 ? [two] : [one, two];
 }
 
 /** Where a tower starts to be in the way. A spire is a hairline: lettering may stand beside it. */
-const roofTop = (g: TowerGeometry) => (g.tier === 'jackpot' ? g.roofY : g.topY);
+const roofTop = (g: TowerGeometry) => (g.tier === 'fattail' ? g.roofY : g.topY);
 
 const moved = (b: Box, x: number, y: number): Box => ({ x0: b.x0 + x, x1: b.x1 + x, y0: b.y0 + y, y1: b.y1 + y });
 

@@ -40,7 +40,7 @@ async function boot(options: FakeOptions = {}) {
 
 /** A daily run in prompt 4, 10 s into the clock. */
 const inRound = (options: FakeOptions = {}) =>
-  boot({ done: ['rare', 'miss', 'obvious'], open: { elapsedMs: 10_000 }, ...options });
+  boot({ done: ['edge', 'none', 'consensus'], open: { elapsedMs: 10_000 }, ...options });
 
 async function type(game: GameController, text: string) {
   game.setInput(text);
@@ -101,7 +101,7 @@ describe('a daily run', () => {
   });
 
   it('stays on the screen with an error when a start fails, and does not create a second practice run', async () => {
-    const { game, state, server } = await boot({ done: ['rare', 'rare', 'rare', 'rare', 'rare', 'rare', 'rare'] });
+    const { game, state, server } = await boot({ done: ['edge', 'edge', 'edge', 'edge', 'edge', 'edge', 'edge'] });
     server.fault = (r) => (r.path.endsWith('/start') ? 'network' : undefined);
     game.practice();
     await flush();
@@ -140,7 +140,7 @@ describe('answering', () => {
     });
     game.submitOption('Port Louis');
     await flush();
-    expect(resultOf(state())).toMatchObject({ tier: 'veryrare', typed: 'Port Louis' });
+    expect(resultOf(state())).toMatchObject({ tier: 'darkpool', typed: 'Port Louis' });
   });
 
   it.each(['   ', '\u200b\u200b', ' \u200d\ufeff\u3164'])(
@@ -226,7 +226,7 @@ describe('zero', () => {
     game.setInput('Vaduz');
     await flush(15_000);
     expect(answers(server)).toEqual([{ text: 'Vaduz', final: true, attemptId: expect.any(String) }]);
-    expect(resultOf(state())).toMatchObject({ tier: 'veryrare' });
+    expect(resultOf(state())).toMatchObject({ tier: 'darkpool' });
   });
 
   it.each([
@@ -239,7 +239,7 @@ describe('zero', () => {
     expect(sent(server, '/close')).toHaveLength(1);
     expect(answers(server).filter((a) => a.final)).toHaveLength(0);
     expect(state()).toMatchObject({ phase: 'reveal', animating: true });
-    expect(resultOf(state())).toMatchObject({ tier: 'miss', reason: 'timeout' });
+    expect(resultOf(state())).toMatchObject({ tier: 'none', reason: 'timeout' });
   });
 
   it('waits for an answer in flight, then settles once', async () => {
@@ -357,21 +357,21 @@ describe('returning', () => {
   });
 
   it('shows the settled reveal between rounds', async () => {
-    const { state } = await boot({ done: ['rare', 'miss'] });
+    const { state } = await boot({ done: ['edge', 'none'] });
     expect(state()).toMatchObject({ phase: 'reveal', animating: false, round: 1 });
   });
 
   it('shows results when today is finished', async () => {
-    const { game, state } = await boot({ done: ['rare', 'rare', 'rare', 'rare', 'rare', 'rare', 'rare'] });
+    const { game, state } = await boot({ done: ['edge', 'edge', 'edge', 'edge', 'edge', 'edge', 'edge'] });
     expect(state()).toMatchObject({ phase: 'results', alreadyPlayed: true });
     const sheet = await game.loadSheet(1);
     expect(sheet.answers).toHaveLength(118);
-    expect(sheet.answers[0]!.tier).toBe('jackpot');
+    expect(sheet.answers[0]!.tier).toBe('fattail');
     expect(game.loadSheet(1)).toBe(game.loadSheet(1));
   });
 
   it('prefers an unfinished practice run and leads back to today', async () => {
-    const { game, state } = await boot({ mode: 'practice', done: ['rare', 'rare', 'rare', 'rare', 'rare', 'rare'] });
+    const { game, state } = await boot({ mode: 'practice', done: ['edge', 'edge', 'edge', 'edge', 'edge', 'edge'] });
     expect(state()).toMatchObject({ phase: 'reveal', round: 5 });
     expect(modeOf(state())).toBe('practice');
     await flush(400);
@@ -398,7 +398,7 @@ describe('returning', () => {
   });
 
   it('flags the new day on results', async () => {
-    const { state } = await boot({ done: ['rare', 'rare', 'rare', 'rare', 'rare', 'rare', 'rare'] });
+    const { state } = await boot({ done: ['edge', 'edge', 'edge', 'edge', 'edge', 'edge', 'edge'] });
     await flush(nextResetAt(T0) - T0 + 100);
     expect(state()).toMatchObject({ phase: 'results', newDay: true });
   });
@@ -437,7 +437,7 @@ describe('network trouble', () => {
     window.dispatchEvent(new Event('online'));
     await flush();
     expect(state()).toMatchObject({ phase: 'reveal', animating: true, net: 'ok' });
-    expect(resultOf(state())?.tier).toBe('miss');
+    expect(resultOf(state())?.tier).toBe('none');
   });
 
   it('keeps the banner while RETRY is on its way, and lets Enter press it', async () => {
@@ -471,7 +471,7 @@ describe('network trouble', () => {
     await flush(15_000);
     server.fault = undefined;
     await flush(1_000);
-    expect(resultOf(state())?.tier).toBe('uncommon');
+    expect(resultOf(state())?.tier).toBe('offindex');
   });
 
   it('follows the server when another tab has moved on', async () => {
@@ -512,7 +512,7 @@ describe('network trouble', () => {
 });
 
 describe('a sheet that is gone', () => {
-  const FINISHED = { done: ['rare', 'rare', 'rare', 'rare', 'rare', 'rare', 'rare'] } satisfies FakeOptions;
+  const FINISHED = { done: ['edge', 'edge', 'edge', 'edge', 'edge', 'edge', 'edge'] } satisfies FakeOptions;
 
   it.each(['submit', 'next', 'retry'] as const)('says so after %s', async (action) => {
     const { game, state, server, input } = await inRound();
@@ -584,7 +584,7 @@ describe('view and share', () => {
     const { state } = await inRound();
     const towers = skylineTowers(state());
     expect(towers.map((t) => t.state)).toEqual(['built', 'built', 'built', 'active', 'empty', 'empty', 'empty']);
-    expect(towers[1]).toMatchObject({ tier: 'miss', caption: 'Miss' });
+    expect(towers[1]).toMatchObject({ tier: 'none', caption: 'No Fill' });
     expect(averageProfit(state().run)).toBeCloseTo(700 / 3);
     expect(averageProfit(null)).toBeNull();
   });
@@ -596,7 +596,7 @@ describe('view and share', () => {
   });
 
   it('writes the share text', async () => {
-    const { state } = await boot({ done: ['uncommon', 'obvious', 'rare', 'miss', 'veryrare', 'popular', 'jackpot'] });
+    const { state } = await boot({ done: ['offindex', 'consensus', 'edge', 'none', 'darkpool', 'crowded', 'fattail'] });
     const run = state().run!;
     expect(shareText(run, 'https://example.test')).toBe(
       'QUANTILLION No. 12\n$3,000 profit · Contrarian\n▃▁▅·▇▂█\nhttps://example.test',
@@ -665,7 +665,7 @@ describe('lab', () => {
   it.each(LAB_STATES)('reaches and holds %s', async (name) => {
     const game = await lab(`?state=${name}`);
     expect(game.getState()).toMatchObject(expected(name));
-    const tier = /^reveal-(miss|obvious|popular|uncommon|rare|veryrare|jackpot)$/.exec(name)?.[1];
+    const tier = /^reveal-(none|consensus|crowded|offindex|edge|darkpool|fattail)$/.exec(name)?.[1];
     if (tier) expect(resultOf(game.getState())?.tier).toBe(tier);
     if (name === 'reveal-alias') {
       const result = resultOf(game.getState())!;
@@ -682,7 +682,7 @@ describe('lab', () => {
   });
 
   it('plays on from a frozen state', async () => {
-    const game = await lab('?state=reveal-rare&settled=1&data=1');
+    const game = await lab('?state=reveal-edge&settled=1&data=1');
     expect(game.getState()).toMatchObject({ animating: false });
     expect(resultOf(game.getState())?.tally).toEqual({ count: 12, total: 240 });
     game.advance();

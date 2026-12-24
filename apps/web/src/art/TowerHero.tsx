@@ -57,13 +57,11 @@ export function TowerHero(p: TowerHeroProps) {
 
   const levels = [...SCORING_TIER_IDS].reverse().map((id) => TIERS[id].profit);
   const ys = spread(levels.map((b) => ({ y: gy - b * u, gap: 12 })));
-  const jackpot = p.tier === 'jackpot';
-  const tm = jackpot
-    ? [T.jackpotCrossA, T.jackpotCrossB, T.jackpotCrossC, T.jackpotCrossD]
-    : [T.crossA, T.crossB, T.crossC, T.crossD];
+  const ft = p.tier === 'fattail';
+  const tm = ft ? [T.ftCrossA, T.ftCrossB, T.ftCrossC, T.ftCrossD] : [T.crossA, T.crossB, T.crossC, T.crossD];
   const ry = gy + g.roofY;
-  // Figure and name need 45 px above the roof. A small Jackpot has less: then the figure alone, in the small size.
-  const label = jackpot && ry < 45 ? 'compact' : 'hero';
+  // Figure and name need 45 px above the roof. A small Fat Tail has less: then the figure alone, in the small size.
+  const label = ft && ry < 45 ? 'compact' : 'hero';
   return (
     // The sky may spill sideways to the edge of the parent, never past it (no horizontal scroll).
     <div className="q-art" style={{ width: '100%', overflowX: 'clip', overflowY: 'visible' }}>
@@ -105,9 +103,9 @@ export function TowerHero(p: TowerHeroProps) {
               </text>
             ))}
           </g>
-          {!jackpot && (
+          {!ft && (
             <path
-              d={`M${cx} ${ry + (g.topY - g.roofY) - (g.tier === 'miss' ? 80 : 52)}V${y100 - 8}`}
+              d={`M${cx} ${ry + (g.topY - g.roofY) - (g.tier === 'none' ? 80 : 52)}V${y100 - 8}`}
               stroke={PENCIL}
               strokeWidth={0.8}
               strokeDasharray="12 3 2 3"

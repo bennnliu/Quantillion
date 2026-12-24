@@ -36,10 +36,11 @@ describe('MemoryStore', () => {
       'x',
       [],
       {},
-      // The preview before profit was counted in dollars.
+      // Previews with other units or tier ids.
       { v: 1, runs: [], meta: {}, tallies: {}, histograms: {} },
-      { v: 2, runs: [null], meta: {}, tallies: {}, histograms: {} },
-      { v: 2, runs: [], meta: {}, tallies: { q: null }, histograms: {} },
+      { v: 2, runs: [], meta: {}, tallies: {}, histograms: {} },
+      { v: 3, runs: [null], meta: {}, tallies: {}, histograms: {} },
+      { v: 3, runs: [], meta: {}, tallies: { q: null }, histograms: {} },
     ];
     for (const snapshot of bad) expect(s.importSnapshot(snapshot)).toBe(false);
     expect(await s.getRun(run.guestId, run.runId)).toEqual(run);

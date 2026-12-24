@@ -44,11 +44,11 @@ test('2. a full daily run by touch at 390 × 844', async ({ page, game }) => {
       await game.input.fill('Nomurra');
       await game.submitButton.tap();
       await page.getByRole('button', { name: 'Confirm' }).tap();
-      await game.expectVerdict('Rare', 'Nomura', 600);
+      await game.expectVerdict('Edge', 'Nomura', 600);
     } else {
-      await game.input.fill(promptAt(round).rare);
+      await game.input.fill(promptAt(round).edge);
       await game.submitButton.tap();
-      await game.expectVerdict('Rare', promptAt(round).rare, 600);
+      await game.expectVerdict('Edge', promptAt(round).edge, 600);
     }
     const next = round < 6 ? game.nextButton : game.resultsButton;
     // The focus leaves the input, so the keyboard closes.

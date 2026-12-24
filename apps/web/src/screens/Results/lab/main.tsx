@@ -25,15 +25,15 @@ function padded(actions: GameActions): GameActions {
           ...sheet.answers,
           ...Array.from({ length: extra }, (_, i) => ({
             display: `Åccepted answer ${i + 1}`,
-            tier: 'veryrare' as const,
-            profit: TIERS.veryrare.profit,
+            tier: 'darkpool' as const,
+            profit: TIERS.darkpool.profit,
             ...(sheet.total === null ? {} : { count: i % 7 }),
           })),
         ].sort((a, b) => b.profit - a.profit);
         return {
           ...sheet,
           answers,
-          tierCounts: { ...sheet.tierCounts, veryrare: sheet.tierCounts.veryrare + extra },
+          tierCounts: { ...sheet.tierCounts, darkpool: sheet.tierCounts.darkpool + extra },
         };
       };
     },

@@ -74,16 +74,16 @@
   font-size: 13px;
 }
 
-/* Wide but low, or narrower than the legend: the band closes up. */
+/* Narrower than the legend: the band closes up, so that both of its ends stay in sight. */
 @media (min-width: 768px) and (max-width: 999.98px) {
-  .landing-lead .q-legend {
-    grid-template-columns: repeat(3, auto);
+  .landing-lead .q-legend__item {
+    grid-template-columns: 20px auto;
+    column-gap: 6px;
+    padding: 5px 6px;
   }
-  .landing-lead .q-legend__item:nth-child(3n + 1) {
-    border-left: 0;
-  }
-  .landing-lead .q-legend__item:nth-child(n + 4) {
-    border-top: 1px solid var(--grid-major);
+  .landing-lead .q-legend svg {
+    width: 20px;
+    height: 20px;
   }
 }
 
@@ -230,6 +230,15 @@
   height: 1px;
   overflow: hidden;
   clip-path: inset(50%);
+}
+/* The word goes below its figure. */
+[data-layout="keyboard"] .landing-lead .q-legend__profit,
+[data-layout="phone"] .landing-lead:not([data-fit="0"], [data-fit="1"], [data-fit="2"]) .q-legend__profit {
+  text-align: center;
+}
+[data-layout="keyboard"] .landing-lead .q-legend__end,
+[data-layout="phone"] .landing-lead:not([data-fit="0"], [data-fit="1"], [data-fit="2"]) .q-legend__end {
+  display: block;
 }
 [data-layout="keyboard"]
   .landing-lead:is([data-fit="5"], [data-fit="6"], [data-fit="7"], [data-fit="8"], [data-fit="9"])

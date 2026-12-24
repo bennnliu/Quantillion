@@ -4,9 +4,9 @@ import { MemoryStore } from '@quantillion/api/store/memory';
 import { createContentRepo } from '@quantillion/content';
 import bundle from 'virtual:content-bundle';
 
-// Raise the number when the shape or the unit of a saved run changes (2: profit in dollars).
+// Raise the number when the shape or the unit of a saved run changes (3: profit in dollars, the original tier ids).
 // A new content version starts a new save too: old runs may name prompts that no longer exist.
-const SAVE_KEY = `quantillion:standalone:2:${bundle.version}`;
+const SAVE_KEY = `quantillion:standalone:3:${bundle.version}`;
 const KEEP_RUNS = 12;
 
 /** null when storage is blocked (sandboxed frame, privacy settings): the game then lives in memory. */

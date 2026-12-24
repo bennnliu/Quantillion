@@ -115,7 +115,7 @@ export function validatePrompt(id: string, raw: unknown, options: ValidateOption
       add(
         'warn',
         'FACT_SOURCES',
-        `"notes" holds ${factUrls.size} URL(s); put the two independent sources for the Jackpot fact there.`,
+        `"notes" holds ${factUrls.size} URL(s); put the two independent sources for the Fat Tail fact there.`,
       );
     }
   }
@@ -143,16 +143,16 @@ function checkTiers(prompt: PromptData, counts: TierCounts, total: number, add: 
     const found = jackpots.length
       ? `found ${jackpots.length}: ${jackpots.map((a) => q(a.display)).join(', ')}`
       : 'found none';
-    add('error', 'JACKPOT_COUNT', `Exactly one answer must have tier "jackpot"; ${found}.`);
+    add('error', 'JACKPOT_COUNT', `Exactly one answer must have tier "fattail"; ${found}.`);
   }
   for (const a of prompt.answers) {
     if (a.tier === JACKPOT_TIER && !a.fact)
-      add('error', 'JACKPOT_FACT', `${q(a.display)} is the Jackpot and needs a "fact".`);
+      add('error', 'JACKPOT_FACT', `${q(a.display)} is the Fat Tail and needs a "fact".`);
     if (a.tier !== JACKPOT_TIER && a.fact) {
       add(
         'error',
         'FACT_NOT_ALLOWED',
-        `${q(a.display)} has a "fact" but tier "${a.tier}"; only the Jackpot may have one.`,
+        `${q(a.display)} has a "fact" but tier "${a.tier}"; only the Fat Tail may have one.`,
       );
     }
   }
@@ -162,30 +162,30 @@ function checkTiers(prompt: PromptData, counts: TierCounts, total: number, add: 
       add(
         'warn',
         'JACKPOT_LENGTH',
-        `The Jackpot ${q(a.display)} has no form of ${MAX_JACKPOT_WORDS} words or fewer; add a short alias.`,
+        `The Fat Tail ${q(a.display)} has no form of ${MAX_JACKPOT_WORDS} words or fewer; add a short alias.`,
       );
     }
   }
 
-  if (counts.obvious < 3) {
+  if (counts.consensus < 3) {
     add(
       'error',
-      'OBVIOUS_COUNT',
-      `${counts.obvious} answer(s) have tier "obvious"; at least 3 are needed (aim for 4 to 10).`,
+      'CONSENSUS_COUNT',
+      `${counts.consensus} answer(s) have tier "consensus"; at least 3 are needed (aim for 4 to 10).`,
     );
-  } else if (counts.obvious < 4 || counts.obvious > 10) {
-    add('warn', 'OBVIOUS_BAND', `${counts.obvious} answers have tier "obvious"; the usual band is 4 to 10.`);
+  } else if (counts.consensus < 4 || counts.consensus > 10) {
+    add('warn', 'CONSENSUS_BAND', `${counts.consensus} answers have tier "consensus"; the usual band is 4 to 10.`);
   }
-  if (counts.popular > 4)
-    add('warn', 'POPULAR_BAND', `${counts.popular} answers have tier "popular"; the usual band is 0 to 4.`);
-  if (counts.veryrare < total * 0.25) {
+  if (counts.crowded > 4)
+    add('warn', 'CROWDED_BAND', `${counts.crowded} answers have tier "crowded"; the usual band is 0 to 4.`);
+  if (counts.darkpool < total * 0.25) {
     add(
       'error',
-      'VERYRARE_SHARE',
-      `${counts.veryrare} of ${total} answers (${pct(counts.veryrare, total)}) are Very rare; at least 25% are needed. Add tail answers or drop "tier" from some.`,
+      'DARKPOOL_SHARE',
+      `${counts.darkpool} of ${total} answers (${pct(counts.darkpool, total)}) are Dark Pool; at least 25% are needed. Add tail answers or drop "tier" from some.`,
     );
   }
-  const band = (tier: 'uncommon' | 'rare', low: number, high: number) => {
+  const band = (tier: 'offindex' | 'edge', low: number, high: number) => {
     const n = counts[tier];
     if (n < total * low || n > total * high) {
       add(
@@ -195,8 +195,8 @@ function checkTiers(prompt: PromptData, counts: TierCounts, total: number, add: 
       );
     }
   };
-  band('uncommon', 0.08, 0.25);
-  band('rare', 0.1, 0.35);
+  band('offindex', 0.08, 0.25);
+  band('edge', 0.1, 0.35);
 }
 
 function checkSurfaces(prompt: PromptData, add: Add): void {
@@ -264,7 +264,7 @@ function checkAmbiguous(prompt: PromptData, add: Add): void {
       add(
         'error',
         'AMBIGUOUS_JACKPOT',
-        `Ambiguous ${q(e.text)} lists the Jackpot ${q(jackpot.display)}, which would name it. Remove it from the entry.`,
+        `Ambiguous ${q(e.text)} lists the Fat Tail ${q(jackpot.display)}, which would name it. Remove it from the entry.`,
       );
     }
     if (e.answers.length > MAX_AMBIGUOUS_OPTIONS) {
@@ -340,7 +340,7 @@ function checkIndex(prompt: PromptData, add: Add): void {
         add(
           i.level,
           jackpot ? 'JACKPOT_NEAR_NEIGHBOUR' : i.code,
-          `"${i.keyA}" ${holder(i.a, i.keyA)} and "${i.keyB}" ${holder(i.b, i.keyB)} are a typo apart${jackpot ? '; pick another Jackpot if the other answer is common' : ''}.`,
+          `"${i.keyA}" ${holder(i.a, i.keyA)} and "${i.keyB}" ${holder(i.b, i.keyB)} are a typo apart${jackpot ? '; pick another Fat Tail if the other answer is common' : ''}.`,
         );
         break;
       }

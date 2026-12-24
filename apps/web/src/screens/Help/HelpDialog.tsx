@@ -64,7 +64,7 @@ export function HelpDialog({ game }: { game: GameState; actions: GameActions }) 
             <li key={rule}>{rule}</li>
           ))}
         </ol>
-        <TierLegend />
+        <TierLegend lines />
         <p>Profit is play money: it is simply your score. A perfect sheet makes {formatMoney(MAX_PROFIT)}.</p>
         <p>Tiers are set by our editors, not by live voting. Counts of players, where shown, are real.</p>
         {game.config.standalone ? (

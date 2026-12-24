@@ -248,7 +248,7 @@ function accepted(
       reason: 'accepted',
       answerId: answer.id,
       display: answer.display,
-      fact: answer.tier === 'jackpot' ? (answer.fact ?? null) : null,
+      fact: answer.tier === 'fattail' ? (answer.fact ?? null) : null,
       typed: typed ?? answer.display,
       viaSuggestion: typed === null,
       elapsedMs: Math.max(0, Math.min(cfg.roundMs, now - round.startsAt!)),
@@ -265,7 +265,7 @@ function timedOut(round: RoundRecord, resolvedAt: number): RoundRecord {
     status: 'done',
     suggestion: null,
     result: {
-      tier: 'miss',
+      tier: 'none',
       profit: 0,
       reason: 'timeout',
       answerId: null,
@@ -275,7 +275,7 @@ function timedOut(round: RoundRecord, resolvedAt: number): RoundRecord {
       viaSuggestion: false,
       elapsedMs: null,
       attempts: round.attempts,
-      seed: hash8(`${round.promptId}:miss`),
+      seed: hash8(`${round.promptId}:none`),
       resolvedAt,
     },
   };

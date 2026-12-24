@@ -19,9 +19,9 @@ vi.stubGlobal(
 const result = (tier: TierId, more: Partial<RoundResult> = {}): RoundResult => ({
   tier,
   profit: TIERS[tier].profit,
-  reason: tier === 'miss' ? 'timeout' : 'accepted',
-  answer: tier === 'miss' ? null : { display: 'Kyiv' },
-  typed: tier === 'miss' ? null : 'kyiv',
+  reason: tier === 'none' ? 'timeout' : 'accepted',
+  answer: tier === 'none' ? null : { display: 'Kyiv' },
+  typed: tier === 'none' ? null : 'kyiv',
   viaSuggestion: false,
   elapsedMs: 5000,
   attempts: 1,
@@ -58,26 +58,26 @@ afterEach(() => {
 
 describe('keys and taps', () => {
   it('takes the focus at once', () => {
-    show(state(result('rare')));
+    show(state(result('edge')));
     expect(document.activeElement).toBe(next());
   });
 
   it.each(['Enter', ' ', 'a'])('one press of "%s" while building calls advance once', async (key) => {
-    show(state(result('rare')));
+    show(state(result('edge')));
     await userEvent.keyboard(key === ' ' ? '[Space]' : key === 'Enter' ? '{Enter}' : key);
     expect(actions.advance).toHaveBeenCalledExactlyOnceWith(false);
   });
 
   it('a press that finished the build does not also move on when the key comes up', () => {
-    const { rerender } = show(state(result('rare')));
+    const { rerender } = show(state(result('edge')));
     fireEvent.keyDown(next(), { key: ' ' });
-    rerender(<RevealPanel game={state(result('rare'), { animating: false })} actions={actions} />);
+    rerender(<RevealPanel game={state(result('edge'), { animating: false })} actions={actions} />);
     expect(fireEvent.keyUp(next(), { key: ' ' })).toBe(false);
     expect(actions.advance).toHaveBeenCalledTimes(1);
   });
 
   it('swallows a second Enter in the first 400 ms', () => {
-    show(state(result('rare')), 0);
+    show(state(result('edge')), 0);
     const press = createEvent.keyDown(next(), { key: 'Enter' });
     Object.defineProperty(press, 'timeStamp', { value: performance.now() });
     expect(fireEvent(next(), press)).toBe(false);
@@ -85,13 +85,13 @@ describe('keys and taps', () => {
   });
 
   it('reports a held Enter as a repeat and stops the native click', () => {
-    show(state(result('rare')));
+    show(state(result('edge')));
     expect(fireEvent.keyDown(next(), { key: 'Enter', repeat: true })).toBe(false);
     expect(actions.advance).toHaveBeenCalledExactlyOnceWith(true);
   });
 
   it('once settled only Enter and Space move on, from anywhere on the page', () => {
-    show(state(result('rare'), { animating: false }));
+    show(state(result('edge'), { animating: false }));
     fireEvent.keyDown(document.body, { key: 'x' });
     expect(actions.advance).not.toHaveBeenCalled();
     fireEvent.keyDown(document.body, { key: 'Enter' });
@@ -100,7 +100,7 @@ describe('keys and taps', () => {
   });
 
   it('leaves Tab, ?, shortcuts, other controls and dialogs alone', () => {
-    show(state(result('rare')));
+    show(state(result('edge')));
     for (const init of [{ key: 'Tab' }, { key: '?' }, { key: 'Shift' }, { key: 'r', ctrlKey: true }])
       fireEvent.keyDown(document.body, init);
     const dialog = document.createElement('dialog');
@@ -109,7 +109,7 @@ describe('keys and taps', () => {
     fireEvent.keyDown(document.body, { key: 'Enter' });
     dialog.remove();
     cleanup();
-    show(state(result('rare'), { animating: false }));
+    show(state(result('edge'), { animating: false }));
     const other = document.createElement('button');
     document.body.append(other);
     fireEvent.keyDown(other, { key: 'Enter' });
@@ -122,23 +122,23 @@ describe('keys and taps', () => {
       Object.defineProperty(e, 'isPrimary', { value: true });
       fireEvent(document.body, e);
     };
-    const { rerender } = show(state(result('rare')));
+    const { rerender } = show(state(result('edge')));
     tap();
     expect(actions.advance).toHaveBeenCalledTimes(1);
-    rerender(<RevealPanel game={state(result('rare'), { animating: false })} actions={actions} />);
+    rerender(<RevealPanel game={state(result('edge'), { animating: false })} actions={actions} />);
     tap();
     expect(actions.advance).toHaveBeenCalledTimes(1);
   });
 
   it('is deaf while the next prompt is opening, then gets the focus back after a failure', () => {
-    const { rerender } = show(state(result('rare'), { animating: false }));
-    const starting = state(result('rare'), { animating: false, phase: 'starting', startingFrom: 'reveal' });
+    const { rerender } = show(state(result('edge'), { animating: false }));
+    const starting = state(result('edge'), { animating: false, phase: 'starting', startingFrom: 'reveal' });
     rerender(<RevealPanel game={starting} actions={actions} />);
     fireEvent.keyDown(next(), { key: 'Enter' });
     fireEvent.click(next());
     expect(actions.advance).not.toHaveBeenCalled();
     next().blur();
-    rerender(<RevealPanel game={state(result('rare'), { animating: false, error: 'start' })} actions={actions} />);
+    rerender(<RevealPanel game={state(result('edge'), { animating: false, error: 'start' })} actions={actions} />);
     expect(document.activeElement).toBe(next());
     expect(screen.getByRole('alert').textContent).toBe("Couldn't open the prompt. Try again.");
   });
@@ -147,20 +147,22 @@ describe('keys and taps', () => {
 describe('verdict', () => {
   it('announces the result once', () => {
     vi.useFakeTimers();
-    show(state(result('rare')));
+    show(state(result('edge')));
     act(() => void vi.advanceTimersByTime(200));
-    expect(screen.getByRole('status').textContent).toBe('Kyiv. Rare. Plus 600 dollars. Total 1,140 dollars.');
+    expect(screen.getByRole('status').textContent).toBe(
+      'Kyiv. Edge. Few people think of this one. Plus 600 dollars. Total 1,140 dollars.',
+    );
   });
 
   it('ends the build by itself when no drawing reports back', () => {
     vi.useFakeTimers();
-    show(state(result('miss')));
+    show(state(result('none')));
     act(() => void vi.advanceTimersByTime(1500));
     expect(actions.revealDone).toHaveBeenCalled();
   });
 
   it('shows alias, real counts and the fact, and the last button', () => {
-    const r = result('jackpot', {
+    const r = result('fattail', {
       typed: 'Kiev',
       answer: { display: 'Kyiv', fact: 'It has a very deep metro.' },
       tally: { count: 12, total: 2400 },
@@ -174,7 +176,7 @@ describe('verdict', () => {
 
   it('never cuts what the player typed', () => {
     const typed = 'michigan consumer sentiment';
-    const r = result('uncommon', { typed, answer: { display: 'University of Michigan Consumer Sentiment' } });
+    const r = result('offindex', { typed, answer: { display: 'University of Michigan Consumer Sentiment' } });
     const { container } = show(state(r, { animating: false }));
     const note = container.querySelector('.rv-alias')!;
     expect(note.textContent).toBe(`“${typed}” counts as University of Michigan Consumer Sentiment.`);
@@ -189,7 +191,7 @@ describe('verdict', () => {
   });
 
   it('marks $0, $1,000 and the score on the scale', () => {
-    const { container } = show(state(result('rare'), { animating: false }));
+    const { container } = show(state(result('edge'), { animating: false }));
     const scale = container.querySelector('.rv-reading')!;
     expect(scale.firstElementChild!.textContent).toBe('$0');
     expect(scale.lastElementChild!.textContent).toBe('$1,000');
@@ -197,13 +199,13 @@ describe('verdict', () => {
   });
 
   it('a miss is stated plainly', () => {
-    const { container } = show(state(result('miss'), { animating: false }));
+    const { container } = show(state(result('none'), { animating: false }));
     expect(container.textContent).toContain('The clock closed before an answer landed.');
     expect(container.textContent).not.toContain('counts as');
   });
 
   it('case, accents and spacing are not another name', () => {
-    const alias = (typed: string, display: string) => aliasOf(result('rare', { typed, answer: { display } }));
+    const alias = (typed: string, display: string) => aliasOf(result('edge', { typed, answer: { display } }));
     expect(alias('  asuncion ', 'Asunción')).toBeNull();
     expect(alias('hurdy gurdy', 'Hurdy-gurdy')).toBeNull();
     expect(alias('C', 'C++')).toBe('C');

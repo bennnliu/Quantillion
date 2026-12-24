@@ -37,8 +37,8 @@ export function sizeCanvas(
  * running build is no larger than this, so a frame costs the size of a tower and not the size of the window.
  */
 export function towerArea({ g, x, y }: Placed, l: { w: number; h: number }, bleed: number) {
-  // The coloured sky of a Jackpot is wider than its tower (paintBloom).
-  const sky = g.tier === 'jackpot' ? clamp(-g.roofY * 0.41, 34, 150) * 1.9 : 0;
+  // The coloured sky of a Fat Tail is wider than its tower (paintBloom).
+  const sky = g.tier === 'fattail' ? clamp(-g.roofY * 0.41, 34, 150) * 1.9 : 0;
   const x0 = Math.floor(x - Math.max(sky, -g.left + 46));
   const y0 = Math.floor(Math.max(-bleed, y + g.roofY - Math.max(sky, 46)));
   return { x: x0, y: y0, w: Math.ceil(x + Math.max(sky, g.right + 46)) - x0, h: Math.ceil(Math.min(l.h, y + 28)) - y0 };
@@ -62,7 +62,7 @@ export function paintStatic(ctx: CanvasRenderingContext2D, list: readonly Placed
 }
 
 function lit(ctx: CanvasRenderingContext2D, p: Placed, on: (i: number, n: number) => number) {
-  if (p.g.tier !== 'jackpot') return;
+  if (p.g.tier !== 'fattail') return;
   ctx.save();
   ctx.translate(p.x, p.y);
   paintLit(ctx, p.g, on);
@@ -79,7 +79,7 @@ export function paintRising(
   washB: number = T.washB,
 ) {
   const { g } = p;
-  if (g.tier === 'jackpot') {
+  if (g.tier === 'fattail') {
     const b = ease(span(t, T.bloomA, T.bloomB));
     if (b > 0) {
       ctx.save();

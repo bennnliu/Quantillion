@@ -5,7 +5,7 @@ export interface SkylineTower {
   /** 0..6 */
   index: number;
   state: TowerState;
-  /** Set when built (includes 'miss' for a vacant lot). */
+  /** Set when built (includes 'none' for a vacant lot). */
   tier?: TierId;
   seed?: string;
   /** Canonical answer for the plot caption and alt text. */

@@ -163,13 +163,13 @@ interface Row {
   tier: TierId;
 }
 const ROWS: Row[] = [
-  { prompt: 'A fruit', answer: 'Mangosteen', tier: 'rare' },
-  { prompt: 'A river that flows through more than one country', answer: 'Zambezi', tier: 'uncommon' },
-  { prompt: 'A chemical element', answer: 'Gold', tier: 'obvious' },
-  { prompt: 'A bank', answer: 'No answer', tier: 'miss' },
-  { prompt: 'A language', answer: 'Basque', tier: 'popular' },
-  { prompt: 'A Greek letter', answer: 'Xi', tier: 'veryrare' },
-  { prompt: 'A colour', answer: 'Eau de nil', tier: 'jackpot' },
+  { prompt: 'A fruit', answer: 'Mangosteen', tier: 'edge' },
+  { prompt: 'A river that flows through more than one country', answer: 'Zambezi', tier: 'offindex' },
+  { prompt: 'A chemical element', answer: 'Gold', tier: 'consensus' },
+  { prompt: 'A bank', answer: 'No answer', tier: 'none' },
+  { prompt: 'A language', answer: 'Basque', tier: 'crowded' },
+  { prompt: 'A Greek letter', answer: 'Xi', tier: 'darkpool' },
+  { prompt: 'A colour', answer: 'Eau de nil', tier: 'fattail' },
 ];
 const TierName = ({ tier }: { tier: TierId }) => (
   <span style={{ color: TIERS[tier].ink, fontWeight: 600 }}>{TIERS[tier].name}</span>
@@ -237,7 +237,7 @@ function LabDialog({ kind, onClose }: { kind: string | null; onClose: () => void
           <div style={{ display: 'grid', gap: 12 }}>
             <SearchField ref={search} label="Search answers" value={q} onChange={setQ} />
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-              {['ALL', 'Jackpot', 'Very rare', 'Rare', 'Uncommon', 'Popular', 'Obvious'].map((f, i) => (
+              {['ALL', 'Fat Tail', 'Dark Pool', 'Edge', 'Off-Index', 'Crowded Trade', 'Consensus'].map((f, i) => (
                 <Chip
                   key={f}
                   selected={filter === f}
@@ -304,7 +304,7 @@ function Sheet({ state }: { state: string }) {
     );
   }
   const reveal = state === 'reveal' || state === 'miss';
-  const tier = TIERS[state === 'miss' ? 'miss' : 'veryrare'];
+  const tier = TIERS[state === 'miss' ? 'none' : 'darkpool'];
   const typed: Record<string, string> = {
     typed: 'okavango',
     unknown: 'missisippi delta',
@@ -343,7 +343,7 @@ function Sheet({ state }: { state: string }) {
         ref={strip}
         label={PROMPT}
         mode={reveal ? 'stamped' : state === 'countdown' ? 'ready' : state === 'closed' ? 'closed' : 'live'}
-        stamp={reveal ? { text: state === 'miss' ? 'Miss' : 'Okavango', profit: tier.profit } : null}
+        stamp={reveal ? { text: state === 'miss' ? 'No Fill' : 'Okavango', profit: tier.profit } : null}
         value={typed[state] ?? ''}
         onChange={noop}
         onSubmit={noop}
@@ -420,7 +420,7 @@ export function Lab() {
             <Strip mode="stamped" stamp={{ text: 'The Hongkong and Shanghai Banking Corporation', profit: 1_000 }} />
           </Case>
           <Case name="stamped, miss">
-            <Strip mode="stamped" stamp={{ text: 'Miss', profit: 0 }} />
+            <Strip mode="stamped" stamp={{ text: 'No Fill', profit: 0 }} />
           </Case>
         </div>
       </section>
@@ -512,10 +512,10 @@ export function Lab() {
                 ALL
               </Chip>
               <Chip onClick={noop} selected={false} count={12}>
-                Rare
+                Edge
               </Chip>
               <Chip onClick={noop} disabled count={0}>
-                Obvious
+                Consensus
               </Chip>
             </div>
           </Case>
@@ -548,7 +548,7 @@ export function Lab() {
           columns={COLUMNS}
           rows={ROWS}
           rowKey={(r) => r.prompt}
-          highlight={(r) => r.tier === 'jackpot'}
+          highlight={(r) => r.tier === 'fattail'}
         />
       </section>
 
@@ -558,7 +558,7 @@ export function Lab() {
           <p className="t-prompt">{PROMPT}</p>
           <p className="t-total">430</p>
           <p className="t-profit">{formatGain(850)}</p>
-          <p className="t-verdict">{TIERS.veryrare.line}</p>
+          <p className="t-verdict">{TIERS.darkpool.line}</p>
           <p className="t-kicker">Prompt 4 of 7 · Geography</p>
           <p className="t-scope">{SCOPE}</p>
           <p className="t-hand">not your score</p>

@@ -3,10 +3,10 @@ import { expect, SHORT, test } from '../helpers/test';
 
 test.use({ serverOptions: SHORT });
 
-test('4a. an empty box at zero: a miss', async ({ page, game }) => {
+test('4a. an empty box at zero: no fill', async ({ page, game }) => {
   await game.begin();
   const requests = recordRequests(page);
-  await game.expectVerdict('Miss', 'Miss', 0);
+  await game.expectVerdict('No Fill', 'No Fill', 0);
   await expect(page.getByText('The clock closed before an answer landed.', { exact: true })).toBeVisible();
   await expect(game.nextButton).toBeFocused();
   expect(requests.filter(isClose)).toHaveLength(1);
@@ -17,16 +17,16 @@ test('4b. unsent valid text at zero is sent once and scores', async ({ page, gam
   await game.begin();
   const requests = recordRequests(page);
   await page.keyboard.type('Gamboge');
-  await game.expectVerdict('Very rare', 'Gamboge', 850);
+  await game.expectVerdict('Dark Pool', 'Gamboge', 850);
   expect(requests).toHaveLength(1);
   expect(requests[0]!.postDataJSON()).toMatchObject({ text: 'Gamboge', final: true });
 });
 
-test('4c. unsent text that is not on the sheet: a miss, nothing suggested', async ({ page, game }) => {
+test('4c. unsent text that is not on the sheet: no fill, nothing suggested', async ({ page, game }) => {
   await game.begin();
   const requests = recordRequests(page);
   await page.keyboard.type('Purpel');
-  await game.expectVerdict('Miss', null, 0);
+  await game.expectVerdict('No Fill', null, 0);
   await expect(page.getByText(/did you mean/i)).toHaveCount(0);
   await expect(page.getByText('Purple')).toHaveCount(0);
   expect(requests).toHaveLength(1);
@@ -37,7 +37,7 @@ test('4d. text that was already refused is not sent again', async ({ page, game 
   await game.say('zebra');
   await expect(game.status('“zebra” is not on this sheet.')).toBeVisible();
   const requests = recordRequests(page);
-  await game.expectVerdict('Miss', null, 0);
+  await game.expectVerdict('No Fill', null, 0);
   expect(requests.filter(isClose)).toHaveLength(1);
   expect(requests.filter(isAnswer)).toHaveLength(0);
 });
@@ -50,7 +50,7 @@ test('4e. the box is locked while the round settles', async ({ page, game }) => 
   });
   await expect(game.status('Clock closed. Settling…')).toBeVisible();
   await expect(game.input).not.toBeEditable();
-  await game.expectVerdict('Miss', null, 0);
+  await game.expectVerdict('No Fill', null, 0);
 });
 
 test('4f. a page left alone past the deadline comes back to the verdict', async ({ page, game }) => {
@@ -58,7 +58,7 @@ test('4f. a page left alone past the deadline comes back to the verdict', async 
   await page.goto('about:blank');
   await page.waitForTimeout(4_200);
   await game.open();
-  await game.expectVerdict('Miss', null, 0);
+  await game.expectVerdict('No Fill', null, 0);
   await expect(game.nextButton).toBeVisible();
 });
 
@@ -78,7 +78,7 @@ test('7g. still offline at zero: the banner, then the verdict from the server', 
   // Past the server's grace period the round is over for good.
   await expect.poll(async () => (await game.session()).daily?.current ?? null).toBeNull();
   await retry.click();
-  await game.expectVerdict('Miss', null, 0);
+  await game.expectVerdict('No Fill', null, 0);
   await expect(banner).toBeHidden();
   await game.advance();
   await game.running(1);

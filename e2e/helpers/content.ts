@@ -7,13 +7,13 @@ export const usd = (n: number) => `$${String(n).replace(/(\d)(?=(\d{3})+$)/g, '$
 
 /** Names, scores and lines as the product specification prints them (PLAN.md section 2), typed out on purpose. */
 export const TIERS = {
-  miss: { name: 'Miss', profit: 0, glyph: '·' },
-  obvious: { name: 'Obvious', profit: 100, glyph: '▁' },
-  popular: { name: 'Popular', profit: 150, glyph: '▂' },
-  uncommon: { name: 'Uncommon', profit: 300, glyph: '▃' },
-  rare: { name: 'Rare', profit: 600, glyph: '▅' },
-  veryrare: { name: 'Very rare', profit: 850, glyph: '▇' },
-  jackpot: { name: 'Jackpot', profit: 1000, glyph: '█' },
+  none: { name: 'No Fill', profit: 0, glyph: '·' },
+  consensus: { name: 'Consensus', profit: 100, glyph: '▁' },
+  crowded: { name: 'Crowded Trade', profit: 150, glyph: '▂' },
+  offindex: { name: 'Off-Index', profit: 300, glyph: '▃' },
+  edge: { name: 'Edge', profit: 600, glyph: '▅' },
+  darkpool: { name: 'Dark Pool', profit: 850, glyph: '▇' },
+  fattail: { name: 'Fat Tail', profit: 1000, glyph: '█' },
 } as const;
 export type Tier = keyof typeof TIERS;
 
@@ -21,66 +21,66 @@ export type Tier = keyof typeof TIERS;
 export const FIXTURES = [
   {
     text: 'Name a colour.',
-    obvious: 'Red',
-    popular: 'Teal',
-    uncommon: 'Pink',
-    rare: 'Magenta',
-    veryrare: 'Gamboge',
-    jackpot: 'Smaragdine',
+    consensus: 'Red',
+    crowded: 'Teal',
+    offindex: 'Pink',
+    edge: 'Magenta',
+    darkpool: 'Gamboge',
+    fattail: 'Smaragdine',
   },
   {
     text: 'Name a programming language.',
-    obvious: 'Python',
-    popular: 'Rust',
-    uncommon: 'Ruby',
-    rare: 'Kotlin',
-    veryrare: 'Erlang',
-    jackpot: 'Plankalkül',
+    consensus: 'Python',
+    crowded: 'Rust',
+    offindex: 'Ruby',
+    edge: 'Kotlin',
+    darkpool: 'Erlang',
+    fattail: 'Plankalkül',
   },
   {
     text: 'Name a bank.',
-    obvious: 'HSBC',
-    popular: 'Lehman Brothers',
-    uncommon: 'UBS',
-    rare: 'Nomura',
-    veryrare: 'Nordea',
-    jackpot: 'Monte dei Paschi di Siena',
+    consensus: 'HSBC',
+    crowded: 'Lehman Brothers',
+    offindex: 'UBS',
+    edge: 'Nomura',
+    darkpool: 'Nordea',
+    fattail: 'Monte dei Paschi di Siena',
   },
   {
     text: 'Name a letter of the Greek alphabet.',
-    obvious: 'Alpha',
-    popular: 'Omega',
-    uncommon: 'Sigma',
-    rare: 'Zeta',
-    veryrare: 'Eta',
-    jackpot: 'Xi',
+    consensus: 'Alpha',
+    crowded: 'Omega',
+    offindex: 'Sigma',
+    edge: 'Zeta',
+    darkpool: 'Eta',
+    fattail: 'Xi',
   },
   {
     text: 'Name a chemical element.',
-    obvious: 'Oxygen',
-    popular: 'Uranium',
-    uncommon: 'Silver',
-    rare: 'Bismuth',
-    veryrare: 'Hafnium',
-    jackpot: 'Praseodymium',
+    consensus: 'Oxygen',
+    crowded: 'Uranium',
+    offindex: 'Silver',
+    edge: 'Bismuth',
+    darkpool: 'Hafnium',
+    fattail: 'Praseodymium',
   },
   {
     text: 'Name a fruit.',
-    obvious: 'Apple',
-    popular: 'Dragon fruit',
-    uncommon: 'Mango',
-    rare: 'Quince',
-    veryrare: 'Loquat',
-    jackpot: 'Medlar',
+    consensus: 'Apple',
+    crowded: 'Dragon fruit',
+    offindex: 'Mango',
+    edge: 'Quince',
+    darkpool: 'Loquat',
+    fattail: 'Medlar',
   },
   {
     text: 'Name a river.',
-    obvious: 'Nile',
-    popular: 'Mekong',
-    uncommon: 'Seine',
-    rare: 'Loire',
-    veryrare: 'Pilcomayo',
-    jackpot: 'Okavango',
+    consensus: 'Nile',
+    crowded: 'Mekong',
+    offindex: 'Seine',
+    edge: 'Loire',
+    darkpool: 'Pilcomayo',
+    fattail: 'Okavango',
   },
 ] as const;
 
@@ -95,7 +95,7 @@ const BUNDLE = path.join(ROOT, 'packages/content/dist/bundle.json');
 let prompts: BundlePrompt[] | undefined;
 
 /** An answer of the real question bank, found by the prompt on screen. */
-export function realAnswer(promptText: string, tier: Tier = 'veryrare'): string {
+export function realAnswer(promptText: string, tier: Tier = 'darkpool'): string {
   if (!existsSync(BUNDLE)) throw new Error('No content bundle. Run "npm run build" first.');
   prompts ??= (JSON.parse(readFileSync(BUNDLE, 'utf8')) as { prompts: BundlePrompt[] }).prompts;
   const answer = prompts.find((p) => p.text === promptText)?.answers.find((a) => a.tier === tier);

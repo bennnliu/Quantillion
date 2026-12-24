@@ -35,12 +35,12 @@ const DEADLINE = STARTS + cfg.roundMs;
 const LIMIT = DEADLINE + cfg.graceMs;
 
 const ANSWERS: PromptData['answers'] = [
-  { id: 'dollar', display: 'US dollar', aliases: ['buck'], tier: 'obvious' },
-  { id: 'zloty', display: 'Polish złoty', aliases: [], tier: 'rare' },
-  { id: 'krona', display: 'Swedish krona', aliases: [], tier: 'uncommon' },
-  { id: 'krone', display: 'Danish krone', aliases: [], tier: 'uncommon' },
-  { id: 'koruna', display: 'Czech koruna', aliases: [], tier: 'veryrare' },
-  { id: 'ouguiya', display: 'Mauritanian ouguiya', aliases: [], tier: 'jackpot', fact: 'It divides into fifths.' },
+  { id: 'dollar', display: 'US dollar', aliases: ['buck'], tier: 'consensus' },
+  { id: 'zloty', display: 'Polish złoty', aliases: [], tier: 'edge' },
+  { id: 'krona', display: 'Swedish krona', aliases: [], tier: 'offindex' },
+  { id: 'krone', display: 'Danish krone', aliases: [], tier: 'offindex' },
+  { id: 'koruna', display: 'Czech koruna', aliases: [], tier: 'darkpool' },
+  { id: 'ouguiya', display: 'Mauritanian ouguiya', aliases: [], tier: 'fattail', fact: 'It divides into fifths.' },
 ];
 const promptOf = (id: string): PromptData => ({
   id,
@@ -187,7 +187,7 @@ describe('settle', () => {
     expect(t.run).toMatchObject({ total: 0, updatedAt: LIMIT + 1, finishedAt: null });
     expect(t.run.rounds[0]).toMatchObject({ status: 'done', suggestion: null });
     expect(t.run.rounds[0]!.result).toEqual({
-      tier: 'miss',
+      tier: 'none',
       profit: 0,
       reason: 'timeout',
       answerId: null,
@@ -197,7 +197,7 @@ describe('settle', () => {
       viaSuggestion: false,
       elapsedMs: null,
       attempts: 1,
-      seed: hash8('p0:miss'),
+      seed: hash8('p0:none'),
       resolvedAt: DEADLINE,
     });
     expect(settle(t.run, LIMIT + 2, cfg)).toEqual({ run: t.run, effects: [], changed: false });
@@ -233,7 +233,7 @@ describe('submitAnswer: accepting', () => {
     expect(t.effects).toEqual([{ type: 'tally', promptId: 'p0', answerId: 'dollar' }]);
     expect(t.run).toMatchObject({ total: 100, updatedAt: STARTS + 1_234, finishedAt: null, version: 1 });
     expect(t.run.rounds[0]!.result).toEqual({
-      tier: 'obvious',
+      tier: 'consensus',
       profit: 100,
       reason: 'accepted',
       answerId: 'dollar',
@@ -271,7 +271,7 @@ describe('submitAnswer: accepting', () => {
   });
   it('finishes on round 7, with one tally per round and one finish', () => {
     const { run, effects } = play(7);
-    expect(run).toMatchObject({ total: 7 * TIERS.rare.profit, finishedAt: T0 + 6 * 60_000 + 4_000 });
+    expect(run).toMatchObject({ total: 7 * TIERS.edge.profit, finishedAt: T0 + 6 * 60_000 + 4_000 });
     expect(effects).toEqual([
       ...IDS.map((promptId) => ({ type: 'tally', promptId, answerId: 'zloty' })),
       { type: 'finish', dayId: '2027-01-15', total: 4200 },
@@ -423,7 +423,7 @@ describe('final', () => {
       status: 'done',
       suggestion: null,
       last: { outcome: { status: 'late' } },
-      result: { tier: 'miss', profit: 0, reason: 'timeout', typed: null, attempts: 1, resolvedAt: DEADLINE + 200 },
+      result: { tier: 'none', profit: 0, reason: 'timeout', typed: null, attempts: 1, resolvedAt: DEADLINE + 200 },
     });
     expect(t.effects.filter((e) => e.type === 'tally')).toEqual([{ type: 'tally', promptId: 'p0', answerId: null }]);
   });
@@ -528,7 +528,7 @@ describe('toSnapshot', () => {
   it('sends an accepted and a missed result without internal fields', () => {
     const [hit] = toSnapshot(play(1, 'ouguiya').run, T0, extras).rounds;
     expect(hit!.result).toEqual({
-      tier: 'jackpot',
+      tier: 'fattail',
       profit: 1000,
       reason: 'accepted',
       answer: { display: 'Mauritanian ouguiya', fact: 'It divides into fifths.' },

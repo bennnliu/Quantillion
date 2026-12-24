@@ -4,7 +4,7 @@ import type { GuestMeta, Store } from './types';
 
 /** Plain JSON, so it can be kept in localStorage. */
 export interface MemorySnapshot {
-  v: 2;
+  v: 3;
   runs: RunRecord[];
   meta: Record<string, GuestMeta>;
   tallies: Record<string, PromptTallies>;
@@ -100,7 +100,7 @@ export class MemoryStore implements Store {
 
   exportSnapshot(): MemorySnapshot {
     return structuredClone({
-      v: 2,
+      v: 3,
       runs: [...this.runs.values()],
       meta: Object.fromEntries(this.meta),
       tallies: Object.fromEntries(
@@ -114,10 +114,10 @@ export class MemoryStore implements Store {
 
   /**
    * Replaces the contents with a snapshot (typically `JSON.parse` of saved text).
-   * Returns false, leaving the store unchanged, if it is not a readable v2 snapshot.
+   * Returns false, leaving the store unchanged, if it is not a readable v3 snapshot.
    */
   importSnapshot(snapshot: unknown): boolean {
-    if (!isObject(snapshot) || snapshot.v !== 2) return false;
+    if (!isObject(snapshot) || snapshot.v !== 3) return false;
     const { runs, meta, tallies, histograms } = snapshot;
     if (!Array.isArray(runs) || !isObject(meta) || !isObject(tallies) || !isObject(histograms)) return false;
     try {

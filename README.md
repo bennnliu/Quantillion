@@ -13,13 +13,13 @@ A daily trivia game about markets, money and quantitative finance, played in the
 
 | Tier | Profit |
 |---|---|
-| Miss (no answer in time) | $0 |
-| Obvious | $100 |
-| Popular | $150 |
-| Uncommon | $300 |
-| Rare | $600 |
-| Very rare | $850 |
-| Jackpot (one answer per prompt) | $1,000 |
+| No Fill (no answer in time) | $0 |
+| Consensus | $100 |
+| Crowded Trade | $150 |
+| Off-Index | $300 |
+| Edge | $600 |
+| Dark Pool | $850 |
+| Fat Tail (one answer per prompt) | $1,000 |
 
 Profit is play money: it is simply your score.
 
@@ -27,7 +27,7 @@ Tiers are editors' judgements of how common an answer is, not measurements from 
 
 | The reveal | The finished sheet |
 |---|---|
-| ![A Jackpot answer and its tower](docs/images/reveal.jpg) | ![Results: profit, rank, answers and the seven towers](docs/images/results.jpg) |
+| ![A Fat Tail answer and its tower](docs/images/reveal.jpg) | ![Results: profit, rank, answers and the seven towers](docs/images/results.jpg) |
 
 ## Run it locally
 

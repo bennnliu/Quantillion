@@ -5,7 +5,7 @@ import { expect, REAL_CONTENT, test } from '../helpers/test';
 // The real question bank: practice needs more than one prompt per slot.
 test.use({ serverOptions: REAL_CONTENT });
 
-const TIER_BY_ROUND: Tier[] = ['veryrare', 'obvious', 'rare', 'jackpot', 'uncommon', 'popular', 'veryrare'];
+const TIER_BY_ROUND: Tier[] = ['darkpool', 'consensus', 'edge', 'fattail', 'offindex', 'crowded', 'darkpool'];
 
 /** Plays from an open first round to the results. Returns the prompts. */
 async function playSheet(game: Game): Promise<string[]> {
@@ -57,7 +57,7 @@ test('6. already played, then two different practice sheets', async ({ page, gam
 
   await again.getByRole('button', { name: /Back to today[’']s result/ }).click();
   await expect(visit.complete).toHaveText(/Sheet No\. 23 · Complete/i);
-  await expect(again.getByRole('table')).toContainText(realAnswer(daily[0]!, 'veryrare'));
+  await expect(again.getByRole('table')).toContainText(realAnswer(daily[0]!, 'darkpool'));
   expect((await visit.session()).daily).toMatchObject({ total: before!.total, runId: before!.runId });
 });
 
@@ -78,8 +78,8 @@ test('6b. all answers: search, tier filters, paging, focus', async ({ page, game
   await dialog.getByRole('button', { name: 'Show 100 more' }).click();
   await expect(rows).toHaveCount(201);
 
-  const jackpot = realAnswer('Name a company in the S&P 500.', 'jackpot');
-  await page.getByRole('button', { name: /^Jackpot/ }).click();
+  const jackpot = realAnswer('Name a company in the S&P 500.', 'fattail');
+  await page.getByRole('button', { name: /^Fat Tail/ }).click();
   await expect(rows).toHaveCount(2);
   await expect(rows.nth(1)).toContainText(jackpot);
   await dialog.getByRole('button', { name: /^ALL/ }).click();

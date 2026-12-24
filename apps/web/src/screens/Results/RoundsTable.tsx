@@ -3,7 +3,7 @@ import { type Column, DataTable, KeycapButton } from '../../ui';
 import { TierName } from './TierName';
 
 const labelOf = (r: RoundView) => r.prompt?.label ?? `Prompt ${r.index + 1}`;
-const tierOf = (r: RoundView) => r.result?.tier ?? 'miss';
+const tierOf = (r: RoundView) => r.result?.tier ?? 'none';
 
 export function RoundsTable({ rounds, onOpen }: { rounds: readonly RoundView[]; onOpen: (round: number) => void }) {
   const columns: Column<RoundView>[] = [

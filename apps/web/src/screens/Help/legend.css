@@ -24,6 +24,40 @@
     font: 400 13px / 16px var(--mono);
     color: var(--ink-2);
   }
+  .q-legend__end {
+    font-weight: 600;
+    color: var(--ink);
+  }
+  /* One tier per row, with its line. */
+  .q-legend.q-legend--lines {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .q-legend--lines .q-legend__item {
+    grid-template: "glyph name profit" auto "glyph line line" auto / 32px minmax(0, 1fr) auto;
+    justify-items: start;
+    align-items: center;
+    gap: 0 10px;
+    padding: 6px 4px;
+    text-align: left;
+  }
+  .q-legend--lines .q-legend__item + .q-legend__item {
+    border-top: 1px solid var(--grid-major);
+    border-left: 0;
+  }
+  .q-legend--lines svg {
+    grid-area: glyph;
+  }
+  .q-legend--lines .q-legend__name {
+    grid-area: name;
+  }
+  .q-legend--lines .q-legend__profit {
+    grid-area: profit;
+  }
+  .q-legend--lines .q-legend__line {
+    grid-area: line;
+    font: 400 13px / 18px var(--mono);
+    color: var(--ink-2);
+  }
   @media (max-width: 767.98px) {
     .q-legend {
       grid-template-columns: repeat(3, minmax(0, 1fr));

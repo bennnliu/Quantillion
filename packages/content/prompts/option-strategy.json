@@ -21,37 +21,37 @@
     {
       "display": "Covered call",
       "aliases": ["buy write", "covered call writing", "covered calls", "cc", "covered call write"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Straddle",
       "aliases": ["at the money straddle"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Strangle",
       "aliases": ["strangles"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Iron condor",
       "aliases": ["condor iron", "condors iron", "ic"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Butterfly",
       "aliases": ["butterfly spread", "call butterfly", "put butterfly", "fly", "butterflies"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Protective put",
       "aliases": ["protective puts", "married put"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Box spread",
       "aliases": ["box"],
-      "tier": "popular"
+      "tier": "crowded"
     },
     {
       "display": "Collar",
@@ -64,27 +64,27 @@
         "index collar",
         "equity collar"
       ],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Iron butterfly",
       "aliases": ["iron fly"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Condor",
       "aliases": ["condor spread", "call condor", "put condor"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Calendar spread",
       "aliases": ["calendar", "time spread", "horizontal spread", "call calendar", "put calendar", "calendars"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Vertical spread",
       "aliases": ["vertical", "spread", "spreads", "option spread", "options spread", "verticals"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Bull call spread",
@@ -96,7 +96,7 @@
         "bullish call spread",
         "long call spread"
       ],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Bear put spread",
@@ -108,37 +108,37 @@
         "bearish put spread",
         "long put spread"
       ],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Cash-secured put",
       "aliases": ["cash secured puts", "cash covered put", "csp", "cash secured", "secured put"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Wheel",
       "aliases": ["the wheel", "wheel strategy", "triple income strategy"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Bull put spread",
       "aliases": ["put credit spread", "credit put spread", "bull put", "short put spread", "bullish put spread"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Bear call spread",
       "aliases": ["call credit spread", "credit call spread", "bear call", "short call spread", "bearish call spread"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Diagonal spread",
       "aliases": ["diagonal", "call diagonal", "put diagonal", "diagonal calendar"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Naked put",
       "aliases": ["uncovered put", "short put", "selling puts", "sell puts", "sell a put", "naked puts"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Naked call",
@@ -153,43 +153,43 @@
         "naked option",
         "uncovered option"
       ],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Long call",
       "aliases": ["buy a call", "buying calls", "call", "buy calls", "call option", "calls", "buying a call"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Long put",
       "aliases": ["buy a put", "buying puts", "put", "buy puts", "puts", "put option", "buying a put"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "LEAPS",
       "aliases": ["leap", "long dated options"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Credit spread",
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Debit spread",
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Bull spread",
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Bear spread",
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Ratio spread",
       "aliases": ["ratio call spread", "ratio put spread", "call ratio spread", "put ratio spread", "1x2"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Backspread",
@@ -201,12 +201,12 @@
         "put backspread",
         "back ratio"
       ],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Risk reversal",
       "aliases": ["risk reversals"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Synthetic long stock",
@@ -218,37 +218,37 @@
         "synthetics",
         "synthetic forward"
       ],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Poor man's covered call",
       "aliases": ["pmcc"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Broken wing butterfly",
       "aliases": ["bwb", "skip strike butterfly", "broken wing fly", "broken wing"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Strip",
-      "tier": "rare",
+      "tier": "edge",
       "noFuzzy": true
     },
     {
       "display": "Strap",
-      "tier": "rare",
+      "tier": "edge",
       "noFuzzy": true
     },
     {
       "display": "Guts",
       "aliases": ["gut spread"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Christmas tree",
       "aliases": ["xmas tree", "christmas tree spread"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Ladder",
@@ -260,57 +260,57 @@
         "bull put ladder",
         "bear put ladder"
       ],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Conversion",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Reversal",
       "aliases": ["reverse conversion"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Covered put",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Double diagonal",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Double calendar",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Reverse iron condor",
       "aliases": ["inverse iron condor"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Gamma scalping",
       "aliases": ["delta neutral scalping", "gamma scalp"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Delta neutral",
       "aliases": ["delta hedging", "delta hedge"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Seagull",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Dispersion trade",
       "aliases": ["dispersion", "dispersion trading"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Jade lizard",
       "aliases": ["jade lizzard", "jade"],
-      "tier": "jackpot",
+      "tier": "fattail",
       "fact": "Sell it for more credit than the call spread is wide and a jade lizard has no risk to the upside."
     },
     {
@@ -325,7 +325,7 @@
       "display": "Covered strangle",
       "aliases": ["covered combination"],
       "noFuzzy": true,
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Covered straddle",
@@ -343,25 +343,25 @@
     {
       "display": "0DTE",
       "aliases": ["zero dte", "zero days to expiration"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Synthetic short stock",
       "aliases": ["synthetic short"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Jelly roll",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Big lizard",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Zebra",
       "aliases": ["zero extrinsic back ratio"],
-      "tier": "rare"
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -403,5 +403,5 @@
     "Tail hedge|tail risk hedge"
   ],
   "ambiguous": [],
-  "notes": "Head ranked by frequency in OIC and broker strategy menus. Jackpot sources: https://www.tastylive.com/concepts-strategies/jade-lizard and https://spotgamma.com/jade-lizard-strategy/ 0DTE is an expiry choice, not a structure, so it is not accepted."
+  "notes": "Head ranked by frequency in OIC and broker strategy menus. Fat tail sources: https://www.tastylive.com/concepts-strategies/jade-lizard and https://spotgamma.com/jade-lizard-strategy/ 0DTE is an expiry choice, not a structure, so it is not accepted."
 }

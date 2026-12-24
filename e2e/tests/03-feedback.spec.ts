@@ -15,7 +15,7 @@ test('3a. unknown: the text stays, selected, and typing replaces it', async ({ p
   await page.keyboard.type('Teal');
   await expect(game.input).toHaveValue('Teal');
   await page.keyboard.press('Enter');
-  await game.expectVerdict('Popular', 'Teal', 150);
+  await game.expectVerdict('Crowded Trade', 'Teal', 150);
 });
 
 test('3b. close: only the spelling is questioned, nothing is revealed', async ({ page, game }) => {
@@ -26,7 +26,7 @@ test('3b. close: only the spelling is questioned, nothing is revealed', async ({
   expect(await game.input.evaluate(selection)).toEqual({ value: 'Smaragdin', from: 9, to: 9 });
   await page.keyboard.type('e');
   await page.keyboard.press('Enter');
-  await game.expectVerdict('Jackpot', 'Smaragdine', 1000);
+  await game.expectVerdict('Fat Tail', 'Smaragdine', 1000);
 });
 
 test('3c. suggestion: Enter confirms', async ({ page, game }) => {
@@ -36,7 +36,7 @@ test('3c. suggestion: Enter confirms', async ({ page, game }) => {
   await expect(game.input).toHaveValue('Purpel');
   await expect(page.getByRole('button', { name: 'Confirm' })).toBeVisible();
   await page.keyboard.press('Enter');
-  await game.expectVerdict('Uncommon', 'Purple', 300);
+  await game.expectVerdict('Off-Index', 'Purple', 300);
 });
 
 test('3d. suggestion: an edit cancels it', async ({ page, game }) => {
@@ -49,7 +49,7 @@ test('3d. suggestion: an edit cancels it', async ({ page, game }) => {
   await expect(confirm).toBeHidden();
   await expect(game.input).toHaveValue('Purpelx');
   await game.say('Blue');
-  await game.expectVerdict('Obvious', 'Blue', 100);
+  await game.expectVerdict('Consensus', 'Blue', 100);
 });
 
 test('3e. suggestion: Esc dismisses it, the Confirm button accepts it', async ({ page, game }) => {
@@ -67,7 +67,7 @@ test('3e. suggestion: Esc dismisses it, the Confirm button accepts it', async ({
   await page.keyboard.press('Tab');
   await expect(confirm).toBeFocused();
   await confirm.click();
-  await game.expectVerdict('Rare', 'Magenta', 600);
+  await game.expectVerdict('Edge', 'Magenta', 600);
 });
 
 test('3f. ambiguous: a chip picks the answer', async ({ page, game }) => {
@@ -80,7 +80,7 @@ test('3f. ambiguous: a chip picks the answer', async ({ page, game }) => {
   await expect(game.status('“Morgan” could be JPMorgan Chase or Morgan Stanley. Type the one you mean.')).toBeVisible();
   expect(await game.input.evaluate(selection)).toEqual({ value: 'Morgan', from: 0, to: 6 });
   await page.getByRole('button', { name: 'Morgan Stanley' }).click();
-  await game.expectVerdict('Obvious', 'Morgan Stanley', 100);
+  await game.expectVerdict('Consensus', 'Morgan Stanley', 100);
 });
 
 test('3g. locked after 40 attempts, also after a reload', async ({ page, game }) => {
@@ -102,7 +102,7 @@ test('3h. a pending suggestion can be confirmed after the 40th attempt', async (
   await game.say('Purpel');
   await expect(page.getByRole('button', { name: 'Confirm' })).toBeVisible();
   await page.keyboard.press('Enter');
-  await game.expectVerdict('Uncommon', 'Purple', 300);
+  await game.expectVerdict('Off-Index', 'Purple', 300);
 });
 
 test('3i. an empty box sends nothing; 60 characters is the limit', async ({ page, game }) => {
@@ -142,6 +142,6 @@ test('3j. "Checking…" appears only after 400 ms, and one request is out at a t
   await page.keyboard.press('Enter');
   expect(requests).toHaveLength(1);
   release();
-  await game.expectVerdict('Obvious', 'Red', 100);
+  await game.expectVerdict('Consensus', 'Red', 100);
   expect(requests).toHaveLength(1);
 });

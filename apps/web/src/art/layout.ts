@@ -27,7 +27,7 @@ export const NAMES_FROM = 860;
 
 export function skylineLayout(size: SkylineSize, w: number, h: number): SkylineLayout {
   // Room for "$1,000", and on wide sheets for the tier names beside it.
-  const axisW = size === 'full' ? (w < NAMES_FROM ? 124 : 158) : size === 'compact' ? (w < 560 ? 60 : 88) : 0;
+  const axisW = size === 'full' ? (w < NAMES_FROM ? 124 : 178) : size === 'compact' ? (w < 560 ? 60 : 88) : 0;
   const below = size === 'full' ? 72 : size === 'compact' ? 30 : 6;
   const u = clamp((h - below) / (1.3 * MAX_PROFIT_PER_ROUND), 0.04, 0.54);
   // Tall sheets get wider plots, so the towers keep their proportions.

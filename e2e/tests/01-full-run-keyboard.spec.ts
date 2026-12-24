@@ -18,7 +18,7 @@ test('1. a full daily run with nothing but the keyboard, in real time', async ({
   await keyboard.press('Enter');
 
   const answers = ['Red', null, 'monte paschi', 'Zeta', 'Hafnium', 'Dragon fruit', 'Seine'] as const;
-  const tiers = ['obvious', 'miss', 'jackpot', 'rare', 'veryrare', 'popular', 'uncommon'] as const;
+  const tiers = ['consensus', 'none', 'fattail', 'edge', 'darkpool', 'crowded', 'offindex'] as const;
   let total = 0;
   for (const [round, answer] of answers.entries()) {
     await expect(game.prompt).toHaveText(promptAt(round).text);
@@ -49,9 +49,8 @@ test('1. a full daily run with nothing but the keyboard, in real time', async ({
     const tier = TIERS[tiers[round]!];
     total += tier.profit;
     await expect(game.verdict.getByRole('heading', { name: tier.name })).toBeVisible();
-    await expect(
-      game.status(`${tier.name}. ${tier.profit ? `Plus ${tier.profit.toLocaleString('en-US')} dollars. ` : ''}`),
-    ).toContainText(`Total ${total.toLocaleString('en-US')} dollars.`);
+    const plus = tier.profit ? `Plus ${tier.profit.toLocaleString('en-US')} dollars. ` : '';
+    await expect(game.status(`${tier.name}. `)).toContainText(`${plus}Total ${total.toLocaleString('en-US')} dollars.`);
     if (round === 2) {
       await expect(page.getByText('“monte paschi” counts as Monte dei Paschi di Siena.')).toBeVisible();
       await expect(page.getByText(/^Founded in 1472 in Siena/)).toBeVisible();
@@ -78,7 +77,7 @@ test('1. a full daily run with nothing but the keyboard, in real time', async ({
     const row = rows.nth(round + 1);
     await expect(row).toContainText(TIERS[tier].name);
     await expect(row).toContainText(usd(TIERS[tier].profit));
-    if (tier !== 'miss') await expect(row).toContainText(FIXTURES[round]![tier]);
+    if (tier !== 'none') await expect(row).toContainText(FIXTURES[round]![tier]);
   }
 
   await keyboard.press('Tab');

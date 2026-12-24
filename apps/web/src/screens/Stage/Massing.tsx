@@ -6,12 +6,12 @@ import type { SkylineProps, SkylineTower } from '../../art/types';
 
 /** Profit at which the envelope steps back, as shares of the plot. */
 const STEPS = [
-  { to: TIERS.obvious.profit, w: 0.66 },
-  { to: TIERS.rare.profit, w: 0.5 },
-  { to: TIERS.veryrare.profit, w: 0.4 },
+  { to: TIERS.consensus.profit, w: 0.66 },
+  { to: TIERS.edge.profit, w: 0.5 },
+  { to: TIERS.darkpool.profit, w: 0.4 },
   { to: MAX_PROFIT_PER_ROUND, w: 0.28 },
 ] as const;
-const LEVELS = [TIERS.popular.profit, TIERS.uncommon.profit, TIERS.rare.profit, TIERS.veryrare.profit];
+const LEVELS = [TIERS.crowded.profit, TIERS.offindex.profit, TIERS.edge.profit, TIERS.darkpool.profit];
 
 /** A pencil line that runs past both ends, never quite straight. */
 function pencil(r: () => number, x1: number, y1: number, x2: number, y2: number, over: number): string {

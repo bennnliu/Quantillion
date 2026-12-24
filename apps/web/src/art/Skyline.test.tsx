@@ -10,7 +10,7 @@ const base: SkylineProps = {
       ? {
           index,
           state: 'built' as const,
-          tier: index ? ('rare' as const) : ('miss' as const),
+          tier: index ? ('edge' as const) : ('none' as const),
           seed: '1a2b3c4d',
           caption: index ? 'Tenge' : undefined,
         }
@@ -43,8 +43,8 @@ afterEach(() => {
 it('describes the skyline in words', () => {
   render(<Skyline {...base} />);
   const label = screen.getByRole('img').getAttribute('aria-label')!;
-  expect(label).toContain('Prompt 1: $0, Miss');
-  expect(label).toContain('Prompt 2: $600, Rare, Tenge');
+  expect(label).toContain('Prompt 1: $0, No Fill');
+  expect(label).toContain('Prompt 2: $600, Edge, Tenge');
   expect(label).toContain('Prompt 3: in progress');
   expect(label).toContain('Your average $300.');
 });
@@ -53,7 +53,7 @@ it('stays under 900 elements with seven towers', () => {
   const towers = base.towers.map((t) => ({
     index: t.index,
     state: 'built' as const,
-    tier: 'jackpot' as const,
+    tier: 'fattail' as const,
     seed: `${t.index}abc`,
   }));
   const { container } = render(<Skyline {...base} towers={towers} />);
@@ -102,7 +102,7 @@ it('marks the specimen at every size', () => {
 
 it('hero can be skipped', () => {
   const done = vi.fn();
-  const p = { tier: 'jackpot' as const, seed: 'abc', animate: true, onDone: done, reducedMotion: false, heightPx: 300 };
+  const p = { tier: 'fattail' as const, seed: 'abc', animate: true, onDone: done, reducedMotion: false, heightPx: 300 };
   const { rerender } = render(<TowerHero {...p} skipToken={0} />);
   rerender(<TowerHero {...p} skipToken={1} />);
   expect(done).toHaveBeenCalledTimes(1);
@@ -111,12 +111,12 @@ it('hero can be skipped', () => {
 it('glyph is hidden from assistive tech unless titled', () => {
   const { container } = render(
     <>
-      <TierGlyph tier="rare" size={20} />
-      <TierGlyph tier="rare" size={20} title="Rare" />
+      <TierGlyph tier="edge" size={20} />
+      <TierGlyph tier="edge" size={20} title="Edge" />
     </>,
   );
   expect(container.querySelectorAll('[aria-hidden]').length).toBe(1);
-  expect(screen.getByRole('img', { name: 'Rare' })).toBeTruthy();
+  expect(screen.getByRole('img', { name: 'Edge' })).toBeTruthy();
 });
 
 it('says whose average the line is', () => {

@@ -17,72 +17,72 @@
     {
       "display": "Price-to-earnings",
       "aliases": ["price earnings", "pe", "per", "price to earning", "price over earnings", "earnings multiple"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Return on equity",
       "aliases": ["roe"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Debt-to-equity",
       "aliases": ["debt equity", "d/e", "gearing", "gearing ratio", "debt over equity"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Current ratio",
       "aliases": ["current", "working capital ratio", "liquidity"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Price-to-book",
       "aliases": ["price book", "pb", "pbv", "price to book value", "market to book", "m/b", "book to market"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Return on assets",
       "aliases": ["roa"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Quick ratio",
       "aliases": ["quick", "acid test", "acid-test ratio"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "Sharpe ratio",
       "aliases": ["sharpe"],
-      "tier": "obvious"
+      "tier": "consensus"
     },
     {
       "display": "PEG ratio",
       "aliases": ["peg", "price earnings to growth"],
-      "tier": "popular"
+      "tier": "crowded"
     },
     {
       "display": "Debt ratio",
       "aliases": ["debt to assets", "debt to total assets"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Debt-to-EBITDA",
       "aliases": ["debt ebitda", "leverage multiple"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Inventory turnover",
       "aliases": ["stock turnover"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Asset turnover",
       "aliases": ["total asset turnover"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Return on capital employed",
       "aliases": ["roce", "roace", "return on average capital employed"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "EV/Sales",
@@ -95,21 +95,21 @@
         "sales multiple",
         "ev to sales"
       ],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Free cash flow yield",
       "aliases": ["fcf yield"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "EBITDA margin",
-      "tier": "uncommon",
+      "tier": "offindex",
       "noFuzzy": true
     },
     {
       "display": "Earnings yield",
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "EV/EBITDA",
@@ -120,170 +120,170 @@
         "ev over ebitda",
         "ebitda multiple"
       ],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Earnings per share",
       "aliases": ["eps"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Dividend yield",
       "aliases": ["div yield"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Return on investment",
       "aliases": ["roi"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Gross margin",
       "aliases": ["gross profit margin"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Net profit margin",
       "aliases": ["net margin", "profit margin", "net income margin"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Operating margin",
       "aliases": ["operating profit margin", "ebit margin"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Price-to-sales",
       "aliases": ["price sales", "ps", "psr"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Return on invested capital",
       "aliases": ["roic"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Payout ratio",
       "aliases": ["dividend payout", "dividend payout ratio"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Interest coverage",
       "aliases": ["interest cover", "times interest earned", "icr", "tie"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Calmar ratio",
       "aliases": ["calmar"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Cash conversion cycle",
       "aliases": ["ccc", "cash cycle", "operating cycle"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Net interest margin",
       "aliases": ["nim"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Forward P/E",
       "aliases": ["forward price earnings"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Cap rate",
       "aliases": ["capitalisation rate", "capitalization rate"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Combined ratio",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "EV/EBIT",
       "aliases": ["enterprise value to ebit", "acquirers multiple", "ev to ebit"],
-      "tier": "rare",
+      "tier": "edge",
       "noFuzzy": true
     },
     {
       "display": "Price-to-cash flow",
       "aliases": ["price cash flow", "p/cf"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Price-to-free cash flow",
       "aliases": ["p/fcf", "price to fcf"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Debt service coverage",
       "aliases": ["dscr", "debt service cover"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Cash ratio",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Days sales outstanding",
       "aliases": ["dso", "debtor days", "average collection period"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Return on sales",
       "aliases": ["ros"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Return on capital",
       "aliases": ["roc"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Sortino ratio",
       "aliases": ["sortino"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Treynor ratio",
       "aliases": ["treynor"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Information ratio",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Loan-to-value",
       "aliases": ["ltv"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Debt-to-income",
       "aliases": ["dti"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Expense ratio",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Tobin's Q",
       "aliases": ["q ratio", "tobins q ratio"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "CAPE ratio",
       "aliases": ["cape", "shiller pe", "cyclically adjusted pe", "cyclically adjusted price to earnings", "pe10"],
-      "tier": "rare",
+      "tier": "edge",
       "noFuzzy": true
     },
     {
       "display": "Operating leverage",
       "aliases": ["degree of operating leverage", "dol"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "EV/EBITDAR",
@@ -312,157 +312,157 @@
     {
       "display": "Leverage ratio",
       "aliases": ["leverage"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Internal rate of return",
       "aliases": ["irr"],
-      "tier": "uncommon"
+      "tier": "offindex"
     },
     {
       "display": "Put/call ratio",
       "aliases": ["put call"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Altman Z-score",
       "aliases": ["z score", "altman z"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Cost-to-income",
       "aliases": ["cost income ratio", "cir", "efficiency ratio"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Net debt to EBITDA",
       "aliases": ["net debt ebitda"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Market cap to GDP",
       "aliases": ["buffett indicator", "market capitalisation to gdp"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Debt to GDP",
       "aliases": ["debt gdp"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Contribution margin",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Capital adequacy ratio",
       "aliases": ["car"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Dividend cover",
       "aliases": ["dividend coverage"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Equity ratio",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Days inventory outstanding",
       "aliases": ["dio", "inventory days", "days in inventory"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Days payable outstanding",
       "aliases": ["dpo", "creditor days"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Risk-reward ratio",
       "aliases": ["reward to risk", "risk to reward", "r/r"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Jensen's alpha",
       "aliases": ["jensens measure", "alpha"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Burn multiple",
-      "tier": "jackpot",
+      "tier": "fattail",
       "fact": "Popularised by investor David Sacks: the net cash a startup burns for each new dollar of annual recurring revenue."
     },
     {
       "display": "CET1 ratio",
       "aliases": ["common equity tier 1", "cet1"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Tier 1 capital ratio",
       "aliases": ["tier 1 ratio", "tier one capital"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Book value per share",
       "aliases": ["bvps"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Equity multiplier",
       "aliases": ["financial leverage ratio"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Receivables turnover",
       "aliases": ["accounts receivable turnover", "debtors turnover"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Fixed charge coverage",
       "aliases": ["fccr"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Piotroski F-score",
       "aliases": ["f score", "piotroski score", "piotroski"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Rule of 40",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Retention ratio",
       "aliases": ["plowback ratio", "retention rate"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Short interest ratio",
       "aliases": ["days to cover"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Loss ratio",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Price-to-tangible book",
       "aliases": ["p/tbv", "price to tbv", "price to tangible book value"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "LTV/CAC",
       "aliases": ["ltv to cac", "ltv cac ratio"],
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Solvency ratio",
-      "tier": "rare"
+      "tier": "edge"
     },
     {
       "display": "Loan-to-deposit",
       "aliases": ["ldr", "loans to deposits"],
-      "tier": "rare"
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -562,5 +562,5 @@
     "Churn rate|churn"
   ],
   "ambiguous": [],
-  "notes": "Head ranked by frequency in textbooks and terminal menus. Jackpot fact sources: https://medium.com/craft-ventures/applying-the-burn-multiple-to-marketplace-business-models-6b8e9e4f8c94 ; https://www.netsuite.com/portal/resource/articles/accounting/burn-rate-arr.shtml"
+  "notes": "Head ranked by frequency in textbooks and terminal menus. Fat Tail fact sources: https://medium.com/craft-ventures/applying-the-burn-multiple-to-marketplace-business-models-6b8e9e4f8c94 ; https://www.netsuite.com/portal/resource/articles/accounting/burn-rate-arr.shtml"
 }

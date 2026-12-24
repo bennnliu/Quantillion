@@ -231,7 +231,7 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
               }
               label={prompt?.text ?? 'Your answer'}
               describedBy={playing ? STATUS_ID : undefined}
-              stamp={result ? { text: result.answer?.display ?? TIERS.miss.name, profit: result.profit } : null}
+              stamp={result ? { text: result.answer?.display ?? TIERS.none.name, profit: result.profit } : null}
               signal={game.nudge > 0 ? { token: game.nudge, kind: 'reject' } : null}
             />
           </div>
