@@ -11,22 +11,22 @@ A daily trivia game about markets, money and quantitative finance, played in the
 3. The first accepted answer locks in and builds a tower. Its height is your profit: one floor for every $50.
 4. After seven rounds you have a profit out of $7,000, a rank and a skyline to share.
 
-| Tier | Profit |
-|---|---|
-| No Fill (no answer in time) | $0 |
-| Consensus | $100 |
-| Crowded Trade | $150 |
-| Off-Index | $300 |
-| Edge | $600 |
-| Dark Pool | $850 |
+| Tier                             | Profit |
+| -------------------------------- | ------ |
+| No Fill (no answer in time)      | $0     |
+| Consensus                        | $100   |
+| Crowded Trade                    | $150   |
+| Off-Index                        | $300   |
+| Edge                             | $600   |
+| Dark Pool                        | $850   |
 | Fat Tail (one answer per prompt) | $1,000 |
 
 Profit is play money: it is simply your score.
 
 Tiers are editors' judgements of how common an answer is, not measurements from play. Everyone gets the same sheet each day, and a new one starts at midnight, New York time. Practice sheets do not count. There are no accounts: one anonymous cookie keeps your place.
 
-| The reveal | The finished sheet |
-|---|---|
+| The reveal                                                 | The finished sheet                                                              |
+| ---------------------------------------------------------- | ------------------------------------------------------------------------------- |
 | ![A Fat Tail answer and its tower](docs/images/reveal.jpg) | ![Results: profit, rank, answers and the seven towers](docs/images/results.jpg) |
 
 ## Run it locally
@@ -66,12 +66,12 @@ npm run standalone:verify
 
 On a fresh Linux machine, use `npx playwright install --with-deps chromium`.
 
-| Command | What it does |
-|---|---|
-| `npm run standalone` | Builds the whole game, answers included, as one HTML file: `apps/standalone/dist/quantillion.html` |
-| `npm run check:leak` | Fails if answers have reached the web build |
-| `npm run synth` | Generates the AWS template without contacting AWS |
-| `npm run readme:shots` | Retakes the pictures above from the current build |
+| Command                | What it does                                                                                       |
+| ---------------------- | -------------------------------------------------------------------------------------------------- |
+| `npm run standalone`   | Builds the whole game, answers included, as one HTML file: `apps/standalone/dist/quantillion.html` |
+| `npm run check:leak`   | Fails if answers have reached the web build                                                        |
+| `npm run synth`        | Generates the AWS template without contacting AWS                                                  |
+| `npm run readme:shots` | Retakes the pictures above from the current build                                                  |
 
 ## Add or edit a prompt
 
@@ -90,16 +90,16 @@ The stack in `infra/` puts CloudFront in front of S3 for the page and API Gatewa
 
 ## Layout
 
-| Path | What it holds |
-|---|---|
-| `packages/shared` | Types, API schemas, tiers, ranks, the New York calendar |
-| `packages/engine` | Answer matching and the run state machine, as pure functions |
-| `packages/content` | The question bank, its validator and the daily schedule |
-| `apps/api` | The game server (Hono), with in-memory and DynamoDB storage |
-| `apps/web` | The game client (React, hand-built SVG and canvas) |
-| `apps/standalone` | The single-file build |
-| `infra` | The AWS stack (CDK) |
-| `e2e` | Browser tests (Playwright) |
+| Path               | What it holds                                                |
+| ------------------ | ------------------------------------------------------------ |
+| `packages/shared`  | Types, API schemas, tiers, ranks, the New York calendar      |
+| `packages/engine`  | Answer matching and the run state machine, as pure functions |
+| `packages/content` | The question bank, its validator and the daily schedule      |
+| `apps/api`         | The game server (Hono), with in-memory and DynamoDB storage  |
+| `apps/web`         | The game client (React, hand-built SVG and canvas)           |
+| `apps/standalone`  | The single-file build                                        |
+| `infra`            | The AWS stack (CDK)                                          |
+| `e2e`              | Browser tests (Playwright)                                   |
 
 ## Documentation
 
@@ -110,3 +110,7 @@ The stack in `infra/` puts CloudFront in front of S3 for the page and API Gatewa
 ## Licences
 
 No licence has been chosen for this project yet. The licences of the software and fonts the page is built from are written to `third-party-licenses.txt` beside it by `npm run build`.
+
+## Credits
+
+Hosted by Sniper: [snipertechnologies.com](https://snipertechnologies.com)

@@ -2,6 +2,7 @@ import { formatMoney, MAX_PROFIT, MAX_PROFIT_PER_ROUND, RANKS } from '@quantilli
 import { useEffect } from 'react';
 import { type GameActions, type GameState, screenOf } from '../../state';
 import { Dialog } from '../../ui';
+import { Credits } from '../Credits';
 import { closeHelp, openHelp, useHelpOpen } from './store';
 import { TierLegend } from './TierLegend';
 import './help.css';
@@ -91,6 +92,10 @@ export function HelpDialog({ game }: { game: GameState; actions: GameActions }) 
             logged without identity to improve the lists.
           </p>
         )}
+        <div>
+          <h3 className="q-help__heading">Credits</h3>
+          <Credits />
+        </div>
       </div>
     </Dialog>
   );
