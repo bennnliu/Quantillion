@@ -382,12 +382,17 @@ describe('attempt cap', () => {
   });
   it.each<[string, Partial<AnswerRequest>]>([
     ['a correct answer', { text: 'zloty' }],
-    ['a confirmation', { suggestionId: 'sugg-1' }],
+    ['a stale confirmation', { suggestionId: 'sugg-9' }],
   ])('locks the 41st attempt: %s', (_, req) => {
     const t = send(full(), req);
     expect(t).toMatchObject({ changed: true, effects: [], outcome: { status: 'locked' } });
     expect(t.run.rounds[0]).toMatchObject({ status: 'open', attempts: 40, suggestion: null });
     expect(toSnapshot(t.run, STARTS, { maxAttempts: 40 }).current!.attemptsLeft).toBe(0);
+  });
+  it('lets the pending suggestion be confirmed at the cap', () => {
+    const t = send(full(), { suggestionId: 'sugg-1' });
+    expect(t.outcome).toEqual({ status: 'accepted' });
+    expect(t.run.rounds[0]!.result).toMatchObject({ answerId: 'zloty', viaSuggestion: true, attempts: 40 });
   });
   it('a final request on a locked round closes it without a score', () => {
     const t = send(full(), { text: 'zloty', final: true }, DEADLINE);

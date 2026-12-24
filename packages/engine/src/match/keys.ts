@@ -1,4 +1,4 @@
-import { stem, tokenize } from './normalize';
+import { stem, stemKeepingE, tokenize } from './normalize';
 import type { PromptIndex } from './types';
 
 type Strip = PromptIndex['strip'];
@@ -38,8 +38,12 @@ export function keySet(text: string, strip: Strip): KeySet {
   const stripped = rest ? rest.join('') : null;
   const all = new Set([primary]);
   if (stripped !== null) all.add(stripped);
-  all.add(stem(tokens).join(''));
-  if (rest) all.add(stem(rest).join(''));
+  for (const words of rest ? [tokens, rest] : [tokens]) {
+    // The longer singular goes first: "cases" means "case" before it means "cas".
+    const withE = stemKeepingE(words);
+    if (withE) all.add(withE.join(''));
+    all.add(stem(words).join(''));
+  }
   return { primary, stripped, all: [...all] };
 }
 

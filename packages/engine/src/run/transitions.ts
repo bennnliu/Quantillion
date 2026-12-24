@@ -122,7 +122,8 @@ export function submitAnswer(
   const verdict = judge(round, req, deps);
   const counted: RoundRecord = {
     ...round,
-    attempts: verdict.kind === 'locked' ? round.attempts : round.attempts + 1,
+    // Capped: confirming a suggestion is allowed at the cap and must not take the count past it.
+    attempts: verdict.kind === 'locked' ? round.attempts : Math.min(round.attempts + 1, cfg.maxAttempts),
     suggestion: null,
   };
   const effects: Effect[] = [];
@@ -184,10 +185,11 @@ type Verdict =
   | { kind: 'locked' };
 
 function judge(round: RoundRecord, req: AnswerRequest, { cfg, index }: SubmitDeps): Verdict {
-  if (round.attempts >= cfg.maxAttempts) return { kind: 'locked' };
+  const pending = req.suggestionId !== undefined && round.suggestion?.id === req.suggestionId ? round.suggestion : null;
+  // Confirming the pending suggestion is not a new guess, so the cap does not apply to it.
+  if (!pending && round.attempts >= cfg.maxAttempts) return { kind: 'locked' };
 
   if (req.suggestionId !== undefined) {
-    const pending = round.suggestion?.id === req.suggestionId ? round.suggestion : null;
     // A content deploy may have removed the suggested answer since it was offered.
     const answer = pending && index.answers.get(pending.answerId);
     return answer ? { kind: 'accept', answer, viaSuggestion: true } : { kind: 'unknown', norm: '' };

@@ -247,6 +247,14 @@ function checkAmbiguous(prompt: PromptData, add: Add): void {
     if (new Set(e.answers).size !== e.answers.length) {
       add('error', 'AMBIGUOUS_REPEATS_ID', `Ambiguous ${q(e.text)} names the same answer id twice.`);
     }
+    const jackpot = prompt.answers.find((a) => a.tier === JACKPOT_TIER && e.answers.includes(a.id));
+    if (jackpot) {
+      add(
+        'error',
+        'AMBIGUOUS_JACKPOT',
+        `Ambiguous ${q(e.text)} lists the Fat Tail ${q(jackpot.display)}, which would name it. Remove it from the entry.`,
+      );
+    }
     if (e.answers.length > MAX_AMBIGUOUS_OPTIONS) {
       add(
         'warn',

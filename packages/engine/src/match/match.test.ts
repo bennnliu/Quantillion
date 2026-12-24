@@ -113,6 +113,50 @@ describe('stem', () => {
   it('accepts no tokens', () => expect(stem([])).toEqual([]));
 });
 
+describe('rulings', () => {
+  it.each([
+    ['C #', 'c#'],
+    ['c  ++', 'c++'],
+    ['F #', 'f#'],
+  ])('%j is typed as %s', (typed, key) => expect(normalize(typed)).toBe(key));
+
+  it('leaves other spaced signs alone', () => {
+    expect(tokenize('abc #')).toEqual(['abc']);
+    expect(tokenize('C #1')).toEqual(['c', '1']);
+    expect(tokenize('S&P')).toEqual(['s', 'and', 'p']);
+  });
+
+  it('reaches the language with a space before the signs', () => {
+    expect(['C #', 'C ++', 'F #'].map((t) => run('language', t))).toEqual([
+      'exact:c-sharp',
+      'exact:c-plus-plus',
+      'exact:f-sharp',
+    ]);
+  });
+
+  it.each([
+    ['House', 'houses'],
+    ['Purchase', 'purchases'],
+    ['Case', 'cases'],
+    ['Base', 'bases'],
+    ['Size', 'sizes'],
+    ['Gas', 'gases'],
+    ['Lens', 'lenses'],
+    ['Loss', 'losses'],
+    ['Moses', 'moses'],
+    ['Yes', 'yes'],
+  ])('%s is matched exactly by "%s"', (display, typed) => {
+    const { index } = buildIndex(prompt([answer(display)]));
+    expect(matchAnswer(index, typed, { allowFuzzy: false })).toEqual({ kind: 'exact', answerId: slugify(display) });
+  });
+
+  it('prefers the longer singular and keeps "bases" away from "basis"', () => {
+    const { index } = buildIndex(prompt([answer('Cas'), answer('Case'), answer('Basis')]));
+    expect(matchAnswer(index, 'cases', { allowFuzzy: false })).toEqual({ kind: 'exact', answerId: 'case' });
+    expect(matchAnswer(index, 'bases', { allowFuzzy: false })).toEqual({ kind: 'unknown' });
+  });
+});
+
 describe('candidateKeys', () => {
   const strip = { prefix: [['bank'], ['bank', 'of']], suffix: [['bank'], ['management'], ['capital', 'management']] };
   test.each<[string, string[]]>([

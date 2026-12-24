@@ -11,6 +11,8 @@ export function tokenize(text: string): string[] {
     .replace(/[łøßæđı]/g, (c) => LETTERS[c] ?? c)
     .replace(/['’‘"“”`]/g, '')
     .replace(/&/g, ' and ')
+    // "C #", "C ++" and "F #" are the language names typed with a space.
+    .replace(/\b([cf])\s+(#|\+\+)(?![a-z0-9+#])/g, '$1$2')
     // A run of + or # is kept when it follows [a-z0-9]; anything else that is not [a-z0-9] is a separator.
     .replace(/([a-z0-9][+#]*)|[^a-z0-9]/g, (_, kept: string | undefined) => kept ?? ' ');
   const tokens = clean.split(' ').filter(Boolean);
@@ -33,4 +35,14 @@ function singular(token: string): string {
 export function stem(tokens: string[]): string[] {
   const last = tokens.at(-1);
   return last === undefined ? [] : [...tokens.slice(0, -1), singular(last)];
+}
+
+/**
+ * The other reading of a last token in -ses or -zes: only the "s" is the plural (houses, sizes), where `stem`
+ * takes "es" (gases, lenses). Spelling cannot tell them apart, so lookup tries both. null for any other token.
+ */
+export function stemKeepingE(tokens: string[]): string[] | null {
+  const last = tokens.at(-1);
+  if (last === undefined || last.length < 4 || !/[sz]es$/.test(last)) return null;
+  return [...tokens.slice(0, -1), last.slice(0, -1)];
 }

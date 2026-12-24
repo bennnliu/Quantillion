@@ -216,6 +216,11 @@ describe('validatePrompt', () => {
       edit((f) => void f.ambiguous.push({ text: 'nu', answers: ['ngultrum', 'nope'] })),
     ],
     [
+      'ambiguous lists the jackpot',
+      'error AMBIGUOUS_JACKPOT',
+      edit((f) => void f.ambiguous.push({ text: 'nu', answers: ['aaaaaa', 'ngultrum'] })),
+    ],
+    [
       'ambiguous shadows a name',
       'error AMBIGUOUS_SHADOWS_EXACT',
       edit((f) => void f.ambiguous.push({ text: 'btn', answers: ['ngultrum', 'aaaaaa'] })),
