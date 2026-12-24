@@ -1,0 +1,1281 @@
+{
+  "id": "excel-function",
+  "slot": 6,
+  "text": "Name an Excel function.",
+  "label": "Excel function",
+  "category": "Spreadsheets",
+  "scope": "Worksheet functions in Microsoft Excel as of 30 Nov 2026.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 450,
+  "strip": {
+    "prefix": [],
+    "suffix": ["function", "formula"]
+  },
+  "sources": [
+    "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+    "https://support.microsoft.com/en-us/excel/excel-functions-by-category",
+    "https://support.microsoft.com/en-us/excel/statistical-functions-reference",
+    "https://support.microsoft.com/en-us/excel/text-functions-reference",
+    "https://support.microsoft.com/en-us/excel/math-and-trigonometry-functions-reference"
+  ],
+  "answers": [
+    {
+      "display": "SUM",
+      "tier": "consensus"
+    },
+    {
+      "display": "VLOOKUP",
+      "aliases": ["vertical lookup"],
+      "tier": "consensus"
+    },
+    {
+      "display": "IF",
+      "tier": "consensus"
+    },
+    {
+      "display": "AVERAGE",
+      "aliases": ["mean", "avg"],
+      "tier": "consensus"
+    },
+    {
+      "display": "COUNT",
+      "tier": "consensus"
+    },
+    {
+      "display": "XLOOKUP",
+      "tier": "consensus"
+    },
+    {
+      "display": "SUMIF",
+      "tier": "consensus"
+    },
+    {
+      "display": "INDEX",
+      "tier": "consensus",
+      "aliases": ["index match"]
+    },
+    {
+      "display": "MAX",
+      "aliases": ["maximum"],
+      "tier": "consensus"
+    },
+    {
+      "display": "MIN",
+      "aliases": ["minimum"],
+      "tier": "consensus"
+    },
+    {
+      "display": "INDIRECT",
+      "tier": "crowded"
+    },
+    {
+      "display": "OFFSET",
+      "tier": "crowded"
+    },
+    {
+      "display": "LAMBDA",
+      "tier": "crowded"
+    },
+    {
+      "display": "MATCH",
+      "tier": "offindex"
+    },
+    {
+      "display": "HLOOKUP",
+      "aliases": ["horizontal lookup"],
+      "tier": "offindex"
+    },
+    {
+      "display": "COUNTIF",
+      "tier": "offindex"
+    },
+    {
+      "display": "SUMIFS",
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "COUNTIFS",
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "COUNTA",
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "IFERROR",
+      "tier": "offindex"
+    },
+    {
+      "display": "CONCATENATE",
+      "tier": "offindex"
+    },
+    {
+      "display": "CONCAT",
+      "tier": "offindex"
+    },
+    {
+      "display": "LEFT",
+      "tier": "offindex"
+    },
+    {
+      "display": "RIGHT",
+      "tier": "offindex"
+    },
+    {
+      "display": "MID",
+      "tier": "offindex"
+    },
+    {
+      "display": "LEN",
+      "tier": "offindex"
+    },
+    {
+      "display": "TRIM",
+      "tier": "offindex"
+    },
+    {
+      "display": "AND",
+      "tier": "offindex"
+    },
+    {
+      "display": "OR",
+      "tier": "offindex"
+    },
+    {
+      "display": "NOT",
+      "tier": "offindex"
+    },
+    {
+      "display": "ROUND",
+      "tier": "offindex"
+    },
+    {
+      "display": "TODAY",
+      "tier": "offindex"
+    },
+    {
+      "display": "NOW",
+      "tier": "offindex"
+    },
+    {
+      "display": "DATE",
+      "tier": "offindex"
+    },
+    {
+      "display": "SUMPRODUCT",
+      "tier": "offindex"
+    },
+    {
+      "display": "NPV",
+      "aliases": ["net present value"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IRR",
+      "aliases": ["internal rate of return"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PMT",
+      "aliases": ["payment"],
+      "tier": "offindex"
+    },
+    {
+      "display": "STDEV",
+      "aliases": ["standard deviation", "std dev"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MEDIAN",
+      "tier": "offindex"
+    },
+    {
+      "display": "UPPER",
+      "tier": "offindex"
+    },
+    {
+      "display": "LOWER",
+      "tier": "offindex"
+    },
+    {
+      "display": "PROPER",
+      "tier": "offindex"
+    },
+    {
+      "display": "TEXT",
+      "tier": "offindex"
+    },
+    {
+      "display": "VALUE",
+      "tier": "offindex"
+    },
+    {
+      "display": "FILTER",
+      "tier": "offindex"
+    },
+    {
+      "display": "SORT",
+      "tier": "offindex"
+    },
+    {
+      "display": "UNIQUE",
+      "tier": "offindex"
+    },
+    {
+      "display": "LET",
+      "tier": "offindex"
+    },
+    {
+      "display": "XMATCH",
+      "tier": "offindex"
+    },
+    {
+      "display": "TEXTJOIN",
+      "tier": "offindex"
+    },
+    {
+      "display": "ROUNDUP",
+      "tier": "offindex"
+    },
+    {
+      "display": "ROUNDDOWN",
+      "tier": "offindex"
+    },
+    {
+      "display": "ABS",
+      "aliases": ["absolute value"],
+      "tier": "offindex"
+    },
+    {
+      "display": "RAND",
+      "tier": "offindex"
+    },
+    {
+      "display": "RANDBETWEEN",
+      "aliases": ["random between"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AVERAGEIF",
+      "tier": "offindex"
+    },
+    {
+      "display": "IFS",
+      "tier": "offindex"
+    },
+    {
+      "display": "LOOKUP",
+      "tier": "offindex"
+    },
+    {
+      "display": "CHOOSE",
+      "tier": "offindex"
+    },
+    {
+      "display": "TRANSPOSE",
+      "tier": "offindex"
+    },
+    {
+      "display": "FV",
+      "aliases": ["future value"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PV",
+      "aliases": ["present value"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MODE",
+      "tier": "offindex"
+    },
+    {
+      "display": "FIND",
+      "tier": "offindex"
+    },
+    {
+      "display": "SEARCH",
+      "tier": "offindex"
+    },
+    {
+      "display": "SUBSTITUTE",
+      "tier": "offindex"
+    },
+    {
+      "display": "YEAR",
+      "tier": "offindex"
+    },
+    {
+      "display": "MONTH",
+      "tier": "offindex"
+    },
+    {
+      "display": "DAY",
+      "tier": "offindex"
+    },
+    {
+      "display": "POWER",
+      "tier": "offindex"
+    },
+    {
+      "display": "SQRT",
+      "aliases": ["square root"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PRODUCT",
+      "tier": "offindex"
+    },
+    {
+      "display": "REPLACE",
+      "tier": "edge"
+    },
+    {
+      "display": "SUBTOTAL",
+      "tier": "edge"
+    },
+    {
+      "display": "AGGREGATE",
+      "tier": "edge"
+    },
+    {
+      "display": "LARGE",
+      "tier": "edge"
+    },
+    {
+      "display": "SMALL",
+      "tier": "edge"
+    },
+    {
+      "display": "RANK",
+      "tier": "edge"
+    },
+    {
+      "display": "RANK.EQ",
+      "tier": "edge"
+    },
+    {
+      "display": "CORREL",
+      "aliases": ["correlation"],
+      "tier": "edge"
+    },
+    {
+      "display": "STDEV.P",
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "STDEV.S",
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "VAR",
+      "aliases": ["variance"],
+      "tier": "edge"
+    },
+    {
+      "display": "LN",
+      "tier": "edge"
+    },
+    {
+      "display": "LOG",
+      "tier": "edge"
+    },
+    {
+      "display": "LOG10",
+      "tier": "edge"
+    },
+    {
+      "display": "EXP",
+      "tier": "edge"
+    },
+    {
+      "display": "INT",
+      "tier": "edge"
+    },
+    {
+      "display": "MOD",
+      "aliases": ["modulo", "modulus"],
+      "tier": "edge"
+    },
+    {
+      "display": "CEILING",
+      "tier": "edge"
+    },
+    {
+      "display": "FLOOR",
+      "tier": "edge"
+    },
+    {
+      "display": "PI",
+      "tier": "edge"
+    },
+    {
+      "display": "EDATE",
+      "tier": "edge"
+    },
+    {
+      "display": "EOMONTH",
+      "tier": "edge"
+    },
+    {
+      "display": "NETWORKDAYS",
+      "aliases": ["network days"],
+      "tier": "edge"
+    },
+    {
+      "display": "WORKDAY",
+      "tier": "edge"
+    },
+    {
+      "display": "WEEKDAY",
+      "tier": "edge"
+    },
+    {
+      "display": "WEEKNUM",
+      "tier": "edge"
+    },
+    {
+      "display": "DATEDIF",
+      "tier": "edge"
+    },
+    {
+      "display": "DATEVALUE",
+      "tier": "edge"
+    },
+    {
+      "display": "HOUR",
+      "tier": "edge"
+    },
+    {
+      "display": "MINUTE",
+      "tier": "edge"
+    },
+    {
+      "display": "SECOND",
+      "tier": "edge"
+    },
+    {
+      "display": "XIRR",
+      "tier": "edge"
+    },
+    {
+      "display": "XNPV",
+      "tier": "edge"
+    },
+    {
+      "display": "RATE",
+      "tier": "edge"
+    },
+    {
+      "display": "NPER",
+      "tier": "edge"
+    },
+    {
+      "display": "IPMT",
+      "tier": "edge"
+    },
+    {
+      "display": "PPMT",
+      "tier": "edge"
+    },
+    {
+      "display": "ISBLANK",
+      "tier": "edge"
+    },
+    {
+      "display": "ISNUMBER",
+      "tier": "edge"
+    },
+    {
+      "display": "ISERROR",
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "ISNA",
+      "tier": "edge"
+    },
+    {
+      "display": "ISTEXT",
+      "tier": "edge"
+    },
+    {
+      "display": "IFNA",
+      "tier": "edge"
+    },
+    {
+      "display": "SWITCH",
+      "tier": "edge"
+    },
+    {
+      "display": "SEQUENCE",
+      "tier": "edge"
+    },
+    {
+      "display": "SORTBY",
+      "tier": "edge"
+    },
+    {
+      "display": "RANDARRAY",
+      "tier": "edge"
+    },
+    {
+      "display": "VSTACK",
+      "tier": "edge"
+    },
+    {
+      "display": "HSTACK",
+      "tier": "edge"
+    },
+    {
+      "display": "TEXTSPLIT",
+      "tier": "edge"
+    },
+    {
+      "display": "TEXTBEFORE",
+      "tier": "edge"
+    },
+    {
+      "display": "TEXTAFTER",
+      "tier": "edge"
+    },
+    {
+      "display": "GETPIVOTDATA",
+      "tier": "edge"
+    },
+    {
+      "display": "HYPERLINK",
+      "tier": "edge"
+    },
+    {
+      "display": "COLUMN",
+      "tier": "edge"
+    },
+    {
+      "display": "ROW",
+      "tier": "edge"
+    },
+    {
+      "display": "COLUMNS",
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "ROWS",
+      "tier": "edge"
+    },
+    {
+      "display": "ADDRESS",
+      "tier": "edge"
+    },
+    {
+      "display": "CHAR",
+      "tier": "edge"
+    },
+    {
+      "display": "CODE",
+      "tier": "edge"
+    },
+    {
+      "display": "CLEAN",
+      "tier": "edge"
+    },
+    {
+      "display": "EXACT",
+      "tier": "edge"
+    },
+    {
+      "display": "REPT",
+      "tier": "edge"
+    },
+    {
+      "display": "COUNTBLANK",
+      "tier": "edge"
+    },
+    {
+      "display": "MAXIFS",
+      "tier": "edge"
+    },
+    {
+      "display": "MINIFS",
+      "tier": "edge"
+    },
+    {
+      "display": "NORM.DIST",
+      "tier": "edge"
+    },
+    {
+      "display": "NORM.INV",
+      "tier": "edge"
+    },
+    {
+      "display": "NORM.S.DIST",
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "NORM.S.INV",
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "FORECAST",
+      "tier": "edge"
+    },
+    {
+      "display": "TREND",
+      "tier": "edge"
+    },
+    {
+      "display": "SLOPE",
+      "tier": "edge"
+    },
+    {
+      "display": "INTERCEPT",
+      "tier": "edge"
+    },
+    {
+      "display": "LINEST",
+      "tier": "edge"
+    },
+    {
+      "display": "QUARTILE",
+      "tier": "edge"
+    },
+    {
+      "display": "PERCENTILE",
+      "tier": "edge"
+    },
+    {
+      "display": "COVARIANCE.S",
+      "tier": "edge"
+    },
+    {
+      "display": "TRUE",
+      "tier": "edge"
+    },
+    {
+      "display": "FALSE",
+      "tier": "edge"
+    },
+    {
+      "display": "XOR",
+      "tier": "edge"
+    },
+    {
+      "display": "CONVERT",
+      "tier": "edge"
+    },
+    {
+      "display": "MIRR",
+      "tier": "edge"
+    },
+    {
+      "display": "SLN",
+      "tier": "edge"
+    },
+    {
+      "display": "DDB",
+      "tier": "edge"
+    },
+    {
+      "display": "DB",
+      "tier": "edge"
+    },
+    {
+      "display": "YIELD",
+      "tier": "edge"
+    },
+    {
+      "display": "PRICE",
+      "tier": "edge"
+    },
+    {
+      "display": "DURATION",
+      "tier": "edge"
+    },
+    {
+      "display": "GROUPBY",
+      "tier": "edge"
+    },
+    {
+      "display": "PIVOTBY",
+      "tier": "edge"
+    },
+    {
+      "display": "MAP",
+      "tier": "edge"
+    },
+    {
+      "display": "REDUCE",
+      "tier": "edge"
+    },
+    {
+      "display": "SCAN",
+      "tier": "edge"
+    },
+    {
+      "display": "BYROW",
+      "tier": "edge"
+    },
+    {
+      "display": "BYCOL",
+      "tier": "edge"
+    },
+    {
+      "display": "REGEXEXTRACT",
+      "tier": "edge"
+    },
+    {
+      "display": "IMAGE",
+      "tier": "edge"
+    },
+    {
+      "display": "STOCKHISTORY",
+      "tier": "edge"
+    },
+    {
+      "display": "COPILOT",
+      "tier": "edge"
+    },
+    {
+      "display": "TIME",
+      "tier": "edge"
+    },
+    {
+      "display": "SIN",
+      "tier": "edge"
+    },
+    {
+      "display": "COS",
+      "tier": "edge"
+    },
+    {
+      "display": "TAN",
+      "tier": "edge"
+    },
+    {
+      "display": "DAYS",
+      "tier": "edge"
+    },
+    {
+      "display": "GCD",
+      "tier": "edge"
+    },
+    {
+      "display": "LCM",
+      "tier": "edge"
+    },
+    {
+      "display": "FREQUENCY",
+      "tier": "edge"
+    },
+    {
+      "display": "FACT",
+      "tier": "edge"
+    },
+    {
+      "display": "ROMAN",
+      "tier": "edge"
+    },
+    {
+      "display": "TRUNC",
+      "tier": "edge"
+    },
+    {
+      "display": "ODD",
+      "tier": "edge"
+    },
+    {
+      "display": "EVEN",
+      "tier": "edge"
+    },
+    {
+      "display": "SUMSQ",
+      "tier": "edge"
+    },
+    {
+      "display": "MROUND",
+      "tier": "edge"
+    },
+    {
+      "display": "QUOTIENT",
+      "tier": "edge"
+    },
+    {
+      "display": "RADIANS",
+      "tier": "edge"
+    },
+    {
+      "display": "BAHTTEXT",
+      "aliases": ["baht text"],
+      "tier": "fattail",
+      "fact": "It spells out a number in Thai words and adds Baht, a built-in gift for writing cheques in Thailand."
+    },
+    {
+      "display": "ACCRINTM",
+      "noFuzzy": true
+    },
+    {
+      "display": "ACOTH",
+      "noFuzzy": true
+    },
+    {
+      "display": "AVERAGEA",
+      "noFuzzy": true
+    },
+    {
+      "display": "AVERAGEIFS",
+      "noFuzzy": true,
+      "tier": "edge"
+    },
+    {
+      "display": "BESSELJ",
+      "noFuzzy": true
+    },
+    {
+      "display": "BESSELK",
+      "noFuzzy": true
+    },
+    {
+      "display": "BESSELY",
+      "noFuzzy": true
+    },
+    {
+      "display": "BITRSHIFT",
+      "noFuzzy": true
+    },
+    {
+      "display": "BITXOR",
+      "noFuzzy": true
+    },
+    {
+      "display": "CHISQ.DIST.RT",
+      "noFuzzy": true
+    },
+    {
+      "display": "CHISQ.TEST",
+      "noFuzzy": true
+    },
+    {
+      "display": "CHOOSEROWS",
+      "noFuzzy": true
+    },
+    {
+      "display": "COMBINA",
+      "noFuzzy": true
+    },
+    {
+      "display": "CONFIDENCE.T",
+      "noFuzzy": true
+    },
+    {
+      "display": "COUPDAYS",
+      "noFuzzy": true
+    },
+    {
+      "display": "COUPPCD",
+      "noFuzzy": true
+    },
+    {
+      "display": "COVARIANCE.P",
+      "noFuzzy": true
+    },
+    {
+      "display": "DCOUNTA",
+      "noFuzzy": true
+    },
+    {
+      "display": "DSTDEVP",
+      "noFuzzy": true
+    },
+    {
+      "display": "ERFC.PRECISE",
+      "noFuzzy": true
+    },
+    {
+      "display": "IMCOSH",
+      "noFuzzy": true
+    },
+    {
+      "display": "IMCOT",
+      "noFuzzy": true
+    },
+    {
+      "display": "IMCSCH",
+      "noFuzzy": true
+    },
+    {
+      "display": "IMSECH",
+      "noFuzzy": true
+    },
+    {
+      "display": "IMSINH",
+      "noFuzzy": true
+    },
+    {
+      "display": "IMSUM",
+      "noFuzzy": true
+    },
+    {
+      "display": "ODDLPRICE",
+      "noFuzzy": true
+    },
+    {
+      "display": "ODDLYIELD",
+      "noFuzzy": true
+    },
+    {
+      "display": "PERCENTILE.INC",
+      "noFuzzy": true
+    },
+    {
+      "display": "PERCENTRANK.INC",
+      "noFuzzy": true
+    },
+    {
+      "display": "QUARTILE.INC",
+      "noFuzzy": true
+    },
+    {
+      "display": "REPLACEB",
+      "noFuzzy": true
+    },
+    {
+      "display": "RIGHTB",
+      "noFuzzy": true
+    },
+    {
+      "display": "SEARCHB",
+      "noFuzzy": true
+    },
+    {
+      "display": "SHEETS",
+      "noFuzzy": true
+    },
+    {
+      "display": "STDEVA",
+      "noFuzzy": true
+    },
+    {
+      "display": "COVAR",
+      "tier": "edge"
+    },
+    {
+      "display": "MMULT",
+      "tier": "edge"
+    },
+    {
+      "display": "COMBIN",
+      "tier": "edge"
+    },
+    {
+      "display": "DOLLAR",
+      "tier": "edge"
+    },
+    {
+      "display": "N",
+      "tier": "edge"
+    },
+    {
+      "display": "T",
+      "tier": "edge"
+    },
+    {
+      "display": "CELL",
+      "tier": "edge"
+    },
+    {
+      "display": "PY",
+      "aliases": ["python"],
+      "tier": "edge"
+    },
+    {
+      "display": "TRANSLATE",
+      "tier": "edge"
+    },
+    {
+      "display": "WEBSERVICE",
+      "tier": "edge"
+    },
+    {
+      "display": "RSQ",
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "ACCRINT",
+    "ACOS",
+    "ACOSH",
+    "ACOT",
+    "AMORDEGRC",
+    "AMORLINC",
+    "ARABIC",
+    "AREAS",
+    "ARRAYTOTEXT",
+    "ASC",
+    "ASIN",
+    "ASINH",
+    "ATAN",
+    "ATAN2",
+    "ATANH",
+    "AVEDEV",
+    "BASE",
+    "BESSELI",
+    "BETA.DIST",
+    "BETA.INV",
+    "BIN2DEC",
+    "BIN2HEX",
+    "BIN2OCT",
+    "BINOM.DIST",
+    "BINOM.DIST.RANGE",
+    "BINOM.INV",
+    "BITAND",
+    "BITLSHIFT",
+    "BITOR",
+    "CALL",
+    "CEILING.MATH",
+    "CEILING.PRECISE",
+    "CHIDIST",
+    "CHIINV",
+    "CHITEST",
+    "CHISQ.DIST",
+    "CHISQ.INV",
+    "CHISQ.INV.RT",
+    "CHOOSECOLS",
+    "COMPLEX",
+    "CONFIDENCE",
+    "CONFIDENCE.NORM",
+    "COSH",
+    "COT",
+    "COTH",
+    "COUPDAYBS",
+    "COUPDAYSNC",
+    "COUPNCD",
+    "COUPNUM",
+    "CRITBINOM",
+    "CSC",
+    "CSCH",
+    "CUBEKPIMEMBER",
+    "CUBEMEMBER",
+    "CUBEMEMBERPROPERTY",
+    "CUBERANKEDMEMBER",
+    "CUBESET",
+    "CUBESETCOUNT",
+    "CUBEVALUE",
+    "CUMIPMT",
+    "CUMPRINC",
+    "DAVERAGE",
+    "DAYS360",
+    "DBCS",
+    "DCOUNT",
+    "DEC2BIN",
+    "DEC2HEX",
+    "DEC2OCT",
+    "DECIMAL",
+    "DEGREES",
+    "DELTA",
+    "DETECTLANGUAGE",
+    "DEVSQ",
+    "DGET",
+    "DISC",
+    "DMAX",
+    "DMIN",
+    "DOLLARDE",
+    "DOLLARFR",
+    "DPRODUCT",
+    "DROP",
+    "DSTDEV",
+    "DSUM",
+    "DVAR",
+    "DVARP",
+    "EFFECT",
+    "ENCODEURL",
+    "ERF",
+    "ERF.PRECISE",
+    "ERFC",
+    "ERROR.TYPE",
+    "EUROCONVERT",
+    "EXPAND",
+    "EXPON.DIST",
+    "FACTDOUBLE",
+    "F.DIST",
+    "F.DIST.RT",
+    "FIELDVALUE",
+    "FILTERXML",
+    "FINDB",
+    "F.INV",
+    "F.INV.RT",
+    "FISHER",
+    "FISHERINV",
+    "FIXED",
+    "FLOOR.MATH",
+    "FLOOR.PRECISE",
+    "FORECAST.ETS",
+    "FORECAST.ETS.CONFINT",
+    "FORECAST.ETS.SEASONALITY",
+    "FORECAST.ETS.STAT",
+    "FORECAST.LINEAR",
+    "FORMULATEXT",
+    "F.TEST",
+    "FVSCHEDULE",
+    "GAMMA",
+    "GAMMA.DIST",
+    "GAMMA.INV",
+    "GAMMALN",
+    "GAMMALN.PRECISE",
+    "GAUSS",
+    "GEOMEAN",
+    "GESTEP",
+    "GROWTH",
+    "HARMEAN",
+    "HEX2BIN",
+    "HEX2DEC",
+    "HEX2OCT",
+    "HYPGEOM.DIST",
+    "IMABS",
+    "IMAGINARY",
+    "IMARGUMENT",
+    "IMCONJUGATE",
+    "IMCOS",
+    "IMCSC",
+    "IMDIV",
+    "IMEXP",
+    "IMLN",
+    "IMLOG10",
+    "IMLOG2",
+    "IMPOWER",
+    "IMPRODUCT",
+    "IMREAL",
+    "IMSEC",
+    "IMSIN",
+    "IMSQRT",
+    "IMSUB",
+    "IMTAN",
+    "INFO",
+    "INTRATE",
+    "ISERR",
+    "ISEVEN",
+    "ISFORMULA",
+    "ISLOGICAL",
+    "ISNONTEXT",
+    "ISODD",
+    "ISOMITTED",
+    "ISREF",
+    "ISO.CEILING",
+    "ISOWEEKNUM",
+    "ISPMT",
+    "JIS",
+    "KURT",
+    "LEFTB",
+    "LENB",
+    "LOGEST",
+    "LOGINV",
+    "LOGNORM.DIST",
+    "LOGNORM.INV",
+    "MAKEARRAY",
+    "MAXA",
+    "MDETERM",
+    "MDURATION",
+    "MIDB",
+    "MINA",
+    "MINVERSE",
+    "MODE.MULT",
+    "MODE.SNGL",
+    "MULTINOMIAL",
+    "MUNIT",
+    "NA",
+    "NEGBINOM.DIST",
+    "NETWORKDAYS.INTL",
+    "NOMINAL",
+    "NUMBERVALUE",
+    "OCT2BIN",
+    "OCT2DEC",
+    "OCT2HEX",
+    "ODDFPRICE",
+    "ODDFYIELD",
+    "PDURATION",
+    "PEARSON",
+    "PERCENTILE.EXC",
+    "PERCENTOF",
+    "PERCENTRANK",
+    "PERCENTRANK.EXC",
+    "PERMUT",
+    "PERMUTATIONA",
+    "PHI",
+    "PHONETIC",
+    "POISSON",
+    "POISSON.DIST",
+    "PRICEDISC",
+    "PRICEMAT",
+    "PROB",
+    "QUARTILE.EXC",
+    "RANK.AVG",
+    "RECEIVED",
+    "RRI",
+    "RTD",
+    "SEC",
+    "SECH",
+    "SERIESSUM",
+    "SHEET",
+    "SIGN",
+    "SINH",
+    "SKEW",
+    "SKEW.P",
+    "SQRTPI",
+    "STANDARDIZE",
+    "STDEVPA",
+    "STEYX",
+    "SUMX2MY2",
+    "SUMX2PY2",
+    "SUMXMY2",
+    "SYD",
+    "TAKE",
+    "TANH",
+    "TBILLEQ",
+    "TBILLPRICE",
+    "TBILLYIELD",
+    "T.DIST",
+    "T.DIST.2T",
+    "T.DIST.RT",
+    "TIMEVALUE",
+    "T.INV",
+    "T.INV.2T",
+    "TOCOL",
+    "TOROW",
+    "TRIMMEAN",
+    "TRIMRANGE",
+    "T.TEST",
+    "TYPE",
+    "UNICHAR",
+    "UNICODE",
+    "VALUETOTEXT",
+    "VAR.P",
+    "VAR.S",
+    "VARA",
+    "VARPA",
+    "VDB",
+    "WEIBULL",
+    "WEIBULL.DIST",
+    "WORKDAY.INTL",
+    "WRAPCOLS",
+    "WRAPROWS",
+    "YEARFRAC",
+    "YIELDDISC",
+    "YIELDMAT",
+    "Z.TEST",
+    "REGEXTEST",
+    "REGEXREPLACE",
+    "IMPORTCSV",
+    "IMPORTTEXT",
+    "REGISTER.ID"
+  ],
+  "ambiguous": [],
+  "notes": "Names from Microsoft's function reference pages; head ranked by prominence in Microsoft's popular-function guidance and common spreadsheet use. Dotted and undotted compatibility twins (NORM.DIST/NORMDIST) normalise to one key and are one answer. Fat tail sources: https://support.microsoft.com/en-us/excel/functions/bahttext-function and https://help.libreoffice.org/latest/ar/text/scalc/01/func_bahttext.html"
+}

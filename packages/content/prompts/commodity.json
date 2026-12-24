@@ -1,0 +1,468 @@
+{
+  "id": "commodity",
+  "slot": 1,
+  "text": "Name a commodity traded on a futures exchange.",
+  "label": "Commodity",
+  "category": "Commodities",
+  "scope": "Physical goods with futures listed anywhere. Grades count once: Brent and WTI are both oil.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 85,
+  "strip": {
+    "prefix": [],
+    "suffix": []
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_traded_commodities",
+    "https://futuresclock.com/en/china-atlas/",
+    "https://www.cmegroup.com/markets/agriculture/fertilizer",
+    "https://www.indiainfoline.com/commodity/ncdex",
+    "https://www.jse.co.za/sites/default/files/media/documents/detailed-agricultural-contract-specifications/Detailed_Agricultural_contract_specifications_2026.pdf",
+    "https://live.euronext.com/en/products/commodities/contracts-specifications"
+  ],
+  "answers": [
+    {
+      "display": "Gold",
+      "aliases": ["xau", "gold bullion"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Crude oil",
+      "aliases": [
+        "oil",
+        "crude",
+        "petroleum",
+        "brent",
+        "brent crude",
+        "wti",
+        "wti crude",
+        "west texas intermediate",
+        "light sweet crude",
+        "sour crude",
+        "brent oil"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Silver",
+      "aliases": ["xag"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Wheat",
+      "aliases": ["milling wheat", "feed wheat", "durum wheat", "durum", "winter wheat", "spring wheat"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Corn",
+      "aliases": ["maize"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Natural gas",
+      "aliases": ["natgas", "nat gas", "gas", "lng", "liquefied natural gas"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Copper",
+      "aliases": ["dr copper"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Coffee",
+      "aliases": ["arabica", "robusta", "coffee beans", "arabica coffee", "robusta coffee"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Orange juice",
+      "aliases": ["oj", "frozen concentrated orange juice", "fcoj", "orange", "oranges"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Hogs",
+      "aliases": [
+        "lean hogs",
+        "pigs",
+        "live hogs",
+        "pork",
+        "pork bellies",
+        "pork cutout",
+        "pig",
+        "lean hog",
+        "bacon",
+        "hog"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Soybeans",
+      "aliases": ["soya", "soya beans", "soy", "beans", "soybean", "bean"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cotton",
+      "aliases": ["kapas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sugar",
+      "aliases": ["white sugar", "raw sugar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cocoa",
+      "aliases": ["cocoa beans", "cacao"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Platinum",
+      "aliases": ["xpt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Palladium",
+      "aliases": ["xpd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aluminium",
+      "aliases": ["aluminum"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nickel",
+      "tier": "offindex"
+    },
+    {
+      "display": "Zinc",
+      "tier": "offindex"
+    },
+    {
+      "display": "Cattle",
+      "aliases": ["live cattle", "feeder cattle", "beef", "cows", "cow", "livestock", "steers", "steer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gasoline",
+      "aliases": ["petrol", "rbob", "rbob gasoline"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coal",
+      "aliases": ["thermal coal", "steam coal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Iron ore",
+      "tier": "offindex",
+      "aliases": ["iron"]
+    },
+    {
+      "display": "Rice",
+      "aliases": ["rough rice", "paddy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lumber",
+      "aliases": ["timber", "wood", "random length lumber"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lithium",
+      "aliases": ["lithium carbonate", "lithium hydroxide", "spodumene", "spodumene concentrate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Uranium",
+      "aliases": ["u3o8", "yellowcake"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Heating oil",
+      "aliases": ["ulsd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oats",
+      "tier": "edge",
+      "aliases": ["oat"]
+    },
+    {
+      "display": "Lead",
+      "tier": "edge"
+    },
+    {
+      "display": "Tin",
+      "tier": "edge"
+    },
+    {
+      "display": "Ethanol",
+      "tier": "edge"
+    },
+    {
+      "display": "Soybean oil",
+      "aliases": ["soyoil", "bean oil", "soya oil", "soy oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Soybean meal",
+      "aliases": ["soymeal", "soya meal", "soy meal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rapeseed",
+      "aliases": ["canola", "colza"],
+      "tier": "edge"
+    },
+    {
+      "display": "Palm oil",
+      "aliases": ["crude palm oil", "cpo", "palm olein"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cobalt",
+      "tier": "edge"
+    },
+    {
+      "display": "Rubber",
+      "aliases": ["natural rubber", "tsr 20"],
+      "tier": "edge"
+    },
+    {
+      "display": "Steel",
+      "aliases": ["hot rolled coil", "hrc", "hot-rolled coil", "hot rolled steel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Propane",
+      "aliases": ["lpg", "liquefied petroleum gas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Electricity",
+      "aliases": ["power", "power futures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carbon emissions",
+      "aliases": ["carbon", "carbon credits", "emissions", "eua", "carbon allowances", "emission"],
+      "tier": "edge"
+    },
+    {
+      "display": "Milk",
+      "aliases": ["class iii milk", "class iv milk", "liquid milk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Butter",
+      "tier": "edge"
+    },
+    {
+      "display": "Cheese",
+      "tier": "edge"
+    },
+    {
+      "display": "Eggs",
+      "aliases": ["egg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barley",
+      "tier": "edge"
+    },
+    {
+      "display": "Water",
+      "aliases": ["california water"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gasoil",
+      "aliases": ["diesel", "gas oil", "low sulphur gasoil", "low sulfur gas oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jet fuel",
+      "aliases": ["kerosene", "jet kerosene"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fuel oil",
+      "aliases": ["bunker fuel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peanuts",
+      "aliases": ["peanut", "groundnut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Salmon",
+      "tier": "edge"
+    },
+    {
+      "display": "Apples",
+      "aliases": ["apple"],
+      "tier": "fattail",
+      "fact": "China's Zhengzhou exchange launched the world's first fresh fruit futures, on apples, in December 2017."
+    },
+    {
+      "display": "Coke",
+      "aliases": ["metallurgical coke"],
+      "noFuzzy": true
+    },
+    {
+      "display": "PTA",
+      "aliases": ["purified terephthalic acid"],
+      "noFuzzy": true
+    },
+    {
+      "display": "PVC",
+      "aliases": ["polyvinyl chloride"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Stainless steel",
+      "tier": "edge"
+    },
+    {
+      "display": "Pulp",
+      "aliases": ["wood pulp", "woodpulp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Urea",
+      "aliases": ["fertilizer", "fertiliser"],
+      "tier": "edge"
+    },
+    {
+      "display": "Silicon",
+      "aliases": ["industrial silicon", "silicon metal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Black pepper",
+      "aliases": ["pepper"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sunflower seeds",
+      "aliases": ["sunflower"],
+      "tier": "edge"
+    },
+    {
+      "display": "Skim milk powder",
+      "aliases": ["nonfat dry milk", "non-fat dry milk", "milk powder"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coking coal",
+      "aliases": ["metallurgical coal", "met coal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Naphtha",
+      "tier": "edge"
+    },
+    {
+      "display": "Polyethylene",
+      "aliases": ["lldpe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turmeric",
+      "tier": "edge"
+    },
+    {
+      "display": "Paper",
+      "aliases": ["printing paper", "offset paper"],
+      "tier": "edge"
+    },
+    {
+      "display": "Glass",
+      "aliases": ["flat glass"],
+      "tier": "edge"
+    },
+    {
+      "display": "Biodiesel",
+      "aliases": ["fame biodiesel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Methanol",
+      "tier": "edge"
+    },
+    {
+      "display": "Cumin",
+      "aliases": ["jeera"],
+      "tier": "edge"
+    },
+    {
+      "display": "Used cooking oil",
+      "aliases": ["uco"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Rapeseed oil|canola oil",
+    "Rapeseed meal|canola meal",
+    "Palm kernel oil",
+    "Molybdenum",
+    "Butadiene rubber|synthetic rubber",
+    "Steel rebar|rebar|reinforcing bar",
+    "Steel scrap|scrap metal|ferrous scrap",
+    "Wire rod",
+    "Alumina",
+    "Aluminium alloy|aluminum alloy",
+    "Bitumen|asphalt",
+    "Butane",
+    "Ethane",
+    "Whey|dry whey",
+    "Whole milk powder",
+    "Anhydrous milk fat|milk fat",
+    "Cotton yarn",
+    "Polyester fibre|polyester|polyester staple fiber|polyester staple fibre",
+    "Sorghum|milo",
+    "Jujube|red dates|chinese dates|jujubes",
+    "Adzuki beans|azuki beans|red beans|adzuki",
+    "Cardamom",
+    "Coriander|dhania",
+    "Mentha oil|mint oil|menthol oil",
+    "Guar seed|guar|guar gum",
+    "Castor seed|castor",
+    "Cottonseed oilcake|cottonseed|cotton seed oil cake",
+    "Corn starch|cornstarch|maize starch",
+    "Logs|log",
+    "Fibreboard|fiberboard|mdf",
+    "Plywood|blockboard",
+    "Soda ash|sodium carbonate",
+    "Caustic soda|sodium hydroxide|lye",
+    "Diammonium phosphate|dap",
+    "Urea ammonium nitrate|uan",
+    "Ethylene glycol|meg",
+    "Styrene|styrene monomer",
+    "Polypropylene",
+    "Benzene",
+    "Paraxylene|p-xylene",
+    "Propylene",
+    "PET resin|polyethylene terephthalate",
+    "Polysilicon",
+    "Ferrosilicon",
+    "Silicomanganese|manganese silicon",
+    "Isabgol|psyllium|psyllium husk",
+    "Sesame seed|sesame",
+    "Castor oil",
+    "Yellow peas|peas|pea",
+    "Pearl millet|millet|bajra"
+  ],
+  "ambiguous": [
+    {
+      "text": "plastic",
+      "answers": ["polyethylene", "pvc", "polypropylene"]
+    },
+    {
+      "text": "plastics",
+      "answers": ["polyethylene", "pvc", "polypropylene"]
+    }
+  ],
+  "notes": "Head ranked by traded volume and familiarity. 'Pork bellies' is an alias of Hogs (pork); the bellies contract itself is delisted. Onions, tea, rhodium, diamonds and honey are excluded (no listed contract found). Potatoes (EEX delisted the contract in 2026) and wool (ASX delisted it in 2013) were removed. Sulphur and ammonium sulphate (listed January 2027) are out. Fat Tail sources: https://www.chinadaily.com.cn/a/201712/22/WS5a3cbffea31008cf16da2ed5.html https://news.cgtn.com/news/7951444e33637a6333566d54/index.html"
+}

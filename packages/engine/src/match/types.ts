@@ -1,17 +1,53 @@
-import type { PromptData, ScoringTierId } from '@quantillion/shared';
+import type { ScoringTierId } from '@quantillion/shared';
 
-export interface IndexedAnswer { id: string; display: string; tier: ScoringTierId; fact?: string }
-export interface FuzzyEntry { key: string; answerId: string }
+export interface IndexedAnswer {
+  id: string;
+  display: string;
+  tier: ScoringTierId;
+  fact?: string;
+}
+export interface FuzzyEntry {
+  key: string;
+  /** The words that `key` joins. */
+  words: string[];
+  answerId: string;
+}
+/** A listed name in words, for the readings that only ever suggest (loose.ts). */
+export interface ListedName {
+  answerId: string;
+  /** Without years. */
+  words: string[];
+  years: string[];
+  /** The author excluded the answer from suggestions. */
+  noFuzzy: boolean;
+}
 export interface PromptIndex {
   promptId: string;
   answers: Map<string, IndexedAnswer>;
-  /** normalised key -> answer id */
+  /** key of a listed name, as written or with a plural, possessive or article undone -> answer id */
   exact: Map<string, string>;
-  /** normalised key -> answer ids (declared ambiguous) */
+  /** key of a listed name without the prompt's optional words -> answer id. Looser than `exact`. */
+  shortened: Map<string, string>;
+  /**
+   * shortened keys that say too little by themselves ("china", "power"). They count only for a text that lost one of
+   * the same optional words: "Power Corp" for Power Corporation, not "power" and not "power company". Any optional
+   * word will do for a country: "China bourse".
+   */
+  needsContext: Map<string, { answerId: string; dropped: Set<string> }>;
+  /** folded or shortened keys that two answers share: they match neither, and end the lookup */
+  contested: Set<string>;
+  /** normalised key -> answer ids (declared ambiguous). Empty: a surname that is not enough, with nobody to offer. */
   ambiguous: Map<string, string[]>;
   /** keys eligible for typo tolerance (length >= 5, no digit, answer not noFuzzy) */
   fuzzy: FuzzyEntry[];
   strip: { prefix: string[][]; suffix: string[][] };
+  names: ListedName[];
+  /** answer id -> the years its names give, and the years that ask a question it is part of */
+  years: Map<string, Set<string>>;
+  /** Many answers carry a year: a prompt about events, where a year behind a name is a date and not a version. */
+  dated: boolean;
+  /** The answers are people (the prompt strips "{title}"). */
+  people: boolean;
 }
 export type IndexIssue =
   | { level: 'error'; code: 'ALIAS_COLLISION'; key: string; answers: string[] }

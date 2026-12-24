@@ -2,11 +2,24 @@ import { SHEET_EPOCH_DAY, TIME_ZONE } from './constants';
 
 const DAY_MS = 86_400_000;
 const partsFmt = new Intl.DateTimeFormat('en-US', {
-  timeZone: TIME_ZONE, hourCycle: 'h23',
-  year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit',
+  timeZone: TIME_ZONE,
+  hourCycle: 'h23',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+  hour: '2-digit',
+  minute: '2-digit',
+  second: '2-digit',
 });
 
-interface WallTime { y: number; m: number; d: number; hh: number; mm: number; ss: number }
+interface WallTime {
+  y: number;
+  m: number;
+  d: number;
+  hh: number;
+  mm: number;
+  ss: number;
+}
 
 function wallTime(epochMs: number): WallTime {
   const out: Record<string, number> = {};
@@ -22,12 +35,6 @@ const pad = (n: number, w = 2) => String(n).padStart(w, '0');
 export function dayIdFor(epochMs: number): string {
   const w = wallTime(epochMs);
   return `${pad(w.y, 4)}-${pad(w.m)}-${pad(w.d)}`;
-}
-
-export function isDayId(v: string): boolean {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) return false;
-  const t = Date.parse(`${v}T00:00:00Z`);
-  return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === v;
 }
 
 /** Whole calendar days from a to b (b - a). Both are YYYY-MM-DD. */

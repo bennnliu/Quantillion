@@ -1,0 +1,31 @@
+/* Position comes from .stage-lead. This is only what the prompt block looks like. */
+.round-lead {
+  animation: round-in 220ms var(--ease) both;
+}
+.round-kicker {
+  margin-bottom: var(--lead-gap);
+}
+.round-scope {
+  max-width: 88ch;
+  text-wrap: balance;
+  margin-top: var(--lead-gap);
+}
+/* Long texts give up the category before they get small. */
+[data-layout="wide"] .round-lead:is([data-fit="6"], [data-fit="7"], [data-fit="8"], [data-fit="9"]) .round-kicker,
+[data-layout="phone"] .round-lead:is([data-fit="7"], [data-fit="8"], [data-fit="9"]) .round-kicker,
+[data-layout="keyboard"] .round-kicker {
+  display: none;
+}
+[data-layout="keyboard"] .round-scope {
+  letter-spacing: -0.02em;
+  text-wrap: pretty;
+}
+/* One line of a low window lying down is as wide as the window. */
+[data-bar] .round-scope {
+  max-width: none;
+}
+@keyframes round-in {
+  from {
+    opacity: 0;
+  }
+}

@@ -1,0 +1,80 @@
+@layer reset, base, ui;
+@layer ui {
+  .q-help {
+    display: grid;
+    gap: 16px;
+    font: 400 14px / 22px var(--mono);
+    color: var(--ink);
+    text-wrap: pretty;
+  }
+  .q-help__rules {
+    counter-reset: rule;
+    display: grid;
+    gap: 10px;
+  }
+  .q-help__rules li {
+    counter-increment: rule;
+    position: relative;
+    padding-left: 40px;
+    min-height: 24px;
+  }
+  /* The numbered bubbles under the plots. */
+  .q-help__rules li::before {
+    content: counter(rule);
+    position: absolute;
+    left: 0;
+    top: -1px;
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    border: 1px solid var(--ink);
+    border-radius: 50%;
+    font: 600 12px / 1 var(--mono);
+  }
+  .q-help__heading {
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  /* Two steps of three on wide sheets, one ladder on phones. */
+  .q-ranks {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-block: 1px solid var(--rule);
+  }
+  .q-ranks li {
+    display: grid;
+    padding: 5px 10px;
+    font-size: 13px;
+    line-height: 18px;
+  }
+  .q-ranks li:nth-child(3n + 1) {
+    padding-left: 4px;
+  }
+  .q-ranks li:nth-child(n + 4) {
+    border-top: 1px solid var(--grid-major);
+  }
+  .q-ranks li:not(:nth-child(3n + 1)) {
+    border-left: 1px solid var(--grid-major);
+  }
+  .q-ranks__name {
+    font-weight: 600;
+  }
+  .q-ranks__from {
+    color: var(--ink-2);
+  }
+  @media (max-width: 767.98px) {
+    .q-ranks {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .q-ranks li.q-ranks__step {
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 12px;
+      padding: 4px;
+      border-left: 0;
+    }
+    .q-ranks li + li {
+      border-top: 1px solid var(--grid-major);
+    }
+  }
+}

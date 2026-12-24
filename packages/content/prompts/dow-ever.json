@@ -1,0 +1,494 @@
+{
+  "id": "dow-ever",
+  "slot": 2,
+  "text": "Name a company that has been in the Dow Jones Industrial Average.",
+  "label": "Dow member, ever",
+  "category": "Equities",
+  "scope": "Any member from 1896 to 30 Nov 2026. Old and new company names both count.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 120,
+  "strip": {
+    "prefix": [],
+    "suffix": ["group", "holdings", "{legal}"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Historical_components_of_the_Dow_Jones_Industrial_Average",
+    "https://press.spglobal.com/2026-06-23-Alphabet-Set-to-Join-and-Honeywell-International-to-Remain-in-Dow-Jones-Industrial-Average",
+    "https://www.fool.com/investing/general/2013/04/09/what-happened-to-the-first-12-stocks-on-the-dow.aspx",
+    "https://stacker.com/stories/3658/12-original-companies-dow-jones-industrial-average-and-what-happened-them"
+  ],
+  "answers": [
+    {
+      "display": "Apple",
+      "aliases": ["aapl"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Microsoft",
+      "aliases": ["msft"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Coca-Cola",
+      "aliases": ["coke", "ko"],
+      "tier": "consensus"
+    },
+    {
+      "display": "McDonald's",
+      "aliases": ["mcd", "mcdonalds"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Walmart",
+      "aliases": ["wal-mart", "wal mart", "wal-mart stores", "wmt"],
+      "tier": "consensus"
+    },
+    {
+      "display": "The Walt Disney Company",
+      "aliases": ["disney", "walt disney", "dis", "walt disney co"],
+      "tier": "consensus"
+    },
+    {
+      "display": "IBM",
+      "aliases": ["international business machines", "big blue"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Boeing",
+      "aliases": ["ba"],
+      "tier": "consensus"
+    },
+    {
+      "display": "General Electric",
+      "aliases": ["ge"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Nike",
+      "aliases": ["nke"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sears Roebuck",
+      "aliases": ["sears", "sears roebuck and co", "sears roebuck and company"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Eastman Kodak",
+      "aliases": ["kodak", "eastman kodak company", "eastman"],
+      "tier": "crowded"
+    },
+    {
+      "display": "General Motors",
+      "aliases": ["gm"],
+      "tier": "crowded"
+    },
+    {
+      "display": "JPMorgan Chase",
+      "aliases": ["jpmorgan", "jp morgan", "jpm", "chase", "j.p. morgan and co"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Goldman Sachs",
+      "aliases": ["goldman", "gs", "goldman sachs group"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Visa",
+      "aliases": ["v"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon",
+      "aliases": ["amazon.com", "amzn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nvidia",
+      "aliases": ["nvda"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alphabet",
+      "aliases": ["google", "googl", "goog"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Intel",
+      "aliases": ["intc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chevron",
+      "aliases": ["cvx", "standard oil of california", "standard oil co of california", "socal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ExxonMobil",
+      "aliases": [
+        "exxon",
+        "exxon mobil",
+        "xom",
+        "standard oil of new jersey",
+        "standard oil co of new jersey",
+        "esso",
+        "standard oil",
+        "mobil"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Johnson & Johnson",
+      "aliases": ["j&j", "jnj", "johnson and johnson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Procter & Gamble",
+      "aliases": ["p&g", "pg", "procter and gamble", "procter"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Home Depot",
+      "aliases": ["hd", "the home depot"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Verizon",
+      "aliases": ["vz", "verizon communications"],
+      "tier": "offindex"
+    },
+    {
+      "display": "American Express",
+      "aliases": ["amex", "axp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "3M",
+      "aliases": ["mmm", "minnesota mining and manufacturing", "minnesota mining"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AT&T",
+      "aliases": [
+        "att",
+        "at and t",
+        "american telephone and telegraph",
+        "american telephone & telegraph",
+        "sbc",
+        "sbc communications",
+        "ma bell"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cisco",
+      "aliases": ["csco", "cisco systems"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pfizer",
+      "aliases": ["pfe"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Salesforce",
+      "aliases": ["crm", "salesforce.com"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Caterpillar",
+      "aliases": ["cat"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Merck",
+      "aliases": ["mrk", "merck and co"],
+      "tier": "offindex"
+    },
+    {
+      "display": "UnitedHealth Group",
+      "aliases": ["unitedhealth", "united health", "unh", "united healthcare"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Citigroup",
+      "aliases": ["citi", "citibank", "c", "travelers group"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Amgen",
+      "aliases": ["amgn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Honeywell",
+      "aliases": [
+        "hon",
+        "honeywell international",
+        "honeywell technologies",
+        "alliedsignal",
+        "allied signal",
+        "allied chemical",
+        "allied corporation",
+        "allied chemical and dye"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Travelers",
+      "aliases": ["the travelers companies", "travelers companies", "trv"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sherwin-Williams",
+      "aliases": ["shw", "sherwin williams", "sherwin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Walgreens Boots Alliance",
+      "aliases": ["walgreens", "wba", "walgreen", "walgreen boots"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dow Inc.",
+      "aliases": ["dow chemical", "dow"],
+      "tier": "edge"
+    },
+    {
+      "display": "DuPont",
+      "aliases": ["du pont", "e i du pont de nemours", "du pont de nemours", "dowdupont", "dow dupont", "dd"],
+      "tier": "edge"
+    },
+    {
+      "display": "United Technologies",
+      "aliases": [
+        "utx",
+        "utc",
+        "united aircraft",
+        "united aircraft and transport",
+        "rtx",
+        "raytheon",
+        "raytheon technologies"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Hewlett-Packard",
+      "aliases": ["hp", "hewlett packard", "hpq", "hewlett"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of America",
+      "aliases": ["bofa", "bac", "boa"],
+      "tier": "edge"
+    },
+    {
+      "display": "American International Group",
+      "aliases": ["aig"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kraft Foods",
+      "aliases": ["kraft", "mondelez", "mondelez international"],
+      "tier": "edge"
+    },
+    {
+      "display": "Altria",
+      "aliases": ["philip morris", "altria group", "mo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alcoa",
+      "aliases": ["aluminum company of america", "aa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bethlehem Steel",
+      "tier": "edge",
+      "aliases": ["bethlehem"]
+    },
+    {
+      "display": "U.S. Steel",
+      "aliases": ["us steel", "united states steel", "usx", "x"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chrysler",
+      "tier": "edge"
+    },
+    {
+      "display": "Goodyear",
+      "aliases": ["goodyear tire and rubber", "goodyear tire"],
+      "tier": "edge"
+    },
+    {
+      "display": "Texaco",
+      "aliases": ["texas company", "the texas company"],
+      "tier": "edge"
+    },
+    {
+      "display": "General Foods",
+      "aliases": ["postum", "postum inc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Union Carbide",
+      "tier": "edge"
+    },
+    {
+      "display": "Westinghouse",
+      "aliases": ["westinghouse electric"],
+      "tier": "edge"
+    },
+    {
+      "display": "International Paper",
+      "aliases": ["ip"],
+      "tier": "edge"
+    },
+    {
+      "display": "Woolworth",
+      "aliases": ["f w woolworth", "venator", "woolworths"],
+      "tier": "edge"
+    },
+    {
+      "display": "Western Union",
+      "aliases": ["western union telegraph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Radio Corporation of America",
+      "aliases": ["rca"],
+      "tier": "edge"
+    },
+    {
+      "display": "Studebaker",
+      "tier": "edge"
+    },
+    {
+      "display": "Goodrich",
+      "aliases": ["b f goodrich", "bf goodrich"],
+      "tier": "edge"
+    },
+    {
+      "display": "American Tobacco",
+      "tier": "edge",
+      "aliases": ["american brands"]
+    },
+    {
+      "display": "Paramount",
+      "aliases": ["paramount publix", "paramount famous lasky", "paramount pictures"],
+      "tier": "edge"
+    },
+    {
+      "display": "American Cotton Oil",
+      "aliases": ["cotton oil trust"],
+      "tier": "fattail",
+      "fact": "One of the original 12 Dow stocks, its business became Best Foods, which Unilever later bought."
+    },
+    {
+      "display": "American Can",
+      "aliases": ["primerica"],
+      "tier": "edge"
+    },
+    {
+      "display": "International Harvester",
+      "aliases": ["navistar", "navistar international"],
+      "tier": "edge"
+    },
+    {
+      "display": "Johns-Manville",
+      "aliases": ["manville", "johns manville"],
+      "tier": "edge"
+    },
+    {
+      "display": "Owens-Illinois",
+      "aliases": ["owens illinois"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loew's",
+      "aliases": ["loews", "loew's theatres", "loews theatres"],
+      "tier": "edge"
+    },
+    {
+      "display": "Borden",
+      "tier": "edge"
+    },
+    {
+      "display": "Nash Motors",
+      "aliases": ["nash", "nash kelvinator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hudson Motor",
+      "aliases": ["hudson motor car", "hudson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mack Trucks",
+      "aliases": ["mack"],
+      "tier": "edge"
+    },
+    {
+      "display": "National Cash Register",
+      "aliases": ["ncr"],
+      "tier": "edge"
+    },
+    {
+      "display": "International Shoe",
+      "tier": "edge"
+    },
+    {
+      "display": "Curtiss-Wright",
+      "aliases": ["curtiss wright"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Inco|international nickel",
+    "Continental Tobacco",
+    "National Distillers|national distillers products",
+    "Swift & Company|swift|swift and company|esmark",
+    "Anaconda Copper|anaconda|anaconda copper mining",
+    "Kennecott|kennecott copper|kennecott mines",
+    "Utah Copper",
+    "Amalgamated Copper|amalgamated copper mining",
+    "American Smelting & Refining|american smelting|asarco|american smelting and refining",
+    "Colorado Fuel & Iron|colorado fuel and iron|cf&i|colorado fuel",
+    "Tennessee Coal, Iron and Railroad|tennessee coal and iron|tennessee coal iron & railroad|tci|tennessee coal",
+    "Federal Steel",
+    "American Steel & Wire|american steel and wire",
+    "Republic Iron & Steel|republic iron and steel|republic steel",
+    "National Steel",
+    "American Sugar|american sugar refining|domino sugar|amstar",
+    "American Beet Sugar",
+    "Distilling & Cattle Feeding|distilling and cattle feeding|american spirits manufacturing|whiskey trust",
+    "Chicago Gas|chicago gas light and coke|peoples gas|peoples gas light and coke",
+    "Laclede Gas|laclede gas light|laclede",
+    "National Lead|nl industries",
+    "North American Company|north american",
+    "U.S. Leather|united states leather|us leather",
+    "Central Leather",
+    "U.S. Rubber|united states rubber|us rubber|uniroyal",
+    "U.S. Cordage|united states cordage|us cordage",
+    "Standard Rope & Twine|standard rope and twine",
+    "Pacific Mail Steamship|pacific mail",
+    "American Car and Foundry|american car & foundry",
+    "American Locomotive|alco",
+    "Baldwin Locomotive Works|baldwin|baldwin locomotive",
+    "Corn Products Refining|corn products",
+    "United States Realty and Construction|us realty|u s realty",
+    "United Drug|united drug stores|drug inc",
+    "Victor Talking Machine",
+    "Remington Typewriter|remington",
+    "Wright Aeronautical|wright",
+    "General Railway Signal",
+    "Texas Gulf Sulphur|texas gulf sulfur",
+    "Atlantic Refining",
+    "Liggett & Myers|liggett and myers|liggett"
+  ],
+  "ambiguous": [],
+  "notes": "Proxy: current membership and public fame. Renamed companies are aliases of one answer. Railroads of the pre-1896 average are excluded. Fat Tail fact: https://www.fool.com/investing/general/2013/04/09/what-happened-to-the-first-12-stocks-on-the-dow.aspx and https://stacker.com/stories/3658/12-original-companies-dow-jones-industrial-average-and-what-happened-them"
+}

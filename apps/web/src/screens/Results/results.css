@@ -1,0 +1,463 @@
+/*
+ * Phones: score, drawing (the Stage's), actions, schedule in one column.
+ * Wide: score and actions beside the schedule, the drawing below.
+ */
+.results {
+  --view-w: 76px;
+  --n-w: 26px;
+  --answer-w: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+.stage-summary.results:not(.results--wide) {
+  padding-block: 14px 20px;
+}
+.stage-schedule.results {
+  padding-top: 20px;
+}
+.results__actions {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  position: relative;
+}
+.results__table {
+  min-width: 0;
+}
+
+/* Score */
+.results__total {
+  display: flex;
+  /* Beside the drawing, or in wide letters, "out of $7,000" goes below the figure. */
+  flex-wrap: wrap;
+  align-items: last baseline;
+  gap: 14px 10px;
+  /* The dollar sign stands taller than the figures. */
+  margin-top: 24px;
+}
+.results__total .t-total {
+  /* The narrowest phones: figure and "out of $7,000" on one line. */
+  font-size: min(var(--fs-total), (100vw - 146px) / 3.15);
+}
+/* Beside the drawing: half the sheet holds the figure, in wide letters too. */
+.stage[data-split] .results__total .t-total {
+  font-size: min(var(--fs-total), (50vw - 40px) / 4.2);
+}
+.results__number {
+  margin-left: -0.03em;
+  text-align: left;
+  line-height: 0.8;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+/* The final figure, unseen, holds the width while it counts. */
+.results__number::after {
+  content: attr(data-final);
+  display: block;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
+.results__unit {
+  display: grid;
+  white-space: nowrap;
+  font: 400 13px / 18px var(--mono);
+  color: var(--ink-2);
+}
+.results__unit b {
+  font-weight: 600;
+  color: var(--ink);
+}
+.results__rank {
+  margin-top: 20px;
+  font: 500 30px / 36px var(--serif);
+  letter-spacing: -0.012em;
+}
+.results__note {
+  margin-top: 8px;
+}
+.results__note b,
+.results__next b {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Actions */
+.results__buttons {
+  display: grid;
+  gap: 16px;
+}
+.results__last {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 20px;
+  min-height: 24px;
+}
+.results__error {
+  color: var(--vermilion);
+}
+/* Over the drawing on phones, over the score beside the actions on narrow sheets, over the sky on wide ones. */
+.results__fallback {
+  position: absolute;
+  z-index: 3;
+  inset: auto 0 calc(100% + 8px);
+  display: grid;
+  gap: 10px;
+  margin: 3px;
+  padding: 12px 14px 14px;
+  background: var(--card);
+  border: 1px solid var(--ink);
+  outline: 1px solid var(--rule);
+  outline-offset: 3px;
+}
+.results__fallback label {
+  display: grid;
+  gap: 6px;
+}
+.results__fallback textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--card);
+  font: 400 16px / 22px var(--mono);
+  resize: none;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+/* Cells shared by the schedule and the dialog */
+.results-tier {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.results-tier svg {
+  flex: none;
+}
+.results-answer {
+  font-weight: 600;
+}
+.results-dim {
+  color: var(--ink-3);
+}
+.results-profit {
+  font-weight: 600;
+}
+:is(.results, .q-dialog) .q-table__note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 10px;
+}
+/* Prompt and tier on their own lines, so all seven rows are alike. */
+.results-note__label {
+  flex: 0 0 100%;
+}
+.results .results-view {
+  min-height: 28px;
+  padding-inline: 0;
+  letter-spacing: 0;
+}
+.results-view::after {
+  content: "";
+  position: absolute;
+  inset: -8px 0;
+}
+
+/* Dialog */
+.results-tools {
+  display: grid;
+  gap: 12px;
+}
+.results-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.results-yours {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 0 6px;
+  border-radius: var(--radius);
+  background: var(--blue);
+  color: var(--card);
+  font: 600 13px / 18px var(--mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.results-fact {
+  display: block;
+  max-width: 60ch;
+  padding-block: 2px 4px;
+  font: italic 400 16px / 22px var(--serif);
+  color: var(--ink-2);
+}
+.results-more {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 48px;
+  margin-top: 16px;
+}
+.results-wait {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  padding-block: 64px;
+  color: var(--ink-2);
+}
+
+.results-nowrap {
+  white-space: nowrap;
+}
+
+@media (max-width: 767.98px), (min-width: 1240px) and (max-width: 1399.98px) {
+  .results-view__more {
+    display: none;
+  }
+}
+@media (max-width: 767.98px), (pointer: coarse) {
+  .results .results-view {
+    min-height: 44px;
+  }
+}
+@media (max-width: 767.98px) {
+  /* The schedule is its own strip of paper, edge to edge. */
+  .results__table {
+    margin-inline: calc(-1 * var(--gutter));
+    padding: 20px var(--gutter) 4px;
+    background: var(--card);
+    border-block: 1px solid var(--ink);
+  }
+  .results__table .q-table tbody tr:last-child :is(td, th) {
+    border-bottom: 0;
+  }
+  /* One row that scrolls sideways; the padding keeps focus rings whole. */
+  .results-chips {
+    flex-wrap: nowrap;
+    margin-inline: calc(-1 * var(--gutter));
+    padding: 5px var(--gutter);
+    overflow-x: auto;
+    scrollbar-width: none;
+    /* A chip that is cut fades out: there is more this way. */
+    mask-image: linear-gradient(to right, transparent 0, #000 var(--gutter), #000 calc(100% - 40px), transparent 100%);
+  }
+  .results-tools {
+    gap: 6px;
+  }
+}
+
+.stage-summary.results--wide {
+  --view-w: 144px;
+  --tier-w: 160px;
+  --n-w: 32px;
+  /* Room for nearly every answer on two lines; a prompt's label may take two as well. */
+  --answer-w: 38%;
+  grid-template: "score actions" auto "table table" auto / minmax(0, 1fr) 300px;
+  gap: 20px 32px;
+  padding-bottom: 16px;
+}
+.results--wide .results__score {
+  grid-area: score;
+}
+.results--wide .results__actions {
+  grid-area: actions;
+  align-content: end;
+}
+.results--wide .results__last {
+  justify-content: start;
+}
+.results--wide .results__table {
+  grid-area: table;
+  align-self: start;
+  padding: 14px 20px 8px;
+  background: var(--card);
+  border: 1px solid var(--ink);
+}
+.results--wide .results__table .q-table tbody tr:last-child :is(td, th) {
+  border-bottom: 0;
+}
+.results--wide .results__fallback {
+  /* The whole score, so that no half of a letter looks out behind it. */
+  inset: auto calc(100% + 24px) 0 auto;
+  align-content: center;
+  width: calc(var(--col) - 324px);
+  min-height: calc(100% + 6px);
+}
+@media (min-width: 1240px) {
+  .results--wide .results__fallback {
+    inset: calc(100% + 6px) 0 auto;
+    width: auto;
+    min-height: 0;
+  }
+}
+.results--wide .results__fallback textarea {
+  font-size: 14px;
+  line-height: 20px;
+}
+.results--wide .results__table .q-table :is(td, th):not(:first-child, :last-child) {
+  padding-inline: 8px;
+}
+/* Columns share the width by whole words. */
+.results--wide .results__table .q-table tbody :is(td, th) {
+  overflow-wrap: break-word;
+}
+.results--wide .results__last .q-btn {
+  margin-left: -4px;
+}
+@media (min-width: 1240px) {
+  .stage-summary.results--wide {
+    --fs-total: 84px;
+    --view-w: 80px;
+    grid-template: "score table" auto "actions table" auto / clamp(376px, 100vw - 972px, 448px) minmax(0, 1fr);
+    gap: 18px 32px;
+  }
+  .results--wide .results__buttons {
+    grid-auto-flow: column;
+    justify-content: start;
+    gap: 14px;
+  }
+  .results--wide .results__buttons .q-btn {
+    padding-inline: 14px;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+}
+@media (min-width: 1240px) and (max-width: 1399.98px) {
+  .stage-summary.results--wide {
+    /* "$4,400" and "out of $7,000" side by side. */
+    --fs-total: 78px;
+    --view-w: 72px;
+    --n-w: 26px;
+    --tier-w: 150px;
+    /* "Finance film or series" on two lines. */
+    --answer-w: 37%;
+  }
+}
+/* Score, schedule and drawing on one page: seven rows of two lines end above the sky (--sky-top in reveal.css). */
+@media (min-width: 1240px) {
+  .results--wide .results__table .q-table tbody :is(td, th) {
+    padding-block: 2px;
+    line-height: 18px;
+  }
+  .results--wide .results__note {
+    margin-top: 4px;
+    font-size: 13px;
+    line-height: 18px;
+  }
+  .results--wide .results__total {
+    margin-top: 20px;
+  }
+  .results--wide .results__rank {
+    margin-top: 16px;
+  }
+  .results--wide .results__actions {
+    gap: 10px;
+  }
+  [data-short] > .stage-summary.results--wide {
+    --fs-total: 78px;
+    row-gap: 8px;
+    padding-bottom: 8px;
+  }
+  [data-short] .results--wide .results__total {
+    margin-top: 16px;
+  }
+  [data-short] .results--wide .results__rank {
+    margin-top: 11px;
+  }
+  /* Three notes are one too many here; the last only says that the sheet is finished, as the heading does. */
+  [data-short] .results--wide .results__note ~ .results__note ~ .results__note {
+    display: none;
+  }
+  [data-short] .results--wide .t-verdict {
+    font-size: 19px;
+  }
+  [data-short] .results--wide .q-banner {
+    min-height: 44px;
+    padding-block: 3px;
+  }
+  [data-short] .results--wide .results__last {
+    column-gap: 12px;
+    font-size: 13px;
+  }
+  [data-short] .results--wide .results__last :is(.q-btn, .t-scope) {
+    font-size: 13px;
+    letter-spacing: 0;
+  }
+  [data-short] .results--wide .results__table {
+    padding: 8px 20px 4px;
+  }
+  [data-short] .results--wide .q-table thead th {
+    padding-bottom: 5px;
+  }
+  [data-short] .results--wide .results__table .q-table tbody :is(td, th) {
+    height: 36px;
+    padding-block: 2px;
+    font-size: 13px;
+    line-height: 16px;
+  }
+}
+
+/* Figure and "out of $7,000" on one line. */
+@media (min-width: 1000px) and (max-width: 1239.98px) {
+  .stage-summary.results--wide {
+    --fs-total: 88px;
+  }
+}
+@media (min-width: 768px) and (max-width: 999.98px) {
+  .stage-summary.results--wide {
+    --fs-total: 72px;
+  }
+}
+@media (min-width: 1240px) {
+  .results--wide .results-view__more {
+    display: none;
+  }
+}
+
+/* Low windows (a phone on its side, an open keyboard, zoom): the dialog takes all of what can be seen and scrolls as one
+   sheet, so that nothing has to be left out. A search brings its box to the top, with the matches below it. */
+:root[data-keyboard="open"] .q-dialog {
+  top: var(--vvt);
+  bottom: auto;
+  height: var(--vvh);
+  padding: 0;
+}
+:root[data-keyboard="open"] .q-dialog .q-dialog__sheet {
+  height: 100%;
+  overflow-y: auto;
+  border-block: 0;
+  outline: 0;
+}
+:root[data-keyboard="open"] .q-dialog :is(.q-dialog__head, .q-dialog__toolbar, .q-dialog__body) {
+  flex: none;
+}
+:root[data-keyboard="open"] .q-dialog .q-dialog__head {
+  padding-block: 10px;
+}
+:root[data-keyboard="open"] .q-dialog .q-dialog__head .t-heading {
+  font-size: 19px;
+  line-height: 23px;
+}
+:root[data-keyboard="open"] .q-dialog .q-dialog__toolbar {
+  padding-block: 8px;
+}
+:root[data-keyboard="open"] .q-dialog .q-dialog__body {
+  padding-top: 12px;
+  overflow: visible;
+}
+:root[data-keyboard="open"] .results-tools {
+  gap: 6px;
+}
+:root[data-keyboard="open"] .results-chips {
+  flex-wrap: nowrap;
+  padding-block: 3px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}

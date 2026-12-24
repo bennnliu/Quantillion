@@ -1,0 +1,691 @@
+/*
+ * One sheet, absolute coordinates. Every row has a fixed place that depends only on the viewport, so prompts of any
+ * length, messages and new screens never push the strip or the skyline. Results is the exception: it flows.
+ * These rules are outside the cascade layers and win over the primitives.
+ */
+.stage-page {
+  display: grid;
+  /* Never wider than the window, whatever stands in it. */
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 100dvh;
+  overflow-x: clip;
+}
+.stage {
+  --col: min(960px, 100vw - 2 * var(--gutter));
+  --lead-gap: 14px;
+  --bottom: 0px;
+  /* Tops, from the upper edge of the visual viewport. */
+  --sky-y: calc(var(--vvh) - var(--sky-b) - var(--sky-h));
+  --fs-max: 26px;
+  /* The message row, and what its text needs if a reader has spaced it out (useRowHeights). */
+  --row-h: max(var(--status-h), var(--row-need, 0px));
+  --foot-h: max(44px, var(--foot-need, 0px) + 12px);
+  position: relative;
+  height: var(--vvh);
+  transform: translateY(var(--vvt));
+}
+
+/* ---------- Coordinates ---------- */
+
+/*
+ * One order for every window. As a sheet gets lower it gives up, in this order: air (short), the full chart (low),
+ * the drawing (tiny), the clock's own row (bar). A landscape window puts the drawing beside the words instead
+ * (split). As it gets larger the drawing takes the room, then grows with its lettering (--sky-zoom). The flags are
+ * set in layout.ts; rows below only add up what is left. The words choose their own size last: see [data-fit].
+ */
+
+/* The prompt sits on clean paper: where the grid and the clouds open (CLEAR in Stage.tsx). */
+.stage-page:has([data-layout="wide"]) {
+  --clear-y: calc((var(--vvh) * 0.57 - 60px) / 2);
+}
+.stage[data-layout="wide"] {
+  --head-y: 12px;
+  --head-h: 64px;
+  --progress-y: 78px;
+  --progress-h: 32px;
+  --sky-b: 32px;
+  --sky-h: var(--sky-fill-h);
+  --sky-w: var(--sky-fill-w);
+  --sky-gap: 10px;
+  --strip-y: calc(var(--sky-y) - var(--sky-gap) - var(--row-h) - var(--strip-h));
+  --lead-y: calc(var(--progress-y) + var(--progress-h));
+  --timer-h: 46px;
+  --status-y: calc(var(--strip-y) + var(--strip-h));
+  --reveal-foot: 0px;
+  --reveal-sky: 48px;
+  --fs-max: 44px;
+}
+.stage[data-layout="wide"]:not([data-low]) .stage-sky > * {
+  zoom: var(--sky-zoom);
+}
+@media (min-width: 1600px) and (min-height: 1000px) {
+  .stage[data-layout="wide"] {
+    --col: 1120px;
+    --strip-h: 72px;
+    --fs-max: 54px;
+    --fs-scope: 16px;
+    --lh-scope: 24px;
+  }
+}
+@media (min-width: 2200px) and (min-height: 1200px) {
+  .stage[data-layout="wide"] {
+    --col: 1360px;
+    --strip-h: 80px;
+    --fs-max: 68px;
+    --fs-scope: 18px;
+    --lh-scope: 27px;
+  }
+}
+.stage[data-layout="wide"][data-short] {
+  --fs-max: 36px;
+  --status-h: 48px;
+  --lead-gap: 8px;
+  --head-y: 8px;
+  --progress-y: 70px;
+  --sky-b: 26px;
+  --sky-gap: 0px;
+  --sky-h: min(300px, var(--vvh) - 420px);
+  --timer-h: 44px;
+}
+/* No room for the frame and title block: the ground line moves up for the last line of text. */
+.stage[data-layout="wide"][data-low] {
+  --sky-b: 46px;
+  --sky-h: calc(var(--vvh) - 440px);
+}
+.stage[data-layout="wide"][data-low] .stage-foot {
+  bottom: 6px;
+}
+/* The title block needs its own row when the sheet is narrow. */
+@media (max-width: 999.98px) {
+  .stage[data-layout="wide"]:not([data-low]) {
+    --sky-w: calc(100vw - 64px);
+    --sky-b: 84px;
+  }
+}
+.stage[data-layout="phone"] {
+  --head-y: 0px;
+  --head-h: 52px;
+  --progress-y: 56px;
+  --progress-h: 32px;
+  --lead-gap: 10px;
+  --end: calc(var(--foot-h) + env(safe-area-inset-bottom));
+  --strip-y: calc(var(--vvh) - var(--end) - var(--strip-h));
+  --status-y: calc(var(--strip-y) - var(--row-h) - 8px);
+  --sky-w: 100vw;
+  /* The drawing takes what the longest prompt leaves, so a short one stands in an even margin, not over a hole. */
+  --sky-h: clamp(150px, var(--vvh) - 520px, 460px);
+  --sky-b: calc(var(--end) + var(--strip-h) + var(--row-h) + 8px);
+  --fs-max: 32px;
+  --fs-scope: 14px;
+  --lh-scope: 20px;
+  --lead-y: 92px;
+  --timer-h: 34px;
+  --reveal-foot: calc(72px + env(safe-area-inset-bottom));
+  --reveal-sky: 0px;
+}
+.stage[data-layout="phone"][data-short] {
+  --fs-max: 27px;
+  --fs-scope: 13px;
+  --lh-scope: 17px;
+  --lead-gap: 6px;
+  --progress-y: 52px;
+  --lead-y: 86px;
+  --sky-h: clamp(96px, var(--vvh) - 456px, 200px);
+}
+.stage[data-layout="keyboard"] {
+  --head-y: 0px;
+  --head-h: 36px;
+  --progress-y: 0px;
+  --progress-h: 36px;
+  --strip-h: 56px;
+  --status-h: 66px;
+  --lead-gap: 5px;
+  --strip-y: calc(var(--vvh) - 10px - var(--strip-h));
+  --status-y: calc(var(--strip-y) - var(--row-h) - 6px);
+  --sky-w: min(560px, 100vw);
+  --sky-h: 56px;
+  --sky-b: calc(20px + var(--strip-h) + var(--row-h));
+  --lead-y: 40px;
+  --timer-h: 30px;
+  --reveal-foot: 64px;
+  --reveal-sky: 0px;
+  --fs-max: 25px;
+  --fs-scope: 13px;
+  --lh-scope: 17px;
+}
+/* The drawing beside the words. */
+.stage[data-split]:is([data-screen="round"], [data-screen="landing"]) {
+  --sky-w: calc(var(--col) * 0.43);
+  --sky-h: calc(var(--vvh) - var(--sky-b) - var(--lead-y));
+  --fs-max: 32px;
+}
+.stage[data-split]:is([data-screen="round"], [data-screen="landing"]) .stage-sky {
+  left: auto;
+  right: calc(50% - var(--col) / 2);
+  margin-left: 0;
+}
+.stage[data-split]:is([data-screen="round"], [data-screen="landing"]) .stage-lead {
+  width: calc(var(--col) * 0.54);
+}
+.stage[data-screen="round"][data-tiny] {
+  --fs-max: 22px;
+  --lead-gap: 4px;
+  --lead-y: 38px;
+  --sky-h: 0px;
+}
+.stage[data-screen="round"][data-tiny] .stage-sky {
+  visibility: hidden;
+}
+/* The clock stands between the counter and the score. */
+.stage[data-screen="round"][data-bar] {
+  --over: 6px;
+  --timer-h: 0px;
+  --status-h: 62px;
+  --strip-h: 48px;
+  --sky-b: calc(12px + var(--strip-h) + var(--row-h));
+  --status-y: calc(var(--strip-y) - var(--row-h) - 4px);
+  --strip-y: calc(var(--vvh) - 8px - var(--strip-h));
+}
+/* Lying down there is width instead of height: message and options share one row, and the rule keeps its own. */
+@media (min-width: 560px) {
+  .stage[data-screen="round"][data-bar] {
+    --status-h: 46px;
+  }
+  .stage[data-screen="round"][data-bar] .q-status,
+  .stage[data-screen="round"][data-bar] .q-status[data-actions="below"] {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    padding-block: 0;
+  }
+  .stage[data-screen="round"][data-bar] .q-options {
+    flex: 0 1 auto;
+  }
+}
+/* Landing has neither progress nor clock: its text may use their rows. */
+.stage[data-screen="landing"] {
+  --lead-y: calc(var(--head-y) + var(--head-h));
+  --timer-h: 14px;
+}
+.stage[data-screen="landing"]:not([data-layout="wide"]) {
+  --lead-y: calc(var(--head-h) + var(--lead-gap) + 2px);
+  --timer-h: 6px;
+}
+.stage[data-screen="landing"][data-layout="phone"] {
+  --sky-h: clamp(130px, var(--vvh) - 536px, 420px);
+}
+.stage[data-screen="landing"][data-layout="phone"][data-short] {
+  --status-h: 44px;
+  --sky-h: clamp(90px, var(--vvh) - 460px, 260px);
+}
+.stage[data-screen="landing"][data-layout="keyboard"] {
+  --head-h: 52px;
+  --status-h: 40px;
+  --sky-h: 0px;
+}
+/* Upright and this low, the words and the prices need the whole sheet. */
+.stage[data-screen="landing"][data-layout="keyboard"]:not([data-split]) .stage-sky {
+  visibility: hidden;
+}
+.stage[data-screen="landing"][data-bar] {
+  --head-h: 44px;
+  --status-h: 20px;
+}
+.stage[data-screen="landing"][data-split] {
+  --sky-h: calc(var(--strip-y) - var(--head-h) - 10px);
+  --sky-b: calc(var(--vvh) - var(--strip-y) + 8px);
+}
+/* A sideways phone keeps the last line of the sheet, closer to the strip. */
+@media (min-height: 350px) {
+  .stage[data-screen="landing"][data-split] {
+    --foot-h: max(44px, var(--foot-need, 0px));
+    --strip-y: calc(var(--vvh) - var(--foot-h) - 4px - var(--strip-h));
+  }
+}
+.stage[data-screen="results"]:not([data-layout="wide"]) {
+  --sky-h: 220px;
+}
+/* The reveal lifts the strip to make room for the verdict below it. */
+.stage[data-screen="reveal"] {
+  --strip-y: calc(var(--progress-y) + var(--progress-h) + var(--question-h));
+  --question-h: max(38px, var(--question-need, 0px) + 6px);
+}
+.stage[data-screen="reveal"][data-short] {
+  --question-h: max(32px, var(--question-need, 0px) + 6px);
+}
+/* Air above and below the question where the sheet has it. */
+@media (min-width: 1000px) {
+  .stage[data-screen="reveal"] {
+    --question-h: max(54px, var(--question-need, 0px) + 14px);
+  }
+  .stage[data-screen="reveal"][data-short] {
+    --question-h: max(40px, var(--question-need, 0px) + 8px);
+  }
+  .stage[data-screen="reveal"]:not([data-short]) .stage-question {
+    padding-bottom: 8px;
+    font-size: 20px;
+    line-height: 24px;
+  }
+}
+.stage[data-screen="reveal"]:not([data-layout="wide"]) {
+  --question-h: max(44px, var(--question-need, 0px) + 6px);
+  --sky-h: 56px;
+  --sky-b: var(--reveal-foot);
+}
+.stage[data-screen="reveal"][data-layout="keyboard"] {
+  --question-h: 24px;
+}
+@media (max-width: 767.98px) {
+  .stage[data-screen="reveal"][data-layout="keyboard"] {
+    --question-h: 38px;
+  }
+  .stage[data-screen="reveal"][data-layout="keyboard"] .stage-question {
+    font-size: 15px;
+    line-height: 16px;
+  }
+}
+
+/* Where the verdict ends: the scale (32 px) and its words, which stand under the strip. */
+.stage[data-screen="reveal"][data-layout="wide"] {
+  --words-end: calc(var(--strip-y) + var(--strip-h) + 32px + var(--words-need, 0px));
+}
+
+/* ---------- Slots ---------- */
+
+.stage-header,
+.stage-progress,
+.stage-lead,
+.stage-timer,
+.stage-status,
+.stage-under,
+.stage-foot,
+.stage-question,
+.stage-reveal,
+.stage-banner,
+.stage-strip,
+.stage-sky {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: var(--col);
+  margin-left: calc(var(--col) / -2);
+}
+.stage-header {
+  top: var(--head-y);
+  left: 0;
+  width: 100%;
+  margin-left: 0;
+}
+.stage-progress {
+  top: var(--progress-y);
+  height: var(--progress-h);
+}
+/* The smallest phones: the counter must not push the score off the sheet. */
+@media (max-width: 359.98px) {
+  .stage-progress .q-progress {
+    gap: 8px;
+  }
+  .stage-progress .q-progress__label {
+    letter-spacing: 0;
+  }
+  .stage-progress .q-pip {
+    width: 8px;
+    height: 8px;
+  }
+  .stage-progress .q-progress__unit {
+    display: none;
+  }
+}
+.stage-sky {
+  top: var(--sky-y);
+  height: var(--sky-h);
+  width: var(--sky-w);
+  margin-left: calc(var(--sky-w) / -2);
+}
+.stage-strip {
+  z-index: 2;
+  translate: 0 var(--strip-y);
+}
+.stage-strip[data-hidden] {
+  opacity: 0;
+  pointer-events: none;
+}
+.stage[data-moving] .stage-strip:not([data-hidden]) {
+  transition: translate 320ms var(--ease);
+}
+.stage-lead {
+  top: var(--lead-y);
+  height: calc(var(--strip-y) - var(--timer-h) - var(--lead-y));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.stage-timer {
+  top: calc(var(--strip-y) - var(--timer-h));
+}
+
+/* Every line of a prompt is shown: the block takes the first size of this ladder that fits its row (useFit). */
+.stage-lead {
+  --fs-prompt: var(--fs-max);
+  --lh-prompt: calc(var(--fs-prompt) * 1.15);
+}
+.stage-lead[data-fit="1"] {
+  --fs-prompt: min(var(--fs-max), 44px);
+}
+.stage-lead[data-fit="2"] {
+  --fs-prompt: min(var(--fs-max), 38px);
+}
+.stage-lead[data-fit="3"] {
+  --fs-prompt: min(var(--fs-max), 34px);
+}
+.stage-lead[data-fit="4"] {
+  --fs-prompt: min(var(--fs-max), 31px);
+}
+.stage-lead[data-fit="5"] {
+  --fs-prompt: min(var(--fs-max), 28px);
+}
+.stage-lead[data-fit="6"] {
+  --fs-prompt: min(var(--fs-max), 25px);
+}
+.stage-lead[data-fit="7"] {
+  --fs-prompt: min(var(--fs-max), 22px);
+}
+.stage-lead[data-fit="8"] {
+  --fs-prompt: min(var(--fs-max), 20px);
+  --fs-scope: 13px;
+  --lh-scope: 16px;
+}
+.stage-lead[data-fit="9"] {
+  --fs-prompt: 18px;
+  --fs-scope: 12px;
+  --lh-scope: 15px;
+  --lead-gap: 2px;
+}
+.stage[data-screen][data-layout] .stage-lead[data-long] {
+  justify-content: flex-start;
+  overflow-y: auto;
+  padding-bottom: 12px;
+  mask-image: linear-gradient(to top, transparent, #000 18px);
+}
+.stage-status,
+.stage-under {
+  z-index: 1;
+  top: var(--status-y);
+  height: var(--row-h);
+}
+.stage-under {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.stage-foot {
+  top: auto;
+  bottom: 24px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.stage-question {
+  top: calc(var(--progress-y) + var(--progress-h));
+  height: var(--question-h);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 6px;
+  font: 500 18px / 20px var(--serif);
+  text-align: center;
+  text-wrap: balance;
+  color: var(--ink-2);
+}
+.stage-question > span {
+  display: block;
+}
+.stage-reveal {
+  z-index: 1;
+  top: calc(var(--strip-y) + var(--strip-h));
+  height: calc(var(--vvh) - var(--strip-y) - var(--strip-h));
+}
+.stage[data-layout="wide"] .stage-reveal {
+  height: calc(var(--sky-y) - var(--strip-y) - var(--strip-h));
+}
+
+/* Banner: it takes the message row, and that row's words step aside. The masthead stays readable. */
+.stage-banner {
+  z-index: 5;
+  top: var(--status-y);
+}
+.stage-banner:has(.q-banner) ~ .stage-under {
+  visibility: hidden;
+}
+/* A low phone: no half line of the scope above the banner. */
+.stage[data-low]:not([data-layout="wide"]):has(.stage-banner .q-btn) .t-scope {
+  visibility: hidden;
+}
+/* On phones it stands on the strip and grows upwards, clear of the frame drawn round it. */
+.stage:not([data-layout="wide"]):is([data-screen="round"], [data-screen="landing"]) .stage-banner {
+  top: calc(var(--strip-y) - 8px);
+  translate: 0 -100%;
+}
+/* The reveal has no message row: progress and question make room for a moment. */
+.stage[data-screen="reveal"] .stage-banner {
+  top: calc(var(--strip-y) - 6px);
+  translate: 0 -100%;
+}
+.stage[data-screen="reveal"]:has(.stage-banner .q-banner) :is(.stage-progress, .stage-question) {
+  visibility: hidden;
+}
+/* Results flows: the banner is its first row and stays in view. On a sheet that fits the window (results.css) it lies
+   on the masthead, between the name and the date, and takes no height. */
+.stage[data-screen="results"] .stage-banner {
+  position: sticky;
+  order: 0;
+  top: 8px;
+  left: 0;
+  margin: 0;
+  flex: none;
+}
+.stage[data-screen="results"] .stage-banner:has(.q-banner) {
+  margin-block: 8px;
+}
+@media (min-width: 1240px) {
+  .stage[data-screen="results"][data-layout="wide"] .stage-banner:has(.q-banner) {
+    align-self: center;
+    width: min(500px, 36vw);
+    height: 0;
+    margin-block: -54px 54px;
+  }
+  .stage[data-screen="results"][data-layout="wide"] .stage-banner .q-banner {
+    min-height: 44px;
+    padding-block: 3px;
+  }
+}
+.stage-banner .q-system {
+  position: static;
+  width: 100%;
+  transform: none;
+}
+.stage[data-layout="wide"]:is([data-screen="round"], [data-screen="landing"]) .stage-banner {
+  margin-top: 12px;
+}
+/* Between the strip and the highest roof label. */
+.stage[data-layout="wide"][data-screen="round"] .stage-banner .q-banner {
+  min-height: 44px;
+  padding-block: 0;
+}
+.stage[data-layout="wide"][data-screen="round"] .stage-banner {
+  margin-top: 8px;
+}
+.stage[data-layout="wide"][data-short]:is([data-screen="round"], [data-screen="landing"]) .stage-banner {
+  margin-top: 8px;
+}
+.stage[data-layout="wide"][data-short] .stage-banner .q-banner {
+  min-height: 44px;
+  padding-block: 3px;
+}
+/* Little room between the strip and the labels: a button needs all of it. */
+.stage[data-layout="wide"][data-short][data-screen="round"] .stage-banner .q-banner {
+  min-height: 36px;
+  padding-block: 0;
+}
+.stage[data-layout="wide"][data-short][data-screen="round"] .stage-banner:has(.q-btn) {
+  margin-top: 0;
+}
+
+/* ---------- Phone: the clock follows the prompt, the strip stays at the thumb ---------- */
+
+.stage:not([data-layout="wide"]) .stage-lead {
+  height: calc(var(--sky-y) - var(--lead-y) - var(--timer-h));
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+}
+.stage[data-screen="round"]:not([data-layout="wide"], [data-tiny]) .stage-lead {
+  justify-content: center;
+}
+.stage:not([data-layout="wide"]) .stage-timer {
+  top: calc(var(--sky-y) - var(--timer-h));
+}
+.stage[data-split][data-screen="round"] .stage-timer {
+  top: calc(var(--status-y) - var(--timer-h));
+}
+.stage[data-screen="round"][data-split] {
+  --sky-b: calc(16px + var(--strip-h) + var(--row-h) + var(--timer-h));
+}
+.stage[data-screen="round"][data-split] .stage-lead {
+  height: calc(var(--status-y) - var(--timer-h) - var(--lead-y));
+}
+.stage[data-screen="landing"][data-split] :is(.stage-lead, .stage-under) {
+  width: calc(var(--col) * 0.54);
+}
+.stage[data-screen="landing"][data-split] .stage-lead {
+  height: calc(var(--status-y) - var(--lead-y));
+}
+.stage[data-screen="round"][data-bar] .stage-timer {
+  z-index: 1;
+  top: 2px;
+  left: 200px;
+  width: calc(100% - 200px - 124px);
+  margin-left: 0;
+}
+@media (max-width: 767.98px) {
+  .stage[data-screen="round"][data-bar] .stage-timer {
+    left: 140px;
+    width: calc(100% - 140px - 56px);
+  }
+  .stage[data-bar] .q-timer :is(.q-timer__half, .q-timer__lead) {
+    display: none;
+  }
+  .stage[data-bar] .q-timer__draw {
+    justify-content: center;
+  }
+}
+.stage[data-layout="phone"] .stage-foot {
+  bottom: env(safe-area-inset-bottom);
+}
+.stage[data-screen="reveal"][data-layout="keyboard"] .stage-header {
+  display: none;
+}
+
+/* First load and no connection: words above the empty ground line. */
+.stage .q-view {
+  min-height: 0;
+  height: var(--sky-y);
+  padding: var(--head-h) 24px 0;
+}
+.stage[data-layout="keyboard"] .q-view {
+  height: 100%;
+}
+
+/* ---------- Results: a sheet that may run longer than the window ---------- */
+
+.stage[data-screen="results"] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: auto;
+  min-height: var(--vvh);
+  transform: none;
+  padding-bottom: 28px;
+}
+/* On a wide sheet that fits the window, the skyline stands exactly where the last reveal left it. */
+.stage[data-screen="results"][data-layout="wide"] {
+  padding-bottom: var(--sky-b);
+}
+.stage[data-screen="results"][data-layout="wide"] .stage-sky {
+  margin-top: auto;
+}
+.stage[data-screen="results"] .stage-header {
+  position: relative;
+  margin-top: var(--head-y);
+  top: 0;
+}
+.stage[data-screen="results"] .stage-summary {
+  order: 1;
+}
+.stage[data-screen="results"] .stage-sky {
+  order: 2;
+  position: relative;
+  top: 0;
+  left: 0;
+  margin-left: 0;
+  flex: none;
+}
+.stage[data-screen="results"] .stage-schedule {
+  order: 3;
+}
+.stage-summary,
+.stage-schedule {
+  width: var(--col);
+  flex: none;
+}
+/* Score and schedule are as wide as the drawing under them. */
+.stage[data-screen="results"][data-layout="wide"] {
+  --col: var(--sky-w);
+}
+.stage[data-screen="fatal"] .stage-header,
+.stage[data-screen="boot"] .stage-header {
+  z-index: 1;
+}
+/* A narrow sheet: score, schedule and drawing on one page. */
+@media (max-width: 999.98px) {
+  .stage[data-screen="results"][data-layout="wide"]:not([data-low]) {
+    --sky-h: clamp(290px, var(--vvh) - 738px, 514px);
+  }
+}
+/* A low landscape window: the drawing beside the score, as in the rounds. */
+.stage[data-screen="results"][data-split] {
+  --sky-w: calc(var(--col) * 0.5);
+  --sky-h: clamp(200px, var(--vvh) - 120px, 300px);
+  display: grid;
+  grid-template: "head head" auto "banner banner" auto "score sky" auto "list list" auto / 1fr var(--sky-w);
+  align-content: start;
+  align-items: center;
+  width: var(--col);
+  margin-inline: auto;
+}
+.stage[data-screen="results"][data-split] .stage-header {
+  grid-area: head;
+  width: 100vw;
+  margin-inline: calc(50% - 50vw);
+}
+.stage[data-screen="results"][data-split] .stage-banner {
+  grid-area: banner;
+}
+.stage[data-screen="results"][data-split] .stage-summary {
+  grid-area: score;
+  width: auto;
+  /* The ground line runs a little past the drawing's own box. */
+  padding-right: 24px;
+}
+.stage[data-screen="results"][data-split] .stage-sky {
+  grid-area: sky;
+}
+.stage[data-screen="results"][data-split] .stage-schedule {
+  grid-area: list;
+}

@@ -20,10 +20,14 @@ export interface SkylineProps {
   /** Changing this number finishes any running animation at once. */
   skipToken: number;
   onRevealDone?: (index: number) => void;
-  /** Mean bps of resolved rounds: draws the dashed level line and its axis tag. null hides it. */
+  /** Mean profit of resolved rounds: draws the dashed level line and its axis tag. null hides it. */
   average: number | null;
   /** Landing only: draws the specimen skyline with its stamp. */
   specimen?: { dayId: string } | null;
+  /** Results: when this turns true the average line is drawn across the sheet once, left to right. */
+  drawAverage?: boolean;
+  /** Seed of the pencil plans on the open plots. Without one the open plots stay empty. */
+  plans?: string | null;
   reducedMotion: boolean;
 }
 /** One tower at full detail (16 px per storey). Phone reveal and art lab. */
@@ -35,11 +39,15 @@ export interface TowerHeroProps {
   skipToken: number;
   onDone?: () => void;
   reducedMotion: boolean;
-  /** The 100 bps datum is drawn at this height above the ground line. */
+  /** The $1,000 datum is drawn at this height above the ground line. */
   heightPx: number;
 }
 /** Small tower icon (16-32 px) for legends, table rows and chips. Pure SVG, no canvas. */
-export interface TierGlyphProps { tier: TierId; size: number; title?: string }
+export interface TierGlyphProps {
+  tier: TierId;
+  size: number;
+  title?: string;
+}
 // export function Skyline(p: SkylineProps): JSX.Element
 // export function TowerHero(p: TowerHeroProps): JSX.Element
 // export function TierGlyph(p: TierGlyphProps): JSX.Element

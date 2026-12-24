@@ -1,0 +1,868 @@
+{
+  "id": "technical-indicator",
+  "slot": 4,
+  "text": "Name a technical indicator.",
+  "label": "Technical indicator",
+  "category": "Technicals",
+  "scope": "Chart indicators and overlays. Settings are ignored: a 50-day SMA counts as SMA.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 150,
+  "strip": {
+    "prefix": [
+      "5 day",
+      "9 day",
+      "10 day",
+      "12 day",
+      "14 day",
+      "20 day",
+      "21 day",
+      "26 day",
+      "50 day",
+      "100 day",
+      "200 day",
+      "5",
+      "9",
+      "10",
+      "12",
+      "14",
+      "20",
+      "21",
+      "26",
+      "50",
+      "100",
+      "200",
+      "3",
+      "4",
+      "7",
+      "8",
+      "13",
+      "15",
+      "18",
+      "25",
+      "30",
+      "34",
+      "40",
+      "55",
+      "60",
+      "90",
+      "150",
+      "250",
+      "4 period",
+      "9 period",
+      "14 period",
+      "20 period",
+      "50 period",
+      "200 period",
+      "8 day",
+      "13 day",
+      "25 day",
+      "30 day",
+      "150 day",
+      "20 week",
+      "50 week",
+      "200 week",
+      "daily",
+      "weekly"
+    ],
+    "suffix": ["indicator", "indicators", "study", "overlay", "line", "lines", "oscillator", "index"]
+  },
+  "sources": [
+    "https://ta-lib.org/functions/",
+    "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators",
+    "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-overlays",
+    "https://chartschool.stockcharts.com/table-of-contents/market-indicators",
+    "https://www.tradingview.com/charting-library-docs/v29/ui_elements/indicators/Indicators-List"
+  ],
+  "answers": [
+    {
+      "display": "RSI",
+      "aliases": ["relative strength index", "relative strength indicator", "rsi 14", "relative strength"],
+      "tier": "consensus"
+    },
+    {
+      "display": "MACD",
+      "aliases": [
+        "moving average convergence divergence",
+        "macd histogram",
+        "moving average convergence",
+        "macd line",
+        "macd signal line",
+        "macd crossover"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Simple moving average",
+      "aliases": [
+        "sma",
+        "moving average",
+        "ma",
+        "moving averages",
+        "dma",
+        "day moving average",
+        "200 day",
+        "50 day",
+        "50ma",
+        "200ma",
+        "50dma",
+        "200dma",
+        "50sma",
+        "200sma",
+        "20ma",
+        "day ma"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bollinger Bands",
+      "aliases": ["bollinger", "bbands", "bollies", "bb", "bolinger bands", "bolinger", "bollinger bands squeeze"],
+      "tier": "consensus"
+    },
+    {
+      "display": "VWAP",
+      "aliases": ["volume weighted average price", "volume weighted average"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Exponential moving average",
+      "aliases": [
+        "ema",
+        "exponential average",
+        "20ema",
+        "200ema",
+        "50ema",
+        "9ema",
+        "21ema",
+        "exponential ma",
+        "exp moving average"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Volume",
+      "aliases": ["trading volume", "volume bars", "vol"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Stochastic oscillator",
+      "aliases": [
+        "stochastic",
+        "stochastics",
+        "stoch",
+        "slow stochastic",
+        "fast stochastic",
+        "full stochastic",
+        "stocastic",
+        "stochastic slow",
+        "stochastic fast",
+        "stochastics oscillator"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Ichimoku Cloud",
+      "aliases": [
+        "ichimoku",
+        "ichimoku kinko hyo",
+        "kumo cloud",
+        "cloud",
+        "ichimoku clouds",
+        "ichi",
+        "ichimuko",
+        "ichimoko"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Fibonacci retracement",
+      "aliases": [
+        "fibonacci",
+        "fib",
+        "fibs",
+        "fib retracement",
+        "fibonacci levels",
+        "fib levels",
+        "fibonnaci",
+        "fibonacci retracements",
+        "golden ratio",
+        "golden pocket"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Average true range",
+      "aliases": ["atr", "true range average"],
+      "tier": "offindex"
+    },
+    {
+      "display": "On-balance volume",
+      "aliases": ["obv"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Average directional index",
+      "aliases": [
+        "adx",
+        "average directional movement index",
+        "directional movement index",
+        "dmi",
+        "dmx",
+        "directional movement",
+        "dx",
+        "average directional movement"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Parabolic SAR",
+      "aliases": ["sar", "psar", "parabolic stop and reverse", "parabolic", "stop and reverse"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Commodity channel index",
+      "aliases": ["cci"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Williams %R",
+      "aliases": ["williams percent r", "%r", "willr", "williams", "williams range", "Williams R", "Percent R"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Money flow index",
+      "aliases": ["mfi", "money flow"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rate of change",
+      "aliases": ["roc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Momentum",
+      "aliases": ["momentum oscillator"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pivot points",
+      "aliases": ["pivot", "pivot point", "pivots", "floor pivots"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Standard deviation",
+      "aliases": ["stddev"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Accumulation/Distribution",
+      "aliases": ["accumulation distribution line", "adl", "ad line", "accumulation", "a/d", "distribution line"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Weighted moving average",
+      "aliases": ["wma", "linear weighted moving average", "lwma"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Keltner Channels",
+      "aliases": ["keltner", "keltner bands", "keltner channel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Donchian Channels",
+      "aliases": ["donchian", "donchian bands", "turtle channels"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aroon",
+      "aliases": ["aroon oscillator"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chaikin Money Flow",
+      "aliases": ["cmf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stochastic RSI",
+      "aliases": ["stochrsi"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "SuperTrend",
+      "aliases": ["supertrend line"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Volume profile",
+      "aliases": [
+        "volume by price",
+        "market volume profile",
+        "vpvr",
+        "vpfr",
+        "visible range volume profile",
+        "session volume profile"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Put/call ratio",
+      "aliases": ["pcr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VIX",
+      "aliases": ["volatility index", "fear index", "volatility indices", "cboe vix"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Beta",
+      "aliases": ["beta coefficient"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Heikin-Ashi",
+      "aliases": ["heiken ashi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trendline",
+      "aliases": ["trendlines"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Support and resistance",
+      "aliases": ["support resistance", "s/r", "support", "resistance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Golden cross",
+      "aliases": ["golden crossover"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chaikin oscillator",
+      "aliases": ["chaikin a/d oscillator", "chaikin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Awesome oscillator",
+      "aliases": ["ao", "awesome"],
+      "tier": "edge"
+    },
+    {
+      "display": "TRIX",
+      "aliases": ["triple exponential oscillator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ultimate oscillator",
+      "aliases": ["ultosc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hull moving average",
+      "aliases": ["hma", "hull"],
+      "tier": "edge"
+    },
+    {
+      "display": "ZigZag",
+      "tier": "edge"
+    },
+    {
+      "display": "Elder's Force Index",
+      "aliases": ["force index", "efi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ease of movement",
+      "aliases": ["emv", "arms ease of movement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Percentage price oscillator",
+      "aliases": ["ppo"],
+      "tier": "edge"
+    },
+    {
+      "display": "True strength index",
+      "aliases": ["tsi", "true strength indicator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Advance-decline line",
+      "aliases": ["a/d breadth", "advance decline", "advance/decline ratio"],
+      "tier": "edge"
+    },
+    {
+      "display": "McClellan oscillator",
+      "aliases": ["mcclellan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Correlation coefficient",
+      "aliases": ["correlation", "correl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Linear regression",
+      "aliases": [
+        "linear regression line",
+        "regression channel",
+        "linear regression channel",
+        "linear regression curve",
+        "linear regression slope",
+        "linear regression angle",
+        "linear regression forecast",
+        "linear regression intercept"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Arms Index",
+      "aliases": ["trin", "arms"],
+      "tier": "edge"
+    },
+    {
+      "display": "Double exponential moving average",
+      "aliases": ["dema", "double ema"],
+      "tier": "edge"
+    },
+    {
+      "display": "Triple exponential moving average",
+      "aliases": ["tema", "triple ema"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kaufman adaptive moving average",
+      "aliases": ["kama", "adaptive moving average", "ama", "kaufman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vortex indicator",
+      "aliases": ["vortex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Choppiness index",
+      "aliases": ["choppiness"],
+      "tier": "edge"
+    },
+    {
+      "display": "Know Sure Thing",
+      "aliases": ["kst", "pring kst"],
+      "tier": "edge"
+    },
+    {
+      "display": "Volume weighted moving average",
+      "aliases": ["vwma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moving average envelope",
+      "aliases": ["envelopes", "envelope", "ma envelope"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moving average crossover",
+      "aliases": ["ma cross", "ema cross"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anchored VWAP",
+      "aliases": ["avwap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Williams Alligator",
+      "aliases": ["alligator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Williams Fractal",
+      "aliases": ["fractals", "fractal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Andrews' pitchfork",
+      "aliases": ["pitchfork", "median line"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gann angles",
+      "aliases": ["gann fan", "gann"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fibonacci extension",
+      "aliases": ["fib extension"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chandelier exit",
+      "aliases": ["chandelier stop", "chandelier"],
+      "tier": "edge"
+    },
+    {
+      "display": "Relative volume",
+      "aliases": ["rvol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Open interest",
+      "aliases": ["oi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cumulative volume delta",
+      "aliases": ["cvd", "volume delta", "cumulative delta", "delta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market profile",
+      "aliases": ["tpo", "time price opportunity", "market profile tpo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tick index",
+      "aliases": ["tick", "nyse tick"],
+      "tier": "edge"
+    },
+    {
+      "display": "Squeeze momentum",
+      "aliases": ["sqzmom", "ttm squeeze", "squeeze"],
+      "tier": "edge"
+    },
+    {
+      "display": "Relative strength comparison",
+      "aliases": ["price relative", "comparative relative strength"],
+      "tier": "edge"
+    },
+    {
+      "display": "Historical volatility",
+      "aliases": ["hv", "realized volatility"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bollinger Band width",
+      "aliases": ["bbw", "bandwidth", "bb width", "bollinger width", "bollinger bandwidth"],
+      "tier": "edge"
+    },
+    {
+      "display": "Implied volatility",
+      "aliases": ["iv"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bullish percent index",
+      "aliases": ["bpi"],
+      "tier": "edge"
+    },
+    {
+      "display": "McClellan summation index",
+      "aliases": ["summation index"],
+      "tier": "edge"
+    },
+    {
+      "display": "TD Sequential",
+      "aliases": ["demark sequential", "demark", "tom demark sequential", "td9", "td"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commitment of Traders",
+      "aliases": ["cot", "cot report"],
+      "tier": "edge"
+    },
+    {
+      "display": "Short interest",
+      "aliases": ["short interest ratio", "days to cover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sharpe ratio",
+      "aliases": ["sharpe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elliott Wave Oscillator",
+      "aliases": ["ewo", "elliott wave", "elliot wave"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coppock curve",
+      "aliases": ["coppock", "coppock guide"],
+      "tier": "fattail",
+      "fact": "Its 11 and 14 month spans come from church bishops, who told its inventor how long people take to mourn."
+    },
+    {
+      "display": "Williams accumulation/distribution",
+      "aliases": ["wad", "williams ad"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Bollinger %B",
+      "aliases": ["percent b", "%b", "Bollinger B"],
+      "noFuzzy": true,
+      "tier": "edge"
+    },
+    {
+      "display": "Renko",
+      "aliases": ["renko chart", "renko bars"],
+      "tier": "edge"
+    },
+    {
+      "display": "Point and figure",
+      "aliases": ["p&f", "point and figure chart"],
+      "tier": "edge"
+    },
+    {
+      "display": "CNN Fear & Greed Index",
+      "aliases": ["fear and greed", "fear and greed index"],
+      "tier": "edge"
+    },
+    {
+      "display": "Time-weighted average price",
+      "aliases": ["twap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elder ray",
+      "aliases": ["elder ray index", "bull power", "bear power", "bull bear power", "bull and bear power"],
+      "tier": "edge"
+    },
+    {
+      "display": "Connors RSI",
+      "aliases": ["crsi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mass index",
+      "tier": "edge"
+    },
+    {
+      "display": "Moving average ribbon",
+      "aliases": ["ema ribbon", "ribbon", "ma ribbon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Footprint chart",
+      "aliases": ["footprint"],
+      "tier": "edge"
+    },
+    {
+      "display": "Detrended price oscillator",
+      "aliases": ["dpo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Guppy multiple moving average",
+      "aliases": ["gmma", "guppy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Price volume trend",
+      "aliases": ["pvt", "volume price trend", "vpt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Balance of power",
+      "aliases": ["bop"],
+      "tier": "edge"
+    },
+    {
+      "display": "McGinley Dynamic",
+      "aliases": ["mcginley"],
+      "tier": "edge"
+    },
+    {
+      "display": "Death cross",
+      "aliases": ["dead cross", "death crossover"],
+      "tier": "offindex"
+    },
+    {
+      "display": "52-week high/low",
+      "aliases": ["52 week high"],
+      "tier": "edge"
+    },
+    {
+      "display": "Average volume",
+      "aliases": ["volume moving average"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spread",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Average price",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Z-score",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "True range",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MACD divergence",
+      "aliases": ["rsi divergence", "divergence"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Smoothed moving average|smma|rma|wilders moving average|running moving average|modified moving average",
+    "Triangular moving average|trima|tma",
+    "Zero-lag exponential moving average|zlema|zero lag ema",
+    "Arnaud Legoux moving average|alma",
+    "Fractal adaptive moving average|frama",
+    "MESA adaptive moving average|mama",
+    "Variable index dynamic average|vidya",
+    "Least squares moving average|lsma|end point moving average",
+    "T3 moving average|t3|tillson t3",
+    "Symmetrically weighted moving average|swma",
+    "Moving average channel",
+    "Gator oscillator|gator",
+    "Accelerator oscillator|accelerator decelerator oscillator",
+    "Market facilitation index|bw mfi|marketfi",
+    "Gann square|square of nine|square of 9",
+    "Fibonacci fan|fib fan",
+    "Fibonacci arc|fib arcs",
+    "Fibonacci time zones",
+    "Speed resistance lines|speed lines",
+    "Quadrant lines",
+    "Raff regression channel|raff channel",
+    "Standard error",
+    "Standard error bands|standard error channel",
+    "STARC bands|starc|stoller average range channel",
+    "Acceleration bands|accbands",
+    "ATR bands",
+    "ATR trailing stop|atr stop|volatility stop",
+    "Chande Kroll stop",
+    "Chande momentum oscillator|cmo",
+    "Chande trend meter|ctm",
+    "Chop zone",
+    "Ulcer index|ulcer",
+    "Vertical horizontal filter|vhf",
+    "Special K|pring special k",
+    "Absolute price oscillator|apo|price oscillator",
+    "Percentage volume oscillator|pvo",
+    "Volume oscillator",
+    "Klinger oscillator|klinger volume oscillator|kvo|klinger",
+    "Negative volume index|nvi",
+    "Positive volume index|pvi",
+    "Net volume",
+    "Volume rate of change|vroc",
+    "Elder impulse system|impulse system",
+    "Elder thermometer|market thermometer",
+    "SafeZone stop|safezone",
+    "Intraday momentum index|imi",
+    "Stochastic momentum index|smi",
+    "SMI ergodic|ergodic oscillator|ergodic",
+    "Laguerre RSI|lrsi",
+    "KDJ|kdj stochastic",
+    "Fisher transform|fisher",
+    "Inverse Fisher transform",
+    "Schaff trend cycle|stc|schaff",
+    "WaveTrend|wave trend oscillator",
+    "QStick",
+    "Psychological line|psy",
+    "Disparity index|disparity",
+    "Derivative oscillator",
+    "Forecast oscillator",
+    "Swing index|wilder swing index",
+    "Accumulative swing index|asi",
+    "Random walk index|rwi",
+    "Relative vigor index|rvgi",
+    "Relative volatility index|rvi",
+    "Trend intensity index",
+    "Trend strength index",
+    "Rank correlation index|rci",
+    "Center of gravity oscillator|cog|center of gravity",
+    "Hilbert transform|ht|hilbert sine wave",
+    "Ehlers SuperSmoother|supersmoother",
+    "Ehlers Ultimate Smoother|ultimate smoother",
+    "Roofing filter",
+    "Butterworth filter",
+    "Gaussian filter",
+    "Cyber cycle",
+    "Universal oscillator",
+    "Correlation trend indicator|cti",
+    "Premier stochastic oscillator|pso",
+    "DecisionPoint PMO|price momentum oscillator|pmo",
+    "StockCharts Technical Rank|sctr",
+    "CMB Composite Index|composite index",
+    "Gopalakrishnan range index|gapo",
+    "MACD-V|volatility normalised macd",
+    "Relative rotation graph|rrg",
+    "Mansfield relative strength",
+    "IBD RS rating|rs rating",
+    "Normalized average true range|natr",
+    "Average true range percent|atrp",
+    "Average day range|adr|average daily range|average range",
+    "Chaikin volatility|cvi",
+    "IV rank|implied volatility rank|iv percentile",
+    "Garman-Klass volatility|garman klass",
+    "Parkinson volatility",
+    "Rogers-Satchell volatility|rogers satchell",
+    "Yang-Zhang volatility|yang zhang",
+    "Kurtosis",
+    "Skewness|skew",
+    "Variance",
+    "Median price",
+    "Typical price|pivot price",
+    "Weighted close|wclprice",
+    "Price channel|price channels",
+    "Highest high value|highest high",
+    "Lowest low value|lowest low",
+    "High low bands",
+    "New highs new lows|net new highs|high low index|nh nl|record high percent",
+    "Percent above moving average|stocks above 200 day|breadth",
+    "Advance-decline volume line|up down volume",
+    "Breadth thrust|zweig breadth thrust",
+    "Hindenburg Omen",
+    "TD Combo",
+    "DeMarker|demarker indicator",
+    "Opening range|opening range breakout|orb",
+    "Central pivot range|cpr",
+    "Camarilla pivots|camarilla",
+    "Woodie pivots|woodie cci",
+    "Initial balance",
+    "Darvas box",
+    "Sortino ratio|sortino",
+    "Efficiency ratio|kaufman efficiency ratio",
+    "Internal bar strength|ibs",
+    "Holt-Winters",
+    "Kalman filter",
+    "Hurst exponent|hurst",
+    "Time series forecast|tsf",
+    "AAII sentiment survey|aaii sentiment",
+    "QQE|quantitative qualitative estimation",
+    "Murrey math lines|murrey math",
+    "Twiggs Money Flow|twiggs",
+    "Demand index",
+    "Average directional movement rating|adxr",
+    "Fair value gap|fvg",
+    "Order blocks|order block",
+    "UT Bot|ut bot alerts",
+    "HalfTrend",
+    "Hamming moving average",
+    "Majority Rule",
+    "Ichimoku Kijun|kijun sen|tenkan sen",
+    "Value area|point of control|poc",
+    "Volume weighted MACD",
+    "Range filter",
+    "Gann Hi-Lo|gann hilo activator",
+    "Kagi|kagi chart",
+    "Order flow"
+  ],
+  "ambiguous": [],
+  "notes": "Head ranked by frequency in charting platform menus (TradingView, StockCharts). Fat tail sources: https://en.wikipedia.org/wiki/Coppock_curve and https://www.themarketreporter.co.uk/companies/news/1012465/the-coppock-curve-timing-the-bottom-of-the-market-is-like-a-bereavement-1012465.html"
+}

@@ -1,0 +1,294 @@
+/* Positions come from the .stage-* slots. This is only what stands inside them. */
+.landing-lead {
+  animation: landing-in 320ms var(--ease) both;
+}
+.landing-title {
+  --title: clamp(36px, min(6.2vw, 7.2vh), 92px);
+  font: 500 calc(var(--title) * var(--shrink, 1)) / 1.06 var(--serif);
+  font-optical-sizing: auto;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+  color: var(--ink);
+}
+.landing-title em {
+  font-style: italic;
+  font-weight: 500;
+  color: var(--blue);
+}
+.landing-sub {
+  margin-top: 6px;
+  font: 400 14px / 20px var(--mono);
+  color: var(--ink-2);
+  text-wrap: balance;
+}
+.landing-lead .q-legend {
+  width: auto;
+  margin-top: 14px;
+  grid-template-columns: repeat(6, auto);
+}
+/* Silhouette beside its name: one low band instead of a tall table. */
+.landing-lead .q-legend__item {
+  grid-template-columns: 32px auto;
+  grid-template-areas: "glyph name" "glyph profit";
+  justify-items: start;
+  align-content: center;
+  column-gap: 8px;
+  row-gap: 0;
+  padding: 5px 14px;
+  text-align: left;
+}
+.landing-lead .q-legend svg {
+  grid-area: glyph;
+}
+.landing-lead .q-legend__name {
+  grid-area: name;
+  white-space: nowrap;
+}
+.landing-lead .q-legend__profit {
+  grid-area: profit;
+}
+
+.landing-under {
+  font: 400 13px / 18px var(--mono);
+  color: var(--ink-2);
+}
+.landing-reset {
+  text-wrap: balance;
+  color: var(--ink-3);
+}
+.landing-reset b {
+  font-weight: 600;
+  color: var(--ink);
+}
+.landing-error {
+  font-weight: 600;
+  color: var(--vermilion);
+}
+
+.landing-foot {
+  font: 400 13px / 18px var(--mono);
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+.landing-foot .q-btn {
+  flex: none;
+  font-size: 13px;
+}
+
+/* Narrower than the legend: the band closes up, so that both of its ends stay in sight. */
+@media (min-width: 768px) and (max-width: 999.98px) {
+  .landing-lead .q-legend__item {
+    grid-template-columns: 20px auto;
+    column-gap: 6px;
+    padding: 5px 6px;
+  }
+  .landing-lead .q-legend svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* A narrow sheet has the title block beside the foot: the note takes two lines and stays clear of it. */
+@media (min-width: 768px) and (max-width: 999.98px) {
+  [data-layout="wide"] .landing-foot > div {
+    max-width: 250px;
+    white-space: normal;
+  }
+}
+
+@media (min-width: 1600px) and (min-height: 1000px) {
+  .landing-sub {
+    margin-top: 10px;
+    font-size: 17px;
+    line-height: 26px;
+  }
+  .landing-lead .q-legend {
+    margin-top: 24px;
+  }
+  .landing-lead .q-legend__item {
+    padding: 8px 20px;
+  }
+  .landing-under {
+    font-size: 15px;
+    line-height: 22px;
+  }
+}
+
+/* What the words give up when their row is too low, in this order (useFit): size, names in the legend, the legend. */
+.landing-lead:is([data-fit="1"], [data-fit="2"]) {
+  --shrink: 0.9;
+}
+.landing-lead:is([data-fit="3"], [data-fit="4"], [data-fit="5"]) {
+  --shrink: 0.82;
+}
+.landing-lead:is([data-fit="6"], [data-fit="7"], [data-fit="8"], [data-fit="9"]) {
+  --shrink: 0.74;
+}
+.landing-lead:is([data-fit="8"], [data-fit="9"]) .landing-sub {
+  display: none;
+}
+
+/* ---------- Phone: everything reads from the left edge ---------- */
+
+:is([data-layout="phone"], [data-layout="keyboard"]) .landing-title {
+  --title: clamp(34px, 11.4vw, 56px);
+  line-height: 1.02;
+}
+[data-split] .landing-title {
+  --title: clamp(24px, 4.9vw, 44px);
+}
+[data-bar] .landing-title {
+  --title: 30px;
+}
+:is([data-layout="phone"], [data-split]) .landing-title em {
+  display: block;
+}
+:is([data-layout="phone"], [data-layout="keyboard"]) .landing-sub {
+  margin-top: 8px;
+  text-wrap: pretty;
+}
+:is([data-layout="phone"], [data-layout="keyboard"]) .landing-lead .q-legend {
+  flex: none;
+  width: 100%;
+  margin-top: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+/* Silhouette beside its name; a two-word name takes two lines. */
+:is([data-layout="phone"], [data-layout="keyboard"]) .landing-lead .q-legend__item {
+  grid-template-columns: 20px minmax(0, max-content);
+  justify-content: center;
+  column-gap: 4px;
+  padding: 6px 1px;
+}
+:is([data-layout="phone"], [data-layout="keyboard"]) .landing-lead .q-legend svg {
+  width: 20px;
+  height: 20px;
+}
+[data-layout="phone"] .landing-lead .q-legend__name {
+  white-space: normal;
+}
+[data-layout="phone"] .landing-under {
+  justify-content: flex-end;
+}
+[data-layout="phone"] .landing-foot {
+  justify-content: space-between;
+  gap: 10px;
+  height: var(--foot-h);
+  font-size: 13px;
+  line-height: 16px;
+  white-space: normal;
+}
+[data-layout="phone"][data-short] .landing-title {
+  --title: clamp(28px, 9.4vw, 38px);
+}
+:is([data-layout="phone"][data-short], [data-layout="keyboard"]) .landing-sub {
+  margin-top: 5px;
+  font-size: 13px;
+  line-height: 17px;
+}
+[data-layout="phone"][data-short] .landing-lead .q-legend {
+  margin-top: 8px;
+}
+[data-layout="phone"][data-short] .landing-lead .q-legend__item {
+  grid-template-columns: 16px minmax(0, max-content);
+  padding: 3px 0;
+}
+[data-layout="phone"][data-short] .landing-lead .q-legend svg {
+  width: 16px;
+  height: 16px;
+}
+:is([data-layout="phone"][data-short], [data-layout="keyboard"]) .landing-lead :is(.q-legend__name, .q-legend__profit) {
+  line-height: 14px;
+  letter-spacing: -0.03em;
+}
+
+/* One row: silhouette over number. The names stay for screen readers, and How it works has them all. */
+[data-layout="keyboard"] .landing-lead .q-legend,
+[data-layout="phone"] .landing-lead:not([data-fit="0"], [data-fit="1"], [data-fit="2"]) .q-legend {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  margin-top: 8px;
+}
+[data-layout="keyboard"] .landing-lead .q-legend__item,
+[data-layout="phone"] .landing-lead:not([data-fit="0"], [data-fit="1"], [data-fit="2"]) .q-legend__item {
+  display: grid;
+  grid-template: "glyph" auto "profit" auto / auto;
+  justify-items: center;
+  row-gap: 1px;
+  padding: 3px 0;
+  border-top: 0;
+}
+[data-layout="keyboard"] .landing-lead .q-legend__item + .q-legend__item,
+[data-layout="phone"]
+  .landing-lead:not([data-fit="0"], [data-fit="1"], [data-fit="2"])
+  .q-legend__item
+  + .q-legend__item {
+  border-left: 1px solid var(--grid-major);
+}
+[data-layout="keyboard"] .landing-lead .q-legend__name,
+[data-layout="phone"] .landing-lead:not([data-fit="0"], [data-fit="1"], [data-fit="2"]) .q-legend__name {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+/* The word goes below its figure. */
+[data-layout="keyboard"] .landing-lead .q-legend__profit,
+[data-layout="phone"] .landing-lead:not([data-fit="0"], [data-fit="1"], [data-fit="2"]) .q-legend__profit {
+  text-align: center;
+}
+[data-layout="keyboard"] .landing-lead .q-legend__end,
+[data-layout="phone"] .landing-lead:not([data-fit="0"], [data-fit="1"], [data-fit="2"]) .q-legend__end {
+  display: block;
+}
+[data-layout="keyboard"] .landing-lead[data-fit="9"] .q-legend {
+  display: none;
+}
+
+/* A low window: the headline and the way in are what matter. */
+[data-layout="keyboard"] .landing-foot {
+  display: none;
+}
+@media (min-height: 350px) {
+  [data-split] .landing-foot {
+    display: flex;
+    justify-content: space-between;
+    bottom: 0;
+    height: var(--foot-h);
+    white-space: normal;
+  }
+}
+[data-bar] .landing-under .landing-same {
+  display: none;
+}
+[data-layout="keyboard"] .landing-under {
+  align-items: flex-start;
+  text-align: left;
+}
+
+/* Beside a small drawing the clock takes two lines, and the line above it closes up to stay on one. */
+@media (max-width: 719.98px) {
+  [data-split] .landing-same {
+    letter-spacing: -0.03em;
+  }
+  [data-split] .landing-reset {
+    letter-spacing: -0.06em;
+  }
+}
+@media (max-width: 359.98px) {
+  [data-layout="phone"] .landing-foot {
+    letter-spacing: -0.03em;
+  }
+}
+@media (max-width: 389.98px) {
+  .landing-reset {
+    letter-spacing: -0.05em;
+  }
+}
+
+@keyframes landing-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}

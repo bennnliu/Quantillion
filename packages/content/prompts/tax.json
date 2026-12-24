@@ -1,0 +1,792 @@
+{
+  "id": "tax",
+  "slot": 5,
+  "text": "Name a kind of tax.",
+  "label": "Kind of tax",
+  "category": "Public finance",
+  "scope": "Types of tax, duty or levy, modern or historical, from any country.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 100,
+  "strip": {
+    "prefix": [],
+    "suffix": ["tax", "taxes", "duty", "levy"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_taxes",
+    "https://en.wikipedia.org/wiki/Pecunia_non_olet",
+    "https://www.amusingplanet.com/2025/07/pecunia-non-olet-urine-tax-of-ancient.html"
+  ],
+  "ambiguous": [],
+  "notes": "Head ranked by revenue and public familiarity. Tail checked against taxpolicy.org.uk (every UK tax in history) and lists of historical taxes. Near-neighbour warnings (flat/fat/fart tax) are different real taxes and all match exactly. Fat Tail fact: https://en.wikipedia.org/wiki/Pecunia_non_olet and https://www.amusingplanet.com/2025/07/pecunia-non-olet-urine-tax-of-ancient.html The UK \"bedroom tax\" was a benefit cut, not a tax.",
+  "answers": [
+    {
+      "display": "Income tax",
+      "aliases": [
+        "income",
+        "personal income",
+        "individual income",
+        "federal tax",
+        "federal income tax",
+        "tax on income",
+        "salary tax",
+        "wage tax",
+        "income taxes",
+        "earned income tax",
+        "irpf"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sales tax",
+      "aliases": ["sales", "retail sales tax", "shopping tax"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Value added tax",
+      "aliases": ["vat", "value-added", "iva", "tva", "mwst", "mehrwertsteuer"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Property tax",
+      "aliases": ["property", "real estate tax", "rates", "house tax", "housing tax", "home tax"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Corporation tax",
+      "aliases": [
+        "corporate tax",
+        "corporate",
+        "corporate income",
+        "company tax",
+        "corporation",
+        "business income tax",
+        "corp tax",
+        "profit tax",
+        "profits tax",
+        "business tax"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Capital gains tax",
+      "aliases": ["capital gains", "cgt", "capital gain", "investment tax"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Inheritance tax",
+      "aliases": ["inheritance", "iht"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tariff",
+      "aliases": ["import duty", "import tax", "customs", "customs duty", "border tax", "tariffs", "customs tax"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Excise",
+      "aliases": ["excise duty", "excise tax"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Window tax",
+      "aliases": ["window"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Poll tax",
+      "aliases": ["poll", "head tax", "capitation", "community charge", "kopfsteuer"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Estate tax",
+      "aliases": ["estate", "death tax", "death duty"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Payroll tax",
+      "aliases": [
+        "payroll",
+        "national insurance",
+        "social security",
+        "social security contributions",
+        "fica",
+        "employment tax",
+        "employer tax",
+        "national insurance contributions",
+        "social security tax",
+        "nic",
+        "social tax",
+        "employee tax"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stamp duty",
+      "aliases": ["stamp", "stamp tax", "sdlt", "stamp duty land tax", "stamp duty reserve tax", "stamp act"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wealth tax",
+      "aliases": ["wealth", "net wealth tax", "net worth tax", "net worth"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gift tax",
+      "aliases": ["gift"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Carbon tax",
+      "aliases": ["carbon", "co2 tax", "emissions tax", "pollution tax"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Goods and services tax",
+      "aliases": ["gst", "goods and services", "hst", "harmonized sales tax"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Council tax",
+      "aliases": ["council"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fuel duty",
+      "aliases": [
+        "fuel tax",
+        "gas tax",
+        "gasoline tax",
+        "petrol duty",
+        "motor fuel excise",
+        "petrol tax",
+        "diesel tax",
+        "gas",
+        "petrol",
+        "fuel"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tobacco tax",
+      "aliases": ["tobacco duty", "cigarette tax", "tobacco", "smoking tax", "cigarette duty", "cigarettes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alcohol tax",
+      "aliases": ["alcohol duty", "liquor tax", "booze tax", "alcohol", "spirits duty", "spirits tax", "drink tax"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dividend tax",
+      "aliases": ["dividend"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sin tax",
+      "aliases": ["sin", "vice tax"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tithe",
+      "aliases": ["tithes", "dime royale", "church tithe"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Windfall tax",
+      "aliases": ["windfall", "windfall profits tax", "energy profits levy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Land value tax",
+      "aliases": ["land value", "lvt", "georgist tax", "single tax", "georgist"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Land tax",
+      "aliases": ["land"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Luxury tax",
+      "aliases": ["luxury"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sugar tax",
+      "aliases": ["soda tax", "soft drinks industry levy", "sweetened beverage tax", "sugary drinks tax", "sugar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Withholding tax",
+      "aliases": ["withholding", "paye", "pay as you earn", "tax withholding", "tds", "tax deducted at source"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Flat tax",
+      "aliases": ["flat", "proportional tax"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Progressive tax",
+      "aliases": ["progressive", "graduated tax"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Road tax",
+      "aliases": [
+        "road",
+        "vehicle excise duty",
+        "vehicle tax",
+        "car tax",
+        "ved",
+        "vehicle registration tax",
+        "motor tax",
+        "automobile tax",
+        "motor vehicle tax"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Toll",
+      "aliases": ["road toll", "toll tax", "bridge toll"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tourist tax",
+      "aliases": [
+        "hotel tax",
+        "occupancy tax",
+        "lodging tax",
+        "bed tax",
+        "tourism tax",
+        "visitor levy",
+        "room tax",
+        "tourist"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Green tax",
+      "aliases": ["ecotax", "environmental tax"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Local income tax",
+      "aliases": ["city tax", "municipal income tax", "local tax"],
+      "tier": "offindex"
+    },
+    {
+      "display": "State income tax",
+      "aliases": ["state tax"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Financial transaction tax",
+      "aliases": ["ftt", "financial transactions", "transaction tax", "ctt", "commodity transaction tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tobin tax",
+      "aliases": ["tobin", "currency transaction tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regressive tax",
+      "aliases": ["regressive"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turnover tax",
+      "aliases": ["turnover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Use tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Franchise tax",
+      "aliases": ["franchise"],
+      "tier": "edge"
+    },
+    {
+      "display": "Salt tax",
+      "aliases": ["salt", "gabelle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beard tax",
+      "aliases": ["beard"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zakat",
+      "aliases": ["zakah"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jizya",
+      "aliases": ["jizyah"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exit tax",
+      "aliases": ["expatriation tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Digital services tax",
+      "aliases": ["digital services", "dst"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pigouvian tax",
+      "aliases": ["pigovian", "pigou", "corrective tax", "pigouvian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gross receipts tax",
+      "aliases": ["gross receipts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hearth tax",
+      "aliases": ["hearth money", "chimney tax", "fumage", "fireplace tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hat tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Candle tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Church tax",
+      "aliases": ["kirchensteuer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Negative income tax",
+      "aliases": ["negative income"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alternative minimum tax",
+      "aliases": ["amt", "minimum tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Global minimum tax",
+      "aliases": ["pillar two"],
+      "tier": "edge"
+    },
+    {
+      "display": "Self-employment tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Unemployment tax",
+      "aliases": ["futa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Medicare tax",
+      "aliases": ["medicare"],
+      "tier": "edge"
+    },
+    {
+      "display": "Surtax",
+      "aliases": ["surcharge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Direct tax",
+      "aliases": ["direct", "direct taxation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indirect tax",
+      "aliases": ["indirect"],
+      "tier": "edge"
+    },
+    {
+      "display": "Consumption tax",
+      "aliases": ["consumption"],
+      "tier": "edge"
+    },
+    {
+      "display": "Transfer tax",
+      "aliases": ["transfer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mansion tax",
+      "aliases": ["mansion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robin Hood tax",
+      "aliases": ["robin hood"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank levy",
+      "aliases": ["bank tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air passenger duty",
+      "aliases": ["apd", "departure tax", "airport tax", "ticket tax", "flight tax", "airline tax", "aviation tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Congestion charge",
+      "aliases": ["congestion tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plastic bag tax",
+      "aliases": ["bag tax", "plastic tax", "plastic packaging tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fat tax",
+      "aliases": ["junk food tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cannabis tax",
+      "aliases": ["marijuana tax", "weed tax", "cannabis", "marijuana"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gambling duty",
+      "aliases": ["gaming tax", "betting duty", "gaming duty", "gambling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lottery tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Tampon tax",
+      "aliases": ["pink tax", "period tax", "tampon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bachelor tax",
+      "aliases": ["aes uxorium"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dog tax",
+      "aliases": ["dog licence", "dog license fee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tea tax",
+      "aliases": ["tea duty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Whiskey tax",
+      "aliases": ["whisky tax", "whiskey excise"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beer duty",
+      "aliases": ["beer tax", "beer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wine duty",
+      "aliases": ["wine tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Danegeld",
+      "aliases": ["geld", "heregeld"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scutage",
+      "aliases": ["shield money", "cowardice tax", "coward tax", "cowards tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Export tax",
+      "aliases": ["export duty", "export"],
+      "tier": "edge"
+    },
+    {
+      "display": "Business rates",
+      "aliases": ["non domestic rates", "commercial property tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Solidarity surcharge",
+      "aliases": ["solidarity tax", "solidaritätszuschlag", "soli"],
+      "tier": "edge"
+    },
+    {
+      "display": "Television licence",
+      "aliases": ["tv licence", "tv tax", "television tax", "bbc licence fee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crypto tax",
+      "aliases": ["cryptocurrency tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vaping tax",
+      "aliases": ["vape tax", "vaping products duty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Billionaire tax",
+      "aliases": ["millionaire tax", "rich tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "School tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Grocery tax",
+      "aliases": ["food tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Meals tax",
+      "aliases": ["restaurant tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commercial rent tax",
+      "aliases": ["rent tax", "rental income tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Urine tax",
+      "aliases": ["urine", "vectigal urinae", "pee tax", "piss tax", "urine levy"],
+      "tier": "fattail",
+      "fact": "Rome's emperor Vespasian taxed the urine trade, which gave us the saying that money does not stink."
+    },
+    {
+      "display": "Diverted profits tax",
+      "aliases": ["google tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inflation tax",
+      "aliases": ["seigniorage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stealth tax",
+      "aliases": ["hidden tax", "fiscal drag"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vacancy tax",
+      "aliases": ["empty homes tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Severance tax",
+      "aliases": ["severance", "resource extraction tax", "oil tax", "mining tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pasty tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Landfill tax",
+      "aliases": ["landfill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fringe benefits tax",
+      "aliases": ["fbt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Meat tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Robot tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Internet tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Electricity tax",
+      "aliases": ["electricity duty", "energy tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Education tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Gas guzzler tax",
+      "aliases": ["gas guzzler"],
+      "tier": "edge"
+    },
+    {
+      "display": "Horse tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Second home tax",
+      "aliases": ["holiday home tax"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Excess profits tax|excess profits",
+    "Branch profits tax",
+    "Accumulated earnings tax",
+    "Personal holding company tax",
+    "Ad valorem tax|ad valorem",
+    "Specific tax|per unit tax|unit tax",
+    "Lump-sum tax|lump sum",
+    "Expenditure tax|expenditure",
+    "FairTax",
+    "Conveyance tax|deed transfer tax",
+    "Parcel tax",
+    "Special assessment|betterment levy",
+    "Development impact fee|impact fee",
+    "Speculation tax",
+    "Unrealized gains tax|mark to market tax",
+    "Automated payment transaction tax|apt tax",
+    "Insurance premium tax|ipt",
+    "Climate change levy",
+    "Mining royalty|resource rent tax",
+    "Petroleum revenue tax",
+    "Sulfur tax|sulphur tax",
+    "Methane fee|cow tax|burp tax|fart tax|flatulence tax|methane tax",
+    "Carbon border adjustment|cbam",
+    "Amusement tax|entertainment tax|entertainments duty",
+    "Telephone excise tax|telephone tax",
+    "Bit tax",
+    "Link tax",
+    "Jock tax",
+    "Nanny tax",
+    "Kiddie tax",
+    "Childlessness tax|tax on childlessness|childless tax",
+    "Glass tax|window glass excise|glass duty",
+    "Brick tax",
+    "Wallpaper tax",
+    "Glove tax",
+    "Hair powder tax|wig powder tax|wig tax",
+    "Soap tax",
+    "Playing card tax|playing cards duty",
+    "Dice tax",
+    "Newspaper stamp duty|newspaper tax|taxes on knowledge",
+    "Paper tax",
+    "Almanac tax",
+    "Clock and watch tax|clock tax|watch tax",
+    "Carriage tax",
+    "Servant tax|male servants tax",
+    "Sugar duty|molasses tax|molasses duty",
+    "Malt tax",
+    "Cider tax",
+    "Coffee tax",
+    "Chocolate tax",
+    "Coal tax",
+    "Timber tax",
+    "Carucage",
+    "Tallage",
+    "Aids|feudal aid",
+    "Heriot",
+    "Merchet",
+    "Ship money",
+    "Tonnage and poundage|tonnage|poundage|tunnage and poundage",
+    "Corvée|forced labour|labor tax",
+    "Taille",
+    "Vingtième",
+    "Aides",
+    "Octroi",
+    "Alcabala",
+    "Quinto|royal fifth|quint",
+    "Kharaj",
+    "Khums",
+    "Ushr",
+    "Fiscus Judaicus",
+    "Leibzoll",
+    "Temple tax",
+    "Peter's Pence",
+    "Tribute",
+    "Liturgy",
+    "Eisphora",
+    "Portorium",
+    "Tributum",
+    "Annona",
+    "Anti-dumping duty|antidumping",
+    "Countervailing duty",
+    "Border adjustment tax|border adjustment",
+    "Harbor maintenance tax|port duty|harbour dues",
+    "Light dues|lighthouse dues",
+    "Cess",
+    "Mill levy|millage",
+    "Trade tax|gewerbesteuer",
+    "Education cess",
+    "Apprenticeship levy",
+    "Octroi de mer|dock dues",
+    "Stock transaction tax|securities transaction tax|stt",
+    "Minimum alternate tax",
+    "Luxury car tax",
+    "Medical device excise tax|medical device tax",
+    "Tanning tax|tan tax",
+    "Net investment income tax|niit",
+    "Generation-skipping transfer tax|generation skipping",
+    "Marriage duty|marriage tax",
+    "Rain tax|stormwater fee",
+    "Saladin tithe",
+    "Purchase tax",
+    "Supertax",
+    "Aggregates levy",
+    "Community infrastructure levy|cil",
+    "Annual tax on enveloped dwellings|ated",
+    "Capital transfer tax",
+    "Selective employment tax",
+    "Health and social care levy|health levy",
+    "Legacy duty",
+    "Succession duty|succession tax",
+    "Hops duty|hop duty",
+    "Leather tax|leather duty",
+    "Starch tax|starch duty",
+    "Advertisement duty|advertising tax",
+    "Chopstick tax|chopsticks tax",
+    "Cooking oil tax",
+    "Bagel tax",
+    "Shade tax|shadow tax",
+    "Development land tax",
+    "Match tax|matches duty",
+    "Railway passenger duty",
+    "Convoy tax",
+    "Boat tax|yacht tax",
+    "Bonus tax|bank payroll tax",
+    "Remittance tax",
+    "Share buyback tax|buyback tax|stock buyback tax",
+    "Pepper duty",
+    "Silk duty",
+    "Wool tax|maltolt|maletote",
+    "First fruits and tenths|annates",
+    "Poor rate|poor tax",
+    "Lighter duty|mechanical lighters duty",
+    "Streaming tax|netflix tax",
+    "Canadian provincial sales tax|pst|provincial sales tax",
+    "Hut tax",
+    "Entry tax"
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "id": "candlestick",
+  "slot": 4,
+  "text": "Name a candlestick pattern.",
+  "label": "Candlestick pattern",
+  "category": "Technicals",
+  "scope": "Named Japanese candlestick patterns. English or Japanese names.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 95,
+  "strip": {
+    "prefix": ["bullish", "bearish"],
+    "suffix": ["pattern", "candle", "candlestick", "candlestick pattern", "candles"]
+  },
+  "sources": [
+    "https://ta-lib.org/functions/",
+    "https://www.thepatternsite.com/CandleVisual.html",
+    "https://en.wikipedia.org/wiki/Candlestick_pattern",
+    "https://archive.org/download/JapaneseCandlestickChartingTechniques2ndEditionSteveNison/Japanese%20Candlestick%20Charting%20Techniques%2C%202nd%20Edition%2C%20Steve%20Nison_text.pdf"
+  ],
+  "answers": [
+    {
+      "display": "Doji",
+      "aliases": ["doji line", "dojis", "standard doji", "neutral doji", "doji cross", "plus sign"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Hammer",
+      "aliases": ["hammers", "kanazuchi", "tonkachi"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Engulfing",
+      "aliases": [
+        "bullish engulfing",
+        "bearish engulfing",
+        "engulfing line",
+        "tsutsumi",
+        "engulfing bar",
+        "bullish engulfing bar",
+        "outside engulfing"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Shooting star",
+      "aliases": ["nagareboshi"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Morning star",
+      "aliases": ["sankawa ake no myojo"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Hanging man",
+      "aliases": ["hangman", "kubitsuri"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Evening star",
+      "tier": "consensus"
+    },
+    {
+      "display": "Three black crows",
+      "aliases": ["3 black crows", "black crows", "three crows", "3 crows", "sanba garasu"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Abandoned baby",
+      "aliases": ["abandoned babies"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Harami",
+      "aliases": [
+        "bullish harami",
+        "bearish harami",
+        "pregnant",
+        "inside harami",
+        "pregnant woman",
+        "mother and child"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Three white soldiers",
+      "aliases": [
+        "3 white soldiers",
+        "three advancing white soldiers",
+        "aka sanpei",
+        "red three soldiers",
+        "white soldiers",
+        "three soldiers",
+        "3 soldiers",
+        "three green soldiers"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Marubozu",
+      "aliases": [
+        "white marubozu",
+        "black marubozu",
+        "shaven head",
+        "shaven bottom",
+        "bald head",
+        "marabozu",
+        "maribozu",
+        "full body"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spinning top",
+      "aliases": ["koma", "spinner"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Inverted hammer",
+      "aliases": ["inverse hammer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dragonfly doji",
+      "aliases": ["tonbo", "dragonfly", "tombo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gravestone doji",
+      "aliases": ["tombstone doji", "gravestone", "toba", "tohba"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Piercing line",
+      "aliases": ["piercing", "kirikomi", "bullish piercing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dark cloud cover",
+      "aliases": ["dark cloud", "kabuse", "dark clouds"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tweezer top",
+      "aliases": ["tweezers top", "kenuki"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tweezer bottom",
+      "aliases": ["tweezers bottom"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Long-legged doji",
+      "tier": "offindex"
+    },
+    {
+      "display": "Three methods",
+      "aliases": ["rising three methods", "falling three methods", "sanpo", "rising three", "falling three"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pin bar",
+      "aliases": ["pinocchio bar", "kangaroo tail", "long wick"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Harami cross",
+      "aliases": ["petrifying pattern", "doji harami"],
+      "tier": "edge"
+    },
+    {
+      "display": "Morning doji star",
+      "tier": "edge",
+      "aliases": ["doji morning star"]
+    },
+    {
+      "display": "Evening doji star",
+      "tier": "edge",
+      "aliases": ["doji evening star"]
+    },
+    {
+      "display": "Three inside up",
+      "aliases": ["3 inside up"],
+      "tier": "edge"
+    },
+    {
+      "display": "Three outside up",
+      "aliases": ["3 outside up"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tasuki gap",
+      "aliases": ["upside tasuki gap", "downside tasuki gap", "tasuki"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kicking",
+      "aliases": ["kicker", "bullish kicker", "bearish kicker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Belt hold",
+      "aliases": ["yorikiri", "belt hold line"],
+      "tier": "edge"
+    },
+    {
+      "display": "Three-line strike",
+      "aliases": ["3 line strike"],
+      "tier": "edge"
+    },
+    {
+      "display": "Doji star",
+      "aliases": ["star doji"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rickshaw man",
+      "tier": "edge"
+    },
+    {
+      "display": "High wave",
+      "tier": "edge"
+    },
+    {
+      "display": "On neck",
+      "aliases": ["on-neck line", "ateguchi"],
+      "tier": "edge"
+    },
+    {
+      "display": "In neck",
+      "aliases": ["in-neck line", "irikubi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thrusting",
+      "aliases": ["thrusting line", "sashikomi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Counterattack",
+      "aliases": ["counterattack lines", "meeting lines", "deaisen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Separating lines",
+      "tier": "edge"
+    },
+    {
+      "display": "Rising window",
+      "aliases": ["gap up", "ku", "rising gap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mat hold",
+      "tier": "edge"
+    },
+    {
+      "display": "Breakaway",
+      "tier": "edge"
+    },
+    {
+      "display": "Stick sandwich",
+      "tier": "edge",
+      "aliases": ["sandwich"]
+    },
+    {
+      "display": "Three stars in the south",
+      "aliases": ["stars in the south"],
+      "tier": "edge"
+    },
+    {
+      "display": "Advance block",
+      "aliases": ["sakizumari"],
+      "tier": "edge"
+    },
+    {
+      "display": "Two crows",
+      "tier": "edge"
+    },
+    {
+      "display": "Upside gap two crows",
+      "tier": "edge"
+    },
+    {
+      "display": "Matching low",
+      "tier": "edge"
+    },
+    {
+      "display": "Homing pigeon",
+      "tier": "edge"
+    },
+    {
+      "display": "Tri-star",
+      "aliases": ["tri star doji", "santen boshi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hikkake",
+      "aliases": ["modified hikkake"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inside bar",
+      "aliases": ["inside candle", "inside day"],
+      "tier": "edge"
+    },
+    {
+      "display": "Black candle",
+      "aliases": ["black body", "red candle", "bearish candle", "filled candle", "yin line"],
+      "tier": "edge"
+    },
+    {
+      "display": "White candle",
+      "aliases": ["white body", "green candle", "bullish candle", "hollow candle", "yang line"],
+      "tier": "edge"
+    },
+    {
+      "display": "Long line",
+      "aliases": [
+        "long day",
+        "long white",
+        "long black",
+        "big white candle",
+        "big black candle",
+        "long green candle",
+        "big green candle",
+        "long red candle",
+        "big red candle",
+        "long candle"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Outside bar",
+      "aliases": ["outside candle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Concealing baby swallow",
+      "aliases": ["baby swallow"],
+      "tier": "fattail",
+      "fact": "It is built from four black candles in a row, yet candlestick traders read it as a bullish reversal."
+    },
+    {
+      "display": "Three Buddha top",
+      "aliases": ["three buddha", "sanzon"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Three inside down",
+      "aliases": ["3 inside down"],
+      "tier": "edge"
+    },
+    {
+      "display": "Three outside down",
+      "aliases": ["3 outside down"],
+      "tier": "edge"
+    },
+    {
+      "display": "Falling window",
+      "aliases": ["gap down", "falling gap"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Three mountains|three mountain top|sanzan",
+    "Deliberation|stalled pattern",
+    "Identical three crows",
+    "Unique three river bottom|unique three river|unique 3 river|three river bottom",
+    "Ladder bottom",
+    "Ladder top",
+    "Matching high",
+    "Takuri|takuri line",
+    "Side by side white lines|gapping side by side white lines",
+    "Upside gap three methods",
+    "Downside gap three methods",
+    "Short line|short day|short white|short black",
+    "Closing marubozu",
+    "Opening marubozu",
+    "Last engulfing top",
+    "Northern doji",
+    "Southern doji",
+    "Four price doji|4 price doji",
+    "Gapping up doji",
+    "Collapsing doji star",
+    "Above the stomach",
+    "Below the stomach",
+    "Two black gapping|two black gapping candles",
+    "Eight new price lines|8 new price lines|record sessions",
+    "Ten new price lines|10 new price lines",
+    "Twelve new price lines|12 new price lines",
+    "Thirteen new price lines|13 new price lines",
+    "Frying pan bottom|frypan bottom|nabezoko|frypan|fry pan bottom",
+    "Dumpling top|dumpling",
+    "Tower top",
+    "Tower bottom",
+    "Three rivers|three river|sansen|three river morning star",
+    "Three gaps|sanku|three windows",
+    "High price gapping play|high price gapping plays",
+    "Low price gapping play|low price gapping plays",
+    "Squeeze alert|bullish squeeze alert",
+    "Two rabbits|bullish two rabbits",
+    "Descent block|bullish descent block",
+    "Umbrella|umbrella line|karakasa|paper umbrella",
+    "Star|hoshi",
+    "Railroad tracks|railway tracks",
+    "Fakey|fakey pattern",
+    "Gapping down doji",
+    "Last engulfing bottom"
+  ],
+  "ambiguous": [
+    {
+      "text": "three inside",
+      "answers": ["three-inside-up", "three-inside-down"]
+    },
+    {
+      "text": "three outside",
+      "answers": ["three-outside-up", "three-outside-down"]
+    },
+    {
+      "text": "window",
+      "answers": ["rising-window", "falling-window"]
+    },
+    {
+      "text": "windows",
+      "answers": ["rising-window", "falling-window"]
+    },
+    {
+      "text": "gapping doji",
+      "answers": ["gapping-up-doji", "gapping-down-doji"]
+    },
+    {
+      "text": "last engulfing",
+      "answers": ["last-engulfing-top", "last-engulfing-bottom"]
+    },
+    {
+      "text": "tweezer",
+      "answers": ["tweezer-top", "tweezer-bottom"]
+    },
+    {
+      "text": "tweezers",
+      "answers": ["tweezer-top", "tweezer-bottom"]
+    }
+  ],
+  "notes": "Head ranked by frequency in platform menus and textbooks (TA-Lib, Bulkowski, Nison). Fat tail sources: https://dhan.co/blog/technical-analysis/concealing-baby-swallow-candlestick-pattern/ and https://stockmarketwatch.com/edu/technical-analysis/bullish-candlesticks/bullish-concealing-baby-swallow"
+}

@@ -1,0 +1,630 @@
+/* The verdict. Unlayered on purpose: it wins over the primitives. */
+.rv {
+  isolation: isolate;
+}
+
+/*
+ * ---------- One scale ----------
+ * Height is the profit, so a tower that stands may not change its size. On wide sheets the round, the reveal and the
+ * results give the drawing the same box. It starts under the lowest row of the three screens (--sky-top) and depends on
+ * the window alone. The Stage owns the other rows; double class names win over its own.
+ */
+.stage.stage[data-layout="wide"]:is([data-screen="round"], [data-screen="reveal"], [data-screen="results"]) {
+  /* The schedule of the results ends at 432 px. */
+  --sky-top: 440px;
+  /* --words-end: with a reader's own text spacing the verdict may need more (stage.css). */
+  --sky-h: min(var(--vvh) - var(--sky-b) - max(var(--sky-top), var(--words-end, 0px)), var(--vvh) * 0.62);
+}
+.stage.stage[data-layout="wide"][data-short]:is(
+  [data-screen="round"],
+  [data-screen="reveal"],
+  [data-screen="results"]
+) {
+  --sky-top: 384px;
+}
+/* In the round the message may stand in the sky, which belongs to the spire: it keeps above the highest roof label. */
+.stage.stage[data-layout="wide"][data-screen="round"] {
+  --sky-gap: calc(43px - var(--sky-h) * 0.143);
+}
+.stage.stage[data-layout="wide"][data-short][data-screen="round"] {
+  --sky-gap: calc(34px - var(--sky-h) * 0.143);
+}
+@media (max-width: 999.98px) {
+  /* The schedule has a row of its own here and the results are longer than the window: only the rounds share. */
+  .stage.stage[data-layout="wide"]:not([data-low])[data-screen="results"] {
+    --sky-h: clamp(290px, var(--vvh) - 738px, 514px);
+  }
+  .stage.stage[data-layout="wide"][data-short]:is([data-screen="round"], [data-screen="reveal"]) {
+    --sky-top: 344px;
+  }
+}
+/* Up to here the plots are narrow and a Fat Tail wears its label on the tip of its spire (NAMES_FROM in art/layout.ts). */
+/* A high window with narrow plots: some labels stand above the spires, and there is room to move the message up. */
+@media (min-width: 1080px) and (max-width: 1439.98px) and (min-height: 860px) {
+  .stage.stage.stage[data-layout="wide"][data-screen="round"] {
+    --sky-gap: 4px;
+  }
+}
+@media (max-width: 1079.98px) {
+  .stage.stage.stage[data-layout="wide"][data-screen="round"] {
+    --sky-gap: -8px;
+  }
+}
+/* The sky of a Fat Tail passes under the schedule, not over it. */
+.stage[data-layout="wide"][data-screen="results"] .stage-summary {
+  position: relative;
+  z-index: 1;
+}
+/* The space under the schedule and the air over the highest label may meet, or a long answer would push the standing
+   towers down. */
+@media (min-width: 1240px) {
+  .stage[data-layout="wide"][data-screen="results"] .stage-summary {
+    margin-bottom: -24px;
+  }
+}
+/* A message drawn over a spire or a plumb line stays legible. */
+.stage[data-screen="round"] .q-status__text {
+  text-shadow:
+    0 0 3px var(--paper),
+    0 0 3px var(--paper),
+    0 0 5px var(--paper);
+}
+/* Phones: one large tower instead of the skyline. The next round shows the whole sheet again. */
+.stage.stage:has(> .rv):not([data-layout="wide"]) > .stage-sky {
+  display: none;
+}
+/* Short phones come from a round with the keyboard open, where the masthead is folded away too. The question was just
+   answered: it stays for screen readers. */
+.stage.stage:has(> .rv)[data-layout="phone"][data-short] {
+  --progress-y: 6px;
+}
+.stage.stage:has(> .rv):is([data-layout="phone"][data-short], [data-layout="keyboard"]) {
+  --question-h: 6px;
+}
+.stage.stage:has(> .rv)[data-layout="phone"][data-short] > .stage-header {
+  display: none;
+}
+.stage.stage:has(> .rv):is([data-layout="phone"][data-short], [data-layout="keyboard"]) > .stage-question {
+  clip-path: inset(50%);
+}
+/* The score is said once, large, beside the name of its tier. */
+:root:has(.rv) .q-strip__profit {
+  display: none;
+}
+
+/*
+ * A system message takes the row of the question, which was just answered. Where that row is folded away the strip
+ * moves down for it: counter, profit and answer stay in view.
+ */
+.stage.stage.stage[data-screen="reveal"]:has(.stage-banner .q-banner) {
+  --question-h: 56px;
+}
+.stage.stage.stage[data-screen="reveal"] > .stage-banner {
+  top: calc(var(--progress-y) + var(--progress-h) + 2px);
+  margin-top: 0;
+  translate: none;
+}
+.stage.stage.stage[data-screen="reveal"] > .stage-banner .q-banner {
+  min-height: 44px;
+  padding-block: 3px;
+}
+.stage.stage.stage[data-screen="reveal"]:has(.stage-banner .q-banner) > .stage-progress {
+  visibility: visible;
+}
+
+/* ---------- The scale ---------- */
+.rv-reading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 16px;
+  margin-top: 16px;
+  font: 400 13px / 16px var(--mono);
+  color: var(--ink-3);
+  pointer-events: none;
+}
+.rv-reading__scale {
+  position: relative;
+  flex: 1;
+  height: 100%;
+}
+.rv-reading canvas {
+  position: absolute;
+  top: calc(50% - 13px);
+  left: 0;
+  max-width: none;
+}
+.rv-reading__rule {
+  position: absolute;
+  inset: 50% 0 auto;
+  border-top: 1px solid var(--rule);
+  opacity: 0.7;
+}
+[data-tier="none"] .rv-reading__rule {
+  border-top-style: dashed;
+}
+.rv-reading__tick {
+  position: absolute;
+  top: calc(50% - 3px);
+  left: calc(var(--at) * 100%);
+  width: 1px;
+  height: 7px;
+  margin-left: -1px;
+  background: var(--rule);
+}
+.rv-reading__tick[data-on] {
+  top: calc(50% - 7px);
+  width: 2px;
+  height: 15px;
+  margin-left: -1px;
+  background: var(--ink);
+}
+
+/* ---------- The words ---------- */
+.rv-body {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(0, 272px) auto;
+  align-items: start;
+  column-gap: 24px;
+  padding-top: 12px;
+}
+.rv-score {
+  display: flex;
+  align-items: baseline;
+  white-space: nowrap;
+  font: 500 var(--fs-profit) / 1 var(--serif);
+  letter-spacing: -0.02em;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--ink);
+}
+.rv-score__plus {
+  margin-right: 2px;
+  font-size: 0.72em;
+  color: var(--ink-2);
+}
+.rv-count {
+  display: inline-block;
+  text-align: right;
+}
+.rv-count::after {
+  content: attr(data-final);
+  display: block;
+  /* The smaller plus sign. */
+  padding-left: 0.38em;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
+.rv-name {
+  font: 500 34px / 38px var(--serif);
+  letter-spacing: -0.015em;
+  color: var(--ink-tier);
+  transform-origin: 0 60%;
+}
+.rv-line {
+  margin-top: 2px;
+  text-wrap: balance;
+}
+.rv-note {
+  margin-top: 4px;
+  font: 400 13px / 18px var(--mono);
+  color: var(--ink-2);
+}
+/* Alias, fact and counts stand beside the words, so the band under the strip stays low. */
+.rv-notes:empty {
+  display: none;
+}
+.rv-notes:empty + .rv-next,
+.rv-notes + .rv-next {
+  grid-column: 4;
+}
+.rv-verdict:has(+ .rv-notes:empty) {
+  grid-column: 2 / 4;
+}
+.rv-alias {
+  overflow-wrap: anywhere;
+}
+.rv-next {
+  position: relative;
+  padding-top: 8px;
+}
+.rv-error {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: 24ch;
+  text-align: right;
+  font: 400 13px / 18px var(--mono);
+  color: var(--vermilion);
+}
+
+/* The jackpot's fact, in a ruled box with drafted corners. */
+.rv-fact {
+  position: relative;
+  margin-top: 6px;
+  padding: 10px 14px 11px;
+  background: var(--card);
+  font: 400 13px / 19px var(--mono);
+  color: var(--ink);
+  text-wrap: pretty;
+}
+.rv-fact::before,
+.rv-fact::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  border: 0 solid var(--ink);
+}
+.rv-fact::before {
+  inset: 0 -6px;
+  border-block-width: 1px;
+}
+.rv-fact::after {
+  inset: -6px 0;
+  border-inline-width: 1px;
+}
+
+.rv-fact + .rv-note {
+  margin-top: 13px;
+}
+
+/* ---------- Tiers ---------- */
+.rv[data-tier="none"] .rv-score,
+.rv[data-tier="none"] .rv-score__plus {
+  color: var(--ink-3);
+}
+.rv[data-tier="none"] .rv-count::after {
+  padding-left: 0;
+}
+.rv[data-tier="fattail"] .rv-name {
+  font-size: 42px;
+  line-height: 42px;
+}
+
+/* ---------- Choreography ---------- */
+@keyframes rv-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes rv-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@keyframes rv-stamp {
+  from {
+    opacity: 0;
+    transform: scale(1.09);
+  }
+}
+/* Nothing is said until there is something to say: no lonely $0, no figure before its tier. */
+.rv[data-playing] .rv-score {
+  animation: rv-in 220ms var(--t-name) var(--ease) both;
+}
+.rv[data-playing] .rv-name {
+  animation: rv-stamp 220ms var(--t-name) var(--ease) both;
+}
+.rv[data-playing] .rv-line {
+  animation: rv-rise 260ms var(--t-line) var(--ease) both;
+}
+.rv[data-playing] :is(.rv-note, .rv-fact) {
+  animation: rv-rise 260ms var(--t-notes) var(--ease) both;
+}
+.rv[data-playing] .rv-next .q-btn {
+  animation: rv-in 220ms var(--t-next) var(--ease) both;
+}
+.rv[data-playing] .rv-reading__tick[data-on] {
+  animation: rv-in 160ms calc(var(--t-name) - 100ms) var(--ease) both;
+}
+/* ---------- Wide sheets ---------- */
+.rv:not([data-compact]) {
+  --fs-verdict: 19px;
+}
+.rv:not([data-compact]) .rv-score {
+  padding-top: 2px;
+}
+/* In wide letters the name keeps its line and the fact gives up width. */
+.rv[data-tier="fattail"]:not([data-compact]) .rv-body {
+  grid-template-columns: auto minmax(min-content, 1fr) minmax(168px, 272px) auto;
+}
+.rv[data-tier="fattail"]:not([data-compact]) .rv-name {
+  white-space: nowrap;
+}
+@media (min-width: 1000px) {
+  .rv[data-tier="fattail"]:not([data-compact]) .rv-line {
+    white-space: nowrap;
+  }
+}
+/* Without a fact there is only the count: it takes two short lines and leaves the room to "Crowded Trade". */
+@media (min-width: 1000px) {
+  .rv:not([data-compact], [data-tier="fattail"]) .rv-body {
+    grid-template-columns: auto minmax(0, 1fr) minmax(0, 160px) auto;
+  }
+}
+@media (min-width: 1000px) and (min-height: 800px) {
+  .rv:not([data-compact]) {
+    /* "+$1,000" leaves the Fat Tail's line two rows. */
+    --fs-profit: clamp(62px, 5.2vw, 76px);
+    --fs-verdict: 22px;
+  }
+  .rv:not([data-compact]) .rv-body {
+    padding-top: 18px;
+  }
+  .rv:not([data-compact]) .rv-name {
+    font-size: 44px;
+    line-height: 46px;
+  }
+  .rv[data-tier="fattail"]:not([data-compact]) .rv-name {
+    font-size: 52px;
+  }
+  .rv[data-tier="fattail"]:not([data-compact]) .rv-line {
+    --fs-verdict: 19px;
+  }
+}
+@media (max-height: 799.98px) {
+  .rv:not([data-compact]) .rv-reading {
+    margin-top: 12px;
+  }
+  .rv:not([data-compact]) .rv-body {
+    padding-top: 8px;
+  }
+  .rv:not([data-compact]) :is(.rv-score, .rv-next) {
+    padding-top: 0;
+  }
+  .rv:not([data-compact]) .rv-fact {
+    padding: 6px 12px 7px;
+    line-height: 17px;
+  }
+}
+/* Narrow: the notes get a row of their own. */
+@media (max-width: 999.98px) {
+  .rv:not([data-compact]) .rv-body,
+  .rv[data-tier="fattail"]:not([data-compact]) .rv-body {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+  .rv:not([data-compact]) .rv-verdict {
+    grid-column: 2;
+  }
+  .rv:not([data-compact]) .rv-notes {
+    grid-area: 2 / 1 / 3 / -1;
+    margin-top: 6px;
+  }
+  .rv:not([data-compact]) .rv-next {
+    grid-area: 1 / 3;
+  }
+}
+/* And low as well: the count can wait for the results. */
+@media (max-width: 1039.98px) and (max-height: 799.98px) {
+  .rv[data-tier="fattail"]:not([data-compact]) .rv-tally {
+    display: none;
+  }
+}
+
+/* ---------- Phones: tower, scale, name and price, notes, button ---------- */
+.rv[data-compact] {
+  /* From the strip to the end of the window. */
+  --rv-room: calc(var(--vvh) - var(--strip-y) - var(--strip-h));
+  --rv-foot: calc(72px + env(safe-area-inset-bottom));
+  /* What the longest usual verdict needs, the jackpot's fact included. */
+  --rv-words: 184px;
+  --rv-hero: clamp(176px, var(--rv-room) - var(--rv-foot) - var(--rv-words), 480px);
+  display: grid;
+  grid-template: "hero" var(--rv-hero) "scale" auto "words" 1fr "next" auto / minmax(0, 1fr);
+  height: auto;
+  min-height: var(--rv-room);
+}
+.rv[data-compact] .rv-hero {
+  grid-area: hero;
+  display: flex;
+  align-items: flex-end;
+}
+.rv[data-compact] .rv-reading {
+  grid-area: scale;
+  margin-top: 4px;
+}
+/* The words read like the caption under a drawing: name at the left, price at the right. */
+.rv[data-compact] .rv-body {
+  grid-area: words;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-auto-rows: max-content;
+  column-gap: 12px;
+  /* The dollar sign rises above the figures: keep it off the scale. */
+  padding: 8px 0;
+}
+.rv[data-compact] .rv-verdict {
+  display: contents;
+}
+.rv[data-compact] :is(.rv-verdict > *, .rv-notes) {
+  grid-column: 1 / -1;
+}
+.rv[data-compact] .rv-name {
+  grid-area: 1 / 1;
+  align-self: end;
+  /* One line, up to the figure. Only wide letters take a second one. */
+  margin-right: -10px;
+  font-size: 32px;
+  line-height: 42px;
+}
+.rv[data-compact][data-tier="fattail"] .rv-name {
+  font-size: 40px;
+}
+.rv[data-compact] .rv-score {
+  grid-area: 1 / 2;
+  align-self: end;
+  font-size: 42px;
+  line-height: 42px;
+}
+.rv[data-compact] .rv-line {
+  --fs-verdict: 18px;
+  margin-top: 0;
+  text-wrap: pretty;
+}
+.rv[data-compact] .rv-fact {
+  margin: 12px 6px 6px;
+  padding: 7px 10px 8px;
+  line-height: 17px;
+}
+/* Always under the thumb: what is longer than the window scrolls behind it. */
+.rv[data-compact] .rv-next {
+  grid-area: next;
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  margin-top: -14px;
+  padding: 24px 0 calc(14px + env(safe-area-inset-bottom));
+  /* A text that goes on below the button fades out above it. */
+  background: linear-gradient(transparent, var(--paper) 22px);
+}
+.rv[data-compact] .rv-next .q-btn {
+  min-height: 48px;
+}
+/* Above the button, over the words: the button must not move under the thumb. */
+.rv[data-compact] .rv-error {
+  position: absolute;
+  inset: auto 0 calc(100% - 4px);
+  width: auto;
+  padding: 6px 10px;
+  background: var(--card);
+  border: 1px solid var(--vermilion);
+  text-align: center;
+}
+@media (max-width: 767.98px) and (max-height: 699.98px) {
+  .rv[data-compact] {
+    --rv-words: 172px;
+  }
+  .rv[data-compact] .rv-line {
+    --fs-verdict: 16px;
+  }
+}
+/* The narrowest phones break the fact on more lines. */
+@media (max-width: 359.98px) and (min-height: 520px) and (max-height: 699.98px) {
+  .rv[data-compact] {
+    --rv-words: 194px;
+  }
+}
+@media (max-width: 359.98px) {
+  .rv[data-compact] .rv-name {
+    font-size: 26px;
+  }
+  .rv[data-compact][data-tier="fattail"] .rv-name {
+    font-size: 36px;
+  }
+}
+/* Under 520 px of height the tower has its own axis and the scale is dropped; the fact is one scroll away. */
+@media (max-height: 519.98px) {
+  .rv[data-compact] {
+    --rv-foot: 66px;
+    --rv-words: 76px;
+  }
+  .rv[data-compact] .rv-reading {
+    display: none;
+  }
+  .rv[data-compact] .rv-body {
+    padding-top: 0;
+  }
+  .rv[data-compact] .rv-next {
+    padding-block: 8px 10px;
+  }
+  /* No corner of the fact shows above the button. */
+  .rv[data-compact] .rv-fact {
+    margin-top: 22px;
+  }
+}
+/* Landscape: the tower beside its caption. */
+@media (min-width: 560px) and (max-height: 519.98px) {
+  .rv[data-compact] {
+    --rv-words: 0px;
+    --rv-foot: 8px;
+    grid-template: "hero words" 1fr "hero next" auto / minmax(0, 5fr) minmax(0, 6fr);
+    column-gap: 16px;
+  }
+  .rv[data-compact] .rv-hero {
+    height: var(--rv-hero);
+  }
+  .rv[data-compact] .rv-body {
+    align-self: center;
+  }
+}
+/*
+ * A window this low is a zoomed page. Score, tier and Next come first and need no scrolling; the tower, the line and the
+ * notes follow. Nothing is pinned.
+ */
+@media (max-height: 339.98px) {
+  .rv[data-compact] {
+    grid-template: "name score" auto "next next" auto "hero hero" auto / minmax(0, 1fr) auto;
+    grid-auto-rows: max-content;
+    column-gap: 12px;
+    padding-block: 6px 12px;
+  }
+  .rv[data-compact] .rv-body {
+    display: contents;
+  }
+  .rv[data-compact] .rv-name {
+    grid-area: name;
+  }
+  .rv[data-compact] .rv-score {
+    grid-area: score;
+  }
+  .rv[data-compact] .rv-hero {
+    height: var(--rv-hero);
+  }
+  .rv[data-compact] .rv-next {
+    position: relative;
+    /* Its frame runs past its corners: clear of the name and the figure above. */
+    margin-top: 0;
+    padding-block: 12px 10px;
+  }
+  .rv[data-compact] .rv-fact {
+    margin-top: 12px;
+  }
+}
+@media (min-width: 560px) and (max-height: 339.98px) {
+  .rv[data-compact] {
+    /* 240 px hold the smallest tower with its axis (heroSize). */
+    grid-template: "hero name score" auto "hero next next" auto / minmax(240px, 5fr) minmax(0, 6fr) auto;
+  }
+  .rv[data-compact] .rv-hero {
+    /* Beside all the words, however many rows they take. */
+    grid-row-end: span 6;
+  }
+  .rv[data-compact] :is(.rv-verdict > .rv-line, .rv-verdict > .rv-note, .rv-notes) {
+    grid-column: 2 / -1;
+  }
+}
+/* A phone on its side with the bars of its browser: the line fits as well, in its usual place above the button. */
+@media (min-width: 560px) and (min-height: 280px) and (max-height: 339.98px) {
+  .rv[data-compact] {
+    grid-template-areas: "hero name score" "hero line line" "hero next next";
+    grid-template-rows: auto auto auto;
+    padding-top: 10px;
+  }
+  .rv[data-compact] .rv-verdict > .rv-line {
+    grid-area: line;
+  }
+}
+/* "Crowded Trade" and its profit on one line. */
+@media (min-width: 560px) and (max-width: 679.98px) and (max-height: 339.98px) {
+  .rv[data-compact]:not([data-tier="fattail"]) .rv-name {
+    font-size: 21px;
+  }
+}
+/* The narrowest of these: "Crowded Trade" and its profit share 290 px. */
+@media (min-width: 560px) and (max-width: 639.98px) and (max-height: 519.98px) {
+  .rv[data-compact]:not([data-tier="fattail"]) .rv-name {
+    font-size: 23px;
+  }
+}
+/* No room above the button here; below it, it moves nothing that matters. */
+@media (max-height: 339.98px) {
+  .rv[data-compact] .rv-error {
+    position: static;
+    margin-top: 8px;
+  }
+}
+@media (max-width: 359.98px) {
+  .rv[data-compact]:not([data-tier="fattail"]) .rv-name {
+    font-size: 23px;
+  }
+}

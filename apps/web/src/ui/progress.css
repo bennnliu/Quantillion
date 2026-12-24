@@ -1,0 +1,102 @@
+@layer reset, base, ui;
+@layer ui {
+  .q-progress {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    min-height: 32px;
+  }
+  .q-progress__label {
+    font: 600 13px / 16px var(--mono);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-2);
+    white-space: nowrap;
+  }
+  .q-progress__pips {
+    display: flex;
+    gap: 5px;
+  }
+  .q-pip {
+    width: 12px;
+    height: 12px;
+    border: 1px solid var(--rule);
+  }
+  .q-pip[data-state="done"] {
+    background: var(--ink);
+    border-color: var(--ink);
+  }
+  .q-pip[data-state="active"] {
+    border: 2px solid var(--blue);
+    background: var(--card);
+  }
+  .q-progress__profit {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-left: auto;
+    /* Shares its baseline with the prompt counter. */
+    transform: translateY(-2px);
+  }
+  .q-progress__profit b {
+    font: 600 20px / 24px var(--mono);
+    color: var(--ink);
+  }
+  .q-progress[data-compact] {
+    gap: 12px;
+    height: 36px;
+    min-height: 0;
+  }
+  .q-progress[data-compact] .q-progress__label {
+    font-size: 14px;
+    letter-spacing: 0;
+    color: var(--ink);
+  }
+  .q-progress[data-compact] .q-progress__profit b {
+    font-size: 16px;
+  }
+  /* System colours have no fills to spare: a done box is solid text colour, the current one is highlighted. */
+  @media (forced-colors: active) {
+    .q-pip {
+      forced-color-adjust: none;
+      border-color: CanvasText;
+      background: Canvas;
+    }
+    .q-pip[data-state="done"] {
+      background: CanvasText;
+      border-color: CanvasText;
+    }
+    .q-pip[data-state="active"] {
+      border: 3px solid Highlight;
+      background: Canvas;
+    }
+  }
+  @media (max-width: 767.98px) {
+    .q-progress {
+      gap: 12px;
+    }
+    .q-progress__label {
+      letter-spacing: 0.08em;
+    }
+    .q-pip {
+      width: 10px;
+      height: 10px;
+    }
+    .q-progress__pips {
+      gap: 4px;
+    }
+    .q-progress__profit {
+      gap: 8px;
+    }
+    .q-progress__profit b {
+      font-size: 18px;
+    }
+  }
+  /* Phones: the squares say what is counted, and "$7,000" needs the room. */
+  @media (max-width: 429.98px) {
+    .q-progress__word {
+      display: none;
+    }
+  }
+}

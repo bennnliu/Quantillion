@@ -1,0 +1,497 @@
+{
+  "id": "country-exchange",
+  "slot": 1,
+  "text": "Name a country that has a stock exchange.",
+  "label": "Exchange country",
+  "category": "World",
+  "scope": "Sovereign countries with a working stock exchange, including a shared regional one.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 125,
+  "strip": {
+    "prefix": [],
+    "suffix": []
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_African_stock_exchanges",
+    "https://en.wikipedia.org/wiki/List_of_Asian_stock_exchanges",
+    "https://en.wikipedia.org/wiki/List_of_European_stock_exchanges",
+    "https://en.wikipedia.org/wiki/List_of_stock_exchanges_in_the_Americas",
+    "https://en.wikipedia.org/wiki/List_of_stock_exchanges_in_Oceania",
+    "https://en.wikipedia.org/wiki/List_of_countries_without_a_stock_exchange"
+  ],
+  "answers": [
+    {
+      "display": "United States",
+      "aliases": ["usa", "us", "america", "united states of america", "the states", "united states america"],
+      "tier": "consensus"
+    },
+    {
+      "display": "United Kingdom",
+      "aliases": ["uk", "britain", "great britain", "england"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Japan",
+      "tier": "consensus"
+    },
+    {
+      "display": "China",
+      "aliases": ["prc", "peoples republic of china", "mainland china"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Germany",
+      "aliases": ["deutschland"],
+      "tier": "consensus"
+    },
+    {
+      "display": "France",
+      "tier": "consensus"
+    },
+    {
+      "display": "India",
+      "tier": "consensus"
+    },
+    {
+      "display": "Canada",
+      "tier": "consensus"
+    },
+    {
+      "display": "Australia",
+      "tier": "consensus"
+    },
+    {
+      "display": "Switzerland",
+      "tier": "crowded"
+    },
+    {
+      "display": "Singapore",
+      "tier": "crowded"
+    },
+    {
+      "display": "Brazil",
+      "aliases": ["brasil"],
+      "tier": "offindex"
+    },
+    {
+      "display": "South Korea",
+      "aliases": ["korea", "republic of korea", "s korea"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Italy",
+      "tier": "offindex"
+    },
+    {
+      "display": "Spain",
+      "tier": "offindex"
+    },
+    {
+      "display": "Netherlands",
+      "aliases": ["holland", "the netherlands", "netherland"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Russia",
+      "aliases": ["russian federation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "South Africa",
+      "tier": "offindex"
+    },
+    {
+      "display": "Sweden",
+      "tier": "offindex"
+    },
+    {
+      "display": "Mexico",
+      "tier": "offindex"
+    },
+    {
+      "display": "Saudi Arabia",
+      "aliases": ["ksa", "saudi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Israel",
+      "tier": "offindex"
+    },
+    {
+      "display": "Taiwan",
+      "tier": "offindex"
+    },
+    {
+      "display": "Turkey",
+      "aliases": ["turkiye"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Norway",
+      "tier": "offindex"
+    },
+    {
+      "display": "Denmark",
+      "tier": "edge"
+    },
+    {
+      "display": "Belgium",
+      "tier": "edge"
+    },
+    {
+      "display": "Ireland",
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Austria",
+      "tier": "edge"
+    },
+    {
+      "display": "Poland",
+      "tier": "offindex"
+    },
+    {
+      "display": "Portugal",
+      "tier": "edge"
+    },
+    {
+      "display": "Greece",
+      "tier": "edge"
+    },
+    {
+      "display": "Finland",
+      "tier": "edge"
+    },
+    {
+      "display": "New Zealand",
+      "aliases": ["nz"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Indonesia",
+      "tier": "edge"
+    },
+    {
+      "display": "Malaysia",
+      "tier": "edge"
+    },
+    {
+      "display": "Thailand",
+      "tier": "edge"
+    },
+    {
+      "display": "Vietnam",
+      "tier": "edge"
+    },
+    {
+      "display": "Philippines",
+      "tier": "edge"
+    },
+    {
+      "display": "Pakistan",
+      "tier": "edge"
+    },
+    {
+      "display": "Egypt",
+      "tier": "edge"
+    },
+    {
+      "display": "Nigeria",
+      "tier": "edge"
+    },
+    {
+      "display": "Kenya",
+      "tier": "edge"
+    },
+    {
+      "display": "Argentina",
+      "tier": "offindex"
+    },
+    {
+      "display": "Chile",
+      "tier": "edge"
+    },
+    {
+      "display": "Colombia",
+      "tier": "edge"
+    },
+    {
+      "display": "Peru",
+      "tier": "edge"
+    },
+    {
+      "display": "United Arab Emirates",
+      "aliases": ["uae", "emirates", "dubai", "abu dhabi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Qatar",
+      "tier": "edge"
+    },
+    {
+      "display": "Kuwait",
+      "tier": "edge"
+    },
+    {
+      "display": "Hungary",
+      "tier": "edge"
+    },
+    {
+      "display": "Czech Republic",
+      "aliases": ["czechia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Iceland",
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Luxembourg",
+      "tier": "edge"
+    },
+    {
+      "display": "Romania",
+      "tier": "edge"
+    },
+    {
+      "display": "Croatia",
+      "tier": "edge"
+    },
+    {
+      "display": "Ukraine",
+      "tier": "edge"
+    },
+    {
+      "display": "Iran",
+      "tier": "edge"
+    },
+    {
+      "display": "Morocco",
+      "tier": "edge"
+    },
+    {
+      "display": "Bangladesh",
+      "tier": "edge"
+    },
+    {
+      "display": "Sri Lanka",
+      "tier": "edge"
+    },
+    {
+      "display": "Jamaica",
+      "tier": "edge"
+    },
+    {
+      "display": "Venezuela",
+      "tier": "edge"
+    },
+    {
+      "display": "Ghana",
+      "tier": "edge"
+    },
+    {
+      "display": "Laos",
+      "aliases": ["lao", "lao pdr"],
+      "tier": "fattail",
+      "fact": "Its stock exchange opened on 11 January 2011 with just two listed companies."
+    },
+    {
+      "display": "Bhutan"
+    },
+    {
+      "display": "Mongolia"
+    },
+    {
+      "display": "Bulgaria",
+      "tier": "edge"
+    },
+    {
+      "display": "Serbia",
+      "tier": "edge"
+    },
+    {
+      "display": "Slovakia",
+      "tier": "edge"
+    },
+    {
+      "display": "Slovenia",
+      "tier": "edge"
+    },
+    {
+      "display": "Cyprus",
+      "tier": "edge"
+    },
+    {
+      "display": "Malta",
+      "tier": "edge"
+    },
+    {
+      "display": "Kazakhstan",
+      "tier": "edge"
+    },
+    {
+      "display": "Lebanon",
+      "tier": "edge"
+    },
+    {
+      "display": "Jordan",
+      "tier": "edge"
+    },
+    {
+      "display": "Oman",
+      "tier": "edge"
+    },
+    {
+      "display": "Bahrain",
+      "tier": "edge"
+    },
+    {
+      "display": "Ecuador",
+      "tier": "edge"
+    },
+    {
+      "display": "Panama",
+      "tier": "edge"
+    },
+    {
+      "display": "Uruguay",
+      "tier": "edge"
+    },
+    {
+      "display": "Nepal",
+      "tier": "edge"
+    },
+    {
+      "display": "Iraq",
+      "tier": "edge"
+    },
+    {
+      "display": "Estonia",
+      "tier": "edge"
+    },
+    {
+      "display": "Lithuania",
+      "tier": "edge"
+    },
+    {
+      "display": "Latvia",
+      "tier": "edge"
+    },
+    {
+      "display": "Dominican Republic",
+      "tier": "edge"
+    },
+    {
+      "display": "Costa Rica",
+      "tier": "edge"
+    },
+    {
+      "display": "Georgia",
+      "tier": "edge"
+    },
+    {
+      "display": "Zimbabwe",
+      "tier": "edge"
+    },
+    {
+      "display": "Tunisia",
+      "tier": "edge"
+    },
+    {
+      "display": "Syria",
+      "tier": "edge"
+    },
+    {
+      "display": "Uganda",
+      "tier": "edge"
+    },
+    {
+      "display": "Tanzania",
+      "tier": "edge"
+    },
+    {
+      "display": "Senegal",
+      "tier": "edge"
+    },
+    {
+      "display": "Bolivia",
+      "tier": "edge"
+    },
+    {
+      "display": "Cambodia",
+      "tier": "edge"
+    },
+    {
+      "display": "Algeria",
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Albania",
+    "Angola",
+    "Antigua and Barbuda|antigua",
+    "Armenia",
+    "Azerbaijan",
+    "Bahamas",
+    "Barbados",
+    "Belarus",
+    "Benin",
+    "Bosnia and Herzegovina|bosnia|bosnia herzegovina",
+    "Botswana",
+    "Burkina Faso|burkina",
+    "Cameroon",
+    "Cape Verde|cabo verde",
+    "Central African Republic",
+    "Chad",
+    "Côte d'Ivoire|ivory coast",
+    "Dominica",
+    "El Salvador",
+    "Equatorial Guinea",
+    "Eswatini|swaziland",
+    "Ethiopia",
+    "Fiji",
+    "Gabon",
+    "Grenada",
+    "Guatemala",
+    "Guinea-Bissau",
+    "Guyana",
+    "Honduras",
+    "Kyrgyzstan",
+    "Lesotho",
+    "Libya",
+    "Malawi",
+    "Maldives",
+    "Mali",
+    "Mauritius",
+    "Moldova",
+    "Montenegro",
+    "Mozambique",
+    "Myanmar|burma",
+    "Namibia",
+    "Nicaragua",
+    "Niger",
+    "North Macedonia|macedonia",
+    "Palestine",
+    "Papua New Guinea|png",
+    "Paraguay",
+    "Republic of the Congo|congo|congo brazzaville",
+    "Rwanda",
+    "Saint Kitts and Nevis|st kitts and nevis|saint kitts|st kitts",
+    "Saint Lucia|st lucia",
+    "Saint Vincent and the Grenadines|st vincent and the grenadines|saint vincent|st vincent",
+    "Seychelles",
+    "Somalia",
+    "Sudan",
+    "Suriname",
+    "Tajikistan",
+    "Togo",
+    "Trinidad and Tobago|trinidad",
+    "Uzbekistan",
+    "Zambia"
+  ],
+  "ambiguous": [],
+  "notes": "Snapshot from the Wikipedia regional exchange lists. Regional-exchange members (BRVM, BVMAC, Eastern Caribbean) count. Head ranked by size of the domestic market. Haiti, Turkmenistan (commodity exchange only) and Cuba left out. Non-sovereign places (Hong Kong, Bermuda) are outside scope. Fat Tail sources: https://en.wikipedia.org/wiki/Lao_Securities_Exchange https://en.nhandan.vn/laos-opens-its-first-stock-exchange-post978.html"
+}

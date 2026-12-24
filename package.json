@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22.12.0"
+    "node": "^22.22.2 || ^24.15.0 || >=26"
   },
   "workspaces": [
     "packages/*",
@@ -29,6 +29,8 @@
     "screens:shots": "node scripts/screens-shots.mjs",
     "check:leak": "node scripts/check-leak.mjs",
     "standalone": "npm run content:build && npm run build -w @quantillion/standalone",
+    "standalone:verify": "node apps/standalone/test/verify.mjs",
+    "readme:shots": "node scripts/readme-shots.mjs",
     "synth": "npm run synth -w @quantillion/infra"
   },
   "devDependencies": {

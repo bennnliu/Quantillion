@@ -1,0 +1,523 @@
+{
+  "id": "risk-metric",
+  "slot": 7,
+  "text": "Name a risk or performance measure.",
+  "label": "Risk metric",
+  "category": "Quant",
+  "scope": "Quantitative measures of risk, return or risk-adjusted return. \"Ratio\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 55,
+  "strip": {
+    "prefix": [],
+    "suffix": ["ratio", "multiple"]
+  },
+  "sources": [
+    "https://ftp.kaist.ac.kr/CRAN/web/packages/PerformanceAnalytics/vignettes/PA-Bacon.pdf",
+    "https://kgrewal1.github.io/hypersheets/reports.html",
+    "https://en.wikipedia.org/wiki/Ulcer_index",
+    "https://arxiv.org/pdf/1312.1645"
+  ],
+  "answers": [
+    {
+      "display": "Sharpe ratio",
+      "aliases": ["sharpe"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Value at Risk",
+      "aliases": ["var", "historical var", "parametric var", "var 99", "historical value at risk"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Beta",
+      "tier": "consensus"
+    },
+    {
+      "display": "Volatility",
+      "aliases": ["vol", "annualized volatility", "annualised volatility", "realized volatility"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Standard deviation",
+      "aliases": ["sd", "stdev", "std dev", "sigma", "std"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sortino ratio",
+      "aliases": ["sortino"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Alpha",
+      "aliases": ["jensen's alpha", "jensen alpha", "regression alpha", "jensen"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Maximum drawdown",
+      "aliases": ["max drawdown", "mdd", "drawdown", "max dd"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Expected shortfall",
+      "aliases": [
+        "es",
+        "cvar",
+        "conditional value at risk",
+        "conditional var",
+        "expected tail loss",
+        "etl",
+        "average value at risk",
+        "tail var",
+        "tail value at risk",
+        "tvar",
+        "tail conditional expectation"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Convexity",
+      "tier": "offindex"
+    },
+    {
+      "display": "DV01",
+      "aliases": ["pv01", "dollar duration", "pvbp", "basis point value", "bpv"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Downside deviation",
+      "aliases": ["downside risk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Skewness",
+      "aliases": ["skew"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Treynor ratio",
+      "aliases": ["treynor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Information ratio",
+      "aliases": ["ir", "information"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Variance",
+      "tier": "offindex"
+    },
+    {
+      "display": "Tracking error",
+      "aliases": ["active risk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Calmar ratio",
+      "aliases": ["calmar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Correlation",
+      "aliases": ["correlation coefficient"],
+      "tier": "offindex"
+    },
+    {
+      "display": "R-squared",
+      "aliases": ["r2", "coefficient of determination"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Delta",
+      "tier": "offindex"
+    },
+    {
+      "display": "Duration",
+      "aliases": ["modified duration", "macaulay duration"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Burke ratio",
+      "aliases": ["burke"],
+      "tier": "edge"
+    },
+    {
+      "display": "Martin ratio",
+      "aliases": ["martin", "ulcer performance index", "upi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Return over maximum drawdown",
+      "aliases": ["romad", "return over max drawdown"],
+      "tier": "edge"
+    },
+    {
+      "display": "Win rate",
+      "aliases": ["hit rate", "hit ratio", "batting average", "winning percentage", "hit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coefficient of variation",
+      "tier": "edge"
+    },
+    {
+      "display": "Systematic risk",
+      "aliases": ["market risk measure"],
+      "tier": "edge"
+    },
+    {
+      "display": "Omega ratio",
+      "aliases": ["omega"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kurtosis",
+      "aliases": ["excess kurtosis", "fat tails"],
+      "tier": "edge"
+    },
+    {
+      "display": "Semivariance",
+      "aliases": ["semi deviation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Covariance",
+      "tier": "edge"
+    },
+    {
+      "display": "Gamma",
+      "tier": "edge"
+    },
+    {
+      "display": "Vega",
+      "tier": "edge"
+    },
+    {
+      "display": "Theta",
+      "tier": "edge"
+    },
+    {
+      "display": "Rho",
+      "tier": "edge"
+    },
+    {
+      "display": "Profit factor",
+      "tier": "edge"
+    },
+    {
+      "display": "Kelly criterion",
+      "aliases": ["kelly"],
+      "tier": "edge"
+    },
+    {
+      "display": "M-squared",
+      "aliases": ["m2", "modigliani ratio", "modigliani measure", "modigliani risk adjusted performance", "modigliani"],
+      "tier": "edge"
+    },
+    {
+      "display": "Risk of ruin",
+      "tier": "edge",
+      "aliases": ["probability of ruin"]
+    },
+    {
+      "display": "Sterling ratio",
+      "aliases": ["sterling"],
+      "tier": "edge"
+    },
+    {
+      "display": "VIX",
+      "aliases": ["volatility index", "cboe volatility index"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Risk-reward ratio",
+      "aliases": ["risk reward", "risk to reward", "reward to risk", "r r"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Return on investment",
+      "aliases": ["roi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CAGR",
+      "aliases": ["compound annual growth rate", "compound annual return"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Implied volatility",
+      "aliases": ["iv", "implied vol"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit score",
+      "aliases": ["fico", "fico score"],
+      "tier": "edge"
+    },
+    {
+      "display": "Internal rate of return",
+      "aliases": ["irr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Total return",
+      "tier": "edge"
+    },
+    {
+      "display": "Annualized return",
+      "aliases": ["annualised return", "annual return"],
+      "tier": "edge"
+    },
+    {
+      "display": "Average true range",
+      "aliases": ["atr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit spread",
+      "tier": "edge"
+    },
+    {
+      "display": "Altman Z-score",
+      "aliases": ["altman z", "z score", "altman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expected return",
+      "tier": "edge"
+    },
+    {
+      "display": "Leverage",
+      "aliases": ["leverage ratio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Excess return",
+      "tier": "edge"
+    },
+    {
+      "display": "Active return",
+      "tier": "edge"
+    },
+    {
+      "display": "Probability of default",
+      "aliases": ["pd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loss given default",
+      "aliases": ["lgd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Up capture ratio",
+      "aliases": ["upside capture"],
+      "tier": "edge"
+    },
+    {
+      "display": "Specific risk",
+      "aliases": ["idiosyncratic risk", "residual risk", "idiosyncratic volatility"],
+      "tier": "edge"
+    },
+    {
+      "display": "CS01",
+      "aliases": ["credit spread duration", "spread duration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vanna",
+      "tier": "edge"
+    },
+    {
+      "display": "Average drawdown",
+      "aliases": ["avg drawdown"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ulcer index",
+      "aliases": ["ulcer"],
+      "tier": "fattail",
+      "fact": "Peter Martin's 1987 drawdown gauge is named for the stomach ulcers that losses can give."
+    },
+    {
+      "display": "Credit value adjustment",
+      "aliases": ["cva"],
+      "tier": "edge"
+    },
+    {
+      "display": "Potential future exposure",
+      "aliases": ["pfe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expected loss",
+      "tier": "edge"
+    },
+    {
+      "display": "Exposure at default",
+      "aliases": ["ead"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marginal VaR",
+      "aliases": ["marginal value at risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Incremental VaR",
+      "aliases": ["incremental value at risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stressed VaR",
+      "aliases": ["stressed value at risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "MAR ratio",
+      "aliases": ["mar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expectancy",
+      "tier": "edge"
+    },
+    {
+      "display": "Appraisal ratio",
+      "aliases": ["treynor black ratio", "appraisal"],
+      "tier": "edge"
+    },
+    {
+      "display": "RAROC",
+      "aliases": ["risk adjusted return on capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Time-weighted return",
+      "aliases": ["twr", "twrr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Deflated Sharpe ratio",
+      "aliases": ["dsr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Payoff ratio",
+      "aliases": ["win loss ratio", "payoff"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean absolute deviation",
+      "aliases": ["average absolute deviation", "mad"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interquartile range",
+      "aliases": ["iqr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Range",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Effective duration",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Autocorrelation",
+      "aliases": [],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Modified Burke ratio",
+    "Pain index",
+    "Pain ratio|pain",
+    "Kappa ratio|kappa|kappa three",
+    "Upside potential ratio|upside potential",
+    "Upside risk",
+    "Bernardo Ledoit ratio|bernardo and ledoit ratio",
+    "Gain to pain ratio|gain pain ratio",
+    "Tail ratio|tail",
+    "Common sense ratio",
+    "CPC index",
+    "Serenity index",
+    "Recovery factor",
+    "K-ratio",
+    "Modified Treynor ratio",
+    "Adjusted Sharpe ratio",
+    "Probabilistic Sharpe ratio|psr",
+    "Smart Sharpe",
+    "Omega-Sharpe ratio",
+    "Total risk",
+    "Fama decomposition|fama beta",
+    "Net selectivity|selectivity",
+    "Prospect ratio|prospect",
+    "Skewness-kurtosis ratio",
+    "Volatility skewness",
+    "Variability skewness",
+    "d ratio",
+    "Downside frequency",
+    "Gini mean difference",
+    "Entropic value at risk|evar|entropic var",
+    "Spectral risk measure",
+    "Distortion risk measure",
+    "Entropic risk measure",
+    "Wang transform",
+    "Expectile",
+    "Range value at risk|rvar",
+    "Component VaR|component value at risk",
+    "Cornish-Fisher VaR|modified var|modified value at risk",
+    "Drawdown at risk|dar",
+    "Conditional drawdown at risk|cdar",
+    "Drawdown duration|longest drawdown|time under water",
+    "Cash flow at risk|cfar",
+    "Earnings at risk|ear",
+    "Economic capital",
+    "Lower partial moment|lpm",
+    "Unexpected loss",
+    "Expected exposure|expected positive exposure|epe",
+    "RORAC|return on risk adjusted capital",
+    "Return on economic capital",
+    "Sharpe-Israelsen|israelsen ratio|israelsen",
+    "Rachev ratio|rachev",
+    "Sortino-Satchell ratio",
+    "Farinelli-Tibiletti ratio",
+    "STARR ratio|stable tail adjusted return ratio|starr",
+    "Roy's safety-first ratio|roy safety first|safety first ratio|roys criterion",
+    "Volga|vomma",
+    "Charm",
+    "Key rate duration",
+    "Liquidity-adjusted VaR|lvar",
+    "CoVaR",
+    "Marginal expected shortfall",
+    "SRISK",
+    "Down capture ratio|downside capture",
+    "Hurst exponent",
+    "Money-weighted return|mwr|mwrr|dollar weighted return",
+    "System quality number|sqn",
+    "Gain-loss ratio|gain loss",
+    "Gross exposure",
+    "Net exposure",
+    "Distance to default",
+    "Active share",
+    "Liquidity coverage ratio|lcr",
+    "Net stable funding ratio|nsfr",
+    "Herfindahl index|hhi|herfindahl",
+    "XVA",
+    "Portfolio turnover|turnover",
+    "Gini coefficient|gini"
+  ],
+  "ambiguous": [
+    {
+      "text": "capture",
+      "answers": ["up-capture-ratio", "down-capture-ratio"]
+    }
+  ],
+  "notes": "Built from the PerformanceAnalytics Bacon vignette, QuantStats metric list and standard risk texts. Head ranked by how often the measure appears in platform tear sheets and finance textbooks. 'Ratio' is stripped. Fat Tail sources: https://en.wikipedia.org/wiki/Ulcer_index https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/ulcer-index"
+}

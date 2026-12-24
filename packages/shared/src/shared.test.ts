@@ -1,21 +1,55 @@
 import { describe, expect, it } from 'vitest';
-import { AnswerRequestSchema, PromptFileSchema, RANKS, SCORING_TIER_IDS, TIERS, TIER_IDS, dayIdFor, dayLabel, hash8, nextResetAt, rankFor, sheetNoFor, slugify } from './index';
+import {
+  AnswerRequestSchema,
+  PromptFileSchema,
+  PROFIT_PER_FLOOR,
+  RANKS,
+  SCORING_TIER_IDS,
+  TIERS,
+  TIER_IDS,
+  dayIdFor,
+  dayLabel,
+  formatGain,
+  formatMoney,
+  hash8,
+  nextResetAt,
+  rankFor,
+  sheetNoFor,
+  slugify,
+  speakMoney,
+} from './index';
 
 describe('tiers and ranks', () => {
-  it('has seven tiers with the agreed points and floors of 5 bps', () => {
-    expect(TIER_IDS.map((t) => TIERS[t].bps)).toEqual([0, 10, 15, 30, 60, 85, 100]);
-    for (const t of TIER_IDS) expect(TIERS[t].floors * 5).toBe(TIERS[t].bps);
+  it('has seven tiers with the agreed profit and floors of $50', () => {
+    expect(TIER_IDS.map((t) => TIERS[t].profit)).toEqual([0, 100, 150, 300, 600, 850, 1000]);
+    for (const t of TIER_IDS) expect(TIERS[t].floors * PROFIT_PER_FLOOR).toBe(TIERS[t].profit);
     expect(SCORING_TIER_IDS).toHaveLength(6);
     expect(new Set(TIER_IDS.map((t) => TIERS[t].glyph)).size).toBe(7);
   });
-  it('rank bands cover 0..700 with no gaps', () => {
+  it('rank bands cover $0 to $7,000 with no gaps', () => {
     expect(RANKS[0]!.min).toBe(0);
-    expect(RANKS[RANKS.length - 1]!.max).toBe(700);
+    expect(RANKS[RANKS.length - 1]!.max).toBe(7000);
     for (let i = 1; i < RANKS.length; i++) expect(RANKS[i]!.min).toBe(RANKS[i - 1]!.max + 1);
     expect(rankFor(0).id).toBe('hugger');
-    expect(rankFor(149).id).toBe('hugger');
-    expect(rankFor(150).id).toBe('picker');
-    expect(rankFor(700).id).toBe('quantillionaire');
+    expect(rankFor(1499).id).toBe('hugger');
+    expect(rankFor(1500).id).toBe('picker');
+    expect(rankFor(7000).id).toBe('quantillionaire');
+  });
+});
+
+describe('money', () => {
+  it('writes whole dollars with a comma', () => {
+    expect([0, 100, 850, 1000, 3250, 7000, 433.3].map(formatMoney)).toEqual([
+      '$0',
+      '$100',
+      '$850',
+      '$1,000',
+      '$3,250',
+      '$7,000',
+      '$433',
+    ]);
+    expect([0, 850, 1000].map(formatGain)).toEqual(['$0', '+$850', '+$1,000']);
+    expect(speakMoney(1850)).toBe('1,850 dollars');
   });
 });
 
@@ -62,18 +96,32 @@ describe('slug and schemas', () => {
     expect(AnswerRequestSchema.safeParse({ text: 'vanna', attemptId: 'abcdefgh' }).success).toBe(true);
     expect(AnswerRequestSchema.safeParse({ text: '  ', attemptId: 'abcdefgh' }).success).toBe(false);
     expect(AnswerRequestSchema.safeParse({ text: '', attemptId: 'abcdefgh', final: true }).success).toBe(true);
-    expect(AnswerRequestSchema.safeParse({ text: '', attemptId: 'abcdefgh', suggestionId: 'sg_12345678' }).success).toBe(true);
+    expect(
+      AnswerRequestSchema.safeParse({ text: '', attemptId: 'abcdefgh', suggestionId: 'sg_12345678' }).success,
+    ).toBe(true);
     expect(AnswerRequestSchema.safeParse({ text: 'x'.repeat(61), attemptId: 'abcdefgh' }).success).toBe(false);
     expect(AnswerRequestSchema.safeParse({ text: 'x', attemptId: 'abcdefgh', extra: 1 }).success).toBe(false);
   });
   it('validates a prompt file and applies defaults', () => {
     const answers = Array.from({ length: 12 }, (_, i) => ({ display: `Answer ${i}` }));
     const r = PromptFileSchema.safeParse({
-      id: 'currency', slot: 1, text: 'Name a currency in circulation.', label: 'Currency', category: 'World markets',
-      scope: 'National and supranational currencies in ISO 4217.', asOf: '2026-11-30', difficulty: 1, target: 150,
-      sources: ['https://www.six-group.com/'], answers,
+      id: 'currency',
+      slot: 1,
+      text: 'Name a currency in circulation.',
+      label: 'Currency',
+      category: 'World markets',
+      scope: 'National and supranational currencies in ISO 4217.',
+      asOf: '2026-11-30',
+      difficulty: 1,
+      target: 150,
+      sources: ['https://www.six-group.com/'],
+      answers,
     });
     expect(r.success).toBe(true);
-    if (r.success) { expect(r.data.tail).toEqual([]); expect(r.data.strip.suffix).toEqual([]); expect(r.data.answers[0]!.aliases).toEqual([]); }
+    if (r.success) {
+      expect(r.data.tail).toEqual([]);
+      expect(r.data.strip.suffix).toEqual([]);
+      expect(r.data.answers[0]!.aliases).toEqual([]);
+    }
   });
 });

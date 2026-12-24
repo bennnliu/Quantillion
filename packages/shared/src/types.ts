@@ -37,7 +37,7 @@ export interface TallyView {
 
 export interface RoundResult {
   tier: TierId;
-  bps: number;
+  profit: number;
   reason: 'accepted' | 'timeout';
   /** Canonical answer. null on timeout. fact is set only for the jackpot answer. */
   answer: { display: string; fact?: string } | null;
@@ -138,11 +138,6 @@ export interface SessionResponse {
   practice: RunSnapshot | null;
 }
 
-/** POST /api/runs */
-export interface CreateRunRequest {
-  mode: RunMode;
-}
-
 /** POST /api/runs/:runId/rounds/:n/answer */
 export interface AnswerRequest {
   /** Raw text, 1..MAX_ANSWER_CHARS after trim. May be empty only when suggestionId is set. */
@@ -167,12 +162,10 @@ export type AnswerResponse =
   /** MAX_ATTEMPTS_PER_ROUND reached. The round stays open until the clock ends. */
   | { status: 'locked'; attemptsLeft: 0; serverNow: number };
 
-export type AnswerStatus = AnswerResponse['status'];
-
 export interface SheetAnswer {
   display: string;
   tier: ScoringTierId;
-  bps: number;
+  profit: number;
   /** Jackpot answer only. */
   fact?: string;
   /** Real tally. Present only when the sheet's total is present. */

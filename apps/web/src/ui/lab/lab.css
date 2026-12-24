@@ -1,0 +1,138 @@
+/* Lab only. The real paper belongs to PaperSheet in src/art. */
+body {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(rgb(197 206 216 / 0.45) 0.5px, transparent 0.5px),
+    linear-gradient(90deg, rgb(197 206 216 / 0.45) 0.5px, transparent 0.5px),
+    linear-gradient(rgb(217 223 229 / 0.5) 0.5px, transparent 0.5px),
+    linear-gradient(90deg, rgb(217 223 229 / 0.5) 0.5px, transparent 0.5px);
+  background-size:
+    40px 40px,
+    40px 40px,
+    8px 8px,
+    8px 8px;
+}
+.lab {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 40px var(--gutter) 96px;
+}
+.lab section {
+  padding: 40px 0 8px;
+}
+.lab section > h2 {
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--ink);
+}
+.lab-grid {
+  display: grid;
+  gap: 40px 48px;
+}
+@media (min-width: 1000px) {
+  .lab-grid--2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.lab-case {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  align-content: start;
+}
+.lab-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px 32px;
+}
+.lab-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.lab-swatches i {
+  display: block;
+  width: 96px;
+  height: 40px;
+  margin-bottom: 6px;
+  border: 1px solid var(--rule);
+}
+
+/* Composition check: primitives in the order of PLAN.md 1.2 */
+.lab-sheet {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 960px;
+  height: var(--vvh);
+  margin: 0 auto;
+  padding: 24px var(--gutter);
+}
+.lab-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--rule);
+}
+.lab-prompt {
+  display: grid;
+  gap: 14px;
+  padding: 48px 0 32px;
+  text-align: center;
+  justify-items: center;
+  background: radial-gradient(closest-side, var(--paper) 60%, transparent);
+}
+.lab-verdict {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding-top: 20px;
+  text-align: center;
+}
+.lab-ground {
+  flex: 1 1 auto;
+  min-height: 24px;
+  border-bottom: 1.5px solid var(--ink);
+}
+.lab-actions {
+  display: flex;
+  justify-content: center;
+  padding: 24px 0 8px;
+}
+@media (max-width: 767.98px) {
+  .lab-sheet {
+    padding: 12px var(--gutter);
+  }
+  .lab-prompt {
+    padding: 24px 0 16px;
+    justify-items: start;
+    text-align: left;
+    background: none;
+  }
+  .lab-sheet[data-round] .lab-ground {
+    order: 1;
+  }
+  .lab-sheet[data-round] .q-timer {
+    order: 0;
+  }
+  .lab-sheet[data-round] .q-status {
+    order: 2;
+  }
+  .lab-sheet[data-round] .q-strip {
+    order: 3;
+    margin-bottom: 4px;
+  }
+}
+[data-keyboard="open"] .lab-sheet {
+  padding-block: 0 10px;
+}
+[data-keyboard="open"] .lab-head {
+  display: none;
+}
+[data-keyboard="open"] .lab-prompt {
+  gap: 6px;
+  padding: 8px 0;
+}

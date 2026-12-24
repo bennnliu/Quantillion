@@ -1,0 +1,69 @@
+@layer reset, base, ui;
+@layer ui {
+  .q-chip {
+    position: relative;
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 36px;
+    padding: 0 12px;
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    background: var(--card);
+    font: 400 14px / 20px var(--mono);
+    color: var(--ink);
+    white-space: nowrap;
+    transition:
+      border-color var(--fast) var(--ease),
+      background-color var(--fast) var(--ease);
+  }
+  /* 44 px touch target */
+  .q-chip::after {
+    content: "";
+    position: absolute;
+    inset: -5px -1px;
+  }
+  @media (max-width: 767.98px), (pointer: coarse) {
+    .q-chip {
+      height: 44px;
+    }
+    .q-chip::after {
+      inset: -1px;
+    }
+  }
+  .q-chip__count {
+    color: var(--ink-3);
+    font-size: 13px;
+  }
+  .q-chip[aria-pressed="true"] {
+    border-color: var(--blue);
+    box-shadow: inset 0 0 0 1px var(--blue);
+    color: var(--blue);
+    font-weight: 600;
+  }
+  .q-chip[aria-pressed="true"] .q-chip__count {
+    color: inherit;
+  }
+  /* System colours have one frame colour for all chips. */
+  @media (forced-colors: active) {
+    .q-chip[aria-pressed="true"] {
+      forced-color-adjust: none;
+      border-color: Highlight;
+      background: Highlight;
+      color: HighlightText;
+    }
+  }
+  .q-chip:disabled {
+    color: var(--ink-3);
+    border-color: var(--grid-major);
+    background: transparent;
+  }
+  /* A selected chip keeps its colours: with system colours blue on Highlight cannot be read. */
+  @media (hover: hover) {
+    .q-chip:not(:disabled, [aria-pressed="true"]):hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+  }
+}

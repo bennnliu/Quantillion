@@ -1,0 +1,179 @@
+@layer reset, base, ui;
+@layer ui {
+  .q-status {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    min-height: var(--status-h);
+    /* Clears the drafted lines around the strip: it sits above on desktop, below on phones. */
+    padding-top: 12px;
+    font: 400 15px / 20px var(--mono);
+    color: var(--ink-2);
+  }
+  .q-status[data-tone="note"] {
+    color: var(--ink);
+  }
+  .q-status[data-tone="error"] {
+    color: var(--vermilion);
+  }
+  .q-status__text {
+    min-width: 0;
+  }
+  .q-status__text strong {
+    font-weight: 600;
+  }
+  .q-status__actions {
+    flex: none;
+    display: flex;
+    gap: 8px;
+  }
+  /* Options: the message keeps its size, the row of chips gives way (OptionRow). */
+  .q-status[data-actions="below"] .q-status__text {
+    flex: none;
+  }
+  .q-options {
+    flex: 0 1 auto;
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    /* Room for a 44 px touch and the focus ring. */
+    margin-block: -5px;
+  }
+  .q-options .q-status__actions {
+    flex: 0 1 auto;
+    min-width: 0;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 5px 2px;
+  }
+  /* A cut chip fades out: there is more this way. */
+  .q-options[data-scrolls] .q-status__actions {
+    --cut-l: 0px;
+    --cut-r: 0px;
+    mask-image: linear-gradient(
+      to right,
+      transparent 0,
+      #000 var(--cut-l),
+      #000 calc(100% - var(--cut-r)),
+      transparent 100%
+    );
+  }
+  .q-options[data-before] .q-status__actions {
+    --cut-l: 24px;
+  }
+  .q-options[data-after] .q-status__actions {
+    --cut-r: 24px;
+  }
+  .q-options__turn {
+    flex: none;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-left: 4px;
+    border: 1px solid var(--blue);
+    border-radius: var(--radius);
+    background: var(--card);
+    color: var(--blue);
+  }
+  .q-options[data-scrolls] .q-options__turn {
+    display: flex;
+  }
+  .q-options:not([data-after]) .q-options__turn svg {
+    rotate: 180deg;
+  }
+  .q-status[data-two-line] .q-options .q-chip {
+    padding: 0 8px;
+    font-size: 13px;
+    line-height: 15px;
+    text-align: left;
+  }
+  .q-status[data-two-line] .q-options__part {
+    display: block;
+  }
+  .q-status__brief,
+  .q-status[data-brief] .q-status__long {
+    display: none;
+  }
+  .q-status[data-brief] .q-status__brief {
+    display: inline;
+  }
+  .q-quoted {
+    white-space: nowrap;
+  }
+  @media (max-width: 767.98px) {
+    .q-status {
+      padding: 0 0 10px;
+      gap: 12px;
+      font-size: 13px;
+      line-height: 18px;
+    }
+    .q-status__full {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+    .q-status[data-actions="beside"] {
+      justify-content: space-between;
+    }
+    .q-status[data-actions="below"] {
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: center;
+      gap: 0;
+      padding-bottom: 0;
+    }
+    .q-status[data-actions="below"] .q-status__text {
+      line-height: 16px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    /* From edge to edge. */
+    .q-options {
+      flex: none;
+      margin: 0 calc(var(--gutter) * -1);
+    }
+    .q-options .q-status__actions {
+      padding: 2px var(--gutter);
+    }
+    /* Four surnames fit side by side on a phone of 390 px. */
+    .q-status[data-two-line] .q-status__actions {
+      gap: 4px;
+    }
+    .q-status[data-two-line] .q-options .q-chip {
+      padding-inline: 6px;
+    }
+    .q-options[data-scrolls] {
+      margin-right: 0;
+    }
+    .q-options[data-scrolls] .q-status__actions {
+      padding-right: 2px;
+    }
+    /* The row clips what stands outside it. */
+    .q-status[data-actions="below"] .q-chip:focus-visible {
+      outline-offset: -3px;
+    }
+  }
+  @media (max-width: 767.98px) {
+    .q-status__actions .q-btn--sm {
+      min-height: 44px;
+    }
+  }
+  @media (max-width: 359.98px) {
+    .q-status {
+      line-height: 16px;
+    }
+    .q-status__actions .q-btn--sm {
+      padding-inline: 10px;
+    }
+    .q-status__actions .q-btn__key {
+      display: none;
+    }
+  }
+}

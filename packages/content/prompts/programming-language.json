@@ -1,0 +1,1362 @@
+{
+  "id": "programming-language",
+  "slot": 6,
+  "text": "Name a programming language.",
+  "label": "Programming language",
+  "category": "Code",
+  "scope": "General-purpose, query and scientific languages. Markup languages such as HTML do not count.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 230,
+  "strip": {
+    "prefix": [],
+    "suffix": ["language", "programming language", "lang"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_programming_languages",
+    "https://en.wikipedia.org/wiki/Malbolge",
+    "https://esolangs.org/wiki/Malbolge"
+  ],
+  "answers": [
+    {
+      "display": "Python",
+      "aliases": ["py", "cpython", "python3", "python 2"],
+      "tier": "consensus"
+    },
+    {
+      "display": "JavaScript",
+      "aliases": ["js", "java script", "ecmascript"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Java",
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "C",
+      "tier": "consensus",
+      "noFuzzy": true,
+      "aliases": ["ansi c"]
+    },
+    {
+      "display": "C++",
+      "aliases": ["cpp", "c plus plus", "cplusplus", "visual c++", "vc++"],
+      "tier": "consensus"
+    },
+    {
+      "display": "COBOL",
+      "tier": "crowded"
+    },
+    {
+      "display": "Haskell",
+      "tier": "crowded"
+    },
+    {
+      "display": "Solidity",
+      "tier": "offindex"
+    },
+    {
+      "display": "Prolog",
+      "tier": "offindex"
+    },
+    {
+      "display": "Elixir",
+      "tier": "offindex"
+    },
+    {
+      "display": "PowerShell",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bash",
+      "aliases": ["shell script", "shell scripting", "bash script", "shell"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VBA",
+      "aliases": ["visual basic for applications"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Objective-C",
+      "aliases": ["objc", "obj c"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lisp",
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Visual Basic",
+      "aliases": ["vb", "vb.net", "visual basic .net"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Julia",
+      "tier": "offindex"
+    },
+    {
+      "display": "Brainfuck",
+      "aliases": ["brain fuck", "bf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "C#",
+      "aliases": ["c sharp", "csharp"],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "SQL",
+      "aliases": ["structured query language"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Ruby",
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Go",
+      "aliases": ["golang"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rust",
+      "tier": "consensus"
+    },
+    {
+      "display": "PHP",
+      "tier": "offindex"
+    },
+    {
+      "display": "Swift",
+      "tier": "offindex"
+    },
+    {
+      "display": "R",
+      "tier": "offindex"
+    },
+    {
+      "display": "Kotlin",
+      "tier": "offindex"
+    },
+    {
+      "display": "TypeScript",
+      "aliases": ["ts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fortran",
+      "tier": "offindex"
+    },
+    {
+      "display": "Pascal",
+      "tier": "offindex",
+      "aliases": ["turbo pascal"]
+    },
+    {
+      "display": "Perl",
+      "tier": "offindex"
+    },
+    {
+      "display": "Assembly",
+      "aliases": ["asm", "assembler", "assembly language", "x86 assembly", "arm assembly"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MATLAB",
+      "tier": "offindex"
+    },
+    {
+      "display": "Scala",
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Lua",
+      "tier": "offindex"
+    },
+    {
+      "display": "Dart",
+      "tier": "offindex"
+    },
+    {
+      "display": "BASIC",
+      "tier": "offindex"
+    },
+    {
+      "display": "Scratch",
+      "tier": "offindex"
+    },
+    {
+      "display": "Erlang",
+      "tier": "offindex"
+    },
+    {
+      "display": "Clojure",
+      "tier": "offindex"
+    },
+    {
+      "display": "F#",
+      "aliases": ["f sharp", "fsharp"],
+      "tier": "edge"
+    },
+    {
+      "display": "OCaml",
+      "aliases": ["objective caml"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ada",
+      "tier": "offindex"
+    },
+    {
+      "display": "Groovy",
+      "tier": "edge"
+    },
+    {
+      "display": "Zig",
+      "tier": "edge"
+    },
+    {
+      "display": "ALGOL",
+      "aliases": ["algol 60", "algol 68", "algol 58"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smalltalk",
+      "tier": "edge"
+    },
+    {
+      "display": "Scheme",
+      "tier": "edge"
+    },
+    {
+      "display": "Elm",
+      "tier": "edge"
+    },
+    {
+      "display": "Nim",
+      "tier": "edge"
+    },
+    {
+      "display": "Crystal",
+      "tier": "edge"
+    },
+    {
+      "display": "APL",
+      "tier": "edge"
+    },
+    {
+      "display": "Delphi",
+      "aliases": ["object pascal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SAS",
+      "tier": "edge"
+    },
+    {
+      "display": "Stata",
+      "tier": "edge"
+    },
+    {
+      "display": "Mojo",
+      "tier": "edge"
+    },
+    {
+      "display": "Apex",
+      "tier": "edge"
+    },
+    {
+      "display": "GDScript",
+      "tier": "edge"
+    },
+    {
+      "display": "WebAssembly",
+      "aliases": ["wasm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Logo",
+      "tier": "edge"
+    },
+    {
+      "display": "Forth",
+      "tier": "edge"
+    },
+    {
+      "display": "CoffeeScript",
+      "aliases": ["coffee script"],
+      "tier": "edge"
+    },
+    {
+      "display": "SystemVerilog",
+      "tier": "edge"
+    },
+    {
+      "display": "Processing",
+      "tier": "edge"
+    },
+    {
+      "display": "K",
+      "tier": "edge"
+    },
+    {
+      "display": "Nix",
+      "tier": "edge"
+    },
+    {
+      "display": "ScratchJr",
+      "tier": "edge"
+    },
+    {
+      "display": "IBM RPG",
+      "aliases": ["rpg"],
+      "tier": "edge"
+    },
+    {
+      "display": "CIL",
+      "aliases": ["common intermediate language", "msil", "il"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arduino",
+      "aliases": ["wiring"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vim script",
+      "aliases": ["vimscript", "viml", "vim"],
+      "tier": "edge"
+    },
+    {
+      "display": "Malbolge",
+      "tier": "fattail",
+      "fact": "Built to be nearly impossible to use: its first working program was found by a computer search two years later."
+    },
+    {
+      "display": "ABAP",
+      "tier": "offindex"
+    },
+    {
+      "display": "ActionScript",
+      "aliases": ["as3"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Agda",
+      "tier": "edge"
+    },
+    {
+      "display": "AppleScript",
+      "tier": "offindex"
+    },
+    {
+      "display": "AssemblyScript",
+      "tier": "edge"
+    },
+    {
+      "display": "AutoHotkey",
+      "aliases": ["ahk"],
+      "tier": "edge"
+    },
+    {
+      "display": "AutoIt",
+      "tier": "edge"
+    },
+    {
+      "display": "AWK",
+      "aliases": ["gawk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Carbon",
+      "tier": "edge"
+    },
+    {
+      "display": "HLSL",
+      "aliases": ["high level shading language"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chapel",
+      "tier": "edge"
+    },
+    {
+      "display": "Clean",
+      "tier": "edge"
+    },
+    {
+      "display": "CLIPS",
+      "tier": "edge"
+    },
+    {
+      "display": "ColdFusion",
+      "aliases": ["cfml"],
+      "tier": "edge"
+    },
+    {
+      "display": "Common Lisp",
+      "tier": "offindex"
+    },
+    {
+      "display": "Coq",
+      "aliases": ["rocq", "gallina"],
+      "tier": "edge"
+    },
+    {
+      "display": "Curry",
+      "tier": "edge"
+    },
+    {
+      "display": "Cython",
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Factor",
+      "tier": "edge"
+    },
+    {
+      "display": "FoxPro",
+      "aliases": ["foxbase", "visual foxpro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gleam",
+      "tier": "edge"
+    },
+    {
+      "display": "GLSL",
+      "aliases": ["opengl shading language"],
+      "tier": "edge"
+    },
+    {
+      "display": "Octave",
+      "aliases": ["gnu octave"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Machine code",
+      "aliases": ["machine language"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MASM",
+      "tier": "edge"
+    },
+    {
+      "display": "Mercury",
+      "tier": "edge"
+    },
+    {
+      "display": "Miranda",
+      "tier": "edge"
+    },
+    {
+      "display": "ML",
+      "aliases": ["standard ml", "sml"],
+      "tier": "edge"
+    },
+    {
+      "display": "Modula-2",
+      "tier": "edge"
+    },
+    {
+      "display": "MUMPS",
+      "tier": "edge"
+    },
+    {
+      "display": "Pharo",
+      "tier": "edge"
+    },
+    {
+      "display": "Pike",
+      "tier": "edge"
+    },
+    {
+      "display": "PL/I",
+      "aliases": ["pl1", "pl i", "pl 1"],
+      "tier": "edge"
+    },
+    {
+      "display": "PL/SQL",
+      "aliases": ["plsql"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Plankalkül",
+      "tier": "edge"
+    },
+    {
+      "display": "PostScript",
+      "tier": "edge"
+    },
+    {
+      "display": "PowerBuilder",
+      "tier": "edge"
+    },
+    {
+      "display": "PureScript",
+      "tier": "edge"
+    },
+    {
+      "display": "Simula",
+      "aliases": ["simula 67"],
+      "tier": "edge"
+    },
+    {
+      "display": "Simulink",
+      "tier": "edge"
+    },
+    {
+      "display": "SNOBOL",
+      "aliases": ["spitbol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Squeak",
+      "tier": "edge"
+    },
+    {
+      "display": "Tcl",
+      "aliases": ["tcl tk", "tickle"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TeX",
+      "tier": "offindex"
+    },
+    {
+      "display": "T-SQL",
+      "aliases": ["transact sql", "tsql"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wolfram",
+      "aliases": ["wolfram language", "mathematica"],
+      "tier": "offindex"
+    },
+    {
+      "display": "D",
+      "tier": "offindex"
+    },
+    {
+      "display": "Datalog",
+      "tier": "edge"
+    },
+    {
+      "display": "dBase",
+      "tier": "edge"
+    },
+    {
+      "display": "Dylan",
+      "tier": "edge"
+    },
+    {
+      "display": "Eiffel",
+      "tier": "edge"
+    },
+    {
+      "display": "Emacs Lisp",
+      "aliases": ["elisp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Euphoria",
+      "tier": "edge"
+    },
+    {
+      "display": "REXX",
+      "tier": "edge"
+    },
+    {
+      "display": "Hack",
+      "tier": "edge"
+    },
+    {
+      "display": "Haxe",
+      "tier": "edge"
+    },
+    {
+      "display": "Io",
+      "tier": "edge"
+    },
+    {
+      "display": "Icon",
+      "tier": "edge"
+    },
+    {
+      "display": "Idris",
+      "tier": "edge"
+    },
+    {
+      "display": "J",
+      "tier": "edge"
+    },
+    {
+      "display": "JCL",
+      "aliases": ["job control language"],
+      "tier": "edge"
+    },
+    {
+      "display": "JScript",
+      "tier": "edge"
+    },
+    {
+      "display": "Jython",
+      "tier": "edge"
+    },
+    {
+      "display": "LabVIEW",
+      "tier": "offindex"
+    },
+    {
+      "display": "Ladder logic",
+      "aliases": ["ladder"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lean",
+      "tier": "edge"
+    },
+    {
+      "display": "Luau",
+      "tier": "edge",
+      "aliases": ["roblox lua", "roblox"]
+    },
+    {
+      "display": "Q",
+      "tier": "edge",
+      "aliases": ["kdb+", "kdb", "kdb/q"]
+    },
+    {
+      "display": "Q#",
+      "aliases": ["q sharp"],
+      "tier": "edge"
+    },
+    {
+      "display": "V",
+      "aliases": ["vlang"],
+      "tier": "edge"
+    },
+    {
+      "display": "Odin",
+      "tier": "edge"
+    },
+    {
+      "display": "Vyper",
+      "tier": "edge"
+    },
+    {
+      "display": "Cairo",
+      "tier": "edge"
+    },
+    {
+      "display": "Move",
+      "tier": "edge"
+    },
+    {
+      "display": "Dafny",
+      "tier": "edge"
+    },
+    {
+      "display": "Ballerina",
+      "tier": "edge"
+    },
+    {
+      "display": "Red",
+      "tier": "edge"
+    },
+    {
+      "display": "Rebol",
+      "tier": "edge"
+    },
+    {
+      "display": "Racket",
+      "tier": "offindex"
+    },
+    {
+      "display": "ReScript",
+      "tier": "edge"
+    },
+    {
+      "display": "Reason",
+      "aliases": ["reasonml"],
+      "tier": "edge"
+    },
+    {
+      "display": "Isabelle",
+      "tier": "edge"
+    },
+    {
+      "display": "Raku",
+      "aliases": ["perl 6"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oberon",
+      "tier": "edge"
+    },
+    {
+      "display": "Occam",
+      "tier": "edge"
+    },
+    {
+      "display": "Hy",
+      "tier": "edge"
+    },
+    {
+      "display": "Vala",
+      "tier": "edge"
+    },
+    {
+      "display": "Verilog",
+      "tier": "offindex"
+    },
+    {
+      "display": "VHDL",
+      "tier": "offindex"
+    },
+    {
+      "display": "OpenCL C",
+      "aliases": ["opencl"],
+      "tier": "edge"
+    },
+    {
+      "display": "CUDA",
+      "tier": "edge"
+    },
+    {
+      "display": "VBScript",
+      "aliases": ["vb script"],
+      "tier": "edge"
+    },
+    {
+      "display": "QBasic",
+      "aliases": ["qbasic", "quickbasic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Small Basic",
+      "tier": "edge"
+    },
+    {
+      "display": "Blockly",
+      "tier": "edge"
+    },
+    {
+      "display": "MicroPython",
+      "tier": "edge"
+    },
+    {
+      "display": "Stan",
+      "tier": "edge"
+    },
+    {
+      "display": "Pine Script",
+      "aliases": ["pinescript", "pine"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "MQL4",
+      "aliases": ["mql"],
+      "tier": "edge"
+    },
+    {
+      "display": "SPARQL",
+      "tier": "edge"
+    },
+    {
+      "display": "GraphQL",
+      "tier": "edge"
+    },
+    {
+      "display": "Whitespace",
+      "tier": "edge"
+    },
+    {
+      "display": "INTERCAL",
+      "tier": "edge"
+    },
+    {
+      "display": "Befunge",
+      "tier": "edge"
+    },
+    {
+      "display": "Piet",
+      "tier": "edge"
+    },
+    {
+      "display": "LOLCODE",
+      "aliases": ["lol code"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shakespeare",
+      "tier": "edge"
+    },
+    {
+      "display": "CESIL",
+      "noFuzzy": true
+    },
+    {
+      "display": "CORAL",
+      "aliases": ["coral 66"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Google Apps Script",
+      "aliases": ["apps script"],
+      "noFuzzy": true,
+      "tier": "edge"
+    },
+    {
+      "display": "MATH-MATIC",
+      "noFuzzy": true
+    },
+    {
+      "display": "Processing.js",
+      "noFuzzy": true
+    },
+    {
+      "display": "SYMPL",
+      "noFuzzy": true
+    },
+    {
+      "display": "JavaFX Script",
+      "noFuzzy": true
+    },
+    {
+      "display": "PromQL",
+      "noFuzzy": true
+    },
+    {
+      "display": "SPSS",
+      "aliases": ["spss syntax"],
+      "tier": "edge"
+    },
+    {
+      "display": "HCL",
+      "aliases": ["terraform", "hashicorp configuration language"],
+      "tier": "edge"
+    },
+    {
+      "display": "DAX",
+      "tier": "edge"
+    },
+    {
+      "display": "M",
+      "aliases": ["power query m", "m formula language", "power query"],
+      "tier": "edge"
+    },
+    {
+      "display": "GW-BASIC",
+      "aliases": ["gwbasic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maple",
+      "tier": "edge"
+    },
+    {
+      "display": "SuperCollider",
+      "tier": "edge"
+    },
+    {
+      "display": "MQL5",
+      "tier": "edge"
+    },
+    {
+      "display": "EasyLanguage",
+      "aliases": ["easy language"],
+      "tier": "edge"
+    },
+    {
+      "display": "thinkScript",
+      "aliases": ["thinkscript"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cypher",
+      "aliases": ["cypher query language"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sed",
+      "tier": "edge"
+    },
+    {
+      "display": "Max",
+      "aliases": ["max msp"],
+      "tier": "edge"
+    },
+    {
+      "display": "AMPL",
+      "tier": "edge"
+    },
+    {
+      "display": "GAMS",
+      "tier": "edge"
+    },
+    {
+      "display": "Batch",
+      "aliases": ["batch file", "dos batch"],
+      "tier": "edge"
+    },
+    {
+      "display": "zsh",
+      "aliases": ["z shell"],
+      "tier": "edge"
+    },
+    {
+      "display": "sh",
+      "aliases": ["bourne shell"],
+      "tier": "edge"
+    },
+    {
+      "display": "XSLT",
+      "tier": "edge"
+    },
+    {
+      "display": "XPath",
+      "tier": "edge"
+    },
+    {
+      "display": "BCPL",
+      "tier": "edge"
+    },
+    {
+      "display": "LiveScript",
+      "tier": "edge"
+    },
+    {
+      "display": "G-code",
+      "aliases": ["gcode"],
+      "tier": "edge"
+    },
+    {
+      "display": "B",
+      "tier": "edge"
+    },
+    {
+      "display": "PL/pgSQL",
+      "aliases": ["plpgsql"],
+      "tier": "edge"
+    },
+    {
+      "display": "J#",
+      "aliases": ["j sharp"],
+      "tier": "edge"
+    },
+    {
+      "display": "J++",
+      "tier": "edge"
+    },
+    {
+      "display": "LINQ",
+      "tier": "edge"
+    },
+    {
+      "display": "Turing",
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "A.NET",
+    "A-0 System|a0",
+    "A+|a plus",
+    "A#|a sharp",
+    "ABC",
+    "Action!",
+    "Actor",
+    "Adenine",
+    "AdvPL",
+    "Agora",
+    "AIMMS",
+    "Aldor",
+    "Alef",
+    "Alice ML",
+    "Alma-0",
+    "AmbientTalk",
+    "Amiga E",
+    "Analitik",
+    "AngelScript",
+    "Pig Latin|apache pig|pig",
+    "APT",
+    "Arc",
+    "ArkTS",
+    "ARexx",
+    "Argus",
+    "ATS",
+    "AutoLISP|visual lisp",
+    "Averest",
+    "Axum",
+    "C minus minus|cmm",
+    "C star",
+    "C/AL",
+    "Caché ObjectScript|cache objectscript|objectscript",
+    "C shell|csh|tcsh",
+    "Calcpad",
+    "Caml",
+    "Catrobat",
+    "Cayenne",
+    "Cecil",
+    "CEEMAC",
+    "Céu",
+    "Ceylon",
+    "Cg",
+    "Ch",
+    "Charm",
+    "CHICKEN",
+    "CHILL",
+    "CHIP-8",
+    "ChucK",
+    "Cilk|cilk plus",
+    "Claire",
+    "Clarion|topspeed",
+    "Clipper",
+    "CLIST",
+    "CLU",
+    "CMS-2",
+    "CobolScript",
+    "Cobra",
+    "COMAL",
+    "COMIT",
+    "COMPASS",
+    "Component Pascal",
+    "COMTRAN",
+    "Concurrent Pascal",
+    "CHR|constraint handling rules",
+    "Control Language",
+    "CorVision",
+    "COWSEL",
+    "CPL",
+    "Cryptol",
+    "Csound",
+    "Cuneiform",
+    "Curl",
+    "Cybil",
+    "Cyclone",
+    "F star",
+    "Fantom",
+    "FAUST",
+    "FFP",
+    "fish",
+    "Fjölnir",
+    "FL",
+    "Flavors",
+    "Flex",
+    "Flix",
+    "FlooP",
+    "FLOW-MATIC|b0",
+    "FOCAL",
+    "FOCUS",
+    "FOIL",
+    "FORMAC",
+    "@Formula|at formula",
+    "Fortress",
+    "FP",
+    "Franz Lisp",
+    "Futhark",
+    "Game Maker Language|gml",
+    "GAP",
+    "GEORGE",
+    "GNU E",
+    "Guile|gnu guile",
+    "GOAL",
+    "Gödel",
+    "Golo",
+    "GOM",
+    "Gosu",
+    "GOTRAN",
+    "GPSS",
+    "GraphTalk",
+    "GRASS",
+    "Grasshopper",
+    "M4",
+    "MAD|michigan algorithm decoder",
+    "Magik",
+    "Magma",
+    "MAPPER",
+    "MARK IV",
+    "Mary",
+    "Maude",
+    "Maxima|macsyma",
+    "MaxScript",
+    "MEL|maya embedded language",
+    "MDL",
+    "Mesa",
+    "Microcode",
+    "Power Fx",
+    "MIIS",
+    "MIMIC",
+    "Mirah",
+    "MIVA Script",
+    "Model 204",
+    "Modelica",
+    "Modula",
+    "Modula-3",
+    "Mortran",
+    "Mouse",
+    "MPD",
+    "MSL",
+    "MuPAD",
+    "MPL",
+    "Napier88",
+    "NASM",
+    "Neko",
+    "NELIAC",
+    "Nemerle",
+    "NESL",
+    "Net.Data",
+    "NetLogo",
+    "NetRexx",
+    "NewLISP",
+    "NEWP",
+    "Newspeak",
+    "NewtonScript",
+    "Nial",
+    "NPL",
+    "NXC|not exactly c",
+    "NQC|not quite c",
+    "Nu",
+    "NSIS",
+    "NWScript",
+    "NXT-G",
+    "P",
+    "P4",
+    "ParaSail",
+    "PARI/GP|pari|gp",
+    "Pascal Script",
+    "PCF",
+    "PDL",
+    "PEARL",
+    "PeopleCode",
+    "Pico",
+    "PicoLisp",
+    "Pict",
+    "PILOT",
+    "Pizza",
+    "PL/0|pl0",
+    "PL/M",
+    "PL/S",
+    "PL360",
+    "Planner",
+    "PLEX",
+    "PLEXIL",
+    "Pony",
+    "POP-11",
+    "POP-2",
+    "POV-Ray",
+    "PPL",
+    "Prograph",
+    "Verona|project verona",
+    "PROMAL",
+    "Promela",
+    "PROTEL",
+    "Pro*C",
+    "Pure",
+    "Pure Data",
+    "S",
+    "S-Lang",
+    "S-PLUS|splus",
+    "SabreTalk",
+    "SAIL",
+    "SAKO",
+    "SASL",
+    "Sather",
+    "Sawzall",
+    "Scilab",
+    "Seed7",
+    "Self",
+    "SenseTalk",
+    "SequenceL",
+    "SETL",
+    "Short Code",
+    "SIGNAL",
+    "SIMPL",
+    "SIMSCRIPT",
+    "SISAL",
+    "SKILL",
+    "SLIP",
+    "Snap!",
+    "Snowball",
+    "SOL",
+    "SPARK",
+    "Speakeasy",
+    "Speedcoding|speedcode",
+    "SPIN",
+    "SQR",
+    "Squirrel",
+    "SR",
+    "Starlogo",
+    "Stateflow",
+    "Strand",
+    "Strongtalk",
+    "Structured Text",
+    "Subtext",
+    "SuperTalk",
+    "SYCL",
+    "T",
+    "TACL",
+    "Tea",
+    "TELCOMP",
+    "TADS",
+    "TECO",
+    "TMG",
+    "Tom",
+    "TRAC",
+    "TAL",
+    "LiveCode",
+    "TTCN",
+    "TTM",
+    "TUTOR",
+    "TXL",
+    "Tynker",
+    "WATFIV",
+    "WGSL",
+    "Whiley",
+    "Wyvern",
+    "DASL",
+    "DataFlex",
+    "DATATRIEVE",
+    "dc",
+    "DCL",
+    "DIBOL",
+    "Draco",
+    "DRAKON",
+    "DYNAMO",
+    "E",
+    "Easytrieve",
+    "eC",
+    "ELAN",
+    "Emerald",
+    "Epigram",
+    "Escher",
+    "Esterel",
+    "Euclid",
+    "Euler",
+    "EusLisp",
+    "EXEC|rexx exec",
+    "Hermes",
+    "Hope",
+    "HyperTalk",
+    "Inform|inform 7",
+    "Jai",
+    "JASS",
+    "JOSS",
+    "Joule",
+    "JOVIAL",
+    "Joy",
+    "Karel",
+    "KornShell|ksh",
+    "KRL",
+    "Lasso",
+    "Limbo",
+    "Lingo",
+    "Logtalk",
+    "LotusScript",
+    "LPC",
+    "LSL|linden scripting language",
+    "Lucid",
+    "Lustre",
+    "Lynx",
+    "Hare",
+    "Roc",
+    "Unison",
+    "Koka",
+    "Bend",
+    "Jsonnet",
+    "Noir",
+    "Sway",
+    "Pkl",
+    "Ring",
+    "Fennel",
+    "Janet",
+    "Grain",
+    "MoonBit",
+    "Carp",
+    "Wren",
+    "Genie",
+    "Monkey C",
+    "AL",
+    "Mathcad",
+    "IDL",
+    "ISWIM",
+    "Jule",
+    "C3",
+    "Nickel",
+    "Dhall",
+    "Nushell|nu shell",
+    "BBC BASIC",
+    "Sinclair BASIC",
+    "PureBasic",
+    "FreeBASIC",
+    "Xojo|realbasic",
+    "Alice",
+    "Kodu",
+    "Triton",
+    "Halide",
+    "BUGS|winbugs",
+    "JAGS",
+    "AFL|amibroker formula language",
+    "OPL",
+    "Yul",
+    "Clarity",
+    "Michelson",
+    "Scilla",
+    "Plutus",
+    "Daml",
+    "Marlowe",
+    "Teal|pyteal",
+    "Simplicity",
+    "Fe",
+    "Huff",
+    "XQuery",
+    "MDX",
+    "Gremlin",
+    "KQL|kusto|kusto query language",
+    "SPL|splunk spl",
+    "HiveQL|hive sql",
+    "CQL",
+    "jq",
+    "Verse",
+    "Skip",
+    "Effekt",
+    "Eff",
+    "Frege",
+    "Opa",
+    "Ur|ur/web",
+    "Lasp",
+    "Chef",
+    "ArnoldC",
+    "Rockstar",
+    "Ook!",
+    "Unlambda",
+    "FALSE",
+    "Deadfish",
+    "Thue",
+    "HQ9+",
+    "Emojicode",
+    "Folders",
+    "Velato",
+    "Cow",
+    "BQN",
+    "Uiua",
+    "X10",
+    "TLA+",
+    "MiniZinc",
+    "EViews",
+    "GAUSS",
+    "Alloy",
+    "SageMath|sage"
+  ],
+  "ambiguous": [],
+  "notes": "Head ranked by common popularity in developer surveys and textbooks (judgement). Stylesheet and markup languages (HTML, CSS, XML, Markdown, LaTeX) left out. Fat Tail fact: https://en.wikipedia.org/wiki/Malbolge and https://esolangs.org/wiki/Malbolge (first program found by beam search). LaTeX is accepted as TeX, which is a macro language; HTML and CSS stay out."
+}

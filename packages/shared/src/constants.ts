@@ -12,11 +12,17 @@ export const MAX_AMBIGUOUS_OPTIONS = 4;
 export const TALLY_MIN_SAMPLE = 50;
 /** A percentile is shown only when at least this many daily runs have finished that day. */
 export const PERCENTILE_MIN_SAMPLE = 100;
-export const MAX_BPS_PER_ROUND = 100;
-export const MAX_BPS = ROUNDS * MAX_BPS_PER_ROUND;
+export const MAX_PROFIT_PER_ROUND = 1_000;
+export const MAX_PROFIT = ROUNDS * MAX_PROFIT_PER_ROUND;
+/** Dollars per storey: the height of a tower is its profit. */
+export const PROFIT_PER_FLOOR = 50;
 export const TIME_ZONE = 'America/New_York';
-/** Calendar day (New York) of Sheet No. 1. */
-export const SHEET_EPOCH_DAY = '2026-12-24';
+/** Your launch day (New York): it becomes Sheet No. 1. This is the only line to change for a launch. */
+const LAUNCH_DAY = '2026-12-24';
+/** Set by Vitest in its workers and in the servers they start. There is no `process` in the browser. */
+const UNDER_TEST = !!(globalThis as { process?: { env: Record<string, string | undefined> } }).process?.env.VITEST;
+/** Calendar day (New York) of Sheet No. 1. Tests number sheets from a fixed day, so that a launch does not break them. */
+export const SHEET_EPOCH_DAY = UNDER_TEST ? '2026-12-24' : LAUNCH_DAY;
 /** All fact lists are frozen to this date and the UI prints it in each scope line. */
 export const CONTENT_AS_OF = '2026-11-30';
 export const COOKIE_NAME = 'qid';
