@@ -4,13 +4,13 @@
   "text": "Name a stock or derivatives exchange.",
   "label": "Exchange",
   "category": "Venues",
-  "scope": "Exchanges for shares, futures or options as of 30 Nov 2026, plus well-known former ones.",
+  "scope": "Exchanges for shares, futures or options as of 30 Nov 2026, plus well-known former ones. Crypto-only venues do not count.",
   "asOf": "2026-11-30",
   "difficulty": 2,
   "target": 150,
   "strip": {
-    "prefix": [],
-    "suffix": []
+    "prefix": ["stock exchange of", "bourse de", "bolsa de", "borsa"],
+    "suffix": ["stock exchange", "stock market", "exchange", "securities exchange", "bourse", "se", "inc", "group"]
   },
   "sources": [
     "https://en.wikipedia.org/wiki/List_of_major_stock_exchanges",
@@ -26,7 +26,16 @@
   "answers": [
     {
       "display": "New York Stock Exchange",
-      "aliases": ["nyse", "big board", "new york exchange"],
+      "aliases": [
+        "nyse",
+        "big board",
+        "new york exchange",
+        "new york",
+        "ny stock exchange",
+        "nyse group",
+        "new york stock market",
+        "wall street"
+      ],
       "tier": "consensus"
     },
     {
@@ -36,22 +45,40 @@
     },
     {
       "display": "London Stock Exchange",
-      "aliases": ["lse", "london exchange"],
+      "aliases": ["lse", "london exchange", "london", "lseg", "london stock exchange group", "uk stock exchange"],
       "tier": "consensus"
     },
     {
       "display": "Tokyo Stock Exchange",
-      "aliases": ["tse", "tosho", "japan exchange group", "jpx", "tokyo exchange"],
+      "aliases": [
+        "tse",
+        "tosho",
+        "japan exchange group",
+        "jpx",
+        "tokyo exchange",
+        "tokyo",
+        "japan stock exchange",
+        "japan exchange"
+      ],
       "tier": "consensus"
     },
     {
       "display": "Hong Kong Stock Exchange",
-      "aliases": ["hkex", "hkse", "sehk", "hong kong exchanges and clearing", "hong kong exchange"],
+      "aliases": [
+        "hkex",
+        "hkse",
+        "sehk",
+        "hong kong exchanges and clearing",
+        "hong kong exchange",
+        "hong kong",
+        "hk stock exchange",
+        "hong kong exchanges"
+      ],
       "tier": "consensus"
     },
     {
       "display": "Shanghai Stock Exchange",
-      "aliases": ["sse", "shanghai exchange"],
+      "aliases": ["sse", "shanghai exchange", "shanghai", "china stock exchange", "chinese stock exchange"],
       "tier": "consensus"
     },
     {
@@ -61,51 +88,82 @@
     },
     {
       "display": "Euronext",
+      "aliases": ["euronext nv"],
       "tier": "crowded"
     },
     {
       "display": "Chicago Board of Trade",
-      "aliases": ["cbot"],
+      "aliases": ["cbot", "board of trade"],
       "tier": "crowded"
     },
     {
       "display": "Euronext Amsterdam",
-      "aliases": ["amsterdam stock exchange", "beurs van amsterdam", "aex"],
+      "aliases": [
+        "amsterdam stock exchange",
+        "beurs van amsterdam",
+        "aex",
+        "amsterdam",
+        "dutch stock exchange",
+        "amsterdam bourse",
+        "netherlands stock exchange"
+      ],
       "tier": "offindex"
     },
     {
       "display": "B3",
-      "aliases": ["brasil bolsa balcao", "bm&fbovespa", "bovespa", "sao paulo stock exchange", "brazil stock exchange"],
+      "aliases": [
+        "brasil bolsa balcao",
+        "bm&fbovespa",
+        "bovespa",
+        "sao paulo stock exchange",
+        "brazil stock exchange",
+        "brazilian stock exchange",
+        "sao paulo",
+        "brazil"
+      ],
       "tier": "offindex"
     },
     {
       "display": "Johannesburg Stock Exchange",
-      "aliases": ["jse"],
+      "aliases": ["jse", "johannesburg", "south african stock exchange", "south africa stock exchange", "jse limited"],
       "tier": "offindex"
     },
     {
       "display": "Saudi Exchange",
-      "aliases": ["tadawul", "saudi stock exchange"],
+      "aliases": [
+        "tadawul",
+        "saudi stock exchange",
+        "saudi arabia stock exchange",
+        "riyadh stock exchange",
+        "saudi arabian stock exchange"
+      ],
       "tier": "offindex"
     },
     {
       "display": "Taiwan Stock Exchange",
-      "aliases": ["twse"],
+      "aliases": ["twse", "taiwan"],
       "tier": "offindex"
     },
     {
       "display": "Singapore Exchange",
-      "aliases": ["sgx", "singapore stock exchange"],
+      "aliases": ["sgx", "singapore stock exchange", "singapore"],
       "tier": "offindex"
     },
     {
       "display": "Moscow Exchange",
-      "aliases": ["moex", "moscow stock exchange"],
+      "aliases": ["moex", "moscow stock exchange", "moscow", "russian stock exchange", "russia stock exchange"],
       "tier": "offindex"
     },
     {
       "display": "Borsa Italiana",
-      "aliases": ["italian stock exchange", "milan stock exchange", "euronext milan"],
+      "aliases": [
+        "italian stock exchange",
+        "milan stock exchange",
+        "euronext milan",
+        "milan",
+        "italy stock exchange",
+        "milano"
+      ],
       "tier": "offindex"
     },
     {
@@ -115,47 +173,95 @@
     },
     {
       "display": "Cboe Global Markets",
-      "aliases": ["cboe", "chicago board options exchange", "cboe options exchange"],
+      "aliases": [
+        "cboe",
+        "chicago board options exchange",
+        "cboe options exchange",
+        "chicago board options",
+        "chicago options exchange"
+      ],
       "tier": "offindex"
     },
     {
       "display": "Frankfurt Stock Exchange",
-      "aliases": ["fwb", "deutsche borse", "frankfurter wertpapierborse", "xetra", "german stock exchange"],
+      "aliases": [
+        "fwb",
+        "deutsche borse",
+        "frankfurter wertpapierborse",
+        "xetra",
+        "german stock exchange",
+        "frankfurt",
+        "germany stock exchange",
+        "deutsche boerse"
+      ],
       "tier": "offindex"
     },
     {
       "display": "Toronto Stock Exchange",
-      "aliases": ["tsx", "tmx", "tmx group"],
+      "aliases": [
+        "tsx",
+        "tmx",
+        "tmx group",
+        "toronto",
+        "canadian stock exchange",
+        "canada stock exchange",
+        "canadian",
+        "canadian exchange"
+      ],
       "tier": "offindex"
     },
     {
       "display": "National Stock Exchange of India",
-      "aliases": ["nse", "nse india"],
+      "aliases": ["nse", "nse india", "national stock exchange", "nse of india"],
       "tier": "offindex"
     },
     {
       "display": "Bombay Stock Exchange",
-      "aliases": ["bse", "bse india", "dalal street"],
+      "aliases": [
+        "bse",
+        "bse india",
+        "dalal street",
+        "bombay",
+        "mumbai stock exchange",
+        "mumbai",
+        "india stock exchange",
+        "indian stock exchange"
+      ],
       "tier": "offindex"
     },
     {
       "display": "Shenzhen Stock Exchange",
-      "aliases": ["szse", "shenzhen exchange"],
+      "aliases": ["szse", "shenzhen exchange", "shenzhen"],
       "tier": "offindex"
     },
     {
       "display": "Australian Securities Exchange",
-      "aliases": ["asx", "australian stock exchange"],
+      "aliases": [
+        "asx",
+        "australian stock exchange",
+        "australia",
+        "australia stock exchange",
+        "sydney exchange",
+        "sydney"
+      ],
       "tier": "offindex"
     },
     {
       "display": "SIX Swiss Exchange",
-      "aliases": ["six", "swiss stock exchange", "swiss exchange", "zurich stock exchange"],
+      "aliases": [
+        "six",
+        "swiss stock exchange",
+        "swiss exchange",
+        "zurich stock exchange",
+        "switzerland stock exchange",
+        "zurich",
+        "swiss"
+      ],
       "tier": "offindex"
     },
     {
       "display": "Intercontinental Exchange",
-      "aliases": ["ice", "ice futures", "ice futures europe", "ice futures us"],
+      "aliases": ["ice", "ice futures", "ice futures europe", "ice futures us", "intercontinental"],
       "tier": "offindex"
     },
     {
@@ -174,37 +280,109 @@
     },
     {
       "display": "Korea Exchange",
-      "aliases": ["krx", "korea stock exchange", "seoul stock exchange"],
+      "aliases": [
+        "krx",
+        "korea stock exchange",
+        "seoul stock exchange",
+        "korea",
+        "korean stock exchange",
+        "south korea stock exchange",
+        "seoul",
+        "south korean stock exchange"
+      ],
       "tier": "offindex"
     },
     {
       "display": "Euronext Paris",
-      "aliases": ["paris bourse", "paris stock exchange", "bourse de paris"],
+      "aliases": [
+        "paris bourse",
+        "paris stock exchange",
+        "bourse de paris",
+        "paris",
+        "french stock exchange",
+        "france stock exchange"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bursa Malaysia",
+      "aliases": [
+        "kuala lumpur stock exchange",
+        "klse",
+        "malaysia stock exchange",
+        "malaysian stock exchange",
+        "kuala lumpur"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bolsa de Madrid",
+      "aliases": [
+        "madrid stock exchange",
+        "bme",
+        "bolsas y mercados",
+        "madrid",
+        "spanish stock exchange",
+        "spain stock exchange",
+        "bolsa"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tel Aviv Stock Exchange",
+      "aliases": ["tase", "tel aviv", "israel stock exchange", "israeli stock exchange"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Borsa Istanbul",
+      "aliases": ["bist", "istanbul stock exchange", "istanbul", "turkish stock exchange", "turkey stock exchange"],
+      "tier": "offindex"
+    },
+    {
+      "display": "American Stock Exchange",
+      "aliases": ["amex", "nyse american"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Indonesia Stock Exchange",
+      "aliases": ["idx", "jakarta stock exchange", "jakarta", "indonesian stock exchange"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mexican Stock Exchange",
+      "aliases": [
+        "bmv",
+        "bolsa mexicana de valores",
+        "bolsa mexicana",
+        "mexico stock exchange",
+        "mexico city stock exchange",
+        "mexico"
+      ],
       "tier": "offindex"
     },
     {
       "display": "Euronext Brussels",
-      "aliases": ["brussels stock exchange"],
+      "aliases": ["brussels stock exchange", "brussels", "belgian stock exchange"],
       "tier": "edge"
     },
     {
       "display": "Euronext Lisbon",
-      "aliases": ["lisbon stock exchange"],
+      "aliases": ["lisbon stock exchange", "lisbon", "portuguese stock exchange"],
       "tier": "edge"
     },
     {
       "display": "Euronext Dublin",
-      "aliases": ["irish stock exchange", "dublin stock exchange"],
+      "aliases": ["irish stock exchange", "dublin stock exchange", "dublin", "ireland stock exchange"],
       "tier": "edge"
     },
     {
       "display": "Euronext Oslo",
-      "aliases": ["oslo bors", "oslo stock exchange"],
+      "aliases": ["oslo bors", "oslo stock exchange", "oslo", "norwegian stock exchange", "norway stock exchange"],
       "tier": "edge"
     },
     {
       "display": "Nasdaq Copenhagen",
-      "aliases": ["copenhagen stock exchange"],
+      "aliases": ["copenhagen stock exchange", "copenhagen", "danish stock exchange", "denmark stock exchange"],
       "tier": "edge"
     },
     {
@@ -213,78 +391,59 @@
       "tier": "edge"
     },
     {
-      "display": "Bursa Malaysia",
-      "aliases": ["kuala lumpur stock exchange", "klse"],
-      "tier": "edge"
-    },
-    {
       "display": "Pakistan Stock Exchange",
-      "aliases": ["psx"],
+      "aliases": ["psx", "pakistan"],
       "tier": "edge"
     },
     {
       "display": "Egyptian Exchange",
-      "aliases": ["egx", "cairo stock exchange", "egyptian stock exchange"],
+      "aliases": ["egx", "cairo stock exchange", "egyptian stock exchange", "egypt stock exchange", "cairo"],
       "tier": "edge"
     },
     {
       "display": "Nigerian Exchange",
-      "aliases": ["ngx", "nigerian stock exchange", "lagos stock exchange"],
+      "aliases": ["ngx", "nigerian stock exchange", "lagos stock exchange", "nigeria stock exchange", "lagos"],
       "tier": "edge"
     },
     {
       "display": "Nairobi Securities Exchange",
-      "aliases": ["nairobi stock exchange", "nse kenya"],
+      "aliases": ["nairobi stock exchange", "nse kenya", "kenya stock exchange", "nairobi"],
       "tier": "edge"
     },
     {
       "display": "Dubai Financial Market",
-      "aliases": ["dfm"],
+      "aliases": ["dfm", "dubai stock exchange"],
       "tier": "edge"
     },
     {
       "display": "Qatar Stock Exchange",
-      "aliases": ["doha securities market", "qse"],
+      "aliases": ["doha securities market", "qse", "doha stock exchange", "qatar exchange"],
       "tier": "edge"
     },
     {
       "display": "NZX",
-      "aliases": ["new zealand stock exchange"],
-      "tier": "edge"
-    },
-    {
-      "display": "Bolsa de Madrid",
-      "aliases": ["madrid stock exchange", "bme", "bolsas y mercados"],
+      "aliases": ["new zealand stock exchange", "new zealand exchange", "wellington stock exchange"],
       "tier": "edge"
     },
     {
       "display": "Nasdaq Stockholm",
-      "aliases": ["stockholm stock exchange"],
-      "tier": "edge"
-    },
-    {
-      "display": "Tel Aviv Stock Exchange",
-      "aliases": ["tase"],
-      "tier": "edge"
-    },
-    {
-      "display": "Borsa Istanbul",
-      "aliases": ["bist", "istanbul stock exchange"],
-      "tier": "edge"
-    },
-    {
-      "display": "American Stock Exchange",
-      "aliases": ["amex", "nyse american"],
+      "aliases": [
+        "stockholm stock exchange",
+        "stockholm",
+        "swedish stock exchange",
+        "sweden stock exchange",
+        "omx stockholm"
+      ],
       "tier": "edge"
     },
     {
       "display": "Osaka Exchange",
-      "aliases": ["ose", "osaka securities exchange", "osaka stock exchange"],
+      "aliases": ["ose", "osaka securities exchange", "osaka stock exchange", "osaka"],
       "tier": "edge"
     },
     {
       "display": "Multi Commodity Exchange",
-      "aliases": ["mcx"],
+      "aliases": ["mcx", "mcx india", "multi commodity exchange of india"],
       "tier": "edge"
     },
     {
@@ -303,38 +462,155 @@
       "tier": "edge"
     },
     {
-      "display": "Indonesia Stock Exchange",
-      "aliases": ["idx", "jakarta stock exchange"],
-      "tier": "edge"
-    },
-    {
       "display": "Stock Exchange of Thailand",
-      "aliases": ["set", "thailand stock exchange"],
+      "aliases": ["set", "thailand stock exchange", "bangkok stock exchange", "thai stock exchange"],
       "tier": "edge"
     },
     {
       "display": "Philippine Stock Exchange",
-      "aliases": ["pse", "manila stock exchange"],
-      "tier": "edge"
-    },
-    {
-      "display": "Mexican Stock Exchange",
-      "aliases": ["bmv", "bolsa mexicana de valores", "bolsa mexicana"],
+      "aliases": ["pse", "manila stock exchange", "philippines stock exchange", "manila"],
       "tier": "edge"
     },
     {
       "display": "Warsaw Stock Exchange",
-      "aliases": ["gpw", "wse"],
+      "aliases": ["gpw", "wse", "warsaw", "polish stock exchange", "poland stock exchange"],
       "tier": "edge"
     },
     {
       "display": "Vienna Stock Exchange",
-      "aliases": ["wiener borse"],
+      "aliases": ["wiener borse", "vienna", "austrian stock exchange", "austria stock exchange"],
       "tier": "edge"
     },
     {
       "display": "IEX",
       "aliases": ["investors exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Euronext Athens",
+      "aliases": [
+        "athens stock exchange",
+        "athex",
+        "athens",
+        "greek stock exchange",
+        "greece stock exchange",
+        "athens exchange"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Nasdaq Helsinki",
+      "aliases": ["helsinki stock exchange", "helsinki", "finnish stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "NYSE Arca",
+      "aliases": ["arca"],
+      "tier": "edge"
+    },
+    {
+      "display": "NYSE Chicago",
+      "aliases": ["chicago stock exchange", "chx", "midwest stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Philadelphia Stock Exchange",
+      "aliases": ["phlx", "philadelphia", "nasdaq phlx", "philly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boston Stock Exchange",
+      "aliases": ["nasdaq bx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Texas Stock Exchange",
+      "aliases": ["txse"],
+      "tier": "edge"
+    },
+    {
+      "display": "International Securities Exchange",
+      "aliases": ["ise", "nasdaq ise", "international"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cboe BZX",
+      "aliases": ["bats", "bats global markets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Montreal Exchange",
+      "aliases": ["bourse de montreal", "mx", "montreal stock exchange", "montreal"],
+      "tier": "edge"
+    },
+    {
+      "display": "TSX Venture Exchange",
+      "aliases": ["tsxv"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buenos Aires Stock Exchange",
+      "aliases": [
+        "bcba",
+        "byma",
+        "argentina stock exchange",
+        "argentine stock exchange",
+        "bolsa de comercio de buenos aires"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Santiago Stock Exchange",
+      "aliases": ["bolsa de santiago", "chile stock exchange", "chilean stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Budapest Stock Exchange",
+      "aliases": ["hungarian stock exchange", "hungary stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prague Stock Exchange",
+      "aliases": ["czech stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Luxembourg Stock Exchange",
+      "aliases": ["luxse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tokyo Commodity Exchange",
+      "aliases": ["tocom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beijing Stock Exchange",
+      "aliases": ["bse china", "beijing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ho Chi Minh Stock Exchange",
+      "aliases": ["hose", "saigon stock exchange", "ho chi minh city stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dhaka Stock Exchange",
+      "aliases": ["dse", "bangladesh stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Colombo Stock Exchange",
+      "aliases": ["cse sri lanka", "sri lanka stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Abu Dhabi Securities Exchange",
+      "aliases": ["adx", "abu dhabi stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kalshi",
       "tier": "edge"
     },
     {
@@ -345,8 +621,6 @@
     }
   ],
   "tail": [
-    "Euronext Athens|athens stock exchange|athex",
-    "Nasdaq Helsinki|helsinki stock exchange",
     "Nasdaq Iceland|iceland stock exchange",
     "Nasdaq Tallinn|tallinn stock exchange",
     "Nasdaq Riga|riga stock exchange",
@@ -357,43 +631,32 @@
     "Kansas City Board of Trade|kcbt",
     "Minneapolis Grain Exchange|mgex|miax futures",
     "New York Board of Trade|nybot",
-    "NYSE Arca|arca",
-    "NYSE Chicago|chicago stock exchange",
     "NYSE National|cincinnati stock exchange|national stock exchange us",
-    "Philadelphia Stock Exchange|phlx|nasdaq phlx",
-    "Boston Stock Exchange|nasdaq bx",
     "Pacific Exchange|pacific stock exchange",
-    "MIAX|miami international securities exchange|miami international holdings",
+    "MIAX|miami international securities exchange|miami international holdings|miax options",
     "MEMX|members exchange",
     "Long-Term Stock Exchange|ltse",
-    "Texas Stock Exchange|txse",
     "BOX Options Exchange|box|boston options exchange",
-    "International Securities Exchange|ise|nasdaq ise",
-    "Cboe BZX|bats|bats global markets",
     "Cboe EDGX|edgx",
     "Direct Edge",
     "OneChicago",
     "ErisX",
-    "Montreal Exchange|bourse de montreal|mx|montreal stock exchange",
-    "TSX Venture Exchange|tsxv",
     "Canadian Securities Exchange|cse",
     "Cboe Canada|neo exchange",
     "Vancouver Stock Exchange|vse",
     "Alberta Stock Exchange|calgary stock exchange",
     "Winnipeg Commodity Exchange",
     "BIVA|bolsa institucional de valores",
-    "Buenos Aires Stock Exchange|bcba|byma",
     "Rosario Stock Exchange",
-    "Santiago Stock Exchange|bolsa de santiago",
-    "Colombia Stock Exchange|bvc|bolsa de valores de colombia",
-    "Lima Stock Exchange|bvl|bolsa de valores de lima",
-    "Caracas Stock Exchange",
-    "Montevideo Stock Exchange",
+    "Colombia Stock Exchange|bvc|bolsa de valores de colombia|bogota stock exchange|colombian stock exchange",
+    "Lima Stock Exchange|bvl|bolsa de valores de lima|peru stock exchange|peruvian stock exchange",
+    "Caracas Stock Exchange|venezuela stock exchange",
+    "Montevideo Stock Exchange|uruguay stock exchange",
     "Quito Stock Exchange",
     "Guayaquil Stock Exchange",
-    "Asunción Stock Exchange",
+    "Asunción Stock Exchange|paraguay stock exchange",
     "Bolivian Stock Exchange|bolsa boliviana de valores",
-    "Panama Stock Exchange",
+    "Panama Stock Exchange|latinex",
     "Jamaica Stock Exchange",
     "Trinidad and Tobago Stock Exchange",
     "Barbados Stock Exchange",
@@ -403,20 +666,17 @@
     "Eastern Caribbean Securities Exchange|ecse",
     "Guyana Stock Exchange",
     "Rio de Janeiro Stock Exchange|bvrj",
-    "Budapest Stock Exchange",
-    "Prague Stock Exchange",
-    "Bucharest Stock Exchange",
+    "Bucharest Stock Exchange|romanian stock exchange|romania stock exchange|bvb",
     "Sofia Stock Exchange|bulgarian stock exchange",
-    "Zagreb Stock Exchange",
-    "Ljubljana Stock Exchange",
-    "Belgrade Stock Exchange",
-    "Sarajevo Stock Exchange",
+    "Zagreb Stock Exchange|croatian stock exchange|croatia stock exchange",
+    "Ljubljana Stock Exchange|slovenian stock exchange",
+    "Belgrade Stock Exchange|serbian stock exchange|belex",
+    "Sarajevo Stock Exchange|bosnia stock exchange",
     "Banja Luka Stock Exchange",
     "Macedonian Stock Exchange|skopje stock exchange",
     "Montenegro Stock Exchange|podgorica stock exchange",
     "Tirana Stock Exchange",
-    "Bratislava Stock Exchange",
-    "Luxembourg Stock Exchange|luxse",
+    "Bratislava Stock Exchange|slovak stock exchange",
     "Malta Stock Exchange",
     "Cyprus Stock Exchange|nicosia stock exchange",
     "Gibraltar Stock Exchange",
@@ -451,7 +711,6 @@
     "Nagoya Stock Exchange",
     "Fukuoka Stock Exchange",
     "Sapporo Stock Exchange",
-    "Tokyo Commodity Exchange|tocom",
     "Tokyo Financial Exchange|tfx",
     "JASDAQ",
     "Kosdaq",
@@ -459,65 +718,60 @@
     "Taiwan Futures Exchange|taifex",
     "China Financial Futures Exchange|cffex",
     "Guangzhou Futures Exchange|gfex",
-    "Beijing Stock Exchange|bse china",
     "Hong Kong Futures Exchange|hkfe",
     "Hong Kong Mercantile Exchange",
-    "Ho Chi Minh Stock Exchange|hose",
     "Vietnam Exchange|vnx|vietnam stock exchange",
     "Hanoi Stock Exchange|hnx",
-    "Yangon Stock Exchange",
+    "Yangon Stock Exchange|myanmar stock exchange",
     "Cambodia Securities Exchange|csx",
     "Lao Securities Exchange|lsx",
     "Mongolian Stock Exchange",
-    "Kazakhstan Stock Exchange|kase",
+    "Kazakhstan Stock Exchange|kase|almaty stock exchange",
     "Astana International Exchange|aix",
     "Kyrgyz Stock Exchange",
     "Tashkent Stock Exchange",
     "Armenia Securities Exchange|armenian stock exchange",
-    "Baku Stock Exchange",
+    "Baku Stock Exchange|azerbaijan stock exchange",
     "Georgian Stock Exchange",
     "India International Exchange|india inx",
     "National Commodity and Derivatives Exchange|ncdex",
     "Indian Commodity Exchange|icex",
     "Karachi Stock Exchange|kse",
-    "Dhaka Stock Exchange|dse",
     "Chittagong Stock Exchange",
-    "Colombo Stock Exchange|cse sri lanka",
     "Nepal Stock Exchange|nepse",
     "Royal Securities Exchange of Bhutan",
     "Maldives Stock Exchange",
-    "Tehran Stock Exchange",
+    "Tehran Stock Exchange|iran stock exchange|iranian stock exchange",
     "Iran Mercantile Exchange",
-    "Iraq Stock Exchange",
-    "Damascus Securities Exchange",
-    "Beirut Stock Exchange",
-    "Amman Stock Exchange",
+    "Iraq Stock Exchange|baghdad stock exchange",
+    "Damascus Securities Exchange|syrian stock exchange|damascus stock exchange",
+    "Beirut Stock Exchange|lebanon stock exchange",
+    "Amman Stock Exchange|jordan stock exchange",
     "Palestine Exchange|palestine securities exchange",
-    "Abu Dhabi Securities Exchange|adx",
     "Dubai Gold and Commodities Exchange|dgcx",
     "Boursa Kuwait|kuwait stock exchange",
     "Bahrain Bourse|bahrain stock exchange",
     "Muscat Stock Exchange|muscat securities market|msx",
     "Alexandria Stock Exchange",
-    "Casablanca Stock Exchange|bourse de casablanca",
-    "Bourse de Tunis|tunis stock exchange",
-    "Algiers Stock Exchange",
+    "Casablanca Stock Exchange|bourse de casablanca|moroccan stock exchange|morocco stock exchange",
+    "Bourse de Tunis|tunis stock exchange|tunisia stock exchange",
+    "Algiers Stock Exchange|algeria stock exchange",
     "Libyan Stock Market",
-    "Khartoum Stock Exchange",
-    "Ghana Stock Exchange",
+    "Khartoum Stock Exchange|sudan stock exchange",
+    "Ghana Stock Exchange|accra stock exchange",
     "BRVM|bourse regionale des valeurs mobilieres|abidjan stock exchange",
     "BVMAC",
     "Douala Stock Exchange",
-    "Uganda Securities Exchange",
-    "Dar es Salaam Stock Exchange|dse tanzania",
+    "Uganda Securities Exchange|kampala stock exchange",
+    "Dar es Salaam Stock Exchange|dse tanzania|tanzania stock exchange",
     "Rwanda Stock Exchange",
     "Ethiopian Securities Exchange|esx",
     "Somali Stock Exchange",
-    "Lusaka Securities Exchange|lusaka stock exchange|luse",
+    "Lusaka Securities Exchange|lusaka stock exchange|luse|zambia stock exchange",
     "Malawi Stock Exchange",
-    "Zimbabwe Stock Exchange|zse",
+    "Zimbabwe Stock Exchange|zse|harare stock exchange",
     "Victoria Falls Stock Exchange|vfex",
-    "Botswana Stock Exchange",
+    "Botswana Stock Exchange|gaborone stock exchange",
     "Namibian Stock Exchange",
     "Eswatini Stock Exchange|swaziland stock exchange",
     "Maseru Securities Market",
@@ -528,14 +782,13 @@
     "Mozambique Stock Exchange",
     "Angola Securities Exchange|bodiva",
     "Cape Verde Stock Exchange",
-    "South Pacific Stock Exchange|spx fiji",
-    "PNGX|port moresby stock exchange",
+    "South Pacific Stock Exchange|spx fiji|fiji stock exchange",
+    "PNGX|port moresby stock exchange|papua new guinea stock exchange",
     "Cboe Australia|chi x australia",
     "National Stock Exchange of Australia|nsx",
     "Sydney Stock Exchange",
     "Indian Energy Exchange|iex india",
     "Metropolitan Stock Exchange of India|msei",
-    "National Spot Exchange",
     "NSE International Exchange|nse ifsc",
     "Shanghai International Energy Exchange|ine",
     "Singapore Commodity Exchange|sicom",
@@ -563,8 +816,44 @@
     "Pakistan Mercantile Exchange|pmex",
     "Turkish Derivatives Exchange|turkdex",
     "Nepal Derivative Exchange",
-    "Mercantile Exchange Nepal|mex nepal"
+    "Mercantile Exchange Nepal|mex nepal",
+    "SIMEX|singapore international monetary exchange",
+    "Sydney Futures Exchange|sfe|asx 24",
+    "New York Cotton Exchange",
+    "Coffee, Sugar and Cocoa Exchange|csce",
+    "MidAmerica Commodity Exchange|midam",
+    "New York Futures Exchange|nyfe",
+    "London Commodity Exchange",
+    "Tokyo Grain Exchange",
+    "24X National Exchange|24x|24 exchange",
+    "Green Impact Exchange|gix",
+    "Nasdaq GEMX|gemx",
+    "Nasdaq MRX|mrx",
+    "Cboe Futures Exchange|cfe",
+    "Cboe C2|c2",
+    "International Monetary Market|imm",
+    "Antwerp Stock Exchange",
+    "New York Curb Exchange|curb exchange",
+    "Consolidated Stock Exchange",
+    "Natural Gas Exchange|ngx canada",
+    "Bond Electronic Exchange|bex",
+    "Petroleum Exchange of India",
+    "Nasdaq Commodities",
+    "Faroese Securities Market",
+    "Nxchange",
+    "The Integrated Exchange|equity express",
+    "ALTX East Africa Exchange|altx",
+    "NASD OTC Securities Exchange|nasd otc|nasd nigeria"
   ],
-  "ambiguous": [],
-  "notes": "Snapshot from the Wikipedia exchange lists. Head ranked by listed market value and derivatives volume. Fat Tail sources: https://en.wikipedia.org/wiki/Osaka_Dojima_Exchange https://www.jpx.co.jp/dojima/en/index.html"
+  "ambiguous": [
+    {
+      "text": "chicago",
+      "answers": ["cme-group", "chicago-board-of-trade", "cboe-global-markets"]
+    },
+    {
+      "text": "chicago exchange",
+      "answers": ["cme-group", "chicago-board-of-trade", "cboe-global-markets"]
+    }
+  ],
+  "notes": "Snapshot from the Wikipedia exchange lists. Head ranked by listed market value and derivatives volume. Near-neighbour warnings are country and city names a typo apart (Iran/Iraq, Dublin/Dubai, Chile/China); every exact form matches, so they are accepted. Fat Tail sources: https://en.wikipedia.org/wiki/Osaka_Dojima_Exchange https://www.jpx.co.jp/dojima/en/index.html"
 }

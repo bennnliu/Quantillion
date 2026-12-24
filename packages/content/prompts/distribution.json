@@ -1,561 +1,490 @@
 {
- "id": "distribution",
- "slot": 7,
- "text": "Name a probability distribution.",
- "label": "Probability distribution",
- "category": "Probability",
- "scope": "Named distributions, discrete or continuous. The word \"distribution\" is optional.",
- "asOf": "2026-11-30",
- "difficulty": 3,
- "target": 110,
- "strip": {
-  "prefix": [],
-  "suffix": [
-   "distribution",
-   "distributions"
+  "id": "distribution",
+  "slot": 7,
+  "text": "Name a probability distribution.",
+  "label": "Probability distribution",
+  "category": "Probability",
+  "scope": "Named distributions, discrete or continuous. The word \"distribution\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": ["distribution", "distributions"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_probability_distributions",
+    "https://en.wikipedia.org/wiki/Wakeby_distribution",
+    "https://reference.wolfram.com/language/ref/WakebyDistribution.html"
+  ],
+  "ambiguous": [],
+  "notes": "Head ranked by textbook frequency. Fat Tail fact: https://en.wikipedia.org/wiki/Wakeby_distribution and https://reference.wolfram.com/language/ref/WakebyDistribution.html",
+  "answers": [
+    {
+      "display": "Normal",
+      "tier": "consensus",
+      "aliases": ["gaussian", "bell curve", "gauss", "laplace-gauss", "standard normal", "z"]
+    },
+    {
+      "display": "Binomial",
+      "tier": "consensus"
+    },
+    {
+      "display": "Poisson",
+      "tier": "consensus"
+    },
+    {
+      "display": "Uniform",
+      "tier": "consensus",
+      "aliases": ["rectangular", "continuous uniform"]
+    },
+    {
+      "display": "Exponential",
+      "tier": "consensus",
+      "aliases": ["negative exponential"]
+    },
+    {
+      "display": "Bernoulli",
+      "tier": "consensus"
+    },
+    {
+      "display": "Log-normal",
+      "tier": "consensus",
+      "aliases": ["galton"]
+    },
+    {
+      "display": "Cauchy",
+      "tier": "crowded",
+      "aliases": ["lorentz", "lorentzian", "cauchy-lorentz", "breit-wigner"]
+    },
+    {
+      "display": "Pareto",
+      "tier": "crowded",
+      "aliases": ["power law pareto", "power law"]
+    },
+    {
+      "display": "Student's t",
+      "tier": "consensus",
+      "aliases": ["student t", "t", "students", "student", "t distribution"]
+    },
+    {
+      "display": "Chi-squared",
+      "tier": "consensus",
+      "aliases": ["chi square", "x2 chi"]
+    },
+    {
+      "display": "Geometric",
+      "tier": "offindex"
+    },
+    {
+      "display": "Beta",
+      "tier": "offindex"
+    },
+    {
+      "display": "Gamma",
+      "tier": "offindex"
+    },
+    {
+      "display": "Weibull",
+      "tier": "offindex",
+      "aliases": ["rosin-rammler"]
+    },
+    {
+      "display": "F",
+      "tier": "offindex",
+      "aliases": ["fisher snedecor", "snedecor f", "f ratio"]
+    },
+    {
+      "display": "Negative binomial",
+      "tier": "offindex",
+      "aliases": ["pascal", "polya"]
+    },
+    {
+      "display": "Hypergeometric",
+      "tier": "offindex"
+    },
+    {
+      "display": "Multinomial",
+      "tier": "offindex"
+    },
+    {
+      "display": "Laplace",
+      "tier": "offindex",
+      "aliases": ["double exponential"]
+    },
+    {
+      "display": "Logistic",
+      "tier": "offindex"
+    },
+    {
+      "display": "Multivariate normal",
+      "tier": "offindex",
+      "aliases": ["multivariate gaussian", "mvn", "joint normal", "bivariate normal"]
+    },
+    {
+      "display": "Discrete uniform",
+      "tier": "offindex"
+    },
+    {
+      "display": "Dirichlet",
+      "tier": "offindex"
+    },
+    {
+      "display": "Gumbel",
+      "tier": "offindex",
+      "aliases": ["type 1 extreme value"]
+    },
+    {
+      "display": "Rayleigh",
+      "tier": "offindex"
+    },
+    {
+      "display": "Erlang",
+      "tier": "offindex"
+    },
+    {
+      "display": "Triangular",
+      "tier": "edge",
+      "aliases": ["triangle"]
+    },
+    {
+      "display": "Zipf",
+      "tier": "offindex",
+      "aliases": ["zipfian", "zipf's law"]
+    },
+    {
+      "display": "Benford's law",
+      "tier": "edge",
+      "aliases": ["benford", "newcomb-benford", "first digit law"]
+    },
+    {
+      "display": "Generalized extreme value",
+      "tier": "edge",
+      "aliases": ["gev", "fisher-tippett"]
+    },
+    {
+      "display": "Generalized Pareto",
+      "tier": "edge",
+      "aliases": ["gpd", "generalised pareto"]
+    },
+    {
+      "display": "Fréchet",
+      "tier": "edge",
+      "aliases": ["type 2 extreme value"]
+    },
+    {
+      "display": "Inverse gamma",
+      "tier": "edge",
+      "aliases": ["reciprocal gamma"]
+    },
+    {
+      "display": "Wishart",
+      "tier": "edge"
+    },
+    {
+      "display": "Rademacher",
+      "tier": "edge",
+      "aliases": ["random sign"]
+    },
+    {
+      "display": "Beta-binomial",
+      "tier": "edge"
+    },
+    {
+      "display": "Skellam",
+      "tier": "edge"
+    },
+    {
+      "display": "Lévy",
+      "tier": "edge"
+    },
+    {
+      "display": "Stable",
+      "tier": "edge",
+      "aliases": ["levy alpha-stable", "alpha stable", "levy stable", "pareto stable"]
+    },
+    {
+      "display": "Inverse Gaussian",
+      "tier": "edge",
+      "aliases": ["wald"]
+    },
+    {
+      "display": "Half-normal",
+      "tier": "edge",
+      "aliases": ["folded normal half"]
+    },
+    {
+      "display": "Von Mises",
+      "tier": "edge",
+      "aliases": ["circular normal"]
+    },
+    {
+      "display": "Arcsine",
+      "tier": "edge"
+    },
+    {
+      "display": "Tweedie",
+      "tier": "edge",
+      "aliases": ["compound poisson gamma"]
+    },
+    {
+      "display": "Skew normal",
+      "tier": "edge",
+      "aliases": ["skewed normal"]
+    },
+    {
+      "display": "Gompertz",
+      "tier": "edge"
+    },
+    {
+      "display": "Kumaraswamy",
+      "tier": "edge"
+    },
+    {
+      "display": "Maxwell-Boltzmann",
+      "tier": "edge",
+      "aliases": ["maxwell", "boltzmann velocity"]
+    },
+    {
+      "display": "Tracy-Widom",
+      "tier": "edge"
+    },
+    {
+      "display": "Categorical",
+      "tier": "edge",
+      "aliases": ["multinoulli", "generalized bernoulli"]
+    },
+    {
+      "display": "Boltzmann",
+      "aliases": ["truncated geometric"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dirac delta",
+      "aliases": ["delta", "dirac"],
+      "tier": "edge"
+    },
+    {
+      "display": "Variance-gamma",
+      "aliases": ["generalized laplace", "bessel function distribution"],
+      "tier": "edge"
+    },
+    {
+      "display": "Normal-inverse Gaussian",
+      "aliases": ["nig"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rice",
+      "aliases": ["rician", "ricean"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chi",
+      "tier": "edge"
+    },
+    {
+      "display": "Multivariate t",
+      "aliases": ["multivariate student"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bose-Einstein",
+      "tier": "edge"
+    },
+    {
+      "display": "Fermi-Dirac",
+      "tier": "edge"
+    },
+    {
+      "display": "Compound Poisson",
+      "tier": "edge"
+    },
+    {
+      "display": "Wakeby",
+      "tier": "fattail",
+      "fact": "Hydrologists use it to model floods, and it takes its name from Wakeby Pond on Cape Cod."
+    },
+    {
+      "display": "Degenerate",
+      "tier": "edge",
+      "aliases": ["deterministic", "point mass"]
+    },
+    {
+      "display": "Zeta",
+      "tier": "edge",
+      "aliases": ["riemann zeta"]
+    },
+    {
+      "display": "Logit-normal",
+      "tier": "edge",
+      "aliases": ["logistic normal"]
+    },
+    {
+      "display": "Truncated normal",
+      "tier": "edge",
+      "aliases": ["truncated gaussian"]
+    },
+    {
+      "display": "Log-logistic",
+      "tier": "edge",
+      "aliases": ["fisk"]
+    },
+    {
+      "display": "Hyperbolic",
+      "tier": "edge"
+    },
+    {
+      "display": "Voigt",
+      "tier": "edge",
+      "aliases": ["voigt profile"]
+    },
+    {
+      "display": "Gaussian mixture",
+      "tier": "edge",
+      "aliases": ["mixture of gaussians", "normal mixture", "mixture"]
+    },
+    {
+      "display": "Kolmogorov",
+      "tier": "edge",
+      "aliases": ["kolmogorov-smirnov"]
+    },
+    {
+      "display": "Burr",
+      "tier": "edge",
+      "aliases": ["burr type 12", "singh-maddala"]
+    }
+  ],
+  "tail": [
+    "Negative hypergeometric",
+    "Poisson binomial",
+    "Fisher's noncentral hypergeometric",
+    "Wallenius' noncentral hypergeometric|wallenius",
+    "Soliton|robust soliton|ideal soliton",
+    "Zipf-Mandelbrot|pareto-zipf|mandelbrot law",
+    "Beta negative binomial",
+    "Borel",
+    "Discrete phase-type",
+    "Extended negative binomial",
+    "Logarithmic|log series|logarithmic series|fisher log series",
+    "Gauss-Kuzmin",
+    "Hermite",
+    "Mixed Poisson",
+    "Parabolic fractal",
+    "Displaced Poisson|hyper-poisson",
+    "Conway-Maxwell-Poisson|com-poisson|cmp",
+    "Zero-truncated Poisson|positive poisson",
+    "Zero-inflated Poisson|zip",
+    "Yule-Simon|yule",
+    "Modified half-normal",
+    "PERT|beta-pert",
+    "Irwin-Hall|uniform sum",
+    "Bates",
+    "Kent|fisher-bingham",
+    "Metalog|meta-logistic",
+    "Logit metalog",
+    "Log metalog",
+    "Marchenko-Pastur|marcenko pastur",
+    "Raised cosine",
+    "Reciprocal|log uniform",
+    "Trapezoidal",
+    "U-quadratic",
+    "Von Mises-Fisher|vmf",
+    "Bingham",
+    "Wigner semicircle|semicircle|semi circle law|sato-tate|wigner",
+    "Continuous Bernoulli",
+    "Wrapped normal",
+    "Wrapped Cauchy",
+    "Wrapped exponential",
+    "Wrapped Lévy",
+    "Wrapped Laplace",
+    "Dirac comb",
+    "Beta prime|inverted beta|beta of the second kind",
+    "Birnbaum-Saunders|fatigue life",
+    "Dagum",
+    "Exponential-logarithmic",
+    "Exponentiated Weibull",
+    "Folded normal",
+    "Generalized gamma|stacy",
+    "Gamma-Gompertz",
+    "Hartman-Watson",
+    "Hotelling's T-squared|hotelling|t squared",
+    "Log-Cauchy",
+    "Log-Laplace",
+    "Lomax|pareto type 2",
+    "Mittag-Leffler",
+    "Nakagami|nakagami-m",
+    "Pearson|pearson family",
+    "Pearson type III",
+    "Pearson type IV",
+    "Phase-type",
+    "Shifted Gompertz",
+    "Type-2 Gumbel",
+    "Behrens-Fisher",
+    "Chernoff's",
+    "Exponentially modified Gaussian|exgaussian|emg",
+    "Fisher's z|fisher z",
+    "Skewed generalized t",
+    "Generalized hyperbolic|ghd",
+    "Generalized logistic",
+    "Generalized normal|generalized gaussian|exponential power|subbotin",
+    "Geometric stable|linnik geometric",
+    "Holtsmark",
+    "Hyperbolic secant|sech",
+    "Johnson SU|johnson",
+    "Landau",
+    "Linnik",
+    "Map-Airy|airy",
+    "Normal-exponential-gamma",
+    "Champernowne",
+    "Chen",
+    "Tukey lambda",
+    "Rectified Gaussian",
+    "Ewens sampling formula|ewens",
+    "Balding-Nichols",
+    "Negative multinomial",
+    "Dirichlet negative multinomial",
+    "Dirichlet-multinomial|multivariate polya|compound dirichlet multinomial",
+    "Generalized multivariate log-gamma",
+    "Marshall-Olkin exponential|marshall olkin",
+    "Continuous categorical",
+    "Cantor|devil's staircase",
+    "Matrix normal|matrix gaussian",
+    "Inverse-Wishart|inverted wishart",
+    "LKJ|lewandowski kurowicka joe",
+    "Hurwitz zeta",
+    "Noncentral t",
+    "Noncentral chi-squared|noncentral chi square",
+    "Noncentral F",
+    "Noncentral beta",
+    "Inverse chi-squared|inverse chi square",
+    "Scaled inverse chi-squared",
+    "Normal-gamma|gaussian gamma",
+    "Normal-inverse-gamma",
+    "Normal-Wishart",
+    "Matrix t",
+    "Delaporte",
+    "Flory-Schulz|schulz flory",
+    "Davis",
+    "Benini",
+    "Kaniadakis",
+    "Poisson-Dirichlet|griffiths engen mccloskey",
+    "Slash",
+    "Wilks' lambda|wilks",
+    "Porter-Thomas",
+    "Gibbs|boltzmann-gibbs",
+    "Planck",
+    "Zero-inflated|zero inflated model",
+    "Elliptical",
+    "Matrix gamma",
+    "Relativistic Breit-Wigner",
+    "Asymmetric Laplace",
+    "Inverse exponential",
+    "Log-t|log student",
+    "Power function",
+    "Half-Cauchy",
+    "Horseshoe",
+    "Spike-and-slab|spike slab",
+    "Empirical"
   ]
- },
- "sources": [
-  "https://en.wikipedia.org/wiki/List_of_probability_distributions",
-  "https://en.wikipedia.org/wiki/Wakeby_distribution",
-  "https://reference.wolfram.com/language/ref/WakebyDistribution.html"
- ],
- "ambiguous": [],
- "notes": "Head ranked by textbook frequency. Fat Tail fact: https://en.wikipedia.org/wiki/Wakeby_distribution and https://reference.wolfram.com/language/ref/WakebyDistribution.html",
- "answers": [
-  {
-   "display": "Normal",
-   "tier": "consensus",
-   "aliases": [
-    "gaussian",
-    "bell curve",
-    "gauss",
-    "laplace-gauss"
-   ]
-  },
-  {
-   "display": "Binomial",
-   "tier": "consensus"
-  },
-  {
-   "display": "Poisson",
-   "tier": "consensus"
-  },
-  {
-   "display": "Uniform",
-   "tier": "consensus",
-   "aliases": [
-    "rectangular",
-    "continuous uniform"
-   ]
-  },
-  {
-   "display": "Exponential",
-   "tier": "consensus",
-   "aliases": [
-    "negative exponential"
-   ]
-  },
-  {
-   "display": "Bernoulli",
-   "tier": "consensus"
-  },
-  {
-   "display": "Log-normal",
-   "tier": "consensus",
-   "aliases": [
-    "galton"
-   ]
-  },
-  {
-   "display": "Cauchy",
-   "tier": "crowded",
-   "aliases": [
-    "lorentz",
-    "lorentzian",
-    "cauchy-lorentz",
-    "breit-wigner"
-   ]
-  },
-  {
-   "display": "Pareto",
-   "tier": "crowded",
-   "aliases": [
-    "power law pareto"
-   ]
-  },
-  {
-   "display": "Student's t",
-   "tier": "offindex",
-   "aliases": [
-    "student t",
-    "t",
-    "students",
-    "student",
-    "t distribution"
-   ]
-  },
-  {
-   "display": "Chi-squared",
-   "tier": "offindex",
-   "aliases": [
-    "chi square",
-    "x2 chi"
-   ]
-  },
-  {
-   "display": "Geometric",
-   "tier": "offindex"
-  },
-  {
-   "display": "Beta",
-   "tier": "offindex"
-  },
-  {
-   "display": "Gamma",
-   "tier": "offindex"
-  },
-  {
-   "display": "Weibull",
-   "tier": "offindex",
-   "aliases": [
-    "rosin-rammler"
-   ]
-  },
-  {
-   "display": "F",
-   "tier": "offindex",
-   "aliases": [
-    "fisher snedecor",
-    "snedecor f",
-    "f ratio"
-   ]
-  },
-  {
-   "display": "Negative binomial",
-   "tier": "offindex",
-   "aliases": [
-    "pascal",
-    "polya"
-   ]
-  },
-  {
-   "display": "Hypergeometric",
-   "tier": "offindex"
-  },
-  {
-   "display": "Multinomial",
-   "tier": "offindex"
-  },
-  {
-   "display": "Laplace",
-   "tier": "offindex",
-   "aliases": [
-    "double exponential"
-   ]
-  },
-  {
-   "display": "Logistic",
-   "tier": "offindex"
-  },
-  {
-   "display": "Multivariate normal",
-   "tier": "offindex",
-   "aliases": [
-    "multivariate gaussian",
-    "mvn",
-    "joint normal"
-   ]
-  },
-  {
-   "display": "Discrete uniform",
-   "tier": "offindex"
-  },
-  {
-   "display": "Dirichlet",
-   "tier": "offindex"
-  },
-  {
-   "display": "Gumbel",
-   "tier": "offindex",
-   "aliases": [
-    "type 1 extreme value"
-   ]
-  },
-  {
-   "display": "Rayleigh",
-   "tier": "offindex"
-  },
-  {
-   "display": "Erlang",
-   "tier": "offindex"
-  },
-  {
-   "display": "Triangular",
-   "tier": "edge",
-   "aliases": [
-    "triangle"
-   ]
-  },
-  {
-   "display": "Zipf",
-   "tier": "offindex",
-   "aliases": [
-    "zipfian",
-    "zipf's law"
-   ]
-  },
-  {
-   "display": "Benford's law",
-   "tier": "edge",
-   "aliases": [
-    "benford",
-    "newcomb-benford",
-    "first digit law"
-   ]
-  },
-  {
-   "display": "Generalized extreme value",
-   "tier": "edge",
-   "aliases": [
-    "gev",
-    "fisher-tippett"
-   ]
-  },
-  {
-   "display": "Generalized Pareto",
-   "tier": "edge",
-   "aliases": [
-    "gpd",
-    "generalised pareto"
-   ]
-  },
-  {
-   "display": "Fréchet",
-   "tier": "edge",
-   "aliases": [
-    "type 2 extreme value"
-   ]
-  },
-  {
-   "display": "Inverse gamma",
-   "tier": "edge",
-   "aliases": [
-    "reciprocal gamma"
-   ]
-  },
-  {
-   "display": "Wishart",
-   "tier": "edge"
-  },
-  {
-   "display": "Rademacher",
-   "tier": "edge",
-   "aliases": [
-    "random sign"
-   ]
-  },
-  {
-   "display": "Beta-binomial",
-   "tier": "edge"
-  },
-  {
-   "display": "Skellam",
-   "tier": "edge"
-  },
-  {
-   "display": "Lévy",
-   "tier": "edge"
-  },
-  {
-   "display": "Stable",
-   "tier": "edge",
-   "aliases": [
-    "levy alpha-stable",
-    "alpha stable",
-    "levy stable",
-    "pareto stable"
-   ]
-  },
-  {
-   "display": "Inverse Gaussian",
-   "tier": "edge",
-   "aliases": [
-    "wald"
-   ]
-  },
-  {
-   "display": "Half-normal",
-   "tier": "edge",
-   "aliases": [
-    "folded normal half"
-   ]
-  },
-  {
-   "display": "Von Mises",
-   "tier": "edge",
-   "aliases": [
-    "circular normal"
-   ]
-  },
-  {
-   "display": "Arcsine",
-   "tier": "edge"
-  },
-  {
-   "display": "Tweedie",
-   "tier": "edge",
-   "aliases": [
-    "compound poisson gamma"
-   ]
-  },
-  {
-   "display": "Skew normal",
-   "tier": "edge",
-   "aliases": [
-    "skewed normal"
-   ]
-  },
-  {
-   "display": "Gompertz",
-   "tier": "edge"
-  },
-  {
-   "display": "Kumaraswamy",
-   "tier": "edge"
-  },
-  {
-   "display": "Maxwell-Boltzmann",
-   "tier": "edge",
-   "aliases": [
-    "maxwell",
-    "boltzmann velocity"
-   ]
-  },
-  {
-   "display": "Tracy-Widom",
-   "tier": "edge"
-  },
-  {
-   "display": "Categorical",
-   "tier": "edge",
-   "aliases": [
-    "multinoulli",
-    "generalized bernoulli"
-   ]
-  },
-  {
-   "display": "Wakeby",
-   "tier": "fattail",
-   "fact": "Hydrologists use it to model floods, and it takes its name from Wakeby Pond on Cape Cod."
-  },
-  {
-   "display": "Degenerate",
-   "tier": "edge",
-   "aliases": [
-    "deterministic",
-    "point mass"
-   ]
-  },
-  {
-   "display": "Zeta",
-   "tier": "edge",
-   "aliases": [
-    "riemann zeta"
-   ]
-  },
-  {
-   "display": "Logit-normal",
-   "tier": "edge",
-   "aliases": [
-    "logistic normal"
-   ]
-  },
-  {
-   "display": "Truncated normal",
-   "tier": "edge",
-   "aliases": [
-    "truncated gaussian"
-   ]
-  },
-  {
-   "display": "Log-logistic",
-   "tier": "edge",
-   "aliases": [
-    "fisk"
-   ]
-  },
-  {
-   "display": "Hyperbolic",
-   "tier": "edge"
-  },
-  {
-   "display": "Voigt",
-   "tier": "edge",
-   "aliases": [
-    "voigt profile"
-   ]
-  },
-  {
-   "display": "Gaussian mixture",
-   "tier": "edge",
-   "aliases": [
-    "mixture of gaussians",
-    "normal mixture"
-   ]
-  },
-  {
-   "display": "Kolmogorov",
-   "tier": "edge",
-   "aliases": [
-    "kolmogorov-smirnov"
-   ]
-  },
-  {
-   "display": "Burr",
-   "tier": "edge",
-   "aliases": [
-    "burr type 12",
-    "singh-maddala"
-   ]
-  }
- ],
- "tail": [
-  "Negative hypergeometric",
-  "Poisson binomial",
-  "Fisher's noncentral hypergeometric",
-  "Wallenius' noncentral hypergeometric|wallenius",
-  "Soliton|robust soliton|ideal soliton",
-  "Zipf-Mandelbrot|pareto-zipf|mandelbrot law",
-  "Beta negative binomial",
-  "Boltzmann|truncated geometric",
-  "Borel",
-  "Discrete phase-type",
-  "Extended negative binomial",
-  "Logarithmic|log series|logarithmic series|fisher log series",
-  "Gauss-Kuzmin",
-  "Hermite",
-  "Mixed Poisson",
-  "Compound Poisson",
-  "Parabolic fractal",
-  "Displaced Poisson|hyper-poisson",
-  "Conway-Maxwell-Poisson|com-poisson|cmp",
-  "Zero-truncated Poisson|positive poisson",
-  "Zero-inflated Poisson|zip",
-  "Yule-Simon|yule",
-  "Modified half-normal",
-  "PERT|beta-pert",
-  "Irwin-Hall|uniform sum",
-  "Bates",
-  "Dirac delta|delta|dirac",
-  "Kent|fisher-bingham",
-  "Metalog|meta-logistic",
-  "Logit metalog",
-  "Log metalog",
-  "Marchenko-Pastur|marcenko pastur",
-  "Raised cosine",
-  "Reciprocal|log uniform",
-  "Trapezoidal",
-  "U-quadratic",
-  "Von Mises-Fisher|vmf",
-  "Bingham",
-  "Wigner semicircle|semicircle|semi circle law|sato-tate",
-  "Continuous Bernoulli",
-  "Wrapped normal",
-  "Wrapped Cauchy",
-  "Wrapped exponential",
-  "Wrapped Lévy",
-  "Wrapped Laplace",
-  "Dirac comb",
-  "Beta prime|inverted beta|beta of the second kind",
-  "Birnbaum-Saunders|fatigue life",
-  "Chi",
-  "Dagum",
-  "Exponential-logarithmic",
-  "Exponentiated Weibull",
-  "Folded normal",
-  "Generalized gamma|stacy",
-  "Gamma-Gompertz",
-  "Hartman-Watson",
-  "Hotelling's T-squared|hotelling|t squared",
-  "Log-Cauchy",
-  "Log-Laplace",
-  "Lomax|pareto type 2",
-  "Mittag-Leffler",
-  "Nakagami|nakagami-m",
-  "Pearson|pearson family",
-  "Pearson type III",
-  "Pearson type IV",
-  "Phase-type",
-  "Rice|rician|ricean",
-  "Shifted Gompertz",
-  "Type-2 Gumbel",
-  "Behrens-Fisher",
-  "Chernoff's",
-  "Exponentially modified Gaussian|exgaussian|emg",
-  "Variance-gamma|generalized laplace|bessel function distribution",
-  "Fisher's z|fisher z",
-  "Skewed generalized t",
-  "Generalized hyperbolic|ghd",
-  "Generalized logistic",
-  "Generalized normal|generalized gaussian|exponential power|subbotin",
-  "Geometric stable|linnik geometric",
-  "Holtsmark",
-  "Hyperbolic secant|sech",
-  "Johnson SU|johnson",
-  "Landau",
-  "Linnik",
-  "Map-Airy|airy",
-  "Normal-exponential-gamma",
-  "Normal-inverse Gaussian|nig",
-  "Champernowne",
-  "Chen",
-  "Tukey lambda",
-  "Rectified Gaussian",
-  "Ewens sampling formula|ewens",
-  "Balding-Nichols",
-  "Multivariate t|multivariate student",
-  "Negative multinomial",
-  "Dirichlet negative multinomial",
-  "Dirichlet-multinomial|multivariate polya|compound dirichlet multinomial",
-  "Generalized multivariate log-gamma",
-  "Marshall-Olkin exponential|marshall olkin",
-  "Continuous categorical",
-  "Cantor|devil's staircase",
-  "Matrix normal|matrix gaussian",
-  "Inverse-Wishart|inverted wishart",
-  "LKJ|lewandowski kurowicka joe",
-  "Hurwitz zeta",
-  "Noncentral t",
-  "Noncentral chi-squared|noncentral chi square",
-  "Noncentral F",
-  "Noncentral beta",
-  "Inverse chi-squared|inverse chi square",
-  "Scaled inverse chi-squared",
-  "Normal-gamma|gaussian gamma",
-  "Normal-inverse-gamma",
-  "Normal-Wishart",
-  "Matrix t",
-  "Delaporte",
-  "Flory-Schulz|schulz flory",
-  "Davis",
-  "Benini",
-  "Kaniadakis",
-  "Poisson-Dirichlet|griffiths engen mccloskey",
-  "Slash",
-  "Wilks' lambda|wilks",
-  "Porter-Thomas",
-  "Gibbs|boltzmann-gibbs",
-  "Planck",
-  "Zero-inflated|zero inflated model",
-  "Elliptical",
-  "Matrix gamma",
-  "Bose-Einstein",
-  "Fermi-Dirac",
-  "Relativistic Breit-Wigner",
-  "Asymmetric Laplace",
-  "Inverse exponential",
-  "Log-t|log student",
-  "Power function"
- ]
 }

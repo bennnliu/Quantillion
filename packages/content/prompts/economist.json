@@ -1,1157 +1,1036 @@
 {
- "id": "economist",
- "slot": 5,
- "text": "Name an economist.",
- "label": "Economist",
- "category": "People",
- "scope": "Our list of about 300 recognised economists of any era, including every Nobel laureate.",
- "asOf": "2026-11-30",
- "difficulty": 1,
- "target": 300,
- "sources": [
-  "https://en.wikipedia.org/wiki/List_of_economists",
-  "https://en.wikipedia.org/wiki/List_of_Nobel_Memorial_Prize_laureates_in_Economic_Sciences",
-  "https://en.wikipedia.org/wiki/MONIAC"
- ],
- "answers": [
-  {
-   "display": "Adam Smith",
-   "aliases": [
-    "smith"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "John Maynard Keynes",
-   "aliases": [
-    "keynes",
-    "j m keynes",
-    "maynard keynes"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Karl Marx",
-   "aliases": [
-    "marx"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Milton Friedman",
-   "aliases": [
-    "friedman"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Friedrich Hayek",
-   "aliases": [
-    "F. A. Hayek",
-    "von hayek",
-    "Friedrich August von Hayek",
-    "hayek"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Paul Krugman",
-   "aliases": [
-    "krugman"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "David Ricardo",
-   "aliases": [
-    "ricardo"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Thorstein Veblen",
-   "aliases": [
-    "veblen"
-   ],
-   "tier": "crowded"
-  },
-  {
-   "display": "Hyman Minsky",
-   "aliases": [
-    "hyman p minsky",
-    "minsky"
-   ],
-   "tier": "crowded"
-  },
-  {
-   "display": "Thomas Malthus",
-   "aliases": [
-    "thomas robert malthus",
-    "malthus"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "John Stuart Mill",
-   "aliases": [
-    "j s mill",
-    "mill"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Joseph Schumpeter",
-   "aliases": [
-    "joseph a schumpeter",
-    "schumpter",
-    "shumpeter",
-    "schumpeter"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Alfred Marshall",
-   "aliases": [
-    "marshall"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Thomas Piketty",
-   "aliases": [
-    "picketty",
-    "piketty"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Joseph Stiglitz",
-   "aliases": [
-    "joseph e stiglitz",
-    "stiglitz"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Paul Samuelson",
-   "aliases": [
-    "paul a samuelson",
-    "samuelson"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Daniel Kahneman",
-   "aliases": [
-    "kahnemann",
-    "kahneman"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Amartya Sen",
-   "aliases": [
-    "sen"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Richard Thaler",
-   "aliases": [
-    "richard h thaler",
-    "thaler"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Irving Fisher",
-   "aliases": [
-    "fisher"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Ben Bernanke",
-   "aliases": [
-    "ben s bernanke",
-    "bernake",
-    "bernanke"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "John Nash",
-   "aliases": [
-    "John Forbes Nash",
-    "John Forbes Nash Jr",
-    "John F. Nash",
-    "nash jr",
-    "nash"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Thomas Sowell",
-   "aliases": [
-    "sowell"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Janet Yellen",
-   "aliases": [
-    "yellen"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Vilfredo Pareto",
-   "aliases": [
-    "pareto"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Ludwig von Mises",
-   "aliases": [
-    "von mises",
-    "mises"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Alan Greenspan",
-   "aliases": [
-    "greenspan"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "John Kenneth Galbraith",
-   "aliases": [
-    "galbraith",
-    "j k galbraith"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Arthur Laffer",
-   "aliases": [
-    "laffer"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Gary Becker",
-   "aliases": [
-    "gary s becker",
-    "becker"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Robert Shiller",
-   "aliases": [
-    "robert j shiller",
-    "schiller",
-    "robert schiller",
-    "shiller"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Jeffrey Sachs",
-   "aliases": [
-    "jeff sachs",
-    "sachs"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Friedrich Engels",
-   "aliases": [
-    "engels"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Murray Rothbard",
-   "aliases": [
-    "rothbard"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Esther Duflo",
-   "aliases": [
-    "duflo"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Elinor Ostrom",
-   "aliases": [
-    "ostrom"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Robert Solow",
-   "aliases": [
-    "robert m solow",
-    "solow"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Kenneth Arrow",
-   "aliases": [
-    "ken arrow",
-    "kenneth j arrow",
-    "arrow"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Harry Markowitz",
-   "aliases": [
-    "harry m markowitz",
-    "markovitz",
-    "markowitz"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Franco Modigliani",
-   "aliases": [
-    "modiglani",
-    "modigliani"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Ronald Coase",
-   "aliases": [
-    "ronald h coase",
-    "coase"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Jean-Baptiste Say",
-   "aliases": [
-    "say",
-    "j b say"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Eugene Fama",
-   "aliases": [
-    "eugene f fama",
-    "fama"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Joan Robinson",
-   "tier": "edge"
-  },
-  {
-   "display": "Nouriel Roubini",
-   "aliases": [
-    "dr doom",
-    "roubini"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Léon Walras",
-   "aliases": [
-    "walras"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Carl Menger",
-   "aliases": [
-    "menger"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "William Stanley Jevons",
-   "aliases": [
-    "jevons",
-    "w s jevons"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Daron Acemoglu",
-   "aliases": [
-    "acemoglou",
-    "acemoglu"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Claudia Goldin",
-   "aliases": [
-    "goldin"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Ha-Joon Chang",
-   "aliases": [
-    "chang"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Mariana Mazzucato",
-   "aliases": [
-    "mazzucato"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Yanis Varoufakis",
-   "aliases": [
-    "varoufakis"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Steven Levitt",
-   "aliases": [
-    "steve levitt",
-    "levitt"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Gregory Mankiw",
-   "aliases": [
-    "n gregory mankiw",
-    "greg mankiw",
-    "mankiw"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Larry Summers",
-   "aliases": [
-    "lawrence summers",
-    "lawrence h summers",
-    "summers"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Kenneth Rogoff",
-   "aliases": [
-    "ken rogoff",
-    "rogoff"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "William Sharpe",
-   "aliases": [
-    "william f sharpe",
-    "bill sharpe",
-    "sharpe"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Myron Scholes",
-   "aliases": [
-    "scholes"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Merton Miller",
-   "aliases": [
-    "merton h miller",
-    "miller"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "James Tobin",
-   "aliases": [
-    "tobin"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Simon Kuznets",
-   "aliases": [
-    "kuznets"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Robert Lucas",
-   "aliases": [
-    "robert lucas jr",
-    "robert e lucas",
-    "lucas"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Arthur Pigou",
-   "aliases": [
-    "a c pigou",
-    "arthur cecil pigou",
-    "pigou"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "François Quesnay",
-   "aliases": [
-    "quesnay"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Fischer Black",
-   "aliases": [
-    "black"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Steve Hanke",
-   "aliases": [
-    "hanke"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Frédéric Bastiat",
-   "aliases": [
-    "bastiat"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Henry George",
-   "aliases": [
-    "george"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Mario Draghi",
-   "aliases": [
-    "draghi"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Christine Lagarde",
-   "aliases": [
-    "lagarde"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Paul Volcker",
-   "aliases": [
-    "volcker"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Raghuram Rajan",
-   "aliases": [
-    "raghu rajan",
-    "rajan"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Robert Reich",
-   "aliases": [
-    "reich"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Tyler Cowen",
-   "aliases": [
-    "cowen"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Emmanuel Saez",
-   "aliases": [
-    "saez"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Gabriel Zucman",
-   "aliases": [
-    "zucman"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Dani Rodrik",
-   "aliases": [
-    "rodrik"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Carmen Reinhart",
-   "aliases": [
-    "reinhart"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Olivier Blanchard",
-   "aliases": [
-    "blanchard"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Gita Gopinath",
-   "aliases": [
-    "gopinath"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Raj Chetty",
-   "aliases": [
-    "chetty"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Stephanie Kelton",
-   "aliases": [
-    "kelton"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Deirdre McCloskey",
-   "aliases": [
-    "donald mccloskey",
-    "mccloskey"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Anna Schwartz",
-   "aliases": [
-    "schwartz"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Michał Kalecki",
-   "aliases": [
-    "michael kalecki",
-    "kalecki"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Nicholas Kaldor",
-   "aliases": [
-    "kaldor"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Piero Sraffa",
-   "aliases": [
-    "sraffa"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "David Hume",
-   "aliases": [
-    "hume"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "John Law",
-   "aliases": [
-    "law"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Walter Bagehot",
-   "aliases": [
-    "bagehot"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "John von Neumann",
-   "aliases": [
-    "neumann",
-    "von neumann"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Mark Carney",
-   "aliases": [
-    "carney"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Muhammad Yunus",
-   "aliases": [
-    "yunus"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Burton Malkiel",
-   "aliases": [
-    "malkiel"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Benjamin Graham",
-   "aliases": [
-    "graham"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Jacob Viner",
-   "aliases": [
-    "viner"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "Stanley Fischer",
-   "aliases": [
-    "fischer"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "Valerie Ramey",
-   "aliases": [
-    "ramey"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "William Phillips",
-   "aliases": [
-    "bill phillips",
-    "a w phillips",
-    "alban william phillips",
-    "alban phillips",
-    "a w h phillips",
-    "phillips"
-   ],
-   "tier": "fattail",
-   "fact": "He built MONIAC, a machine that modelled the economy with coloured water flowing through tanks and pipes."
-  }
- ],
- "tail": [
-  "Robert C. Merton|robert merton|robert cox merton|merton",
-  "Wassily Leontief|wassily leontieff|leontieff|leontief",
-  "James Buchanan|james m buchanan|buchanan",
-  "George Akerlof|george a akerlof|ackerlof|akerlof",
-  "Michael Spence|spence",
-  "Robert Engle|robert f engle|engle",
-  "Clive Granger|clive w j granger|granger",
-  "Jean Tirole|tirole",
-  "Angus Deaton|deaton",
-  "David Card|card",
-  "William Nordhaus|william d nordhaus|nordhaus",
-  "Paul Romer|paul m romer",
-  "Abhijit Banerjee|abhijit v banerjee|banerji|banerjee",
-  "Michael Kremer|kremer",
-  "Alvin Roth|alvin e roth|al roth|roth",
-  "Lloyd Shapley|lloyd s shapley|shapley",
-  "Edmund Phelps|edmund s phelps|phelps",
-  "Vernon Smith|vernon l smith",
-  "Robert Mundell|robert a mundell|mundell",
-  "Simon Johnson|johnson",
-  "James A. Robinson|james robinson",
-  "Joel Mokyr|mokyr",
-  "Douglas Diamond|douglas w diamond",
-  "Christopher Sims|christopher a sims|chris sims|sims",
-  "Thomas Sargent|thomas j sargent|tom sargent|sargent",
-  "Thomas Schelling|thomas c schelling|schelling",
-  "James Heckman|james j heckman|heckman",
-  "Lars Peter Hansen|lars hansen",
-  "Gérard Debreu|debreu",
-  "George Stigler|george j stigler|stigler",
-  "Herbert Simon|herbert a simon|herb simon|simon",
-  "Ragnar Frisch|frisch",
-  "John Hicks|john r hicks|hicks",
-  "Gunnar Myrdal|karl gunnar myrdal|myrdal",
-  "Leonid Kantorovich|leonid v kantorovich|kantorovitch|kantorovich",
-  "Tjalling Koopmans|tjalling c koopmans|koopmans",
-  "James Meade|james e meade|meade",
-  "Bertil Ohlin|bertil g ohlin|ohlin",
-  "Arthur Lewis|w arthur lewis|william arthur lewis|sir arthur lewis|lewis",
-  "Theodore Schultz|theodore w schultz|ted schultz|schultz",
-  "Lawrence Klein|lawrence r klein|klein",
-  "Richard Stone|sir richard stone|j richard n stone|stone",
-  "Maurice Allais|allais",
-  "Trygve Haavelmo|haavelmo",
-  "Robert Fogel|robert w fogel|fogel",
-  "Douglass North|douglass c north|douglas north|north",
-  "John Harsanyi|john c harsanyi|harsanyi",
-  "Reinhard Selten|selten",
-  "James Mirrlees|james a mirrlees|mirlees|mirrlees",
-  "William Vickrey|william s vickrey|vickery|vickrey",
-  "Daniel McFadden|daniel l mcfadden|dan mcfadden|mcfadden",
-  "Robert Aumann|robert j aumann|aumann",
-  "Finn Kydland|finn e kydland|kydland",
-  "Edward Prescott|edward c prescott|ed prescott|prescott",
-  "Leonid Hurwicz|hurwicz",
-  "Eric Maskin|eric s maskin|maskin",
-  "Roger Myerson|roger b myerson|myerson",
-  "Oliver Williamson|oliver e williamson|williamson",
-  "Peter Diamond|peter a diamond",
-  "Dale Mortensen|dale t mortensen|mortensen",
-  "Christopher Pissarides|christopher a pissarides|chris pissarides|pissarides",
-  "Oliver Hart|oliver s d hart|hart",
-  "Bengt Holmström|bengt r holmstrom|holmstroem|holmström",
-  "Paul Milgrom|paul r milgrom|milgrom",
-  "Robert Wilson|robert b wilson|bob wilson|wilson",
-  "Joshua Angrist|joshua d angrist|josh angrist|angrist",
-  "Guido Imbens|guido w imbens|imbens",
-  "Philip Dybvig|philip h dybvig|phil dybvig|dybvig",
-  "Philippe Aghion|aghion",
-  "Peter Howitt|howitt",
-  "Robert E. Hall|robert hall|bob hall|hall",
-  "Michael Woodford|woodford",
-  "Jan Tinbergen|tinbergen",
-  "Thomas Philippon|philippon",
-  "Christina Romer",
-  "David Romer",
-  "Susan Athey|athey",
-  "Anne Robert Jacques Turgot|turgot|anne robert turgot",
-  "Antoine Augustin Cournot|augustin cournot|cournot",
-  "Francis Edgeworth|edgeworth|francis ysidro edgeworth",
-  "Knut Wicksell|wicksell",
-  "Eugen von Böhm-Bawerk|bohm bawerk|bawerk|boehm bawerk|von böhm-bawerk",
-  "Friedrich von Wieser|wieser|von wieser",
-  "Henry Hazlitt|hazlitt",
-  "John Bates Clark|clark",
-  "Frank Knight|knight",
-  "Harold Hotelling|hotelling",
-  "John Hobson|john a hobson|j a hobson|hobson",
-  "John Locke|locke",
-  "Ibn Khaldun",
-  "Aristotle",
-  "Nicole Oresme|oresme",
-  "William Petty|petty",
-  "Richard Cantillon|cantillon",
-  "Bernard Mandeville|mandeville",
-  "James Mill",
-  "Nassau Senior|nassau william senior|senior",
-  "Friedrich List",
-  "Johann Heinrich von Thünen|thunen|thuenen|von thünen",
-  "Rosa Luxemburg|luxemburg",
-  "Karl Polanyi|polanyi",
-  "Rudolf Hilferding|hilferding",
-  "Antonio Serra|serra",
-  "Thomas Mun|mun",
-  "Henry Thornton|thornton",
-  "Jeremy Bentham|bentham",
-  "Harriet Martineau|martineau",
-  "Mary Paley Marshall",
-  "Beatrice Webb",
-  "Sidney Webb",
-  "Werner Sombart|sombart",
-  "Gustav Schmoller|schmoller",
-  "Wesley Mitchell|wesley clair mitchell|mitchell",
-  "John R. Commons|john commons|commons",
-  "Clarence Ayres|ayres",
-  "Abba Lerner|lerner",
-  "Oskar Lange|lange",
-  "Roy Harrod|harrod",
-  "Evsey Domar|domar",
-  "Trevor Swan|swan",
-  "Frank Ramsey|ramsey",
-  "Dennis Robertson|robertson",
-  "Lionel Robbins|robbins",
-  "Austin Robinson",
-  "Ralph Hawtrey|hawtrey",
-  "Gottfried Haberler|haberler",
-  "Fritz Machlup|machlup",
-  "Oskar Morgenstern|morgenstern",
-  "George Dantzig|dantzig",
-  "Louis Bachelier|bachelier",
-  "Benoit Mandelbrot|mandelbrot",
-  "Alvin Hansen",
-  "Edward Chamberlin|chamberlin",
-  "Paul Sweezy|sweezy",
-  "Maurice Dobb|dobb",
-  "Ernest Mandel|mandel",
-  "Ernst Schumacher|e f schumacher|schumacher",
-  "Albert Hirschman|albert o hirschman|hirschman",
-  "Raúl Prebisch|prebisch",
-  "Hans Singer|singer",
-  "Walt Rostow|walt whitman rostow|w w rostow|rostow",
-  "Alexander Gerschenkron|gerschenkron",
-  "Nicholas Georgescu-Roegen|georgescu roegen",
-  "Herman Daly|daly",
-  "Kenneth Boulding|boulding",
-  "Mancur Olson|olson",
-  "Gordon Tullock|tullock",
-  "Armen Alchian|alchian",
-  "Harold Demsetz|demsetz",
-  "Aaron Director|director",
-  "Julian Simon",
-  "Israel Kirzner|kirzner",
-  "Hans-Hermann Hoppe|hoppe",
-  "Don Patinkin|patinkin",
-  "Zvi Griliches|griliches",
-  "Jacob Mincer|mincer",
-  "Jacob Marschak|marschak",
-  "Wilhelm Röpke|röpke",
-  "Walter Eucken|eucken",
-  "Ludwig Erhard|erhard",
-  "Luigi Pasinetti|pasinetti",
-  "János Kornai|kornai",
-  "Ariel Rubinstein|rubinstein",
-  "Matthew Rabin|rabin",
-  "Dan Ariely|ariely",
-  "Andrei Shleifer|shleifer",
-  "Lawrence Katz|katz",
-  "David Autor|autor",
-  "Emmanuel Farhi|farhi",
-  "Xavier Gabaix|gabaix",
-  "Matthew Gentzkow|gentzkow",
-  "Jesse Shapiro|shapiro",
-  "Emi Nakamura|nakamura",
-  "Jón Steinsson|steinsson",
-  "Melissa Dell|dell",
-  "Isaiah Andrews|andrews",
-  "Parag Pathak|pathak",
-  "Stefanie Stantcheva|stantcheva",
-  "Yuliy Sannikov|sannikov",
-  "Roland Fryer|fryer",
-  "Amy Finkelstein|finkelstein",
-  "Kevin Murphy|murphy",
-  "Edward Glaeser|ed glaeser|glaeser",
-  "Enrico Moretti|moretti",
-  "Janet Currie|currie",
-  "Alan Krueger|krueger",
-  "Orley Ashenfelter|ashenfelter",
-  "Richard Freeman|freeman",
-  "Claudia Sahm|sahm",
-  "Cecilia Rouse|rouse",
-  "Austan Goolsbee|goolsbee",
-  "Jason Furman|furman",
-  "Jared Bernstein",
-  "Glenn Hubbard|hubbard",
-  "Martin Feldstein|feldstein",
-  "Michael Boskin|boskin",
-  "Arthur Okun|arthur melvin okun|okun",
-  "Walter Heller|heller",
-  "John Cochrane|cochrane",
-  "John B. Taylor|john taylor|taylor",
-  "Michael Jensen|jensen",
-  "Stephen Ross|ross",
-  "Richard Roll|roll",
-  "Franklin Allen|allen",
-  "Kenneth French|ken french|french",
-  "John Lintner|lintner",
-  "Jack Treynor|treynor",
-  "Jan Mossin|mossin",
-  "Andrew Lo|lo",
-  "Lasse Heje Pedersen|lasse pedersen|pedersen",
-  "Luigi Zingales|zingales",
-  "Douglas Gale|gale",
-  "Nicholas Barberis|barberis",
-  "Hal Varian|varian",
-  "Maurice Obstfeld|obstfeld",
-  "Rudiger Dornbusch|rudi dornbusch|dornbusch",
-  "Charles Kindleberger|kindleberger",
-  "Barry Eichengreen|eichengreen",
-  "Niall Ferguson|ferguson",
-  "Robert Skidelsky|skidelsky",
-  "Adair Turner|turner",
-  "Mervyn King|king",
-  "Charles Goodhart|goodhart",
-  "Willem Buiter|buiter",
-  "Kazuo Ueda|ueda",
-  "Manmohan Singh|singh",
-  "Kaushik Basu|basu",
-  "Jagdish Bhagwati|bhagwati",
-  "Arvind Subramanian|subramanian",
-  "Utsa Patnaik",
-  "Prabhat Patnaik",
-  "B. R. Ambedkar|ambedkar",
-  "Montek Singh Ahluwalia|ahluwalia",
-  "Partha Dasgupta|dasgupta",
-  "Nicholas Stern|nick stern|stern",
-  "Anthony Atkinson|anthony barnes atkinson|tony atkinson|atkinson",
-  "Richard Layard|layard",
-  "John Kay|kay",
-  "Tim Harford|harford",
-  "Paul Collier|collier",
-  "William Easterly|easterly",
-  "Dambisa Moyo|moyo",
-  "Hernando de Soto|soto|de soto",
-  "Ngozi Okonjo-Iweala|okonjo-iweala",
-  "Justin Yifu Lin|justin lin|lin",
-  "Samir Amin|amin",
-  "Andre Gunder Frank",
-  "Immanuel Wallerstein|wallerstein",
-  "Richard Wolff|wolff",
-  "Michael Hudson|hudson",
-  "Steve Keen|keen",
-  "L. Randall Wray|randall wray|wray",
-  "Warren Mosler|mosler",
-  "Joseph Gagnon|gagnon",
-  "Branko Milanović|milanović",
-  "Richard Koo|koo",
-  "Mohamed El-Erian|el erian",
-  "Noreena Hertz|hertz",
-  "Kate Raworth|raworth",
-  "Robert Frank",
-  "Peter Bernstein",
-  "Michael Porter|porter",
-  "Richard Posner|posner",
-  "Sendhil Mullainathan|mullainathan",
-  "Michael Greenstone|greenstone",
-  "Silvana Tenreyro|tenreyro",
-  "Hélène Rey|rey",
-  "Kristin Forbes|forbes",
-  "Laura Tyson|tyson",
-  "Alice Rivlin|rivlin",
-  "Edith Penrose|penrose",
-  "Sadie Alexander|sadie tanner mossell alexander|alexander",
-  "Edith Abbott|abbott",
-  "Barbara Bergmann|bergmann",
-  "Irma Adelman|adelman",
-  "Juanita Kreps",
-  "Ester Boserup|boserup",
-  "Phyllis Deane|deane",
-  "John Roemer|roemer",
-  "Samuel Bowles|bowles",
-  "Herbert Gintis|gintis",
-  "Giovanni Dosi|dosi",
-  "Richard Nelson|nelson",
-  "Sidney Winter|winter",
-  "Ernst Fehr|fehr",
-  "George Loewenstein|loewenstein",
-  "David Laibson|laibson",
-  "Colin Camerer|camerer",
-  "Roy Radner|radner",
-  "David Kreps",
-  "Drew Fudenberg|fudenberg",
-  "Robert Gibbons|gibbons",
-  "Avinash Dixit|dixit",
-  "Alberto Alesina|alesina",
-  "Guido Tabellini|tabellini",
-  "Torsten Persson|persson",
-  "Robert Barro|barro",
-  "Xavier Sala-i-Martin|sala-i-martin",
-  "Charles Jones|jones",
-  "Nicholas Bloom|nick bloom|bloom",
-  "John List",
-  "Jeremy Siegel|siegel"
- ],
- "ambiguous": [
-  {
-   "text": "Hansen",
-   "answers": [
-    "lars-peter-hansen",
-    "alvin-hansen"
-   ]
-  },
-  {
-   "text": "List",
-   "answers": [
-    "friedrich-list",
-    "john-list"
-   ]
-  },
-  {
-   "text": "Webb",
-   "answers": [
-    "beatrice-webb",
-    "sidney-webb"
-   ]
-  },
-  {
-   "text": "Bernstein",
-   "answers": [
-    "jared-bernstein",
-    "peter-bernstein"
-   ]
-  },
-  {
-   "text": "Patnaik",
-   "answers": [
-    "utsa-patnaik",
-    "prabhat-patnaik"
-   ]
-  },
-  {
-   "text": "Frank",
-   "answers": [
-    "andre-gunder-frank",
-    "robert-frank"
-   ]
-  },
-  {
-   "text": "Kreps",
-   "answers": [
-    "juanita-kreps",
-    "david-kreps"
-   ]
-  },
-  {
-   "text": "Romer",
-   "answers": [
-    "paul-romer",
-    "christina-romer",
-    "david-romer"
-   ]
-  },
-  {
-   "text": "Robinson",
-   "answers": [
-    "joan-robinson",
-    "james-a-robinson"
-   ]
-  },
-  {
-   "text": "Diamond",
-   "answers": [
-    "peter-diamond",
-    "douglas-diamond"
-   ]
-  }
- ],
- "notes": "Head ranked by general fame and textbook citations. Includes all 101 Nobel laureates. Fat Tail fact sources: https://en.wikipedia.org/wiki/Phillips_Machine ; https://www.smithsonianmag.com/smart-news/computer-1949-runs-water-180953482/"
+  "id": "economist",
+  "slot": 5,
+  "text": "Name an economist.",
+  "label": "Economist",
+  "category": "People",
+  "scope": "Our list of about 430 recognised economists of any era, including every Nobel laureate.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 300,
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_economists",
+    "https://en.wikipedia.org/wiki/List_of_Nobel_Memorial_Prize_laureates_in_Economic_Sciences",
+    "https://en.wikipedia.org/wiki/MONIAC"
+  ],
+  "answers": [
+    {
+      "display": "Adam Smith",
+      "aliases": ["smith"],
+      "tier": "consensus"
+    },
+    {
+      "display": "John Maynard Keynes",
+      "aliases": ["keynes", "j m keynes", "maynard keynes"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Karl Marx",
+      "aliases": ["marx"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Milton Friedman",
+      "aliases": ["friedman"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Friedrich Hayek",
+      "aliases": ["F. A. Hayek", "von hayek", "Friedrich August von Hayek", "hayek"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Paul Krugman",
+      "aliases": ["krugman"],
+      "tier": "consensus"
+    },
+    {
+      "display": "David Ricardo",
+      "aliases": ["ricardo"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Thorstein Veblen",
+      "aliases": ["veblen"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Hyman Minsky",
+      "aliases": ["hyman p minsky", "minsky"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Thomas Malthus",
+      "aliases": ["thomas robert malthus", "malthus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "John Stuart Mill",
+      "aliases": ["j s mill", "mill"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Joseph Schumpeter",
+      "aliases": ["joseph a schumpeter", "schumpter", "shumpeter", "schumpeter"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alfred Marshall",
+      "aliases": ["marshall"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Thomas Piketty",
+      "aliases": ["picketty", "piketty"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Joseph Stiglitz",
+      "aliases": ["joseph e stiglitz", "stiglitz"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Paul Samuelson",
+      "aliases": ["paul a samuelson", "samuelson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Daniel Kahneman",
+      "aliases": ["kahnemann", "kahneman"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amartya Sen",
+      "aliases": ["sen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Richard Thaler",
+      "aliases": ["richard h thaler", "thaler"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Irving Fisher",
+      "aliases": ["fisher"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ben Bernanke",
+      "aliases": ["ben s bernanke", "bernake", "bernanke"],
+      "tier": "offindex"
+    },
+    {
+      "display": "John Nash",
+      "aliases": ["John Forbes Nash", "John Forbes Nash Jr", "John F. Nash", "nash jr", "nash"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Thomas Sowell",
+      "aliases": ["sowell"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Janet Yellen",
+      "aliases": ["yellen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vilfredo Pareto",
+      "aliases": ["pareto"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ludwig von Mises",
+      "aliases": ["von mises", "mises"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alan Greenspan",
+      "aliases": ["greenspan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "John Kenneth Galbraith",
+      "aliases": ["galbraith", "j k galbraith"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arthur Laffer",
+      "aliases": ["laffer", "art laffer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gary Becker",
+      "aliases": ["gary s becker", "becker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Robert Shiller",
+      "aliases": ["robert j shiller", "schiller", "robert schiller", "shiller"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jeffrey Sachs",
+      "aliases": ["jeff sachs", "sachs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Friedrich Engels",
+      "aliases": ["engels"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Murray Rothbard",
+      "aliases": ["rothbard"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Esther Duflo",
+      "aliases": ["duflo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Elinor Ostrom",
+      "aliases": ["ostrom"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Robert Solow",
+      "aliases": ["robert m solow", "solow"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kenneth Arrow",
+      "aliases": ["ken arrow", "kenneth j arrow", "arrow"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Harry Markowitz",
+      "aliases": ["harry m markowitz", "markovitz", "markowitz"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Franco Modigliani",
+      "aliases": ["modiglani", "modigliani"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ronald Coase",
+      "aliases": ["ronald h coase", "coase"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jean-Baptiste Say",
+      "aliases": ["say", "j b say"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Eugene Fama",
+      "aliases": ["eugene f fama", "fama"],
+      "tier": "edge"
+    },
+    {
+      "display": "Joan Robinson",
+      "tier": "edge"
+    },
+    {
+      "display": "Nouriel Roubini",
+      "aliases": ["dr doom", "roubini"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Léon Walras",
+      "aliases": ["walras"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carl Menger",
+      "aliases": ["menger"],
+      "tier": "edge"
+    },
+    {
+      "display": "William Stanley Jevons",
+      "aliases": ["jevons", "w s jevons"],
+      "tier": "edge"
+    },
+    {
+      "display": "Daron Acemoglu",
+      "aliases": ["acemoglou", "acemoglu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Claudia Goldin",
+      "aliases": ["goldin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ha-Joon Chang",
+      "aliases": ["chang"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mariana Mazzucato",
+      "aliases": ["mazzucato"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yanis Varoufakis",
+      "aliases": ["varoufakis"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Steven Levitt",
+      "aliases": ["steve levitt", "levitt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gregory Mankiw",
+      "aliases": ["n gregory mankiw", "greg mankiw", "mankiw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Larry Summers",
+      "aliases": ["lawrence summers", "lawrence h summers", "summers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kenneth Rogoff",
+      "aliases": ["ken rogoff", "rogoff"],
+      "tier": "edge"
+    },
+    {
+      "display": "William Sharpe",
+      "aliases": ["william f sharpe", "bill sharpe", "sharpe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Myron Scholes",
+      "aliases": ["scholes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Merton Miller",
+      "aliases": ["merton h miller", "miller"],
+      "tier": "edge"
+    },
+    {
+      "display": "James Tobin",
+      "aliases": ["tobin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Simon Kuznets",
+      "aliases": ["kuznets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robert Lucas",
+      "aliases": ["robert lucas jr", "robert e lucas", "lucas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arthur Pigou",
+      "aliases": ["a c pigou", "arthur cecil pigou", "pigou"],
+      "tier": "edge"
+    },
+    {
+      "display": "François Quesnay",
+      "aliases": ["quesnay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fischer Black",
+      "aliases": ["black"],
+      "tier": "edge"
+    },
+    {
+      "display": "Steve Hanke",
+      "aliases": ["hanke"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frédéric Bastiat",
+      "aliases": ["bastiat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Henry George",
+      "aliases": ["george"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mario Draghi",
+      "aliases": ["draghi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paul Volcker",
+      "aliases": ["volcker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Raghuram Rajan",
+      "aliases": ["raghu rajan", "rajan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robert Reich",
+      "aliases": ["reich"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tyler Cowen",
+      "aliases": ["cowen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Emmanuel Saez",
+      "aliases": ["saez"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gabriel Zucman",
+      "aliases": ["zucman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dani Rodrik",
+      "aliases": ["rodrik"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carmen Reinhart",
+      "aliases": ["reinhart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Olivier Blanchard",
+      "aliases": ["blanchard"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gita Gopinath",
+      "aliases": ["gopinath"],
+      "tier": "edge"
+    },
+    {
+      "display": "Raj Chetty",
+      "aliases": ["chetty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stephanie Kelton",
+      "aliases": ["kelton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Deirdre McCloskey",
+      "aliases": ["donald mccloskey", "mccloskey"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anna Schwartz",
+      "aliases": ["schwartz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Michał Kalecki",
+      "aliases": ["michael kalecki", "kalecki"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nicholas Kaldor",
+      "aliases": ["kaldor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Piero Sraffa",
+      "aliases": ["sraffa"],
+      "tier": "edge"
+    },
+    {
+      "display": "David Hume",
+      "aliases": ["hume"],
+      "tier": "edge"
+    },
+    {
+      "display": "John Law",
+      "aliases": ["law"],
+      "tier": "edge"
+    },
+    {
+      "display": "Walter Bagehot",
+      "aliases": ["bagehot"],
+      "tier": "edge"
+    },
+    {
+      "display": "John von Neumann",
+      "aliases": ["neumann", "von neumann"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mark Carney",
+      "aliases": ["carney"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Muhammad Yunus",
+      "aliases": ["yunus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Burton Malkiel",
+      "aliases": ["malkiel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Benjamin Graham",
+      "aliases": ["graham"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jacob Viner",
+      "aliases": ["viner"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Stanley Fischer",
+      "aliases": ["fischer"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Valerie Ramey",
+      "aliases": ["ramey"],
+      "noFuzzy": true
+    },
+    {
+      "display": "William Phillips",
+      "aliases": [
+        "bill phillips",
+        "a w phillips",
+        "alban william phillips",
+        "alban phillips",
+        "a w h phillips",
+        "phillips"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Antoine Augustin Cournot",
+      "aliases": ["augustin cournot", "cournot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mohamed El-Erian",
+      "aliases": ["el erian"],
+      "tier": "edge"
+    },
+    {
+      "display": "John B. Taylor",
+      "aliases": ["john taylor", "taylor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arthur Okun",
+      "aliases": ["arthur melvin okun", "okun"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frank Knight",
+      "aliases": ["knight"],
+      "tier": "edge"
+    },
+    {
+      "display": "Knut Wicksell",
+      "aliases": ["wicksell"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harold Hotelling",
+      "aliases": ["hotelling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dan Ariely",
+      "aliases": ["ariely"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tim Harford",
+      "aliases": ["harford"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wassily Leontief",
+      "aliases": ["wassily leontieff", "leontieff", "leontief"],
+      "tier": "edge"
+    },
+    {
+      "display": "George Akerlof",
+      "aliases": ["george a akerlof", "ackerlof", "akerlof"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robert Mundell",
+      "aliases": ["robert a mundell", "mundell"],
+      "tier": "edge"
+    },
+    {
+      "display": "Christina Romer",
+      "tier": "edge"
+    },
+    {
+      "display": "John Locke",
+      "aliases": ["locke"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aristotle",
+      "tier": "edge"
+    },
+    {
+      "display": "Robert C. Merton",
+      "aliases": ["robert merton", "robert cox merton", "merton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paul Romer",
+      "aliases": ["paul m romer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rosa Luxemburg",
+      "aliases": ["luxemburg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ibn Khaldun",
+      "tier": "edge"
+    },
+    {
+      "display": "Jeremy Bentham",
+      "aliases": ["bentham"],
+      "tier": "edge"
+    },
+    {
+      "display": "Javier Milei",
+      "aliases": ["milei"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Peter Navarro",
+      "aliases": ["navarro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nikolai Kondratiev",
+      "aliases": ["kondratieff", "kondratyev", "kondratiev"],
+      "tier": "edge"
+    },
+    {
+      "display": "Max Weber",
+      "aliases": ["weber"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alan Blinder",
+      "aliases": ["blinder"],
+      "tier": "edge"
+    },
+    {
+      "display": "William Baumol",
+      "aliases": ["baumol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Emily Oster",
+      "aliases": ["oster"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kevin Hassett",
+      "aliases": ["hassett"],
+      "tier": "edge"
+    },
+    {
+      "display": "Corrado Gini",
+      "aliases": ["gini"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jim O'Neill",
+      "aliases": ["o'neill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harriet Martineau",
+      "aliases": ["martineau"],
+      "tier": "fattail",
+      "fact": "Her 1830s short stories explaining economics sold 10,000 copies a month and outsold Charles Dickens."
+    }
+  ],
+  "tail": [
+    "James Buchanan|james m buchanan|buchanan",
+    "Michael Spence|spence",
+    "Robert Engle|robert f engle|engle",
+    "Clive Granger|clive w j granger|granger",
+    "Jean Tirole|tirole",
+    "Angus Deaton|deaton",
+    "David Card|card",
+    "William Nordhaus|william d nordhaus|nordhaus",
+    "Abhijit Banerjee|abhijit v banerjee|banerji|banerjee",
+    "Michael Kremer|kremer",
+    "Alvin Roth|alvin e roth|al roth|roth",
+    "Lloyd Shapley|lloyd s shapley|shapley",
+    "Edmund Phelps|edmund s phelps|phelps",
+    "Vernon Smith|vernon l smith",
+    "Simon Johnson|johnson",
+    "James A. Robinson|james robinson",
+    "Joel Mokyr|mokyr",
+    "Douglas Diamond|douglas w diamond",
+    "Christopher Sims|christopher a sims|chris sims|sims",
+    "Thomas Sargent|thomas j sargent|tom sargent|sargent",
+    "Thomas Schelling|thomas c schelling|schelling",
+    "James Heckman|james j heckman|heckman",
+    "Lars Peter Hansen|lars hansen",
+    "Gérard Debreu|debreu",
+    "George Stigler|george j stigler|stigler",
+    "Herbert Simon|herbert a simon|herb simon|simon",
+    "Ragnar Frisch|frisch",
+    "John Hicks|john r hicks|hicks",
+    "Gunnar Myrdal|karl gunnar myrdal|myrdal",
+    "Leonid Kantorovich|leonid v kantorovich|kantorovitch|kantorovich",
+    "Tjalling Koopmans|tjalling c koopmans|koopmans",
+    "James Meade|james e meade|meade",
+    "Bertil Ohlin|bertil g ohlin|ohlin",
+    "Arthur Lewis|w arthur lewis|william arthur lewis|sir arthur lewis|lewis",
+    "Theodore Schultz|theodore w schultz|ted schultz|schultz",
+    "Lawrence Klein|lawrence r klein|klein",
+    "Richard Stone|sir richard stone|j richard n stone|stone",
+    "Maurice Allais|allais",
+    "Trygve Haavelmo|haavelmo",
+    "Robert Fogel|robert w fogel|fogel",
+    "Douglass North|douglass c north|douglas north|north",
+    "John Harsanyi|john c harsanyi|harsanyi",
+    "Reinhard Selten|selten",
+    "James Mirrlees|james a mirrlees|mirlees|mirrlees",
+    "William Vickrey|william s vickrey|vickery|vickrey",
+    "Daniel McFadden|daniel l mcfadden|dan mcfadden|mcfadden",
+    "Robert Aumann|robert j aumann|aumann",
+    "Finn Kydland|finn e kydland|kydland",
+    "Edward Prescott|edward c prescott|ed prescott|prescott",
+    "Leonid Hurwicz|hurwicz",
+    "Eric Maskin|eric s maskin|maskin",
+    "Roger Myerson|roger b myerson|myerson",
+    "Oliver Williamson|oliver e williamson|williamson",
+    "Peter Diamond|peter a diamond",
+    "Dale Mortensen|dale t mortensen|mortensen",
+    "Christopher Pissarides|christopher a pissarides|chris pissarides|pissarides",
+    "Oliver Hart|oliver s d hart|hart",
+    "Bengt Holmström|bengt r holmstrom|holmstroem|holmström",
+    "Paul Milgrom|paul r milgrom|milgrom",
+    "Robert Wilson|robert b wilson|bob wilson|wilson",
+    "Joshua Angrist|joshua d angrist|josh angrist|angrist",
+    "Guido Imbens|guido w imbens|imbens",
+    "Philip Dybvig|philip h dybvig|phil dybvig|dybvig",
+    "Philippe Aghion|aghion",
+    "Peter Howitt|howitt",
+    "Robert E. Hall|robert hall|bob hall|hall",
+    "Michael Woodford|woodford",
+    "Jan Tinbergen|tinbergen",
+    "Thomas Philippon|philippon",
+    "David Romer",
+    "Susan Athey|athey",
+    "Anne Robert Jacques Turgot|turgot|anne robert turgot",
+    "Francis Edgeworth|edgeworth|francis ysidro edgeworth",
+    "Eugen von Böhm-Bawerk|bohm bawerk|bawerk|boehm bawerk|von böhm-bawerk",
+    "Friedrich von Wieser|wieser|von wieser",
+    "Henry Hazlitt|hazlitt",
+    "John Bates Clark|clark",
+    "John Hobson|john a hobson|j a hobson|hobson",
+    "Nicole Oresme|oresme",
+    "William Petty|petty",
+    "Richard Cantillon|cantillon",
+    "Bernard Mandeville|mandeville",
+    "James Mill",
+    "Nassau Senior|nassau william senior|senior",
+    "Friedrich List",
+    "Johann Heinrich von Thünen|thunen|thuenen|von thünen",
+    "Karl Polanyi|polanyi",
+    "Rudolf Hilferding|hilferding",
+    "Antonio Serra|serra",
+    "Thomas Mun|mun",
+    "Henry Thornton|thornton",
+    "Mary Paley Marshall",
+    "Beatrice Webb",
+    "Sidney Webb",
+    "Werner Sombart|sombart",
+    "Gustav Schmoller|schmoller",
+    "Wesley Mitchell|wesley clair mitchell|mitchell",
+    "John R. Commons|john commons|commons",
+    "Clarence Ayres|ayres",
+    "Abba Lerner|lerner",
+    "Oskar Lange|lange",
+    "Roy Harrod|harrod",
+    "Evsey Domar|domar",
+    "Trevor Swan|swan",
+    "Frank Ramsey|ramsey",
+    "Dennis Robertson|robertson",
+    "Lionel Robbins|robbins",
+    "Austin Robinson",
+    "Ralph Hawtrey|hawtrey",
+    "Gottfried Haberler|haberler",
+    "Fritz Machlup|machlup",
+    "Oskar Morgenstern|morgenstern",
+    "George Dantzig|dantzig",
+    "Louis Bachelier|bachelier",
+    "Benoit Mandelbrot|mandelbrot",
+    "Alvin Hansen",
+    "Edward Chamberlin|chamberlin",
+    "Paul Sweezy|sweezy",
+    "Maurice Dobb|dobb",
+    "Ernest Mandel|mandel",
+    "Ernst Schumacher|e f schumacher|schumacher",
+    "Albert Hirschman|albert o hirschman|hirschman",
+    "Raúl Prebisch|prebisch",
+    "Hans Singer|singer",
+    "Walt Rostow|walt whitman rostow|w w rostow|rostow",
+    "Alexander Gerschenkron|gerschenkron",
+    "Nicholas Georgescu-Roegen|georgescu roegen",
+    "Herman Daly|daly",
+    "Kenneth Boulding|boulding",
+    "Mancur Olson|olson",
+    "Gordon Tullock|tullock",
+    "Armen Alchian|alchian",
+    "Harold Demsetz|demsetz",
+    "Aaron Director|director",
+    "Julian Simon",
+    "Israel Kirzner|kirzner",
+    "Hans-Hermann Hoppe|hoppe",
+    "Don Patinkin|patinkin",
+    "Zvi Griliches|griliches",
+    "Jacob Mincer|mincer",
+    "Jacob Marschak|marschak",
+    "Wilhelm Röpke|röpke",
+    "Walter Eucken|eucken",
+    "Ludwig Erhard|erhard",
+    "Luigi Pasinetti|pasinetti",
+    "János Kornai|kornai",
+    "Ariel Rubinstein|rubinstein",
+    "Matthew Rabin|rabin",
+    "Andrei Shleifer|shleifer",
+    "Lawrence Katz|katz",
+    "David Autor|autor",
+    "Emmanuel Farhi|farhi",
+    "Xavier Gabaix|gabaix",
+    "Matthew Gentzkow|gentzkow",
+    "Jesse Shapiro|shapiro",
+    "Emi Nakamura|nakamura",
+    "Jón Steinsson|steinsson",
+    "Melissa Dell|dell",
+    "Isaiah Andrews|andrews",
+    "Parag Pathak|pathak",
+    "Stefanie Stantcheva|stantcheva",
+    "Yuliy Sannikov|sannikov",
+    "Roland Fryer|fryer",
+    "Amy Finkelstein|finkelstein",
+    "Kevin Murphy|murphy",
+    "Edward Glaeser|ed glaeser|glaeser",
+    "Enrico Moretti|moretti",
+    "Janet Currie|currie",
+    "Alan Krueger|krueger",
+    "Orley Ashenfelter|ashenfelter",
+    "Richard Freeman|freeman",
+    "Claudia Sahm|sahm",
+    "Cecilia Rouse|rouse",
+    "Austan Goolsbee|goolsbee",
+    "Jason Furman|furman",
+    "Jared Bernstein",
+    "Glenn Hubbard|hubbard",
+    "Martin Feldstein|feldstein",
+    "Michael Boskin|boskin",
+    "Walter Heller|heller",
+    "John Cochrane|cochrane",
+    "Michael Jensen|jensen",
+    "Stephen Ross|ross",
+    "Richard Roll|roll",
+    "Franklin Allen|allen",
+    "Kenneth French|ken french|french",
+    "John Lintner|lintner",
+    "Jack Treynor|treynor",
+    "Jan Mossin|mossin",
+    "Andrew Lo|lo",
+    "Lasse Heje Pedersen|lasse pedersen|pedersen",
+    "Luigi Zingales|zingales",
+    "Douglas Gale|gale",
+    "Nicholas Barberis|barberis",
+    "Hal Varian|varian",
+    "Maurice Obstfeld|obstfeld",
+    "Rudiger Dornbusch|rudi dornbusch|dornbusch",
+    "Charles Kindleberger|kindleberger",
+    "Barry Eichengreen|eichengreen",
+    "Robert Skidelsky|skidelsky",
+    "Adair Turner|turner",
+    "Mervyn King|king",
+    "Charles Goodhart|goodhart",
+    "Willem Buiter|buiter",
+    "Kazuo Ueda|ueda",
+    "Manmohan Singh|singh",
+    "Kaushik Basu|basu",
+    "Jagdish Bhagwati|bhagwati",
+    "Arvind Subramanian|subramanian",
+    "Utsa Patnaik",
+    "Prabhat Patnaik",
+    "B. R. Ambedkar|ambedkar",
+    "Montek Singh Ahluwalia|ahluwalia",
+    "Partha Dasgupta|dasgupta",
+    "Nicholas Stern|nick stern|stern",
+    "Anthony Atkinson|anthony barnes atkinson|tony atkinson|atkinson",
+    "Richard Layard|layard",
+    "John Kay|kay",
+    "Paul Collier|collier",
+    "William Easterly|easterly",
+    "Dambisa Moyo|moyo",
+    "Hernando de Soto|soto|de soto",
+    "Ngozi Okonjo-Iweala|okonjo-iweala",
+    "Justin Yifu Lin|justin lin|lin",
+    "Samir Amin|amin",
+    "Andre Gunder Frank",
+    "Richard Wolff|wolff",
+    "Michael Hudson|hudson",
+    "Steve Keen|keen",
+    "L. Randall Wray|randall wray|wray",
+    "Warren Mosler|mosler",
+    "Joseph Gagnon|gagnon",
+    "Branko Milanović|milanović",
+    "Richard Koo|koo",
+    "Noreena Hertz|hertz",
+    "Kate Raworth|raworth",
+    "Robert Frank",
+    "Peter Bernstein",
+    "Michael Porter|porter",
+    "Richard Posner|posner",
+    "Sendhil Mullainathan|mullainathan",
+    "Michael Greenstone|greenstone",
+    "Silvana Tenreyro|tenreyro",
+    "Hélène Rey|rey",
+    "Kristin Forbes|forbes",
+    "Laura Tyson|tyson",
+    "Alice Rivlin|rivlin",
+    "Edith Penrose|penrose",
+    "Sadie Alexander|sadie tanner mossell alexander|alexander",
+    "Edith Abbott|abbott",
+    "Barbara Bergmann|bergmann",
+    "Irma Adelman|adelman",
+    "Juanita Kreps",
+    "Ester Boserup|boserup",
+    "Phyllis Deane|deane",
+    "John Roemer|roemer",
+    "Samuel Bowles|bowles",
+    "Herbert Gintis|gintis",
+    "Giovanni Dosi|dosi",
+    "Richard Nelson|nelson",
+    "Sidney Winter|winter",
+    "Ernst Fehr|fehr",
+    "George Loewenstein|loewenstein",
+    "David Laibson|laibson",
+    "Colin Camerer|camerer",
+    "Roy Radner|radner",
+    "David Kreps",
+    "Drew Fudenberg|fudenberg",
+    "Robert Gibbons|gibbons",
+    "Avinash Dixit|dixit",
+    "Alberto Alesina|alesina",
+    "Guido Tabellini|tabellini",
+    "Torsten Persson|persson",
+    "Robert Barro|barro",
+    "Xavier Sala-i-Martin|sala-i-martin",
+    "Charles Jones|jones",
+    "Nicholas Bloom|nick bloom|bloom",
+    "John List",
+    "Jeremy Siegel|siegel",
+    "Ernst Engel",
+    "Paul Douglas|douglas",
+    "Eli Heckscher|heckscher",
+    "Robert Triffin|triffin",
+    "Stephen Miran|miran",
+    "Judy Shelton|shelton",
+    "Jan Hatzius|hatzius",
+    "Ed Yardeni|edward yardeni|yardeni",
+    "Torsten Slok|slok",
+    "Stephen Roach|roach",
+    "David Rosenberg|rosenberg",
+    "Justin Wolfers|wolfers",
+    "Betsey Stevenson|stevenson",
+    "Bryan Caplan|caplan",
+    "Alex Tabarrok|tabarrok",
+    "Robert J. Gordon|robert gordon|gordon",
+    "Lael Brainard|brainard",
+    "Lisa Cook|cook",
+    "Christopher Waller|waller",
+    "Haruhiko Kuroda|kuroda",
+    "Isabel Schnabel|schnabel",
+    "Philip Lane|lane",
+    "Pierre-Joseph Proudhon|proudhon",
+    "Jean Charles Léonard de Sismondi|sismondi",
+    "Silvio Gesell|gesell",
+    "Robert Giffen|giffen",
+    "Kelvin Lancaster|lancaster",
+    "Tibor Scitovsky|scitovsky",
+    "Wolfgang Stolper|stolper",
+    "Elhanan Helpman|helpman",
+    "Gene Grossman|grossman",
+    "Marc Melitz|melitz",
+    "Nancy Folbre|folbre",
+    "Ricardo Hausmann|hausmann",
+    "Ricardo Reis|reis",
+    "Andy Haldane|andrew haldane|haldane",
+    "Walter Williams|walter e williams|williams",
+    "Ann Pettifor|pettifor",
+    "Stephen Moore|moore",
+    "Simon Newcomb|newcomb"
+  ],
+  "ambiguous": [
+    {
+      "text": "Hansen",
+      "answers": ["lars-peter-hansen", "alvin-hansen"]
+    },
+    {
+      "text": "List",
+      "answers": ["friedrich-list", "john-list"]
+    },
+    {
+      "text": "Webb",
+      "answers": ["beatrice-webb", "sidney-webb"]
+    },
+    {
+      "text": "Bernstein",
+      "answers": ["jared-bernstein", "peter-bernstein"]
+    },
+    {
+      "text": "Patnaik",
+      "answers": ["utsa-patnaik", "prabhat-patnaik"]
+    },
+    {
+      "text": "Frank",
+      "answers": ["andre-gunder-frank", "robert-frank"]
+    },
+    {
+      "text": "Kreps",
+      "answers": ["juanita-kreps", "david-kreps"]
+    },
+    {
+      "text": "Romer",
+      "answers": ["paul-romer", "christina-romer", "david-romer"]
+    },
+    {
+      "text": "Robinson",
+      "answers": ["joan-robinson", "james-a-robinson"]
+    },
+    {
+      "text": "Diamond",
+      "answers": ["peter-diamond", "douglas-diamond"]
+    }
+  ],
+  "notes": "Head ranked by general fame and textbook citations. Includes all 101 Nobel laureates. Fat Tail fact sources: https://en.wikipedia.org/wiki/Phillips_Machine ; https://www.smithsonianmag.com/smart-news/computer-1949-runs-water-180953482/ Christine Lagarde (a lawyer) and Peter Schiff are left out on purpose. Fat Tail fact sources: https://en.wikipedia.org/wiki/Harriet_Martineau ; https://branchcollective.org/?p=1643"
 }

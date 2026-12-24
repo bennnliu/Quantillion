@@ -1,1065 +1,945 @@
 {
- "id": "stock-index",
- "slot": 3,
- "text": "Name a stock market index.",
- "label": "Stock index",
- "category": "Indices",
- "scope": "Published equity indices from any country, as of 30 Nov 2026. Not funds or ETFs.",
- "asOf": "2026-11-30",
- "difficulty": 1,
- "target": 150,
- "strip": {
-  "prefix": [],
-  "suffix": [
-   "index",
-   "indices",
-   "share index",
-   "all share index",
-   "composite index"
-  ]
- },
- "sources": [
-  "https://en.wikipedia.org/wiki/List_of_stock_market_indices",
-  "https://en-academic.com/dic.nsf/enwiki/114492",
-  "https://topforeignstocks.com/indices/",
-  "https://au.finance.yahoo.com/markets/world-indices/",
-  "https://en.wikipedia.org/wiki/Vancouver_Stock_Exchange"
- ],
- "answers": [
-  {
-   "display": "S&P 500",
-   "aliases": [
-    "s&p",
-    "sp500",
-    "spx",
-    "s and p",
-    "sp 500",
-    "s p 500",
-    "snp 500",
-    "snp",
-    "gspc",
-    "standard and poors 500"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Dow Jones Industrial Average",
-   "aliases": [
-    "dow jones",
-    "dow",
-    "djia",
-    "the dow",
-    "dow 30",
-    "dow jones 30",
-    "dji",
-    "dow jones index"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Nasdaq Composite",
-   "aliases": [
-    "nasdaq",
-    "ixic"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "FTSE 100",
-   "aliases": [
-    "ftse",
-    "footsie",
-    "ukx",
-    "ftse100"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Nikkei 225",
-   "aliases": [
-    "nikkei",
-    "nikkei225",
-    "n225"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "DAX",
-   "aliases": [
-    "dax 40",
-    "gdaxi",
-    "dax 30"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Hang Seng",
-   "aliases": [
-    "hsi",
-    "hang seng index"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "VIX",
-   "aliases": [
-    "cboe volatility index",
-    "fear index",
-    "fear gauge",
-    "volatility index"
-   ],
-   "tier": "crowded"
-  },
-  {
-   "display": "Nasdaq-100",
-   "aliases": [
-    "ndx",
-    "nasdaq 100",
-    "qqq index"
-   ],
-   "tier": "crowded"
-  },
-  {
-   "display": "CAC 40",
-   "aliases": [
-    "cac"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Russell 2000",
-   "aliases": [
-    "rut",
-    "russell",
-    "russel 2000",
-    "russel"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "EURO STOXX 50",
-   "aliases": [
-    "eurostoxx",
-    "euro stoxx",
-    "sx5e",
-    "eurostoxx 50"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "NIFTY 50",
-   "aliases": [
-    "nifty",
-    "cnx nifty",
-    "s&p cnx nifty"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "BSE SENSEX",
-   "aliases": [
-    "sensex",
-    "bombay sensex"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "KOSPI",
-   "aliases": [
-    "kospi composite"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "SSE Composite",
-   "aliases": [
-    "shanghai composite",
-    "shanghai",
-    "sse"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "CSI 300",
-   "aliases": [
-    "csi300",
-    "hs300"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "MSCI World",
-   "aliases": [
-    "msci"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "IBEX 35",
-   "aliases": [
-    "ibex"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "S&P/TSX Composite",
-   "aliases": [
-    "tsx",
-    "tsx composite",
-    "toronto stock exchange",
-    "s&p tsx"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "S&P/ASX 200",
-   "aliases": [
-    "asx",
-    "asx 200",
-    "asx200"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "TOPIX",
-   "aliases": [
-    "tokyo stock price"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "STOXX Europe 600",
-   "aliases": [
-    "stoxx 600",
-    "stoxx",
-    "sxxp"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Russell 1000",
-   "tier": "offindex"
-  },
-  {
-   "display": "Russell 3000",
-   "tier": "offindex"
-  },
-  {
-   "display": "FTSE 250",
-   "aliases": [
-    "ftse250"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Bovespa",
-   "aliases": [
-    "ibovespa",
-    "ibov"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "FTSE MIB",
-   "aliases": [
-    "mib",
-    "s&p mib",
-    "mib30"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "SMI",
-   "aliases": [
-    "swiss market",
-    "swiss market index"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "AEX",
-   "aliases": [
-    "amsterdam exchange"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "BEL 20",
-   "aliases": [
-    "bel20"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "ATX",
-   "aliases": [
-    "austrian traded index"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "OMX Stockholm 30",
-   "aliases": [
-    "omxs30",
-    "omx",
-    "omx30"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "OMX Copenhagen 25",
-   "aliases": [
-    "omxc25",
-    "omx copenhagen 20",
-    "omxc20"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "OMX Helsinki 25",
-   "aliases": [
-    "omxh25"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "MERVAL",
-   "aliases": [
-    "s&p merval"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "IPC",
-   "aliases": [
-    "mexbol",
-    "indice de precios y cotizaciones"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "TAIEX",
-   "aliases": [
-    "twse",
-    "taiwan weighted",
-    "tsec"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Straits Times",
-   "aliases": [
-    "sti",
-    "straits times index"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "TA-35",
-   "aliases": [
-    "ta35",
-    "ta-25",
-    "ta 25"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "BIST 100",
-   "aliases": [
-    "xu100",
-    "ise 100",
-    "borsa istanbul 100"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "WIG20",
-   "aliases": [
-    "wig 20"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "MSCI Emerging Markets",
-   "aliases": [
-    "msci em",
-    "emerging markets index"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "MSCI EAFE",
-   "aliases": [
-    "eafe"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "FTSE All-World",
-   "aliases": [
-    "ftse all world"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Wilshire 5000",
-   "aliases": [
-    "wilshire",
-    "ft wilshire 5000"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "S&P 100",
-   "aliases": [
-    "oex"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "S&P MidCap 400",
-   "aliases": [
-    "s&p 400"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "S&P SmallCap 600",
-   "aliases": [
-    "s&p 600"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "FTSE All-Share",
-   "aliases": [
-    "ftse all share"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Dow Jones Transportation Average",
-   "aliases": [
-    "dow transports",
-    "djta"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Dow Jones Utility Average",
-   "aliases": [
-    "dow utilities",
-    "djua"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "NYSE Composite",
-   "aliases": [
-    "nyse",
-    "nya"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Philadelphia Semiconductor",
-   "aliases": [
-    "sox",
-    "phlx semiconductor"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "MOEX Russia",
-   "aliases": [
-    "moex",
-    "micex"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "RTS",
-   "aliases": [
-    "rtsi"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Tadawul All Share",
-   "aliases": [
-    "tasi",
-    "tadawul"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "PSEi",
-   "aliases": [
-    "psei composite",
-    "pse composite"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "SET Index",
-   "aliases": [
-    "set",
-    "set50"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "VN-Index",
-   "aliases": [
-    "vn index",
-    "vnindex"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Jakarta Composite",
-   "aliases": [
-    "idx composite",
-    "jci",
-    "ihsg"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "FTSE Bursa Malaysia KLCI",
-   "aliases": [
-    "klci",
-    "kuala lumpur composite",
-    "bursa malaysia"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "KSE 100",
-   "aliases": [
-    "karachi 100",
-    "kse100"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "JSE Top 40",
-   "aliases": [
-    "jse",
-    "top 40",
-    "jse all share"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "EGX 30",
-   "aliases": [
-    "egx",
-    "case 30"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "SZSE Component",
-   "aliases": [
-    "shenzhen component",
-    "shenzhen",
-    "szse"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "MSCI ACWI",
-   "aliases": [
-    "acwi",
-    "all country world index"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "S&P 1500",
-   "tier": "edge"
-  },
-  {
-   "display": "Vancouver Index",
-   "aliases": [
-    "vancouver stock exchange index",
-    "vse index",
-    "vse",
-    "vancouver stock exchange",
-    "vancouver"
-   ],
-   "tier": "fattail",
-   "fact": "Truncating instead of rounding sent it from 1000 to about 525 in under two years; the fix lifted it to about 1099."
-  },
-  {
-   "display": "Dow Jones Composite Average",
-   "aliases": [
-    "dow composite"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "FTSE 350",
-   "tier": "edge"
-  },
-  {
-   "display": "Value Line Composite",
-   "aliases": [
-    "value line"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "S&P/TSX 60",
-   "aliases": [
-    "tsx 60"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "ALL ORDINARIES",
-   "aliases": [
-    "all ords",
-    "aord"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "S&P/NZX 50",
-   "aliases": [
-    "nzx 50",
-    "nzx",
-    "nzsx50"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Hang Seng China Enterprises",
-   "aliases": [
-    "hscei",
-    "h shares"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Hang Seng Tech",
-   "aliases": [
-    "hstech"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "STAR 50",
-   "aliases": [
-    "sse star 50",
-    "star market 50"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "ChiNext",
-   "aliases": [
-    "chinext price"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "KOSDAQ",
-   "tier": "edge"
-  },
-  {
-   "display": "Nifty Bank",
-   "aliases": [
-    "bank nifty",
-    "banknifty"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "QE Index",
-   "aliases": [
-    "qatar exchange",
-    "dsm 200",
-    "qe general"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "DFM General",
-   "aliases": [
-    "dfm",
-    "dubai financial market"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "MASI",
-   "aliases": [
-    "moroccan all shares"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "NGX All-Share",
-   "aliases": [
-    "nse all share",
-    "nigeria all share",
-    "ngx asi"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "MDAX",
-   "tier": "edge"
-  },
-  {
-   "display": "SDAX",
-   "tier": "edge"
-  },
-  {
-   "display": "TecDAX",
-   "tier": "edge"
-  },
-  {
-   "display": "Swiss Performance Index",
-   "aliases": [
-    "spi"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "PX",
-   "aliases": [
-    "px 50",
-    "prague px"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "BUX",
-   "tier": "edge"
-  },
-  {
-   "display": "BET",
-   "aliases": [
-    "bet 10",
-    "bucharest exchange trading"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "SOFIX",
-   "tier": "edge"
-  },
-  {
-   "display": "CROBEX",
-   "tier": "edge"
-  },
-  {
-   "display": "Amman General",
-   "aliases": [
-    "ase general",
-    "ase weighted"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "OSEAX",
-   "aliases": [
-    "oslo all share"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "OMX Riga",
-   "aliases": [
-    "omxrgi"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "OMX Vilnius",
-   "aliases": [
-    "omxvgi",
-    "nasdaq vilnius"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "Athens General",
-   "aliases": [
-    "athex composite",
-    "asex",
-    "athens composite"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "S&P/BVL Lima 25",
-   "aliases": [
-    "isbvl"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "TTSE Composite",
-   "aliases": [
-    "trinidad composite"
-   ],
-   "noFuzzy": true
-  }
- ],
- "tail": [
-  "Dow Jones Global Titans 50|global titans",
-  "The Global Dow",
-  "Dow Jones U.S. Total Market|dow jones total market",
-  "Wilshire 4500",
-  "S&P Global 100",
-  "S&P Global 1200",
-  "S&P Europe 350",
-  "S&P Asia 50",
-  "S&P Latin America 40",
-  "S&P Completion",
-  "S&P 500 Growth",
-  "S&P 500 Value",
-  "S&P 500 Equal Weight|equal weight s&p",
-  "S&P 500 Dividend Aristocrats|dividend aristocrats",
-  "S&P Global BMI|s&p bmi",
-  "MSCI Europe",
-  "MSCI Japan",
-  "MSCI China",
-  "MSCI USA",
-  "MSCI Frontier Markets|msci frontier",
-  "MSCI KLD 400 Social|domini social",
-  "FTSE SmallCap",
-  "FTSE Fledgling",
-  "FTSE AIM All-Share|aim all share|ftse aim",
-  "FTSE AIM 100",
-  "FT 30|ft30|ft ordinary share",
-  "FTSE Global 100",
-  "FTSE Eurotop 100",
-  "FTSEurofirst 300|eurofirst 300",
-  "FTSEurofirst 80",
-  "FTSE4Good",
-  "FTSE techMARK|techmark",
-  "FTSE China A50|china a50|a50",
-  "FTSE Italia All-Share",
-  "FTSE Global All Cap",
-  "FTSE Emerging",
-  "OTCM QX ADR 30",
-  "Russell Top 200",
-  "Russell Midcap",
-  "Russell 2500",
-  "Russell Microcap",
-  "Russell 1000 Growth",
-  "Russell 1000 Value",
-  "Russell 2000 Growth",
-  "Russell 2000 Value",
-  "Russell 3000 Growth",
-  "Russell 3000 Value",
-  "Russell Global",
-  "NYSE American Composite|amex composite|xax",
-  "NYSE Arca Major Market|major market index|xmi",
-  "Amex Oil",
-  "Arca Gold BUGS|hui",
-  "Philadelphia Gold and Silver|xau index",
-  "KBW Bank|bkx",
-  "Nasdaq Financial-100",
-  "Nasdaq Biotechnology|nbi",
-  "CRSP US Total Market|crsp",
-  "CBOE S&P 500 BuyWrite|bxm",
-  "CBOE Nasdaq-100 Volatility|vxn",
-  "VSTOXX|v2tx",
-  "India VIX",
-  "Nikkei Stock Average Volatility|nikkei vi",
-  "MarketGrader",
-  "Barron's 400",
-  "IBD 50",
-  "DJ Sustainability|dow jones sustainability",
-  "BBC Global 30",
-  "S&P/TSX Venture Composite|tsxv|tsx venture",
-  "CSE Composite|canadian securities exchange composite",
-  "S&P/ASX 50|asx 50",
-  "S&P/ASX 300|asx 300",
-  "S&P/ASX 20",
-  "TOPIX Core 30",
-  "TOPIX 100",
-  "Nikkei 400|jpx nikkei 400",
-  "Nikkei 500",
-  "JASDAQ",
-  "Tokyo Mothers|mothers",
-  "Hang Seng MidCap 50",
-  "SSE 50|sse50",
-  "SSE 180",
-  "SZSE 100",
-  "SZSE 300",
-  "CSI 100",
-  "CSI 500",
-  "CSI 1000",
-  "CSI All Share",
-  "KOSPI 200",
-  "KRX 100",
-  "Taiwan 50|ftse twse taiwan 50",
-  "TPEx",
-  "Nifty Next 50|nifty junior",
-  "Nifty 100",
-  "Nifty 500",
-  "Nifty IT",
-  "Nifty Midcap 100",
-  "BSE 100",
-  "BSE 200",
-  "BSE 500",
-  "BSE Midcap",
-  "BSE Smallcap",
-  "BSE Bankex|bankex",
-  "DSEX|dhaka stock exchange broad",
-  "DS30|dse 30",
-  "All Share Price Index|aspi|colombo all share",
-  "S&P Sri Lanka 20|sl20",
-  "NEPSE|nepal stock exchange",
-  "MSE Top 20|mongolia top 20",
-  "LSX Composite|laos composite",
-  "CSX Index|cambodia securities",
-  "MYANPIX",
-  "KSE 30|kse30",
-  "KSE All Share",
-  "LQ45|lq 45",
-  "Jakarta Islamic|jii",
-  "HNX Index|hnx|hastc",
-  "VN30",
-  "MAI Index|mai",
-  "PSE All Shares",
-  "TA-125|ta125|ta 100|tase 100",
-  "TA-90",
-  "Tadawul MT30|mt30",
-  "MSM 30|muscat|msx 30",
-  "FTSE ADX General|adx|adx general|abu dhabi general",
-  "Bahrain All Share|bahrain",
-  "Boursa Kuwait All Share|kuwait premier market",
-  "BLOM Stock|blom",
-  "Al-Quds|al quds|palestine exchange",
-  "TEDPIX|tehran price index",
-  "ISX 60|iraq stock exchange",
-  "MADEX",
-  "CFG 25",
-  "TUNINDEX|tunis",
-  "EGX 70",
-  "EGX 100",
-  "Nairobi All Share|nasi",
-  "NSE 20 Share|nairobi 20",
-  "NSE 25",
-  "NGX 30",
-  "GSE Composite|ghana composite",
-  "DSE All Share|dar es salaam all share",
-  "USE All Share|uganda all share",
-  "East Africa 20|ea 20",
-  "LuSE All Share|lusaka all share",
-  "MSE All Share|malawi all share",
-  "BSE DCI|botswana domestic company index|dci",
-  "NSX Overall|namibia overall|ftse namibia overall",
-  "ZSE All Share|zimbabwe industrial",
-  "SEMDEX|semdex mauritius",
-  "SEM-10",
-  "BRVM Composite|brvm",
-  "BRVM 10|brvm 30",
-  "FTSE/JSE All Share",
-  "FTSE/JSE Mid Cap",
-  "NEMAX 50",
-  "HDAX",
-  "CDAX",
-  "DivDAX",
-  "Prime All Share",
-  "CAC Next 20",
-  "SBF 120",
-  "SBF 250",
-  "CAC All-Tradable",
-  "CAC Mid 60",
-  "Euronext 100|n100",
-  "Next 150",
-  "AMX|amsterdam midcap",
-  "AScX",
-  "BEL Mid",
-  "BEL Small",
-  "PSI|psi 20|psi geral",
-  "ISEQ 20",
-  "ISEQ All Share|iseq|iseq overall",
-  "LuxX",
-  "MSE Index|malta stock exchange",
-  "SMIM|smi mid",
-  "SMI Expanded",
-  "Swiss Leader Index|sli",
-  "UBS 100",
-  "OBX",
-  "OSEBX|oslo benchmark",
-  "OMX Stockholm All-Share|omxspi|omx stockholm pi",
-  "OMX Nordic 40|omxn40",
-  "OMX Iceland 15|omxi15",
-  "OMX Iceland 8|omxi8|omxi10",
-  "OMX Tallinn|omxtgi",
-  "OMX Baltic 10|baltic 10",
-  "IGBM|madrid general|madx",
-  "FTSE Italia Mid Cap",
-  "FTSE Italia STAR",
-  "MIBTel",
-  "FTSE/ATHEX Large Cap|athex 25",
-  "CySE General",
-  "FTSE/CySE 20",
-  "SAX|slovak share index",
-  "BUMIX",
-  "CETOP|cetop 20",
-  "WIG|wig all share",
-  "mWIG40",
-  "sWIG80",
-  "BET-TR",
-  "BET-FI",
-  "BG40|bg tr30",
-  "CROBIS",
-  "BELEX15",
-  "BELEXline",
-  "SBITOP|sbi top|sbi 20",
-  "SASX-10",
-  "BIFX",
-  "BIRS",
-  "FIRS",
-  "ERS10",
-  "MBI10",
-  "MNSE10|moste",
-  "ALBIX",
-  "KASE",
-  "UZSE Composite|tashkent",
-  "PFTS",
-  "UX Index|ukrainian exchange",
-  "MOEX 10",
-  "RTX",
-  "EVM Composite",
-  "IBrX 100|ibrx",
-  "IBrX 50",
-  "IGC",
-  "IEE",
-  "IBrA",
-  "SMLL|small cap bovespa",
-  "IDIV",
-  "IPSA|s&p ipsa",
-  "IGPA",
-  "MSCI COLCAP|colcap",
-  "IGBC",
-  "S&P/BVL Peru General|bvl|igbvl|lima general",
-  "IBC|ibvc|caracas general|bursatil caracas",
-  "ECUINDEX|ecuador",
-  "BVPSI|panama",
-  "JSE Market Index|jamaica market index",
-  "BSX Index|bermuda",
-  "FTSE BIVA|biva",
-  "Bloomberg World|world index bloomberg",
-  "Bloomberg European 500|bloomberg 500",
-  "Morningstar US Market",
-  "Nasdaq Golden Dragon China|golden dragon",
-  "Nasdaq Global Select",
-  "NASDAQ OMX 100",
-  "STOXX Europe 50|sx5p",
-  "STOXX Global 1800"
- ],
- "ambiguous": [],
- "notes": "Head ranked by global prominence: tracked assets and media coverage (judgement). Fat Tail fact: https://en.wikipedia.org/wiki/Vancouver_Stock_Exchange and https://nolongerset.com/vse-rounding-in-vba/."
+  "id": "stock-index",
+  "slot": 3,
+  "text": "Name a stock market index.",
+  "label": "Stock index",
+  "category": "Indices",
+  "scope": "Published equity indices from any country, as of 30 Nov 2026. Not funds or ETFs.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 150,
+  "strip": {
+    "prefix": [],
+    "suffix": ["index", "indices", "share index", "all share index", "composite index"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_stock_market_indices",
+    "https://en-academic.com/dic.nsf/enwiki/114492",
+    "https://topforeignstocks.com/indices/",
+    "https://au.finance.yahoo.com/markets/world-indices/",
+    "https://en.wikipedia.org/wiki/Vancouver_Stock_Exchange"
+  ],
+  "answers": [
+    {
+      "display": "S&P 500",
+      "aliases": [
+        "s&p",
+        "sp500",
+        "spx",
+        "snp 500",
+        "snp",
+        "gspc",
+        "standard and poors 500",
+        "standard and poors",
+        "spy",
+        "us500",
+        "inx"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Dow Jones Industrial Average",
+      "aliases": [
+        "dow jones",
+        "dow",
+        "djia",
+        "the dow",
+        "dow 30",
+        "dow jones 30",
+        "dji",
+        "dow jones index",
+        "dow jones industrial",
+        "dow industrials",
+        "us30",
+        "industrial average"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Nasdaq Composite",
+      "aliases": ["nasdaq", "ixic", "comp", "nasdaq comp", "nasdaq stock market"],
+      "tier": "consensus"
+    },
+    {
+      "display": "FTSE 100",
+      "aliases": ["ftse", "footsie", "ukx", "uk100", "financial times stock exchange 100"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Nikkei 225",
+      "aliases": ["nikkei", "n225", "jp225", "nikkei stock average", "nky", "japan 225"],
+      "tier": "consensus"
+    },
+    {
+      "display": "DAX",
+      "aliases": ["dax 40", "gdaxi", "dax 30", "ger40", "germany 40", "deutscher aktienindex", "dax index"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Hang Seng",
+      "aliases": ["hsi", "hang seng index", "hk50", "hong kong 50", "hang seng 50"],
+      "tier": "consensus"
+    },
+    {
+      "display": "VIX",
+      "aliases": ["cboe volatility index", "fear index", "fear gauge", "volatility index", "vix index", "cboe vix"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Nasdaq-100",
+      "aliases": ["ndx", "qqq index", "us100", "nas100", "nasdaq top 100"],
+      "tier": "crowded"
+    },
+    {
+      "display": "CAC 40",
+      "aliases": ["cac", "fra40", "france 40", "px1"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Russell 2000",
+      "aliases": ["rut", "russell", "russel 2000", "russel", "russell 2k", "us2000"],
+      "tier": "offindex"
+    },
+    {
+      "display": "EURO STOXX 50",
+      "aliases": ["eurostoxx", "sx5e", "stoxx 50", "eu50", "euro 50", "estoxx 50"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NIFTY 50",
+      "aliases": ["nifty", "cnx nifty", "s&p cnx nifty", "nse 50", "nifty fifty"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BSE SENSEX",
+      "aliases": ["sensex", "bombay sensex", "bse 30", "bse", "sensex 30", "s&p bse sensex"],
+      "tier": "offindex"
+    },
+    {
+      "display": "KOSPI",
+      "aliases": ["kospi composite", "korea composite stock price", "kospi index"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SSE Composite",
+      "aliases": [
+        "shanghai composite",
+        "shanghai",
+        "sse",
+        "shcomp",
+        "shanghai stock exchange",
+        "shanghai se composite",
+        "china composite"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "CSI 300",
+      "aliases": ["hs300", "shanghai shenzhen 300", "csi", "china 300"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MSCI World",
+      "aliases": ["msci", "msci global"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IBEX 35",
+      "aliases": ["ibex", "spain 35", "esp35"],
+      "tier": "offindex"
+    },
+    {
+      "display": "S&P/TSX Composite",
+      "aliases": [
+        "tsx",
+        "tsx composite",
+        "toronto stock exchange",
+        "s&p tsx",
+        "toronto",
+        "canada tsx",
+        "toronto composite",
+        "gsptse"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "S&P/ASX 200",
+      "aliases": ["asx", "asx 200", "australia 200", "aus200", "axjo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TOPIX",
+      "aliases": ["tokyo stock price"],
+      "tier": "offindex"
+    },
+    {
+      "display": "STOXX Europe 600",
+      "aliases": ["stoxx 600", "stoxx", "sxxp", "europe 600", "euro stoxx 600"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Russell 1000",
+      "tier": "offindex"
+    },
+    {
+      "display": "Russell 3000",
+      "tier": "offindex"
+    },
+    {
+      "display": "FTSE 250",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bovespa",
+      "aliases": ["ibovespa", "ibov", "bovespa index", "brazil 60"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FTSE MIB",
+      "aliases": ["mib", "s&p mib", "mib30", "ita40", "italy 40", "milan", "borsa italiana"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SMI",
+      "aliases": ["swiss market", "swiss market index", "swiss index", "smi 20"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AEX",
+      "aliases": ["amsterdam exchange", "aex 25", "amsterdam", "dutch aex"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IPC",
+      "aliases": ["mexbol", "indice de precios y cotizaciones", "ipc mexico", "s&p bmv ipc", "bmv ipc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TAIEX",
+      "aliases": ["twse", "taiwan weighted", "tsec", "taiwan stock exchange", "taiwan capitalization weighted"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Straits Times",
+      "aliases": ["sti", "straits times index", "ftse straits times", "singapore straits times"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BIST 100",
+      "aliases": ["xu100", "ise 100", "borsa istanbul 100", "bist", "istanbul 100"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MSCI Emerging Markets",
+      "aliases": ["msci em", "emerging markets index"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wilshire 5000",
+      "aliases": ["wilshire", "ft wilshire 5000", "wilshire 5000 total market"],
+      "tier": "offindex"
+    },
+    {
+      "display": "S&P 100",
+      "aliases": ["oex"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NYSE Composite",
+      "aliases": ["nyse", "nya"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tadawul All Share",
+      "aliases": ["tasi", "tadawul", "saudi all share"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SZSE Component",
+      "aliases": ["shenzhen component", "shenzhen", "szse"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BEL 20",
+      "tier": "edge"
+    },
+    {
+      "display": "ATX",
+      "aliases": ["austrian traded index"],
+      "tier": "edge"
+    },
+    {
+      "display": "OMX Stockholm 30",
+      "aliases": ["omxs30", "omx", "omx30", "stockholm 30", "sweden 30"],
+      "tier": "edge"
+    },
+    {
+      "display": "OMX Copenhagen 25",
+      "aliases": ["omxc25", "omx copenhagen 20", "omxc20"],
+      "tier": "edge"
+    },
+    {
+      "display": "OMX Helsinki 25",
+      "aliases": ["omxh25"],
+      "tier": "edge"
+    },
+    {
+      "display": "MERVAL",
+      "aliases": ["s&p merval"],
+      "tier": "edge"
+    },
+    {
+      "display": "TA-35",
+      "aliases": ["ta 25", "tel aviv 35", "tel aviv 25", "tase"],
+      "tier": "edge"
+    },
+    {
+      "display": "WIG20",
+      "tier": "edge"
+    },
+    {
+      "display": "MSCI EAFE",
+      "aliases": ["eafe"],
+      "tier": "edge"
+    },
+    {
+      "display": "FTSE All-World",
+      "tier": "edge"
+    },
+    {
+      "display": "S&P MidCap 400",
+      "aliases": ["s&p 400"],
+      "tier": "edge"
+    },
+    {
+      "display": "S&P SmallCap 600",
+      "aliases": ["s&p 600"],
+      "tier": "edge"
+    },
+    {
+      "display": "FTSE All-Share",
+      "tier": "edge"
+    },
+    {
+      "display": "Dow Jones Transportation Average",
+      "aliases": ["dow transports", "djta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dow Jones Utility Average",
+      "aliases": ["dow utilities", "djua"],
+      "tier": "edge"
+    },
+    {
+      "display": "Philadelphia Semiconductor",
+      "aliases": ["sox", "phlx semiconductor", "semiconductor index", "phlx sox", "semiconductor"],
+      "tier": "edge"
+    },
+    {
+      "display": "MOEX Russia",
+      "aliases": ["moex", "micex", "imoex", "moscow exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "RTS",
+      "aliases": ["rtsi"],
+      "tier": "edge"
+    },
+    {
+      "display": "PSEi",
+      "aliases": ["psei composite", "pse composite", "philippine stock exchange", "philippines composite"],
+      "tier": "edge"
+    },
+    {
+      "display": "SET Index",
+      "aliases": ["set"],
+      "tier": "edge"
+    },
+    {
+      "display": "VN-Index",
+      "tier": "edge"
+    },
+    {
+      "display": "Jakarta Composite",
+      "aliases": ["idx composite", "jci", "ihsg", "jakarta", "idx"],
+      "tier": "edge"
+    },
+    {
+      "display": "FTSE Bursa Malaysia KLCI",
+      "aliases": ["klci", "kuala lumpur composite", "bursa malaysia"],
+      "tier": "edge"
+    },
+    {
+      "display": "KSE 100",
+      "aliases": ["karachi 100"],
+      "tier": "edge"
+    },
+    {
+      "display": "JSE Top 40",
+      "aliases": ["top 40", "ftse jse top 40", "south africa top 40"],
+      "tier": "edge"
+    },
+    {
+      "display": "EGX 30",
+      "aliases": ["egx", "case 30"],
+      "tier": "edge"
+    },
+    {
+      "display": "MSCI ACWI",
+      "aliases": ["acwi", "all country world index"],
+      "tier": "edge"
+    },
+    {
+      "display": "S&P 1500",
+      "aliases": ["s&p composite 1500"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dow Jones Composite Average",
+      "aliases": ["dow composite"],
+      "tier": "edge"
+    },
+    {
+      "display": "FTSE 350",
+      "tier": "edge"
+    },
+    {
+      "display": "Value Line Composite",
+      "aliases": ["value line"],
+      "tier": "edge"
+    },
+    {
+      "display": "S&P/TSX 60",
+      "aliases": ["tsx 60"],
+      "tier": "edge"
+    },
+    {
+      "display": "ALL ORDINARIES",
+      "aliases": ["all ords", "aord"],
+      "tier": "edge"
+    },
+    {
+      "display": "S&P/NZX 50",
+      "aliases": ["nzx 50", "nzx", "nzsx50"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hang Seng China Enterprises",
+      "aliases": ["hscei", "h shares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hang Seng Tech",
+      "aliases": ["hstech"],
+      "tier": "edge"
+    },
+    {
+      "display": "STAR 50",
+      "aliases": ["sse star 50", "star market 50"],
+      "tier": "edge"
+    },
+    {
+      "display": "ChiNext",
+      "aliases": ["chinext price"],
+      "tier": "edge"
+    },
+    {
+      "display": "KOSDAQ",
+      "tier": "edge"
+    },
+    {
+      "display": "Nifty Bank",
+      "aliases": ["bank nifty"],
+      "tier": "edge"
+    },
+    {
+      "display": "QE Index",
+      "aliases": ["qatar exchange", "dsm 200", "qe general"],
+      "tier": "edge"
+    },
+    {
+      "display": "DFM General",
+      "aliases": ["dfm", "dubai financial market"],
+      "tier": "edge"
+    },
+    {
+      "display": "MASI",
+      "aliases": ["moroccan all shares"],
+      "tier": "edge"
+    },
+    {
+      "display": "NGX All-Share",
+      "aliases": ["nse all share", "nigeria all share", "ngx asi"],
+      "tier": "edge"
+    },
+    {
+      "display": "MDAX",
+      "tier": "edge"
+    },
+    {
+      "display": "SDAX",
+      "tier": "edge"
+    },
+    {
+      "display": "TecDAX",
+      "tier": "edge"
+    },
+    {
+      "display": "Swiss Performance Index",
+      "aliases": ["spi"],
+      "tier": "edge"
+    },
+    {
+      "display": "PX",
+      "aliases": ["px 50", "prague px"],
+      "tier": "edge"
+    },
+    {
+      "display": "BUX",
+      "tier": "edge"
+    },
+    {
+      "display": "BET",
+      "aliases": ["bet 10", "bucharest exchange trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "SOFIX",
+      "tier": "edge"
+    },
+    {
+      "display": "CROBEX",
+      "tier": "edge"
+    },
+    {
+      "display": "Athens General",
+      "aliases": ["athex composite", "asex", "athens composite"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "S&P 500 Equal Weight",
+      "aliases": ["equal weight s&p"],
+      "tier": "edge"
+    },
+    {
+      "display": "S&P 500 Dividend Aristocrats",
+      "aliases": ["dividend aristocrats"],
+      "tier": "edge"
+    },
+    {
+      "display": "MSCI Europe",
+      "tier": "edge"
+    },
+    {
+      "display": "MSCI Japan",
+      "tier": "edge"
+    },
+    {
+      "display": "MSCI China",
+      "tier": "edge"
+    },
+    {
+      "display": "MSCI USA",
+      "tier": "edge"
+    },
+    {
+      "display": "FT 30",
+      "aliases": ["ft ordinary share"],
+      "tier": "edge"
+    },
+    {
+      "display": "FTSE China A50",
+      "aliases": ["china a50", "a50"],
+      "tier": "edge"
+    },
+    {
+      "display": "Russell Midcap",
+      "tier": "edge"
+    },
+    {
+      "display": "Russell 2500",
+      "tier": "edge"
+    },
+    {
+      "display": "Russell 1000 Growth",
+      "tier": "edge"
+    },
+    {
+      "display": "Russell 1000 Value",
+      "tier": "edge"
+    },
+    {
+      "display": "KBW Bank",
+      "aliases": ["bkx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nasdaq Biotechnology",
+      "aliases": ["nbi"],
+      "tier": "edge"
+    },
+    {
+      "display": "VSTOXX",
+      "aliases": ["v2tx"],
+      "tier": "edge"
+    },
+    {
+      "display": "India VIX",
+      "tier": "edge"
+    },
+    {
+      "display": "SSE 50",
+      "tier": "edge"
+    },
+    {
+      "display": "CSI 500",
+      "tier": "edge"
+    },
+    {
+      "display": "KOSPI 200",
+      "tier": "edge"
+    },
+    {
+      "display": "PSI",
+      "aliases": ["psi 20", "psi geral"],
+      "tier": "edge"
+    },
+    {
+      "display": "ISEQ All Share",
+      "aliases": ["iseq", "iseq overall"],
+      "tier": "edge"
+    },
+    {
+      "display": "OSEBX",
+      "aliases": ["oslo benchmark"],
+      "tier": "edge"
+    },
+    {
+      "display": "WIG",
+      "aliases": ["wig all share"],
+      "tier": "edge"
+    },
+    {
+      "display": "IPSA",
+      "aliases": ["s&p ipsa"],
+      "tier": "edge"
+    },
+    {
+      "display": "STOXX Europe 50",
+      "aliases": ["sx5p"],
+      "tier": "edge"
+    },
+    {
+      "display": "MSCI Asia Pacific",
+      "aliases": ["msci apac"],
+      "tier": "edge"
+    },
+    {
+      "display": "MSCI AC Asia ex Japan",
+      "aliases": ["msci asia ex japan"],
+      "tier": "edge"
+    },
+    {
+      "display": "FTSE/JSE All Share",
+      "aliases": ["jse", "jse all share", "jalsh", "alsi", "johannesburg all share"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vancouver Index",
+      "aliases": ["vancouver stock exchange index", "vse index", "vse", "vancouver stock exchange", "vancouver"],
+      "tier": "fattail",
+      "fact": "Truncating instead of rounding sent it from 1000 to about 525 in under two years; the fix lifted it to about 1099."
+    },
+    {
+      "display": "Amman General",
+      "aliases": ["ase general", "ase weighted"],
+      "noFuzzy": true
+    },
+    {
+      "display": "OSEAX",
+      "aliases": ["oslo all share"],
+      "noFuzzy": true
+    },
+    {
+      "display": "OMX Riga",
+      "aliases": ["omxrgi"],
+      "noFuzzy": true
+    },
+    {
+      "display": "OMX Vilnius",
+      "aliases": ["omxvgi", "nasdaq vilnius"],
+      "noFuzzy": true
+    },
+    {
+      "display": "S&P/BVL Lima 25",
+      "aliases": ["isbvl"],
+      "noFuzzy": true
+    },
+    {
+      "display": "TTSE Composite",
+      "aliases": ["trinidad composite"],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Dow Jones Global Titans 50|global titans",
+    "The Global Dow",
+    "Dow Jones U.S. Total Market|dow jones total market",
+    "Wilshire 4500",
+    "S&P Global 100",
+    "S&P Global 1200",
+    "S&P Europe 350",
+    "S&P Asia 50",
+    "S&P Latin America 40",
+    "S&P Completion",
+    "S&P 500 Growth",
+    "S&P 500 Value",
+    "S&P Global BMI|s&p bmi",
+    "MSCI Frontier Markets|msci frontier",
+    "MSCI KLD 400 Social|domini social",
+    "FTSE SmallCap",
+    "FTSE Fledgling",
+    "FTSE AIM All-Share|aim all share|ftse aim",
+    "FTSE AIM 100",
+    "FTSE Eurotop 100",
+    "FTSEurofirst 300|eurofirst 300",
+    "FTSEurofirst 80",
+    "FTSE4Good",
+    "FTSE techMARK|techmark",
+    "FTSE Italia All-Share",
+    "FTSE Global All Cap",
+    "FTSE Emerging",
+    "OTCM QX ADR 30",
+    "Russell Top 200",
+    "Russell Microcap",
+    "Russell 2000 Growth",
+    "Russell 2000 Value",
+    "Russell 3000 Growth",
+    "Russell 3000 Value",
+    "Russell Global",
+    "NYSE American Composite|amex composite|xax|amex|nyse american",
+    "NYSE Arca Major Market|major market index|xmi",
+    "Amex Oil",
+    "Arca Gold BUGS|hui",
+    "Philadelphia Gold and Silver|xau index",
+    "Nasdaq Financial-100",
+    "CRSP US Total Market|crsp",
+    "CBOE S&P 500 BuyWrite|bxm",
+    "CBOE Nasdaq-100 Volatility|vxn",
+    "Nikkei Stock Average Volatility|nikkei vi",
+    "Barron's 400|barrons",
+    "IBD 50",
+    "DJ Sustainability|dow jones sustainability",
+    "BBC Global 30",
+    "S&P/TSX Venture Composite|tsxv|tsx venture",
+    "CSE Composite|canadian securities exchange composite",
+    "S&P/ASX 50|asx 50",
+    "S&P/ASX 300|asx 300",
+    "S&P/ASX 20",
+    "TOPIX Core 30",
+    "TOPIX 100",
+    "Nikkei 400|jpx nikkei 400",
+    "Nikkei 500",
+    "JASDAQ",
+    "Tokyo Mothers|mothers",
+    "Hang Seng MidCap 50",
+    "SSE 180",
+    "SZSE 100",
+    "SZSE 300",
+    "CSI 100",
+    "CSI 1000",
+    "CSI All Share",
+    "KRX 100",
+    "Taiwan 50|ftse twse taiwan 50",
+    "TPEx",
+    "Nifty Next 50|nifty junior",
+    "Nifty 100",
+    "Nifty 500",
+    "Nifty IT",
+    "Nifty Midcap 100",
+    "BSE 100",
+    "BSE 200",
+    "BSE 500",
+    "BSE Midcap",
+    "BSE Smallcap",
+    "BSE Bankex|bankex",
+    "DSEX|dhaka stock exchange broad",
+    "DS30|dse 30",
+    "All Share Price Index|aspi|colombo all share",
+    "S&P Sri Lanka 20|sl20",
+    "NEPSE|nepal stock exchange",
+    "MSE Top 20|mongolia top 20",
+    "LSX Composite|laos composite",
+    "CSX Index|cambodia securities",
+    "MYANPIX",
+    "KSE 30",
+    "KSE All Share",
+    "LQ45",
+    "Jakarta Islamic|jii",
+    "HNX Index|hnx|hastc",
+    "VN30",
+    "MAI Index|mai",
+    "PSE All Shares",
+    "TA-125|ta 100|tase 100",
+    "TA-90",
+    "Tadawul MT30|mt30",
+    "MSM 30|muscat|msx 30",
+    "FTSE ADX General|adx|adx general|abu dhabi general",
+    "Bahrain All Share|bahrain",
+    "Boursa Kuwait All Share|kuwait|kuwait all share",
+    "BLOM Stock|blom",
+    "Al-Quds|palestine exchange",
+    "TEDPIX|tehran price index",
+    "ISX 60|iraq stock exchange",
+    "MADEX",
+    "CFG 25",
+    "TUNINDEX|tunis",
+    "EGX 70",
+    "EGX 100",
+    "Nairobi All Share|nasi",
+    "NSE 20 Share|nairobi 20",
+    "NSE 25",
+    "NGX 30",
+    "GSE Composite|ghana composite",
+    "DSE All Share|dar es salaam all share",
+    "USE All Share|uganda all share",
+    "East African Exchanges 20 Share|ea 20|eae 20|east africa 20",
+    "LuSE All Share|lusaka all share",
+    "MSE All Share|malawi all share",
+    "BSE DCI|botswana domestic company index|dci",
+    "NSX Overall|namibia overall|ftse namibia overall",
+    "ZSE All Share|zimbabwe industrial",
+    "SEMDEX|semdex mauritius",
+    "SEM-10",
+    "BRVM Composite|brvm",
+    "BRVM 10|brvm 30",
+    "FTSE/JSE Mid Cap",
+    "NEMAX 50",
+    "HDAX",
+    "CDAX",
+    "DivDAX",
+    "Prime All Share",
+    "CAC Next 20",
+    "SBF 120",
+    "SBF 250",
+    "CAC All-Tradable",
+    "CAC Mid 60",
+    "Euronext 100|n100",
+    "Next 150",
+    "AMX|amsterdam midcap",
+    "AScX",
+    "BEL Mid",
+    "BEL Small",
+    "ISEQ 20",
+    "LuxX",
+    "MSE Index|malta stock exchange",
+    "SMIM|smi mid",
+    "SMI Expanded",
+    "Swiss Leader Index|sli",
+    "UBS 100",
+    "OBX",
+    "OMX Stockholm All-Share|omxspi|omx stockholm pi",
+    "OMX Nordic 40|omxn40",
+    "OMX Iceland 15|omxi15",
+    "OMX Iceland 8|omxi8|omxi10",
+    "OMX Tallinn|omxtgi",
+    "OMX Baltic 10|baltic 10",
+    "IGBM|madrid general|madx",
+    "FTSE Italia Mid Cap",
+    "FTSE Italia STAR",
+    "MIBTel",
+    "FTSE/ATHEX Large Cap|athex 25",
+    "CySE General",
+    "FTSE/CySE 20",
+    "SAX|slovak share index",
+    "BUMIX",
+    "CETOP|cetop 20",
+    "mWIG40",
+    "sWIG80",
+    "BET-TR",
+    "BET-FI",
+    "BG40|bg tr30",
+    "BELEX15",
+    "BELEXline",
+    "SBITOP|sbi 20",
+    "SASX-10",
+    "BIFX",
+    "BIRS",
+    "FIRS",
+    "ERS10",
+    "MBI10",
+    "MNSE10|moste",
+    "ALBIX",
+    "KASE",
+    "UZSE Composite|tashkent",
+    "PFTS",
+    "UX Index|ukrainian exchange",
+    "MOEX 10",
+    "RTX",
+    "IBrX 100|ibrx",
+    "IBrX 50",
+    "IGC",
+    "IEE",
+    "IBrA",
+    "SMLL|small cap bovespa",
+    "IDIV",
+    "IGPA",
+    "MSCI COLCAP|colcap",
+    "IGBC",
+    "S&P/BVL Peru General|bvl|igbvl|lima general",
+    "IBC|ibvc|caracas general|bursatil caracas",
+    "ECUINDEX|ecuador",
+    "BVPSI|panama",
+    "JSE Market Index|jamaica market index",
+    "BSX Index|bermuda",
+    "FTSE BIVA|biva",
+    "Bloomberg World|world index bloomberg",
+    "Bloomberg European 500|bloomberg 500",
+    "Morningstar US Market",
+    "Nasdaq Golden Dragon China|golden dragon",
+    "Nasdaq Global Select",
+    "NASDAQ OMX 100",
+    "STOXX Global 1800",
+    "SET50",
+    "NYSE FANG+|fang+|fang plus|faang",
+    "Dow Jones Islamic Market|dow jones islamic",
+    "FTSE Developed|ftse developed markets",
+    "FTSE Nareit|nareit",
+    "MSCI Pacific",
+    "MSCI India",
+    "MSCI United Kingdom|msci uk",
+    "MSCI Korea",
+    "MSCI Brazil",
+    "MSCI World ex USA",
+    "S&P 500 Low Volatility",
+    "S&P 500 ESG",
+    "S&P Global Clean Energy",
+    "Nasdaq Next Generation 100|nasdaq next gen 100",
+    "TOPIX 500",
+    "Hang Seng Composite",
+    "Russell Top 50",
+    "NYSE US 100",
+    "NYSE Arca Biotechnology|btk",
+    "NYSE Arca Airline|xal",
+    "KBW Regional Banking|krx banking",
+    "DAX 50 ESG",
+    "CAC Small",
+    "Nifty Smallcap 100|nifty smallcap",
+    "Cboe SKEW|skew",
+    "VVIX|vix of vix",
+    "VXD|cboe djia volatility",
+    "RVX|russell 2000 volatility",
+    "Nasdaq Bank",
+    "Dow Jones U.S. Completion Total Stock Market|dow jones completion",
+    "S&P 500 Information Technology|s&p technology",
+    "S&P 500 Pure Growth",
+    "S&P 500 Pure Value",
+    "Milanka Price Index|milanka",
+    "EURO STOXX Banks|sx7e",
+    "STOXX Europe 600 Banks|sx7p",
+    "MSCI Emerging Markets Asia|msci em asia"
+  ],
+  "ambiguous": [],
+  "notes": "Head ranked by global prominence: tracked assets and media coverage (judgement). Fat Tail fact: https://en.wikipedia.org/wiki/Vancouver_Stock_Exchange and https://nolongerset.com/vse-rounding-in-vba/."
 }

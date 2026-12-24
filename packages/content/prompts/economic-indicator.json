@@ -1,677 +1,944 @@
 {
- "id": "economic-indicator",
- "slot": 3,
- "text": "Name an economic indicator or data release.",
- "label": "Economic indicator",
- "category": "Macro",
- "scope": "Statistics and surveys that markets watch, from any country. Country prefixes are ignored: US CPI is CPI.",
- "asOf": "2026-11-30",
- "difficulty": 2,
- "target": 130,
- "strip": {
-  "prefix": [
-   "us",
-   "u s",
-   "uk",
-   "u k",
-   "eurozone",
-   "euro area",
-   "china",
-   "chinese",
-   "german",
-   "germany",
-   "japan",
-   "japanese",
-   "american"
+  "id": "economic-indicator",
+  "slot": 3,
+  "text": "Name an economic indicator or data release.",
+  "label": "Economic indicator",
+  "category": "Macro",
+  "scope": "Statistics and surveys that markets watch, from any country. Country prefixes are ignored: US CPI is CPI.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 130,
+  "strip": {
+    "prefix": [
+      "us",
+      "u s",
+      "uk",
+      "u k",
+      "eurozone",
+      "euro area",
+      "china",
+      "chinese",
+      "german",
+      "germany",
+      "japan",
+      "japanese",
+      "american",
+      "canada",
+      "canadian",
+      "australia",
+      "australian",
+      "uk's",
+      "eu",
+      "european",
+      "british",
+      "swiss",
+      "india",
+      "indian",
+      "monthly",
+      "weekly",
+      "quarterly",
+      "annual"
+    ],
+    "suffix": [
+      "index",
+      "report",
+      "survey",
+      "data",
+      "figures",
+      "numbers",
+      "statistics",
+      "stats",
+      "release",
+      "reading",
+      "indicator",
+      "level",
+      "levels"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Economic_indicator",
+    "https://en.wikipedia.org/wiki/Men%27s_underwear_index",
+    "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+    "https://fortune.com/2023/02/15/alan-greenspan-mens-underwear-index-us-economy-inflation/"
   ],
-  "suffix": [
-   "index",
-   "report",
-   "survey",
-   "data",
-   "figures",
-   "numbers"
+  "ambiguous": [],
+  "notes": "Head ranked by market-moving prominence on economic calendars. \"Term spread\" and \"TED spread\" are a typo apart but are different real spreads, so both stay. Fat Tail fact: https://en.wikipedia.org/wiki/Men%27s_underwear_index and https://fortune.com/2023/02/15/alan-greenspan-mens-underwear-index-us-economy-inflation/",
+  "answers": [
+    {
+      "display": "Gross domestic product",
+      "aliases": [
+        "gdp",
+        "gdp growth",
+        "economic growth",
+        "gdp growth rate",
+        "growth",
+        "growth rate",
+        "gross domestic product growth"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Consumer Price Index",
+      "aliases": [
+        "cpi",
+        "inflation",
+        "inflation rate",
+        "consumer inflation",
+        "cpi inflation",
+        "consumer prices",
+        "headline inflation",
+        "headline cpi",
+        "inflation data",
+        "prices"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Unemployment rate",
+      "aliases": ["unemployment", "jobless rate", "joblessness", "u3", "unemployment numbers"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Nonfarm payrolls",
+      "aliases": [
+        "nfp",
+        "payrolls",
+        "jobs report",
+        "employment situation",
+        "non farm payroll",
+        "payroll",
+        "jobs",
+        "jobs numbers",
+        "jobs data",
+        "monthly jobs report"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Interest rate",
+      "aliases": [
+        "interest rates",
+        "fed funds rate",
+        "policy rate",
+        "federal funds rate",
+        "base rate",
+        "bank rate",
+        "central bank rate",
+        "fed rate",
+        "benchmark rate",
+        "key rate",
+        "repo rate"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Purchasing Managers' Index",
+      "aliases": ["pmi", "purchasing managers", "purchasing manager index"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Retail sales",
+      "aliases": ["core retail sales", "retail"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Producer Price Index",
+      "aliases": ["ppi", "producer prices", "wholesale price index", "producer inflation", "wholesale prices"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Consumer confidence index",
+      "aliases": ["consumer confidence", "cci", "conference board consumer confidence", "consumer confidence survey"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Big Mac Index",
+      "aliases": ["big mac"],
+      "tier": "crowded"
+    },
+    {
+      "display": "PCE price index",
+      "aliases": ["pce", "core pce", "pce inflation", "pce index", "personal consumption expenditures price index"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Housing starts",
+      "aliases": ["new residential construction"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Initial jobless claims",
+      "aliases": [
+        "jobless claims",
+        "initial claims",
+        "unemployment claims",
+        "weekly claims",
+        "jobless",
+        "jobless claim",
+        "weekly jobless claims"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "ISM Manufacturing Index",
+      "aliases": ["ism", "ism manufacturing", "manufacturing pmi", "ism pmi", "manufacturing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Industrial production",
+      "aliases": ["industrial output", "ip", "manufacturing output", "manufacturing production"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trade balance",
+      "aliases": ["balance of trade", "trade deficit", "trade surplus", "trade", "net trade", "trade gap"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Core CPI",
+      "aliases": ["core inflation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yield curve",
+      "aliases": [
+        "yield spread",
+        "term spread",
+        "inverted yield curve",
+        "2s10s",
+        "yield curve inversion",
+        "10y2y",
+        "2 10 spread"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of Michigan Consumer Sentiment",
+      "aliases": ["consumer sentiment", "michigan sentiment", "umich", "michigan consumer sentiment"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Building permits",
+      "aliases": ["housing permits"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Durable goods orders",
+      "aliases": ["durable goods"],
+      "tier": "offindex"
+    },
+    {
+      "display": "JOLTS",
+      "aliases": ["job openings", "job openings and labor turnover"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FOMC decision",
+      "aliases": [
+        "fomc",
+        "fed decision",
+        "fomc meeting",
+        "rate decision",
+        "interest rate decision",
+        "fed rate decision",
+        "fomc statement",
+        "dot plot",
+        "fed meeting",
+        "fomc minutes",
+        "central bank decision"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Money supply",
+      "aliases": ["m2", "m1", "m3", "monetary aggregates"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Existing home sales",
+      "aliases": ["home sales"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Beige Book",
+      "tier": "offindex"
+    },
+    {
+      "display": "Personal income",
+      "aliases": ["personal income and outlays", "income", "household earnings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VIX",
+      "aliases": ["volatility index", "fear index", "cboe volatility index"],
+      "tier": "offindex"
+    },
+    {
+      "display": "New home sales",
+      "tier": "offindex"
+    },
+    {
+      "display": "ADP employment report",
+      "aliases": ["adp", "adp payrolls"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Current account",
+      "aliases": ["current account balance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Average hourly earnings",
+      "aliases": [
+        "wage growth",
+        "wages",
+        "earnings growth",
+        "average weekly earnings",
+        "average wage",
+        "average earnings",
+        "average income",
+        "wage inflation",
+        "salaries",
+        "hourly earnings"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Labor force participation rate",
+      "aliases": [
+        "participation rate",
+        "lfpr",
+        "labour force participation",
+        "labor force participation",
+        "labour force participation rate"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Federal budget balance",
+      "aliases": [
+        "budget deficit",
+        "budget balance",
+        "deficit",
+        "treasury statement",
+        "government spending",
+        "fiscal deficit",
+        "budget surplus",
+        "federal deficit"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Government debt-to-GDP",
+      "aliases": ["debt to gdp", "national debt", "public debt", "government debt", "debt to gdp ratio", "debt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gross national product",
+      "aliases": ["gnp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Consumer spending",
+      "aliases": [
+        "personal consumption",
+        "real consumer spending",
+        "Personal spending",
+        "personal consumption expenditures",
+        "household spending",
+        "household consumption",
+        "spending",
+        "consumption"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Employment rate",
+      "aliases": ["employment change", "employment", "employment level"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Services PMI",
+      "tier": "offindex"
+    },
+    {
+      "display": "Oil price",
+      "aliases": ["oil prices", "crude oil price", "crude oil", "oil", "brent", "wti", "crude oil prices"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Exchange rate",
+      "aliases": [
+        "effective exchange rate",
+        "exchange rates",
+        "currency strength",
+        "currency",
+        "usd",
+        "dollar strength"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Exports",
+      "tier": "offindex"
+    },
+    {
+      "display": "Imports",
+      "tier": "offindex"
+    },
+    {
+      "display": "House prices",
+      "aliases": [
+        "house price",
+        "home prices",
+        "housing prices",
+        "house price index",
+        "home price index",
+        "property prices",
+        "hpi"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stock market",
+      "aliases": ["stock prices", "share prices", "stock market index", "s&p 500", "dow jones", "stocks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bond yields",
+      "aliases": [
+        "treasury yields",
+        "10 year yield",
+        "10 year treasury yield",
+        "ten year yield",
+        "treasury yield",
+        "bond yield",
+        "10 year treasury",
+        "government bond yields"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "ISM Services Index",
+      "aliases": ["ism services", "non-manufacturing index"],
+      "tier": "edge"
+    },
+    {
+      "display": "Case-Shiller Home Price Index",
+      "aliases": ["case shiller"],
+      "tier": "edge"
+    },
+    {
+      "display": "Philadelphia Fed Index",
+      "aliases": ["philly fed", "philadelphia fed manufacturing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Empire State Manufacturing Survey",
+      "aliases": ["empire state", "empire state index", "ny empire"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leading Economic Index",
+      "aliases": ["lei", "leading indicators", "composite leading indicator", "cli"],
+      "tier": "edge"
+    },
+    {
+      "display": "ZEW Economic Sentiment",
+      "aliases": ["zew"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ifo Business Climate",
+      "aliases": ["ifo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tankan",
+      "aliases": ["boj tankan"],
+      "tier": "edge"
+    },
+    {
+      "display": "GfK Consumer Climate",
+      "aliases": ["gfk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Caixin PMI",
+      "aliases": ["caixin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Capacity utilization",
+      "aliases": ["capacity utilisation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Employment Cost Index",
+      "aliases": ["eci"],
+      "tier": "edge"
+    },
+    {
+      "display": "Factory orders",
+      "tier": "edge"
+    },
+    {
+      "display": "Business inventories",
+      "aliases": ["inventories"],
+      "tier": "edge"
+    },
+    {
+      "display": "Consumer credit",
+      "tier": "edge"
+    },
+    {
+      "display": "Construction spending",
+      "tier": "edge"
+    },
+    {
+      "display": "Personal savings rate",
+      "aliases": ["savings rate", "savings", "saving rate", "personal saving rate", "household savings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Productivity",
+      "aliases": ["labor productivity", "nonfarm productivity", "productivity and costs", "labour productivity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unit labor costs",
+      "tier": "edge"
+    },
+    {
+      "display": "Baltic Dry Index",
+      "aliases": ["bdi", "baltic dry", "baltic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Misery index",
+      "tier": "edge"
+    },
+    {
+      "display": "GDP deflator",
+      "aliases": ["deflator", "implicit price deflator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crude oil inventories",
+      "aliases": ["eia inventories", "eia petroleum status", "oil inventories"],
+      "tier": "edge"
+    },
+    {
+      "display": "HICP",
+      "aliases": ["harmonised index of consumer prices", "harmonized index"],
+      "tier": "edge"
+    },
+    {
+      "display": "RPI",
+      "aliases": ["retail price index"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lipstick index",
+      "aliases": ["lipstick effect", "lipstick"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sahm rule",
+      "aliases": ["sahm indicator", "sahm recession indicator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buffett indicator",
+      "aliases": ["market cap to gdp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gini coefficient",
+      "aliases": ["gini index", "gini", "income inequality", "wealth inequality", "inequality"],
+      "tier": "edge"
+    },
+    {
+      "display": "Human Development Index",
+      "aliases": ["hdi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gross national income",
+      "aliases": ["gni"],
+      "tier": "edge"
+    },
+    {
+      "display": "GDP per capita",
+      "tier": "edge"
+    },
+    {
+      "display": "Real GDP",
+      "tier": "edge"
+    },
+    {
+      "display": "Nominal GDP",
+      "tier": "edge"
+    },
+    {
+      "display": "GDPNow",
+      "aliases": ["atlanta fed gdpnow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Disposable income",
+      "aliases": ["disposable personal income"],
+      "tier": "edge"
+    },
+    {
+      "display": "Median household income",
+      "aliases": ["median income", "household income"],
+      "tier": "edge"
+    },
+    {
+      "display": "Household debt",
+      "aliases": ["consumer debt", "credit card debt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mortgage applications",
+      "aliases": ["mba mortgage applications"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mortgage rates",
+      "aliases": ["mortgage rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foreclosures",
+      "aliases": ["foreclosure rate", "foreclosure"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pending home sales",
+      "tier": "edge"
+    },
+    {
+      "display": "NAHB Housing Market Index",
+      "aliases": ["nahb", "builder confidence", "housing market index"],
+      "tier": "edge"
+    },
+    {
+      "display": "Youth unemployment",
+      "tier": "edge"
+    },
+    {
+      "display": "Continuing claims",
+      "aliases": ["continued claims"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quits rate",
+      "aliases": ["quits"],
+      "tier": "edge"
+    },
+    {
+      "display": "Real wages",
+      "aliases": ["real average earnings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Business confidence",
+      "aliases": ["business confidence index", "business sentiment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Composite PMI",
+      "tier": "edge"
+    },
+    {
+      "display": "Chicago PMI",
+      "aliases": ["chicago business barometer", "mni chicago"],
+      "tier": "edge"
+    },
+    {
+      "display": "Import price index",
+      "aliases": ["import prices"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commodity price index",
+      "aliases": ["crb index", "commodity prices"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gold price",
+      "aliases": ["gold prices", "gold"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inflation expectations",
+      "aliases": ["michigan inflation expectations"],
+      "tier": "edge"
+    },
+    {
+      "display": "Breakeven inflation rate",
+      "aliases": ["breakeven inflation", "tips breakeven"],
+      "tier": "edge"
+    },
+    {
+      "display": "TED spread",
+      "tier": "edge"
+    },
+    {
+      "display": "Credit spread",
+      "aliases": ["high yield spread"],
+      "tier": "edge"
+    },
+    {
+      "display": "SOFR",
+      "tier": "edge"
+    },
+    {
+      "display": "LIBOR",
+      "tier": "edge"
+    },
+    {
+      "display": "Prime rate",
+      "tier": "edge"
+    },
+    {
+      "display": "Fed balance sheet",
+      "aliases": ["h.4.1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foreign exchange reserves",
+      "aliases": ["fx reserves", "forex reserves"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dollar index",
+      "aliases": ["dxy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Balance of payments",
+      "aliases": ["bop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foreign direct investment",
+      "aliases": ["fdi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vehicle sales",
+      "aliases": ["auto sales", "car sales", "new car registrations", "car registrations"],
+      "tier": "edge"
+    },
+    {
+      "display": "Corporate profits",
+      "aliases": ["earnings season", "corporate earnings", "company profits", "company earnings", "earnings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bankruptcy filings",
+      "aliases": ["bankruptcies", "insolvencies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Population growth",
+      "aliases": ["population"],
+      "tier": "edge"
+    },
+    {
+      "display": "Birth rate",
+      "aliases": ["fertility rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tax receipts",
+      "aliases": ["tax revenue", "taxes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fear and Greed Index",
+      "aliases": ["fear and greed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Purchasing power parity",
+      "aliases": ["ppp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gasoline prices",
+      "aliases": ["gas prices", "petrol prices", "fuel prices", "gas price"],
+      "tier": "edge"
+    },
+    {
+      "display": "Poverty rate",
+      "aliases": ["poverty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cost of living index",
+      "aliases": ["cost of living"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minimum wage",
+      "aliases": ["minimum wages", "living wage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Men's underwear index",
+      "aliases": [
+        "underwear index",
+        "mens underwear sales",
+        "underwear",
+        "underwear sales",
+        "mens underwear",
+        "mens underwear indicator",
+        "male underwear index",
+        "greenspan underwear index"
+      ],
+      "tier": "fattail",
+      "fact": "Alan Greenspan is said to have watched men's underwear sales: in hard times men put off buying new pairs."
+    }
+  ],
+  "tail": [
+    "Hemline index|hemline",
+    "Skyscraper index",
+    "Cardboard box index|box shipments|cardboard boxes",
+    "Champagne index",
+    "Waffle House Index|waffle house",
+    "Latte index|starbucks index|tall latte index",
+    "Billy index|ikea billy index",
+    "Li Keqiang index|keqiang index",
+    "Genuine Progress Indicator|gpi|genuine progress index",
+    "Net domestic product|ndp",
+    "Nowcast",
+    "Gross domestic income|gdi",
+    "Gross value added|gva",
+    "Output gap",
+    "Potential GDP",
+    "National income",
+    "Consumer leverage ratio",
+    "Credit card delinquency rate|delinquency rate|delinquencies",
+    "Mortgage delinquencies",
+    "FHFA House Price Index|fhfa",
+    "Halifax House Price Index|halifax",
+    "Nationwide House Price Index|nationwide",
+    "Rightmove House Price Index|rightmove",
+    "Housing affordability index",
+    "Rental vacancy rate|vacancy rate",
+    "Homeownership rate",
+    "Employment-population ratio|employment to population",
+    "Underemployment rate|u6",
+    "Long-term unemployment",
+    "Claimant count|claimant count change",
+    "Job vacancies|vacancies",
+    "Hires rate",
+    "Challenger job cuts|challenger report|layoffs|mass layoffs",
+    "Average weekly hours|average workweek|hours worked",
+    "Help Wanted Index|help wanted online",
+    "NFIB Small Business Optimism|nfib|small business optimism",
+    "CFO survey",
+    "Economic Sentiment Indicator|esi",
+    "Sentix Investor Confidence|sentix",
+    "INSEE business climate|insee",
+    "Istat consumer confidence|istat",
+    "KOF Barometer|kof",
+    "Westpac Consumer Sentiment|westpac",
+    "NAB Business Confidence|nab",
+    "ANZ Business Outlook|anz business confidence",
+    "GfK UK consumer confidence barometer",
+    "BRC Retail Sales Monitor|brc",
+    "CBI Industrial Trends|cbi",
+    "RICS House Price Balance|rics",
+    "Ivey PMI|ivey",
+    "Construction PMI",
+    "Richmond Fed Manufacturing Index|richmond fed",
+    "Dallas Fed Manufacturing Survey|dallas fed",
+    "Kansas City Fed Survey|kansas city fed|kc fed",
+    "Chicago Fed National Activity Index|cfnai",
+    "ADS Business Conditions Index|aruoba diebold scotti",
+    "Coincident Economic Index|coincident indicators",
+    "Lagging Economic Index|lagging indicators",
+    "Weekly Economic Index|wei",
+    "Sticky-price CPI|sticky cpi",
+    "Trimmed mean inflation|trimmed mean cpi|trimmed mean pce",
+    "Median CPI",
+    "Supercore inflation|supercore",
+    "Export price index|export prices",
+    "Terms of trade",
+    "Food Price Index|fao food price index",
+    "Copper price|dr copper|copper|copper prices",
+    "Five-year five-year forward|5y5y|5y5y forward",
+    "Real interest rate",
+    "Bank lending survey|sloos|senior loan officer survey",
+    "Commercial and industrial loans",
+    "Total social financing|tsf",
+    "Financial conditions index|nfci|financial conditions",
+    "TIC data|treasury international capital",
+    "Net exports",
+    "Fixed asset investment|fai",
+    "Gross fixed capital formation|capex|investment spending",
+    "Core capital goods orders|capital goods orders",
+    "Wholesale inventories",
+    "Wholesale sales",
+    "Electricity consumption|power consumption",
+    "Rail freight traffic|freight traffic|rail traffic",
+    "Cass Freight Index|cass freight",
+    "Truck tonnage index|truck tonnage",
+    "Harpex|harpex shipping index",
+    "Rig count|baker hughes rig count",
+    "Natural gas storage|eia natural gas",
+    "Air passenger traffic|tsa throughput",
+    "New business applications|business formation",
+    "Economic Policy Uncertainty Index|epu",
+    "AAII Investor Sentiment|aaii",
+    "Put/call ratio",
+    "Margin debt",
+    "CAPE ratio|shiller pe",
+    "Citi Economic Surprise Index|economic surprise index",
+    "World Economic Outlook|weo",
+    "Global Competitiveness Index",
+    "Corruption Perceptions Index",
+    "Happiness index|world happiness report",
+    "Housing completions",
+    "R-word index",
+    "Copper-gold ratio|copper to gold ratio",
+    "Vehicle miles traveled",
+    "Labor cost index|labour cost index",
+    "Machinery orders|core machinery orders",
+    "Tourism arrivals|tourist arrivals",
+    "Money velocity|velocity of money|m2 velocity",
+    "Industrial profits",
+    "Loan growth|new yuan loans|bank lending|new loans",
+    "Economic freedom index|index of economic freedom",
+    "Ease of doing business index|ease of doing business",
+    "Steel production",
+    "Cement production",
+    "Restaurant performance index",
+    "Redbook index|johnson redbook",
+    "Atlanta Fed Wage Growth Tracker|wage growth tracker",
+    "Global PMI|jpmorgan global pmi",
+    "Dependency ratio",
+    "Life expectancy",
+    "Services inflation",
+    "Food inflation",
+    "Sovereign credit rating|credit rating",
+    "Remittances",
+    "External debt|foreign debt",
+    "Crude oil production|oil production",
+    "Gold reserves",
+    "Interbank rate",
+    "Price-to-rent ratio",
+    "Car production|vehicle production|auto production",
+    "Construction output",
+    "Electricity production|electricity generation",
+    "Cash reserve ratio|reserve requirement|reserve ratio",
+    "Mining production",
+    "Government revenue|government revenues",
+    "Capital flows|capital inflows"
   ]
- },
- "sources": [
-  "https://en.wikipedia.org/wiki/Economic_indicator",
-  "https://en.wikipedia.org/wiki/Men%27s_underwear_index",
-  "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-  "https://fortune.com/2023/02/15/alan-greenspan-mens-underwear-index-us-economy-inflation/"
- ],
- "ambiguous": [],
- "notes": "Head ranked by market-moving prominence on economic calendars. Fat Tail fact: https://en.wikipedia.org/wiki/Men%27s_underwear_index and https://fortune.com/2023/02/15/alan-greenspan-mens-underwear-index-us-economy-inflation/",
- "answers": [
-  {
-   "display": "Gross domestic product",
-   "tier": "consensus",
-   "aliases": [
-    "gdp",
-    "gdp growth"
-   ]
-  },
-  {
-   "display": "Consumer Price Index",
-   "tier": "consensus",
-   "aliases": [
-    "cpi",
-    "inflation",
-    "inflation rate",
-    "consumer inflation"
-   ]
-  },
-  {
-   "display": "Unemployment rate",
-   "tier": "consensus",
-   "aliases": [
-    "unemployment",
-    "jobless rate"
-   ]
-  },
-  {
-   "display": "Nonfarm payrolls",
-   "tier": "consensus",
-   "aliases": [
-    "nfp",
-    "payrolls",
-    "jobs report",
-    "employment situation"
-   ]
-  },
-  {
-   "display": "Interest rate",
-   "tier": "consensus",
-   "aliases": [
-    "interest rates",
-    "fed funds rate",
-    "policy rate",
-    "federal funds rate"
-   ]
-  },
-  {
-   "display": "Purchasing Managers' Index",
-   "tier": "consensus",
-   "aliases": [
-    "pmi",
-    "purchasing managers"
-   ]
-  },
-  {
-   "display": "Retail sales",
-   "tier": "consensus"
-  },
-  {
-   "display": "Producer Price Index",
-   "tier": "consensus",
-   "aliases": [
-    "ppi",
-    "producer prices",
-    "wholesale price index"
-   ]
-  },
-  {
-   "display": "Consumer confidence index",
-   "tier": "consensus",
-   "aliases": [
-    "consumer confidence",
-    "cci",
-    "conference board consumer confidence"
-   ]
-  },
-  {
-   "display": "Big Mac Index",
-   "tier": "crowded",
-   "aliases": [
-    "big mac"
-   ]
-  },
-  {
-   "display": "PCE price index",
-   "tier": "offindex",
-   "aliases": [
-    "pce",
-    "core pce",
-    "personal consumption expenditures"
-   ]
-  },
-  {
-   "display": "Housing starts",
-   "tier": "offindex",
-   "aliases": [
-    "new residential construction"
-   ]
-  },
-  {
-   "display": "Initial jobless claims",
-   "tier": "offindex",
-   "aliases": [
-    "jobless claims",
-    "initial claims",
-    "unemployment claims",
-    "weekly claims"
-   ]
-  },
-  {
-   "display": "ISM Manufacturing Index",
-   "tier": "offindex",
-   "aliases": [
-    "ism",
-    "ism manufacturing",
-    "manufacturing pmi",
-    "ism pmi"
-   ]
-  },
-  {
-   "display": "Industrial production",
-   "tier": "offindex",
-   "aliases": [
-    "industrial output",
-    "ip"
-   ]
-  },
-  {
-   "display": "Trade balance",
-   "tier": "offindex",
-   "aliases": [
-    "balance of trade",
-    "trade deficit",
-    "trade surplus"
-   ]
-  },
-  {
-   "display": "Core CPI",
-   "tier": "offindex",
-   "aliases": [
-    "core inflation"
-   ]
-  },
-  {
-   "display": "Yield curve",
-   "tier": "offindex",
-   "aliases": [
-    "yield spread",
-    "term spread",
-    "inverted yield curve",
-    "2s10s"
-   ]
-  },
-  {
-   "display": "University of Michigan Consumer Sentiment",
-   "tier": "offindex",
-   "aliases": [
-    "consumer sentiment",
-    "michigan sentiment",
-    "umich",
-    "michigan consumer sentiment"
-   ]
-  },
-  {
-   "display": "Building permits",
-   "tier": "offindex",
-   "aliases": [
-    "housing permits"
-   ]
-  },
-  {
-   "display": "Durable goods orders",
-   "tier": "offindex",
-   "aliases": [
-    "durable goods"
-   ]
-  },
-  {
-   "display": "JOLTS",
-   "tier": "offindex",
-   "aliases": [
-    "job openings",
-    "job openings and labor turnover"
-   ]
-  },
-  {
-   "display": "FOMC decision",
-   "tier": "offindex",
-   "aliases": [
-    "fomc",
-    "fed decision",
-    "fomc meeting",
-    "rate decision"
-   ]
-  },
-  {
-   "display": "Money supply",
-   "tier": "offindex",
-   "aliases": [
-    "m2",
-    "m1",
-    "m3",
-    "monetary aggregates"
-   ]
-  },
-  {
-   "display": "Existing home sales",
-   "tier": "offindex"
-  },
-  {
-   "display": "Beige Book",
-   "tier": "offindex"
-  },
-  {
-   "display": "Personal income",
-   "tier": "offindex",
-   "aliases": [
-    "personal income and outlays"
-   ]
-  },
-  {
-   "display": "VIX",
-   "tier": "offindex",
-   "aliases": [
-    "volatility index",
-    "fear index",
-    "cboe volatility index"
-   ]
-  },
-  {
-   "display": "ISM Services Index",
-   "tier": "edge",
-   "aliases": [
-    "ism services",
-    "non-manufacturing index"
-   ]
-  },
-  {
-   "display": "New home sales",
-   "tier": "edge"
-  },
-  {
-   "display": "Case-Shiller Home Price Index",
-   "tier": "edge",
-   "aliases": [
-    "case shiller",
-    "home prices",
-    "house price index",
-    "hpi"
-   ]
-  },
-  {
-   "display": "Philadelphia Fed Index",
-   "tier": "edge",
-   "aliases": [
-    "philly fed",
-    "philadelphia fed manufacturing"
-   ]
-  },
-  {
-   "display": "Empire State Manufacturing Survey",
-   "tier": "edge",
-   "aliases": [
-    "empire state",
-    "empire state index",
-    "ny empire"
-   ]
-  },
-  {
-   "display": "ADP employment report",
-   "tier": "edge",
-   "aliases": [
-    "adp",
-    "adp payrolls"
-   ]
-  },
-  {
-   "display": "Leading Economic Index",
-   "tier": "edge",
-   "aliases": [
-    "lei",
-    "leading indicators",
-    "composite leading indicator",
-    "cli"
-   ]
-  },
-  {
-   "display": "ZEW Economic Sentiment",
-   "tier": "edge",
-   "aliases": [
-    "zew"
-   ]
-  },
-  {
-   "display": "Ifo Business Climate",
-   "tier": "edge",
-   "aliases": [
-    "ifo"
-   ]
-  },
-  {
-   "display": "Tankan",
-   "tier": "edge",
-   "aliases": [
-    "boj tankan"
-   ]
-  },
-  {
-   "display": "GfK Consumer Climate",
-   "tier": "edge",
-   "aliases": [
-    "gfk"
-   ]
-  },
-  {
-   "display": "Caixin PMI",
-   "tier": "edge",
-   "aliases": [
-    "caixin"
-   ]
-  },
-  {
-   "display": "Current account",
-   "tier": "edge",
-   "aliases": [
-    "current account balance"
-   ]
-  },
-  {
-   "display": "Capacity utilization",
-   "tier": "edge",
-   "aliases": [
-    "capacity utilisation"
-   ]
-  },
-  {
-   "display": "Employment Cost Index",
-   "tier": "edge",
-   "aliases": [
-    "eci"
-   ]
-  },
-  {
-   "display": "Average hourly earnings",
-   "tier": "edge",
-   "aliases": [
-    "wage growth",
-    "wages",
-    "earnings growth",
-    "average weekly earnings"
-   ]
-  },
-  {
-   "display": "Labor force participation rate",
-   "tier": "edge",
-   "aliases": [
-    "participation rate",
-    "lfpr"
-   ]
-  },
-  {
-   "display": "Factory orders",
-   "tier": "edge"
-  },
-  {
-   "display": "Business inventories",
-   "tier": "edge",
-   "aliases": [
-    "inventories"
-   ]
-  },
-  {
-   "display": "Consumer credit",
-   "tier": "edge"
-  },
-  {
-   "display": "Construction spending",
-   "tier": "edge"
-  },
-  {
-   "display": "Personal savings rate",
-   "tier": "edge",
-   "aliases": [
-    "savings rate"
-   ]
-  },
-  {
-   "display": "Productivity",
-   "tier": "edge",
-   "aliases": [
-    "labor productivity",
-    "nonfarm productivity"
-   ]
-  },
-  {
-   "display": "Unit labor costs",
-   "tier": "edge"
-  },
-  {
-   "display": "Baltic Dry Index",
-   "tier": "edge",
-   "aliases": [
-    "bdi",
-    "baltic dry"
-   ]
-  },
-  {
-   "display": "Misery index",
-   "tier": "edge"
-  },
-  {
-   "display": "GDP deflator",
-   "tier": "edge",
-   "aliases": [
-    "deflator",
-    "implicit price deflator"
-   ]
-  },
-  {
-   "display": "Crude oil inventories",
-   "tier": "edge",
-   "aliases": [
-    "eia inventories",
-    "eia petroleum status",
-    "oil inventories"
-   ]
-  },
-  {
-   "display": "Federal budget balance",
-   "tier": "edge",
-   "aliases": [
-    "budget deficit",
-    "budget balance",
-    "deficit",
-    "treasury statement"
-   ]
-  },
-  {
-   "display": "Government debt-to-GDP",
-   "tier": "edge",
-   "aliases": [
-    "debt to gdp",
-    "national debt",
-    "public debt"
-   ]
-  },
-  {
-   "display": "HICP",
-   "tier": "edge",
-   "aliases": [
-    "harmonised index of consumer prices",
-    "harmonized index"
-   ]
-  },
-  {
-   "display": "RPI",
-   "tier": "edge",
-   "aliases": [
-    "retail price index"
-   ]
-  },
-  {
-   "display": "Men's underwear index",
-   "tier": "fattail",
-   "aliases": [
-    "underwear index",
-    "mens underwear sales"
-   ],
-   "fact": "Alan Greenspan is said to have watched men's underwear sales: in hard times men put off buying new pairs."
-  }
- ],
- "tail": [
-  "Lipstick index|lipstick effect|lipstick",
-  "Hemline index|hemline",
-  "Skyscraper index",
-  "Cardboard box index|box shipments|cardboard boxes",
-  "Champagne index",
-  "Waffle House Index|waffle house",
-  "Latte index|starbucks index|tall latte index",
-  "Billy index|ikea billy index",
-  "Li Keqiang index|keqiang index",
-  "Sahm rule|sahm indicator|sahm recession indicator",
-  "Buffett indicator|market cap to gdp",
-  "Okun's law",
-  "Gini coefficient|gini index|gini",
-  "Human Development Index|hdi",
-  "Genuine Progress Indicator|gpi|genuine progress index",
-  "Gross national income|gni",
-  "Gross national product|gnp",
-  "Net domestic product|ndp",
-  "GDP per capita",
-  "Real GDP",
-  "Nominal GDP",
-  "GDPNow|atlanta fed gdpnow",
-  "Nowcast",
-  "Gross domestic income|gdi",
-  "Gross value added|gva",
-  "Output gap",
-  "Potential GDP",
-  "National income",
-  "Disposable income|disposable personal income",
-  "Median household income|median income|household income",
-  "Personal spending|consumer spending|personal consumption|real consumer spending",
-  "Household debt",
-  "Consumer leverage ratio",
-  "Credit card delinquency rate|delinquency rate|delinquencies",
-  "Mortgage applications|mba mortgage applications",
-  "Mortgage rates",
-  "Mortgage delinquencies",
-  "Foreclosures|foreclosure rate",
-  "Pending home sales",
-  "NAHB Housing Market Index|nahb|builder confidence|housing market index",
-  "FHFA House Price Index|fhfa",
-  "Halifax House Price Index|halifax",
-  "Nationwide House Price Index|nationwide",
-  "Rightmove House Price Index|rightmove",
-  "Housing affordability index",
-  "Rental vacancy rate|vacancy rate",
-  "Homeownership rate",
-  "Housing completions",
-  "Employment-population ratio|employment to population",
-  "Employment rate|employment change|employment",
-  "Underemployment rate|u6",
-  "Long-term unemployment",
-  "Youth unemployment",
-  "Claimant count|claimant count change",
-  "Continuing claims|continued claims",
-  "Job vacancies|vacancies",
-  "Quits rate|quits",
-  "Hires rate",
-  "Challenger job cuts|challenger report|job cuts|layoffs announcements",
-  "Average weekly hours|average workweek",
-  "Real wages|real average earnings",
-  "Help Wanted Index|help wanted online",
-  "NFIB Small Business Optimism|nfib|small business optimism",
-  "Business confidence|business confidence index",
-  "CFO survey",
-  "Economic Sentiment Indicator|esi",
-  "Sentix Investor Confidence|sentix",
-  "INSEE business climate|insee",
-  "Istat consumer confidence|istat",
-  "KOF Barometer|kof",
-  "Westpac Consumer Sentiment|westpac",
-  "NAB Business Confidence|nab",
-  "ANZ Business Outlook|anz business confidence",
-  "GfK UK consumer confidence barometer",
-  "BRC Retail Sales Monitor|brc",
-  "CBI Industrial Trends|cbi",
-  "RICS House Price Balance|rics",
-  "Ivey PMI|ivey",
-  "Composite PMI",
-  "Services PMI",
-  "Construction PMI",
-  "Chicago PMI|chicago business barometer|mni chicago",
-  "Richmond Fed Manufacturing Index|richmond fed",
-  "Dallas Fed Manufacturing Survey|dallas fed",
-  "Kansas City Fed Survey|kansas city fed|kc fed",
-  "Chicago Fed National Activity Index|cfnai",
-  "ADS Business Conditions Index|aruoba diebold scotti",
-  "Coincident Economic Index|coincident indicators",
-  "Lagging Economic Index|lagging indicators",
-  "Weekly Economic Index|wei",
-  "Sticky-price CPI|sticky cpi",
-  "Trimmed mean inflation|trimmed mean cpi|trimmed mean pce",
-  "Median CPI",
-  "Supercore inflation|supercore",
-  "Import price index|import prices",
-  "Export price index|export prices",
-  "Terms of trade",
-  "Commodity price index|crb index|commodity prices",
-  "Food Price Index|fao food price index",
-  "Oil price",
-  "Gold price",
-  "Copper price|dr copper",
-  "Inflation expectations|michigan inflation expectations",
-  "Breakeven inflation rate|breakeven inflation|tips breakeven",
-  "Five-year five-year forward|5y5y|5y5y forward",
-  "TED spread",
-  "Credit spread|high yield spread",
-  "SOFR",
-  "LIBOR",
-  "Prime rate",
-  "Real interest rate",
-  "Bank lending survey|sloos|senior loan officer survey",
-  "Commercial and industrial loans",
-  "Total social financing|tsf",
-  "Financial conditions index|nfci|financial conditions",
-  "Fed balance sheet|h.4.1",
-  "Foreign exchange reserves|fx reserves|forex reserves",
-  "Exchange rate|effective exchange rate",
-  "Dollar index|dxy",
-  "Balance of payments|bop",
-  "Foreign direct investment|fdi",
-  "TIC data|treasury international capital",
-  "Exports",
-  "Imports",
-  "Net exports",
-  "Fixed asset investment|fai",
-  "Gross fixed capital formation|capex|investment spending",
-  "Core capital goods orders|capital goods orders",
-  "Wholesale inventories",
-  "Wholesale sales",
-  "Vehicle sales|auto sales|car sales|new car registrations|car registrations",
-  "Electricity consumption|power consumption",
-  "Rail freight traffic|freight traffic|rail traffic",
-  "Cass Freight Index|cass freight",
-  "Truck tonnage index|truck tonnage",
-  "Harpex|harpex shipping index",
-  "Rig count|baker hughes rig count",
-  "Natural gas storage|eia natural gas",
-  "Air passenger traffic|tsa throughput",
-  "Corporate profits",
-  "Earnings season|corporate earnings",
-  "Bankruptcy filings|bankruptcies|insolvencies",
-  "New business applications|business formation",
-  "Population growth",
-  "Birth rate",
-  "Productivity and costs",
-  "Tax receipts|tax revenue",
-  "Economic Policy Uncertainty Index|epu",
-  "AAII Investor Sentiment|aaii",
-  "Put/call ratio",
-  "Margin debt",
-  "Fear and Greed Index|fear and greed",
-  "CAPE ratio|shiller pe",
-  "Citi Economic Surprise Index|economic surprise index",
-  "World Economic Outlook|weo",
-  "Global Competitiveness Index",
-  "Corruption Perceptions Index",
-  "Happiness index|world happiness report",
-  "Purchasing power parity|ppp"
- ]
 }

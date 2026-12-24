@@ -22,59 +22,62 @@
   "answers": [
     {
       "display": "Bull",
-      "aliases": ["bullish", "bulls", "bull market"],
+      "aliases": ["bullish", "bulls", "bull market", "bull run", "bull trend"],
       "tier": "consensus"
     },
     {
       "display": "Bear",
-      "aliases": ["bearish", "bears", "bear market"],
+      "aliases": ["bearish", "bears", "bear market", "bear run"],
       "tier": "consensus"
     },
     {
       "display": "HODL",
-      "aliases": ["hodling", "hodler"],
+      "aliases": ["hodling", "hodler", "hold", "hodl hodl", "hold on for dear life", "hodlers"],
       "tier": "consensus"
     },
     {
       "display": "Diamond hands",
-      "aliases": ["diamond handed"],
+      "aliases": ["diamond handed", "diamond hand", "diamonds hands"],
       "tier": "consensus"
     },
     {
       "display": "YOLO",
+      "aliases": ["you only live once", "yolo trade"],
       "tier": "consensus"
     },
     {
       "display": "To the moon",
-      "aliases": ["mooning", "moon"],
+      "aliases": ["mooning", "moon", "moon soon", "going to the moon", "wen moon", "when moon", "rocket"],
       "tier": "consensus"
     },
     {
       "display": "Bagholder",
-      "aliases": ["bag holder", "bag holding", "holding the bag", "bags"],
+      "aliases": ["bag holding", "holding the bag", "bags", "bag"],
       "tier": "consensus"
     },
     {
       "display": "Short squeeze",
-      "aliases": ["squeeze", "squeezed"],
+      "aliases": ["squeeze", "squeezed", "short squeezes"],
       "tier": "consensus"
     },
     {
       "display": "Dead cat bounce",
+      "aliases": ["dead cat", "dcb"],
       "tier": "consensus"
     },
     {
       "display": "Stonks",
-      "aliases": ["stonk"],
+      "aliases": ["stonk", "stonks only go up"],
       "tier": "crowded"
     },
     {
       "display": "Tendies",
+      "aliases": ["tendie", "chicken tendies"],
       "tier": "crowded"
     },
     {
       "display": "Paper hands",
-      "aliases": ["paper handed"],
+      "aliases": ["paper handed", "paper hand"],
       "tier": "offindex"
     },
     {
@@ -89,12 +92,12 @@
     },
     {
       "display": "Whale",
-      "aliases": ["whales"],
+      "aliases": ["whales", "whale trader"],
       "tier": "offindex"
     },
     {
       "display": "Pump and dump",
-      "aliases": ["pump & dump", "p&d", "pump"],
+      "aliases": ["p&d", "pump"],
       "tier": "offindex"
     },
     {
@@ -109,7 +112,7 @@
     },
     {
       "display": "Rug pull",
-      "aliases": ["rugpull", "rugged"],
+      "aliases": ["rugged"],
       "tier": "offindex"
     },
     {
@@ -141,7 +144,7 @@
     },
     {
       "display": "Blue chip",
-      "aliases": ["blue chips"],
+      "aliases": ["blue chips", "blue chip stock"],
       "tier": "offindex"
     },
     {
@@ -151,17 +154,26 @@
     },
     {
       "display": "Long",
-      "aliases": ["going long"],
+      "aliases": ["going long", "longs", "long position"],
       "tier": "offindex"
     },
     {
       "display": "Short",
-      "aliases": ["shorting", "going short", "short selling"],
+      "aliases": [
+        "shorting",
+        "going short",
+        "short selling",
+        "short seller",
+        "shorts",
+        "short position",
+        "short sell",
+        "shorted"
+      ],
       "tier": "offindex"
     },
     {
       "display": "Dip",
-      "aliases": ["the dip"],
+      "aliases": ["the dip", "market dip", "dips"],
       "tier": "offindex"
     },
     {
@@ -180,8 +192,217 @@
       "tier": "offindex"
     },
     {
+      "display": "Front running",
+      "aliases": ["front run"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hawkish",
+      "aliases": ["hawk", "hawks", "hawks and doves"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dovish",
+      "aliases": ["dove", "doves"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lambo",
+      "aliases": ["wen lambo", "when lambo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Meme stock",
+      "aliases": ["meme stocks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Margin call",
+      "aliases": ["marge called", "margin called"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stop loss",
+      "tier": "offindex"
+    },
+    {
+      "display": "Leverage",
+      "aliases": ["levered", "gearing", "leveraged", "margin", "leverage trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Liquidity",
+      "aliases": ["liquid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hedge",
+      "aliases": ["hedging"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rally",
+      "aliases": ["rallying", "bull rally"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Breakout",
+      "aliases": ["breaking out"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arbitrage",
+      "aliases": ["arb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bubble",
+      "aliases": ["mania", "market bubble", "stock bubble"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Santa Claus rally",
+      "aliases": ["santa rally", "santa claus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Liquidation",
+      "aliases": ["liquidated", "getting liquidated"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Smart money",
+      "tier": "offindex"
+    },
+    {
+      "display": "Dark pool",
+      "aliases": ["dark pools"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Basis point",
+      "aliases": ["bips", "bps", "bip", "basis points", "beeps", "bp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Market maker",
+      "aliases": ["mm", "market makers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Capitulation",
+      "tier": "offindex"
+    },
+    {
+      "display": "Flash crash",
+      "tier": "offindex"
+    },
+    {
+      "display": "ATH",
+      "aliases": ["all time high"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Weak hands",
+      "aliases": ["strong hands"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crash",
+      "aliases": ["market crash", "stock market crash"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Correction",
+      "aliases": ["market correction"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spread",
+      "aliases": ["bid ask spread"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alpha",
+      "tier": "offindex"
+    },
+    {
+      "display": "Day trading",
+      "aliases": ["day trader", "day trade", "day traders"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Junk",
+      "aliases": ["junk bond", "junk bonds", "junk status"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Insider trading",
+      "aliases": ["insider"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quantitative easing",
+      "aliases": ["qe"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FAANG",
+      "aliases": ["fang"],
+      "tier": "offindex"
+    },
+    {
+      "display": "The Street",
+      "aliases": ["wall street", "street"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quant",
+      "aliases": ["quants", "quantitative trader"],
+      "tier": "offindex"
+    },
+    {
+      "display": "In the red",
+      "aliases": ["in the green", "red", "green", "in the black"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Altcoin",
+      "aliases": ["altcoins", "alts", "alt season"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Swing trading",
+      "aliases": ["swinging", "swing", "swing trader"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sell-off",
+      "tier": "offindex"
+    },
+    {
+      "display": "Volatility",
+      "aliases": ["vol", "volatile"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ponzi scheme",
+      "aliases": ["ponzi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IPO",
+      "aliases": ["initial public offering", "going public"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dividend",
+      "aliases": ["divvy", "divi"],
+      "tier": "offindex"
+    },
+    {
       "display": "Tape",
-      "aliases": ["reading the tape", "tape reading", "the tape"],
+      "aliases": ["reading the tape", "tape reading", "the tape", "ticker tape"],
       "tier": "edge"
     },
     {
@@ -191,21 +412,6 @@
     {
       "display": "Spoofing",
       "aliases": ["spoof", "spoofer"],
-      "tier": "edge"
-    },
-    {
-      "display": "Front running",
-      "aliases": ["front run", "frontrunning"],
-      "tier": "edge"
-    },
-    {
-      "display": "Hawkish",
-      "aliases": ["hawk", "hawks"],
-      "tier": "edge"
-    },
-    {
-      "display": "Dovish",
-      "aliases": ["dove", "doves"],
       "tier": "edge"
     },
     {
@@ -251,7 +457,6 @@
     },
     {
       "display": "Theta gang",
-      "aliases": ["thetagang"],
       "tier": "edge"
     },
     {
@@ -289,11 +494,6 @@
       "tier": "edge"
     },
     {
-      "display": "Lambo",
-      "aliases": ["wen lambo", "when lambo"],
-      "tier": "edge"
-    },
-    {
       "display": "Flippening",
       "tier": "edge"
     },
@@ -304,13 +504,7 @@
     },
     {
       "display": "Shitcoin",
-      "aliases": ["shit coin"],
       "tier": "edge"
-    },
-    {
-      "display": "Meme stock",
-      "aliases": ["meme stocks"],
-      "tier": "offindex"
     },
     {
       "display": "Sell the news",
@@ -318,85 +512,12 @@
       "tier": "edge"
     },
     {
-      "display": "Texas hedge",
-      "aliases": ["texas hedging"],
-      "tier": "fattail",
-      "fact": "It sounds like protection, but a Texas hedge doubles down: the second position adds to your risk."
-    },
-    {
-      "display": "Margin call",
-      "aliases": ["marge called", "margin called"],
-      "tier": "offindex"
-    },
-    {
-      "display": "Stop loss",
-      "aliases": ["stoploss"],
-      "tier": "offindex"
-    },
-    {
-      "display": "Leverage",
-      "aliases": ["levered", "gearing", "leveraged"],
-      "tier": "offindex"
-    },
-    {
-      "display": "Liquidity",
-      "tier": "offindex"
-    },
-    {
-      "display": "Hedge",
-      "aliases": ["hedging"],
-      "tier": "offindex"
-    },
-    {
-      "display": "Rally",
-      "tier": "offindex"
-    },
-    {
-      "display": "Breakout",
-      "aliases": ["breaking out"],
-      "tier": "offindex"
-    },
-    {
-      "display": "Arbitrage",
-      "aliases": ["arb"],
-      "tier": "offindex"
-    },
-    {
-      "display": "Bubble",
-      "aliases": ["mania"],
-      "tier": "offindex"
-    },
-    {
-      "display": "Santa Claus rally",
-      "aliases": ["santa rally"],
-      "tier": "edge"
-    },
-    {
       "display": "Sell in May",
-      "aliases": ["sell in may and go away"],
-      "tier": "edge"
-    },
-    {
-      "display": "Liquidation",
-      "aliases": ["liquidated", "getting liquidated"],
-      "tier": "edge"
-    },
-    {
-      "display": "Smart money",
+      "aliases": ["sell in may and go away", "halloween effect"],
       "tier": "edge"
     },
     {
       "display": "Dumb money",
-      "tier": "edge"
-    },
-    {
-      "display": "Dark pool",
-      "aliases": ["dark pools"],
-      "tier": "edge"
-    },
-    {
-      "display": "Basis point",
-      "aliases": ["bips", "bps", "bip", "basis points", "beeps"],
       "tier": "edge"
     },
     {
@@ -406,11 +527,6 @@
     },
     {
       "display": "Slippage",
-      "tier": "edge"
-    },
-    {
-      "display": "Market maker",
-      "aliases": ["mm", "market makers"],
       "tier": "edge"
     },
     {
@@ -427,10 +543,6 @@
       "tier": "edge"
     },
     {
-      "display": "Capitulation",
-      "tier": "edge"
-    },
-    {
       "display": "Poison pill",
       "tier": "edge"
     },
@@ -443,26 +555,24 @@
       "tier": "edge"
     },
     {
-      "display": "Flash crash",
-      "tier": "edge"
-    },
-    {
       "display": "Widowmaker",
-      "aliases": ["widow maker", "widow maker trade"],
+      "aliases": ["widow maker trade"],
       "tier": "edge"
     },
     {
       "display": "Picking up pennies",
-      "aliases": ["picking up nickels", "pennies in front of a steamroller", "nickels in front of a steamroller"],
+      "aliases": [
+        "picking up nickels",
+        "pennies in front of a steamroller",
+        "nickels in front of a steamroller",
+        "picking up pennies in front of a steamroller",
+        "steamroller",
+        "pennies in front of steamroller"
+      ],
       "tier": "edge"
     },
     {
       "display": "Exit liquidity",
-      "tier": "edge"
-    },
-    {
-      "display": "ATH",
-      "aliases": ["all time high", "all-time high"],
       "tier": "edge"
     },
     {
@@ -471,9 +581,367 @@
       "tier": "edge"
     },
     {
-      "display": "Weak hands",
-      "aliases": ["strong hands"],
+      "display": "Retail",
+      "aliases": ["retail trader"],
       "tier": "edge"
+    },
+    {
+      "display": "Wolf",
+      "aliases": ["wolves of wall street", "wolf of wall street"],
+      "tier": "edge"
+    },
+    {
+      "display": "Drawdown",
+      "tier": "edge"
+    },
+    {
+      "display": "Relief rally",
+      "aliases": ["sucker rally", "suckers rally"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fakeout",
+      "aliases": ["head fake"],
+      "tier": "edge"
+    },
+    {
+      "display": "Take profits",
+      "aliases": ["taking profits", "profit taking"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cover",
+      "aliases": ["short covering", "buy to cover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Average down",
+      "aliases": ["averaging down"],
+      "tier": "edge"
+    },
+    {
+      "display": "All in",
+      "aliases": ["going all in"],
+      "tier": "edge"
+    },
+    {
+      "display": "Due diligence",
+      "aliases": ["dd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Naked short",
+      "aliases": ["naked shorting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bid",
+      "tier": "edge"
+    },
+    {
+      "display": "Offer",
+      "aliases": ["ask"],
+      "tier": "edge"
+    },
+    {
+      "display": "Level 2",
+      "aliases": ["level ii"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beta",
+      "tier": "edge"
+    },
+    {
+      "display": "Theta",
+      "aliases": ["theta decay", "time decay", "theta burn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Witching hour",
+      "aliases": ["triple witching", "quadruple witching", "witching"],
+      "tier": "edge"
+    },
+    {
+      "display": "Opening bell",
+      "tier": "edge"
+    },
+    {
+      "display": "Closing bell",
+      "tier": "edge"
+    },
+    {
+      "display": "After hours",
+      "tier": "edge"
+    },
+    {
+      "display": "Pre-market",
+      "tier": "edge"
+    },
+    {
+      "display": "Contrarian",
+      "tier": "edge"
+    },
+    {
+      "display": "Multibagger",
+      "aliases": ["bagger", "ten-bagger", "10 bagger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fallen angel",
+      "aliases": ["fallen angels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zombie",
+      "aliases": ["zombie company", "zombie companies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash cow",
+      "tier": "edge"
+    },
+    {
+      "display": "Golden parachute",
+      "tier": "edge"
+    },
+    {
+      "display": "Red herring",
+      "tier": "edge"
+    },
+    {
+      "display": "Wash trading",
+      "aliases": ["wash trade", "wash sale"],
+      "tier": "edge"
+    },
+    {
+      "display": "Animal spirits",
+      "tier": "edge"
+    },
+    {
+      "display": "Irrational exuberance",
+      "tier": "edge"
+    },
+    {
+      "display": "Money printer",
+      "aliases": ["money printer go brrr", "brrr", "printer go brr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stagflation",
+      "tier": "edge"
+    },
+    {
+      "display": "Goldilocks",
+      "aliases": ["goldilocks economy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Soft landing",
+      "tier": "edge"
+    },
+    {
+      "display": "Risk on",
+      "tier": "edge"
+    },
+    {
+      "display": "Risk off",
+      "tier": "edge"
+    },
+    {
+      "display": "Safe haven",
+      "tier": "edge"
+    },
+    {
+      "display": "Dry powder",
+      "tier": "edge"
+    },
+    {
+      "display": "Overbought",
+      "aliases": ["overbought market"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oversold",
+      "tier": "edge"
+    },
+    {
+      "display": "Support",
+      "tier": "edge"
+    },
+    {
+      "display": "Resistance",
+      "tier": "edge"
+    },
+    {
+      "display": "Magnificent Seven",
+      "aliases": ["mag 7"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ticker",
+      "aliases": ["ticker symbol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Break even",
+      "aliases": ["scratch", "scratch trade"],
+      "tier": "edge"
+    },
+    {
+      "display": "Airdrop",
+      "tier": "edge"
+    },
+    {
+      "display": "0DTE",
+      "aliases": ["zero dte", "zero day options"],
+      "tier": "edge"
+    },
+    {
+      "display": "TINA",
+      "aliases": ["there is no alternative"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dollar cost averaging",
+      "aliases": ["dca", "dollar cost average"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hopium",
+      "aliases": ["copium", "cope"],
+      "tier": "edge"
+    },
+    {
+      "display": "Back up the truck",
+      "aliases": ["loading the boat", "load the boat", "loading up"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bond vigilantes",
+      "aliases": ["bond vigilante"],
+      "tier": "edge"
+    },
+    {
+      "display": "Haircut",
+      "tier": "edge"
+    },
+    {
+      "display": "TACO trade",
+      "aliases": ["taco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trump trade",
+      "tier": "edge"
+    },
+    {
+      "display": "Chasing",
+      "aliases": ["chase", "chasing the market"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buyback",
+      "aliases": ["buybacks", "stock buyback"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buy low sell high",
+      "aliases": ["buy low"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bear steepener",
+      "aliases": ["bull steepener", "bear flattener", "bull flattener"],
+      "tier": "edge"
+    },
+    {
+      "display": "In the money",
+      "aliases": ["out of the money", "at the money", "itm", "otm"],
+      "tier": "edge"
+    },
+    {
+      "display": "PnL",
+      "aliases": ["p&l", "profit and loss"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Paper trading",
+      "aliases": ["paper trade", "sim trading"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Pairs trade",
+      "aliases": ["pair trade"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pig",
+      "aliases": ["pigs", "pigs get slaughtered"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cut losses",
+      "aliases": ["stop out", "stopped out"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shill",
+      "aliases": ["shilling", "shiller"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dumping",
+      "aliases": ["dump", "dumped"],
+      "tier": "edge"
+    },
+    {
+      "display": "Float",
+      "aliases": ["low float"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tick",
+      "aliases": ["ticks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fill",
+      "aliases": ["filled", "partial fill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Order book",
+      "aliases": ["depth of market", "dom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Print",
+      "aliases": ["prints", "printing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Halt",
+      "aliases": ["halted", "trading halt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Greater fool",
+      "aliases": ["greater fool theory"],
+      "tier": "edge"
+    },
+    {
+      "display": "HFT",
+      "aliases": ["high frequency trading", "high frequency trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Texas hedge",
+      "aliases": ["texas hedging", "texan hedge"],
+      "tier": "fattail",
+      "fact": "It sounds like protection, but a Texas hedge doubles down: the second position adds to your risk."
     },
     {
       "display": "Sheep",
@@ -481,89 +949,55 @@
     },
     {
       "display": "Sweep",
-      "noFuzzy": true,
-      "aliases": ["sweeps", "options sweep"]
+      "aliases": ["sweeps", "options sweep"],
+      "noFuzzy": true
     },
     {
       "display": "Top tick",
-      "noFuzzy": true,
-      "aliases": ["top ticked", "buying the top"]
-    },
-    {
-      "display": "PnL",
-      "noFuzzy": true,
-      "aliases": ["p&l", "profit and loss", "pnl"]
-    },
-    {
-      "display": "Pairs trade",
-      "aliases": ["pair trade"]
-    },
-    {
-      "display": "Paper trading",
-      "noFuzzy": true,
-      "aliases": ["paper trade", "sim trading"]
+      "aliases": ["top ticked", "buying the top"],
+      "noFuzzy": true
     }
   ],
   "tail": [
     "January effect",
     "Window dressing",
-    "Jigged out|shaken out|shakeout|shake out",
-    "Retail|retail trader",
+    "Jigged out|shaken out|shakeout",
     "Vulture|vulture fund|vultures",
-    "Wolf|wolves of wall street|wolf of wall street",
-    "Pig|pigs|pigs get slaughtered",
     "Chicken|chickens",
     "Stag|stags|stagging",
     "Lame duck",
     "Liquidity grab",
     "Blown account|blow up|blowing up|blew up",
-    "Drawdown",
     "Getting run over|run over",
     "Rip|ripping|rips|face ripper|face ripping rally",
     "Short the rip|sell the rip",
-    "Red day|bloodbath|red wedding|blood in the streets",
-    "Crab market|crabbing|crabwalk",
-    "Sideways|range bound",
-    "Melt-up|melt up",
+    "Red day|bloodbath|red wedding|blood in the streets|sea of red",
+    "Crab market|crabbing|crabwalk|sideways|range bound|sideways market",
+    "Melt-up",
     "Meltdown",
-    "Crash",
-    "Correction",
-    "Relief rally|sucker rally|suckers rally",
     "Bear market rally",
-    "Fakeout|fake out|head fake",
     "Gap and go",
     "Gap fill",
     "Fade|fading|fade the move",
     "Trim|trimming",
-    "Take profits|taking profits|profit taking",
-    "Cut losses|stop out|stopped out",
     "Flat|going flat",
     "Square|squared off|square up",
-    "Cover|short covering|buy to cover",
-    "Average down|averaging down",
     "Pyramiding|pyramid",
     "Position sizing|sizing in|size in|sizing up",
-    "All in|going all in",
     "Full port|full porting",
     "Send it",
     "Ape in|aping in|aped in",
     "Lettuce hands",
     "Hold the line",
     "Apes together strong",
-    "Due diligence|dd",
-    "Shill|shilling|shiller",
     "Pumpamentals",
-    "Dumping|dump|dumped",
     "Dilution|diluted",
     "Offering",
-    "Float|low float",
     "Short interest",
     "Days to cover",
     "Hard to borrow|htb",
-    "Naked short|naked shorting",
     "Locate",
     "Uptick|uptick rule|downtick",
-    "Tick|ticks",
     "Yard",
     "Buck|bucks",
     "Big figure|the figure|handle|big fig",
@@ -571,113 +1005,61 @@
     "Clip|clips",
     "Stick|sticks",
     "Size|real size",
-    "Fill|filled|partial fill",
-    "Spread|bid ask spread|bid-ask spread",
-    "Bid",
-    "Offer|ask",
     "Hit the bid|hitting the bid",
     "Lift the offer|lifting the offer|lift",
     "Mine|yours|mine and yours",
     "Done",
     "Thin market|illiquid",
-    "Level 2|level ii",
-    "Order book|depth of market|dom",
-    "Print|prints|printing",
     "Block trade|block",
     "Unusual options activity|unusual activity",
-    "Alpha",
-    "Beta",
-    "Theta|theta decay|time decay|theta burn",
     "Gamma",
     "Vega",
     "Delta",
     "Gamma scalping",
     "Pin risk|pinning|pinned",
     "Max pain",
-    "Witching hour|triple witching|quadruple witching|witching",
     "Power hour",
-    "Opening bell",
-    "Closing bell",
-    "After hours|afterhours",
-    "Pre-market|premarket",
-    "Swing trading|swinging|swing",
-    "Day trading|day trader|daytrading",
-    "Position trading",
     "Momo|momentum|momentum trading",
-    "Contrarian",
     "Value trap",
-    "Multibagger|bagger|ten-bagger|tenbagger|10 bagger",
     "Moonshot",
     "Darling|market darling",
     "Dog|dogs of the dow",
     "Sleeper",
-    "Fallen angel|fallen angels",
-    "Junk|junk bond",
-    "Zombie|zombie company|zombie companies",
-    "Cash cow",
     "Black knight",
     "Greenmail",
-    "Golden parachute",
-    "Greenshoe|green shoe",
-    "Red herring",
+    "Greenshoe",
     "Pink sheets|pink slips stocks",
     "Bucket shop",
     "Boiler room",
     "Churning|churn",
-    "Wash trading|wash trade|wash sale",
     "Layering",
     "Ramping|ramp",
     "Cornering the market|corner|cornered market|market corner",
     "Banging the close|marking the close",
-    "Insider trading|insider",
-    "Chinese wall|information barrier",
+    "Information barrier|Chinese wall",
     "Quiet period",
     "Hot issue|hot ipo",
     "Flipping|flipper|flip",
     "Bought deal",
-    "Animal spirits",
-    "Irrational exuberance",
     "Plunge protection team|ppt",
-    "Fed put|greenspan put",
-    "Don't fight the Fed|dont fight the fed",
-    "Money printer|money printer go brrr|brrr|printer go brr",
+    "Fed put|greenspan put|bernanke put|powell put",
+    "Don't fight the Fed",
     "Stimmy|stimmies",
-    "Quantitative easing|qe",
     "Taper tantrum|taper",
-    "Stagflation",
-    "Goldilocks|goldilocks economy",
-    "Soft landing",
     "Hard landing",
-    "Risk on|risk-on",
-    "Risk off|risk-off",
     "Flight to safety|flight to quality",
-    "Safe haven",
-    "Dry powder",
-    "Overbought",
-    "Oversold",
-    "Support",
-    "Resistance",
-    "Blow-off top|blowoff top",
+    "Blow-off top",
     "Bottom fishing|bottom fisher|knife catching",
     "Catching the bottom|bottom ticking|bottom tick",
     "Buying climax",
     "Nifty Fifty",
-    "FAANG|fang",
-    "Magnificent Seven|mag 7|mag7",
-    "Ticker|ticker symbol",
     "Bellwether",
     "Big Board",
-    "The Street|wall street",
     "Buy side",
     "Sell side",
-    "Quant|quants",
-    "In the red|in the green",
-    "Underwater|under water",
-    "Break even|breakeven|scratch|scratch trade",
+    "Underwater",
     "Home run",
-    "Jackpot",
     "Gap up|gap down|gapper|gapping",
-    "Halt|halted|trading halt",
     "Limit up|limit down|limit up limit down",
     "Revenge trading|revenge trade",
     "Overtrading",
@@ -685,7 +1067,6 @@
     "Analysis paralysis",
     "Crowded trade",
     "Herd|herding|herd mentality",
-    "Greater fool|greater fool theory",
     "Rubber band effect",
     "Cockroach theory",
     "Barbell",
@@ -698,17 +1079,46 @@
     "Fintok",
     "Finfluencer|finfluencers",
     "NFA|not financial advice",
-    "ATL|all time low|all-time low",
+    "ATL|all time low",
     "Sats|stacking sats",
     "Bitcoin maxi|maxi|maximalist",
-    "Altcoin|altcoins|alts|alt season|altseason",
-    "Airdrop",
     "Crypto winter",
-    "No-coiner|nocoiner",
+    "No-coiner",
     "Cold wallet|cold storage",
-    "0DTE|zero dte|zero day options",
     "Lotto|lotto ticket|lottery ticket|yolo calls",
-    "God candle"
+    "God candle",
+    "Axe|axed",
+    "Done away",
+    "Position trading|position trader",
+    "Dead money",
+    "Hot money",
+    "Steenth|teenie",
+    "On the run|off the run",
+    "Turnaround Tuesday",
+    "ZIRP|nirp",
+    "Guh",
+    "Smooth brain|wrinkle brain",
+    "Kitchen sink|kitchen sinking",
+    "Uncle point|crying uncle",
+    "Vig|juice|vigorish",
+    "Round trip|round tripping",
+    "Fat pitch",
+    "Jobber|jobbers",
+    "Sandbagging|sandbag",
+    "Monday effect|weekend effect",
+    "Buy high sell low",
+    "Fedspeak",
+    "Toxic asset|toxic assets",
+    "Paper loss|paper gains|paper profit|unrealized loss",
+    "Diworsification",
+    "Too big to fail",
+    "Stub|stub quote",
+    "Hammered|getting hammered|crushed|smashed",
+    "Meme coin|memecoins",
+    "Ladder attack|short ladder attack",
+    "Runner|runners",
+    "Bots|algo|algos",
+    "Buying power"
   ],
   "ambiguous": [],
   "notes": "Head ranked by frequency across retail glossaries. Fat tail sources: https://en.wikipedia.org/wiki/Texas_hedge and https://cropwatch.unl.edu/2020/beware-texas-hedge"

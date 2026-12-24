@@ -1,1691 +1,1609 @@
 {
- "id": "python-package",
- "slot": 6,
- "text": "Name a Python package.",
- "label": "Python package",
- "category": "Code",
- "scope": "Our list of about 300 widely used third-party packages on PyPI, as of 30 Nov 2026. Install name or import name.",
- "asOf": "2026-11-30",
- "difficulty": 2,
- "target": 300,
- "strip": {
-  "prefix": [],
-  "suffix": [
-   "package",
-   "library"
-  ]
- },
- "sources": [
-  "https://hugovk.dev/top-pypi-packages/top-pypi-packages.min.json",
-  "https://pypi.org/",
-  "https://pypi.org/project/cowsay/"
- ],
- "answers": [
-  {
-   "display": "NumPy",
-   "aliases": [
-    "np"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "pandas",
-   "aliases": [
-    "pd"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "requests",
-   "tier": "consensus"
-  },
-  {
-   "display": "Matplotlib",
-   "aliases": [
-    "pyplot",
-    "plt",
-    "matplotlib.pyplot"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "scikit-learn",
-   "aliases": [
-    "sklearn",
-    "scikit"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "TensorFlow",
-   "aliases": [
-    "tf"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "PyTorch",
-   "aliases": [
-    "torch"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Django",
-   "tier": "consensus"
-  },
-  {
-   "display": "Flask",
-   "tier": "consensus"
-  },
-  {
-   "display": "SciPy",
-   "tier": "consensus"
-  },
-  {
-   "display": "boto3",
-   "aliases": [
-    "boto"
-   ],
-   "tier": "crowded"
-  },
-  {
-   "display": "seaborn",
-   "aliases": [
-    "sns"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Beautiful Soup",
-   "aliases": [
-    "beautifulsoup4",
-    "bs4",
-    "beautifulsoup"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Pillow",
-   "aliases": [
-    "pil"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "OpenCV",
-   "aliases": [
-    "opencv-python",
-    "cv2",
-    "opencv-python-headless",
-    "open cv"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Keras",
-   "tier": "offindex"
-  },
-  {
-   "display": "FastAPI",
-   "aliases": [
-    "fast api"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "pytest",
-   "aliases": [
-    "py.test"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "SQLAlchemy",
-   "aliases": [
-    "sql alchemy"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Plotly",
-   "aliases": [
-    "plotly express"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Selenium",
-   "tier": "offindex"
-  },
-  {
-   "display": "Scrapy",
-   "tier": "offindex"
-  },
-  {
-   "display": "PyGame",
-   "tier": "offindex"
-  },
-  {
-   "display": "statsmodels",
-   "aliases": [
-    "stats models"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "XGBoost",
-   "tier": "offindex"
-  },
-  {
-   "display": "NLTK",
-   "aliases": [
-    "natural language toolkit"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "SymPy",
-   "tier": "offindex"
-  },
-  {
-   "display": "Transformers",
-   "aliases": [
-    "hugging face transformers",
-    "huggingface transformers"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Pydantic",
-   "tier": "offindex"
-  },
-  {
-   "display": "Click",
-   "tier": "offindex"
-  },
-  {
-   "display": "PyYAML",
-   "aliases": [
-    "yaml"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "pip",
-   "tier": "offindex"
-  },
-  {
-   "display": "NetworkX",
-   "tier": "offindex"
-  },
-  {
-   "display": "Jupyter",
-   "aliases": [
-    "jupyter notebook",
-    "notebook"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "spaCy",
-   "tier": "offindex"
-  },
-  {
-   "display": "Streamlit",
-   "tier": "offindex"
-  },
-  {
-   "display": "tqdm",
-   "tier": "offindex"
-  },
-  {
-   "display": "aiohttp",
-   "tier": "offindex"
-  },
-  {
-   "display": "Celery",
-   "tier": "offindex"
-  },
-  {
-   "display": "urllib3",
-   "tier": "offindex"
-  },
-  {
-   "display": "setuptools",
-   "tier": "offindex"
-  },
-  {
-   "display": "cryptography",
-   "tier": "offindex"
-  },
-  {
-   "display": "LightGBM",
-   "aliases": [
-    "lgbm",
-    "light gbm"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Polars",
-   "tier": "offindex"
-  },
-  {
-   "display": "Dask",
-   "tier": "offindex"
-  },
-  {
-   "display": "Numba",
-   "tier": "offindex"
-  },
-  {
-   "display": "Cython",
-   "tier": "offindex"
-  },
-  {
-   "display": "PySpark",
-   "aliases": [
-    "apache spark",
-    "spark"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "openpyxl",
-   "tier": "offindex"
-  },
-  {
-   "display": "httpx",
-   "tier": "offindex"
-  },
-  {
-   "display": "Uvicorn",
-   "tier": "offindex"
-  },
-  {
-   "display": "Gunicorn",
-   "tier": "offindex"
-  },
-  {
-   "display": "Poetry",
-   "tier": "offindex"
-  },
-  {
-   "display": "Black",
-   "tier": "offindex"
-  },
-  {
-   "display": "Ruff",
-   "tier": "offindex"
-  },
-  {
-   "display": "mypy",
-   "tier": "offindex"
-  },
-  {
-   "display": "Jinja",
-   "aliases": [
-    "jinja2"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Paramiko",
-   "tier": "offindex"
-  },
-  {
-   "display": "Redis",
-   "aliases": [
-    "redis-py"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "psycopg2",
-   "aliases": [
-    "psycopg",
-    "psycopg2-binary",
-    "psycopg-binary"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "PyMongo",
-   "aliases": [
-    "mongo"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "LangChain",
-   "aliases": [
-    "lang chain"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "OpenAI",
-   "tier": "offindex"
-  },
-  {
-   "display": "Gradio",
-   "tier": "offindex"
-  },
-  {
-   "display": "Bokeh",
-   "tier": "offindex"
-  },
-  {
-   "display": "yfinance",
-   "aliases": [
-    "y finance",
-    "yahoo finance"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Rich",
-   "tier": "offindex"
-  },
-  {
-   "display": "python-dotenv",
-   "aliases": [
-    "dotenv"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "lxml",
-   "tier": "offindex"
-  },
-  {
-   "display": "JAX",
-   "tier": "offindex"
-  },
-  {
-   "display": "IPython",
-   "tier": "offindex"
-  },
-  {
-   "display": "Airflow",
-   "aliases": [
-    "apache-airflow",
-    "apache airflow"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "CatBoost",
-   "tier": "edge"
-  },
-  {
-   "display": "XlsxWriter",
-   "aliases": [
-    "xlsx writer"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Pylint",
-   "tier": "edge"
-  },
-  {
-   "display": "Flake8",
-   "tier": "edge"
-  },
-  {
-   "display": "Werkzeug",
-   "tier": "edge"
-  },
-  {
-   "display": "Anthropic",
-   "tier": "edge"
-  },
-  {
-   "display": "Altair",
-   "tier": "edge"
-  },
-  {
-   "display": "Dash",
-   "tier": "edge"
-  },
-  {
-   "display": "Gensim",
-   "tier": "edge"
-  },
-  {
-   "display": "ccxt",
-   "tier": "edge"
-  },
-  {
-   "display": "Backtrader",
-   "tier": "edge"
-  },
-  {
-   "display": "TA-Lib",
-   "aliases": [
-    "talib"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "QuantLib",
-   "aliases": [
-    "quantlib-python"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Arrow",
-   "tier": "edge"
-  },
-  {
-   "display": "PyArrow",
-   "aliases": [
-    "apache arrow"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "attrs",
-   "tier": "edge"
-  },
-  {
-   "display": "Typer",
-   "tier": "edge"
-  },
-  {
-   "display": "h5py",
-   "tier": "edge"
-  },
-  {
-   "display": "Hugging Face Hub",
-   "aliases": [
-    "huggingface-hub",
-    "huggingface_hub"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Pendulum",
-   "tier": "edge"
-  },
-  {
-   "display": "Loguru",
-   "tier": "edge"
-  },
-  {
-   "display": "SQLModel",
-   "tier": "edge"
-  },
-  {
-   "display": "Tornado",
-   "tier": "edge"
-  },
-  {
-   "display": "DuckDB",
-   "aliases": [
-    "duck db"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "cowsay",
-   "tier": "fattail",
-   "fact": "It makes an ASCII-art cow say whatever you type: a classic Unix joke, installable with pip."
-  },
-  {
-   "display": "packaging",
-   "tier": "edge"
-  },
-  {
-   "display": "certifi",
-   "tier": "edge"
-  },
-  {
-   "display": "python-dateutil",
-   "aliases": [
-    "dateutil"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "botocore",
-   "tier": "edge"
-  },
-  {
-   "display": "six",
-   "tier": "edge"
-  },
-  {
-   "display": "Starlette",
-   "tier": "edge"
-  },
-  {
-   "display": "websockets",
-   "tier": "edge"
-  },
-  {
-   "display": "pytz",
-   "tier": "edge"
-  },
-  {
-   "display": "grpcio",
-   "aliases": [
-    "grpc"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "wheel",
-   "tier": "edge"
-  },
-  {
-   "display": "coverage",
-   "aliases": [
-    "coverage.py"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "colorama",
-   "tier": "edge"
-  },
-  {
-   "display": "virtualenv",
-   "tier": "edge"
-  },
-  {
-   "display": "Alembic",
-   "tier": "edge"
-  },
-  {
-   "display": "tabulate",
-   "tier": "edge"
-  },
-  {
-   "display": "orjson",
-   "tier": "edge"
-  },
-  {
-   "display": "pypdf",
-   "tier": "edge"
-  },
-  {
-   "display": "PyPDF2",
-   "tier": "edge"
-  },
-  {
-   "display": "uv",
-   "tier": "edge"
-  },
-  {
-   "display": "PyMuPDF",
-   "aliases": [
-    "fitz"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "docker",
-   "tier": "offindex"
-  },
-  {
-   "display": "bcrypt",
-   "tier": "edge"
-  },
-  {
-   "display": "Sphinx",
-   "tier": "offindex"
-  },
-  {
-   "display": "MkDocs",
-   "tier": "edge"
-  },
-  {
-   "display": "JupyterLab",
-   "aliases": [
-    "jupyter lab"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "ipywidgets",
-   "tier": "edge"
-  },
-  {
-   "display": "Folium",
-   "tier": "edge"
-  },
-  {
-   "display": "GeoPandas",
-   "tier": "edge"
-  },
-  {
-   "display": "Shapely",
-   "tier": "offindex"
-  },
-  {
-   "display": "Graphviz",
-   "tier": "edge"
-  },
-  {
-   "display": "wordcloud",
-   "tier": "edge"
-  },
-  {
-   "display": "Manim",
-   "tier": "offindex"
-  },
-  {
-   "display": "Kivy",
-   "tier": "edge"
-  },
-  {
-   "display": "PyQt5",
-   "aliases": [
-    "pyqt"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "PySide6",
-   "aliases": [
-    "pyside"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "wxPython",
-   "aliases": [
-    "wx"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Textual",
-   "tier": "edge"
-  },
-  {
-   "display": "ReportLab",
-   "tier": "edge"
-  },
-  {
-   "display": "python-docx",
-   "aliases": [
-    "docx"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "python-pptx",
-   "aliases": [
-    "pptx"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "xlwings",
-   "tier": "edge"
-  },
-  {
-   "display": "imageio",
-   "tier": "edge"
-  },
-  {
-   "display": "scikit-image",
-   "aliases": [
-    "skimage"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "MoviePy",
-   "tier": "edge"
-  },
-  {
-   "display": "librosa",
-   "tier": "edge"
-  },
-  {
-   "display": "PyAudio",
-   "tier": "edge"
-  },
-  {
-   "display": "pytesseract",
-   "aliases": [
-    "tesseract"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "MediaPipe",
-   "tier": "edge"
-  },
-  {
-   "display": "Ultralytics",
-   "aliases": [
-    "yolo"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "torchvision",
-   "tier": "offindex"
-  },
-  {
-   "display": "PyTorch Lightning",
-   "aliases": [
-    "pytorch-lightning",
-    "lightning"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "fastai",
-   "tier": "edge",
-   "noFuzzy": true
-  },
-  {
-   "display": "Datasets",
-   "tier": "edge"
-  },
-  {
-   "display": "Diffusers",
-   "tier": "edge"
-  },
-  {
-   "display": "sentence-transformers",
-   "tier": "edge"
-  },
-  {
-   "display": "Weights & Biases",
-   "aliases": [
-    "wandb"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "MLflow",
-   "tier": "offindex"
-  },
-  {
-   "display": "Optuna",
-   "tier": "offindex"
-  },
-  {
-   "display": "Ray",
-   "tier": "edge"
-  },
-  {
-   "display": "ONNX",
-   "tier": "edge"
-  },
-  {
-   "display": "Theano",
-   "tier": "edge"
-  },
-  {
-   "display": "LlamaIndex",
-   "aliases": [
-    "llama-index"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Chroma",
-   "aliases": [
-    "chromadb"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "FAISS",
-   "aliases": [
-    "faiss-cpu"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "imbalanced-learn",
-   "aliases": [
-    "imblearn"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "SHAP",
-   "tier": "edge"
-  },
-  {
-   "display": "UMAP",
-   "aliases": [
-    "umap-learn"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Prophet",
-   "aliases": [
-    "fbprophet"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "PyMC",
-   "aliases": [
-    "pymc3"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Astropy",
-   "tier": "edge"
-  },
-  {
-   "display": "Biopython",
-   "aliases": [
-    "bio"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "RDKit",
-   "tier": "edge"
-  },
-  {
-   "display": "Qiskit",
-   "tier": "edge"
-  },
-  {
-   "display": "CVXPY",
-   "tier": "edge"
-  },
-  {
-   "display": "PuLP",
-   "tier": "edge"
-  },
-  {
-   "display": "OR-Tools",
-   "aliases": [
-    "ortools"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "gym",
-   "tier": "edge"
-  },
-  {
-   "display": "Gymnasium",
-   "tier": "edge"
-  },
-  {
-   "display": "xarray",
-   "tier": "edge"
-  },
-  {
-   "display": "Faker",
-   "tier": "offindex"
-  },
-  {
-   "display": "Hypothesis",
-   "tier": "edge"
-  },
-  {
-   "display": "tox",
-   "tier": "edge"
-  },
-  {
-   "display": "mock",
-   "tier": "edge"
-  },
-  {
-   "display": "Locust",
-   "tier": "edge"
-  },
-  {
-   "display": "Playwright",
-   "tier": "offindex"
-  },
-  {
-   "display": "PyAutoGUI",
-   "tier": "edge"
-  },
-  {
-   "display": "PyInstaller",
-   "tier": "offindex"
-  },
-  {
-   "display": "pipenv",
-   "tier": "edge"
-  },
-  {
-   "display": "conda",
-   "tier": "edge"
-  },
-  {
-   "display": "pre-commit",
-   "tier": "edge"
-  },
-  {
-   "display": "isort",
-   "tier": "edge"
-  },
-  {
-   "display": "Fabric",
-   "tier": "edge"
-  },
-  {
-   "display": "Ansible",
-   "tier": "edge"
-  },
-  {
-   "display": "watchdog",
-   "tier": "edge"
-  },
-  {
-   "display": "GitPython",
-   "aliases": [
-    "git"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "discord.py",
-   "aliases": [
-    "discord"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Tweepy",
-   "tier": "edge"
-  },
-  {
-   "display": "PRAW",
-   "tier": "edge"
-  },
-  {
-   "display": "Twilio",
-   "tier": "edge"
-  },
-  {
-   "display": "Bottle",
-   "tier": "edge"
-  },
-  {
-   "display": "Pyramid",
-   "tier": "edge"
-  },
-  {
-   "display": "Falcon",
-   "tier": "edge"
-  },
-  {
-   "display": "Sanic",
-   "tier": "edge"
-  },
-  {
-   "display": "Django REST framework",
-   "aliases": [
-    "djangorestframework",
-    "drf"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Gevent",
-   "tier": "edge"
-  },
-  {
-   "display": "Trio",
-   "tier": "edge"
-  },
-  {
-   "display": "Twisted",
-   "tier": "edge"
-  },
-  {
-   "display": "Scapy",
-   "tier": "offindex",
-   "noFuzzy": true
-  },
-  {
-   "display": "web3",
-   "aliases": [
-    "web3.py"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "SimPy",
-   "noFuzzy": true
-  },
-  {
-   "display": "Dataset",
-   "noFuzzy": true
-  }
- ],
- "tail": [
-  "typing-extensions|typing_extensions",
-  "idna",
-  "charset-normalizer|charset_normalizer",
-  "pluggy",
-  "cffi",
-  "pycparser",
-  "Pygments",
-  "pydantic-core",
-  "anyio",
-  "h11",
-  "iniconfig",
-  "MarkupSafe",
-  "httpcore",
-  "protobuf",
-  "PyJWT|jwt",
-  "s3transfer",
-  "tzdata",
-  "rpds-py",
-  "jsonschema",
-  "platformdirs",
-  "referencing",
-  "pathspec",
-  "filelock",
-  "jmespath",
-  "markdown-it-py|markdown_it",
-  "tomlkit",
-  "fsspec",
-  "mdurl",
-  "multidict",
-  "aiobotocore",
-  "yarl",
-  "python-multipart",
-  "frozenlist",
-  "sniffio",
-  "pydantic-settings",
-  "aiosignal",
-  "googleapis-common-protos",
-  "pyasn1",
-  "truststore",
-  "wrapt",
-  "google-auth",
-  "trove-classifiers",
-  "jiter",
-  "tenacity",
-  "hatchling",
-  "greenlet",
-  "regex",
-  "pyparsing",
-  "psutil",
-  "zipp",
-  "watchfiles",
-  "importlib-metadata",
-  "soupsieve",
-  "sse-starlette",
-  "google-api-core",
-  "MCP",
-  "distro",
-  "shellingham",
-  "mypy-extensions",
-  "docstring-parser",
-  "dnspython",
-  "wcwidth",
-  "defusedxml",
-  "uvloop",
-  "cachetools",
-  "pytest-asyncio",
-  "proto-plus",
-  "httptools",
-  "fonttools",
-  "requests-oauthlib",
-  "oauthlib",
-  "more-itertools",
-  "pytest-cov",
-  "tomli",
-  "sortedcontainers",
-  "s3fs",
-  "exceptiongroup",
-  "Mako",
-  "msgpack",
-  "cloudpickle",
-  "distlib",
-  "tiktoken",
-  "threadpoolctl",
-  "tokenizers",
-  "execnet",
-  "pytest-xdist|xdist",
-  "prompt-toolkit|prompt_toolkit",
-  "itsdangerous",
-  "email-validator",
-  "requests-toolbelt",
-  "joblib",
-  "hpack",
-  "h2",
-  "isodate",
-  "zstandard",
-  "kiwisolver",
-  "nodeenv",
-  "tzlocal",
-  "rsa",
-  "contourpy",
-  "async-timeout",
-  "awscli|aws cli",
-  "google-cloud-storage",
-  "google-api-python-client|googleapiclient",
-  "google-genai",
-  "azure-core",
-  "azure-identity",
-  "azure-storage-blob",
-  "kubernetes",
-  "docker-compose",
-  "PyNaCl|nacl",
-  "argon2-cffi",
-  "passlib",
-  "pyOpenSSL|openssl",
-  "ecdsa",
-  "asn1crypto",
-  "oscrypto",
-  "keyring",
-  "SecretStorage",
-  "websocket-client",
-  "WSProto",
-  "aiofiles",
-  "aiosqlite",
-  "asyncpg",
-  "PyMySQL",
-  "mysqlclient|mysqldb",
-  "mysql-connector-python",
-  "pyodbc",
-  "cx-Oracle|cx_oracle",
-  "oracledb",
-  "sqlparse",
-  "SQLGlot",
-  "peewee",
-  "Tortoise ORM|tortoise-orm",
-  "pony",
-  "MongoEngine",
-  "Motor",
-  "Elasticsearch",
-  "opensearch-py",
-  "kafka-python|kafka",
-  "confluent-kafka",
-  "Pika",
-  "kombu",
-  "billiard",
-  "amqp",
-  "vine",
-  "RQ",
-  "Dramatiq",
-  "APScheduler",
-  "schedule",
-  "Prefect",
-  "Dagster",
-  "Luigi",
-  "dbt-core|dbt",
-  "Great Expectations|great_expectations",
-  "Pandera",
-  "marshmallow",
-  "cerberus",
-  "voluptuous",
-  "msgspec",
-  "cattrs",
-  "dacite",
-  "dataclasses-json",
-  "simplejson",
-  "ujson",
-  "toml",
-  "ruamel.yaml",
-  "xmltodict",
-  "html5lib",
-  "bleach",
-  "nh3",
-  "Markdown",
-  "mistune",
-  "docutils",
-  "mkdocs-material",
-  "pdoc",
-  "nbformat",
-  "nbconvert",
-  "ipykernel",
-  "jupyter-client",
-  "traitlets",
-  "matplotlib-inline",
-  "debugpy",
-  "decorator",
-  "jedi",
-  "parso",
-  "pexpect",
-  "ptyprocess",
-  "Pure Eval|pure-eval",
-  "stack-data",
-  "asttokens",
-  "executing",
-  "pyzmq|zmq",
-  "Send2Trash",
-  "terminado",
-  "nest-asyncio",
-  "Voila",
-  "marimo",
-  "Panel",
-  "HoloViews",
-  "Datashader",
-  "hvPlot",
-  "Fiona",
-  "pyproj",
-  "rasterio",
-  "Cartopy",
-  "geopy",
-  "pydeck",
-  "pydot",
-  "Pyvis",
-  "missingno",
-  "plotnine",
-  "ggplot",
-  "Mayavi",
-  "VisPy",
-  "VPython",
-  "pyglet",
-  "Arcade",
-  "Panda3D",
-  "PyOpenGL",
-  "PyQt6",
-  "Dear PyGui|dearpygui",
-  "CustomTkinter",
-  "Flet",
-  "NiceGUI",
-  "Reflex",
-  "urwid",
-  "blessed",
-  "colorlog",
-  "termcolor",
-  "blessings",
-  "alive-progress",
-  "halo",
-  "yaspin",
-  "pyfiglet",
-  "art",
-  "asciimatics",
-  "tabula-py",
-  "pdfplumber",
-  "pdfminer.six|pdfminer",
-  "fpdf2",
-  "WeasyPrint",
-  "xlrd",
-  "xlwt",
-  "pyxlsb",
-  "odfpy",
-  "Pillow-SIMD",
-  "Wand",
-  "ffmpeg-python|ffmpeg",
-  "PyAV|av",
-  "soundfile",
-  "pydub",
-  "sounddevice",
-  "SpeechRecognition",
-  "gTTS",
-  "pyttsx3",
-  "openai-whisper|whisper",
-  "EasyOCR",
-  "PaddleOCR",
-  "face-recognition",
-  "dlib",
-  "torchaudio",
-  "Accelerate",
-  "PEFT",
-  "TRL",
-  "safetensors",
-  "SentencePiece",
-  "timm",
-  "einops",
-  "Flax",
-  "Optax",
-  "Haiku|dm-haiku",
-  "TensorBoard",
-  "Hyperopt",
-  "BentoML",
-  "onnxruntime",
-  "TensorFlow Probability",
-  "MXNet",
-  "Chainer",
-  "PaddlePaddle",
-  "vLLM",
-  "llama-cpp-python",
-  "LangGraph",
-  "LiteLLM",
-  "Instructor",
-  "DSPy",
-  "Haystack|haystack-ai",
-  "CrewAI",
-  "Ollama",
-  "Cohere",
-  "MistralAI",
-  "Pinecone",
-  "Qdrant|qdrant-client",
-  "Weaviate|weaviate-client",
-  "LIME",
-  "Yellowbrick",
-  "mlxtend",
-  "HDBSCAN",
-  "category-encoders",
-  "Featuretools",
-  "tsfresh",
-  "sktime",
-  "Darts",
-  "NeuralProphet",
-  "pmdarima|auto arima",
-  "arch",
-  "linearmodels",
-  "lifelines",
-  "Pingouin",
-  "ArviZ",
-  "NumPyro",
-  "Pyro|pyro-ppl",
-  "emcee",
-  "PyStan|stan",
-  "corner",
-  "uncertainties",
-  "Pint",
-  "Cirq",
-  "PennyLane",
-  "CVXOPT",
-  "Pyomo",
-  "python-constraint",
-  "DEAP",
-  "Stable-Baselines3",
-  "PettingZoo",
-  "mpmath",
-  "gmpy2",
-  "NumExpr",
-  "Bottleneck",
-  "netCDF4",
-  "Zarr",
-  "tables|pytables",
-  "fastparquet",
-  "Vaex",
-  "Modin",
-  "CuPy",
-  "Ibis|ibis-framework",
-  "Delta Lake|deltalake",
-  "PyIceberg",
-  "Snowflake Connector|snowflake-connector-python|snowflake",
-  "databricks-sdk",
-  "pandas-gbq",
-  "SDV",
-  "factory-boy",
-  "nox",
-  "nose",
-  "nose2",
-  "responses",
-  "vcrpy",
-  "freezegun",
-  "pytest-mock",
-  "Robot Framework|robotframework|robot",
-  "behave",
-  "splinter",
-  "Appium|Appium-Python-Client",
-  "pynput",
-  "keyboard",
-  "mouse",
-  "pywin32|win32com",
-  "cx-Freeze",
-  "Nuitka",
-  "py2exe",
-  "build",
-  "Twine",
-  "flit",
-  "PDM",
-  "pipx",
-  "pip-tools",
-  "bumpversion",
-  "autopep8",
-  "YAPF",
-  "pyupgrade",
-  "Bandit",
-  "pyright",
-  "Pytype",
-  "Pyre|pyre-check",
-  "pycodestyle",
-  "pyflakes",
-  "pydocstyle",
-  "vulture",
-  "line-profiler",
-  "memory-profiler",
-  "py-spy",
-  "Scalene",
-  "ipdb",
-  "pudb",
-  "icecream",
-  "snoop",
-  "structlog",
-  "sentry-sdk|sentry",
-  "opentelemetry-api|opentelemetry",
-  "prometheus-client",
-  "statsd",
-  "Invoke",
-  "SaltStack|salt",
-  "sh",
-  "plumbum",
-  "python-fire|fire",
-  "docopt",
-  "argcomplete",
-  "Cleo",
-  "pyperclip",
-  "PyGithub",
-  "python-gitlab",
-  "Slack SDK|slack-sdk|slack_sdk",
-  "slack-bolt",
-  "python-telegram-bot|telegram",
-  "aiogram",
-  "SendGrid",
-  "Stripe",
-  "feedparser",
-  "newspaper3k",
-  "trafilatura",
-  "MechanicalSoup",
-  "pyquery",
-  "parsel",
-  "cssselect",
-  "fake-useragent",
-  "tldextract",
-  "validators",
-  "phonenumbers",
-  "pycountry",
-  "Babel",
-  "python-slugify|slugify",
-  "Unidecode",
-  "chardet",
-  "ftfy",
-  "inflect",
-  "TextBlob",
-  "VADER|vaderSentiment",
-  "flashtext",
-  "fuzzywuzzy",
-  "thefuzz",
-  "RapidFuzz",
-  "Levenshtein|python-Levenshtein",
-  "jellyfish",
-  "emoji",
-  "qrcode",
-  "python-barcode",
-  "humanize",
-  "boltons",
-  "toolz",
-  "cytoolz",
-  "funcy",
-  "pyrsistent",
-  "returns",
-  "retrying",
-  "backoff",
-  "diskcache",
-  "dill",
-  "blinker",
-  "Quart",
-  "Litestar",
-  "Hug",
-  "CherryPy",
-  "web.py|webpy",
-  "aiortc",
-  "django-ninja",
-  "Wagtail",
-  "django-cms",
-  "Flask-SQLAlchemy",
-  "Flask-RESTful",
-  "Flask-Login",
-  "Flask-Cors",
-  "flask-wtf",
-  "WTForms",
-  "Daphne",
-  "Channels",
-  "Hypercorn",
-  "Waitress",
-  "uWSGI",
-  "Eventlet",
-  "Curio",
-  "grpcio-tools",
-  "Thrift",
-  "Avro",
-  "Zeep",
-  "suds",
-  "GraphQL|graphql-core",
-  "Graphene",
-  "Strawberry|strawberry-graphql",
-  "Authlib",
-  "python-jose",
-  "netmiko",
-  "NAPALM",
-  "Nmap|python-nmap",
-  "impacket",
-  "pwntools",
-  "Frida",
-  "volatility3",
-  "pyserial|serial",
-  "RPi.GPIO",
-  "gpiozero",
-  "pyusb",
-  "bleak",
-  "paho-mqtt|mqtt",
-  "Home Assistant|homeassistant",
-  "py-solc-x",
-  "Brownie|eth-brownie",
-  "bitcoinlib",
-  "python-binance",
-  "alpaca-py",
-  "ib_insync",
-  "pandas-ta",
-  "ta|technical analysis",
-  "mplfinance",
-  "zipline|zipline-reloaded",
-  "vectorbt",
-  "backtesting|backtesting.py",
-  "bt",
-  "PyPortfolioOpt",
-  "Riskfolio|riskfolio-lib",
-  "pyfolio",
-  "quantstats",
-  "empyrical",
-  "alphalens",
-  "Qlib|pyqlib",
-  "pandas-datareader",
-  "fredapi",
-  "OpenBB",
-  "nsepy",
-  "akshare",
-  "tushare",
-  "FinRL",
-  "FinancePy",
-  "rateslib",
-  "polygon-api-client",
-  "nasdaq-data-link|quandl",
-  "exchange-calendars",
-  "pandas-market-calendars",
-  "holidays",
-  "Delorean",
-  "maya",
-  "PyFlux",
-  "Skorch",
-  "River",
-  "CausalML",
-  "DoWhy",
-  "EconML",
-  "scikit-survival",
-  "scikit-optimize|skopt",
-  "scikit-multilearn",
-  "Annoy",
-  "hnswlib",
-  "Surprise|scikit-surprise",
-  "LightFM",
-  "implicit",
-  "PyG|torch-geometric|pytorch geometric",
-  "DGL",
-  "Kornia",
-  "albumentations",
-  "pycocotools",
-  "openmim",
-  "supervision",
-  "rembg",
-  "segment-anything",
-  "datasketch",
-  "mmh3",
-  "xxhash",
-  "lz4",
-  "python-snappy",
-  "Brotli",
-  "py7zr",
-  "rarfile",
-  "pyzipper",
-  "Cloudscraper",
-  "curl_cffi",
-  "niquests",
-  "grequests",
-  "requests-html",
-  "requests-cache",
-  "httplib2",
-  "treq",
-  "uplink",
-  "tabpy",
-  "pyperf",
-  "asv",
-  "pip-audit",
-  "safety",
-  "SQLite-utils",
-  "Datasette",
-  "Records",
-  "TinyDB",
-  "ZODB",
-  "lmdb",
-  "plyvel",
-  "pymemcache",
-  "python-memcached|memcached",
-  "neo4j",
-  "py2neo",
-  "influxdb-client",
-  "clickhouse-connect",
-  "clickhouse-driver",
-  "cassandra-driver",
-  "happybase",
-  "PyHive",
-  "Trino",
-  "presto-python-client",
-  "pybind11",
-  "maturin",
-  "meson",
-  "ninja",
-  "cmake",
-  "scikit-build",
-  "llvmlite",
-  "SWIG",
-  "cppyy",
-  "JPype1|jpype",
-  "Py4J",
-  "rpy2",
-  "oct2py",
-  "matlabengine",
-  "pythonnet",
-  "Brython",
-  "Transcrypt",
-  "Pyodide-build|pyodide"
- ],
- "ambiguous": [],
- "notes": "Head ranked by PyPI download ranking (hugovk) blended with developer familiarity. Every entry checked to resolve at https://pypi.org/pypi/<name>/json. Standard library modules excluded. Fat Tail fact: https://pypi.org/project/cowsay/ and https://github.com/VaasuDevanS/cowsay-python (a talking ASCII cow ported from the Unix tool)."
+  "id": "python-package",
+  "slot": 6,
+  "text": "Name a Python package.",
+  "label": "Python package",
+  "category": "Code",
+  "scope": "Our list of about 800 third-party packages on PyPI, as of 30 Nov 2026. Install name or import name. The standard library (random, math, os) does not count.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 300,
+  "strip": {
+    "prefix": [],
+    "suffix": ["package", "library"]
+  },
+  "sources": [
+    "https://hugovk.dev/top-pypi-packages/top-pypi-packages.min.json",
+    "https://pypi.org/",
+    "https://pypi.org/project/cowsay/"
+  ],
+  "answers": [
+    {
+      "display": "NumPy",
+      "aliases": ["np"],
+      "tier": "consensus"
+    },
+    {
+      "display": "pandas",
+      "aliases": ["pd"],
+      "tier": "consensus"
+    },
+    {
+      "display": "requests",
+      "tier": "consensus"
+    },
+    {
+      "display": "Matplotlib",
+      "aliases": ["pyplot", "plt", "matplotlib.pyplot"],
+      "tier": "consensus"
+    },
+    {
+      "display": "scikit-learn",
+      "aliases": ["sklearn", "scikit"],
+      "tier": "consensus"
+    },
+    {
+      "display": "TensorFlow",
+      "aliases": ["tf"],
+      "tier": "consensus"
+    },
+    {
+      "display": "PyTorch",
+      "aliases": ["torch"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Django",
+      "tier": "consensus"
+    },
+    {
+      "display": "Flask",
+      "tier": "consensus"
+    },
+    {
+      "display": "SciPy",
+      "tier": "consensus"
+    },
+    {
+      "display": "boto3",
+      "aliases": ["boto"],
+      "tier": "crowded"
+    },
+    {
+      "display": "seaborn",
+      "aliases": ["sns"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Beautiful Soup",
+      "aliases": ["beautifulsoup4", "bs4", "beautifulsoup"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pillow",
+      "aliases": ["pil"],
+      "tier": "offindex"
+    },
+    {
+      "display": "OpenCV",
+      "aliases": ["opencv-python", "cv2", "opencv-python-headless", "open cv"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Keras",
+      "tier": "offindex"
+    },
+    {
+      "display": "FastAPI",
+      "aliases": ["fast api"],
+      "tier": "offindex"
+    },
+    {
+      "display": "pytest",
+      "aliases": ["py.test"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SQLAlchemy",
+      "aliases": ["sql alchemy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Plotly",
+      "aliases": ["plotly express"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Selenium",
+      "tier": "offindex"
+    },
+    {
+      "display": "Scrapy",
+      "tier": "offindex"
+    },
+    {
+      "display": "PyGame",
+      "tier": "offindex"
+    },
+    {
+      "display": "statsmodels",
+      "aliases": ["stats models"],
+      "tier": "offindex"
+    },
+    {
+      "display": "XGBoost",
+      "tier": "offindex"
+    },
+    {
+      "display": "NLTK",
+      "aliases": ["natural language toolkit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SymPy",
+      "tier": "offindex"
+    },
+    {
+      "display": "Transformers",
+      "aliases": ["hugging face transformers", "huggingface transformers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pydantic",
+      "tier": "offindex"
+    },
+    {
+      "display": "Click",
+      "tier": "offindex"
+    },
+    {
+      "display": "PyYAML",
+      "aliases": ["yaml"],
+      "tier": "offindex"
+    },
+    {
+      "display": "pip",
+      "tier": "offindex"
+    },
+    {
+      "display": "NetworkX",
+      "tier": "offindex"
+    },
+    {
+      "display": "Jupyter",
+      "aliases": ["jupyter notebook", "notebook"],
+      "tier": "offindex"
+    },
+    {
+      "display": "spaCy",
+      "tier": "offindex"
+    },
+    {
+      "display": "Streamlit",
+      "tier": "offindex"
+    },
+    {
+      "display": "tqdm",
+      "tier": "offindex"
+    },
+    {
+      "display": "aiohttp",
+      "tier": "offindex"
+    },
+    {
+      "display": "Celery",
+      "tier": "offindex"
+    },
+    {
+      "display": "urllib3",
+      "tier": "offindex"
+    },
+    {
+      "display": "setuptools",
+      "tier": "offindex"
+    },
+    {
+      "display": "cryptography",
+      "tier": "offindex"
+    },
+    {
+      "display": "LightGBM",
+      "aliases": ["lgbm", "light gbm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polars",
+      "tier": "offindex"
+    },
+    {
+      "display": "Dask",
+      "tier": "offindex"
+    },
+    {
+      "display": "Numba",
+      "tier": "offindex"
+    },
+    {
+      "display": "Cython",
+      "tier": "offindex"
+    },
+    {
+      "display": "PySpark",
+      "aliases": ["apache spark", "spark"],
+      "tier": "offindex"
+    },
+    {
+      "display": "openpyxl",
+      "tier": "offindex"
+    },
+    {
+      "display": "httpx",
+      "tier": "offindex"
+    },
+    {
+      "display": "Uvicorn",
+      "tier": "offindex"
+    },
+    {
+      "display": "Gunicorn",
+      "tier": "offindex"
+    },
+    {
+      "display": "Poetry",
+      "tier": "offindex"
+    },
+    {
+      "display": "Black",
+      "tier": "offindex"
+    },
+    {
+      "display": "Ruff",
+      "tier": "offindex"
+    },
+    {
+      "display": "mypy",
+      "tier": "offindex"
+    },
+    {
+      "display": "Jinja",
+      "aliases": ["jinja2"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Paramiko",
+      "tier": "offindex"
+    },
+    {
+      "display": "Redis",
+      "aliases": ["redis-py"],
+      "tier": "offindex"
+    },
+    {
+      "display": "psycopg2",
+      "aliases": ["psycopg", "psycopg2-binary", "psycopg-binary"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PyMongo",
+      "aliases": ["mongo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "LangChain",
+      "aliases": ["lang chain"],
+      "tier": "offindex"
+    },
+    {
+      "display": "OpenAI",
+      "tier": "offindex"
+    },
+    {
+      "display": "Gradio",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bokeh",
+      "tier": "offindex"
+    },
+    {
+      "display": "yfinance",
+      "aliases": ["y finance", "yahoo finance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rich",
+      "tier": "offindex"
+    },
+    {
+      "display": "python-dotenv",
+      "aliases": ["dotenv"],
+      "tier": "offindex"
+    },
+    {
+      "display": "lxml",
+      "tier": "offindex"
+    },
+    {
+      "display": "JAX",
+      "tier": "offindex"
+    },
+    {
+      "display": "IPython",
+      "tier": "offindex"
+    },
+    {
+      "display": "Airflow",
+      "aliases": ["apache-airflow", "apache airflow"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CatBoost",
+      "tier": "edge"
+    },
+    {
+      "display": "XlsxWriter",
+      "aliases": ["xlsx writer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pylint",
+      "tier": "edge"
+    },
+    {
+      "display": "Flake8",
+      "tier": "edge"
+    },
+    {
+      "display": "Werkzeug",
+      "tier": "edge"
+    },
+    {
+      "display": "Anthropic",
+      "tier": "edge"
+    },
+    {
+      "display": "Altair",
+      "tier": "edge"
+    },
+    {
+      "display": "Dash",
+      "tier": "edge"
+    },
+    {
+      "display": "Gensim",
+      "tier": "edge"
+    },
+    {
+      "display": "ccxt",
+      "tier": "edge"
+    },
+    {
+      "display": "Backtrader",
+      "tier": "edge"
+    },
+    {
+      "display": "TA-Lib",
+      "aliases": ["talib"],
+      "tier": "edge"
+    },
+    {
+      "display": "QuantLib",
+      "aliases": ["quantlib-python"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arrow",
+      "tier": "edge"
+    },
+    {
+      "display": "PyArrow",
+      "aliases": ["apache arrow"],
+      "tier": "edge"
+    },
+    {
+      "display": "attrs",
+      "tier": "edge"
+    },
+    {
+      "display": "Typer",
+      "tier": "edge"
+    },
+    {
+      "display": "h5py",
+      "tier": "edge"
+    },
+    {
+      "display": "Hugging Face Hub",
+      "aliases": ["huggingface-hub", "huggingface_hub", "huggingface", "hugging face"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pendulum",
+      "tier": "edge"
+    },
+    {
+      "display": "Loguru",
+      "tier": "edge"
+    },
+    {
+      "display": "SQLModel",
+      "tier": "edge"
+    },
+    {
+      "display": "Tornado",
+      "tier": "edge"
+    },
+    {
+      "display": "DuckDB",
+      "aliases": ["duck db"],
+      "tier": "edge"
+    },
+    {
+      "display": "psutil",
+      "tier": "edge"
+    },
+    {
+      "display": "joblib",
+      "tier": "edge"
+    },
+    {
+      "display": "protobuf",
+      "tier": "edge"
+    },
+    {
+      "display": "Pygments",
+      "tier": "edge"
+    },
+    {
+      "display": "Elasticsearch",
+      "tier": "edge"
+    },
+    {
+      "display": "openai-whisper",
+      "aliases": ["whisper"],
+      "tier": "edge"
+    },
+    {
+      "display": "TensorBoard",
+      "tier": "edge"
+    },
+    {
+      "display": "zipline",
+      "aliases": ["zipline-reloaded"],
+      "tier": "edge"
+    },
+    {
+      "display": "vectorbt",
+      "tier": "edge"
+    },
+    {
+      "display": "ib_insync",
+      "tier": "edge"
+    },
+    {
+      "display": "Ollama",
+      "tier": "edge"
+    },
+    {
+      "display": "LangGraph",
+      "tier": "edge"
+    },
+    {
+      "display": "python-telegram-bot",
+      "aliases": ["telegram"],
+      "tier": "edge"
+    },
+    {
+      "display": "kafka-python",
+      "aliases": ["kafka"],
+      "tier": "edge"
+    },
+    {
+      "display": "pywin32",
+      "aliases": ["win32com"],
+      "tier": "edge"
+    },
+    {
+      "display": "pyserial",
+      "aliases": ["serial"],
+      "tier": "edge"
+    },
+    {
+      "display": "SpeechRecognition",
+      "tier": "edge"
+    },
+    {
+      "display": "EasyOCR",
+      "tier": "edge"
+    },
+    {
+      "display": "arch",
+      "tier": "edge"
+    },
+    {
+      "display": "Stripe",
+      "tier": "edge"
+    },
+    {
+      "display": "cowsay",
+      "tier": "fattail",
+      "fact": "It makes an ASCII-art cow say whatever you type: a classic Unix joke, installable with pip."
+    },
+    {
+      "display": "packaging",
+      "tier": "edge"
+    },
+    {
+      "display": "certifi",
+      "tier": "edge"
+    },
+    {
+      "display": "python-dateutil",
+      "aliases": ["dateutil"],
+      "tier": "edge"
+    },
+    {
+      "display": "botocore",
+      "tier": "edge"
+    },
+    {
+      "display": "six",
+      "tier": "edge"
+    },
+    {
+      "display": "Starlette",
+      "tier": "edge"
+    },
+    {
+      "display": "websockets",
+      "tier": "edge"
+    },
+    {
+      "display": "pytz",
+      "tier": "edge"
+    },
+    {
+      "display": "grpcio",
+      "aliases": ["grpc"],
+      "tier": "edge"
+    },
+    {
+      "display": "wheel",
+      "tier": "edge"
+    },
+    {
+      "display": "coverage",
+      "aliases": ["coverage.py"],
+      "tier": "edge"
+    },
+    {
+      "display": "colorama",
+      "tier": "edge"
+    },
+    {
+      "display": "virtualenv",
+      "tier": "edge"
+    },
+    {
+      "display": "Alembic",
+      "tier": "edge"
+    },
+    {
+      "display": "tabulate",
+      "tier": "edge"
+    },
+    {
+      "display": "orjson",
+      "tier": "edge"
+    },
+    {
+      "display": "pypdf",
+      "tier": "edge"
+    },
+    {
+      "display": "PyPDF2",
+      "tier": "edge"
+    },
+    {
+      "display": "uv",
+      "tier": "edge"
+    },
+    {
+      "display": "PyMuPDF",
+      "aliases": ["fitz"],
+      "tier": "edge"
+    },
+    {
+      "display": "docker",
+      "tier": "offindex"
+    },
+    {
+      "display": "bcrypt",
+      "tier": "edge"
+    },
+    {
+      "display": "Sphinx",
+      "tier": "offindex"
+    },
+    {
+      "display": "MkDocs",
+      "tier": "edge"
+    },
+    {
+      "display": "JupyterLab",
+      "aliases": ["jupyter lab"],
+      "tier": "edge"
+    },
+    {
+      "display": "ipywidgets",
+      "tier": "edge"
+    },
+    {
+      "display": "Folium",
+      "tier": "edge"
+    },
+    {
+      "display": "GeoPandas",
+      "tier": "edge"
+    },
+    {
+      "display": "Shapely",
+      "tier": "offindex"
+    },
+    {
+      "display": "Graphviz",
+      "tier": "edge"
+    },
+    {
+      "display": "wordcloud",
+      "tier": "edge"
+    },
+    {
+      "display": "Manim",
+      "tier": "offindex"
+    },
+    {
+      "display": "Kivy",
+      "tier": "edge"
+    },
+    {
+      "display": "PyQt5",
+      "aliases": ["pyqt"],
+      "tier": "edge"
+    },
+    {
+      "display": "PySide6",
+      "aliases": ["pyside"],
+      "tier": "edge"
+    },
+    {
+      "display": "wxPython",
+      "aliases": ["wx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Textual",
+      "tier": "edge"
+    },
+    {
+      "display": "ReportLab",
+      "tier": "edge"
+    },
+    {
+      "display": "python-docx",
+      "aliases": ["docx"],
+      "tier": "edge"
+    },
+    {
+      "display": "python-pptx",
+      "aliases": ["pptx"],
+      "tier": "edge"
+    },
+    {
+      "display": "xlwings",
+      "tier": "edge"
+    },
+    {
+      "display": "imageio",
+      "tier": "edge"
+    },
+    {
+      "display": "scikit-image",
+      "aliases": ["skimage"],
+      "tier": "edge"
+    },
+    {
+      "display": "MoviePy",
+      "tier": "edge"
+    },
+    {
+      "display": "librosa",
+      "tier": "edge"
+    },
+    {
+      "display": "PyAudio",
+      "tier": "edge"
+    },
+    {
+      "display": "pytesseract",
+      "aliases": ["tesseract"],
+      "tier": "edge"
+    },
+    {
+      "display": "MediaPipe",
+      "tier": "edge"
+    },
+    {
+      "display": "Ultralytics",
+      "aliases": ["yolo"],
+      "tier": "edge"
+    },
+    {
+      "display": "torchvision",
+      "tier": "offindex"
+    },
+    {
+      "display": "PyTorch Lightning",
+      "aliases": ["pytorch-lightning", "lightning"],
+      "tier": "edge"
+    },
+    {
+      "display": "fastai",
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Datasets",
+      "tier": "edge"
+    },
+    {
+      "display": "Diffusers",
+      "tier": "edge"
+    },
+    {
+      "display": "sentence-transformers",
+      "tier": "edge"
+    },
+    {
+      "display": "Weights & Biases",
+      "aliases": ["wandb"],
+      "tier": "edge"
+    },
+    {
+      "display": "MLflow",
+      "tier": "offindex"
+    },
+    {
+      "display": "Optuna",
+      "tier": "offindex"
+    },
+    {
+      "display": "Ray",
+      "tier": "edge"
+    },
+    {
+      "display": "ONNX",
+      "tier": "edge"
+    },
+    {
+      "display": "Theano",
+      "tier": "edge"
+    },
+    {
+      "display": "LlamaIndex",
+      "aliases": ["llama-index"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chroma",
+      "aliases": ["chromadb"],
+      "tier": "edge"
+    },
+    {
+      "display": "FAISS",
+      "aliases": ["faiss-cpu"],
+      "tier": "edge"
+    },
+    {
+      "display": "imbalanced-learn",
+      "aliases": ["imblearn"],
+      "tier": "edge"
+    },
+    {
+      "display": "SHAP",
+      "tier": "edge"
+    },
+    {
+      "display": "UMAP",
+      "aliases": ["umap-learn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prophet",
+      "aliases": ["fbprophet"],
+      "tier": "edge"
+    },
+    {
+      "display": "PyMC",
+      "aliases": ["pymc3"],
+      "tier": "edge"
+    },
+    {
+      "display": "Astropy",
+      "tier": "edge"
+    },
+    {
+      "display": "Biopython",
+      "aliases": ["bio"],
+      "tier": "offindex"
+    },
+    {
+      "display": "RDKit",
+      "tier": "edge"
+    },
+    {
+      "display": "Qiskit",
+      "tier": "edge"
+    },
+    {
+      "display": "CVXPY",
+      "tier": "edge"
+    },
+    {
+      "display": "PuLP",
+      "tier": "edge"
+    },
+    {
+      "display": "OR-Tools",
+      "aliases": ["ortools"],
+      "tier": "edge"
+    },
+    {
+      "display": "gym",
+      "tier": "edge"
+    },
+    {
+      "display": "Gymnasium",
+      "tier": "edge"
+    },
+    {
+      "display": "xarray",
+      "tier": "edge"
+    },
+    {
+      "display": "Faker",
+      "tier": "offindex"
+    },
+    {
+      "display": "Hypothesis",
+      "tier": "edge"
+    },
+    {
+      "display": "tox",
+      "tier": "edge"
+    },
+    {
+      "display": "mock",
+      "tier": "edge"
+    },
+    {
+      "display": "Locust",
+      "tier": "edge"
+    },
+    {
+      "display": "Playwright",
+      "tier": "offindex"
+    },
+    {
+      "display": "PyAutoGUI",
+      "tier": "edge"
+    },
+    {
+      "display": "PyInstaller",
+      "tier": "offindex"
+    },
+    {
+      "display": "pipenv",
+      "tier": "edge"
+    },
+    {
+      "display": "conda",
+      "tier": "edge"
+    },
+    {
+      "display": "pre-commit",
+      "tier": "edge"
+    },
+    {
+      "display": "isort",
+      "tier": "edge"
+    },
+    {
+      "display": "Fabric",
+      "tier": "edge"
+    },
+    {
+      "display": "Ansible",
+      "tier": "edge"
+    },
+    {
+      "display": "watchdog",
+      "tier": "edge"
+    },
+    {
+      "display": "GitPython",
+      "aliases": ["git"],
+      "tier": "edge"
+    },
+    {
+      "display": "discord.py",
+      "aliases": ["discord"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tweepy",
+      "tier": "edge"
+    },
+    {
+      "display": "PRAW",
+      "tier": "edge"
+    },
+    {
+      "display": "Twilio",
+      "tier": "edge"
+    },
+    {
+      "display": "Bottle",
+      "tier": "edge"
+    },
+    {
+      "display": "Pyramid",
+      "tier": "edge"
+    },
+    {
+      "display": "Falcon",
+      "tier": "edge"
+    },
+    {
+      "display": "Sanic",
+      "tier": "edge"
+    },
+    {
+      "display": "Django REST framework",
+      "aliases": ["djangorestframework", "drf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gevent",
+      "tier": "edge"
+    },
+    {
+      "display": "Trio",
+      "tier": "edge"
+    },
+    {
+      "display": "Twisted",
+      "tier": "edge"
+    },
+    {
+      "display": "Scapy",
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "web3",
+      "aliases": ["web3.py"],
+      "tier": "edge"
+    },
+    {
+      "display": "SimPy",
+      "noFuzzy": true
+    },
+    {
+      "display": "Dataset",
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "typing-extensions|typing_extensions",
+    "idna",
+    "charset-normalizer|charset_normalizer",
+    "pluggy",
+    "cffi",
+    "pycparser",
+    "pydantic-core",
+    "anyio",
+    "h11",
+    "iniconfig",
+    "MarkupSafe",
+    "httpcore",
+    "PyJWT|jwt",
+    "s3transfer",
+    "tzdata",
+    "rpds-py",
+    "jsonschema",
+    "platformdirs",
+    "referencing",
+    "pathspec",
+    "filelock",
+    "jmespath",
+    "markdown-it-py|markdown_it",
+    "tomlkit",
+    "fsspec",
+    "mdurl",
+    "multidict",
+    "aiobotocore",
+    "yarl",
+    "python-multipart",
+    "frozenlist",
+    "sniffio",
+    "pydantic-settings",
+    "aiosignal",
+    "googleapis-common-protos",
+    "pyasn1",
+    "truststore",
+    "wrapt",
+    "google-auth",
+    "trove-classifiers",
+    "jiter",
+    "tenacity",
+    "hatchling",
+    "greenlet",
+    "regex",
+    "pyparsing",
+    "zipp",
+    "watchfiles",
+    "importlib-metadata",
+    "soupsieve",
+    "sse-starlette",
+    "google-api-core",
+    "MCP",
+    "distro",
+    "shellingham",
+    "mypy-extensions",
+    "docstring-parser",
+    "dnspython",
+    "wcwidth",
+    "defusedxml",
+    "uvloop",
+    "cachetools",
+    "pytest-asyncio",
+    "proto-plus",
+    "httptools",
+    "fonttools",
+    "requests-oauthlib",
+    "oauthlib",
+    "more-itertools",
+    "pytest-cov",
+    "tomli",
+    "sortedcontainers",
+    "s3fs",
+    "exceptiongroup",
+    "Mako",
+    "msgpack",
+    "cloudpickle",
+    "distlib",
+    "tiktoken",
+    "threadpoolctl",
+    "tokenizers",
+    "execnet",
+    "pytest-xdist|xdist",
+    "prompt-toolkit|prompt_toolkit",
+    "itsdangerous",
+    "email-validator",
+    "requests-toolbelt",
+    "hpack",
+    "h2",
+    "isodate",
+    "zstandard",
+    "kiwisolver",
+    "nodeenv",
+    "tzlocal",
+    "rsa",
+    "contourpy",
+    "async-timeout",
+    "awscli|aws cli",
+    "google-cloud-storage",
+    "google-api-python-client|googleapiclient",
+    "google-genai",
+    "azure-core",
+    "azure-identity",
+    "azure-storage-blob",
+    "kubernetes",
+    "docker-compose",
+    "PyNaCl|nacl",
+    "argon2-cffi",
+    "passlib",
+    "pyOpenSSL|openssl",
+    "ecdsa",
+    "asn1crypto",
+    "oscrypto",
+    "keyring",
+    "SecretStorage",
+    "websocket-client",
+    "WSProto",
+    "aiofiles",
+    "aiosqlite",
+    "asyncpg",
+    "PyMySQL",
+    "mysqlclient|mysqldb",
+    "mysql-connector-python",
+    "pyodbc",
+    "cx-Oracle|cx_oracle",
+    "oracledb",
+    "sqlparse",
+    "SQLGlot",
+    "peewee",
+    "Tortoise ORM|tortoise-orm",
+    "pony",
+    "MongoEngine",
+    "Motor",
+    "opensearch-py",
+    "confluent-kafka",
+    "Pika",
+    "kombu",
+    "billiard",
+    "amqp",
+    "vine",
+    "RQ",
+    "Dramatiq",
+    "APScheduler",
+    "schedule",
+    "Prefect",
+    "Dagster",
+    "Luigi",
+    "dbt-core|dbt",
+    "Great Expectations|great_expectations",
+    "Pandera",
+    "marshmallow",
+    "cerberus",
+    "voluptuous",
+    "msgspec",
+    "cattrs",
+    "dacite",
+    "dataclasses-json",
+    "simplejson",
+    "ujson",
+    "toml",
+    "ruamel.yaml",
+    "xmltodict",
+    "html5lib",
+    "bleach",
+    "nh3",
+    "Markdown",
+    "mistune",
+    "docutils",
+    "mkdocs-material",
+    "pdoc",
+    "nbformat",
+    "nbconvert",
+    "ipykernel",
+    "jupyter-client",
+    "traitlets",
+    "matplotlib-inline",
+    "debugpy",
+    "decorator",
+    "jedi",
+    "parso",
+    "pexpect",
+    "ptyprocess",
+    "Pure Eval|pure-eval",
+    "stack-data",
+    "asttokens",
+    "executing",
+    "pyzmq|zmq",
+    "Send2Trash",
+    "terminado",
+    "nest-asyncio",
+    "Voila",
+    "marimo",
+    "Panel",
+    "HoloViews",
+    "Datashader",
+    "hvPlot",
+    "Fiona",
+    "pyproj",
+    "rasterio",
+    "Cartopy",
+    "geopy",
+    "pydeck",
+    "pydot",
+    "Pyvis",
+    "missingno",
+    "plotnine",
+    "ggplot",
+    "Mayavi",
+    "VisPy",
+    "VPython",
+    "pyglet",
+    "Arcade",
+    "Panda3D",
+    "PyOpenGL",
+    "PyQt6",
+    "Dear PyGui|dearpygui",
+    "CustomTkinter",
+    "Flet",
+    "NiceGUI",
+    "Reflex",
+    "urwid",
+    "blessed",
+    "colorlog",
+    "termcolor",
+    "blessings",
+    "alive-progress",
+    "halo",
+    "yaspin",
+    "pyfiglet",
+    "art",
+    "asciimatics",
+    "tabula-py",
+    "pdfplumber",
+    "pdfminer.six|pdfminer",
+    "fpdf2",
+    "WeasyPrint",
+    "xlrd",
+    "xlwt",
+    "pyxlsb",
+    "odfpy",
+    "Pillow-SIMD",
+    "Wand",
+    "ffmpeg-python|ffmpeg",
+    "PyAV|av",
+    "soundfile",
+    "pydub",
+    "sounddevice",
+    "gTTS",
+    "pyttsx3",
+    "PaddleOCR",
+    "face-recognition",
+    "dlib",
+    "torchaudio",
+    "Accelerate",
+    "PEFT",
+    "TRL",
+    "safetensors",
+    "SentencePiece",
+    "timm",
+    "einops",
+    "Flax",
+    "Optax",
+    "Haiku|dm-haiku",
+    "Hyperopt",
+    "BentoML",
+    "onnxruntime",
+    "TensorFlow Probability",
+    "MXNet",
+    "Chainer",
+    "PaddlePaddle",
+    "vLLM",
+    "llama-cpp-python",
+    "LiteLLM",
+    "Instructor",
+    "DSPy",
+    "Haystack|haystack-ai",
+    "CrewAI",
+    "Cohere",
+    "MistralAI",
+    "Pinecone",
+    "Qdrant|qdrant-client",
+    "Weaviate|weaviate-client",
+    "LIME",
+    "Yellowbrick",
+    "mlxtend",
+    "HDBSCAN",
+    "category-encoders",
+    "Featuretools",
+    "tsfresh",
+    "sktime",
+    "Darts",
+    "NeuralProphet",
+    "pmdarima|auto arima",
+    "linearmodels",
+    "lifelines",
+    "Pingouin",
+    "ArviZ",
+    "NumPyro",
+    "Pyro|pyro-ppl",
+    "emcee",
+    "PyStan|stan",
+    "corner",
+    "uncertainties",
+    "Pint",
+    "Cirq",
+    "PennyLane",
+    "CVXOPT",
+    "Pyomo",
+    "python-constraint",
+    "DEAP",
+    "Stable-Baselines3",
+    "PettingZoo",
+    "mpmath",
+    "gmpy2",
+    "NumExpr",
+    "Bottleneck",
+    "netCDF4",
+    "Zarr",
+    "tables|pytables",
+    "fastparquet",
+    "Vaex",
+    "Modin",
+    "CuPy",
+    "Ibis|ibis-framework",
+    "Delta Lake|deltalake",
+    "PyIceberg",
+    "Snowflake Connector|snowflake-connector-python|snowflake",
+    "databricks-sdk",
+    "pandas-gbq",
+    "SDV",
+    "factory-boy",
+    "nox",
+    "nose",
+    "nose2",
+    "responses",
+    "vcrpy",
+    "freezegun",
+    "pytest-mock",
+    "Robot Framework|robotframework|robot",
+    "behave",
+    "splinter",
+    "Appium|Appium-Python-Client",
+    "pynput",
+    "keyboard",
+    "mouse",
+    "cx-Freeze",
+    "Nuitka",
+    "py2exe",
+    "build",
+    "Twine",
+    "flit",
+    "PDM",
+    "pipx",
+    "pip-tools",
+    "bumpversion",
+    "autopep8",
+    "YAPF",
+    "pyupgrade",
+    "Bandit",
+    "pyright",
+    "Pytype",
+    "Pyre|pyre-check",
+    "pycodestyle",
+    "pyflakes",
+    "pydocstyle",
+    "vulture",
+    "line-profiler",
+    "memory-profiler",
+    "py-spy",
+    "Scalene",
+    "ipdb",
+    "pudb",
+    "icecream",
+    "snoop",
+    "structlog",
+    "sentry-sdk|sentry",
+    "opentelemetry-api|opentelemetry",
+    "prometheus-client",
+    "statsd",
+    "Invoke",
+    "SaltStack|salt",
+    "sh",
+    "plumbum",
+    "python-fire|fire",
+    "docopt",
+    "argcomplete",
+    "Cleo",
+    "pyperclip",
+    "PyGithub",
+    "python-gitlab",
+    "Slack SDK|slack-sdk|slack_sdk",
+    "slack-bolt",
+    "aiogram",
+    "SendGrid",
+    "feedparser",
+    "newspaper3k",
+    "trafilatura",
+    "MechanicalSoup",
+    "pyquery",
+    "parsel",
+    "cssselect",
+    "fake-useragent",
+    "tldextract",
+    "validators",
+    "phonenumbers",
+    "pycountry",
+    "Babel",
+    "python-slugify|slugify",
+    "Unidecode",
+    "chardet",
+    "ftfy",
+    "inflect",
+    "TextBlob",
+    "VADER|vaderSentiment",
+    "flashtext",
+    "fuzzywuzzy",
+    "thefuzz",
+    "RapidFuzz",
+    "Levenshtein|python-Levenshtein",
+    "jellyfish",
+    "emoji",
+    "qrcode",
+    "python-barcode",
+    "humanize",
+    "boltons",
+    "toolz",
+    "cytoolz",
+    "funcy",
+    "pyrsistent",
+    "returns",
+    "retrying",
+    "backoff",
+    "diskcache",
+    "dill",
+    "blinker",
+    "Quart",
+    "Litestar",
+    "Hug",
+    "CherryPy",
+    "web.py|webpy",
+    "aiortc",
+    "django-ninja",
+    "Wagtail",
+    "django-cms",
+    "Flask-SQLAlchemy",
+    "Flask-RESTful",
+    "Flask-Login",
+    "Flask-Cors",
+    "flask-wtf",
+    "WTForms",
+    "Daphne",
+    "Channels",
+    "Hypercorn",
+    "Waitress",
+    "uWSGI",
+    "Eventlet",
+    "Curio",
+    "grpcio-tools",
+    "Thrift",
+    "Avro",
+    "Zeep",
+    "suds",
+    "GraphQL|graphql-core",
+    "Graphene",
+    "Strawberry|strawberry-graphql",
+    "Authlib",
+    "python-jose",
+    "netmiko",
+    "NAPALM",
+    "Nmap|python-nmap",
+    "impacket",
+    "pwntools",
+    "Frida",
+    "volatility3",
+    "RPi.GPIO",
+    "gpiozero",
+    "pyusb",
+    "bleak",
+    "paho-mqtt|mqtt",
+    "Home Assistant|homeassistant",
+    "py-solc-x",
+    "Brownie|eth-brownie",
+    "bitcoinlib",
+    "python-binance",
+    "alpaca-py",
+    "pandas-ta",
+    "ta|technical analysis",
+    "mplfinance",
+    "backtesting|backtesting.py",
+    "bt",
+    "PyPortfolioOpt",
+    "Riskfolio|riskfolio-lib",
+    "pyfolio",
+    "quantstats",
+    "empyrical",
+    "alphalens",
+    "Qlib|pyqlib",
+    "pandas-datareader",
+    "fredapi",
+    "OpenBB",
+    "nsepy",
+    "akshare",
+    "tushare",
+    "FinRL",
+    "FinancePy",
+    "rateslib",
+    "polygon-api-client",
+    "nasdaq-data-link|quandl",
+    "exchange-calendars",
+    "pandas-market-calendars",
+    "holidays",
+    "Delorean",
+    "maya",
+    "PyFlux",
+    "Skorch",
+    "River",
+    "CausalML",
+    "DoWhy",
+    "EconML",
+    "scikit-survival",
+    "scikit-optimize|skopt",
+    "scikit-multilearn",
+    "Annoy",
+    "hnswlib",
+    "Surprise|scikit-surprise",
+    "LightFM",
+    "implicit",
+    "PyG|torch-geometric|pytorch geometric",
+    "DGL",
+    "Kornia",
+    "albumentations",
+    "pycocotools",
+    "openmim",
+    "supervision",
+    "rembg",
+    "segment-anything",
+    "datasketch",
+    "mmh3",
+    "xxhash",
+    "lz4",
+    "python-snappy",
+    "Brotli",
+    "py7zr",
+    "rarfile",
+    "pyzipper",
+    "Cloudscraper",
+    "curl_cffi",
+    "niquests",
+    "grequests",
+    "requests-html",
+    "requests-cache",
+    "httplib2",
+    "treq",
+    "uplink",
+    "tabpy",
+    "pyperf",
+    "asv",
+    "pip-audit",
+    "safety",
+    "SQLite-utils",
+    "Datasette",
+    "Records",
+    "TinyDB",
+    "ZODB",
+    "lmdb",
+    "plyvel",
+    "pymemcache",
+    "python-memcached|memcached",
+    "neo4j",
+    "py2neo",
+    "influxdb-client",
+    "clickhouse-connect",
+    "clickhouse-driver",
+    "cassandra-driver",
+    "happybase",
+    "PyHive",
+    "Trino",
+    "presto-python-client",
+    "pybind11",
+    "maturin",
+    "meson",
+    "ninja",
+    "cmake",
+    "scikit-build",
+    "llvmlite",
+    "SWIG",
+    "cppyy",
+    "JPype1|jpype",
+    "Py4J",
+    "rpy2",
+    "oct2py",
+    "matlabengine",
+    "pythonnet",
+    "Brython",
+    "Transcrypt",
+    "Pyodide-build|pyodide",
+    "Kedro",
+    "ib_async"
+  ],
+  "ambiguous": [],
+  "notes": "Head ranked by PyPI download ranking (hugovk) blended with developer familiarity. Every entry checked to resolve at https://pypi.org/pypi/<name>/json. Standard library modules excluded. Fat Tail fact: https://pypi.org/project/cowsay/ and https://github.com/VaasuDevanS/cowsay-python (a talking ASCII cow ported from the Unix tool)."
 }

@@ -52,7 +52,8 @@
     },
     {
       "display": "INDEX",
-      "tier": "consensus"
+      "tier": "consensus",
+      "aliases": ["index match"]
     },
     {
       "display": "MAX",
@@ -744,6 +745,74 @@
       "tier": "edge"
     },
     {
+      "display": "TIME",
+      "tier": "edge"
+    },
+    {
+      "display": "SIN",
+      "tier": "edge"
+    },
+    {
+      "display": "COS",
+      "tier": "edge"
+    },
+    {
+      "display": "TAN",
+      "tier": "edge"
+    },
+    {
+      "display": "DAYS",
+      "tier": "edge"
+    },
+    {
+      "display": "GCD",
+      "tier": "edge"
+    },
+    {
+      "display": "LCM",
+      "tier": "edge"
+    },
+    {
+      "display": "FREQUENCY",
+      "tier": "edge"
+    },
+    {
+      "display": "FACT",
+      "tier": "edge"
+    },
+    {
+      "display": "ROMAN",
+      "tier": "edge"
+    },
+    {
+      "display": "TRUNC",
+      "tier": "edge"
+    },
+    {
+      "display": "ODD",
+      "tier": "edge"
+    },
+    {
+      "display": "EVEN",
+      "tier": "edge"
+    },
+    {
+      "display": "SUMSQ",
+      "tier": "edge"
+    },
+    {
+      "display": "MROUND",
+      "tier": "edge"
+    },
+    {
+      "display": "QUOTIENT",
+      "tier": "edge"
+    },
+    {
+      "display": "RADIANS",
+      "tier": "edge"
+    },
+    {
       "display": "BAHTTEXT",
       "aliases": ["baht text"],
       "tier": "fattail",
@@ -763,7 +832,8 @@
     },
     {
       "display": "AVERAGEIFS",
-      "noFuzzy": true
+      "noFuzzy": true,
+      "tier": "edge"
     },
     {
       "display": "BESSELJ",
@@ -939,7 +1009,6 @@
     "COMPLEX",
     "CONFIDENCE",
     "CONFIDENCE.NORM",
-    "COS",
     "COSH",
     "COT",
     "COTH",
@@ -961,7 +1030,6 @@
     "CUMIPMT",
     "CUMPRINC",
     "DAVERAGE",
-    "DAYS",
     "DAYS360",
     "DBCS",
     "DCOUNT",
@@ -993,10 +1061,8 @@
     "ERFC",
     "ERROR.TYPE",
     "EUROCONVERT",
-    "EVEN",
     "EXPAND",
     "EXPON.DIST",
-    "FACT",
     "FACTDOUBLE",
     "F.DIST",
     "F.DIST.RT",
@@ -1016,7 +1082,6 @@
     "FORECAST.ETS.STAT",
     "FORECAST.LINEAR",
     "FORMULATEXT",
-    "FREQUENCY",
     "F.TEST",
     "FVSCHEDULE",
     "GAMMA",
@@ -1025,7 +1090,6 @@
     "GAMMALN",
     "GAMMALN.PRECISE",
     "GAUSS",
-    "GCD",
     "GEOMEAN",
     "GESTEP",
     "GROWTH",
@@ -1068,7 +1132,6 @@
     "ISPMT",
     "JIS",
     "KURT",
-    "LCM",
     "LEFTB",
     "LENB",
     "LOGEST",
@@ -1085,7 +1148,6 @@
     "MMULT",
     "MODE.MULT",
     "MODE.SNGL",
-    "MROUND",
     "MULTINOMIAL",
     "MUNIT",
     "N",
@@ -1097,7 +1159,6 @@
     "OCT2BIN",
     "OCT2DEC",
     "OCT2HEX",
-    "ODD",
     "ODDFPRICE",
     "ODDFYIELD",
     "PDURATION",
@@ -1116,11 +1177,8 @@
     "PRICEMAT",
     "PROB",
     "QUARTILE.EXC",
-    "QUOTIENT",
-    "RADIANS",
     "RANK.AVG",
     "RECEIVED",
-    "ROMAN",
     "RRI",
     "RSQ",
     "RTD",
@@ -1129,7 +1187,6 @@
     "SERIESSUM",
     "SHEET",
     "SIGN",
-    "SIN",
     "SINH",
     "SKEW",
     "SKEW.P",
@@ -1137,14 +1194,12 @@
     "STANDARDIZE",
     "STDEVPA",
     "STEYX",
-    "SUMSQ",
     "SUMX2MY2",
     "SUMX2PY2",
     "SUMXMY2",
     "SYD",
     "T",
     "TAKE",
-    "TAN",
     "TANH",
     "TBILLEQ",
     "TBILLPRICE",
@@ -1152,7 +1207,6 @@
     "T.DIST",
     "T.DIST.2T",
     "T.DIST.RT",
-    "TIME",
     "TIMEVALUE",
     "T.INV",
     "T.INV.2T",
@@ -1161,7 +1215,6 @@
     "TRANSLATE",
     "TRIMMEAN",
     "TRIMRANGE",
-    "TRUNC",
     "T.TEST",
     "TYPE",
     "UNICHAR",

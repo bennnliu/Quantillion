@@ -1,585 +1,503 @@
 {
- "id": "financial-ratio",
- "slot": 6,
- "text": "Name a financial ratio or valuation multiple.",
- "label": "Financial ratio",
- "category": "Fundamentals",
- "scope": "Accounting, valuation and performance ratios with a standard formula. Many spellings count: P/E, PE, price to earnings.",
- "asOf": "2026-11-30",
- "difficulty": 2,
- "target": 80,
- "strip": {
-  "prefix": [],
-  "suffix": [
-   "ratio",
-   "multiple"
-  ]
- },
- "sources": [
-  "https://en.wikipedia.org/wiki/Financial_ratio",
-  "https://analystprep.com/Ratio_Sheet.pdf"
- ],
- "answers": [
-  {
-   "display": "Price-to-earnings",
-   "aliases": [
-    "price earnings",
-    "pe",
-    "per",
-    "price to earning",
-    "price over earnings",
-    "earnings multiple"
-   ],
-   "tier": "consensus"
+  "id": "financial-ratio",
+  "slot": 6,
+  "text": "Name a financial ratio or valuation multiple.",
+  "label": "Financial ratio",
+  "category": "Fundamentals",
+  "scope": "Accounting, valuation and performance ratios with a standard formula. Many spellings count: P/E, PE, price to earnings.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 80,
+  "strip": {
+    "prefix": [],
+    "suffix": ["ratio", "multiple"]
   },
-  {
-   "display": "Return on equity",
-   "aliases": [
-    "roe"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Debt-to-equity",
-   "aliases": [
-    "debt equity",
-    "d/e",
-    "gearing",
-    "gearing ratio",
-    "debt over equity"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Current ratio",
-   "aliases": [
-    "current",
-    "working capital ratio"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Price-to-book",
-   "aliases": [
-    "price book",
-    "pb",
-    "pbv",
-    "price to book value",
-    "market to book",
-    "m/b"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Return on assets",
-   "aliases": [
-    "roa"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Quick ratio",
-   "aliases": [
-    "quick",
-    "acid test",
-    "acid-test ratio"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Sharpe ratio",
-   "aliases": [
-    "sharpe"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "PEG ratio",
-   "aliases": [
-    "peg",
-    "price earnings to growth"
-   ],
-   "tier": "crowded"
-  },
-  {
-   "display": "Debt ratio",
-   "aliases": [
-    "debt to assets",
-    "debt to total assets"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Debt-to-EBITDA",
-   "aliases": [
-    "debt ebitda",
-    "leverage multiple"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Inventory turnover",
-   "aliases": [
-    "stock turnover"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Asset turnover",
-   "aliases": [
-    "total asset turnover"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Return on capital employed",
-   "aliases": [
-    "roce"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "EV/Sales",
-   "aliases": [
-    "enterprise value to sales",
-    "ev to revenue",
-    "ev/revenue",
-    "enterprise value to revenue",
-    "revenue multiple",
-    "sales multiple"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Free cash flow yield",
-   "aliases": [
-    "fcf yield"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "EBITDA margin",
-   "tier": "offindex",
-   "noFuzzy": true
-  },
-  {
-   "display": "Earnings yield",
-   "tier": "offindex"
-  },
-  {
-   "display": "EV/EBITDA",
-   "aliases": [
-    "enterprise value to ebitda",
-    "enterprise multiple",
-    "ev to ebitda",
-    "ev over ebitda",
-    "ebitda multiple"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Earnings per share",
-   "aliases": [
-    "eps"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Dividend yield",
-   "aliases": [
-    "div yield"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Return on investment",
-   "aliases": [
-    "roi"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Gross margin",
-   "aliases": [
-    "gross profit margin"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Net profit margin",
-   "aliases": [
-    "net margin",
-    "profit margin",
-    "net income margin"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Operating margin",
-   "aliases": [
-    "operating profit margin",
-    "ebit margin"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Price-to-sales",
-   "aliases": [
-    "price sales",
-    "ps",
-    "psr"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Return on invested capital",
-   "aliases": [
-    "roic"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Payout ratio",
-   "aliases": [
-    "dividend payout",
-    "dividend payout ratio"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Interest coverage",
-   "aliases": [
-    "interest cover",
-    "times interest earned",
-    "icr"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Calmar ratio",
-   "aliases": [
-    "calmar"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Cash conversion cycle",
-   "aliases": [
-    "ccc",
-    "cash cycle",
-    "operating cycle"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Net interest margin",
-   "aliases": [
-    "nim"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Forward P/E",
-   "aliases": [
-    "forward price earnings"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Cap rate",
-   "aliases": [
-    "capitalisation rate",
-    "capitalization rate"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Combined ratio",
-   "tier": "edge"
-  },
-  {
-   "display": "EV/EBIT",
-   "aliases": [
-    "enterprise value to ebit",
-    "acquirers multiple"
-   ],
-   "tier": "edge",
-   "noFuzzy": true
-  },
-  {
-   "display": "Price-to-cash flow",
-   "aliases": [
-    "price cash flow",
-    "p/cf"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Price-to-free cash flow",
-   "aliases": [
-    "p/fcf",
-    "price to fcf"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Debt service coverage",
-   "aliases": [
-    "dscr",
-    "debt service cover"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Cash ratio",
-   "tier": "edge"
-  },
-  {
-   "display": "Days sales outstanding",
-   "aliases": [
-    "dso",
-    "debtor days",
-    "average collection period"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Return on sales",
-   "aliases": [
-    "ros"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Return on capital",
-   "aliases": [
-    "roc"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Sortino ratio",
-   "aliases": [
-    "sortino"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Treynor ratio",
-   "aliases": [
-    "treynor"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Information ratio",
-   "tier": "edge"
-  },
-  {
-   "display": "Loan-to-value",
-   "aliases": [
-    "ltv"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Debt-to-income",
-   "aliases": [
-    "dti"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Expense ratio",
-   "tier": "edge"
-  },
-  {
-   "display": "Tobin's Q",
-   "aliases": [
-    "q ratio",
-    "tobins q ratio"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "CAPE ratio",
-   "aliases": [
-    "cape",
-    "shiller pe",
-    "cyclically adjusted pe",
-    "cyclically adjusted price to earnings",
-    "pe10"
-   ],
-   "tier": "edge",
-   "noFuzzy": true
-  },
-  {
-   "display": "Operating leverage",
-   "aliases": [
-    "degree of operating leverage",
-    "dol"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "EV/EBITDAR",
-   "noFuzzy": true
-  },
-  {
-   "display": "Price-to-FFO",
-   "aliases": [
-    "p/ffo",
-    "price to funds from operations"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "Price-to-NAV",
-   "aliases": [
-    "p/nav",
-    "price to net asset value"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "CASA ratio",
-   "aliases": [
-    "casa"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "Win-loss ratio",
-   "aliases": [
-    "payoff ratio"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "Burn multiple",
-   "tier": "fattail",
-   "fact": "Popularised by investor David Sacks: the net cash a startup burns for each new dollar of annual recurring revenue."
-  }
- ],
- "tail": [
-  "Omega ratio|omega",
-  "Sterling ratio|sterling",
-  "MAR ratio|mar",
-  "Net debt to EBITDA|net debt ebitda",
-  "Net debt to equity|net gearing",
-  "Long-term debt to equity",
-  "Long-term debt to assets",
-  "Debt-to-capital|debt to total capital|debt to capitalisation",
-  "Equity ratio",
-  "Equity multiplier|financial leverage ratio",
-  "Capital gearing",
-  "Cash flow to debt|cfo to debt",
-  "Funds from operations to debt|ffo to debt",
-  "Fixed charge coverage|fccr",
-  "Cash coverage",
-  "Asset coverage",
-  "EBITDA coverage",
-  "Operating cash flow ratio|ocf ratio",
-  "Defensive interval|defensive interval ratio",
-  "Net working capital to sales|nwc to sales",
-  "Working capital turnover",
-  "Fixed asset turnover",
-  "Receivables turnover|accounts receivable turnover|debtors turnover",
-  "Payables turnover|accounts payable turnover|creditors turnover",
-  "Days inventory outstanding|dio|inventory days|days in inventory",
-  "Days payable outstanding|dpo|creditor days",
-  "Cash conversion ratio|cash conversion",
-  "Capital intensity",
-  "Sales to capital",
-  "Return on net assets|rona",
-  "Return on tangible equity|rote|rotce|return on tangible common equity",
-  "Return on common equity|roce common|roae",
-  "Return on average assets|roaa",
-  "Risk-adjusted return on capital|raroc",
-  "Return on risk-weighted assets|rorwa",
-  "Cash flow return on investment|cfroi",
-  "Cash return on capital invested|croci",
-  "Basic earning power|basic earnings power|bep",
-  "Gross profitability|gross profits to assets",
-  "Cash return on assets",
-  "Return on ad spend|roas",
-  "Internal rate of return|irr",
-  "Economic value added|eva",
-  "EV/FCF|enterprise value to free cash flow",
-  "EV/Invested capital|ev ic|ev to invested capital",
-  "EV/Capacity|ev per tonne",
-  "EV/Output|ev to output",
-  "EV/Reserves|ev to reserves",
-  "EV per subscriber|ev/subscriber",
-  "Trailing P/E",
-  "Relative P/E",
-  "Price-to-tangible book|p/tbv|price to tbv|price to tangible book value",
-  "Price-to-research|price to research ratio|prr",
-  "Dividend cover|dividend coverage",
-  "Retention ratio|plowback ratio|retention rate",
-  "Sustainable growth rate|sgr",
-  "Buyback yield",
-  "Shareholder yield",
-  "Book value per share|bvps",
-  "Cash flow per share|cfps",
-  "Dividends per share|dps",
-  "Sales per share|revenue per share",
-  "Market cap to GDP|buffett indicator|market capitalisation to gdp",
-  "Cost-to-income|cost income ratio|cir|efficiency ratio",
-  "Loan-to-deposit|ldr|loans to deposits",
-  "Capital adequacy ratio|car",
-  "CET1 ratio|common equity tier 1|cet1",
-  "Tier 1 capital ratio|tier 1 ratio|tier one capital",
-  "Leverage ratio|leverage",
-  "Liquidity coverage ratio|lcr",
-  "Net stable funding ratio|nsfr",
-  "Non-performing loan ratio|npl ratio|npl",
-  "Provision coverage ratio",
-  "Loss ratio",
-  "Solvency ratio",
-  "Loan-to-cost|ltc",
-  "Debt yield",
-  "Occupancy rate",
-  "Gross rent multiplier|grm",
-  "Price-to-rent|price rent ratio",
-  "Price-to-income",
-  "Operating expense ratio|oer",
-  "Total expense ratio|ter",
-  "Turnover ratio|portfolio turnover",
-  "Put/call ratio|put call",
-  "Short interest ratio|days to cover",
-  "Advance-decline ratio|advance decline",
-  "Gold-silver ratio|gold silver",
-  "Jensen's alpha|jensens measure",
-  "Modigliani ratio|m2|m squared",
-  "Upside potential ratio",
-  "Gain-to-pain ratio|gain to pain",
-  "Kappa ratio",
-  "Profit factor",
-  "Capture ratio|up capture|down capture",
-  "Return over maximum drawdown|romad",
-  "Debt to GDP|debt gdp",
-  "LTV/CAC|ltv to cac|ltv cac ratio",
-  "Altman Z-score|z score",
-  "Piotroski F-score|f score|piotroski score",
-  "Beneish M-score|m score",
-  "Accrual ratio|sloan ratio",
-  "Contribution margin",
-  "Pre-tax margin",
-  "Free cash flow margin|fcf margin",
-  "Effective tax rate",
-  "R&D intensity|research intensity",
-  "Revenue per employee|sales per employee",
-  "Sales per square foot",
-  "ARR multiple",
-  "Magic number|saas magic number",
-  "Book-to-bill|book to bill ratio",
-  "Times preferred dividend earned|preferred dividend coverage",
-  "Current yield",
-  "Texas ratio",
-  "Risk-reward ratio|reward to risk|risk to reward|r/r",
-  "Price-to-dividend|price dividend"
- ],
- "ambiguous": [],
- "notes": "Head ranked by frequency in textbooks and terminal menus. Fat Tail fact sources: https://medium.com/craft-ventures/applying-the-burn-multiple-to-marketplace-business-models-6b8e9e4f8c94 ; https://www.netsuite.com/portal/resource/articles/accounting/burn-rate-arr.shtml"
+  "sources": ["https://en.wikipedia.org/wiki/Financial_ratio", "https://analystprep.com/Ratio_Sheet.pdf"],
+  "answers": [
+    {
+      "display": "Price-to-earnings",
+      "aliases": ["price earnings", "pe", "per", "price to earning", "price over earnings", "earnings multiple"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Return on equity",
+      "aliases": ["roe"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Debt-to-equity",
+      "aliases": ["debt equity", "d/e", "gearing", "gearing ratio", "debt over equity"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Current ratio",
+      "aliases": ["current", "working capital ratio", "liquidity"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Price-to-book",
+      "aliases": ["price book", "pb", "pbv", "price to book value", "market to book", "m/b", "book to market"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Return on assets",
+      "aliases": ["roa"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Quick ratio",
+      "aliases": ["quick", "acid test", "acid-test ratio"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sharpe ratio",
+      "aliases": ["sharpe"],
+      "tier": "consensus"
+    },
+    {
+      "display": "PEG ratio",
+      "aliases": ["peg", "price earnings to growth"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Debt ratio",
+      "aliases": ["debt to assets", "debt to total assets"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Debt-to-EBITDA",
+      "aliases": ["debt ebitda", "leverage multiple"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Inventory turnover",
+      "aliases": ["stock turnover"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Asset turnover",
+      "aliases": ["total asset turnover"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Return on capital employed",
+      "aliases": ["roce"],
+      "tier": "offindex"
+    },
+    {
+      "display": "EV/Sales",
+      "aliases": [
+        "enterprise value to sales",
+        "ev to revenue",
+        "ev/revenue",
+        "enterprise value to revenue",
+        "revenue multiple",
+        "sales multiple",
+        "ev to sales"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Free cash flow yield",
+      "aliases": ["fcf yield"],
+      "tier": "offindex"
+    },
+    {
+      "display": "EBITDA margin",
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Earnings yield",
+      "tier": "offindex"
+    },
+    {
+      "display": "EV/EBITDA",
+      "aliases": [
+        "enterprise value to ebitda",
+        "enterprise multiple",
+        "ev to ebitda",
+        "ev over ebitda",
+        "ebitda multiple"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Earnings per share",
+      "aliases": ["eps"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dividend yield",
+      "aliases": ["div yield"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Return on investment",
+      "aliases": ["roi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gross margin",
+      "aliases": ["gross profit margin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Net profit margin",
+      "aliases": ["net margin", "profit margin", "net income margin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Operating margin",
+      "aliases": ["operating profit margin", "ebit margin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Price-to-sales",
+      "aliases": ["price sales", "ps", "psr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Return on invested capital",
+      "aliases": ["roic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Payout ratio",
+      "aliases": ["dividend payout", "dividend payout ratio"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Interest coverage",
+      "aliases": ["interest cover", "times interest earned", "icr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Calmar ratio",
+      "aliases": ["calmar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash conversion cycle",
+      "aliases": ["ccc", "cash cycle", "operating cycle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Net interest margin",
+      "aliases": ["nim"],
+      "tier": "edge"
+    },
+    {
+      "display": "Forward P/E",
+      "aliases": ["forward price earnings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cap rate",
+      "aliases": ["capitalisation rate", "capitalization rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Combined ratio",
+      "tier": "edge"
+    },
+    {
+      "display": "EV/EBIT",
+      "aliases": ["enterprise value to ebit", "acquirers multiple"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Price-to-cash flow",
+      "aliases": ["price cash flow", "p/cf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Price-to-free cash flow",
+      "aliases": ["p/fcf", "price to fcf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Debt service coverage",
+      "aliases": ["dscr", "debt service cover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash ratio",
+      "tier": "edge"
+    },
+    {
+      "display": "Days sales outstanding",
+      "aliases": ["dso", "debtor days", "average collection period"],
+      "tier": "edge"
+    },
+    {
+      "display": "Return on sales",
+      "aliases": ["ros"],
+      "tier": "edge"
+    },
+    {
+      "display": "Return on capital",
+      "aliases": ["roc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sortino ratio",
+      "aliases": ["sortino"],
+      "tier": "edge"
+    },
+    {
+      "display": "Treynor ratio",
+      "aliases": ["treynor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Information ratio",
+      "tier": "edge"
+    },
+    {
+      "display": "Loan-to-value",
+      "aliases": ["ltv"],
+      "tier": "edge"
+    },
+    {
+      "display": "Debt-to-income",
+      "aliases": ["dti"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expense ratio",
+      "tier": "edge"
+    },
+    {
+      "display": "Tobin's Q",
+      "aliases": ["q ratio", "tobins q ratio"],
+      "tier": "edge"
+    },
+    {
+      "display": "CAPE ratio",
+      "aliases": ["cape", "shiller pe", "cyclically adjusted pe", "cyclically adjusted price to earnings", "pe10"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Operating leverage",
+      "aliases": ["degree of operating leverage", "dol"],
+      "tier": "edge"
+    },
+    {
+      "display": "EV/EBITDAR",
+      "noFuzzy": true
+    },
+    {
+      "display": "Price-to-FFO",
+      "aliases": ["p/ffo", "price to funds from operations"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Price-to-NAV",
+      "aliases": ["p/nav", "price to net asset value"],
+      "noFuzzy": true
+    },
+    {
+      "display": "CASA ratio",
+      "aliases": ["casa"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Win-loss ratio",
+      "aliases": ["payoff ratio"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Leverage ratio",
+      "aliases": ["leverage"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Internal rate of return",
+      "aliases": ["irr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Put/call ratio",
+      "aliases": ["put call"],
+      "tier": "edge"
+    },
+    {
+      "display": "Altman Z-score",
+      "aliases": ["z score"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cost-to-income",
+      "aliases": ["cost income ratio", "cir", "efficiency ratio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Net debt to EBITDA",
+      "aliases": ["net debt ebitda"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market cap to GDP",
+      "aliases": ["buffett indicator", "market capitalisation to gdp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Debt to GDP",
+      "aliases": ["debt gdp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Contribution margin",
+      "tier": "edge"
+    },
+    {
+      "display": "Capital adequacy ratio",
+      "aliases": ["car"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dividend cover",
+      "aliases": ["dividend coverage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Equity ratio",
+      "tier": "edge"
+    },
+    {
+      "display": "Days inventory outstanding",
+      "aliases": ["dio", "inventory days", "days in inventory"],
+      "tier": "edge"
+    },
+    {
+      "display": "Days payable outstanding",
+      "aliases": ["dpo", "creditor days"],
+      "tier": "edge"
+    },
+    {
+      "display": "Risk-reward ratio",
+      "aliases": ["reward to risk", "risk to reward", "r/r"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jensen's alpha",
+      "aliases": ["jensens measure", "alpha"],
+      "tier": "edge"
+    },
+    {
+      "display": "Burn multiple",
+      "tier": "fattail",
+      "fact": "Popularised by investor David Sacks: the net cash a startup burns for each new dollar of annual recurring revenue."
+    }
+  ],
+  "tail": [
+    "Omega ratio|omega",
+    "Sterling ratio|sterling",
+    "MAR ratio|mar",
+    "Net debt to equity|net gearing",
+    "Long-term debt to equity",
+    "Long-term debt to assets",
+    "Debt-to-capital|debt to total capital|debt to capitalisation",
+    "Equity multiplier|financial leverage ratio",
+    "Capital gearing",
+    "Cash flow to debt|cfo to debt",
+    "Funds from operations to debt|ffo to debt",
+    "Fixed charge coverage|fccr",
+    "Cash coverage",
+    "Asset coverage",
+    "EBITDA coverage",
+    "Operating cash flow ratio|ocf ratio",
+    "Defensive interval|defensive interval ratio",
+    "Net working capital to sales|nwc to sales",
+    "Working capital turnover",
+    "Fixed asset turnover",
+    "Receivables turnover|accounts receivable turnover|debtors turnover",
+    "Payables turnover|accounts payable turnover|creditors turnover",
+    "Cash conversion ratio|cash conversion",
+    "Capital intensity",
+    "Sales to capital",
+    "Return on net assets|rona",
+    "Return on tangible equity|rote|rotce|return on tangible common equity",
+    "Return on common equity|roce common|roae",
+    "Return on average assets|roaa",
+    "Risk-adjusted return on capital|raroc",
+    "Return on risk-weighted assets|rorwa",
+    "Cash flow return on investment|cfroi",
+    "Cash return on capital invested|croci",
+    "Basic earning power|basic earnings power|bep",
+    "Gross profitability|gross profits to assets",
+    "Cash return on assets",
+    "Return on ad spend|roas",
+    "EV/FCF|enterprise value to free cash flow",
+    "EV/Invested capital|ev ic|ev to invested capital",
+    "EV/Capacity|ev per tonne",
+    "EV/Output|ev to output",
+    "EV/Reserves|ev to reserves",
+    "EV per subscriber|ev/subscriber",
+    "Trailing P/E",
+    "Relative P/E",
+    "Price-to-tangible book|p/tbv|price to tbv|price to tangible book value",
+    "Price-to-research|price to research ratio|prr",
+    "Retention ratio|plowback ratio|retention rate",
+    "Sustainable growth rate|sgr",
+    "Buyback yield",
+    "Shareholder yield",
+    "Book value per share|bvps",
+    "Cash flow per share|cfps",
+    "Dividends per share|dps",
+    "Sales per share|revenue per share",
+    "Loan-to-deposit|ldr|loans to deposits",
+    "CET1 ratio|common equity tier 1|cet1",
+    "Tier 1 capital ratio|tier 1 ratio|tier one capital",
+    "Liquidity coverage ratio|lcr",
+    "Net stable funding ratio|nsfr",
+    "Non-performing loan ratio|npl ratio|npl",
+    "Provision coverage ratio",
+    "Loss ratio",
+    "Solvency ratio",
+    "Loan-to-cost|ltc",
+    "Debt yield",
+    "Occupancy rate",
+    "Gross rent multiplier|grm",
+    "Price-to-rent|price rent ratio",
+    "Price-to-income",
+    "Operating expense ratio|oer",
+    "Total expense ratio|ter",
+    "Turnover ratio|portfolio turnover",
+    "Short interest ratio|days to cover",
+    "Advance-decline ratio|advance decline",
+    "Gold-silver ratio|gold silver",
+    "Modigliani ratio|m2|m squared",
+    "Upside potential ratio",
+    "Gain-to-pain ratio|gain to pain",
+    "Kappa ratio",
+    "Profit factor",
+    "Capture ratio|up capture|down capture",
+    "Return over maximum drawdown|romad",
+    "LTV/CAC|ltv to cac|ltv cac ratio",
+    "Piotroski F-score|f score|piotroski score",
+    "Beneish M-score|m score",
+    "Accrual ratio|sloan ratio",
+    "Pre-tax margin",
+    "Free cash flow margin|fcf margin",
+    "Effective tax rate",
+    "R&D intensity|research intensity",
+    "Revenue per employee|sales per employee",
+    "Sales per square foot",
+    "ARR multiple",
+    "Magic number|saas magic number",
+    "Book-to-bill|book to bill ratio",
+    "Times preferred dividend earned|preferred dividend coverage",
+    "Current yield",
+    "Texas ratio",
+    "Price-to-dividend|price dividend",
+    "Rule of 40",
+    "Berry ratio",
+    "Cash flow margin|operating cash flow margin"
+  ],
+  "ambiguous": [],
+  "notes": "Head ranked by frequency in textbooks and terminal menus. Fat Tail fact sources: https://medium.com/craft-ventures/applying-the-burn-multiple-to-marketplace-business-models-6b8e9e4f8c94 ; https://www.netsuite.com/portal/resource/articles/accounting/burn-rate-arr.shtml"
 }

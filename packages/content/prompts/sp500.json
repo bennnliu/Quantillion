@@ -76,23 +76,38 @@
       "tier": "consensus"
     },
     {
-      "display": "A. O. Smith",
-      "aliases": ["AOS", "ao smith"],
+      "display": "Coca-Cola",
+      "aliases": ["KO", "Coca-Cola Company (The)", "coke", "coca cola company", "coca cola co"],
+      "tier": "consensus"
+    },
+    {
+      "display": "JPMorgan Chase",
+      "aliases": ["JPM", "jp morgan", "jpmorgan", "chase", "jpmorgan chase & co", "j p morgan chase"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Walmart",
+      "aliases": ["WMT", "wal mart"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Berkshire Hathaway",
+      "aliases": ["BRK.B", "berkshire", "brk", "brk.a", "berkshire hathway", "BRK"],
       "tier": "crowded"
     },
     {
-      "display": "AutoZone",
-      "aliases": ["AZO", "auto zone"],
+      "display": "Costco",
+      "aliases": ["COST", "costco wholesale"],
       "tier": "crowded"
     },
     {
-      "display": "Erie Indemnity",
-      "aliases": ["ERIE"],
+      "display": "Netflix",
+      "aliases": ["NFLX", "net flix"],
       "tier": "crowded"
     },
     {
-      "display": "NVR",
-      "aliases": ["nvr inc", "ryan homes"],
+      "display": "Palantir Technologies",
+      "aliases": ["PLTR", "palantir", "palentir"],
       "tier": "crowded"
     },
     {
@@ -133,11 +148,6 @@
     {
       "display": "Bank of America",
       "aliases": ["BAC", "bofa", "boa", "bankamerica", "bank of america merrill lynch"],
-      "tier": "offindex"
-    },
-    {
-      "display": "Berkshire Hathaway",
-      "aliases": ["BRK.B", "berkshire", "brk", "brk.a", "berkshire hathway", "BRK"],
       "tier": "offindex"
     },
     {
@@ -191,18 +201,8 @@
       "tier": "offindex"
     },
     {
-      "display": "Coca-Cola",
-      "aliases": ["KO", "Coca-Cola Company (The)", "coke", "coca cola company"],
-      "tier": "offindex"
-    },
-    {
       "display": "Comcast",
       "aliases": ["CMCSA", "comcast nbcuniversal", "nbcuniversal"],
-      "tier": "offindex"
-    },
-    {
-      "display": "Costco",
-      "aliases": ["COST", "costco wholesale"],
       "tier": "offindex"
     },
     {
@@ -291,11 +291,6 @@
       "tier": "offindex"
     },
     {
-      "display": "JPMorgan Chase",
-      "aliases": ["JPM", "jp morgan", "jpmorgan", "chase", "jpmorgan chase & co", "j p morgan chase"],
-      "tier": "offindex"
-    },
-    {
       "display": "Eli Lilly",
       "aliases": ["LLY", "Lilly (Eli)", "lilly"],
       "tier": "offindex"
@@ -346,11 +341,6 @@
       "tier": "offindex"
     },
     {
-      "display": "Netflix",
-      "aliases": ["NFLX", "net flix"],
-      "tier": "offindex"
-    },
-    {
       "display": "Nike",
       "aliases": ["NKE", "nike inc"],
       "tier": "offindex"
@@ -358,11 +348,6 @@
     {
       "display": "Oracle",
       "aliases": ["ORCL", "oracle corp"],
-      "tier": "offindex"
-    },
-    {
-      "display": "Palantir Technologies",
-      "aliases": ["PLTR", "palantir", "palentir"],
       "tier": "offindex"
     },
     {
@@ -441,11 +426,6 @@
       "tier": "offindex"
     },
     {
-      "display": "Walmart",
-      "aliases": ["WMT", "wal mart"],
-      "tier": "offindex"
-    },
-    {
       "display": "Disney",
       "aliases": ["DIS", "Walt Disney Company (The)", "walt disney", "the walt disney company", "disney company"],
       "tier": "offindex"
@@ -454,6 +434,16 @@
       "display": "Wells Fargo",
       "aliases": ["WFC", "wells"],
       "tier": "offindex"
+    },
+    {
+      "display": "AutoZone",
+      "aliases": ["AZO", "auto zone"],
+      "tier": "edge"
+    },
+    {
+      "display": "NVR",
+      "aliases": ["nvr inc", "ryan homes"],
+      "tier": "edge"
     },
     {
       "display": "Abbott Laboratories",
@@ -537,7 +527,7 @@
     },
     {
       "display": "Booking Holdings",
-      "aliases": ["BKNG", "booking.com", "priceline", "booking"],
+      "aliases": ["BKNG", "booking.com", "priceline", "booking", "booking dot com"],
       "tier": "edge"
     },
     {
@@ -1101,10 +1091,138 @@
       "tier": "edge"
     },
     {
+      "display": "Motorola Solutions",
+      "aliases": ["MSI", "motorola"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hasbro",
+      "aliases": ["HAS", "hasbro inc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Garmin",
+      "aliases": ["GRMN", "garmin ltd"],
+      "tier": "edge"
+    },
+    {
+      "display": "GoDaddy",
+      "aliases": ["GDDY", "go daddy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carvana",
+      "aliases": ["CVNA", "carvana co"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tyson Foods",
+      "aliases": ["TSN", "tyson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ralph Lauren",
+      "aliases": ["RL", "polo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Live Nation Entertainment",
+      "aliases": ["LYV", "live nation", "ticketmaster"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fox",
+      "aliases": ["FOXA", "fox corporation", "fox news"],
+      "tier": "edge"
+    },
+    {
+      "display": "Skydance",
+      "aliases": ["SKYD", "paramount", "paramount skydance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Autodesk",
+      "aliases": ["ADSK", "auto desk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sandisk",
+      "aliases": ["SNDK", "san disk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Datadog",
+      "aliases": ["DDOG", "data dog"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marvell Technology",
+      "aliases": ["MRVL", "marvell"],
+      "tier": "edge"
+    },
+    {
+      "display": "BNY Mellon",
+      "aliases": ["BNY", "bank of new york mellon", "bny", "bk", "bank of new york"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hewlett Packard Enterprise",
+      "aliases": ["HPE", "hpe", "hewlett packard enterprises"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fortinet",
+      "aliases": ["FTNT", "fortinet inc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aflac",
+      "aliases": ["AFL", "aflac insurance"],
+      "tier": "edge"
+    },
+    {
+      "display": "PG&E",
+      "aliases": ["PCG", "pacific gas and electric", "pge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Take-Two Interactive",
+      "aliases": ["TTWO", "take two"],
+      "tier": "edge"
+    },
+    {
+      "display": "Workday",
+      "aliases": ["WDAY"],
+      "tier": "edge"
+    },
+    {
+      "display": "First Solar",
+      "aliases": ["FSLR"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sherwin-Williams",
+      "aliases": ["SHW", "sherwin williams", "sherwin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sysco",
+      "aliases": ["SYY", "sysco corp"],
+      "tier": "edge"
+    },
+    {
       "display": "Texas Pacific Land Corporation",
       "aliases": ["TPL", "texas pacific land", "texas pacific"],
       "tier": "fattail",
       "fact": "It began in 1888 as a trust to sell the land of a bankrupt Texas railroad, and now earns money from Permian Basin oil."
+    },
+    {
+      "display": "A. O. Smith",
+      "aliases": ["AOS", "ao smith"]
+    },
+    {
+      "display": "Erie Indemnity",
+      "aliases": ["ERIE"]
     },
     {
       "display": "Ciena",
@@ -1124,7 +1242,6 @@
   ],
   "tail": [
     "AES Corporation|AES|aes corp",
-    "Aflac|AFL|aflac insurance",
     "Agilent Technologies|A|agilent",
     "Air Products|APD|air products and chemicals",
     "Akamai Technologies|AKAM|akamai",
@@ -1149,7 +1266,6 @@
     "Arthur J. Gallagher & Co.|AJG|gallagher",
     "Assurant|AIZ",
     "Atmos Energy|ATO|atmos",
-    "Autodesk|ADSK|auto desk",
     "Avery Dennison|AVY|avery|avery dennison corp",
     "Baker Hughes|BKR|baker hughes company",
     "Ball",
@@ -1158,7 +1274,6 @@
     "Bio-Techne|TECH",
     "Biogen|BIIB|biogen idec",
     "Bloom Energy|BE",
-    "BNY Mellon|BNY|bank of new york mellon|bny|bk|bank of new york",
     "Broadridge Financial Solutions|BR|broadridge",
     "Brown & Brown|BRO|brown and brown",
     "Brown–Forman|BF.B|brown forman|jack daniels|BF|BF.A",
@@ -1168,7 +1283,6 @@
     "Camden Property Trust|CPT|camden",
     "Cardinal Health|CAH|cardinal health inc",
     "Carrier Global|CARR|carrier",
-    "Carvana|CVNA|carvana co",
     "Casey's|CASY|caseys general store|caseys",
     "CBRE|CBRE Group|cb richard ellis",
     "CDW",
@@ -1196,7 +1310,6 @@
     "CoStar Group|CSGP|costar|co star",
     "CRH",
     "Crown Castle|CCI|crown castle international",
-    "Datadog|DDOG|data dog",
     "DaVita|DVA|davita inc",
     "Deckers Brands|DECK|deckers|ugg|hoka",
     "Devon Energy|DVN|devon",
@@ -1233,15 +1346,11 @@
     "Ferguson Enterprises|FERG",
     "Fidelity National Information Services|FIS|fidelity national|fis",
     "Fifth Third Bancorp|FITB|fifth third|fifth third bank|5/3 bank",
-    "First Solar|FSLR",
     "FirstEnergy|FE|first energy",
     "Fiserv|FISV|fi serv",
     "Flex Ltd.|FLEX|flextronics",
-    "Fortinet|FTNT|fortinet inc",
     "Fortive|FTV|fortive corp",
-    "Fox|FOXA|fox corporation|fox news",
     "Franklin Resources|BEN|franklin templeton",
-    "Garmin|GRMN|garmin ltd",
     "Gartner|IT|gartner inc",
     "GE HealthCare|GEHC|ge health",
     "Gen Digital|GEN|gen|symantec|nortonlifelock|norton",
@@ -1249,12 +1358,9 @@
     "Genuine Parts|GPC|Genuine Parts Company|napa|napa auto parts",
     "Global Payments|GPN",
     "Globe Life|GL",
-    "GoDaddy|GDDY|go daddy",
     "The Hartford|HIG|Hartford (The)|hartford|hartford insurance",
-    "Hasbro|HAS|hasbro inc",
     "Healthpeak Properties|DOC|healthpeak|physicians realty",
     "Henry Schein|HSIC|henry schein inc",
-    "Hewlett Packard Enterprise|HPE|hpe|hewlett packard enterprises",
     "Honeywell Aerospace|HONA|honeywell aerospace technologies",
     "Hormel Foods|HRL|hormel",
     "Host Hotels & Resorts|HST|host hotels",
@@ -1288,12 +1394,10 @@
     "Leidos|LDOS|leidos holdings",
     "Lennar|LEN|lennar corp",
     "Lennox International|LII|lennox",
-    "Live Nation Entertainment|LYV|live nation|ticketmaster",
     "Lumentum|LITE|lumentum holdings",
     "LyondellBasell|LYB|lyondell|lyondellbasell industries",
     "M&T Bank|MTB|m and t|m&t",
     "Martin Marietta Materials|MLM|martin marietta",
-    "Marvell Technology|MRVL|marvell",
     "Masco|MAS|masco corp",
     "McCormick & Company|MKC|mccormick",
     "Mettler Toledo|MTD|mettler",
@@ -1301,7 +1405,6 @@
     "Mid-America Apartment Communities|MAA|mid america apartment|mid-america",
     "Monolithic Power Systems|MPWR|monolithic power",
     "Mosaic|MOS|Mosaic Company (The)",
-    "Motorola Solutions|MSI|motorola",
     "NetApp|NTAP|net app",
     "News Corp|NWSA|NWS|newscorp",
     "NiSource|NI|ni source",
@@ -1322,7 +1425,6 @@
     "Parker Hannifin|PH|parker",
     "Paychex|PAYX|paychex inc",
     "Pentair|PNR",
-    "PG&E|PCG|pacific gas and electric|pge",
     "Pinnacle West Capital|PNW|pinnacle west|arizona public service",
     "PPG Industries|PPG|ppg",
     "PPL|ppl corp",
@@ -1334,7 +1436,6 @@
     "Qnity Electronics|Q|qnity",
     "Quanta Services|PWR|quanta",
     "Quest Diagnostics|DGX|quest",
-    "Ralph Lauren|RL|polo",
     "Raymond James Financial|RJF",
     "Regency Centers|REG|regency|regency centers corporation",
     "Regions Financial Corporation|RF|regions|regions bank",
@@ -1344,11 +1445,8 @@
     "Rockwell Automation|ROK|rockwell",
     "Rollins|ROL|orkin",
     "Roper Technologies|ROP",
-    "Sandisk|SNDK|san disk",
     "SBA Communications|SBAC|sba",
     "Sempra|SRE|sempra energy",
-    "Sherwin-Williams|SHW|sherwin williams|sherwin",
-    "Skydance|SKYD|paramount|paramount skydance",
     "Skyworks Solutions|SWKS|skyworks",
     "J.M. Smucker|SJM|J.M. Smucker Company (The)|smucker|smuckers",
     "Smurfit Westrock|SW|smurfit kappa|westrock|smurfit",
@@ -1357,9 +1455,7 @@
     "Stanley Black & Decker|SWK|stanley|black and decker|stanley black and decker",
     "Steel Dynamics|STLD|steel dynamics inc",
     "Steris|STE|steris plc",
-    "Sysco|SYY|sysco corp",
     "T. Rowe Price|TROW|t rowe|trowe price",
-    "Take-Two Interactive|TTWO",
     "Tapestry|TPR|coach",
     "Targa Resources|TRGP|targa",
     "TE Connectivity|TEL|te|tyco electronics",
@@ -1374,7 +1470,6 @@
     "Truist Financial|TFC|truist|bb&t|suntrust",
     "Twilio|TWLO|twillio",
     "Tyler Technologies|TYL",
-    "Tyson Foods|TSN|tyson",
     "UDR|udr inc",
     "United Rentals|URI|united rentals inc",
     "Universal Health Services|UHS|universal health",
@@ -1401,12 +1496,11 @@
     "Williams-Sonoma|WSM|williams sonoma|pottery barn",
     "Williams Companies|WMB|williams|the williams companies",
     "Willis Towers Watson|WTW|willis|willis towers",
-    "Workday|WDAY",
     "Xcel Energy|XEL|xcel",
     "Xylem|XYL",
     "Zebra Technologies|ZBRA|zebra",
     "Zimmer Biomet|ZBH|zimmer|zimmer biomet holdings",
     "Zoetis|ZTS|zoetis inc"
   ],
-  "notes": "Constituents: CSV snapshot committed 30 Nov 2026 (scraped from the Wikipedia list), so December changes are excluded. Head ranked by index weight (slickcharts, Dec 2026) and name recognition. Fat Tail sources: https://en.wikipedia.org/wiki/Texas_Pacific_Land_Corporation https://www.bloomberg.com/news/articles/2018-05-14/the-130-year-old-bankruptcy-that-created-a-5-billion-oil-giant"
+  "notes": "Constituents: CSV snapshot committed 30 Nov 2026 (scraped from the Wikipedia list), so December changes are excluded. Head ranked by index weight (slickcharts, Dec 2026) and name recognition. Checked symbol by symbol against the CSV: 500 companies, no gaps. Fat Tail sources: https://en.wikipedia.org/wiki/Texas_Pacific_Land_Corporation https://www.bloomberg.com/news/articles/2018-05-14/the-130-year-old-bankruptcy-that-created-a-5-billion-oil-giant"
 }

@@ -1,1149 +1,1100 @@
 {
- "id": "algorithm",
- "slot": 6,
- "text": "Name an algorithm or data structure.",
- "label": "Algorithm / structure",
- "category": "Code",
- "scope": "Named algorithms and data structures taught in computer science.",
- "asOf": "2026-11-30",
- "difficulty": 2,
- "target": 200,
- "strip": {
-  "prefix": [],
-  "suffix": [
-   "algorithm",
-   "data structure",
-   "method"
-  ]
- },
- "sources": [
-  "https://en.wikipedia.org/wiki/List_of_algorithms",
-  "https://en.wikipedia.org/wiki/List_of_data_structures",
-  "https://en.wikipedia.org/wiki/Pancake_sorting",
-  "https://www.npr.org/transcripts/92236781"
- ],
- "answers": [
-  {
-   "display": "Quicksort",
-   "aliases": [
-    "quick sort"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Binary search",
-   "aliases": [
-    "binary chop"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Bubble sort",
-   "aliases": [
-    "bubblesort"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Merge sort",
-   "aliases": [
-    "mergesort"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Array",
-   "aliases": [
-    "arrays"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Linked list",
-   "aliases": [
-    "linked lists",
-    "singly linked list"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Dijkstra's algorithm",
-   "aliases": [
-    "dijkstra",
-    "dijkstras shortest path"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Hash table",
-   "aliases": [
-    "hash map",
-    "hashmap",
-    "hashtable",
-    "hash"
-   ],
-   "tier": "consensus"
-  },
-  {
-   "display": "Stack",
-   "tier": "consensus"
-  },
-  {
-   "display": "Binary tree",
-   "tier": "consensus"
-  },
-  {
-   "display": "Bogosort",
-   "aliases": [
-    "bogo sort",
-    "stupid sort",
-    "permutation sort"
-   ],
-   "tier": "crowded"
-  },
-  {
-   "display": "Queue",
-   "tier": "offindex"
-  },
-  {
-   "display": "Heap",
-   "aliases": [
-    "binary heap",
-    "heaps"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Tree",
-   "tier": "offindex"
-  },
-  {
-   "display": "Graph",
-   "tier": "offindex"
-  },
-  {
-   "display": "Binary search tree",
-   "aliases": [
-    "bst"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Insertion sort",
-   "tier": "offindex"
-  },
-  {
-   "display": "Selection sort",
-   "tier": "offindex"
-  },
-  {
-   "display": "Heapsort",
-   "aliases": [
-    "heap sort"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Depth-first search",
-   "aliases": [
-    "dfs",
-    "depth first"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Breadth-first search",
-   "aliases": [
-    "bfs",
-    "breadth first"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "A*",
-   "aliases": [
-    "a star",
-    "a star search",
-    "astar"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Trie",
-   "aliases": [
-    "prefix tree",
-    "tries"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Dynamic programming",
-   "aliases": [
-    "dp"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Set",
-   "tier": "offindex"
-  },
-  {
-   "display": "Linear search",
-   "aliases": [
-    "sequential search"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Radix sort",
-   "tier": "offindex"
-  },
-  {
-   "display": "Counting sort",
-   "tier": "offindex"
-  },
-  {
-   "display": "Priority queue",
-   "tier": "offindex"
-  },
-  {
-   "display": "Euclidean algorithm",
-   "aliases": [
-    "euclid",
-    "gcd algorithm"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Red-black tree",
-   "aliases": [
-    "rb tree",
-    "red black"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "AVL tree",
-   "tier": "offindex"
-  },
-  {
-   "display": "Greedy algorithm",
-   "aliases": [
-    "greedy"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Divide and conquer",
-   "tier": "offindex"
-  },
-  {
-   "display": "Recursion",
-   "tier": "offindex"
-  },
-  {
-   "display": "Backtracking",
-   "tier": "offindex"
-  },
-  {
-   "display": "Doubly linked list",
-   "tier": "offindex"
-  },
-  {
-   "display": "Bloom filter",
-   "tier": "offindex"
-  },
-  {
-   "display": "Fibonacci heap",
-   "tier": "offindex"
-  },
-  {
-   "display": "B-tree",
-   "aliases": [
-    "b tree"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "B+ tree",
-   "aliases": [
-    "b plus tree"
-   ],
-   "tier": "edge",
-   "noFuzzy": true
-  },
-  {
-   "display": "Bellman-Ford",
-   "tier": "edge"
-  },
-  {
-   "display": "Floyd-Warshall",
-   "tier": "edge"
-  },
-  {
-   "display": "Kruskal's algorithm",
-   "aliases": [
-    "kruskal"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Prim's algorithm",
-   "aliases": [
-    "prim"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Knuth-Morris-Pratt",
-   "aliases": [
-    "kmp"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Rabin-Karp",
-   "tier": "edge"
-  },
-  {
-   "display": "Topological sort",
-   "aliases": [
-    "topological sorting"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Shell sort",
-   "aliases": [
-    "shellsort"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Bucket sort",
-   "aliases": [
-    "bin sort"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Timsort",
-   "aliases": [
-    "tim sort"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Deque",
-   "aliases": [
-    "double ended queue"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Segment tree",
-   "tier": "edge"
-  },
-  {
-   "display": "Fenwick tree",
-   "aliases": [
-    "binary indexed tree",
-    "bit"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Union-find",
-   "aliases": [
-    "disjoint set",
-    "disjoint set union",
-    "dsu"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Skip list",
-   "tier": "edge"
-  },
-  {
-   "display": "Ford-Fulkerson",
-   "tier": "edge"
-  },
-  {
-   "display": "Sieve of Eratosthenes",
-   "aliases": [
-    "eratosthenes sieve"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Fisher-Yates shuffle",
-   "aliases": [
-    "knuth shuffle",
-    "fisher yates"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Fast Fourier transform",
-   "aliases": [
-    "fft"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "RSA",
-   "tier": "edge"
-  },
-  {
-   "display": "Huffman coding",
-   "aliases": [
-    "huffman"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Simplex algorithm",
-   "aliases": [
-    "simplex"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Newton's method",
-   "aliases": [
-    "newton raphson"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Monte Carlo",
-   "aliases": [
-    "monte carlo method"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Minimax",
-   "tier": "edge"
-  },
-  {
-   "display": "Dictionary",
-   "aliases": [
-    "associative array"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Vector",
-   "tier": "edge"
-  },
-  {
-   "display": "Floyd's cycle-finding",
-   "aliases": [
-    "floyd cycle detection",
-    "tortoise and hare"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Kadane's algorithm",
-   "aliases": [
-    "kadane"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Splay tree",
-   "tier": "edge"
-  },
-  {
-   "display": "K-d tree",
-   "aliases": [
-    "kd tree"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Quadtree",
-   "tier": "edge"
-  },
-  {
-   "display": "Octree",
-   "tier": "edge"
-  },
-  {
-   "display": "Pancake sort",
-   "aliases": [
-    "pancake sorting",
-    "prefix reversal"
-   ],
-   "tier": "fattail",
-   "fact": "Bill Gates co-wrote a 1979 paper on it: sorting a stack of pancakes using only flips of the top portion."
-  },
-  {
-   "display": "Gale-Shapley",
-   "aliases": [
-    "stable marriage",
-    "stable matching"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Hungarian algorithm",
-   "aliases": [
-    "kuhn munkres",
-    "munkres"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "PageRank",
-   "tier": "offindex"
-  },
-  {
-   "display": "Levenshtein distance",
-   "aliases": [
-    "edit distance",
-    "levenshtein"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Longest common subsequence",
-   "aliases": [
-    "lcs"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Knapsack",
-   "aliases": [
-    "knapsack problem"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Boyer-Moore",
-   "tier": "edge"
-  },
-  {
-   "display": "Aho-Corasick",
-   "tier": "edge"
-  },
-  {
-   "display": "Suffix tree",
-   "tier": "edge"
-  },
-  {
-   "display": "Intro sort",
-   "aliases": [
-    "introsort"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Quickselect",
-   "aliases": [
-    "quick select",
-    "hoare's selection"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Karatsuba",
-   "aliases": [
-    "karatsuba multiplication"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Gaussian elimination",
-   "tier": "edge"
-  },
-  {
-   "display": "Gradient descent",
-   "tier": "offindex"
-  },
-  {
-   "display": "MD5",
-   "tier": "offindex"
-  },
-  {
-   "display": "SHA-2",
-   "aliases": [
-    "sha256",
-    "sha-256"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "AES",
-   "aliases": [
-    "rijndael"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Diffie-Hellman",
-   "aliases": [
-    "diffie hellman key exchange"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Mersenne Twister",
-   "tier": "edge"
-  },
-  {
-   "display": "Raft",
-   "tier": "edge"
-  },
-  {
-   "display": "Paxos",
-   "tier": "edge"
-  },
-  {
-   "display": "Consistent hashing",
-   "tier": "edge"
-  },
-  {
-   "display": "LRU cache",
-   "aliases": [
-    "lru",
-    "least recently used"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Ray tracing",
-   "tier": "edge"
-  },
-  {
-   "display": "Graham scan",
-   "tier": "edge"
-  },
-  {
-   "display": "Sliding window",
-   "tier": "edge"
-  },
-  {
-   "display": "Two pointers",
-   "tier": "edge"
-  },
-  {
-   "display": "Minimum spanning tree",
-   "aliases": [
-    "mst"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Shortest path",
-   "tier": "offindex"
-  },
-  {
-   "display": "Travelling salesman",
-   "aliases": [
-    "tsp",
-    "traveling salesman"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Circular buffer",
-   "aliases": [
-    "ring buffer"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Radix tree",
-   "aliases": [
-    "patricia tree",
-    "patricia trie"
-   ],
-   "tier": "edge"
-  },
-  {
-   "display": "Merkle tree",
-   "aliases": [
-    "hash tree"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Decision tree",
-   "tier": "offindex"
-  },
-  {
-   "display": "Matrix",
-   "tier": "offindex"
-  },
-  {
-   "display": "Adjacency list",
-   "tier": "edge"
-  },
-  {
-   "display": "String",
-   "tier": "offindex"
-  },
-  {
-   "display": "Tower of Hanoi",
-   "aliases": [
-    "towers of hanoi"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "N-queens",
-   "aliases": [
-    "eight queens"
-   ],
-   "tier": "offindex"
-  },
-  {
-   "display": "Odd-even sort",
-   "aliases": [
-    "brick sort"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "Bozosort",
-   "noFuzzy": true
-  },
-  {
-   "display": "Line search",
-   "noFuzzy": true
-  },
-  {
-   "display": "LR parser",
-   "noFuzzy": true
-  },
-  {
-   "display": "Lamport's bakery",
-   "aliases": [
-    "bakery algorithm"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "LFU cache",
-   "aliases": [
-    "lfu"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "Bit array",
-   "aliases": [
-    "bitmap",
-    "bitset"
-   ],
-   "noFuzzy": true
-  },
-  {
-   "display": "R-tree",
-   "noFuzzy": true
-  },
-  {
-   "display": "R+ tree",
-   "noFuzzy": true
-  },
-  {
-   "display": "BK-tree",
-   "noFuzzy": true
-  }
- ],
- "tail": [
-  "Brent's algorithm|brent",
-  "Blossom algorithm|edmonds blossom",
-  "Hopcroft-Karp",
-  "Tarjan's lowest common ancestors|tarjan lca",
-  "Tarjan's strongly connected components|tarjan",
-  "Kosaraju's algorithm|kosaraju",
-  "Girvan-Newman",
-  "TrustRank",
-  "Dinic's algorithm|dinic|dinitz",
-  "Edmonds-Karp",
-  "Karger's algorithm|karger",
-  "Push-relabel",
-  "Johnson's algorithm|johnson",
-  "B star search",
-  "Iterative deepening|iddfs",
-  "Bidirectional search",
-  "Best-first search",
-  "Beam search",
-  "Jump search",
-  "Interpolation search",
-  "Exponential search",
-  "Ternary search",
-  "Fibonacci search",
-  "Hill climbing",
-  "Bron-Kerbosch",
-  "Bitap|shift or",
-  "Soundex",
-  "Damerau-Levenshtein",
-  "Hamming distance",
-  "Longest increasing subsequence|lis",
-  "Coin change",
-  "Heap's algorithm",
-  "Boyer-Moore majority vote|majority vote",
-  "Z algorithm|z function",
-  "Manacher's algorithm|manacher",
-  "Suffix array",
-  "Suffix automaton",
-  "Ukkonen's algorithm|ukkonen",
-  "Burrows-Wheeler transform|bwt",
-  "Run-length encoding|rle",
-  "Lempel-Ziv-Welch|lzw",
-  "LZ77",
-  "LZ78",
-  "DEFLATE",
-  "Arithmetic coding",
-  "Shannon-Fano coding",
-  "Delta encoding",
-  "Move-to-front",
-  "Block sort|wikisort",
-  "Cocktail shaker sort|cocktail sort|shaker sort",
-  "Comb sort",
-  "Gnome sort",
-  "Cycle sort",
-  "Pigeonhole sort",
-  "Stooge sort",
-  "Sleep sort",
-  "Stalin sort",
-  "Slowsort",
-  "Strand sort",
-  "Patience sorting|patience sort",
-  "Library sort",
-  "Smoothsort",
-  "Tree sort",
-  "Tournament sort",
-  "Bitonic sort|bitonic sorter",
-  "Flashsort",
-  "Spreadsort",
-  "Spaghetti sort",
-  "Bead sort|gravity sort",
-  "Sorting network",
-  "External sort|external merge sort",
-  "Median of medians",
-  "Reservoir sampling",
-  "Miller-Rabin|miller rabin primality test",
-  "AKS primality test|aks",
-  "Lucas-Lehmer",
-  "Sieve of Atkin",
-  "Sieve of Sundaram",
-  "Trial division",
-  "Pollard's rho|pollard rho",
-  "Shor's algorithm|shor",
-  "Grover's algorithm|grover",
-  "Deutsch-Jozsa",
-  "Extended Euclidean algorithm|extended euclid",
-  "Chinese remainder theorem",
-  "Exponentiation by squaring|fast exponentiation|square and multiply",
-  "Toom-Cook",
-  "Schönhage-Strassen",
-  "Strassen's algorithm|strassen",
-  "Coppersmith-Winograd",
-  "Booth's algorithm|booth",
-  "Horner's method|horner",
-  "LU decomposition",
-  "QR algorithm",
-  "Cholesky decomposition",
-  "Power iteration",
-  "Conjugate gradient",
-  "Bisection method|bisection",
-  "Secant method",
-  "Regula falsi|false position",
-  "CORDIC",
-  "Fast inverse square root|quake inverse square root",
-  "Gauss-Legendre",
-  "Spigot algorithm",
-  "Chudnovsky",
-  "Interior point method",
-  "Linear programming",
-  "Benders decomposition",
-  "Dantzig-Wolfe decomposition",
-  "Column generation",
-  "Branch and bound",
-  "Branch and cut",
-  "Cutting plane",
-  "Integer programming",
-  "Karmarkar's algorithm",
-  "Local search",
-  "Tabu search",
-  "Simulated annealing",
-  "Genetic algorithm",
-  "Ant colony optimization",
-  "Particle swarm optimization",
-  "Nelder-Mead",
-  "BFGS",
-  "Levenberg-Marquardt",
-  "Gauss-Newton",
-  "Odds algorithm",
-  "Secretary problem",
-  "Doomsday algorithm|doomsday rule",
-  "Zeller's congruence|zeller",
-  "Computus|easter algorithm",
-  "Luhn algorithm|luhn",
-  "Verhoeff algorithm",
-  "Damm algorithm",
-  "CRC|cyclic redundancy check",
-  "Adler-32",
-  "Fletcher's checksum",
-  "Geohash",
-  "Haversine formula|haversine",
-  "Vincenty's formulae",
-  "SHA-1",
-  "SHA-3|keccak",
-  "BLAKE",
-  "RIPEMD",
-  "Whirlpool",
-  "DES|data encryption standard",
-  "Triple DES|3des",
-  "Blowfish",
-  "Twofish",
-  "ElGamal",
-  "Elliptic curve cryptography|ecc",
-  "Caesar cipher",
-  "Vigenère cipher",
-  "Enigma",
-  "One-time pad",
-  "HMAC",
-  "Bcrypt",
-  "Scrypt",
-  "Argon2",
-  "PBKDF2",
-  "Linear congruential generator|lcg",
-  "Middle-square method|middle square",
-  "Xorshift",
-  "PCG",
-  "Yarrow",
-  "Blum Blum Shub",
-  "Ziggurat",
-  "Box-Muller|box muller transform",
-  "Inverse transform sampling",
-  "Rejection sampling",
-  "Metropolis-Hastings",
-  "Gibbs sampling",
-  "VEGAS",
-  "Kalman filter",
-  "Viterbi",
-  "Baum-Welch",
-  "Forward-backward",
-  "RANSAC",
-  "k-means",
-  "k-means++",
-  "k-medoids",
-  "DBSCAN",
-  "OPTICS",
-  "Lloyd's algorithm",
-  "Ward's method",
-  "CYK|cocke younger kasami",
-  "Earley parser|earley",
-  "LL parser",
-  "LALR",
-  "Shunting yard|shunting-yard",
-  "Packrat parser",
-  "Recursive descent",
-  "Thompson's construction",
-  "Hopcroft's minimization",
-  "DPLL",
-  "CDCL",
-  "Unification",
-  "Resolution",
-  "Rete",
-  "Mark and sweep|garbage collection",
-  "Cheney's algorithm",
-  "Buddy memory allocation|buddy system",
-  "Banker's algorithm|bankers",
-  "Peterson's algorithm",
-  "Dekker's algorithm",
-  "Lamport clocks|lamport timestamp",
-  "Vector clock",
-  "Two-phase commit|2pc",
-  "Byzantine fault tolerance|pbft",
-  "Bully algorithm",
-  "Gossip protocol",
-  "Rendezvous hashing",
-  "Cuckoo hashing",
-  "Robin Hood hashing",
-  "Linear probing",
-  "Quadratic probing",
-  "Double hashing",
-  "Separate chaining|chaining",
-  "Perfect hashing",
-  "Locality-sensitive hashing|lsh",
-  "MinHash",
-  "SimHash",
-  "HyperLogLog",
-  "Count-min sketch",
-  "Flajolet-Martin",
-  "FIFO",
-  "LIFO",
-  "Round robin|round-robin scheduling",
-  "Shortest job first",
-  "Earliest deadline first",
-  "Elevator algorithm|scan",
-  "Leaky bucket",
-  "Token bucket",
-  "Nagle's algorithm|nagle",
-  "Exponential backoff",
-  "Flood fill",
-  "Bresenham's line algorithm|bresenham",
-  "Xiaolin Wu's algorithm",
-  "Midpoint circle",
-  "Marching cubes",
-  "Marching squares",
-  "Ramer-Douglas-Peucker|douglas peucker",
-  "Painter's algorithm",
-  "Z-buffering",
-  "Scanline rendering",
-  "Rasterization",
-  "Gouraud shading",
-  "Phong shading",
-  "Slerp",
-  "Summed-area table|integral image",
-  "Jarvis march|gift wrapping",
-  "Quickhull",
-  "Chan's algorithm",
-  "Sweep line|sweep and prune|line sweep",
-  "Bentley-Ottmann",
-  "Delaunay triangulation",
-  "Voronoi diagram|fortune's algorithm",
-  "Barnes-Hut",
-  "Fast multipole method",
-  "Closest pair of points",
-  "Point in polygon",
-  "Median filter",
-  "SIFT",
-  "SURF",
-  "Canny edge detector|canny",
-  "Sobel operator|sobel",
-  "Hough transform",
-  "Lucas-Kanade",
-  "Prefix sum",
-  "Meet in the middle",
-  "Mo's algorithm",
-  "Heavy-light decomposition|hld",
-  "Centroid decomposition",
-  "Binary lifting",
-  "Sparse table",
-  "Square root decomposition",
-  "Kahn's algorithm|kahn",
-  "Borůvka's algorithm|boruvka",
-  "Reverse-delete",
-  "SPFA|shortest path faster algorithm",
-  "Yen's algorithm",
-  "Christofides algorithm",
-  "Nearest neighbor search|nearest neighbour",
-  "Held-Karp",
-  "Hierholzer's algorithm|hierholzer",
-  "Fleury's algorithm",
-  "Welsh-Powell",
-  "Graph coloring",
-  "Maximum flow",
-  "Page replacement",
-  "Bin packing",
-  "Schreier-Sims",
-  "Todd-Coxeter",
-  "Buchberger's algorithm",
-  "LLL algorithm|lenstra lenstra lovasz",
-  "Collatz",
-  "Conway's Game of Life",
-  "BLAST",
-  "Needleman-Wunsch",
-  "Smith-Waterman",
-  "UPGMA",
-  "Neighbor joining",
-  "Kabsch",
-  "Array list|dynamic array|arraylist",
-  "Gap buffer",
-  "Rope",
-  "Unrolled linked list",
-  "XOR linked list",
-  "Skew heap",
-  "Leftist heap",
-  "Binomial heap",
-  "Pairing heap",
-  "d-ary heap",
-  "Min-max heap",
-  "Van Emde Boas tree",
-  "Ternary search tree",
-  "DAWG|directed acyclic word graph",
-  "AA tree",
-  "Scapegoat tree",
-  "Treap",
-  "Tango tree",
-  "Zip tree",
-  "WAVL tree",
-  "Weight-balanced tree",
-  "Order statistic tree",
-  "Cartesian tree",
-  "Threaded binary tree",
-  "Top tree",
-  "Self-balancing binary search tree",
-  "2-3 tree",
-  "2-3-4 tree",
-  "T-tree",
-  "Interval tree",
-  "Range tree",
-  "R star tree",
-  "Hilbert R-tree",
-  "X-tree",
-  "UB-tree",
-  "M-tree",
-  "VP-tree",
-  "Cover tree",
-  "Ball tree",
-  "Metric tree",
-  "BSP tree|binary space partitioning",
-  "Bounding volume hierarchy|bvh",
-  "Expression tree",
-  "Abstract syntax tree|ast",
-  "Parse tree",
-  "Huffman tree",
-  "Game tree",
-  "Spanning tree",
-  "LSM tree|log structured merge tree",
-  "Fusion tree",
-  "Link-cut tree",
-  "Euler tour tree",
-  "Wavelet tree",
-  "FM-index",
-  "Inverted index",
-  "Sparse matrix",
-  "Adjacency matrix",
-  "Directed acyclic graph|dag",
-  "Hash array mapped trie|hamt",
-  "Persistent data structure",
-  "Zipper",
-  "Finger tree",
-  "Multimap",
-  "Multiset|bag",
-  "Ordered dictionary",
-  "Tuple",
-  "Record|struct",
-  "Union",
-  "Tagged union",
-  "Enum|enumerated type",
-  "Integer",
-  "Boolean",
-  "Float|floating point",
-  "Pointer",
-  "Blockchain",
-  "Cuckoo filter",
-  "Quotient filter",
-  "Rapidly exploring random tree|rrt",
-  "Sorted array",
-  "Lookup table",
-  "Stack frame",
-  "Gray code",
-  "Josephus problem",
-  "Knight's tour"
- ],
- "ambiguous": [],
- "notes": "Head ranked by frequency in introductory algorithms courses and textbooks (judgement). Fat Tail fact: https://en.wikipedia.org/wiki/Pancake_sorting and https://www.npr.org/transcripts/92236781."
+  "id": "algorithm",
+  "slot": 6,
+  "text": "Name an algorithm or data structure.",
+  "label": "Algorithm / structure",
+  "category": "Code",
+  "scope": "Named algorithms and data structures taught in computer science.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 200,
+  "strip": {
+    "prefix": [],
+    "suffix": ["algorithm", "data structure", "method"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_algorithms",
+    "https://en.wikipedia.org/wiki/List_of_data_structures",
+    "https://en.wikipedia.org/wiki/Pancake_sorting",
+    "https://www.npr.org/transcripts/92236781"
+  ],
+  "answers": [
+    {
+      "display": "Quicksort",
+      "aliases": ["quick sort"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Binary search",
+      "aliases": ["binary chop"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bubble sort",
+      "aliases": ["bubblesort"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Merge sort",
+      "aliases": ["mergesort"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Array",
+      "aliases": ["arrays"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Linked list",
+      "aliases": ["linked lists", "singly linked list", "list"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Dijkstra's algorithm",
+      "aliases": ["dijkstra", "dijkstras shortest path"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Hash table",
+      "aliases": ["hash map", "hashmap", "hashtable", "hash"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Stack",
+      "tier": "consensus",
+      "aliases": ["lifo"]
+    },
+    {
+      "display": "Binary tree",
+      "tier": "consensus"
+    },
+    {
+      "display": "Bogosort",
+      "aliases": ["bogo sort", "stupid sort", "permutation sort"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Queue",
+      "tier": "offindex",
+      "aliases": ["fifo"]
+    },
+    {
+      "display": "Heap",
+      "aliases": ["binary heap", "heaps", "max heap", "min heap"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tree",
+      "tier": "offindex"
+    },
+    {
+      "display": "Graph",
+      "tier": "offindex"
+    },
+    {
+      "display": "Binary search tree",
+      "aliases": ["bst"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Insertion sort",
+      "tier": "offindex"
+    },
+    {
+      "display": "Selection sort",
+      "tier": "offindex"
+    },
+    {
+      "display": "Heapsort",
+      "aliases": ["heap sort"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Depth-first search",
+      "aliases": ["dfs", "depth first"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Breadth-first search",
+      "aliases": ["bfs", "breadth first"],
+      "tier": "offindex"
+    },
+    {
+      "display": "A*",
+      "aliases": ["a star", "a star search", "astar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trie",
+      "aliases": ["prefix tree", "tries"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dynamic programming",
+      "aliases": ["dp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Set",
+      "tier": "offindex",
+      "aliases": ["hash set"]
+    },
+    {
+      "display": "Linear search",
+      "aliases": ["sequential search"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Radix sort",
+      "tier": "offindex"
+    },
+    {
+      "display": "Counting sort",
+      "tier": "offindex"
+    },
+    {
+      "display": "Priority queue",
+      "tier": "offindex"
+    },
+    {
+      "display": "Euclidean algorithm",
+      "aliases": ["euclid", "gcd algorithm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Red-black tree",
+      "aliases": ["rb tree", "red black"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AVL tree",
+      "tier": "offindex",
+      "aliases": ["avl"]
+    },
+    {
+      "display": "Greedy algorithm",
+      "aliases": ["greedy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Divide and conquer",
+      "tier": "offindex"
+    },
+    {
+      "display": "Recursion",
+      "tier": "offindex"
+    },
+    {
+      "display": "Backtracking",
+      "tier": "offindex"
+    },
+    {
+      "display": "Doubly linked list",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bloom filter",
+      "tier": "offindex"
+    },
+    {
+      "display": "Fibonacci heap",
+      "tier": "offindex"
+    },
+    {
+      "display": "B-tree",
+      "aliases": ["b tree"],
+      "tier": "edge"
+    },
+    {
+      "display": "B+ tree",
+      "aliases": ["b plus tree"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Bellman-Ford",
+      "tier": "edge"
+    },
+    {
+      "display": "Floyd-Warshall",
+      "tier": "edge"
+    },
+    {
+      "display": "Kruskal's algorithm",
+      "aliases": ["kruskal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prim's algorithm",
+      "aliases": ["prim"],
+      "tier": "edge"
+    },
+    {
+      "display": "Knuth-Morris-Pratt",
+      "aliases": ["kmp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rabin-Karp",
+      "tier": "edge"
+    },
+    {
+      "display": "Topological sort",
+      "aliases": ["topological sorting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shell sort",
+      "aliases": ["shellsort"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bucket sort",
+      "aliases": ["bin sort"],
+      "tier": "edge"
+    },
+    {
+      "display": "Timsort",
+      "aliases": ["tim sort"],
+      "tier": "edge"
+    },
+    {
+      "display": "Deque",
+      "aliases": ["double ended queue"],
+      "tier": "edge"
+    },
+    {
+      "display": "Segment tree",
+      "tier": "edge"
+    },
+    {
+      "display": "Fenwick tree",
+      "aliases": ["binary indexed tree", "bit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Union-find",
+      "aliases": ["disjoint set", "disjoint set union", "dsu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Skip list",
+      "tier": "edge"
+    },
+    {
+      "display": "Ford-Fulkerson",
+      "tier": "edge"
+    },
+    {
+      "display": "Sieve of Eratosthenes",
+      "aliases": ["eratosthenes sieve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fisher-Yates shuffle",
+      "aliases": ["knuth shuffle", "fisher yates"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fast Fourier transform",
+      "aliases": ["fft", "cooley tukey"],
+      "tier": "edge"
+    },
+    {
+      "display": "RSA",
+      "tier": "edge"
+    },
+    {
+      "display": "Huffman coding",
+      "aliases": ["huffman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Simplex algorithm",
+      "aliases": ["simplex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Newton's method",
+      "aliases": ["newton raphson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monte Carlo",
+      "aliases": ["monte carlo method"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minimax",
+      "tier": "edge"
+    },
+    {
+      "display": "Dictionary",
+      "aliases": ["associative array"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vector",
+      "tier": "edge"
+    },
+    {
+      "display": "Floyd's cycle-finding",
+      "aliases": ["floyd cycle detection", "tortoise and hare"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kadane's algorithm",
+      "aliases": ["kadane"],
+      "tier": "edge"
+    },
+    {
+      "display": "Splay tree",
+      "tier": "edge"
+    },
+    {
+      "display": "K-d tree",
+      "aliases": ["kd tree"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quadtree",
+      "tier": "edge"
+    },
+    {
+      "display": "Octree",
+      "tier": "edge"
+    },
+    {
+      "display": "k-means",
+      "tier": "edge"
+    },
+    {
+      "display": "Tuple",
+      "tier": "edge"
+    },
+    {
+      "display": "Genetic algorithm",
+      "tier": "edge"
+    },
+    {
+      "display": "Simulated annealing",
+      "tier": "edge"
+    },
+    {
+      "display": "Caesar cipher",
+      "tier": "edge"
+    },
+    {
+      "display": "Tarjan's strongly connected components",
+      "aliases": ["tarjan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blockchain",
+      "tier": "edge"
+    },
+    {
+      "display": "Adjacency matrix",
+      "tier": "edge"
+    },
+    {
+      "display": "Linear programming",
+      "tier": "edge"
+    },
+    {
+      "display": "Round robin",
+      "aliases": ["round-robin scheduling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sleep sort",
+      "tier": "edge"
+    },
+    {
+      "display": "Stalin sort",
+      "tier": "edge"
+    },
+    {
+      "display": "SHA-1",
+      "tier": "edge"
+    },
+    {
+      "display": "Shor's algorithm",
+      "aliases": ["shor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grover's algorithm",
+      "aliases": ["grover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flood fill",
+      "tier": "edge"
+    },
+    {
+      "display": "Directed acyclic graph",
+      "aliases": ["dag"],
+      "tier": "edge"
+    },
+    {
+      "display": "Array list",
+      "aliases": ["dynamic array", "arraylist"],
+      "tier": "edge"
+    },
+    {
+      "display": "Integer",
+      "tier": "edge"
+    },
+    {
+      "display": "Boolean",
+      "tier": "edge"
+    },
+    {
+      "display": "Voronoi diagram",
+      "aliases": ["fortune's algorithm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prefix sum",
+      "tier": "edge"
+    },
+    {
+      "display": "Record",
+      "aliases": ["struct"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kalman filter",
+      "tier": "edge"
+    },
+    {
+      "display": "Self-balancing binary search tree",
+      "tier": "edge"
+    },
+    {
+      "display": "Brute force",
+      "aliases": ["brute force search", "exhaustive search"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alpha-beta pruning",
+      "aliases": ["alpha beta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Proof of work",
+      "tier": "edge"
+    },
+    {
+      "display": "Random forest",
+      "tier": "edge"
+    },
+    {
+      "display": "Backpropagation",
+      "tier": "edge"
+    },
+    {
+      "display": "Perlin noise",
+      "tier": "edge"
+    },
+    {
+      "display": "MapReduce",
+      "tier": "edge"
+    },
+    {
+      "display": "Pancake sort",
+      "aliases": ["pancake sorting", "prefix reversal"],
+      "tier": "fattail",
+      "fact": "Bill Gates co-wrote a 1979 paper on it: sorting a stack of pancakes using only flips of the top portion."
+    },
+    {
+      "display": "Gale-Shapley",
+      "aliases": ["stable marriage", "stable matching"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hungarian algorithm",
+      "aliases": ["kuhn munkres", "munkres"],
+      "tier": "edge"
+    },
+    {
+      "display": "PageRank",
+      "tier": "offindex"
+    },
+    {
+      "display": "Levenshtein distance",
+      "aliases": ["edit distance", "levenshtein"],
+      "tier": "edge"
+    },
+    {
+      "display": "Longest common subsequence",
+      "aliases": ["lcs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Knapsack",
+      "aliases": ["knapsack problem"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Boyer-Moore",
+      "tier": "edge"
+    },
+    {
+      "display": "Aho-Corasick",
+      "tier": "edge"
+    },
+    {
+      "display": "Suffix tree",
+      "tier": "edge"
+    },
+    {
+      "display": "Intro sort",
+      "aliases": ["introsort"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quickselect",
+      "aliases": ["quick select", "hoare's selection"],
+      "tier": "edge"
+    },
+    {
+      "display": "Karatsuba",
+      "aliases": ["karatsuba multiplication"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gaussian elimination",
+      "tier": "edge"
+    },
+    {
+      "display": "Gradient descent",
+      "tier": "offindex"
+    },
+    {
+      "display": "MD5",
+      "tier": "offindex"
+    },
+    {
+      "display": "SHA-2",
+      "aliases": ["sha256", "sha-256"],
+      "tier": "edge"
+    },
+    {
+      "display": "AES",
+      "aliases": ["rijndael"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diffie-Hellman",
+      "aliases": ["diffie hellman key exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mersenne Twister",
+      "tier": "edge"
+    },
+    {
+      "display": "Raft",
+      "tier": "edge"
+    },
+    {
+      "display": "Paxos",
+      "tier": "edge"
+    },
+    {
+      "display": "Consistent hashing",
+      "tier": "edge"
+    },
+    {
+      "display": "LRU cache",
+      "aliases": ["lru", "least recently used"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ray tracing",
+      "tier": "edge"
+    },
+    {
+      "display": "Graham scan",
+      "tier": "edge"
+    },
+    {
+      "display": "Sliding window",
+      "tier": "edge"
+    },
+    {
+      "display": "Two pointers",
+      "tier": "edge"
+    },
+    {
+      "display": "Minimum spanning tree",
+      "aliases": ["mst"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shortest path",
+      "tier": "offindex"
+    },
+    {
+      "display": "Travelling salesman",
+      "aliases": ["tsp", "traveling salesman"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Circular buffer",
+      "aliases": ["ring buffer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Radix tree",
+      "aliases": ["patricia tree", "patricia trie"],
+      "tier": "edge"
+    },
+    {
+      "display": "Merkle tree",
+      "aliases": ["hash tree"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Decision tree",
+      "tier": "offindex"
+    },
+    {
+      "display": "Matrix",
+      "tier": "offindex"
+    },
+    {
+      "display": "Adjacency list",
+      "tier": "edge"
+    },
+    {
+      "display": "String",
+      "tier": "offindex"
+    },
+    {
+      "display": "Tower of Hanoi",
+      "aliases": ["towers of hanoi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "N-queens",
+      "aliases": ["eight queens"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Odd-even sort",
+      "aliases": ["brick sort"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Bozosort",
+      "noFuzzy": true
+    },
+    {
+      "display": "Line search",
+      "noFuzzy": true
+    },
+    {
+      "display": "LR parser",
+      "noFuzzy": true
+    },
+    {
+      "display": "Lamport's bakery",
+      "aliases": ["bakery algorithm"],
+      "noFuzzy": true
+    },
+    {
+      "display": "LFU cache",
+      "aliases": ["lfu"],
+      "noFuzzy": true,
+      "tier": "edge"
+    },
+    {
+      "display": "Bit array",
+      "aliases": ["bitmap", "bitset"],
+      "noFuzzy": true
+    },
+    {
+      "display": "R-tree",
+      "noFuzzy": true
+    },
+    {
+      "display": "R+ tree",
+      "noFuzzy": true
+    },
+    {
+      "display": "BK-tree",
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Brent's algorithm|brent",
+    "Blossom algorithm|edmonds blossom",
+    "Hopcroft-Karp",
+    "Tarjan's lowest common ancestors|tarjan lca",
+    "Kosaraju's algorithm|kosaraju",
+    "Girvan-Newman",
+    "TrustRank",
+    "Dinic's algorithm|dinic|dinitz",
+    "Edmonds-Karp",
+    "Karger's algorithm|karger",
+    "Push-relabel",
+    "Johnson's algorithm|johnson",
+    "B star search",
+    "Iterative deepening|iddfs",
+    "Bidirectional search",
+    "Best-first search",
+    "Beam search",
+    "Jump search",
+    "Interpolation search",
+    "Exponential search",
+    "Ternary search",
+    "Fibonacci search",
+    "Hill climbing",
+    "Bron-Kerbosch",
+    "Bitap|shift or",
+    "Soundex",
+    "Damerau-Levenshtein",
+    "Hamming distance",
+    "Longest increasing subsequence|lis",
+    "Coin change",
+    "Heap's algorithm",
+    "Boyer-Moore majority vote|majority vote",
+    "Z algorithm|z function",
+    "Manacher's algorithm|manacher",
+    "Suffix array",
+    "Suffix automaton",
+    "Ukkonen's algorithm|ukkonen",
+    "Burrows-Wheeler transform|bwt",
+    "Run-length encoding|rle",
+    "Lempel-Ziv-Welch|lzw",
+    "LZ77",
+    "LZ78",
+    "DEFLATE",
+    "Arithmetic coding",
+    "Shannon-Fano coding",
+    "Delta encoding",
+    "Move-to-front",
+    "Block sort|wikisort",
+    "Cocktail shaker sort|cocktail sort|shaker sort",
+    "Comb sort",
+    "Gnome sort",
+    "Cycle sort",
+    "Pigeonhole sort",
+    "Stooge sort",
+    "Slowsort",
+    "Strand sort",
+    "Patience sorting|patience sort",
+    "Library sort",
+    "Smoothsort",
+    "Tree sort",
+    "Tournament sort",
+    "Bitonic sort|bitonic sorter",
+    "Flashsort",
+    "Spreadsort",
+    "Spaghetti sort",
+    "Bead sort|gravity sort",
+    "Sorting network",
+    "External sort|external merge sort",
+    "Median of medians",
+    "Reservoir sampling",
+    "Miller-Rabin|miller rabin primality test",
+    "AKS primality test|aks",
+    "Lucas-Lehmer",
+    "Sieve of Atkin",
+    "Sieve of Sundaram",
+    "Trial division",
+    "Pollard's rho|pollard rho",
+    "Deutsch-Jozsa",
+    "Extended Euclidean algorithm|extended euclid",
+    "Chinese remainder theorem",
+    "Exponentiation by squaring|fast exponentiation|square and multiply",
+    "Toom-Cook",
+    "Schönhage-Strassen",
+    "Strassen's algorithm|strassen",
+    "Coppersmith-Winograd",
+    "Booth's algorithm|booth",
+    "Horner's method|horner",
+    "LU decomposition",
+    "QR algorithm",
+    "Cholesky decomposition",
+    "Power iteration",
+    "Conjugate gradient",
+    "Bisection method|bisection",
+    "Secant method",
+    "Regula falsi|false position",
+    "CORDIC",
+    "Fast inverse square root|quake inverse square root",
+    "Gauss-Legendre",
+    "Spigot algorithm",
+    "Chudnovsky",
+    "Interior point method",
+    "Benders decomposition",
+    "Dantzig-Wolfe decomposition",
+    "Column generation",
+    "Branch and bound",
+    "Branch and cut",
+    "Cutting plane",
+    "Integer programming",
+    "Karmarkar's algorithm",
+    "Local search",
+    "Tabu search",
+    "Ant colony optimization",
+    "Particle swarm optimization",
+    "Nelder-Mead",
+    "BFGS",
+    "Levenberg-Marquardt",
+    "Gauss-Newton",
+    "Odds algorithm",
+    "Secretary problem",
+    "Doomsday algorithm|doomsday rule",
+    "Zeller's congruence|zeller",
+    "Computus|easter algorithm",
+    "Luhn algorithm|luhn",
+    "Verhoeff algorithm",
+    "Damm algorithm",
+    "CRC|cyclic redundancy check",
+    "Adler-32",
+    "Fletcher's checksum",
+    "Geohash",
+    "Haversine formula|haversine",
+    "Vincenty's formulae",
+    "SHA-3|keccak",
+    "BLAKE",
+    "RIPEMD",
+    "Whirlpool",
+    "DES|data encryption standard",
+    "Triple DES|3des",
+    "Blowfish",
+    "Twofish",
+    "ElGamal",
+    "Elliptic curve cryptography|ecc",
+    "Vigenère cipher",
+    "One-time pad",
+    "HMAC",
+    "Bcrypt",
+    "Scrypt",
+    "Argon2",
+    "PBKDF2",
+    "Linear congruential generator|lcg",
+    "Middle-square method|middle square",
+    "Xorshift",
+    "PCG",
+    "Yarrow",
+    "Blum Blum Shub",
+    "Ziggurat",
+    "Box-Muller|box muller transform",
+    "Inverse transform sampling",
+    "Rejection sampling",
+    "Metropolis-Hastings",
+    "Gibbs sampling",
+    "VEGAS",
+    "Viterbi",
+    "Baum-Welch",
+    "Forward-backward",
+    "RANSAC",
+    "k-means++",
+    "k-medoids",
+    "DBSCAN",
+    "OPTICS",
+    "Lloyd's algorithm",
+    "Ward's method",
+    "CYK|cocke younger kasami",
+    "Earley parser|earley",
+    "LL parser",
+    "LALR",
+    "Shunting yard|shunting-yard",
+    "Packrat parser",
+    "Recursive descent",
+    "Thompson's construction",
+    "Hopcroft's minimization",
+    "DPLL",
+    "CDCL",
+    "Unification",
+    "Resolution",
+    "Rete",
+    "Mark and sweep|garbage collection",
+    "Cheney's algorithm",
+    "Buddy memory allocation|buddy system",
+    "Banker's algorithm|bankers",
+    "Peterson's algorithm",
+    "Dekker's algorithm",
+    "Lamport clocks|lamport timestamp",
+    "Vector clock",
+    "Two-phase commit|2pc",
+    "Byzantine fault tolerance|pbft",
+    "Bully algorithm",
+    "Gossip protocol",
+    "Rendezvous hashing",
+    "Cuckoo hashing",
+    "Robin Hood hashing",
+    "Linear probing",
+    "Quadratic probing",
+    "Double hashing",
+    "Separate chaining|chaining",
+    "Perfect hashing",
+    "Locality-sensitive hashing|lsh",
+    "MinHash",
+    "SimHash",
+    "HyperLogLog",
+    "Count-min sketch",
+    "Flajolet-Martin",
+    "Shortest job first",
+    "Earliest deadline first",
+    "Elevator algorithm|scan",
+    "Leaky bucket",
+    "Token bucket",
+    "Nagle's algorithm|nagle",
+    "Exponential backoff",
+    "Bresenham's line algorithm|bresenham",
+    "Xiaolin Wu's algorithm",
+    "Midpoint circle",
+    "Marching cubes",
+    "Marching squares",
+    "Ramer-Douglas-Peucker|douglas peucker",
+    "Painter's algorithm",
+    "Z-buffering",
+    "Scanline rendering",
+    "Rasterization",
+    "Gouraud shading",
+    "Phong shading",
+    "Slerp",
+    "Summed-area table|integral image",
+    "Jarvis march|gift wrapping",
+    "Quickhull",
+    "Chan's algorithm",
+    "Sweep line|sweep and prune|line sweep",
+    "Bentley-Ottmann",
+    "Delaunay triangulation",
+    "Barnes-Hut",
+    "Fast multipole method",
+    "Closest pair of points",
+    "Point in polygon",
+    "Median filter",
+    "SIFT",
+    "SURF",
+    "Canny edge detector|canny",
+    "Sobel operator|sobel",
+    "Hough transform",
+    "Lucas-Kanade",
+    "Meet in the middle",
+    "Mo's algorithm",
+    "Heavy-light decomposition|hld",
+    "Centroid decomposition",
+    "Binary lifting",
+    "Sparse table",
+    "Square root decomposition",
+    "Kahn's algorithm|kahn",
+    "Borůvka's algorithm|boruvka",
+    "Reverse-delete",
+    "SPFA|shortest path faster algorithm",
+    "Yen's algorithm",
+    "Christofides algorithm",
+    "Nearest neighbor search|nearest neighbour",
+    "Held-Karp",
+    "Hierholzer's algorithm|hierholzer",
+    "Fleury's algorithm",
+    "Welsh-Powell",
+    "Graph coloring",
+    "Maximum flow",
+    "Page replacement",
+    "Bin packing",
+    "Schreier-Sims",
+    "Todd-Coxeter",
+    "Buchberger's algorithm",
+    "LLL algorithm|lenstra lenstra lovasz",
+    "Conway's Game of Life",
+    "BLAST",
+    "Needleman-Wunsch",
+    "Smith-Waterman",
+    "UPGMA",
+    "Neighbor joining",
+    "Kabsch",
+    "Gap buffer",
+    "Rope",
+    "Unrolled linked list",
+    "XOR linked list",
+    "Skew heap",
+    "Leftist heap",
+    "Binomial heap",
+    "Pairing heap",
+    "d-ary heap",
+    "Min-max heap",
+    "Van Emde Boas tree",
+    "Ternary search tree",
+    "DAWG|directed acyclic word graph",
+    "AA tree",
+    "Scapegoat tree",
+    "Treap",
+    "Tango tree",
+    "Zip tree",
+    "WAVL tree",
+    "Weight-balanced tree",
+    "Order statistic tree",
+    "Cartesian tree",
+    "Threaded binary tree",
+    "Top tree",
+    "2-3 tree",
+    "2-3-4 tree",
+    "T-tree",
+    "Interval tree",
+    "Range tree",
+    "R star tree",
+    "Hilbert R-tree",
+    "X-tree",
+    "UB-tree",
+    "M-tree",
+    "VP-tree",
+    "Cover tree",
+    "Ball tree",
+    "Metric tree",
+    "BSP tree|binary space partitioning",
+    "Bounding volume hierarchy|bvh",
+    "Expression tree",
+    "Abstract syntax tree|ast",
+    "Parse tree",
+    "Huffman tree",
+    "Game tree",
+    "Spanning tree",
+    "LSM tree|log structured merge tree",
+    "Fusion tree",
+    "Link-cut tree",
+    "Euler tour tree",
+    "Wavelet tree",
+    "FM-index",
+    "Inverted index",
+    "Sparse matrix",
+    "Hash array mapped trie|hamt",
+    "Persistent data structure",
+    "Zipper",
+    "Finger tree",
+    "Multimap",
+    "Multiset|bag",
+    "Ordered dictionary",
+    "Union",
+    "Tagged union",
+    "Enum|enumerated type",
+    "Float|floating point",
+    "Pointer",
+    "Cuckoo filter",
+    "Quotient filter",
+    "Rapidly exploring random tree|rrt",
+    "Sorted array",
+    "Lookup table",
+    "Stack frame",
+    "Gray code",
+    "Josephus problem",
+    "Knight's tour",
+    "Proof of stake",
+    "Welford's algorithm|welford",
+    "Disruptor|lmax disruptor|disruptor ring buffer",
+    "Wave function collapse",
+    "Boids|flocking",
+    "Zobrist hashing",
+    "Negamax"
+  ],
+  "ambiguous": [],
+  "notes": "Head ranked by frequency in introductory algorithms courses and textbooks (judgement). Fat Tail fact: https://en.wikipedia.org/wiki/Pancake_sorting and https://www.npr.org/transcripts/92236781."
 }

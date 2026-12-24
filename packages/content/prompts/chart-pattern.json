@@ -28,28 +28,47 @@
         "head & shoulder",
         "reverse head and shoulders",
         "head and shoulders top",
-        "head and shoulders bottom"
+        "head and shoulders bottom",
+        "head shoulders",
+        "head n shoulders",
+        "shoulders",
+        "hs",
+        "upside down head and shoulders"
       ],
       "tier": "consensus"
     },
     {
       "display": "Double top",
-      "aliases": ["m top", "m pattern"],
+      "aliases": ["m top", "m pattern", "m", "m formation", "m shape", "m shaped", "twin peaks"],
       "tier": "consensus"
     },
     {
       "display": "Double bottom",
-      "aliases": ["w bottom", "w pattern"],
+      "aliases": ["w bottom", "w pattern", "w", "w formation", "w shape", "w shaped"],
       "tier": "consensus"
     },
     {
       "display": "Flag",
-      "aliases": ["bull flag", "bear flag", "flags"],
+      "aliases": ["bull flag", "bear flag", "flags", "flag and pole", "flagpole"],
       "tier": "consensus"
     },
     {
       "display": "Cup and handle",
-      "aliases": ["cup with handle", "inverse cup and handle", "inverted cup and handle", "cup & handle", "cup"],
+      "aliases": [
+        "cup with handle",
+        "inverse cup and handle",
+        "inverted cup and handle",
+        "cup",
+        "cup n handle",
+        "cup and saucer",
+        "cup handle",
+        "teacup"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Symmetrical triangle",
+      "aliases": ["symmetric triangle", "triangle", "coil", "triangles", "converging triangle", "contracting triangle"],
       "tier": "consensus"
     },
     {
@@ -64,32 +83,27 @@
     },
     {
       "display": "Ascending triangle",
-      "aliases": ["rising triangle"],
+      "aliases": ["rising triangle", "ascending"],
       "tier": "offindex"
     },
     {
       "display": "Descending triangle",
-      "aliases": ["falling triangle"],
-      "tier": "offindex"
-    },
-    {
-      "display": "Symmetrical triangle",
-      "aliases": ["symmetric triangle", "triangle", "coil"],
+      "aliases": ["falling triangle", "descending"],
       "tier": "offindex"
     },
     {
       "display": "Pennant",
-      "aliases": ["bull pennant", "bear pennant"],
+      "aliases": ["bull pennant", "bear pennant", "pennants"],
       "tier": "offindex"
     },
     {
       "display": "Rising wedge",
-      "aliases": ["ascending wedge"],
+      "aliases": ["ascending wedge", "bear wedge", "bearish wedge"],
       "tier": "offindex"
     },
     {
       "display": "Falling wedge",
-      "aliases": ["descending wedge"],
+      "aliases": ["descending wedge", "bull wedge", "bullish wedge"],
       "tier": "offindex"
     },
     {
@@ -102,27 +116,98 @@
     },
     {
       "display": "Rectangle",
-      "aliases": ["trading range", "box", "range"],
+      "aliases": [
+        "trading range",
+        "box",
+        "range",
+        "consolidation",
+        "sideways",
+        "bullish rectangle",
+        "bearish rectangle"
+      ],
       "tier": "offindex"
     },
     {
       "display": "Channel",
-      "aliases": ["price channel", "ascending channel", "descending channel", "parallel channel"],
+      "aliases": [
+        "price channel",
+        "ascending channel",
+        "descending channel",
+        "parallel channel",
+        "channel up",
+        "channel down",
+        "rising channel",
+        "falling channel",
+        "horizontal channel",
+        "upward channel",
+        "downward channel",
+        "trend channel"
+      ],
       "tier": "offindex"
     },
     {
       "display": "Rounding bottom",
-      "aliases": ["saucer", "saucer bottom", "rounded bottom"],
-      "tier": "edge"
-    },
-    {
-      "display": "Rounding top",
-      "aliases": ["rounded top", "inverted saucer"],
-      "tier": "edge"
+      "aliases": [
+        "saucer",
+        "saucer bottom",
+        "rounded bottom",
+        "u shape",
+        "u shaped",
+        "bowl",
+        "round bottom",
+        "u pattern"
+      ],
+      "tier": "offindex"
     },
     {
       "display": "Broadening formation",
-      "aliases": ["broadening top", "broadening bottom", "megaphone", "expanding triangle", "broadening wedge"],
+      "aliases": [
+        "broadening top",
+        "broadening bottom",
+        "megaphone",
+        "expanding triangle",
+        "broadening wedge",
+        "expanding wedge",
+        "megaphone top"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Elliott wave",
+      "aliases": ["elliot wave", "elliott waves", "elliot waves", "elliott wave impulse", "impulse wave"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gap",
+      "aliases": ["breakaway gap", "runaway gap", "exhaustion gap", "common gap", "measuring gap"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wyckoff accumulation",
+      "aliases": ["accumulation", "wyckoff"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bull trap",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bear trap",
+      "tier": "offindex"
+    },
+    {
+      "display": "Golden cross",
+      "aliases": ["golden crossover"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Death cross",
+      "aliases": ["death crossover"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rounding top",
+      "aliases": ["rounded top", "inverted saucer", "round top", "dome"],
       "tier": "edge"
     },
     {
@@ -137,17 +222,12 @@
     },
     {
       "display": "Bat",
-      "aliases": ["harmonic bat", "alt bat"],
+      "aliases": ["harmonic bat"],
       "tier": "edge"
     },
     {
       "display": "Crab",
       "aliases": ["harmonic crab", "deep crab"],
-      "tier": "edge"
-    },
-    {
-      "display": "Elliott wave",
-      "aliases": ["elliot wave", "elliott waves"],
       "tier": "edge"
     },
     {
@@ -157,30 +237,103 @@
     },
     {
       "display": "V bottom",
-      "aliases": ["v top", "v reversal", "v shaped recovery", "v shape", "spike reversal"],
-      "tier": "edge"
-    },
-    {
-      "display": "Gap",
-      "aliases": ["breakaway gap", "runaway gap", "exhaustion gap", "common gap", "measuring gap"],
-      "tier": "edge"
-    },
-    {
-      "display": "Wyckoff accumulation",
-      "aliases": ["accumulation", "wyckoff"],
-      "tier": "edge"
-    },
-    {
-      "display": "Bull trap",
-      "tier": "edge"
-    },
-    {
-      "display": "Bear trap",
+      "aliases": [
+        "v top",
+        "v reversal",
+        "v shaped recovery",
+        "v shape",
+        "spike reversal",
+        "v",
+        "inverted v",
+        "v pattern"
+      ],
       "tier": "edge"
     },
     {
       "display": "Measured move",
-      "aliases": ["measured move up", "measured move down"],
+      "aliases": ["measured move up", "measured move down", "abc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shark",
+      "aliases": ["harmonic shark"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cypher",
+      "aliases": ["harmonic cypher"],
+      "tier": "edge"
+    },
+    {
+      "display": "AB=CD",
+      "tier": "edge"
+    },
+    {
+      "display": "Three drives",
+      "aliases": ["3 drives"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wolfe wave",
+      "aliases": ["wolfe waves"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adam and Eve",
+      "aliases": ["eve and adam", "adam and adam", "eve and eve"],
+      "tier": "edge"
+    },
+    {
+      "display": "High and tight flag",
+      "aliases": ["high tight flag", "htf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quasimodo",
+      "aliases": ["qm", "over and under"],
+      "tier": "edge"
+    },
+    {
+      "display": "Volatility contraction",
+      "aliases": ["vcp", "volatility contraction pattern"],
+      "tier": "edge"
+    },
+    {
+      "display": "Darvas box",
+      "tier": "edge"
+    },
+    {
+      "display": "Inside day",
+      "aliases": ["inside bar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fakeout",
+      "aliases": ["false breakout", "head fake", "fake breakout"],
+      "tier": "edge"
+    },
+    {
+      "display": "Breakout",
+      "aliases": ["breakdown"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blow-off top",
+      "tier": "edge"
+    },
+    {
+      "display": "Fair value gap",
+      "aliases": ["fvg", "imbalance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spike",
+      "aliases": ["tail", "price spike"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bollinger squeeze",
+      "aliases": ["squeeze"],
       "tier": "edge"
     },
     {
@@ -192,58 +345,57 @@
   ],
   "tail": [
     "Wyckoff distribution|distribution",
-    "Shark|harmonic shark",
-    "Cypher|harmonic cypher",
-    "AB=CD|abcd|ab cd",
-    "Three drives|3 drives",
     "Five-O|5-0|5 0 pattern",
-    "Wolfe wave|wolfe waves",
     "Bump and run|bump-and-run reversal|barr",
-    "Adam and Eve|eve and adam|adam and adam|eve and eve|adam & eve",
     "Three peaks and domed house|domed house|domed house and three peaks",
     "Three rising valleys|three rising bottoms",
     "Three falling peaks|three descending peaks",
     "Pipe bottom|pipes|pipe top",
     "Ascending scallop|scallop|scallops|descending scallop|inverted scallop",
-    "High and tight flag|high tight flag|htf",
     "Flat base|flat bottom base",
     "Big M",
     "Big W",
-    "Quasimodo|qm|over and under",
     "Horn|horn top|horn bottom|horns",
     "Pothole",
-    "Volatility contraction|vcp|volatility contraction pattern",
-    "Darvas box",
     "Ascending base|base on base",
     "Key reversal|key reversal bar|key reversal day",
-    "Inside day|inside bar",
     "Outside day|outside bar|outside reversal",
-    "One-day reversal|one day reversal",
+    "One-day reversal",
     "NR7|narrow range 7",
     "NR4|narrow range 4",
     "Pivot point reversal",
     "Weekly reversal",
     "Open-close reversal",
     "Wide ranging day",
-    "Spike|tail|price spike",
     "Swing failure|swing failure pattern|sfp",
-    "Fakeout|false breakout|head fake",
-    "Breakout",
     "Parabolic curve|parabola|parabolic move|parabolic rise",
-    "Blow-off top|blowoff top",
     "Selling climax|capitulation",
-    "1-2-3 reversal|123|123 reversal|123 pattern",
+    "1-2-3 reversal|123|123 pattern",
     "2B|2b reversal|2b top",
     "Turtle soup",
-    "Bollinger squeeze|squeeze",
-    "Shark-32|shark 32",
-    "Three Little Indians|three indians",
+    "Shark-32",
     "Complex head and shoulders|multiple head and shoulders",
     "Gap2H",
     "3L-R|three l r",
     "Simple ABC correction|abc correction|zigzag correction",
     "Ending diagonal|diagonal triangle|leading diagonal",
-    "Cloud bank|cloudbank"
+    "Cloud bank",
+    "Dragon pattern|dragon",
+    "Nen star",
+    "Alternate bat|alt bat",
+    "Bart pattern|bart simpson|bart|barting",
+    "Wyckoff spring|spring|upthrust",
+    "Hook reversal|j hook|hook",
+    "Busted pattern|busted double top",
+    "Right-angled broadening|right angled broadening formation",
+    "Ascending broadening wedge",
+    "Descending broadening wedge",
+    "Ugly double bottom",
+    "Order block",
+    "Shakeout",
+    "Leonardo pattern|leonardo",
+    "Navarro 200",
+    "121 pattern|harmonic 121"
   ],
   "ambiguous": [
     {
@@ -251,5 +403,5 @@
       "answers": ["rising-wedge", "falling-wedge"]
     }
   ],
-  "notes": "Head ranked by prominence in StockCharts and Wikipedia chart-pattern lists (textbook frequency). Fat tail sources: https://www.thepatternsite.com/DivingBoard.html and https://store.traders.com/stcov362dibo.html"
+  "notes": "Head ranked by prominence in StockCharts and Wikipedia chart-pattern lists (textbook frequency). Tail checked against Bulkowski's visual index and harmonic pattern lists. Fat tail sources: https://www.thepatternsite.com/DivingBoard.html and https://store.traders.com/stcov362dibo.html"
 }

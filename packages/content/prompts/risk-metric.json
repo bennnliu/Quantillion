@@ -4,7 +4,7 @@
   "text": "Name a risk or performance measure.",
   "label": "Risk metric",
   "category": "Quant",
-  "scope": "Quantitative measures of risk or risk-adjusted return. \"Ratio\" is optional.",
+  "scope": "Quantitative measures of risk, return or risk-adjusted return. \"Ratio\" is optional.",
   "asOf": "2026-11-30",
   "difficulty": 3,
   "target": 55,
@@ -40,7 +40,7 @@
     },
     {
       "display": "Standard deviation",
-      "aliases": ["sd", "stdev", "std dev", "sigma"],
+      "aliases": ["sd", "stdev", "std dev", "sigma", "std"],
       "tier": "consensus"
     },
     {
@@ -213,11 +213,126 @@
     },
     {
       "display": "Risk of ruin",
-      "tier": "edge"
+      "tier": "edge",
+      "aliases": ["probability of ruin"]
     },
     {
       "display": "Sterling ratio",
       "aliases": ["sterling"],
+      "tier": "edge"
+    },
+    {
+      "display": "VIX",
+      "aliases": ["volatility index", "cboe volatility index"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Risk-reward ratio",
+      "aliases": ["risk reward", "risk to reward", "reward to risk", "r r"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Return on investment",
+      "aliases": ["roi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CAGR",
+      "aliases": ["compound annual growth rate", "compound annual return"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Implied volatility",
+      "aliases": ["iv", "implied vol"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit score",
+      "aliases": ["fico", "fico score"],
+      "tier": "edge"
+    },
+    {
+      "display": "Internal rate of return",
+      "aliases": ["irr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Total return",
+      "tier": "edge"
+    },
+    {
+      "display": "Annualized return",
+      "aliases": ["annualised return", "annual return"],
+      "tier": "edge"
+    },
+    {
+      "display": "Average true range",
+      "aliases": ["atr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit spread",
+      "tier": "edge"
+    },
+    {
+      "display": "Altman Z-score",
+      "aliases": ["altman z", "z score", "altman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expected return",
+      "tier": "edge"
+    },
+    {
+      "display": "Leverage",
+      "aliases": ["leverage ratio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Excess return",
+      "tier": "edge"
+    },
+    {
+      "display": "Active return",
+      "tier": "edge"
+    },
+    {
+      "display": "Probability of default",
+      "aliases": ["pd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loss given default",
+      "aliases": ["lgd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Up capture ratio",
+      "aliases": ["upside capture"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tail value at risk",
+      "aliases": ["tvar", "tail conditional expectation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Specific risk",
+      "aliases": ["idiosyncratic risk", "residual risk", "idiosyncratic volatility"],
+      "tier": "edge"
+    },
+    {
+      "display": "CS01",
+      "aliases": ["credit spread duration", "spread duration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vanna",
+      "tier": "edge"
+    },
+    {
+      "display": "Average drawdown",
+      "aliases": ["avg drawdown"],
       "tier": "edge"
     },
     {
@@ -251,9 +366,6 @@
     "Deflated Sharpe ratio|dsr",
     "Smart Sharpe",
     "Omega-Sharpe ratio",
-    "Excess return",
-    "Active return",
-    "Specific risk|idiosyncratic risk|residual risk|idiosyncratic volatility",
     "Total risk",
     "Fama decomposition|fama beta",
     "Net selectivity|selectivity",
@@ -268,7 +380,6 @@
     "Gini mean difference",
     "Range",
     "Entropic value at risk|evar",
-    "Tail value at risk|tvar|tail conditional expectation",
     "Spectral risk measure",
     "Distortion risk measure",
     "Entropic risk measure",
@@ -282,14 +393,11 @@
     "Cornish-Fisher VaR|modified var|modified value at risk",
     "Drawdown at risk|dar",
     "Conditional drawdown at risk|cdar",
-    "Average drawdown|avg drawdown",
     "Drawdown duration|longest drawdown|time under water",
     "Cash flow at risk|cfar",
     "Earnings at risk|ear",
     "Economic capital",
     "Lower partial moment|lpm",
-    "Probability of default|pd",
-    "Loss given default|lgd",
     "Exposure at default|ead",
     "Expected loss",
     "Unexpected loss",
@@ -305,21 +413,27 @@
     "Farinelli-Tibiletti ratio",
     "STARR ratio|stable tail adjusted return ratio",
     "Roy's safety-first ratio|roy safety first|safety first ratio|roys criterion",
-    "Vanna",
     "Volga|vomma",
     "Charm",
-    "CS01|credit spread duration|spread duration",
     "Key rate duration",
     "Effective duration",
     "Liquidity-adjusted VaR|lvar",
     "CoVaR",
     "Marginal expected shortfall",
     "SRISK",
-    "Up capture ratio|upside capture",
     "Down capture ratio|downside capture",
     "Autocorrelation",
-    "Hurst exponent"
+    "Hurst exponent",
+    "Time-weighted return|twr|twrr",
+    "Money-weighted return|mwr|mwrr|dollar weighted return",
+    "Expectancy",
+    "System quality number|sqn"
   ],
-  "ambiguous": [],
+  "ambiguous": [
+    {
+      "text": "capture",
+      "answers": ["up-capture-ratio", "down-capture-ratio"]
+    }
+  ],
   "notes": "Built from the PerformanceAnalytics Bacon vignette, QuantStats metric list and standard risk texts. Head ranked by how often the measure appears in platform tear sheets and finance textbooks. 'Ratio' is stripped. Fat Tail sources: https://en.wikipedia.org/wiki/Ulcer_index https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/ulcer-index"
 }

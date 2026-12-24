@@ -25,39 +25,63 @@
         "sovereign bond",
         "govvie",
         "govvies",
-        "treasury",
-        "treasuries",
-        "treasury bond",
-        "us treasury",
-        "t-bond",
-        "t-note",
-        "treasury note"
+        "govt",
+        "state bond",
+        "national bond",
+        "sovereign debt",
+        "government debt",
+        "federal",
+        "federal bond"
       ],
       "tier": "consensus"
     },
     {
       "display": "Corporate bond",
-      "aliases": ["corporate"],
+      "aliases": ["corporate", "company bond", "corporate debt", "corp"],
       "tier": "consensus"
     },
     {
       "display": "Municipal bond",
-      "aliases": ["municipal", "muni", "munis"],
+      "aliases": ["municipal", "muni", "munis", "local government bond", "city bond"],
       "tier": "consensus"
     },
     {
       "display": "Junk bond",
-      "aliases": ["junk", "high yield", "high-yield", "speculative grade"],
+      "aliases": [
+        "junk",
+        "high yield",
+        "speculative grade",
+        "hy",
+        "speculative",
+        "high yield corporate",
+        "non investment grade"
+      ],
       "tier": "consensus"
     },
     {
       "display": "Zero-coupon bond",
-      "aliases": ["zero coupon", "zero", "zeros", "discount bond"],
+      "aliases": ["zero coupon", "zero", "zeros", "discount bond", "zero coupon treasury", "discount"],
       "tier": "consensus"
     },
     {
       "display": "Convertible bond",
       "aliases": ["convertible", "convert"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Treasury bond",
+      "aliases": [
+        "treasury",
+        "treasuries",
+        "us treasury",
+        "t-bond",
+        "long bond",
+        "us treasuries",
+        "us government bond",
+        "t",
+        "30 year",
+        "20 year"
+      ],
       "tier": "consensus"
     },
     {
@@ -82,12 +106,22 @@
     },
     {
       "display": "Savings bond",
-      "aliases": ["savings", "series i", "series ee", "i bond"],
+      "aliases": [
+        "savings",
+        "series i",
+        "series ee",
+        "i bond",
+        "series i bond",
+        "series ee bond",
+        "us savings bond",
+        "ns&i",
+        "ee"
+      ],
       "tier": "offindex"
     },
     {
       "display": "War bond",
-      "aliases": ["war", "liberty bond", "victory bond"],
+      "aliases": ["war", "liberty bond", "victory bond", "wartime bond", "defence bond", "defense bond"],
       "tier": "offindex"
     },
     {
@@ -102,22 +136,52 @@
     },
     {
       "display": "Floating-rate note",
-      "aliases": ["floating", "floating rate", "floater", "frn", "variable rate"],
+      "aliases": [
+        "floating",
+        "floating rate",
+        "floater",
+        "frn",
+        "variable rate",
+        "floating rate bond",
+        "floating bond"
+      ],
       "tier": "offindex"
     },
     {
       "display": "Fixed-rate bond",
-      "aliases": ["fixed", "fixed rate", "fixed coupon", "straight bond", "vanilla", "plain vanilla"],
+      "aliases": [
+        "fixed",
+        "fixed rate",
+        "fixed coupon",
+        "straight bond",
+        "vanilla",
+        "plain vanilla",
+        "fixed income",
+        "fixed interest",
+        "coupon bond",
+        "coupon"
+      ],
       "tier": "offindex"
     },
     {
       "display": "Inflation-linked bond",
-      "aliases": ["inflation linked", "index linked", "linker", "tips", "inflation protected", "inflation indexed"],
+      "aliases": [
+        "inflation linked",
+        "index linked",
+        "linker",
+        "tips",
+        "inflation protected",
+        "inflation indexed",
+        "treasury inflation protected securities",
+        "inflation",
+        "real return bond",
+        "index linked gilt"
+      ],
       "tier": "offindex"
     },
     {
       "display": "Covered bond",
-      "aliases": ["covered"],
+      "aliases": ["covered", "jumbo pfandbrief"],
       "tier": "offindex"
     },
     {
@@ -127,19 +191,58 @@
     },
     {
       "display": "Gilt",
-      "aliases": ["gilts", "gilt-edged"],
+      "aliases": ["gilts", "gilt-edged", "uk government bond", "british government bond", "uk", "british"],
       "tier": "offindex",
       "noFuzzy": true
     },
     {
       "display": "Bund",
-      "aliases": ["bunds", "german bund"],
+      "aliases": ["bunds", "german bund", "german government bond"],
       "tier": "offindex",
       "noFuzzy": true
     },
     {
       "display": "Treasury bill",
-      "aliases": ["t-bill", "tbill", "bill"],
+      "aliases": ["t-bill", "bill"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Agency bond",
+      "aliases": ["agency", "gse"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mortgage-backed security",
+      "aliases": ["mortgage backed", "mbs", "mortgage bond", "mbs bond"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Secured bond",
+      "aliases": ["secured"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Revenue bond",
+      "aliases": ["revenue"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Eurobond",
+      "tier": "offindex"
+    },
+    {
+      "display": "Yankee bond",
+      "aliases": ["yankee"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Panda bond",
+      "aliases": ["panda"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Treasury note",
+      "aliases": ["t-note", "10 year treasury", "ten year note", "10 year", "5 year", "2 year"],
       "tier": "offindex"
     },
     {
@@ -148,28 +251,13 @@
       "tier": "edge"
     },
     {
-      "display": "Agency bond",
-      "aliases": ["agency", "gse"],
-      "tier": "edge"
-    },
-    {
-      "display": "Mortgage-backed security",
-      "aliases": ["mortgage backed", "mbs", "mortgage bond"],
-      "tier": "edge"
-    },
-    {
       "display": "Asset-backed security",
-      "aliases": ["asset backed", "abs"],
+      "aliases": ["asset backed", "abs", "abs bond"],
       "tier": "edge"
     },
     {
       "display": "Debenture",
       "aliases": ["debentures"],
-      "tier": "edge"
-    },
-    {
-      "display": "Secured bond",
-      "aliases": ["secured"],
       "tier": "edge"
     },
     {
@@ -183,11 +271,6 @@
       "tier": "edge"
     },
     {
-      "display": "Revenue bond",
-      "aliases": ["revenue"],
-      "tier": "edge"
-    },
-    {
       "display": "General obligation bond",
       "aliases": ["general obligation", "go bond"],
       "tier": "edge"
@@ -198,23 +281,8 @@
       "tier": "edge"
     },
     {
-      "display": "Eurobond",
-      "aliases": ["euro bond"],
-      "tier": "edge"
-    },
-    {
-      "display": "Yankee bond",
-      "aliases": ["yankee"],
-      "tier": "edge"
-    },
-    {
       "display": "Bulldog bond",
       "aliases": ["bulldog"],
-      "tier": "edge"
-    },
-    {
-      "display": "Panda bond",
-      "aliases": ["panda"],
       "tier": "edge"
     },
     {
@@ -243,8 +311,120 @@
       "tier": "edge"
     },
     {
+      "display": "OAT",
+      "aliases": ["french government bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "BTP",
+      "aliases": ["italian government bond"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "JGB",
+      "aliases": ["japanese government bond", "japanese", "japan"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Unsecured bond",
+      "aliases": ["unsecured"],
+      "tier": "edge"
+    },
+    {
+      "display": "Senior bond",
+      "aliases": ["senior"],
+      "tier": "edge"
+    },
+    {
+      "display": "Registered bond",
+      "aliases": ["registered"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sustainability bond",
+      "aliases": ["sustainability", "sustainable bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blue bond",
+      "aliases": ["blue"],
+      "tier": "edge"
+    },
+    {
+      "display": "Century bond",
+      "aliases": ["century", "100 year bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fallen angel",
+      "aliases": ["fallen angel bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brady bond",
+      "aliases": ["brady"],
+      "tier": "edge"
+    },
+    {
+      "display": "Emerging market bond",
+      "aliases": ["emerging market", "em bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foreign bond",
+      "aliases": ["foreign"],
+      "tier": "edge"
+    },
+    {
+      "display": "Masala bond",
+      "aliases": ["masala"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dragon bond",
+      "aliases": ["dragon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Premium bond",
+      "aliases": ["premium", "ernie"],
+      "tier": "edge"
+    },
+    {
+      "display": "Baby bond",
+      "aliases": ["baby"],
+      "tier": "edge"
+    },
+    {
+      "display": "Collateralised debt obligation",
+      "aliases": ["cdo", "collateralized debt obligation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stripped bond",
+      "aliases": ["strips", "strip", "stripped"],
+      "tier": "edge"
+    },
+    {
+      "display": "Collateralised loan obligation",
+      "aliases": ["clo", "collateralized loan obligation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Short-term bond",
+      "aliases": ["short term", "short duration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Long-term bond",
+      "aliases": ["long term"],
+      "tier": "edge"
+    },
+    {
       "display": "Rhino bond",
-      "aliases": ["rhino", "wildlife conservation bond"],
+      "aliases": ["rhino", "wildlife conservation bond", "rhinoceros", "rhino impact", "black rhino bond"],
       "tier": "fattail",
       "fact": "The World Bank's 2022 rhino bond paid investors according to how fast South Africa's black rhino numbers grew."
     },
@@ -252,41 +432,20 @@
       "display": "Serial bond",
       "aliases": ["serial"],
       "noFuzzy": true
-    },
-    {
-      "display": "OAT",
-      "aliases": ["french government bond"],
-      "noFuzzy": true
-    },
-    {
-      "display": "BTP",
-      "aliases": ["italian government bond"],
-      "noFuzzy": true
-    },
-    {
-      "display": "JGB",
-      "aliases": ["japanese government bond"],
-      "noFuzzy": true
     }
   ],
   "tail": [
     "Supranational bond|supranational|supra",
-    "Unsecured bond|unsecured",
-    "Senior bond|senior",
     "Exchangeable bond|exchangeable",
-    "Registered bond|registered",
-    "Sustainability bond|sustainability|sustainable bond",
     "Sustainability-linked bond|sustainability linked|slb|kpi linked",
-    "Blue bond|blue",
     "Climate bond|climate",
     "Transition bond|transition",
-    "Social impact bond|social impact|impact bond|pay for success",
+    "Social impact bond|social impact|impact bond|pay for success|sib",
     "Vaccine bond|vaccine",
     "Gender bond|gender",
     "Orange bond",
     "Pandemic bond|pandemic",
     "Diaspora bond|diaspora",
-    "Century bond|century|100 year bond",
     "Death bond|death|life settlement bond",
     "Longevity bond|longevity",
     "Step-up bond|step up",
@@ -304,18 +463,12 @@
     "Reverse convertible|reverse convertible note",
     "Credit-linked note|credit linked|cln",
     "Structured note|structured",
-    "Collateralised debt obligation|cdo|collateralized debt obligation|collateralised loan obligation|clo",
-    "Stripped bond|strips|strip|stripped",
     "Guaranteed bond|guaranteed",
     "Income bond|income",
     "Adjustment bond|adjustment",
     "Equipment trust certificate|equipment trust",
     "Collateral trust bond|collateral trust",
     "Distressed bond|distressed|defaulted bond",
-    "Fallen angel|fallen angel bond",
-    "Brady bond|brady",
-    "Emerging market bond|emerging market|em bond",
-    "Foreign bond|foreign",
     "Global bond|global",
     "Local currency bond|local currency",
     "Hard currency bond|hard currency",
@@ -323,19 +476,17 @@
     "Kimchi bond|kimchi",
     "Arirang bond|arirang",
     "Formosa bond|formosa",
-    "Masala bond|masala",
     "Komodo bond|komodo",
     "Matador bond|matador",
     "Rembrandt bond|rembrandt",
-    "Shogun bond|shogun",
+    "Shogun bond|shogun|geisha|geisha bond",
     "Shibosai bond|shibosai",
     "Uridashi bond|uridashi",
     "Matryoshka bond|matryoshka",
     "Huaso bond|huaso",
     "Baklava bond|baklava",
-    "Kungfu bond|kung fu|kungfu",
+    "Kungfu bond|kung fu",
     "Lion City bond|lion city",
-    "Dragon bond|dragon",
     "Bonos|bono|spanish government bond",
     "Build America Bond|build america|bab",
     "Pension obligation bond|pension obligation|pob",
@@ -344,8 +495,39 @@
     "Moral obligation bond|moral obligation",
     "Double-barreled bond|double barrelled|double barreled",
     "Anticipation note|tax anticipation note|bond anticipation note|revenue anticipation note",
-    "Refunding bond|refunding|pre-refunded bond"
+    "Refunding bond|refunding|pre-refunded bond",
+    "Digital bond|blockchain bond|tokenised bond|tokenized bond",
+    "Volcano bond|bitcoin bond",
+    "GDP-linked bond|gdp linked|gdp warrant",
+    "Commodity-linked bond|commodity linked|gold bond",
+    "Flower bond|flower",
+    "Tax-exempt bond|tax exempt|tax free",
+    "Taxable municipal bond|taxable muni|taxable municipal",
+    "Insured bond|insured",
+    "School bond|school",
+    "Railroad bond|railroad|railway bond",
+    "Bobl",
+    "Schatz",
+    "Pfandbrief|pfandbriefe",
+    "Commercial mortgage-backed security|cmbs",
+    "Residential mortgage-backed security|rmbs",
+    "Housing bond|housing",
+    "Equity-linked bond|equity linked|bond with warrants",
+    "Discount note",
+    "Medium-term note|medium term|mtn",
+    "Promissory note|promissory",
+    "Mortality bond|mortality",
+    "Nature bond|nature|biodiversity bond",
+    "Forest bond|forest",
+    "Infrastructure bond|infrastructure",
+    "Bank bond|bank|financial bond",
+    "Non-callable bond|non callable|bullet non call",
+    "Development bond|development|world bank bond",
+    "First mortgage bond|first mortgage",
+    "Accrual bond|accrual",
+    "Improvement bond|improvement",
+    "Land grant bond|land grant"
   ],
   "ambiguous": [],
-  "notes": "Head ranked by how often the type appears in introductory fixed-income material. Fat Tail sources: https://www.worldbank.org/en/news/press-release/2022/03/23/wildlife-conservation-bond-boosts-south-africa-s-efforts-to-protect-black-rhinos-and-support-local-communities https://www.bloomberg.com/news/articles/2022-03-24/rhino-bond-is-sold-by-world-bank-in-first-issuance-of-its-kind"
+  "notes": "Head ranked by how often the type appears in introductory fixed-income material. Fat Tail sources: https://www.worldbank.org/en/news/press-release/2022/03/23/wildlife-conservation-bond-boosts-south-africa-s-efforts-to-protect-black-rhinos-and-support-local-communities https://www.bloomberg.com/news/articles/2022-03-24/rhino-bond-is-sold-by-world-bank-in-first-issuance-of-its-kind Bail, surety and performance bonds are guarantees, not fixed income, so they are not accepted."
 }

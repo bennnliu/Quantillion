@@ -23,7 +23,7 @@
   "answers": [
     {
       "display": "United States",
-      "aliases": ["usa", "us", "america", "united states of america"],
+      "aliases": ["usa", "us", "america", "united states of america", "the states", "united states america"],
       "tier": "consensus"
     },
     {
@@ -54,25 +54,21 @@
       "tier": "consensus"
     },
     {
-      "display": "Bhutan",
-      "tier": "crowded"
-    },
-    {
-      "display": "Mongolia",
-      "tier": "crowded"
-    },
-    {
       "display": "Canada",
-      "tier": "offindex"
+      "tier": "consensus"
     },
     {
       "display": "Australia",
-      "tier": "offindex"
+      "tier": "consensus"
     },
     {
       "display": "Switzerland",
       "aliases": ["swiss"],
-      "tier": "offindex"
+      "tier": "crowded"
+    },
+    {
+      "display": "Singapore",
+      "tier": "crowded"
     },
     {
       "display": "Brazil",
@@ -94,7 +90,7 @@
     },
     {
       "display": "Netherlands",
-      "aliases": ["holland"],
+      "aliases": ["holland", "the netherlands"],
       "tier": "offindex"
     },
     {
@@ -104,10 +100,6 @@
     },
     {
       "display": "South Africa",
-      "tier": "offindex"
-    },
-    {
-      "display": "Singapore",
       "tier": "offindex"
     },
     {
@@ -150,7 +142,8 @@
     },
     {
       "display": "Ireland",
-      "tier": "edge"
+      "tier": "edge",
+      "noFuzzy": true
     },
     {
       "display": "Austria",
@@ -231,7 +224,7 @@
     },
     {
       "display": "United Arab Emirates",
-      "aliases": ["uae", "emirates"],
+      "aliases": ["uae", "emirates", "dubai", "abu dhabi"],
       "tier": "edge"
     },
     {
@@ -243,10 +236,74 @@
       "tier": "edge"
     },
     {
+      "display": "Hungary",
+      "tier": "edge"
+    },
+    {
+      "display": "Czech Republic",
+      "aliases": ["czechia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Iceland",
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Luxembourg",
+      "tier": "edge"
+    },
+    {
+      "display": "Romania",
+      "tier": "edge"
+    },
+    {
+      "display": "Croatia",
+      "tier": "edge"
+    },
+    {
+      "display": "Ukraine",
+      "tier": "edge"
+    },
+    {
+      "display": "Iran",
+      "tier": "edge"
+    },
+    {
+      "display": "Morocco",
+      "tier": "edge"
+    },
+    {
+      "display": "Bangladesh",
+      "tier": "edge"
+    },
+    {
+      "display": "Sri Lanka",
+      "tier": "edge"
+    },
+    {
+      "display": "Jamaica",
+      "tier": "edge"
+    },
+    {
+      "display": "Venezuela",
+      "tier": "edge"
+    },
+    {
+      "display": "Ghana",
+      "tier": "edge"
+    },
+    {
       "display": "Laos",
       "aliases": ["lao", "lao pdr"],
       "tier": "fattail",
       "fact": "Its stock exchange opened on 11 January 2011 with just two listed companies."
+    },
+    {
+      "display": "Bhutan"
+    },
+    {
+      "display": "Mongolia"
     }
   ],
   "tail": [
@@ -258,7 +315,6 @@
     "Azerbaijan",
     "Bahamas",
     "Bahrain",
-    "Bangladesh",
     "Barbados",
     "Belarus",
     "Benin",
@@ -274,9 +330,7 @@
     "Chad",
     "Costa Rica",
     "Côte d'Ivoire|ivory coast",
-    "Croatia",
     "Cyprus",
-    "Czech Republic|czechia",
     "Dominica",
     "Dominican Republic",
     "Ecuador",
@@ -288,17 +342,12 @@
     "Fiji",
     "Gabon",
     "Georgia",
-    "Ghana",
     "Grenada",
     "Guatemala",
     "Guinea-Bissau",
     "Guyana",
     "Honduras",
-    "Hungary",
-    "Iceland",
-    "Iran",
     "Iraq",
-    "Jamaica",
     "Jordan",
     "Kazakhstan",
     "Kyrgyzstan",
@@ -307,7 +356,6 @@
     "Lesotho",
     "Libya",
     "Lithuania",
-    "Luxembourg",
     "Malawi",
     "Maldives",
     "Mali",
@@ -315,7 +363,6 @@
     "Mauritius",
     "Moldova",
     "Montenegro",
-    "Morocco",
     "Mozambique",
     "Myanmar|burma",
     "Namibia",
@@ -329,7 +376,6 @@
     "Papua New Guinea|png",
     "Paraguay",
     "Republic of the Congo|congo|congo brazzaville",
-    "Romania",
     "Rwanda",
     "Saint Kitts and Nevis|st kitts and nevis|saint kitts|st kitts",
     "Saint Lucia|st lucia",
@@ -340,7 +386,6 @@
     "Slovakia",
     "Slovenia",
     "Somalia",
-    "Sri Lanka",
     "Sudan",
     "Suriname",
     "Syria",
@@ -350,10 +395,8 @@
     "Trinidad and Tobago|trinidad",
     "Tunisia",
     "Uganda",
-    "Ukraine",
     "Uruguay",
     "Uzbekistan",
-    "Venezuela",
     "Zambia",
     "Zimbabwe"
   ],

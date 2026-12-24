@@ -19,17 +19,17 @@
   "answers": [
     {
       "display": "Market order",
-      "aliases": ["market", "mkt", "at market"],
+      "aliases": ["market", "mkt", "at market", "buy at market", "sell at market", "market buy", "market sell"],
       "tier": "consensus"
     },
     {
       "display": "Limit order",
-      "aliases": ["limit", "lmt"],
+      "aliases": ["limit", "lmt", "limit buy", "limit sell", "limits"],
       "tier": "consensus"
     },
     {
       "display": "Stop order",
-      "aliases": ["stop", "stop loss", "stoploss", "stp", "stop market"],
+      "aliases": ["stop", "stop loss", "stp", "stop market", "sl", "stop-loss order"],
       "tier": "consensus"
     },
     {
@@ -39,12 +39,30 @@
     },
     {
       "display": "Trailing stop",
-      "aliases": ["trailing", "trailing stop loss", "trailing market"],
+      "aliases": [
+        "trailing",
+        "trailing stop loss",
+        "trailing market",
+        "trailing stop order",
+        "tsl",
+        "trail",
+        "trail stop"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Buy order",
+      "aliases": ["buy", "purchase order", "buy long"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sell order",
+      "aliases": ["sell"],
       "tier": "consensus"
     },
     {
       "display": "Fill or kill",
-      "aliases": ["fok"],
+      "aliases": ["fok", "kill or fill"],
       "tier": "crowded"
     },
     {
@@ -54,7 +72,16 @@
     },
     {
       "display": "Good till cancelled",
-      "aliases": ["gtc", "good til canceled", "good until cancelled", "good till canceled", "good til cancelled"],
+      "aliases": [
+        "gtc",
+        "good til canceled",
+        "good until cancelled",
+        "good till canceled",
+        "good til cancelled",
+        "good till cancel",
+        "good til cancel",
+        "good until canceled"
+      ],
       "tier": "offindex"
     },
     {
@@ -64,7 +91,7 @@
     },
     {
       "display": "Day order",
-      "aliases": ["day", "good for day", "gfd", "good for the day"],
+      "aliases": ["day", "good for day", "gfd", "good for the day", "today only", "day only"],
       "tier": "offindex"
     },
     {
@@ -84,7 +111,14 @@
     },
     {
       "display": "One cancels other",
-      "aliases": ["oco", "one cancels the other", "one cancels all", "oca"],
+      "aliases": [
+        "oco",
+        "one cancels the other",
+        "one cancels all",
+        "oca",
+        "one cancels the other order",
+        "one cancels another"
+      ],
       "tier": "offindex"
     },
     {
@@ -98,13 +132,53 @@
       "tier": "offindex"
     },
     {
+      "display": "Good till date",
+      "aliases": ["gtd", "good til date", "good till time", "good til time", "gtt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bracket order",
+      "aliases": ["bracket", "bracket oco"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Conditional order",
+      "aliases": ["conditional", "contingent order", "contingent", "alert order", "if then order"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buy stop",
+      "aliases": ["buy stop order"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buy limit",
+      "aliases": ["buy limit order"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sell short",
+      "aliases": ["short", "short sale", "short sell", "short order", "short selling", "shorting"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buy to cover",
+      "aliases": ["cover", "buy cover"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Take profit",
+      "aliases": ["take-profit order", "tp", "profit target", "profit taker"],
+      "tier": "offindex"
+    },
+    {
       "display": "Trailing stop limit",
       "aliases": ["trailing limit"],
       "tier": "edge"
     },
     {
       "display": "Limit on close",
-      "aliases": ["loc"],
+      "aliases": ["loc", "close limit"],
       "tier": "edge"
     },
     {
@@ -113,23 +187,8 @@
       "tier": "edge"
     },
     {
-      "display": "Good till date",
-      "aliases": ["gtd", "good til date", "good till time", "good til time", "gtt"],
-      "tier": "edge"
-    },
-    {
       "display": "One triggers other",
       "aliases": ["oto", "one sends other", "oso", "one triggers another"],
-      "tier": "edge"
-    },
-    {
-      "display": "Bracket order",
-      "aliases": ["bracket"],
-      "tier": "edge"
-    },
-    {
-      "display": "Conditional order",
-      "aliases": ["conditional", "contingent order", "contingent"],
       "tier": "edge"
     },
     {
@@ -143,23 +202,13 @@
       "tier": "edge"
     },
     {
-      "display": "Buy stop",
-      "aliases": ["buy stop order"],
-      "tier": "edge"
-    },
-    {
-      "display": "Buy limit",
-      "aliases": ["buy limit order"],
-      "tier": "edge"
-    },
-    {
       "display": "Pegged order",
       "aliases": ["peg", "pegged"],
       "tier": "edge"
     },
     {
       "display": "Midpoint peg",
-      "aliases": ["pegged to midpoint", "mid peg", "midpoint", "mid price", "midprice"],
+      "aliases": ["pegged to midpoint", "mid peg", "midpoint", "mid price"],
       "tier": "edge"
     },
     {
@@ -169,22 +218,11 @@
     },
     {
       "display": "Post-only",
-      "aliases": ["post only", "maker only", "add liquidity only", "alo"],
+      "aliases": ["maker only", "add liquidity only", "alo", "maker"],
       "tier": "edge"
     },
     {
       "display": "Reduce-only",
-      "aliases": ["reduce only"],
-      "tier": "edge"
-    },
-    {
-      "display": "Sell short",
-      "aliases": ["short", "short sale", "short sell", "short order"],
-      "tier": "edge"
-    },
-    {
-      "display": "Buy to cover",
-      "aliases": ["cover", "buy cover"],
       "tier": "edge"
     },
     {
@@ -198,15 +236,121 @@
       "tier": "edge"
     },
     {
-      "display": "Funari",
-      "aliases": ["funari order"],
-      "tier": "fattail",
-      "fact": "A Japanese order: a limit order that turns into a market-on-close order if it is still unfilled."
-    },
-    {
       "display": "Basket order",
       "aliases": ["basket"],
+      "tier": "edge",
       "noFuzzy": true
+    },
+    {
+      "display": "At the open",
+      "aliases": ["opg", "at the opening", "opening only"],
+      "tier": "edge"
+    },
+    {
+      "display": "At the close",
+      "aliases": ["closing order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Extended hours order",
+      "aliases": ["extended hours", "after hours", "pre-market"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sell stop",
+      "aliases": ["sell stop order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sell limit",
+      "aliases": ["sell limit order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Discretionary order",
+      "aliases": ["discretionary"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scale order",
+      "aliases": ["scale", "scale in", "scaled order", "ladder"],
+      "tier": "edge"
+    },
+    {
+      "display": "Block order",
+      "aliases": ["block", "block trade", "block trade order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spread order",
+      "aliases": ["spread", "combo", "combination order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Request for quote",
+      "aliases": ["rfq"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buy to open",
+      "aliases": ["bto"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sell to open",
+      "aliases": ["sto"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buy to close",
+      "aliases": ["btc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sell to close",
+      "aliases": ["stc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fractional order",
+      "aliases": ["fractional shares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Guaranteed stop",
+      "aliases": ["guaranteed stop loss", "gslo", "gsl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smart order routing",
+      "aliases": ["smart routing", "sor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Recurring order",
+      "aliases": ["recurring buy", "recurring investment", "dollar cost averaging", "dca", "auto invest"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sweep to fill",
+      "aliases": ["sweep", "sweep order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pairs order",
+      "aliases": ["pair trade", "pairs trade"],
+      "tier": "edge"
+    },
+    {
+      "display": "24/7 order",
+      "aliases": ["overnight order", "24/5 order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Funari",
+      "aliases": ["funari order", "funaris"],
+      "tier": "fattail",
+      "fact": "A Japanese order: a limit order that turns into a market-on-close order if it is still unfilled."
     },
     {
       "display": "Cross order",
@@ -218,49 +362,32 @@
     "Good after time|gat|good after date",
     "Good this week|gtw|good for week",
     "Good till month|gtm|good for month",
-    "At the open|opg|at the opening|opening only",
-    "At the close|closing order",
     "Auction order|auction|at auction",
-    "Extended hours order|extended hours|after hours|pre-market",
     "One triggers OCO|otoco",
-    "Sell stop|sell stop order",
-    "Sell limit|sell limit order",
     "Primary peg|relative|pegged to primary",
     "Market peg|pegged to market",
     "Pegged to benchmark|benchmark peg",
     "Pegged to stock",
-    "Discretionary order|discretionary",
     "Not held|market not held|nh",
     "Held order|held",
     "Minimum quantity|min qty|minimum fill",
     "Market to limit|mtl",
     "Market with protection|protected market",
     "Stop with protection",
-    "Sweep to fill|sweep|sweep order",
     "Intermarket sweep order|iso|intermarket sweep",
     "Box top",
     "Snap to market|snap",
     "Snap to midpoint",
     "Snap to primary",
     "Volatility order|vol order",
-    "Scale order|scale|scale in|scaled order|ladder",
-    "Block order|block|block trade",
-    "Spread order|spread|combo|combination order",
-    "Pairs order|pair trade|pairs trade",
-    "Request for quote|rfq",
     "Negotiated order|negotiated",
-    "Buy to open|bto",
-    "Sell to open|sto",
-    "Buy to close|btc",
-    "Sell to close|stc",
     "Do not reduce|dnr",
     "Do not increase|dni",
     "Cancel and replace|cancel replace|modify",
-    "Fractional order|fractional shares",
     "Notional order|notional|dollar based order",
     "Arrival price|arrival",
     "Adaptive algo|adaptive",
-    "Accumulate distribute|accumulate/distribute|accumulate and distribute",
+    "Accumulate distribute|accumulate and distribute",
     "Close price algo|close price",
     "Dark ice",
     "Minimise impact|minimize impact|minimal impact",
@@ -272,7 +399,22 @@
     "Retail price improvement|rpi",
     "Attached order|attached",
     "Delta hedge order|delta hedge",
-    "Beta hedge"
+    "Beta hedge",
+    "Good till crossing|gtx",
+    "Directed order|direct routing",
+    "Pegged to best|peg best|best peg",
+    "Trailing market if touched",
+    "Trailing limit if touched",
+    "Uptick order|uptick only|plus tick",
+    "Exchange for physical|efp",
+    "Hidden stop|mental stop|soft stop",
+    "Grid order|grid trading",
+    "Chase limit order|chase limit",
+    "Give-up order|give up",
+    "Cabinet order|cab",
+    "Good for auction|gfa|good till auction",
+    "If-done order|if done|ifd",
+    "At best order|at best"
   ],
   "ambiguous": [],
   "notes": "Head ranked by how commonly broker platforms offer them. Fat Tail sources: https://www.interactivebrokers.com.au/en/trading/orders/funari.php https://help.tradestation.com/09_05/monex/eng/tradestationhelp/ob_definitions/place_funari_orders_jpeq.htm"

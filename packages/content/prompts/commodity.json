@@ -23,12 +23,23 @@
   "answers": [
     {
       "display": "Gold",
-      "aliases": ["xau"],
+      "aliases": ["xau", "gold bullion"],
       "tier": "consensus"
     },
     {
       "display": "Crude oil",
-      "aliases": ["oil", "crude", "petroleum", "brent", "brent crude", "wti", "wti crude", "west texas intermediate"],
+      "aliases": [
+        "oil",
+        "crude",
+        "petroleum",
+        "brent",
+        "brent crude",
+        "wti",
+        "wti crude",
+        "west texas intermediate",
+        "light sweet crude",
+        "sour crude"
+      ],
       "tier": "consensus"
     },
     {
@@ -63,17 +74,17 @@
     },
     {
       "display": "Orange juice",
-      "aliases": ["oj", "frozen concentrated orange juice", "fcoj"],
+      "aliases": ["oj", "frozen concentrated orange juice", "fcoj", "orange", "oranges"],
       "tier": "crowded"
     },
     {
       "display": "Hogs",
-      "aliases": ["lean hogs", "pigs", "live hogs", "pork", "pork bellies", "pork cutout"],
+      "aliases": ["lean hogs", "pigs", "live hogs", "pork", "pork bellies", "pork cutout", "pig", "lean hog", "bacon"],
       "tier": "crowded"
     },
     {
       "display": "Soybeans",
-      "aliases": ["soya", "soya beans", "soy"],
+      "aliases": ["soya", "soya beans", "soy", "beans", "soybean"],
       "tier": "offindex"
     },
     {
@@ -116,7 +127,7 @@
     },
     {
       "display": "Cattle",
-      "aliases": ["live cattle", "feeder cattle", "beef"],
+      "aliases": ["live cattle", "feeder cattle", "beef", "cows", "cow", "livestock"],
       "tier": "offindex"
     },
     {
@@ -131,7 +142,8 @@
     },
     {
       "display": "Iron ore",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["iron"]
     },
     {
       "display": "Rice",
@@ -140,7 +152,7 @@
     },
     {
       "display": "Lumber",
-      "aliases": ["timber", "wood"],
+      "aliases": ["timber", "wood", "random length lumber"],
       "tier": "offindex"
     },
     {
@@ -205,7 +217,7 @@
     },
     {
       "display": "Steel",
-      "aliases": ["hot rolled coil", "hrc", "hot-rolled coil"],
+      "aliases": ["hot rolled coil", "hrc", "hot-rolled coil", "hot rolled steel"],
       "tier": "edge"
     },
     {
@@ -225,7 +237,7 @@
     },
     {
       "display": "Milk",
-      "aliases": ["class iii milk"],
+      "aliases": ["class iii milk", "class iv milk", "liquid milk"],
       "tier": "edge"
     },
     {
@@ -242,21 +254,36 @@
       "tier": "edge"
     },
     {
-      "display": "Wool",
-      "tier": "edge"
-    },
-    {
       "display": "Barley",
-      "tier": "edge"
-    },
-    {
-      "display": "Potatoes",
-      "aliases": ["potato"],
       "tier": "edge"
     },
     {
       "display": "Water",
       "aliases": ["california water"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gasoil",
+      "aliases": ["diesel", "gas oil", "low sulphur gasoil", "low sulfur gas oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jet fuel",
+      "aliases": ["kerosene", "jet kerosene"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fuel oil",
+      "aliases": ["bunker fuel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peanuts",
+      "aliases": ["peanut", "groundnut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Salmon",
       "tier": "edge"
     },
     {
@@ -293,9 +320,6 @@
     "Wire rod",
     "Alumina",
     "Aluminium alloy|aluminum alloy",
-    "Gasoil|diesel|gas oil|low sulphur gasoil|low sulfur gas oil",
-    "Jet fuel|kerosene|jet kerosene",
-    "Fuel oil|bunker fuel",
     "Bitumen|asphalt",
     "Butane",
     "Ethane",
@@ -306,13 +330,11 @@
     "Skim milk powder|nonfat dry milk|non-fat dry milk|milk powder",
     "Whole milk powder",
     "Anhydrous milk fat|milk fat",
-    "Salmon",
     "Cotton yarn",
     "Polyester fibre|polyester|polyester staple fiber|polyester staple fibre",
     "Sorghum|milo",
     "Sunflower seeds|sunflower",
     "Jujube|red dates|chinese dates|jujubes|dates",
-    "Peanuts|peanut|groundnut",
     "Adzuki beans|azuki beans|red beans|adzuki",
     "Black pepper|pepper",
     "Cardamom",
@@ -332,7 +354,7 @@
     "Glass|flat glass",
     "Soda ash|sodium carbonate",
     "Caustic soda|sodium hydroxide|lye",
-    "Urea",
+    "Urea|fertilizer|fertiliser",
     "Diammonium phosphate|dap",
     "Urea ammonium nitrate|uan",
     "Ethylene glycol|meg",
@@ -346,8 +368,15 @@
     "Silicon|industrial silicon|silicon metal",
     "Polysilicon",
     "Ferrosilicon",
-    "Silicomanganese|manganese|manganese silicon"
+    "Silicomanganese|manganese|manganese silicon",
+    "Isabgol|psyllium|psyllium husk",
+    "Sesame seed|sesame",
+    "Castor oil",
+    "Yellow peas|peas",
+    "Pearl millet|millet|bajra",
+    "Used cooking oil|uco|cooking oil",
+    "Biodiesel|fame biodiesel"
   ],
   "ambiguous": [],
-  "notes": "Head ranked by traded volume and familiarity. 'Pork bellies' is an alias of Hogs (pork); the bellies contract itself is delisted. Onions, tea, rhodium and honey are excluded (no listed contract found). Fat Tail sources: https://www.chinadaily.com.cn/a/201712/22/WS5a3cbffea31008cf16da2ed5.html https://news.cgtn.com/news/7951444e33637a6333566d54/index.html"
+  "notes": "Head ranked by traded volume and familiarity. 'Pork bellies' is an alias of Hogs (pork); the bellies contract itself is delisted. Onions, tea, rhodium, diamonds and honey are excluded (no listed contract found). Potatoes (EEX delisted the contract in 2026) and wool (ASX delisted it in 2013) were removed. Sulphur and ammonium sulphate (listed January 2027) are out. Fat Tail sources: https://www.chinadaily.com.cn/a/201712/22/WS5a3cbffea31008cf16da2ed5.html https://news.cgtn.com/news/7951444e33637a6333566d54/index.html"
 }
