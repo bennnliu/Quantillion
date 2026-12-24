@@ -1,10 +1,10 @@
 import { PROFIT_PER_FLOOR, TIERS, type TierId } from '@quantillion/shared';
-import { Pen, type InkPath } from './pen';
-import { clamp, pick, range, stream, type Rng } from './rng';
+import { type InkPath, Pen } from './pen';
+import { clamp, pick, type Rng, range, stream } from './rng';
 
 export type Lod = 1 | 2 | 3;
 /** Height of the Fat Tail spire above its roof, in dollars of the axis. It never counts. */
-export const SPIRE_RISE = 250;
+export const SPIRE_RISE = 190;
 /** Lifts of open scaffold above a Crowded Trade tower. A tier cue, never a score. */
 export const SCAFFOLD_LIFTS = 3;
 /** Height of one lift in storeys. Not a whole storey, so the scaffold never stops on the $300 datum. */

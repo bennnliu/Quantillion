@@ -29,7 +29,17 @@
     },
     {
       "display": "Stop order",
-      "aliases": ["stop", "stop loss", "stp", "stop market", "sl", "stop-loss order"],
+      "aliases": [
+        "stop",
+        "stop loss",
+        "stp",
+        "stop market",
+        "sl",
+        "stop-loss order",
+        "sl-m",
+        "slm",
+        "stop loss market"
+      ],
       "tier": "consensus"
     },
     {
@@ -133,7 +143,7 @@
     },
     {
       "display": "Good till date",
-      "aliases": ["gtd", "good til date", "good till time", "good til time", "gtt"],
+      "aliases": ["gtd", "good til date", "good till time", "good til time"],
       "tier": "offindex"
     },
     {
@@ -227,7 +237,7 @@
     },
     {
       "display": "Participation of volume",
-      "aliases": ["pov", "percentage of volume", "percent of volume", "participate", "participation"],
+      "aliases": ["pov", "percentage of volume", "percent of volume", "participation"],
       "tier": "edge"
     },
     {
@@ -393,12 +403,12 @@
     "Good after time|gat|good after date",
     "Good till month|gtm|good for month",
     "One triggers OCO|otoco",
-    "Primary peg|relative|pegged to primary",
+    "Primary peg|pegged to primary",
     "Market peg|pegged to market",
     "Pegged to benchmark|benchmark peg",
     "Pegged to stock",
     "Not held|market not held|nh",
-    "Held order|held",
+    "Held order",
     "Minimum quantity|min qty|minimum fill",
     "Market with protection|protected market",
     "Stop with protection",
@@ -407,12 +417,12 @@
     "Snap to midpoint",
     "Snap to primary",
     "Volatility order|vol order",
-    "Negotiated order|negotiated",
+    "Negotiated order",
     "Do not reduce|dnr",
     "Do not increase|dni",
-    "Cancel and replace|cancel replace|modify",
+    "Cancel and replace|cancel replace",
     "Notional order|notional|dollar based order",
-    "Adaptive algo|adaptive",
+    "Adaptive algo",
     "Accumulate distribute|accumulate and distribute",
     "Close price algo|close price",
     "Dark ice",
@@ -422,7 +432,7 @@
     "Liquidity seeking|liquidity seeker",
     "Dark sweep|dark pool order|dark order",
     "Retail price improvement|rpi",
-    "Attached order|attached",
+    "Attached order",
     "Delta hedge order|delta hedge",
     "Beta hedge",
     "Good till crossing|gtx",
@@ -436,10 +446,13 @@
     "Grid order|grid trading",
     "Chase limit order|chase limit",
     "Give-up order|give up",
-    "Cabinet order|cab",
+    "Cabinet order",
     "Good for auction|gfa|good till auction",
     "If-done order|if done|ifd",
-    "At best order|at best"
+    "At best order|at best",
+    "Good till triggered|gtt|good till trigger",
+    "Cover order",
+    "After market order|amo|aftermarket order"
   ],
   "ambiguous": [],
   "notes": "Head ranked by how commonly broker platforms offer them. Fat Tail sources: https://www.interactivebrokers.com.au/en/trading/orders/funari.php https://help.tradestation.com/09_05/monex/eng/tradestationhelp/ob_definitions/place_funari_orders_jpeq.htm"

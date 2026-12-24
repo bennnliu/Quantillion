@@ -1,11 +1,14 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import type { Page } from '@playwright/test';
-import { recordRequests } from '../helpers/game';
-import { expect, QUICK, test } from '../helpers/test';
+import { Game, recordRequests } from '../helpers/game';
+import { expect, HELD, test } from '../helpers/test';
 
-test.use({ serverOptions: { ...QUICK, countdownMs: 2_000 } });
+test.use({ serverOptions: HELD });
+test.beforeEach(async ({ page }) => page.clock.install());
 
 async function audit(page: Page, state: string): Promise<void> {
+  // Half-faded text would be measured at the wrong contrast.
+  await new Game(page).settled();
   // The cast: axe carries the types of an older Playwright.
   const { violations } = await new AxeBuilder({ page: page as never }).analyze();
   const found = violations
@@ -22,7 +25,7 @@ for (const [device, viewport] of [
   test.describe(device, () => {
     test.use({ viewport });
 
-    test(`10a. axe: from the landing page to a verdict (${device})`, async ({ page, game }) => {
+    test(`10a. axe: from the landing page to a verdict (${device})`, async ({ page, game, server }) => {
       await game.openLanding();
       await audit(page, 'landing');
       await game.helpButton.click();
@@ -32,6 +35,7 @@ for (const [device, viewport] of [
       await game.startButton.click();
       await expect(page.getByText(/clock starts in/i)).toBeVisible();
       await audit(page, 'countdown');
+      await game.skipCountdown(server);
       await game.running(0);
       await audit(page, 'round');
       await game.say('zebra');
@@ -42,21 +46,20 @@ for (const [device, viewport] of [
       await audit(page, 'suggestion');
       await page.keyboard.press('Enter');
       await expect(game.nextButton).toBeVisible();
-      await page.waitForTimeout(300);
       await audit(page, 'verdict');
     });
 
-    test(`10b. axe: choices, fact, results and all answers (${device})`, async ({ page, game }) => {
+    test(`10b. axe: choices, fact, results and all answers (${device})`, async ({ page, game, server }) => {
       await game.seed(['Red', 'Python']);
       await game.open();
       await game.advance();
+      await game.skipCountdown(server);
       await game.running(2);
       await game.say('Morgan');
       await expect(page.getByRole('button', { name: 'JPMorgan Chase' })).toBeVisible();
       await audit(page, 'ambiguous');
       await game.say('Monte Paschi');
       await expect(game.nextButton).toBeVisible();
-      await page.waitForTimeout(300);
       await audit(page, 'Fat Tail verdict');
       await game.seed(['Zeta', 'Hafnium', 'Dragon fruit', null]);
       await page.reload();
@@ -80,7 +83,7 @@ test('10c. axe: no connection', async ({ page, game, problems }) => {
   await audit(page, 'first load failed');
 });
 
-test('10d. focus after every transition, and the tab order', async ({ page, game }) => {
+test('10d. focus after every transition, and the tab order', async ({ page, game, server }) => {
   const { keyboard } = page;
   await game.openLanding();
   await expect(game.startButton).toBeFocused();
@@ -102,6 +105,7 @@ test('10d. focus after every transition, and the tab order', async ({ page, game
   await keyboard.press('Space');
   await expect(page.getByText(/clock starts in/i)).toBeVisible();
   await expect(game.input).toBeFocused();
+  await game.skipCountdown(server);
   await game.running(0);
   await expect(game.input).toBeFocused();
   // ? is a character here.
@@ -125,6 +129,7 @@ test('10d. focus after every transition, and the tab order', async ({ page, game
   await keyboard.press('Space');
   if (await game.verdict.isVisible()) await keyboard.press('Space');
   await expect(game.input).toBeFocused();
+  await game.skipCountdown(server);
   await game.running(1);
   expect(requests).toHaveLength(1);
 
@@ -148,8 +153,11 @@ test('10d. focus after every transition, and the tab order', async ({ page, game
   await expect(firstRow).toBeFocused();
 });
 
-test('10e. what a screen reader hears', async ({ page, game }) => {
-  await game.begin();
+test('10e. what a screen reader hears', async ({ page, game, server }) => {
+  await game.openLanding();
+  await page.keyboard.press('Enter');
+  await game.skipCountdown(server);
+  await game.running(0);
   await expect(game.input).toHaveAccessibleDescription('');
   await game.say('zebra');
   await expect(game.input).toHaveAccessibleDescription(/^“\s?zebra\s?” is not on this sheet\. Try another\.$/);

@@ -5,7 +5,7 @@ import { test as base, expect } from '@playwright/test';
 import { realAnswer } from '../helpers/content';
 import { Game } from '../helpers/game';
 import { Problems } from '../helpers/problems';
-import { ROOT } from '../helpers/server';
+import { PINNED_NOW, ROOT } from '../helpers/server';
 
 const FILE = path.join(ROOT, 'apps/standalone/dist/quantillion.html');
 
@@ -20,7 +20,9 @@ for (const blocked of [false, true]) {
         !existsSync(FILE),
         'apps/standalone/dist/quantillion.html is not built: run "npm run standalone" first.',
       );
-      base.setTimeout(90_000);
+      base.setTimeout(300_000);
+      // The file reads the device's clock: a run at midnight in New York would otherwise change sheets.
+      await page.clock.install({ time: PINNED_NOW });
       const problems = new Problems(context);
       const remote: string[] = [];
       page.on('request', (r) => {

@@ -5,7 +5,7 @@
     align-items: center;
     gap: 16px;
     width: 100%;
-    height: var(--status-h);
+    min-height: var(--status-h);
     /* Clears the drafted lines around the strip: it sits above on desktop, below on phones. */
     padding-top: 12px;
     font: 400 15px / 20px var(--mono);

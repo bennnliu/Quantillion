@@ -5,6 +5,8 @@
  */
 .stage-page {
   display: grid;
+  /* Never wider than the window, whatever stands in it. */
+  grid-template-columns: minmax(0, 1fr);
   min-height: 100dvh;
   overflow-x: clip;
 }
@@ -15,6 +17,9 @@
   /* Tops, from the upper edge of the visual viewport. */
   --sky-y: calc(var(--vvh) - var(--sky-b) - var(--sky-h));
   --fs-max: 26px;
+  /* The message row, and what its text needs if a reader has spaced it out (useRowHeights). */
+  --row-h: max(var(--status-h), var(--row-need, 0px));
+  --foot-h: max(44px, var(--foot-need, 0px) + 12px);
   position: relative;
   height: var(--vvh);
   transform: translateY(var(--vvt));
@@ -42,7 +47,7 @@
   --sky-h: var(--sky-fill-h);
   --sky-w: var(--sky-fill-w);
   --sky-gap: 10px;
-  --strip-y: calc(var(--sky-y) - var(--sky-gap) - var(--status-h) - var(--strip-h));
+  --strip-y: calc(var(--sky-y) - var(--sky-gap) - var(--row-h) - var(--strip-h));
   --lead-y: calc(var(--progress-y) + var(--progress-h));
   --timer-h: 46px;
   --status-y: calc(var(--strip-y) + var(--strip-h));
@@ -103,13 +108,13 @@
   --progress-y: 56px;
   --progress-h: 32px;
   --lead-gap: 10px;
-  --end: calc(44px + env(safe-area-inset-bottom));
+  --end: calc(var(--foot-h) + env(safe-area-inset-bottom));
   --strip-y: calc(var(--vvh) - var(--end) - var(--strip-h));
-  --status-y: calc(var(--strip-y) - var(--status-h) - 8px);
+  --status-y: calc(var(--strip-y) - var(--row-h) - 8px);
   --sky-w: 100vw;
   /* The drawing takes what the longest prompt leaves, so a short one stands in an even margin, not over a hole. */
   --sky-h: clamp(150px, var(--vvh) - 520px, 460px);
-  --sky-b: calc(var(--end) + var(--strip-h) + var(--status-h) + 8px);
+  --sky-b: calc(var(--end) + var(--strip-h) + var(--row-h) + 8px);
   --fs-max: 32px;
   --fs-scope: 14px;
   --lh-scope: 20px;
@@ -136,10 +141,10 @@
   --status-h: 66px;
   --lead-gap: 5px;
   --strip-y: calc(var(--vvh) - 10px - var(--strip-h));
-  --status-y: calc(var(--strip-y) - var(--status-h) - 6px);
+  --status-y: calc(var(--strip-y) - var(--row-h) - 6px);
   --sky-w: min(560px, 100vw);
   --sky-h: 56px;
-  --sky-b: calc(20px + var(--strip-h) + var(--status-h));
+  --sky-b: calc(20px + var(--strip-h) + var(--row-h));
   --lead-y: 40px;
   --timer-h: 30px;
   --reveal-foot: 64px;
@@ -176,8 +181,8 @@
   --timer-h: 0px;
   --status-h: 62px;
   --strip-h: 48px;
-  --sky-b: calc(12px + var(--strip-h) + var(--status-h));
-  --status-y: calc(var(--strip-y) - var(--status-h) - 4px);
+  --sky-b: calc(12px + var(--strip-h) + var(--row-h));
+  --status-y: calc(var(--strip-y) - var(--row-h) - 4px);
   --strip-y: calc(var(--vvh) - 8px - var(--strip-h));
 }
 /* Landing has neither progress nor clock: its text may use their rows. */
@@ -199,12 +204,10 @@
 .stage[data-screen="landing"][data-layout="keyboard"] {
   --head-h: 52px;
   --status-h: 40px;
-  --sky-h: max(0px, var(--vvh) - 354px);
-}
-.stage[data-screen="landing"][data-tiny] {
   --sky-h: 0px;
 }
-.stage[data-screen="landing"][data-tiny] .stage-sky {
+/* Upright and this low, the words and the prices need the whole sheet. */
+.stage[data-screen="landing"][data-layout="keyboard"]:not([data-split]) .stage-sky {
   visibility: hidden;
 }
 .stage[data-screen="landing"][data-bar] {
@@ -212,8 +215,15 @@
   --status-h: 20px;
 }
 .stage[data-screen="landing"][data-split] {
-  --sky-h: calc(var(--vvh) - var(--strip-h) - var(--head-h) - 28px);
-  --sky-b: calc(18px + var(--strip-h));
+  --sky-h: calc(var(--strip-y) - var(--head-h) - 10px);
+  --sky-b: calc(var(--vvh) - var(--strip-y) + 8px);
+}
+/* A sideways phone keeps the last line of the sheet, a shorter one. */
+@media (min-height: 350px) {
+  .stage[data-screen="landing"][data-split] {
+    --foot-h: max(32px, var(--foot-need, 0px) + 8px);
+    --strip-y: calc(var(--vvh) - var(--foot-h) - 8px - var(--strip-h));
+  }
 }
 .stage[data-screen="results"]:not([data-layout="wide"]) {
   --sky-h: 220px;
@@ -221,13 +231,13 @@
 /* The reveal lifts the strip to make room for the verdict below it. */
 .stage[data-screen="reveal"] {
   --strip-y: calc(var(--progress-y) + var(--progress-h) + var(--question-h));
-  --question-h: 38px;
+  --question-h: max(38px, var(--question-need, 0px) + 6px);
 }
 .stage[data-screen="reveal"][data-short] {
-  --question-h: 32px;
+  --question-h: max(32px, var(--question-need, 0px) + 6px);
 }
 .stage[data-screen="reveal"]:not([data-layout="wide"]) {
-  --question-h: 44px;
+  --question-h: max(44px, var(--question-need, 0px) + 6px);
   --sky-h: 56px;
   --sky-b: var(--reveal-foot);
 }
@@ -242,6 +252,11 @@
     font-size: 15px;
     line-height: 16px;
   }
+}
+
+/* Where the verdict ends: the scale (32 px) and its words, which stand under the strip. */
+.stage[data-screen="reveal"][data-layout="wide"] {
+  --words-end: calc(var(--strip-y) + var(--strip-h) + 32px + var(--words-need, 0px));
 }
 
 /* ---------- Slots ---------- */
@@ -319,22 +334,6 @@
 .stage-timer {
   top: calc(var(--strip-y) - var(--timer-h));
 }
-.stage-massing {
-  position: absolute;
-  inset: 0;
-  left: 50%;
-  width: min(100%, 1200px);
-  translate: -50% 0;
-  animation: massing-in 700ms var(--ease) both;
-}
-.stage-massing svg {
-  overflow: visible;
-}
-@keyframes massing-in {
-  from {
-    opacity: 0;
-  }
-}
 
 /* Every line of a prompt is shown: the block takes the first size of this ladder that fits its row (useFit). */
 .stage-lead {
@@ -383,7 +382,7 @@
 .stage-under {
   z-index: 1;
   top: var(--status-y);
-  height: var(--status-h);
+  height: var(--row-h);
 }
 .stage-under {
   display: flex;
@@ -412,6 +411,9 @@
   text-wrap: balance;
   color: var(--ink-2);
 }
+.stage-question > span {
+  display: block;
+}
 .stage-reveal {
   z-index: 1;
   top: calc(var(--strip-y) + var(--strip-h));
@@ -427,6 +429,10 @@
   top: var(--status-y);
 }
 .stage-banner:has(.q-banner) ~ .stage-under {
+  visibility: hidden;
+}
+/* A low phone: no half line of the scope above the banner. */
+.stage[data-low]:not([data-layout="wide"]):has(.stage-banner .q-btn) .t-scope {
   visibility: hidden;
 }
 /* On phones it stands on the strip and grows upwards, clear of the frame drawn round it. */
@@ -458,7 +464,7 @@
 @media (min-width: 1240px) {
   .stage[data-screen="results"][data-layout="wide"] .stage-banner:has(.q-banner) {
     align-self: center;
-    width: 500px;
+    width: min(500px, 36vw);
     height: 0;
     margin-block: -54px 54px;
   }
@@ -475,12 +481,28 @@
 .stage[data-layout="wide"]:is([data-screen="round"], [data-screen="landing"]) .stage-banner {
   margin-top: 12px;
 }
+/* Between the strip and the highest roof label. */
+.stage[data-layout="wide"][data-screen="round"] .stage-banner .q-banner {
+  min-height: 44px;
+  padding-block: 0;
+}
+.stage[data-layout="wide"][data-screen="round"] .stage-banner {
+  margin-top: 8px;
+}
 .stage[data-layout="wide"][data-short]:is([data-screen="round"], [data-screen="landing"]) .stage-banner {
   margin-top: 8px;
 }
 .stage[data-layout="wide"][data-short] .stage-banner .q-banner {
   min-height: 44px;
   padding-block: 3px;
+}
+/* Little room between the strip and the labels: a button needs all of it. */
+.stage[data-layout="wide"][data-short][data-screen="round"] .stage-banner .q-banner {
+  min-height: 36px;
+  padding-block: 0;
+}
+.stage[data-layout="wide"][data-short][data-screen="round"] .stage-banner:has(.q-btn) {
+  margin-top: 0;
 }
 
 /* ---------- Phone: the clock follows the prompt, the strip stays at the thumb ---------- */
@@ -501,7 +523,7 @@
   top: calc(var(--status-y) - var(--timer-h));
 }
 .stage[data-screen="round"][data-split] {
-  --sky-b: calc(16px + var(--strip-h) + var(--status-h) + var(--timer-h));
+  --sky-b: calc(16px + var(--strip-h) + var(--row-h) + var(--timer-h));
 }
 .stage[data-screen="round"][data-split] .stage-lead {
   height: calc(var(--status-y) - var(--timer-h) - var(--lead-y));
@@ -516,7 +538,7 @@
   z-index: 1;
   top: 2px;
   left: 200px;
-  width: calc(100% - 200px - 72px);
+  width: calc(100% - 200px - 124px);
   margin-left: 0;
 }
 @media (max-width: 767.98px) {

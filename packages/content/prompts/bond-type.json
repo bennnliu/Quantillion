@@ -30,7 +30,6 @@
         "national bond",
         "sovereign debt",
         "government debt",
-        "federal",
         "federal bond",
         "gov"
       ],
@@ -137,21 +136,12 @@
     },
     {
       "display": "Floating-rate note",
-      "aliases": [
-        "floating",
-        "floating rate",
-        "floater",
-        "frn",
-        "variable rate",
-        "floating rate bond",
-        "floating bond"
-      ],
+      "aliases": ["floating rate", "floater", "frn", "variable rate", "floating rate bond", "floating bond"],
       "tier": "offindex"
     },
     {
       "display": "Fixed-rate bond",
       "aliases": [
-        "fixed",
         "fixed rate",
         "fixed coupon",
         "straight bond",
@@ -174,7 +164,6 @@
         "inflation protected",
         "inflation indexed",
         "treasury inflation protected securities",
-        "inflation",
         "real return bond",
         "index linked gilt"
       ],
@@ -187,7 +176,7 @@
     },
     {
       "display": "Sukuk",
-      "aliases": ["islamic bond"],
+      "aliases": ["islamic bond", "islamic"],
       "tier": "offindex"
     },
     {
@@ -209,7 +198,7 @@
     },
     {
       "display": "Agency bond",
-      "aliases": ["agency", "gse"],
+      "aliases": ["gse"],
       "tier": "offindex"
     },
     {
@@ -219,12 +208,10 @@
     },
     {
       "display": "Secured bond",
-      "aliases": ["secured"],
       "tier": "offindex"
     },
     {
       "display": "Revenue bond",
-      "aliases": ["revenue"],
       "tier": "offindex"
     },
     {
@@ -293,7 +280,6 @@
     },
     {
       "display": "Social bond",
-      "aliases": ["social"],
       "tier": "edge"
     },
     {
@@ -335,12 +321,10 @@
     },
     {
       "display": "Senior bond",
-      "aliases": ["senior"],
       "tier": "edge"
     },
     {
       "display": "Registered bond",
-      "aliases": ["registered"],
       "tier": "edge"
     },
     {
@@ -350,12 +334,11 @@
     },
     {
       "display": "Blue bond",
-      "aliases": ["blue"],
       "tier": "edge"
     },
     {
       "display": "Century bond",
-      "aliases": ["century", "100 year bond"],
+      "aliases": ["100 year bond"],
       "tier": "edge"
     },
     {
@@ -375,7 +358,6 @@
     },
     {
       "display": "Foreign bond",
-      "aliases": ["foreign"],
       "tier": "edge"
     },
     {
@@ -390,12 +372,11 @@
     },
     {
       "display": "Premium bond",
-      "aliases": ["premium", "ernie"],
+      "aliases": ["ernie"],
       "tier": "edge"
     },
     {
       "display": "Baby bond",
-      "aliases": ["baby"],
       "tier": "edge"
     },
     {
@@ -431,7 +412,6 @@
     },
     {
       "display": "Serial bond",
-      "aliases": ["serial"],
       "noFuzzy": true
     },
     {
@@ -454,7 +434,6 @@
     },
     {
       "display": "Bullet bond",
-      "aliases": ["bullet"],
       "tier": "edge"
     },
     {
@@ -469,7 +448,6 @@
     },
     {
       "display": "Climate bond",
-      "aliases": ["climate"],
       "tier": "edge"
     },
     {
@@ -479,7 +457,6 @@
     },
     {
       "display": "Infrastructure bond",
-      "aliases": ["infrastructure"],
       "tier": "edge"
     },
     {
@@ -501,19 +478,24 @@
       "display": "Local currency bond",
       "aliases": ["local currency"],
       "tier": "edge"
+    },
+    {
+      "display": "Sovereign Gold Bond",
+      "aliases": ["sgb", "sov gold bond", "gold sovereign bond"],
+      "tier": "edge"
     }
   ],
   "tail": [
     "Supranational bond|supranational|supra",
     "Sustainability-linked bond|sustainability linked|slb|kpi linked",
-    "Transition bond|transition",
+    "Transition bond",
     "Social impact bond|social impact|impact bond|pay for success|sib",
-    "Vaccine bond|vaccine",
-    "Gender bond|gender",
+    "Vaccine bond",
+    "Gender bond",
     "Orange bond",
     "Pandemic bond|pandemic",
     "Diaspora bond|diaspora",
-    "Death bond|death|life settlement bond",
+    "Death bond|life settlement bond",
     "Longevity bond|longevity",
     "Step-up bond|step up",
     "Payment-in-kind bond|pik|pik toggle|payment in kind",
@@ -521,19 +503,19 @@
     "Deep discount bond|deep discount",
     "Amortising bond|amortizing|amortising|amortizing bond",
     "Sinking fund bond|sinking fund",
-    "Term bond|term",
+    "Term bond",
     "Extendible bond|extendible|extendable",
     "Retractable bond|retractable",
     "Dual-currency bond|dual currency",
     "Reverse convertible|reverse convertible note",
     "Credit-linked note|credit linked|cln",
-    "Structured note|structured",
-    "Guaranteed bond|guaranteed",
-    "Income bond|income",
-    "Adjustment bond|adjustment",
+    "Structured note",
+    "Guaranteed bond",
+    "Income bond",
+    "Adjustment bond",
     "Equipment trust certificate|equipment trust",
     "Collateral trust bond|collateral trust",
-    "Global bond|global",
+    "Global bond",
     "Hard currency bond|hard currency",
     "Kauri bond|kauri",
     "Kimchi bond|kimchi",
@@ -563,25 +545,25 @@
     "Volcano bond|bitcoin bond",
     "GDP-linked bond|gdp linked|gdp warrant",
     "Commodity-linked bond|commodity linked|gold bond",
-    "Flower bond|flower",
+    "Flower bond",
     "Taxable municipal bond|taxable muni|taxable municipal",
-    "Insured bond|insured",
-    "School bond|school",
-    "Railroad bond|railroad|railway bond",
+    "Insured bond",
+    "School bond",
+    "Railroad bond|railway bond",
     "Residential mortgage-backed security|rmbs",
-    "Housing bond|housing",
+    "Housing bond",
     "Equity-linked bond|equity linked|bond with warrants",
     "Discount note",
     "Promissory note|promissory",
-    "Mortality bond|mortality",
-    "Nature bond|nature|biodiversity bond",
-    "Forest bond|forest",
+    "Mortality bond",
+    "Nature bond|biodiversity bond",
+    "Forest bond",
     "Bank bond|financial bond",
     "Non-callable bond|non callable|bullet non call",
-    "Development bond|development|world bank bond",
+    "Development bond|world bank bond",
     "First mortgage bond|first mortgage",
     "Accrual bond|accrual|z-bond",
-    "Improvement bond|improvement",
+    "Improvement bond",
     "Land grant bond|land grant",
     "Indian government bond|g-sec|gsec|india government bond",
     "China government bond|cgb|chinese government bond",
@@ -594,10 +576,9 @@
     "Water bond",
     "Retail bond",
     "Mini-bond",
-    "Swedish government bond|sgb",
+    "Swedish government bond",
     "Canada bond|government of canada bond|canadian government bond",
-    "Collateralized mortgage obligation|cmo",
-    "Airline bond"
+    "Collateralized mortgage obligation|cmo"
   ],
   "ambiguous": [],
   "notes": "Head ranked by how often the type appears in introductory fixed-income material. Fat Tail sources: https://www.worldbank.org/en/news/press-release/2022/03/23/wildlife-conservation-bond-boosts-south-africa-s-efforts-to-protect-black-rhinos-and-support-local-communities https://www.bloomberg.com/news/articles/2022-03-24/rhino-bond-is-sold-by-world-bank-in-first-issuance-of-its-kind Bail, surety and performance bonds are guarantees, not fixed income, so they are not accepted."

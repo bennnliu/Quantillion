@@ -42,7 +42,7 @@ export function stageMetrics(width: number, height: number): StageMetrics {
   const layout = height < 520 ? 'keyboard' : width < 768 ? 'phone' : 'wide';
   const keyboard = layout === 'keyboard';
   const split = keyboard && width >= SPLIT.width && height >= SPLIT.height;
-  // Narrow sheets have the title block in a row of its own.
+  // Narrow sheets have the title block in a row of its own; a little wider, the last caption has to end before it.
   const room = Math.min(height - (width < 1000 ? 544 : 500), height * 0.52);
   const zoom = Math.min(2, Math.max(1, Math.min(room / DRAWING.height, (width - 220) / 1040)));
   return {
@@ -54,7 +54,7 @@ export function stageMetrics(width: number, height: number): StageMetrics {
     tiny: keyboard && !split && height < TINY_BELOW,
     bar: height < BAR_BELOW,
     sky: {
-      width: Math.round(Math.min(DRAWING.width * zoom, width - (width < 1000 ? 64 : 220))),
+      width: Math.round(Math.min(DRAWING.width * zoom, width - (width < 1000 ? 64 : width < 1100 ? 264 : 220))),
       height: Math.round(Math.max(0, Math.min(room, DRAWING.height * zoom))),
       zoom: Math.round(zoom * 1000) / 1000,
     },
@@ -66,6 +66,35 @@ export function useStageLayout(): StageMetrics {
   const phone = useIsPhone();
   // The media query decides about 768 px, so that script and styles never disagree by a fraction.
   return stageMetrics(phone ? Math.min(width, 767) : Math.max(width, 768), height);
+}
+
+/**
+ * The rows for messages and for the foot of the sheet have a height of their own, which their usual texts fit. With a
+ * reader's own spacing a text can take more lines: then the row gives what is needed and the drawing makes way.
+ * [data-row] stands in the message row, [data-foot] in the last one, [data-question] above the answer of a reveal.
+ */
+export function useRowHeights(ref: RefObject<HTMLElement | null>): void {
+  useLayoutEffect(() => {
+    const stage = ref.current;
+    if (!stage) return;
+    const need = (selector: string, name: string) => {
+      const tallest = Math.max(0, ...rows(selector).map((el) => el.offsetHeight));
+      const value = `${tallest}px`;
+      if (stage.style.getPropertyValue(name) !== value) stage.style.setProperty(name, value);
+    };
+    const rows = (selector: string) => [...stage.querySelectorAll<HTMLElement>(selector)];
+    const read = () => {
+      need('[data-row]', '--row-need');
+      need('[data-foot] > *', '--foot-need');
+      need('[data-question]', '--question-need');
+      need('.rv-body', '--words-need');
+    };
+    read();
+    if (typeof ResizeObserver === 'undefined') return;
+    const watch = new ResizeObserver(read);
+    for (const el of rows('[data-row], [data-foot] > *, [data-question], .rv-body')) watch.observe(el);
+    return () => watch.disconnect();
+  });
 }
 
 /** Sizes in the ladder of `[data-fit]` in stage.css. */
@@ -98,10 +127,27 @@ export function useFit(ref: RefObject<HTMLElement | null>, text: string): void {
     const refit = () => live && measure();
     document.fonts?.ready.then(refit);
     document.fonts?.addEventListener?.('loadingdone', refit);
-    const watch = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(measure);
+    let frame = 0;
+    // Its lines change size too when a reader sets another spacing or size of type. A frame later, or the observer
+    // would answer to its own changes.
+    const again = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(refit);
+    };
+    let height = el.clientHeight;
+    const watch =
+      typeof ResizeObserver === 'undefined'
+        ? null
+        : new ResizeObserver(() => {
+            if (el.clientHeight === height) return again();
+            height = el.clientHeight;
+            measure();
+          });
     watch?.observe(el);
+    for (const child of el.children) watch?.observe(child);
     return () => {
       live = false;
+      cancelAnimationFrame(frame);
       document.fonts?.removeEventListener?.('loadingdone', refit);
       watch?.disconnect();
     };

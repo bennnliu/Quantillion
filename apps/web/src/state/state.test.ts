@@ -3,7 +3,7 @@ import { type AnswerRequest, nextResetAt } from '@quantillion/shared';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { type FakeOptions, FakeServer } from '../api/fake';
 import type { TransportRequest } from '../api/transport';
-import { GameController } from './controller';
+import { CLOSE_MARGIN_MS, GameController } from './controller';
 import { LAB_STATES, labOptions } from './lab';
 import { closingRequest, type GameState, initialState, modeOf, promptOf, reduce, resultOf, screenOf } from './machine';
 import { shareText } from './share';
@@ -41,6 +41,10 @@ async function boot(options: FakeOptions = {}) {
 /** A daily run in prompt 4, 10 s into the clock. */
 const inRound = (options: FakeOptions = {}) =>
   boot({ done: ['edge', 'none', 'consensus'], open: { elapsedMs: 10_000 }, ...options });
+
+/** The same, with options that the test changes later. */
+const inRoundWith = (options: FakeOptions) =>
+  boot(Object.assign(options, { done: ['edge', 'none', 'consensus'], open: { elapsedMs: 10_000 } }));
 
 async function type(game: GameController, text: string) {
   game.setInput(text);
@@ -208,7 +212,7 @@ describe('answering', () => {
     game.setInput('paris');
     game.submit();
     expect(state().input).toBe('');
-    await flush(15_000);
+    await flush(15_000 + CLOSE_MARGIN_MS);
     expect(answers(server)).toHaveLength(0);
     expect(state()).toMatchObject({ phase: 'reveal' });
   });
@@ -224,7 +228,7 @@ describe('zero', () => {
   it('sends unsent text once as final, and scores an exact match', async () => {
     const { game, state, server } = await inRound();
     game.setInput('Vaduz');
-    await flush(15_000);
+    await flush(15_000 + CLOSE_MARGIN_MS);
     expect(answers(server)).toEqual([{ text: 'Vaduz', final: true, attemptId: expect.any(String) }]);
     expect(resultOf(state())).toMatchObject({ tier: 'darkpool' });
   });
@@ -235,7 +239,7 @@ describe('zero', () => {
   ])('closes the round with %s', async (_, text) => {
     const { game, state, server } = await inRound();
     if (text) await type(game, text);
-    await flush(15_000);
+    await flush(15_000 + CLOSE_MARGIN_MS);
     expect(sent(server, '/close')).toHaveLength(1);
     expect(answers(server).filter((a) => a.final)).toHaveLength(0);
     expect(state()).toMatchObject({ phase: 'reveal', animating: true });
@@ -257,6 +261,37 @@ describe('zero', () => {
   });
 });
 
+describe('the closing request', () => {
+  // A request that is slower than its reply makes the estimated clock run ahead of the server's.
+  it.each([40, 200, 700])('is not early after a first request that took %i ms', async (latencyMs) => {
+    const options: FakeOptions = { latencyMs };
+    const { server, state } = await inRoundWith(options);
+    await flush(latencyMs);
+    options.latencyMs = 0;
+    const refused: number[] = [];
+    const { request } = server;
+    server.request = async (req) => {
+      const res = await request.call(server, req);
+      if (res.status >= 400) refused.push(res.status);
+      return res;
+    };
+    await flush(16_000);
+    expect(state().phase).toBe('reveal');
+    expect(sent(server, '/close')).toHaveLength(1);
+    expect(refused).toEqual([]);
+  });
+
+  it('sends the box as it stood at zero, a moment later', async () => {
+    const { game, server } = await inRound();
+    game.setInput('Vaduz');
+    await flush(15_000);
+    expect(answers(server)).toHaveLength(0);
+    game.setInput('Lima');
+    await flush(CLOSE_MARGIN_MS);
+    expect(answers(server)).toMatchObject([{ text: 'Vaduz', final: true }]);
+  });
+});
+
 describe('the device clock', () => {
   const step = (ms: number) => vi.setSystemTime(Date.now() + ms);
 
@@ -270,7 +305,7 @@ describe('the device clock', () => {
     expect(state()).toMatchObject({ phase: 'answering', input: 'half typ' });
     expect(state().run!.current!.deadlineAt - game.serverNow()).toBeCloseTo(1_000, 0);
     expect(answers(server)).toHaveLength(0);
-    await flush(1_000);
+    await flush(1_000 + CLOSE_MARGIN_MS);
     expect(state().phase).toBe('reveal');
   });
 
@@ -282,7 +317,7 @@ describe('the device clock', () => {
     expect(sent(server, '/health')).toHaveLength(1);
     await flush(2_700);
     expect(state().phase).toBe('answering');
-    await flush(100);
+    await flush(100 + CLOSE_MARGIN_MS);
     expect(state().phase).toBe('reveal');
   });
 });
@@ -297,13 +332,13 @@ describe('the server has the last word on zero', () => {
 
   it('goes on with the round when a close comes far too early', async () => {
     const { state, server, input } = await ahead(8_000);
-    await flush(15_000);
+    await flush(15_000 + CLOSE_MARGIN_MS);
     expect(sent(server, '/close')).toHaveLength(1);
     expect(state()).toMatchObject({ phase: 'answering', round: 3 });
     expect(document.activeElement).toBe(input);
-    await flush(7_900);
+    await flush(7_900 - CLOSE_MARGIN_MS);
     expect(state().phase).toBe('answering');
-    await flush(100);
+    await flush(100 + CLOSE_MARGIN_MS);
     expect(sent(server, '/close')).toHaveLength(2);
     expect(state().phase).toBe('reveal');
   });
@@ -311,7 +346,7 @@ describe('the server has the last word on zero', () => {
   it('does not lock in half a word, and keeps it in the box', async () => {
     const { game, state, server } = await ahead(8_000);
     game.setInput('Lima');
-    await flush(15_000);
+    await flush(15_000 + CLOSE_MARGIN_MS);
     expect(answers(server)).toHaveLength(1);
     expect(state()).toMatchObject({ phase: 'answering', input: 'Lima', pending: null });
     await flush(8_000);
@@ -376,7 +411,7 @@ describe('returning', () => {
     expect(modeOf(state())).toBe('practice');
     await flush(400);
     game.advance();
-    await flush(28_000);
+    await flush(28_000 + CLOSE_MARGIN_MS);
     await flush(400);
     game.advance();
     game.advance();

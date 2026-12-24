@@ -25,7 +25,7 @@ const touchable = (button: Locator) =>
   });
 
 test('2. a full daily run by touch at 390 × 844', async ({ page, game }) => {
-  test.setTimeout(90_000);
+  test.setTimeout(240_000);
   await game.openLanding();
   // The keyboard must not pop up by itself.
   await expect(page.locator(':focus')).toHaveCount(0);

@@ -1,4 +1,6 @@
 import { type AnswerData, DEFAULT_TIER, type PromptData, type PromptFile, slugify } from '@quantillion/shared';
+import { PEOPLE_PROMPTS } from './plan';
+import { openSurnames } from './surnames';
 
 /** "Display|alias|alias" -> an answer at the default tier. */
 export function expandTailEntry(entry: string): AnswerData {
@@ -19,6 +21,8 @@ export function expandPrompt(file: PromptFile): PromptData {
       ...(a.noFuzzy && { noFuzzy: true }),
     };
   });
+  const answers = [...head, ...file.tail.map(expandTailEntry)];
+  const ambiguous = file.ambiguous.map((e) => ({ text: e.text, answers: [...e.answers] }));
   return {
     id: file.id,
     slot: file.slot as PromptData['slot'],
@@ -29,7 +33,7 @@ export function expandPrompt(file: PromptFile): PromptData {
     asOf: file.asOf,
     difficulty: file.difficulty,
     strip: { prefix: [...file.strip.prefix], suffix: [...file.strip.suffix] },
-    answers: [...head, ...file.tail.map(expandTailEntry)],
-    ambiguous: file.ambiguous.map((e) => ({ text: e.text, answers: [...e.answers] })),
+    answers,
+    ambiguous: PEOPLE_PROMPTS.has(file.id) ? [...ambiguous, ...openSurnames(answers, ambiguous)] : ambiguous,
   };
 }

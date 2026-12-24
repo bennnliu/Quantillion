@@ -10,6 +10,9 @@ export const RETRY_DELAYS_MS = [500, 1_000, 2_000] as const;
 const TICK_MS = 250;
 /** Refused at zero with no more than this left: the round waits in "closing" instead of coming back to life. */
 const LAST_MOMENT_MS = 1_000;
+/** The closing request leaves this much after zero, plus what the clock estimate may be off. Well inside GRACE_MS. */
+export const CLOSE_MARGIN_MS = 60;
+const MAX_CLOSE_MARGIN_MS = 500;
 const SYNC_PAUSE_MS = 1_000;
 const RESET_TICK_MS = 30_000;
 
@@ -459,9 +462,16 @@ export class GameController implements GameActions {
   private async settle(): Promise<void> {
     const { run, round } = this.state;
     if (!run) return;
+    const epoch = this.epoch;
+    // A request that reached the server before its own zero would be refused.
+    const margin = Math.min(MAX_CLOSE_MARGIN_MS, CLOSE_MARGIN_MS + this.api.clock.error);
+    const wait = (run.current?.deadlineAt ?? 0) + margin - this.serverNow();
+    if (wait > 0) {
+      await this.pause(wait);
+      if (epoch !== this.epoch || this.state.phase !== 'closing') return;
+    }
     const request = closingRequest(this.state);
     if (request.kind === 'final') return this.send({ text: request.text, final: true }, request.text);
-    const epoch = this.epoch;
     try {
       const closed = await this.withRetry(epoch, () => this.api.closeRound(run.runId, round));
       if (epoch === this.epoch) this.adopt(closed);
@@ -549,7 +559,7 @@ export class GameController implements GameActions {
     const left = run.current.deadlineAt - run.serverNow;
     if (left > LAST_MOMENT_MS) return false;
     const epoch = this.epoch;
-    void this.pause(Math.max(0, left) + 10).then(() => {
+    void this.pause(Math.max(0, left)).then(() => {
       if (epoch === this.epoch && this.state.phase === 'closing') void this.settle();
     });
     return true;

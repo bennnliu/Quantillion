@@ -7,8 +7,8 @@ export { expect };
 
 /** Full-length rounds with a short countdown: quick to reach, never a race against the clock. */
 export const QUICK: ServerOptions = { roundMs: 25_000, countdownMs: 300, fixtures: true };
-/** The clock runs out soon. */
-export const SHORT: ServerOptions = { roundMs: 2_500, countdownMs: 300, fixtures: true };
+/** A countdown that lasts until the test ends it with `game.skipCountdown`. */
+export const HELD: ServerOptions = { ...QUICK, countdownMs: 60_000 };
 /** What players get. */
 export const REAL_TIME: ServerOptions = { roundMs: 25_000, countdownMs: 3_000, fixtures: true };
 /** The real question bank. */
@@ -27,7 +27,7 @@ interface TestFixtures {
 
 /**
  * One server per worker. A new browser context is a new guest, so tests on one server do not see each other.
- * Files choose a server with `test.use({ serverOptions: SHORT })` at the top level.
+ * Files choose a server with `test.use({ serverOptions: HELD })` at the top level.
  */
 export const test = base.extend<TestFixtures, WorkerOptions & { server: GameServer }>({
   serverOptions: [QUICK, { scope: 'worker', option: true }],

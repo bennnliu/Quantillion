@@ -27,23 +27,23 @@ export function Landing({ game, actions }: { game: GameState; actions: GameActio
 
       <div className="stage-under landing-under">
         {error === 'start' ? (
-          <p className="landing-error" role="alert">
+          <div className="landing-error" role="alert" data-row="">
             Couldn't open the prompt. Try again.
-          </p>
+          </div>
         ) : day ? (
-          <>
-            <p className="landing-same">The same seven prompts for everyone.</p>
+          <div data-row="">
+            <div className="landing-same">The same seven prompts for everyone.</div>
             <ResetClock game={game} actions={actions} />
-          </>
+          </div>
         ) : null}
       </div>
 
-      <footer className="stage-foot landing-foot">
-        <p>
+      <footer className="stage-foot landing-foot" data-foot="">
+        <div>
           {config.standalone
             ? 'No account. Nothing leaves this device.'
             : 'No account. One anonymous cookie keeps your place.'}
-        </p>
+        </div>
         <KeycapButton variant="quiet" aria-haspopup="dialog" onClick={openHelp}>
           How it works
         </KeycapButton>
@@ -56,8 +56,8 @@ export function Landing({ game, actions }: { game: GameState; actions: GameActio
 function ResetClock(props: { game: GameState; actions: GameActions }) {
   const left = useResetCountdown(props);
   return (
-    <p className="landing-reset">
+    <div className="landing-reset">
       New sheet in <b>{left}</b> (midnight, New York).
-    </p>
+    </div>
   );
 }

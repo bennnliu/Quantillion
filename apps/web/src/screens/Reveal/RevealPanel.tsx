@@ -1,6 +1,6 @@
 import { speakMoney, TIERS } from '@quantillion/shared';
 import { type CSSProperties, useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { heroSize, revealMs, TowerHero } from '../../art';
+import { heroDatum, heroSize, revealMs, TowerHero } from '../../art';
 import { type GameActions, type GameState, resultOf } from '../../state';
 import { KeycapButton, usePrefersReducedMotion } from '../../ui';
 import { useStageLayout } from '../Stage/layout';
@@ -47,6 +47,11 @@ export function RevealPanel({ game, actions }: RevealPanelProps) {
   useEffect(() => {
     if (settledHere) button.current?.focus({ preventScroll: true });
   }, [settledHere, game.round, game.error]);
+  // A tap on the paper that finished the drawing took the focus with it.
+  useEffect(() => {
+    if (settledHere && !animating && document.activeElement === document.body)
+      button.current?.focus({ preventScroll: true });
+  }, [settledHere, animating]);
 
   // The drawing reports its own end. This catches the case where no drawing could play.
   useEffect(() => {
@@ -81,6 +86,7 @@ export function RevealPanel({ game, actions }: RevealPanelProps) {
   const failed = game.error === 'start' && game.phase === 'reveal';
   const vars = {
     '--ink-tier': def.ink,
+    '--t-count': `${tier === 'none' ? beats.name : beats.countA}ms`,
     '--t-name': `${beats.name}ms`,
     '--t-line': `${beats.line}ms`,
     '--t-notes': `${beats.notes}ms`,
@@ -125,28 +131,28 @@ export function RevealPanel({ game, actions }: RevealPanelProps) {
       <Reading tier={tier} seed={result.seed} playing={playing} />
 
       <div className="rv-body">
-        <p className="rv-score">
+        <div className="rv-score">
           <CountUp tier={tier} playing={playing} />
-        </p>
+        </div>
         <div className="rv-verdict">
           <h2 className="rv-name">{def.name}</h2>
-          <p className="t-verdict rv-line">{def.line}</p>
+          <div className="t-verdict rv-line">{def.line}</div>
           {alias && display ? (
-            <p className="rv-note rv-alias">
+            <div className="rv-note rv-alias">
               “<bdi>{alias}</bdi>” counts as <bdi>{display}</bdi>.
-            </p>
+            </div>
           ) : null}
         </div>
         <div className="rv-notes">
           {fact ? (
             <aside className="rv-fact" aria-label={`About ${display}`}>
-              <p>{fact}</p>
+              <div>{fact}</div>
             </aside>
           ) : null}
           {result.tally ? (
-            <p className="rv-note rv-tally">
+            <div className="rv-note rv-tally">
               Named by {count(result.tally.count)} of {count(result.tally.total)} daily players.
-            </p>
+            </div>
           ) : null}
         </div>
         {phone ? null : next}
@@ -163,7 +169,7 @@ export function RevealPanel({ game, actions }: RevealPanelProps) {
 export function heroHeight(width: number, height: number): number {
   // Jsdom, or a sheet that is not laid out yet.
   if (width <= 0 || height <= 0) return 0;
-  let h = Math.min(420, Math.max(128, Math.floor((height - 22) / 1.29)));
+  let h = Math.min(420, Math.max(128, heroDatum(height)));
   while (h > 128 && heroSize(h).w > width) h -= 2;
   return h;
 }

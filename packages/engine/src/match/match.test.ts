@@ -347,27 +347,46 @@ describe('what is left must name something', () => {
     const say = game(['Corporation tax|company tax', 'Trade tax', 'Property tax|rates', 'Income tax'], {
       suffix: ['tax', 'duty'],
     });
-    expect(['company', 'trade', 'rate', 'income'].map((t) => say(t))).toEqual([
-      'unknown',
-      'unknown',
-      'unknown',
-      'Income tax',
-    ]);
-    expect(say('company duty')).toBe('Corporation tax');
+    for (const t of ['company', 'trade', 'rate', 'income', 'a trade', 'incomes']) expect(say(t), t).toBe('unknown');
+    expect(say('company taxes')).toBe('Corporation tax');
+    expect(say('income tax duty')).toBe('Income tax');
   });
 
-  it('does not shorten an alias to a country, but lets a display name be shortened', () => {
+  it('does not shorten any name to a country', () => {
     const say = game(
-      ['Shanghai Stock Exchange|china stock exchange', 'American Stock Exchange', 'Jamaica Stock Exchange'],
-      { suffix: ['stock exchange', 'exchange'] },
+      ['Shanghai Stock Exchange|china stock exchange|shanghai', 'American Stock Exchange', 'Jamaica Stock Exchange'],
+      { suffix: ['stock exchange', 'exchange', 'bourse', 'group', '{legal}'] },
     );
-    expect(['china', 'american', 'jamaica', 'shanghai'].map((t) => say(t))).toEqual([
-      'unknown',
-      'unknown',
-      'Jamaica Stock Exchange',
-      'Shanghai Stock Exchange',
-    ]);
+    for (const t of ['china', 'american', 'jamaica', 'China Group', 'Jamaica Inc']) expect(say(t), t).toBe('unknown');
+    expect(say('shanghai')).toBe('Shanghai Stock Exchange');
     expect(say('China exchange')).toBe('Shanghai Stock Exchange');
+    expect(say('Jamaican bourse')).toBe('unknown');
+    expect(say('Jamaica bourse')).toBe('Jamaica Stock Exchange');
+  });
+
+  it('scores no single word that is not written, whatever the word', () => {
+    const say = game(
+      ['Useless Coin', 'Child & Co|child and co', 'Power Corporation', 'Element Capital', 'Silicon Valley Bank'],
+      {
+        suffix: ['coin', 'capital', 'bank', 'and co', '{legal}'],
+      },
+    );
+    for (const t of ['useless', 'child', 'power', 'the power', 'element', 'elements'])
+      expect(say(t), t).toBe('unknown');
+    expect(say('Power Corp')).toBe('Power Corporation');
+    expect(say('silicon valley')).toBe('Silicon Valley Bank');
+  });
+
+  it('counts a rest only with an optional word that the listed name had', () => {
+    const say = game(['Useless Coin'], { suffix: ['coin', 'token', 'coins'] });
+    expect([say('useless coins'), say('useless token')]).toEqual(['Useless Coin', 'unknown']);
+  });
+
+  it('does not take the singular of a listed word for the name', () => {
+    const say = game(['Citizens', 'Jobs|payrolls', 'Trie|tries']);
+    // At most a question ("Did you mean Citizens?"), never a score.
+    for (const t of ['citizen', 'job', 'payroll', 'try']) expect(['Citizens', 'Jobs', 'Trie'], t).not.toContain(say(t));
+    expect(['Citizens', 'jobs', 'tries'].map((t) => say(t))).toEqual(['Citizens', 'Jobs', 'Trie']);
   });
 
   it('does not shorten a name to an optional word', () => {
@@ -673,5 +692,73 @@ describe('performance', () => {
     const matchMs = (performance.now() - t1) / 420;
     expect(buildMs).toBeLessThan(5000);
     expect(matchMs).toBeLessThan(20);
+  });
+});
+
+describe('signs, invisible characters and spellings', () => {
+  const say = game([
+    'C',
+    'C#',
+    'C++',
+    'J',
+    'J#',
+    'J++',
+    'Q',
+    'Q#',
+    'F#',
+    'B-tree',
+    'B+ tree',
+    'k-means',
+    'k-means++',
+    'CIR|c.i.r.',
+    'CIR++',
+  ]);
+
+  it.each([
+    ['J #', 'J#'],
+    ['J ++', 'J++'],
+    ['Q #', 'Q#'],
+    ['B + tree', 'B+ tree'],
+    ['k-means ++', 'k-means++'],
+    ['CIR ++', 'CIR++'],
+    ['C.I.R.++', 'CIR++'],
+    ['C + +', 'C++'],
+    ['C♯', 'C#'],
+    ['F♯', 'F#'],
+    ['C\u200b#', 'C#'],
+    ['C--', 'unknown'],
+    ['C', 'C'],
+  ])('reads %s as %s', (text, expected) => expect(say(text)).toBe(expected));
+
+  it('reads %B as "percent B", and a bare letter as nothing', () => {
+    const percent = game(['Bollinger %B|%b', 'Williams %R|%r']);
+    expect(['%B', 'percent b', '%r'].map((t) => percent(t))).toEqual(['Bollinger %B', 'Bollinger %B', 'Williams %R']);
+    expect([percent('b'), percent('R')]).toEqual(['unknown', 'unknown']);
+  });
+
+  it('accepts umlauts written out', () => {
+    const names = game(["Gödel's incompleteness theorem|gödel", "Hölder's inequality", 'Wärtsilä']);
+    expect(
+      ["Goedel's incompleteness theorem", 'goedel', "Hoelder's inequality", 'Waertsilae'].map((t) => names(t)),
+    ).toEqual(["Gödel's incompleteness theorem", "Gödel's incompleteness theorem", "Hölder's inequality", 'Wärtsilä']);
+  });
+});
+
+describe('placeholders and open questions', () => {
+  it('drops legal forms and countries for {legal} and {country}', () => {
+    const bank = game(['UniCredit', 'DNB'], { suffix: ['{legal}'] });
+    for (const t of ['UniCredit S.p.A.', 'UniCredit AG', 'UniCredit Ltd']) expect(bank(t), t).toBe('UniCredit');
+    expect(bank('DNB ASA')).toBe('DNB');
+    const cpi = game(['CPI'], { prefix: ['{country}'] });
+    for (const t of ['USA CPI', 'Kenyan CPI', "Peru's CPI", 'UAE CPI', 'Luxembourg CPI']) expect(cpi(t), t).toBe('CPI');
+  });
+
+  it('asks without options when an ambiguous entry lists none', () => {
+    const { index, issues } = buildIndex(
+      prompt([answer('Fred Wilson')], { ambiguous: [{ text: 'Wilson', answers: [] }] }),
+    );
+    expect(issues).toEqual([]);
+    expect(matchAnswer(index, 'wilson', { allowFuzzy: true })).toEqual({ kind: 'ambiguous', answerIds: [] });
+    expect(matchAnswer(index, 'fred wilson', { allowFuzzy: true })).toEqual({ kind: 'exact', answerId: 'fred-wilson' });
   });
 });

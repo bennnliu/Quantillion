@@ -2,7 +2,7 @@ import { formatMoney, TIERS } from '@quantillion/shared';
 import { memo, useMemo } from 'react';
 import type { TowerGeometry } from './geometry';
 import { type LabelPlace, type LabelSize, NAME_SIZE } from './labels';
-import { Pen, type LineClass } from './pen';
+import { type LineClass, Pen } from './pen';
 import { mulberry32, range } from './rng';
 import { inkWindow, T } from './timeline';
 import { BLUE, INK, INK2, MONO, PAPER, PENCIL, SERIF } from './tokens';
@@ -97,7 +97,7 @@ export function Dimension({ g, number = false }: { g: TowerGeometry; number?: bo
   );
 }
 
-/** Tier name and score above the roof. The name waits until the figure has stopped. */
+/** Tier name and score above the roof. The figure comes once the roof is there; the count is the panel's. */
 export function RoofLabel({ g, size, at }: { g: TowerGeometry; size: LabelSize; at: LabelPlace }) {
   const def = TIERS[g.tier];
   const ft = g.tier === 'fattail';
@@ -112,7 +112,6 @@ export function RoofLabel({ g, size, at }: { g: TowerGeometry; size: LabelSize; 
         'data-a': ft ? T.ftNameA : T.nameA,
         'data-b': ft ? T.ftNameB : T.nameB,
       } as const);
-  const count = none ? {} : ({ 'data-k': 'count', 'data-a': a, 'data-b': b, 'data-v': def.profit } as const);
   const halo = ft
     ? ({ ...HALO, stroke: '#FBEFF0', strokeWidth: 3, strokeOpacity: 0.55 } as const)
     : ({ ...HALO, strokeWidth: 3.5 } as const);
@@ -128,7 +127,6 @@ export function RoofLabel({ g, size, at }: { g: TowerGeometry; size: LabelSize; 
           fontWeight={600}
           fill={def.ink}
           {...halo}
-          {...count}
         >
           {formatMoney(def.profit)}
         </text>
@@ -148,7 +146,6 @@ export function RoofLabel({ g, size, at }: { g: TowerGeometry; size: LabelSize; 
           fill={INK}
           style={{ fontVariantNumeric: 'lining-nums' }}
           {...halo}
-          {...count}
         >
           {formatMoney(def.profit)}
         </text>

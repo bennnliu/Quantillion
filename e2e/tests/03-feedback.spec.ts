@@ -135,9 +135,23 @@ test('3j. "Checking…" appears only after 400 ms, and one request is out at a t
   });
   const requests = recordRequests(page);
   const checking = game.status('Checking…');
+  // Timed inside the page: the Enter that sends, and the first sight of the message.
+  await page.evaluate(() => {
+    let sent = 0;
+    const note = (e: KeyboardEvent) => {
+      if (e.key === 'Enter' && !sent) sent = performance.now();
+    };
+    addEventListener('keydown', note, true);
+    new MutationObserver((_, observer) => {
+      const shown = [...document.querySelectorAll('[role=status]')].some((e) => e.textContent?.includes('Checking…'));
+      if (!shown) return;
+      observer.disconnect();
+      Object.assign(window, { waited: performance.now() - sent });
+    }).observe(document.body, { subtree: true, childList: true, characterData: true });
+  });
   await game.say('Red');
-  expect(await checking.count()).toBe(0);
   await expect(checking).toBeVisible();
+  expect(await page.evaluate(() => (window as unknown as { waited: number }).waited)).toBeGreaterThanOrEqual(390);
   await page.keyboard.press('Enter');
   await page.keyboard.press('Enter');
   expect(requests).toHaveLength(1);

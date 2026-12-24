@@ -1,5 +1,12 @@
 /** In-process Store. Browser-safe: it also runs inside the standalone build. */
-import type { Effect, PromptTallies, RunRecord, ScoreHistogram } from '@quantillion/shared';
+import {
+  type Effect,
+  isTierId,
+  type PromptTallies,
+  ROUNDS,
+  type RunRecord,
+  type ScoreHistogram,
+} from '@quantillion/shared';
 import type { GuestMeta, Store } from './types';
 
 /** Plain JSON, so it can be kept in localStorage. */
@@ -26,6 +33,30 @@ function bump(map: Map<string, Counter>, id: string, key: string | null): void {
 }
 
 const isObject = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
+
+const isNumber = (v: unknown) => typeof v === 'number' && Number.isFinite(v);
+
+/** A round with everything the game reads from it in the state it claims to be in. */
+function isRound(r: unknown): boolean {
+  if (!isObject(r) || typeof r.promptId !== 'string' || !isNumber(r.attempts)) return false;
+  if (r.status === 'pending') return true;
+  if (!isObject(r.prompt)) return false;
+  if (r.status === 'open') return isNumber(r.startsAt) && isNumber(r.deadlineAt);
+  return r.status === 'done' && isObject(r.result) && isTierId(r.result.tier) && isNumber(r.result.profit);
+}
+
+/** A saved run can have been edited or half written: one that would break the game is not read at all. */
+const isRun = (r: unknown): boolean =>
+  isObject(r) &&
+  typeof r.guestId === 'string' &&
+  typeof r.runId === 'string' &&
+  typeof r.dayId === 'string' &&
+  (r.mode === 'daily' || r.mode === 'practice') &&
+  isNumber(r.total) &&
+  isNumber(r.version) &&
+  Array.isArray(r.rounds) &&
+  r.rounds.length === ROUNDS &&
+  r.rounds.every(isRound);
 
 export class MemoryStore implements Store {
   private runs = new Map<string, RunRecord>();
@@ -124,9 +155,7 @@ export class MemoryStore implements Store {
       const s = structuredClone(snapshot) as unknown as MemorySnapshot;
       const nextRuns = new Map(
         s.runs.map((r) => {
-          if (typeof r.guestId !== 'string' || typeof r.runId !== 'string' || !Array.isArray(r.rounds)) {
-            throw new Error('bad run');
-          }
+          if (!isRun(r)) throw new Error('bad run');
           return [runKey(r.guestId, r.runId), r];
         }),
       );

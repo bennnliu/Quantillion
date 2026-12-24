@@ -50,6 +50,25 @@ const edit = (change: (f: PromptFile) => void) => {
 };
 const jackpot = (f: PromptFile) => f.answers.at(-1)!;
 
+describe('open surnames', () => {
+  const people = (tail: string[], ambiguous: PromptFile['ambiguous'] = []) =>
+    expandPrompt({ ...valid(), id: 'investor', tail, ambiguous }).ambiguous;
+
+  it('asks for the first name of an unclaimed surname, with options only when several share it', () => {
+    const list = people(['Fred Wilson', 'Ann Zuul', 'Bob Zuul', 'Mia Vex|vex', 'Thales of Miletus', 'Cher']);
+    expect(list).toEqual([
+      { text: 'wilson', answers: [] },
+      { text: 'zuul', answers: ['ann-zuul', 'bob-zuul'] },
+    ]);
+  });
+
+  it('keeps an entry of the author and leaves other prompts alone', () => {
+    const own = { text: 'Zuul', answers: ['ann-zuul', 'bob-zuul'] };
+    expect(people(['Ann Zuul', 'Bob Zuul'], [own])).toEqual([own]);
+    expect(expandPrompt({ ...valid(), tail: ['Fred Wilson'] }).ambiguous).toEqual([]);
+  });
+});
+
 describe('expand', () => {
   it('turns a tail entry into a default-tier answer', () => {
     expect(expandTailEntry('Samoan tālā | tala|wst')).toEqual({
@@ -257,11 +276,44 @@ describe('validatePrompt', () => {
     ],
     ['near neighbours', 'warn NEAR_NEIGHBOURS', edit((f) => void f.tail.push('Dollar', 'Dollat'))],
     ['near the jackpot', 'warn JACKPOT_NEAR_NEIGHBOUR', edit((f) => void f.tail.push('Ngultrun'))],
-    ['derived key', 'warn DERIVED_KEY_DROPPED', edit((f) => void f.tail.push('Zonk coin', 'Zonks coin'))],
+    ['derived key', 'warn DERIVED_KEY_DROPPED', edit((f) => void f.tail.push('Big zonk coin', 'Big zonks coin'))],
+    ['country as an alias', 'error BARE_COUNTRY', edit((f) => void f.tail.push('Yen|japan'))],
+    ['common word as an alias', 'error GENERIC_ALIAS', edit((f) => void f.tail.push('Yen|money'))],
+    ['unknown placeholder', 'error STRIP_PLACEHOLDER', edit((f) => void f.strip.suffix.push('{city}'))],
     ['redundant alias', 'note REDUNDANT_ALIASES', edit((f) => void f.tail.push('Vatu|VATU'))],
   ];
   it.each(cases)('reports %s as %s', (_name, code, file) => {
     expect(codes(file)).toContain(code);
+  });
+
+  it('takes both placeholders, a famous everyday word and a country that is the answer', () => {
+    const f = edit((x) => {
+      x.strip = { prefix: ['{country}'], suffix: ['{legal}'] };
+      x.answers[0]!.aliases.push('money');
+    });
+    expect(validatePrompt('currency', f).issues.filter((i) => i.level === 'error')).toEqual([]);
+  });
+
+  it('refuses a very common surname as an alias unless the holder is famous', () => {
+    const people = (tier?: 'edge' | 'consensus') =>
+      codes(
+        {
+          ...valid(),
+          id: 'investor',
+          answers: [...valid().answers, { display: 'Fred Wilson', aliases: ['wilson'], tier }],
+        },
+        'investor',
+      );
+    expect(people('edge')).toContain('error COMMON_SURNAME');
+    expect(people()).toContain('error COMMON_SURNAME');
+    expect(people('consensus')).not.toContain('error COMMON_SURNAME');
+  });
+
+  it('refuses an everyday word as an alias of a little-known person or company', () => {
+    const alias = (display: string) =>
+      codes({ ...valid(), id: 'investor', tail: [...valid().tail, `${display}|flower`] }, 'investor');
+    expect(alias('Ann Bloom')).toContain('error EVERYDAY_WORD');
+    expect(alias('Flower Ann')).not.toContain('error EVERYDAY_WORD');
   });
 
   it('names the answer in a schema error and both owners in a collision', () => {

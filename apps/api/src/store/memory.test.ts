@@ -46,6 +46,16 @@ describe('MemoryStore', () => {
     expect(await s.getRun(run.guestId, run.runId)).toEqual(run);
   });
 
+  it('refuses a run that was edited into a shape the game cannot read', async () => {
+    const { s, run } = await filled();
+    const done = { ...run.rounds[0]!, status: 'done', prompt: {}, result: { tier: 'legend', profit: 1 } };
+    for (const rounds of [[], Array(7).fill(null), [done, ...run.rounds.slice(1)]]) {
+      const snapshot = { ...s.exportSnapshot(), runs: [{ ...run, rounds }] };
+      expect(s.importSnapshot(snapshot)).toBe(false);
+    }
+    expect(await s.getRun(run.guestId, run.runId)).toEqual(run);
+  });
+
   it('empties on clear', async () => {
     const { s, run } = await filled();
     s.clear();

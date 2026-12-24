@@ -76,6 +76,20 @@ describe('HelpDialog', () => {
     expect(dialog()?.textContent).not.toMatch(/cookie|our server/);
   });
 
+  it('lists the six ranks with the profit that each takes', () => {
+    act(openHelp);
+    render(<HelpDialog game={inPhase('landing')} actions={actions} />);
+    const steps = [...document.querySelectorAll('.q-ranks li')].map((li) => li.textContent);
+    expect(steps).toEqual([
+      'Index Huggerunder $1,500',
+      'Stock Pickerfrom $1,500',
+      'Contrarianfrom $2,800',
+      'Alpha Hunterfrom $4,000',
+      'Arbitrageurfrom $5,200',
+      'Quantillionairefrom $6,300',
+    ]);
+  });
+
   it('closes from the Close button', async () => {
     render(<Page />);
     act(openHelp);

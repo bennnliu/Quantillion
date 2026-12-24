@@ -1,5 +1,5 @@
-import { MAX_PROFIT_PER_ROUND } from '@quantillion/shared';
-import type { Lod } from './geometry';
+import { MAX_PROFIT_PER_ROUND, SCORING_TIER_IDS, TIERS } from '@quantillion/shared';
+import { type Lod, SPIRE_RISE } from './geometry';
 import { clamp } from './rng';
 
 export type SkylineSize = 'full' | 'compact' | 'mini';
@@ -25,11 +25,23 @@ export const PLOTS = 7;
 /** Narrower charts leave the tier names to the roofs and give the axis' room to the towers. */
 export const NAMES_FROM = 860;
 
+/** Height of the sheet above the ground, in dollars: the highest roof and the spire of a Fat Tail. */
+export const HEADROOM = MAX_PROFIT_PER_ROUND + SPIRE_RISE;
+/** Lettering that stands above the $1,000 roof beside the spire (full), and above the tip of the spire (compact), px. */
+const LETTERS = { full: 44, compact: 32, mini: 0 } as const;
+
 export function skylineLayout(size: SkylineSize, w: number, h: number): SkylineLayout {
   // Room for "$1,000", and on wide sheets for the tier names beside it.
   const axisW = size === 'full' ? (w < NAMES_FROM ? 124 : 178) : size === 'compact' ? (w < 560 ? 60 : 88) : 0;
   const below = size === 'full' ? 72 : size === 'compact' ? 30 : 6;
-  const u = clamp((h - below) / (1.3 * MAX_PROFIT_PER_ROUND), 0.04, 0.54);
+  // On narrow plots, as on phones, the label of a Fat Tail stands on the tip of its spire and not beside it.
+  const beside = size === 'full' && w >= NAMES_FROM;
+  const letters = size === 'full' && !beside ? 40 : LETTERS[size];
+  const u = clamp(
+    Math.min((h - below - 6) / HEADROOM, (h - below - letters) / (beside ? MAX_PROFIT_PER_ROUND : HEADROOM)),
+    0.04,
+    0.54,
+  );
   // Tall sheets get wider plots, so the towers keep their proportions.
   const P = Math.max(20, Math.min(clamp(u * 460, 150, 200), (w - axisW - 24) / PLOTS));
   const left = Math.max(12, (w - axisW - PLOTS * P) / 2);
@@ -120,21 +132,6 @@ export function lineAround(a: number, b: number, y: number, boxes: readonly Box[
   return out;
 }
 
-/** Caption on at most two lines of `max` characters, broken at spaces or inside a very long word. Only line two is cut. */
-export function wrapCaption(s: string, max: number): string[] {
-  const words = s.trim().split(/\s+/);
-  let first = words.shift() ?? '';
-  const chars = [...first];
-  if (chars.length > max) {
-    first = `${chars.slice(0, max - 1).join('')}-`;
-    words.unshift(chars.slice(max - 1).join(''));
-    return [first, shortCaption(words.join(' '), max)];
-  }
-  while (words.length && [...first].length + 1 + [...words[0]!].length <= max) first += ` ${words.shift()}`;
-  if (!words.length) return [first];
-  return [first, shortCaption(words.join(' '), max)];
-}
-
 export function shortCaption(s: string, max = 16): string {
   const c = [...s.trim()];
   return c.length <= max
@@ -143,4 +140,70 @@ export function shortCaption(s: string, max = 16): string {
         .slice(0, max - 1)
         .join('')
         .trimEnd()}…`;
+}
+
+/**
+ * Picks one option per plot, the cheapest chain in which nothing clashes. Options may reach two plots away, so every
+ * choice is checked against the two before it.
+ */
+export function choose<T>(
+  options: ReadonlyArray<readonly T[]>,
+  cost: (option: T, index: number) => number,
+  clash: (a: T, b: T) => boolean,
+): T[] {
+  const CLASH = 1e4;
+  const none = [null];
+  const at = (i: number): ReadonlyArray<T | null> => options[i] ?? none;
+  // best[a][b]: the cheapest chain that ends with choice a on the last plot but one and choice b on the last.
+  let best = [[0]];
+  const from: number[][][] = [];
+  options.forEach((now, i) => {
+    const [far, near] = [at(i - 2), at(i - 1)];
+    const own = now.map((q) => cost(q, i));
+    const hit = (list: ReadonlyArray<T | null>) =>
+      list.map((a) => now.map((q) => (a !== null && clash(a, q) ? CLASH : 0)));
+    const [hitFar, hitNear] = [hit(far), hit(near)];
+    from[i] = near.map(() => now.map(() => 0));
+    best = near.map((_, b) =>
+      now.map((_, k) => {
+        let low = Number.POSITIVE_INFINITY;
+        for (let a = 0; a < far.length; a++) {
+          const c = best[a]![b]! + hitFar[a]![k]!;
+          if (c < low) {
+            low = c;
+            from[i]![b]![k] = a;
+          }
+        }
+        return low + hitNear[b]![k]! + own[k]!;
+      }),
+    );
+  });
+  let [b, k] = [0, 0];
+  best.forEach((row, x) => {
+    row.forEach((c, y) => {
+      if (c < best[b]![k]!) [b, k] = [x, y];
+    });
+  });
+  const out: T[] = [];
+  for (let i = options.length - 1; i >= 0; i--) {
+    out[i] = options[i]![k]!;
+    [b, k] = [from[i]![b]![k]!, b];
+  }
+  return out;
+}
+
+export const LEVELS = [...SCORING_TIER_IDS].reverse().map((id) => TIERS[id]);
+
+/** Label heights beside the axis: one per level, then the average tag. They never touch and never pass zero. */
+export function axisLabels(l: SkylineLayout, average: number | null): number[] {
+  const yOf = (b: number) => l.groundY - b * l.u;
+  const items = LEVELS.map((t) => ({ y: yOf(t.profit), gap: l.size === 'full' ? 14.5 : l.type === 13 ? 13.5 : 12.5 }));
+  if (average !== null) items.push({ y: yOf(average), gap: l.size === 'full' ? 20 : 17 });
+  return spreadAbove(items, { y: l.groundY, gap: 12 });
+}
+
+/** The highest its top figure can go: an average near $1,000 pushes it up. */
+export function axisTop(l: SkylineLayout): number {
+  const tops = Array.from({ length: 51 }, (_, i) => axisLabels(l, i * 20)[0]!);
+  return Math.min(...tops, axisLabels(l, null)[0]!) - 7;
 }

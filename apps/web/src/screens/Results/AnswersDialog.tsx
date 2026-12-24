@@ -10,6 +10,7 @@ import {
 } from '@quantillion/shared';
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { TierGlyph } from '../../art';
+import { isBlank } from '../../state/blank';
 import { Chip, type Column, DataTable, Dialog, KeycapButton, Quoted, SearchField, useIsPhone } from '../../ui';
 import { filterAnswers, indexAnswers } from './filterAnswers';
 import { TierName } from './TierName';
@@ -18,6 +19,12 @@ export const PAGE = 100;
 /** Same order as the list: rarest first. */
 const TIER_ORDER = [...SCORING_TIER_IDS].reverse();
 const count = (n: number) => n.toLocaleString('en-US');
+
+/** "30 Nov 2026" */
+const listDate = (day: string) =>
+  dayLabel(day)
+    .slice(4)
+    .replace(/[A-Z]{3}/, (month) => month[0] + month.slice(1).toLowerCase());
 
 export interface AnswersDialogProps {
   prompt: PromptPublic | null;
@@ -123,9 +130,11 @@ export function AnswersDialog({ prompt, load, onClose }: AnswersDialogProps) {
           {prompt ? (
             <>
               {' · '}
-              <span className="results-nowrap">frozen {dayLabel(prompt.asOf).slice(4)}</span>
+              <span className="results-nowrap">Answer list closed {listDate(prompt.asOf)}</span>
             </>
           ) : null}
+          {' · '}
+          <span className="results-nowrap">Tiers set by our editors</span>
         </>
       }
       toolbar={
@@ -175,7 +184,7 @@ export function AnswersDialog({ prompt, load, onClose }: AnswersDialogProps) {
             rowKey={(a) => a.display}
             highlight={(a) => a.yours === true}
             empty={
-              wanted.trim() ? (
+              !isBlank(wanted) ? (
                 <>
                   No answer matches <Quoted>{wanted.trim()}</Quoted>.
                 </>
@@ -191,7 +200,7 @@ export function AnswersDialog({ prompt, load, onClose }: AnswersDialogProps) {
               ) : (
                 // The table says it to the eye; only a live region says it aloud.
                 <span className="visually-hidden">
-                  {wanted.trim() ? `No answer matches ${wanted.trim()}.` : 'No answers in this tier.'}
+                  {!isBlank(wanted) ? `No answer matches ${wanted.trim()}.` : 'No answers in this tier.'}
                 </span>
               )}
             </p>

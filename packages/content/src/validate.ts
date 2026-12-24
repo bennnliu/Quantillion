@@ -1,4 +1,12 @@
-import { buildIndex, normalize } from '@quantillion/engine';
+import {
+  buildIndex,
+  isCountryKey,
+  isGenericWord,
+  isKnownWord,
+  isPlaceWord,
+  normalize,
+  PLACEHOLDERS,
+} from '@quantillion/engine';
 import {
   type AnswerData,
   CONTENT_AS_OF,
@@ -7,11 +15,12 @@ import {
   MAX_ANSWER_CHARS,
   type PromptData,
   PromptFileSchema,
-  type ScoringTierId,
   SCORING_TIER_IDS,
+  type ScoringTierId,
 } from '@quantillion/shared';
 import { expandPrompt } from './expand';
-import { plannedPrompt } from './plan';
+import { PEOPLE_PROMPTS, plannedPrompt } from './plan';
+import { COMMON_SURNAMES } from './surnames';
 
 /** error: the check fails. warn: look at it. note: harmless, for information. */
 export type IssueLevel = 'error' | 'warn' | 'note';
@@ -43,6 +52,8 @@ const MAX_DISPLAY_CHARS = 80;
 export const MAX_SCOPE_CHARS = 95;
 const MAX_ALIASES = 30;
 const MAX_JACKPOT_WORDS = 3;
+/** From this many answers on, up to 8 may be Crowded Trade. */
+const LONG_LIST = 200;
 
 export function countTiers(answers: readonly AnswerData[]): TierCounts {
   const counts = Object.fromEntries(SCORING_TIER_IDS.map((t) => [t, 0])) as TierCounts;
@@ -122,13 +133,18 @@ export function validatePrompt(id: string, raw: unknown, options: ValidateOption
 
   checkTiers(prompt, counts, total, add);
   checkSurfaces(prompt, add);
+  checkBareWords(prompt, add);
   checkAmbiguous(prompt, add);
   for (const kind of ['prefix', 'suffix'] as const) {
     for (const s of prompt.strip[kind]) {
       if (!/[\p{L}\p{N}]/u.test(s))
         add('error', 'EMPTY_STRIP', `strip.${kind} has an entry with no letters or digits: ${q(s)}.`);
-      if (/[{}]/.test(s) && s.trim() !== '{country}')
-        add('error', 'STRIP_PLACEHOLDER', `strip.${kind} has ${q(s)}; the only placeholder is "{country}".`);
+      if (/[{}]/.test(s) && !(s.trim() in PLACEHOLDERS))
+        add(
+          'error',
+          'STRIP_PLACEHOLDER',
+          `strip.${kind} has ${q(s)}; the placeholders are ${Object.keys(PLACEHOLDERS).map(q).join(' and ')}.`,
+        );
     }
   }
   checkIndex(prompt, add);
@@ -176,8 +192,9 @@ function checkTiers(prompt: PromptData, counts: TierCounts, total: number, add: 
   } else if (counts.consensus < 4 || counts.consensus > 10) {
     add('warn', 'CONSENSUS_BAND', `${counts.consensus} answers have tier "consensus"; the usual band is 4 to 10.`);
   }
-  if (counts.crowded > 4)
-    add('warn', 'CROWDED_BAND', `${counts.crowded} answers have tier "crowded"; the usual band is 0 to 4.`);
+  const crowded = total >= LONG_LIST ? 8 : 4;
+  if (counts.crowded > crowded)
+    add('warn', 'CROWDED_BAND', `${counts.crowded} answers have tier "crowded"; the usual band is 0 to ${crowded}.`);
   if (counts.darkpool < total * 0.25) {
     add(
       'error',
@@ -246,6 +263,50 @@ function checkSurfaces(prompt: PromptData, add: Add): void {
       );
     } else {
       seen.set(a.id, a);
+    }
+  }
+}
+
+/** The tiers of names that everybody knows. Their holders may keep a common surname or an everyday word. */
+const FAMOUS: readonly ScoringTierId[] = ['consensus', 'crowded', 'offindex'];
+
+/**
+ * An alias always counts as it stands, so in a rare tier it may not be a bare country, a word like "market" or a surname that
+ * half a million people share. The engine already keeps such words from slipping in as short forms.
+ */
+function checkBareWords(prompt: PromptData, add: Add): void {
+  const people = PEOPLE_PROMPTS.has(prompt.id);
+  const companies = prompt.strip.suffix.some((s) => s.trim() === '{legal}');
+  const countries = 2 * prompt.answers.filter((a) => isCountryKey(normalize(a.display))).length > prompt.answers.length;
+  for (const a of prompt.answers) {
+    const display = normalize(a.display);
+    for (const alias of a.aliases) {
+      const key = normalize(alias);
+      const name = `Alias ${q(alias)} of ${q(a.display)}`;
+      if (people) {
+        if (COMMON_SURNAMES.has(key) && !FAMOUS.includes(a.tier))
+          add(
+            'error',
+            'COMMON_SURNAME',
+            `${name} is a very common surname. Leave it out: the game then asks for a first name.`,
+          );
+      } else if (!countries && isCountryKey(key) && !isCountryKey(display)) {
+        add('error', 'BARE_COUNTRY', `${name} is only a country. Write the whole name ("${alias} stock exchange").`);
+      } else if (isGenericWord(key) && a.tier !== 'consensus' && !display.startsWith(key)) {
+        add('error', 'GENERIC_ALIAS', `${name} is a common word that names nothing by itself. Write the whole name.`);
+      }
+      if (
+        (people || companies) &&
+        isKnownWord(key) &&
+        !isPlaceWord(key) &&
+        !FAMOUS.includes(a.tier) &&
+        !display.startsWith(key)
+      )
+        add(
+          'error',
+          'EVERYDAY_WORD',
+          `${name} is an everyday word and would pay a rare tier for it. Write the whole name.`,
+        );
     }
   }
 }

@@ -1,9 +1,11 @@
 import type { ScoringTierId, SheetAnswer } from '@quantillion/shared';
+import { isBlank } from '../../state/blank';
 
 /** Case, accents and punctuation do not matter when looking something up. */
 export function searchKey(text: string): string {
   return text
     .normalize('NFKD')
+    .replace(/\p{Default_Ignorable_Code_Point}/gu, '')
     .replace(/\p{M}/gu, '')
     .toLowerCase()
     .replace(/[^\p{L}\p{N}+#]+/gu, ' ')
@@ -28,7 +30,7 @@ export function filterAnswers(
 ): SheetAnswer[] {
   const key = searchKey(query);
   // Only punctuation: nothing can match, unlike an empty box, which matches everything.
-  if (!key && query.trim()) return [];
+  if (!key && !isBlank(query)) return [];
   return index
     .filter((a) => (tier === null || a.answer.tier === tier) && (!key || a.key.includes(key)))
     .map((a) => a.answer);

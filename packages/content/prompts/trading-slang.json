@@ -475,7 +475,6 @@
     },
     {
       "display": "Degen trade",
-      "aliases": ["gambling"],
       "tier": "edge"
     },
     {
@@ -660,7 +659,7 @@
     },
     {
       "display": "Opening bell",
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Closing bell",
@@ -676,7 +675,7 @@
     },
     {
       "display": "Contrarian",
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Multibagger",
@@ -801,7 +800,7 @@
     {
       "display": "Dollar cost averaging",
       "aliases": ["dca", "dollar cost average"],
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Hopium",
@@ -854,7 +853,7 @@
     {
       "display": "In the money",
       "aliases": ["out of the money", "at the money", "itm", "otm", "atm"],
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "PnL",
@@ -983,7 +982,7 @@
     },
     {
       "display": "Meltdown",
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Window dressing",
@@ -1024,7 +1023,7 @@
     {
       "display": "Meme coin",
       "aliases": ["memecoins"],
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Don't fight the Fed",
@@ -1113,6 +1112,80 @@
     {
       "display": "Backwardation",
       "tier": "edge"
+    },
+    {
+      "display": "Bear hug",
+      "tier": "edge"
+    },
+    {
+      "display": "Cash is king",
+      "tier": "edge"
+    },
+    {
+      "display": "Double down",
+      "tier": "edge"
+    },
+    {
+      "display": "Underwater",
+      "tier": "edge"
+    },
+    {
+      "display": "Moonshot",
+      "tier": "edge"
+    },
+    {
+      "display": "Nuke",
+      "aliases": ["nuking"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cooked",
+      "tier": "edge"
+    },
+    {
+      "display": "Home run",
+      "tier": "edge"
+    },
+    {
+      "display": "Buy side",
+      "tier": "edge"
+    },
+    {
+      "display": "Sell side",
+      "tier": "edge"
+    },
+    {
+      "display": "Bottom fishing",
+      "aliases": ["bottom fisher", "knife catching"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lipstick on a pig",
+      "tier": "edge"
+    },
+    {
+      "display": "Pattern day trader",
+      "aliases": ["pdt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Helicopter money",
+      "aliases": ["helicopter ben"],
+      "tier": "edge"
+    },
+    {
+      "display": "Offering",
+      "tier": "edge"
+    },
+    {
+      "display": "Lot",
+      "aliases": ["round lot", "odd lot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buck",
+      "aliases": ["bucks"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -1143,15 +1216,12 @@
     "Apes together strong",
     "Pumpamentals",
     "Dilution|diluted",
-    "Offering",
     "Days to cover",
     "Hard to borrow|htb",
     "Locate",
     "Uptick|uptick rule|downtick",
     "Yard",
-    "Buck|bucks",
     "Big figure|the figure|handle|big fig",
-    "Lot|round lot|odd lot",
     "Clip|clips",
     "Stick|sticks",
     "Size|real size",
@@ -1166,7 +1236,6 @@
     "Gamma scalping",
     "Pin risk|pinning|pinned",
     "Momo|momentum|momentum trading",
-    "Moonshot",
     "Darling|market darling",
     "Sleeper",
     "Black knight",
@@ -1186,16 +1255,11 @@
     "Plunge protection team|ppt",
     "Stimmy|stimmies",
     "Blow-off top",
-    "Bottom fishing|bottom fisher|knife catching",
     "Catching the bottom|bottom ticking|bottom tick",
     "Buying climax",
     "Nifty Fifty",
     "Bellwether",
     "Big Board",
-    "Buy side",
-    "Sell side",
-    "Underwater",
-    "Home run",
     "Overtrading",
     "Tilt|on tilt",
     "Analysis paralysis",
@@ -1204,7 +1268,6 @@
     "Rubber band effect",
     "Cockroach theory",
     "Barbell",
-    "Bear hug",
     "Bear raid",
     "Short and distort",
     "Squawk box|squawk",
@@ -1248,7 +1311,6 @@
     "Bots|algo|algos",
     "Tape bomb",
     "Sector rotation|rotation",
-    "Pattern day trader|pdt",
     "Edge",
     "Trend is your friend|the trend is your friend",
     "Tailwind|tailwinds",
@@ -1256,26 +1318,21 @@
     "FDs|fd",
     "Green candle|big green candle",
     "Froth|frothy",
-    "Cash is king",
-    "Double down",
     "Roll|rolling",
     "Opex|options expiration",
     "Chop shop",
-    "Lipstick on a pig",
     "Don't fight the tape",
     "MEV|sniping",
-    "GM",
     "Long only",
     "Color",
     "Bond king",
-    "Nuke|nuking",
-    "Cooked",
     "Whitelist",
     "Vaporware",
     "Bleeding|bleed",
     "Trap",
     "Elephant hunting|elephant",
-    "Helicopter money|helicopter ben"
+    "Operator",
+    "Upper circuit|lower circuit|circuit limit"
   ],
   "ambiguous": [],
   "notes": "Head ranked by frequency across retail glossaries. Fat tail sources: https://en.wikipedia.org/wiki/Texas_hedge and https://cropwatch.unl.edu/2020/beware-texas-hedge"

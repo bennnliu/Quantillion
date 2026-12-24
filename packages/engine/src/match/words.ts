@@ -13,54 +13,77 @@ const words = (text: string): string[] => text.split(/\s+/).filter(Boolean);
 
 /** Lower-case ASCII, as tokenize() leaves them. */
 const COUNTRY_NAMES = lines(`
-  afghanistan, albania, algeria, angola, argentina, armenia, australia, austria, azerbaijan, bahamas, bahrain,
-  bangladesh, barbados, belarus, belgium, belize, benin, bhutan, bolivia, bosnia, botswana, brazil, britain,
-  great britain, brunei, bulgaria, burkina faso, burundi, cambodia, cameroon, canada, cape verde, chad, chile, china,
-  colombia, congo, costa rica, croatia, cuba, cyprus, czechia, czech republic, denmark, dominican republic, ecuador,
-  egypt, el salvador, england, eritrea, estonia, eswatini, ethiopia, eu, euro area, euro zone, eurozone,
-  european union, fiji, finland, france, gabon, gambia, georgia, germany, ghana, greece, guatemala, guinea, guyana,
-  haiti, honduras, hungary, iceland, india, indonesia, iran, iraq, ireland, israel, italy, ivory coast, jamaica, japan,
-  jordan, kazakhstan, kenya, korea, kosovo, kuwait, kyrgyzstan, laos, latvia, lebanon, lesotho, liberia, libya,
-  lithuania, madagascar, malawi, malaysia, maldives, mali, malta, mauritania, mauritius, mexico, moldova, mongolia,
-  montenegro, morocco, mozambique, myanmar, namibia, nepal, netherlands, new zealand, nz, nicaragua, niger, nigeria,
-  north korea, north macedonia, norway, oman, pakistan, panama, papua new guinea, paraguay, peru, philippines, poland,
-  portugal, qatar, romania, russia, rwanda, samoa, saudi arabia, scotland, senegal, serbia, seychelles, sierra leone,
-  slovakia, slovenia, somalia, south africa, south korea, spain, sri lanka, sudan, suriname, sweden, switzerland,
-  syria, taiwan, tajikistan, tanzania, thailand, togo, tonga, trinidad, tunisia, turkey, turkiye, turkmenistan, uae,
-  uganda, uk, ukraine, united arab emirates, united kingdom, united states, united states of america, america, uruguay,
-  us, usa, uzbekistan, venezuela, vietnam, wales, yemen, zambia, zimbabwe`);
+  afghanistan, albania, algeria, america, andorra, angola, antigua, antigua and barbuda, argentina, armenia, aruba,
+  australia, austria, azerbaijan, bahamas, bahrain, bangladesh, barbados, belarus, belgium, belize, benin, bermuda,
+  bhutan, bolivia, bosnia, bosnia and herzegovina, botswana, brazil, britain, brunei, bulgaria, burkina faso, burma,
+  burundi, cambodia, cameroon, canada, cape verde, cayman islands, central african republic, chad, chile, china,
+  colombia, comoros, congo, costa rica, croatia, cuba, curacao, cyprus, czech republic, czechia, denmark, djibouti,
+  dominica, dominican republic, dr congo, east timor, ecuador, egypt, el salvador, england, equatorial guinea,
+  eritrea, estonia, eswatini, ethiopia, eu, euro area, euro zone, european union, eurozone, faroe islands, fiji,
+  finland, france, gabon, gambia, georgia, germany, ghana, gibraltar, great britain, greece, greenland, grenada,
+  guatemala, guernsey, guinea, guinea bissau, guyana, haiti, holland, honduras, hungary, iceland, india, indonesia,
+  iran, iraq, ireland, isle of man, israel, italy, ivory coast, jamaica, japan, jersey, jordan, kazakhstan, kenya,
+  kiribati, korea, kosovo, kuwait, kyrgyzstan, laos, latvia, lebanon, lesotho, liberia, libya, liechtenstein,
+  lithuania, luxembourg, madagascar, malawi, malaysia, maldives, mali, malta, marshall islands, mauritania, mauritius,
+  mexico, micronesia, moldova, monaco, mongolia, montenegro, morocco, mozambique, myanmar, namibia, nauru, nepal,
+  netherlands, new zealand, nicaragua, niger, nigeria, north korea, north macedonia, norway, nz, oman, pakistan,
+  palau, palestine, panama, papua new guinea, paraguay, peru, philippines, poland, portugal, puerto rico, qatar,
+  romania, russia, rwanda, saint kitts, saint kitts and nevis, saint lucia, saint vincent,
+  saint vincent and the grenadines, samoa, san marino, sao tome, sao tome and principe, saudi arabia, scotland,
+  senegal, serbia, seychelles, sierra leone, singapore, slovakia, slovenia, solomon islands, somalia, south africa,
+  south korea, south sudan, spain, sri lanka, sudan, suriname, swaziland, sweden, switzerland, syria, taiwan,
+  tajikistan, tanzania, thailand, timor leste, togo, tonga, trinidad, trinidad and tobago, tunisia, turkey, turkiye,
+  turkmenistan, tuvalu, uae, uganda, uk, ukraine, united arab emirates, united kingdom, united states,
+  united states of america, uruguay, us, usa, uzbekistan, vanuatu, vatican, vatican city, venezuela, vietnam, wales,
+  yemen, zambia, zimbabwe`);
 
 const NATIONALITIES = lines(`
-  african, albanian, algerian, american, angolan, argentine, argentinian, armenian, asian, australian, austrian,
-  azerbaijani, bahraini, bangladeshi, belgian, bolivian, bosnian, brazilian, british, bulgarian, cambodian, canadian,
-  chilean, chinese, colombian, costa rican, croatian, cypriot, czech, danish, dominican, dutch, ecuadorian, egyptian,
-  english, estonian, ethiopian, european, filipino, finnish, french, georgian, german, ghanaian, greek, guatemalan,
-  hungarian, icelandic, indian, indonesian, iranian, iraqi, irish, israeli, italian, jamaican, japanese,
-  jordanian, kazakh, kenyan, korean, kuwaiti, latvian, lebanese, lithuanian, macedonian, malaysian,
-  maltese, mauritian, mexican, moldovan, mongolian, moroccan, namibian, nepalese, nicaraguan, nigerian,
-  north korean, norwegian, omani, pakistani, panamanian, paraguayan, peruvian, philippine, polish, portuguese, qatari,
-  romanian, russian, rwandan, saudi, saudi arabian, scottish, senegalese, serbian, singaporean, slovak,
-  slovakian, slovenian, south african, south korean, spanish, sri lankan, swedish, swiss, syrian, taiwanese,
-  tanzanian, thai, tunisian, turkish, ugandan, ukrainian, uruguayan, uzbek, venezuelan, vietnamese, zambian,
-  zimbabwean`);
+  afghan, african, albanian, algerian, american, andorran, angolan, antiguan, argentine, argentinian, armenian,
+  aruban, asian, australian, austrian, azerbaijani, bahamian, bahraini, bangladeshi, barbadian, belarusian, belgian,
+  belizean, beninese, bermudian, bhutanese, bolivian, bosnian, brazilian, british, bruneian, bulgarian, burkinabe,
+  burmese, burundian, cambodian, cameroonian, canadian, cape verdean, caymanian, central african, chadian, chilean,
+  chinese, colombian, comoran, congolese, costa rican, croatian, cuban, cypriot, czech, danish, djiboutian, dominican,
+  dutch, ecuadorian, egyptian, emirati, english, equatorial guinean, eritrean, estonian, ethiopian, european, faroese,
+  fijian, filipino, finnish, french, gabonese, gambian, georgian, german, ghanaian, greek, greenlandic, grenadian,
+  guatemalan, guinean, guyanese, haitian, herzegovinian, honduran, hungarian, icelandic, indian, indonesian, iranian,
+  iraqi, irish, israeli, italian, ivorian, jamaican, japanese, jordanian, kazakh, kazakhstani, kenyan, korean,
+  kosovar, kuwaiti, kyrgyz, kyrgyzstani, lao, laotian, latvian, lebanese, liberian, libyan, lithuanian, luxembourgish,
+  macedonian, malagasy, malawian, malaysian, maldivian, malian, maltese, manx, marshallese, mauritanian, mauritian,
+  mexican, micronesian, moldovan, monegasque, mongolian, montenegrin, moroccan, mozambican, namibian, nauruan,
+  nepalese, new zealander, nicaraguan, nigerian, nigerien, north korean, norwegian, omani, pakistani, palauan,
+  palestinian, panamanian, papua new guinean, paraguayan, peruvian, philippine, polish, portuguese, puerto rican,
+  qatari, romanian, russian, rwandan, salvadoran, samoan, saudi, saudi arabian, scandinavian, scottish, senegalese,
+  serbian, seychellois, sierra leonean, singaporean, slovak, slovakian, slovene, slovenian, somali, south african,
+  south korean, spanish, sri lankan, sudanese, surinamese, swazi, swedish, swiss, syrian, taiwanese, tajik, tanzanian,
+  thai, togolese, tongan, trinidadian, tunisian, turkish, turkmen, tuvaluan, ugandan, ukrainian, uruguayan, uzbek,
+  uzbekistani, venezuelan, vietnamese, welsh, yemeni, zambian, zimbabwean`);
 
-/** Kept apart from the countries: "Singapore" names an exchange the way "London" does. */
-const CITY_STATES = ['hong kong', 'luxembourg', 'macau', 'monaco', 'singapore'];
+/** Kept apart from the countries: "Hong Kong" names an exchange the way "London" does. */
+const CITY_REGIONS = ['hong kong', 'macau'];
 
 /** What "{country}" stands for in a prompt's strip list. */
-export const COUNTRY_WORDS: readonly string[] = [...COUNTRY_NAMES, ...NATIONALITIES, ...CITY_STATES];
+export const COUNTRY_WORDS: readonly string[] = [...COUNTRY_NAMES, ...NATIONALITIES, ...CITY_REGIONS];
 
+/** What "{legal}" stands for in a prompt's strip list, as tokenize() leaves them ("A/S" is "as", "N.V." is "nv"). */
+export const LEGAL_FORMS: readonly string[] = lines(`
+  inc, incorporated, corp, corporation, co, and co, company, and company, plc, public limited company, ltd, limited,
+  pty ltd, pte ltd, pvt ltd, private limited, llc, llp, lp, ag, se, kgaa, gmbh, sa, s a, sas, sca, nv, n v, bv, spa,
+  s p a, ab, publ, asa, as, a s, oyj, kk, k k, bhd, berhad, tbk, pjsc, pao, sab, sab de cv, s a b de c v, ltda`);
+
+/** Also Dalal Street, Mumbai, so that its Wolf is not taken for the one of Wall Street. */
 const CITIES = lines(`
   amsterdam, athens, auckland, bangkok, barcelona, beijing, berlin, boston, brussels, chicago, copenhagen, delhi,
-  dublin, frankfurt, geneva, houston, istanbul, jakarta, johannesburg, london, los angeles, madrid, manila, melbourne,
+  dalal, dublin, frankfurt, geneva, houston, istanbul, jakarta, johannesburg, london, los angeles, madrid, manila, melbourne,
   miami, milan, montreal, moscow, mumbai, munich, new york, osaka, paris, rome, san francisco, seoul, shanghai,
   shenzhen, stockholm, sydney, taipei, tehran, tokyo, toronto, vancouver, vienna, warsaw, washington, zurich,
   africa, asia, europe, antarctica`);
 
-/** Words that describe a whole class of names. On their own they name nothing. */
+/** Words that describe a whole class of names. On their own, and next to each other, they name nothing. */
 const GENERIC = new Set(
   words(`company business firm bank rate price trade stock share tax bond gold money asset fund security market
-    general american national international global world foreign domestic public private federal state central new other`),
+    general american national international global world foreign domestic public private federal state central new other
+    economic economy finance financial government investment
+    cooperative`),
 );
 const COUNTRY_KEYS = new Set([...COUNTRY_NAMES, ...NATIONALITIES].map((name) => name.replaceAll(' ', '')));
 

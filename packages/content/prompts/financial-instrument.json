@@ -68,7 +68,7 @@
     },
     {
       "display": "Mutual fund",
-      "aliases": ["unit trust", "fund", "investment fund"],
+      "aliases": ["unit trust", "investment fund"],
       "tier": "consensus"
     },
     {
@@ -196,16 +196,7 @@
     },
     {
       "display": "Currency",
-      "aliases": [
-        "foreign exchange",
-        "forex",
-        "fx",
-        "cash",
-        "money",
-        "foreign currency",
-        "currencies",
-        "currency pair"
-      ],
+      "aliases": ["foreign exchange", "forex", "fx", "cash", "foreign currency", "currencies", "currency pair"],
       "tier": "offindex"
     },
     {
@@ -334,7 +325,8 @@
     },
     {
       "display": "Debenture",
-      "tier": "edge"
+      "tier": "edge",
+      "aliases": ["ncd", "non convertible debenture"]
     },
     {
       "display": "Savings bond",
@@ -466,7 +458,7 @@
     },
     {
       "display": "LEAPS",
-      "aliases": ["long term equity anticipation securities"],
+      "aliases": ["long term equity anticipation securities", "leap"],
       "tier": "edge"
     },
     {
@@ -499,7 +491,7 @@
     },
     {
       "display": "Deposit",
-      "aliases": ["term deposit", "fixed deposit", "savings account", "bank deposit", "time deposit"],
+      "aliases": ["term deposit", "fixed deposit", "savings account", "bank deposit", "time deposit", "fd"],
       "tier": "edge"
     },
     {

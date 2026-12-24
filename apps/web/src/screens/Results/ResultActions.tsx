@@ -48,8 +48,21 @@ export function ResultActions({
 
   useEffect(() => {
     if (copy !== 'blocked') return;
-    box.current?.focus();
-    box.current?.select();
+    const el = box.current;
+    if (!el) return;
+    el.focus({ preventScroll: true });
+    el.select();
+    // As tall as its text, however that wraps: the link stands on the last line.
+    const fitHeight = () => {
+      el.style.height = 'auto';
+      el.style.height = `${el.scrollHeight + el.offsetHeight - el.clientHeight}px`;
+    };
+    fitHeight();
+    el.parentElement?.parentElement?.scrollIntoView?.({ block: 'nearest' });
+    if (typeof ResizeObserver === 'undefined') return;
+    const watch = new ResizeObserver(fitHeight);
+    watch.observe(el.parentElement!);
+    return () => watch.disconnect();
   }, [copy]);
 
   // The practice button shows the Enter key, so Enter works before anything has been focused.
@@ -81,30 +94,26 @@ export function ResultActions({
       {copy === 'copied' ? 'Copied' : 'Copy result'}
     </KeycapButton>
   );
-  // Over the sheet, not in it: the buttons and the drawing stay where they are.
-  const copyButton = (
-    <div className="results__copy">
-      {button}
-      {copy === 'blocked' ? (
-        // biome-ignore lint/a11y/noStaticElementInteractions: Esc closes the box from the text inside it.
-        <div className="results__fallback" onKeyDown={(e) => e.key === 'Escape' && close()}>
-          <label>
-            <span className="t-scope">Copy this:</span>
-            <textarea
-              ref={box}
-              readOnly
-              rows={text.split('\n').length}
-              value={text}
-              onFocus={(e) => e.currentTarget.select()}
-            />
-          </label>
-          <KeycapButton size="sm" onClick={close}>
-            Close
-          </KeycapButton>
-        </div>
-      ) : null}
-    </div>
-  );
+  // A row of its own between the buttons and the rest: it covers no other control.
+  const fallback =
+    copy === 'blocked' ? (
+      // biome-ignore lint/a11y/noStaticElementInteractions: Esc closes the box from the text inside it.
+      <div className="results__fallback" onKeyDown={(e) => e.key === 'Escape' && close()}>
+        <label>
+          <span className="t-scope">Copy this:</span>
+          <textarea
+            ref={box}
+            readOnly
+            rows={text.split('\n').length}
+            value={text}
+            onFocus={(e) => e.currentTarget.select()}
+          />
+        </label>
+        <KeycapButton size="sm" onClick={close}>
+          Close
+        </KeycapButton>
+      </div>
+    ) : null;
 
   const backButton = game.daily ? (
     <KeycapButton variant={wide ? 'quiet' : 'secondary'} busy={busy} onClick={actions.showDaily}>
@@ -120,17 +129,18 @@ export function ResultActions({
             <KeycapButton variant="primary" keycap="enter" busy={busy} onClick={actions.practice}>
               New practice sheet
             </KeycapButton>
-            {wide ? copyButton : backButton}
+            {wide ? button : backButton}
           </>
         ) : (
           <>
-            {copyButton}
+            {button}
             <KeycapButton busy={busy} onClick={actions.practice}>
               Play a practice sheet
             </KeycapButton>
           </>
         )}
       </div>
+      {fallback}
       <span className="visually-hidden" role="status">
         {copy === 'copied' ? 'Result copied' : ''}
       </span>
@@ -144,7 +154,7 @@ export function ResultActions({
       ) : null}
       {practice || !game.newDay ? (
         <div className="results__last">
-          {practice ? (wide ? backButton : copyButton) : null}
+          {practice ? (wide ? backButton : button) : null}
           {game.newDay ? null : <NextSheet game={game} actions={actions} />}
         </div>
       ) : null}

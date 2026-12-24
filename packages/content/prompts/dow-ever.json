@@ -10,22 +10,7 @@
   "target": 120,
   "strip": {
     "prefix": [],
-    "suffix": [
-      "inc",
-      "corp",
-      "corporation",
-      "company",
-      "co",
-      "incorporated",
-      "plc",
-      "ltd",
-      "limited",
-      "group",
-      "holdings",
-      "nv",
-      "lp",
-      "llc"
-    ]
+    "suffix": ["group", "holdings", "{legal}"]
   },
   "sources": [
     "https://en.wikipedia.org/wiki/Historical_components_of_the_Dow_Jones_Industrial_Average",
@@ -426,6 +411,39 @@
       "display": "Loew's",
       "aliases": ["loews", "loew's theatres", "loews theatres"],
       "tier": "edge"
+    },
+    {
+      "display": "Borden",
+      "tier": "edge"
+    },
+    {
+      "display": "Nash Motors",
+      "aliases": ["nash", "nash kelvinator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hudson Motor",
+      "aliases": ["hudson motor car", "hudson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mack Trucks",
+      "aliases": ["mack"],
+      "tier": "edge"
+    },
+    {
+      "display": "National Cash Register",
+      "aliases": ["ncr"],
+      "tier": "edge"
+    },
+    {
+      "display": "International Shoe",
+      "tier": "edge"
+    },
+    {
+      "display": "Curtiss-Wright",
+      "aliases": ["curtiss wright"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -463,20 +481,13 @@
     "Corn Products Refining|corn products",
     "United States Realty and Construction|us realty|u s realty",
     "United Drug|united drug stores|drug inc",
-    "Victor Talking Machine|victor",
+    "Victor Talking Machine",
     "Remington Typewriter|remington",
-    "Mack Trucks|mack",
-    "Nash Motors|nash|nash kelvinator",
-    "Hudson Motor|hudson motor car|hudson",
     "Wright Aeronautical|wright",
-    "Curtiss-Wright|curtiss wright",
     "General Railway Signal",
     "Texas Gulf Sulphur|texas gulf sulfur",
     "Atlantic Refining",
-    "Borden",
-    "Liggett & Myers|liggett and myers|liggett",
-    "National Cash Register|ncr",
-    "International Shoe"
+    "Liggett & Myers|liggett and myers|liggett"
   ],
   "ambiguous": [],
   "notes": "Proxy: current membership and public fame. Renamed companies are aliases of one answer. Railroads of the pre-1896 average are excluded. Fat Tail fact: https://www.fool.com/investing/general/2013/04/09/what-happened-to-the-first-12-stocks-on-the-dow.aspx and https://stacker.com/stories/3658/12-original-companies-dow-jones-industrial-average-and-what-happened-them"

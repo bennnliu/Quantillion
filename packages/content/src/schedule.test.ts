@@ -1,10 +1,14 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { checkSheetFiles } from './check';
-import { plannedPrompt, plannedSlots, PROMPT_PLAN } from './plan';
+import { contentRoot } from './load';
+import { PROMPT_PLAN, plannedPrompt, plannedSlots } from './plan';
 import { pickPractice } from './practice';
 import {
-  conflictTest,
   CYCLE_DAYS,
+  conflictTest,
+  formatSchedule,
   generateSchedule,
   mulberry32,
   SCHEDULE_ROWS,
@@ -50,6 +54,12 @@ describe('committed schedule.json and conflicts.json', () => {
     for (let d = 0; d < schedule.length; d += CYCLE_DAYS) {
       expect(new Set(schedule.slice(d, d + CYCLE_DAYS).flat()).size).toBe(42);
     }
+  });
+});
+
+describe('formatSchedule', () => {
+  it('writes the committed file unchanged, so a new schedule only shows real changes', () => {
+    expect(formatSchedule(schedule)).toBe(readFileSync(join(contentRoot(), 'schedule.json'), 'utf8'));
   });
 });
 

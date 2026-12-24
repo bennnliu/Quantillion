@@ -16,11 +16,14 @@ export interface StatusLineProps {
   actionsAt?: 'beside' | 'below';
 }
 
-/** Always takes the same height (one line on desktop, two on phones), so nothing moves when a message appears. */
+/**
+ * Takes the same height (one line on desktop, two on phones), so nothing moves when a message appears. Only a message
+ * that a reader's own text settings make longer takes more: the Stage reads the height of [data-row].
+ */
 export function StatusLine({ id, tone = 'quiet', children, short, actions, actionsAt = 'beside' }: StatusLineProps) {
   return (
-    <div className="q-status" data-tone={tone} data-actions={actions ? actionsAt : undefined}>
-      <p className="q-status__text" id={id} role="status">
+    <div className="q-status" data-row="" data-tone={tone} data-actions={actions ? actionsAt : undefined}>
+      <div className="q-status__text" id={id} role="status">
         {short ? (
           <>
             <span className="q-status__full">{children}</span>
@@ -31,7 +34,7 @@ export function StatusLine({ id, tone = 'quiet', children, short, actions, actio
         ) : (
           children
         )}
-      </p>
+      </div>
       {actions ? <div className="q-status__actions">{actions}</div> : null}
     </div>
   );

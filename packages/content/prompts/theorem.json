@@ -22,6 +22,14 @@
     {
       "text": "Gauss",
       "answers": ["gauss-markov-theorem", "divergence-theorem", "gauss-bonnet-theorem", "gauss-s-lemma"]
+    },
+    {
+      "text": "König",
+      "answers": ["konig-s-lemma", "konig-s-theorem"]
+    },
+    {
+      "text": "König's",
+      "answers": ["konig-s-lemma", "konig-s-theorem"]
     }
   ],
   "notes": "Head ranked by frequency in school and university textbooks. Fat Tail fact: https://mathworld.wolfram.com/PizzaTheorem.html and https://en.wikipedia.org/wiki/Pizza_theorem",
@@ -29,7 +37,7 @@
     {
       "display": "Pythagorean theorem",
       "tier": "consensus",
-      "aliases": ["pythagoras", "pythagoras theorem", "pythagorus"]
+      "aliases": ["pythagoras", "pythagoras theorem", "pythagorus", "pythagorean"]
     },
     {
       "display": "Central limit theorem",
@@ -111,12 +119,12 @@
     {
       "display": "Intermediate value theorem",
       "tier": "offindex",
-      "aliases": ["ivt", "intermediate value", "bolzano theorem"]
+      "aliases": ["ivt", "intermediate value", "bolzano theorem", "bolzano"]
     },
     {
       "display": "Fundamental theorem of algebra",
       "tier": "offindex",
-      "aliases": ["d'alembert theorem", "d'alembert-gauss theorem"]
+      "aliases": ["d'alembert theorem", "d'alembert-gauss theorem", "dalembert"]
     },
     {
       "display": "Fundamental theorem of arithmetic",
@@ -196,7 +204,7 @@
     {
       "display": "Gauss-Markov theorem",
       "tier": "offindex",
-      "aliases": ["gauss markov", "blue"]
+      "aliases": ["gauss markov"]
     },
     {
       "display": "Hahn-Banach theorem",
@@ -226,7 +234,14 @@
     {
       "display": "Divergence theorem",
       "tier": "offindex",
-      "aliases": ["gauss theorem", "gauss divergence", "ostrogradsky theorem", "gauss-ostrogradsky"]
+      "aliases": [
+        "gauss theorem",
+        "gauss divergence",
+        "ostrogradsky theorem",
+        "gauss-ostrogradsky",
+        "ostrogradsky",
+        "divergence"
+      ]
     },
     {
       "display": "Spectral theorem",
@@ -345,12 +360,12 @@
     },
     {
       "display": "Halting theorem",
-      "aliases": ["halting problem", "turing theorem"],
+      "aliases": ["halting problem", "turing theorem", "turing", "halting"],
       "tier": "edge"
     },
     {
       "display": "CAP theorem",
-      "aliases": ["brewer theorem", "cap"],
+      "aliases": ["brewer theorem", "cap", "brewer"],
       "tier": "edge"
     },
     {
@@ -380,7 +395,7 @@
     },
     {
       "display": "Little's law",
-      "aliases": ["little lemma", "little theorem"],
+      "aliases": ["little lemma", "little theorem", "little"],
       "tier": "edge"
     },
     {
@@ -405,17 +420,17 @@
     },
     {
       "display": "Minimax theorem",
-      "aliases": ["von neumann minimax", "von neumann theorem"],
+      "aliases": ["von neumann minimax", "von neumann theorem", "minimax"],
       "tier": "edge"
     },
     {
       "display": "Birkhoff ergodic theorem",
-      "aliases": ["ergodic theorem", "birkhoff"],
+      "aliases": ["ergodic theorem", "birkhoff", "ergodic"],
       "tier": "edge"
     },
     {
       "display": "Universal approximation theorem",
-      "aliases": ["universal approximation", "cybenko theorem"],
+      "aliases": ["universal approximation", "cybenko theorem", "cybenko"],
       "tier": "edge"
     },
     {
@@ -513,7 +528,7 @@
     },
     {
       "display": "Midpoint theorem",
-      "aliases": ["midsegment theorem", "midpoint"],
+      "aliases": ["midsegment theorem", "midpoint", "midsegment"],
       "tier": "edge"
     },
     {
@@ -595,7 +610,7 @@
     {
       "display": "Euler's formula",
       "tier": "offindex",
-      "aliases": ["euler formula", "euler identity", "eulers theorem"]
+      "aliases": ["euler formula", "euler identity", "eulers theorem", "euler"]
     },
     {
       "display": "De Moivre's theorem",
@@ -610,7 +625,7 @@
     {
       "display": "Heron's formula",
       "tier": "edge",
-      "aliases": ["herons theorem"]
+      "aliases": ["herons theorem", "heron"]
     },
     {
       "display": "Law of cosines",
@@ -625,7 +640,7 @@
     {
       "display": "Jordan curve theorem",
       "tier": "edge",
-      "aliases": ["jordan curve"]
+      "aliases": ["jordan curve", "Jordan theorem"]
     },
     {
       "display": "Hairy ball theorem",
@@ -640,7 +655,7 @@
     {
       "display": "Poincaré conjecture",
       "tier": "edge",
-      "aliases": ["perelman theorem", "poincare theorem", "poincare"]
+      "aliases": ["perelman theorem", "poincare theorem", "poincare", "perelman"]
     },
     {
       "display": "Gauss-Bonnet theorem",
@@ -903,18 +918,18 @@
     "Fano's inequality|fano",
     "Jordan's inequality",
     "Data processing inequality|dpi",
-    "Kraft inequality|kraft mcmillan",
+    "Kraft inequality|kraft mcmillan|kraft",
     "Shannon source coding theorem|source coding",
-    "Noisy channel coding theorem|shannon-hartley|shannon theorem|channel capacity",
-    "Wold's decomposition|wold theorem",
+    "Noisy channel coding theorem|shannon-hartley|shannon theorem|channel capacity|shannon",
+    "Wold's decomposition|wold theorem|wold",
     "Wiener-Khinchin theorem|wiener khintchine",
     "Frisch-Waugh-Lovell theorem|fwl|frisch waugh",
-    "Rybczynski theorem",
+    "Rybczynski theorem|rybczynski",
     "Stolper-Samuelson theorem|stolper samuelson",
     "Heckscher-Ohlin theorem|heckscher ohlin",
     "Factor price equalization theorem|factor price equalization",
     "Gibbard-Satterthwaite theorem|gibbard satterthwaite",
-    "May's theorem|may",
+    "May's theorem",
     "Revenue equivalence theorem|revenue equivalence",
     "Revelation principle",
     "Myerson-Satterthwaite theorem|myerson satterthwaite",
@@ -948,9 +963,9 @@
     "Sylvester-Gallai theorem|sylvester gallai",
     "Helly's theorem|helly",
     "Carathéodory's theorem|caratheodory",
-    "Radon's theorem",
+    "Radon's theorem|radon",
     "Isoperimetric theorem|isoperimetric",
-    "Geometrization theorem|thurston geometrization",
+    "Geometrization theorem|thurston geometrization|geometrization",
     "Theorema Egregium|remarkable theorem",
     "Poincaré-Hopf theorem|poincare hopf",
     "Lefschetz fixed-point theorem|lefschetz",
@@ -961,13 +976,13 @@
     "Tietze extension theorem|tietze",
     "Cantor-Bernstein theorem|schroder-bernstein|schroeder bernstein|cantor schroder bernstein",
     "Cantor's intersection theorem",
-    "Well-ordering theorem|well ordering|zermelo theorem",
+    "Well-ordering theorem|well ordering|zermelo theorem|zermelo",
     "König's lemma|konig lemma",
     "Löwenheim-Skolem theorem|lowenheim skolem",
     "Compactness theorem|compactness",
     "Gödel's completeness theorem|completeness",
     "Tarski's undefinability theorem|tarski",
-    "Cook-Levin theorem|cook levin|cook theorem",
+    "Cook-Levin theorem|cook levin|cook theorem|cook-levin",
     "Savitch's theorem|savitch",
     "Kleene's theorem|kleene|recursion theorem",
     "Diagonal lemma",
@@ -976,7 +991,7 @@
     "Gauss's lemma",
     "Hensel's lemma|hensel",
     "Dirichlet's theorem on arithmetic progressions|dirichlet",
-    "Catalan-Mihăilescu theorem|mihailescu|catalan theorem|catalan conjecture",
+    "Catalan-Mihăilescu theorem|mihailescu|catalan theorem|catalan conjecture|catalan",
     "Bertrand's postulate|bertrand|chebyshev theorem on primes",
     "Lucas's theorem|lucas",
     "Legendre's theorem|legendre",
@@ -987,7 +1002,7 @@
     "Van der Waerden's theorem|van der waerden",
     "Dilworth's theorem|dilworth",
     "Sperner's theorem|sperner lemma|sperner",
-    "König's theorem|konig|konigs",
+    "König's theorem",
     "Menger's theorem|menger",
     "Turán's theorem|turan",
     "Wagner's theorem|wagner",
@@ -1007,9 +1022,9 @@
     "Johnson-Lindenstrauss lemma|johnson lindenstrauss|jl lemma",
     "Yoneda lemma|yoneda",
     "Snake lemma|snake",
-    "Five lemma|five",
+    "Five lemma",
     "Nine lemma",
-    "Zassenhaus lemma|butterfly lemma",
+    "Zassenhaus lemma|butterfly lemma|zassenhaus",
     "Schur's lemma|schur|schurs",
     "Schur decomposition theorem",
     "Cayley's theorem",
@@ -1046,7 +1061,7 @@
     "Poincaré recurrence theorem|poincare recurrence",
     "KAM theorem|kolmogorov arnold moser|kam",
     "Hartman-Grobman theorem|hartman grobman",
-    "Sharkovskii's theorem|sharkovsky|sarkovskii",
+    "Sharkovskii's theorem|sharkovsky|sarkovskii|sharkovskii",
     "Sard's theorem|sard lemma|sard",
     "Frobenius theorem|frobenius",
     "Whitney embedding theorem|whitney",
@@ -1056,7 +1071,7 @@
     "Uniformization theorem|uniformization",
     "Cauchy's integral formula|cauchy integral formula",
     "Morera's theorem|morera",
-    "Rouché's theorem|rouche",
+    "Rouché's theorem|rouche|rouch",
     "Argument principle",
     "Maximum modulus principle|maximum principle",
     "Schwarz lemma|schwarz",
@@ -1065,7 +1080,7 @@
     "Mittag-Leffler theorem|mittag leffler",
     "Weierstrass factorization theorem|weierstrass factorization",
     "Abel's theorem|abel",
-    "Tauberian theorem|tauber|wiener tauberian theorem",
+    "Tauberian theorem|tauber|wiener tauberian theorem|tauberian",
     "Riemann rearrangement theorem|riemann series theorem|riemann rearrangement",
     "Stolz-Cesàro theorem|stolz cesaro",
     "Watson's lemma|watson",
@@ -1082,7 +1097,7 @@
     "Norton's theorem|norton",
     "Superposition theorem|superposition",
     "Bernoulli's principle|bernoulli theorem",
-    "Sobolev inequality|sobolev embedding",
+    "Sobolev inequality|sobolev embedding|sobolev",
     "Poincaré inequality",
     "Gronwall's inequality|gronwall|gronwall lemma",
     "Wirtinger's inequality|wirtinger",
@@ -1119,7 +1134,7 @@
     "Vysochanskij-Petunin inequality|vysochanskij petunin",
     "Dvoretzky-Kiefer-Wolfowitz inequality|dkw",
     "Efron-Stein inequality|efron stein",
-    "Clairaut's theorem|schwarz theorem|symmetry of second derivatives|young theorem",
+    "Clairaut's theorem|schwarz theorem|symmetry of second derivatives|young theorem|clairaut",
     "Leibniz integral rule|differentiation under the integral sign",
     "Skorokhod representation theorem|skorokhod",
     "Prokhorov's theorem|prokhorov",
@@ -1137,7 +1152,7 @@
     "Blackwell's renewal theorem|renewal theorem|blackwell",
     "Perron's theorem|perron",
     "Stein's lemma|stein",
-    "Isserlis' theorem|isserlis|wick theorem",
+    "Isserlis' theorem|isserlis|wick theorem|wick",
     "Bapat-Beg theorem",
     "Wigner semicircle law|semicircle law",
     "Marchenko-Pastur law|marchenko pastur",
@@ -1169,7 +1184,7 @@
     "Bohr-Mollerup theorem|bohr mollerup",
     "Work-energy theorem|work energy",
     "Okishio's theorem|okishio",
-    "Representer theorem",
+    "Representer theorem|representer",
     "Fundamental theorem of Galois theory|galois"
   ]
 }

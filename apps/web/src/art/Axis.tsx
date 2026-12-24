@@ -1,32 +1,26 @@
-import { formatMoney, MAX_PROFIT_PER_ROUND, SCORING_TIER_IDS, TIERS } from '@quantillion/shared';
-import { type Box, lineAround, NAMES_FROM, type SkylineLayout, spreadAbove } from './layout';
+import { formatMoney, MAX_PROFIT_PER_ROUND } from '@quantillion/shared';
+import { axisLabels, type Box, LEVELS, lineAround, NAMES_FROM, type SkylineLayout } from './layout';
 import { HALO } from './parts';
 import { T } from './timeline';
 import { AMBER_INK, INK, INK3, MONO, PENCIL, RULE } from './tokens';
 
-const LEVELS = [...SCORING_TIER_IDS].reverse().map((id) => TIERS[id]);
 /** Six characters of the axis lettering: the figures end on one line, like a column of prices. */
 const FIGURES = formatMoney(MAX_PROFIT_PER_ROUND).length * 13 * 0.6;
 const n2 = (v: number) => v.toFixed(2);
-
-/** Label heights beside the axis: one per level, then the average tag. They never touch and never pass zero. */
-export function axisLabels(l: SkylineLayout, average: number | null): number[] {
-  const yOf = (b: number) => l.groundY - b * l.u;
-  const items = LEVELS.map((t) => ({ y: yOf(t.profit), gap: l.size === 'full' ? 14.5 : l.type === 13 ? 13.5 : 12.5 }));
-  if (average !== null) items.push({ y: yOf(average), gap: l.size === 'full' ? 20 : 17 });
-  return spreadAbove(items, { y: l.groundY, gap: 12 });
-}
 
 /** Right-hand price axis that is also the elevation datum. Leaders tie moved labels to their level. */
 export function Axis({
   l,
   average,
   prevAverage,
+  avoid,
 }: {
   l: SkylineLayout;
   average: number | null;
   /** The average shown before the build that is running; labels move over from there. */
   prevAverage: number | null;
+  /** Lettering on the sheet: the level lines break around it. */
+  avoid: readonly Box[];
 }) {
   if (l.size === 'mini') return null;
   const full = l.size === 'full';
@@ -44,7 +38,10 @@ export function Axis({
     <g fontFamily={MONO} fontSize={l.type}>
       <path d={`M${x} ${l.groundY + 8}V${yOf(MAX_PROFIT_PER_ROUND) - 14}`} stroke={RULE} strokeWidth={1} />
       <path
-        d={LEVELS.map((t) => `M${l.left - 6} ${n2(yOf(t.profit))}H${x}`).join('')}
+        d={LEVELS.flatMap((t) => {
+          const y = yOf(t.profit);
+          return lineAround(l.left - 6, x, y, avoid, 3).map(([a, b]) => `M${n2(a)} ${n2(y)}H${n2(b)}`);
+        }).join('')}
         stroke={PENCIL}
         strokeWidth={0.5}
         strokeDasharray="1.5 4"
@@ -141,7 +138,8 @@ export function AverageLine({
           }
           fill={AMBER_INK}
         />
-        <text x={start} y={tagY + 4.3}>
+        {/* Its length is fixed, or a reader's own letter spacing pushes the figure out of the tag. */}
+        <text x={start} y={tagY + 4.3} textLength={n2(wide)} lengthAdjust="spacingAndGlyphs">
           {words}
         </text>
       </g>

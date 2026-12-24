@@ -17,3 +17,68 @@
     display: none;
   }
 }
+
+/* ---------- Pencil plans of the open plots ---------- */
+.q-plans {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.q-plans > svg {
+  position: absolute;
+  overflow: visible;
+  transition: opacity 500ms ease-out;
+}
+/* The study makes way for the construction drawing when its plot is played. */
+.q-plans > svg[data-plan="idle"][data-state="active"] {
+  opacity: 0;
+}
+/* The tower goes up over its own construction drawing, which is rubbed out meanwhile. */
+.q-plans > svg[data-state="leaving"] {
+  animation: q-plan-out 700ms 150ms ease-in both;
+}
+.q-plan-draw,
+.q-plan-draw > path {
+  animation: q-plan-draw 1500ms ease-out backwards;
+  animation-delay: inherit;
+}
+g.q-plan-draw {
+  animation-name: none;
+}
+.q-plan-in {
+  animation: q-plan-in 800ms ease-out backwards;
+}
+[data-state="leaving"] :is(.q-plan-draw, .q-plan-draw > path, .q-plan-in) {
+  animation: none;
+}
+@keyframes q-plan-draw {
+  from {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes q-plan-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes q-plan-out {
+  to {
+    opacity: 0;
+  }
+}
+
+/*
+ * Lettering in a drawing is laid out to the pixel, like a map's. A reader's own text spacing (WCAG 1.4.12) is for the
+ * page: there the same answers and figures stand as text.
+ */
+.q-art svg :is(text, tspan):not([letter-spacing]) {
+  /* biome-ignore lint/complexity/noImportantStyles: spacing overrides are !important as well. */
+  letter-spacing: normal !important;
+  /* biome-ignore lint/complexity/noImportantStyles: spacing overrides are !important as well. */
+  word-spacing: normal !important;
+}

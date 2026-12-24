@@ -5,6 +5,7 @@ import path from 'node:path';
 import { serveStatic } from '@hono/node-server/serve-static';
 import { API_BASE } from '@quantillion/shared';
 import { Hono } from 'hono';
+import { compress } from 'hono/compress';
 
 /** The same policy as CloudFront sends (infra/lib/edge/headers.ts). */
 export const SECURITY_HEADERS = {
@@ -51,6 +52,8 @@ export function createWebServer({ api, webRoot, hooks }: WebOptions): Hono {
     await next();
     for (const [name, value] of Object.entries(SECURITY_HEADERS)) c.header(name, value);
   });
+  // What CloudFront does in AWS: text goes over the wire compressed.
+  app.use('*', compress());
   if (hooks) app.route(`${API_BASE}/__test`, hookRoutes(hooks));
   app.all(API_BASE, (c) => api(c.req.raw));
   app.all(`${API_BASE}/*`, (c) => api(c.req.raw));

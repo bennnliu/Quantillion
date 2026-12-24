@@ -1,7 +1,7 @@
 import type { TowerGeometry } from './geometry';
 import { clamp } from './rng';
 import { ease, span, T } from './timeline';
-import { bloomFor, bloomReady, paintLit, washFor, washReady, type WashBitmap } from './wash';
+import { bloomFor, bloomReady, paintLit, type WashBitmap, washFor, washReady } from './wash';
 
 export interface Placed {
   g: TowerGeometry;
@@ -32,13 +32,15 @@ export function sizeCanvas(
   return ctx;
 }
 
+/** Half the width of the coloured sky of a Fat Tail (paintBloom), 0 for the others. */
+export const skyWidth = (g: TowerGeometry) => (g.tier === 'fattail' ? clamp(-g.roofY * 0.41, 34, 150) * 1.9 : 0);
+
 /**
  * The part of the sheet that the paint of one tower can touch, in sheet coordinates. Whole pixels. The canvas of a
  * running build is no larger than this, so a frame costs the size of a tower and not the size of the window.
  */
 export function towerArea({ g, x, y }: Placed, l: { w: number; h: number }, bleed: number) {
-  // The coloured sky of a Fat Tail is wider than its tower (paintBloom).
-  const sky = g.tier === 'fattail' ? clamp(-g.roofY * 0.41, 34, 150) * 1.9 : 0;
+  const sky = skyWidth(g);
   const x0 = Math.floor(x - Math.max(sky, -g.left + 46));
   const y0 = Math.floor(Math.max(-bleed, y + g.roofY - Math.max(sky, 46)));
   return { x: x0, y: y0, w: Math.ceil(x + Math.max(sky, g.right + 46)) - x0, h: Math.ceil(Math.min(l.h, y + 28)) - y0 };

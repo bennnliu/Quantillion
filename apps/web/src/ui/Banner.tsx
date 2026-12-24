@@ -17,8 +17,8 @@ export function Banner({ tone = 'info', children, action, autoFocus = false }: B
     if (autoFocus) button.current?.focus({ preventScroll: true });
   }, [autoFocus]);
   return (
-    <div className="q-banner" data-tone={tone} role={tone === 'error' ? 'alert' : 'status'}>
-      <p className="q-banner__text">{children}</p>
+    <div className="q-banner" data-row="" data-tone={tone} role={tone === 'error' ? 'alert' : 'status'}>
+      <div className="q-banner__text">{children}</div>
       {action ? (
         <KeycapButton ref={button} size="sm" onClick={action.onClick} busy={action.busy ?? false}>
           {action.label}

@@ -18,13 +18,14 @@ export interface PromptIndex {
   /** key of a listed name without the prompt's optional words -> answer id. Looser than `exact`. */
   shortened: Map<string, string>;
   /**
-   * shortened keys that say nothing by themselves ("china", "company") -> answer id. They count only for a text
-   * that lost optional words too: "China exchange", not "China".
+   * shortened keys that say too little by themselves ("china", "power"). They count only for a text that lost one of
+   * the same optional words: "Power Corp" for Power Corporation, not "power" and not "power company". Any optional
+   * word will do for a country: "China bourse".
    */
-  needsContext: Map<string, string>;
+  needsContext: Map<string, { answerId: string; dropped: Set<string> }>;
   /** folded or shortened keys that two answers share: they match neither, and end the lookup */
   contested: Set<string>;
-  /** normalised key -> answer ids (declared ambiguous) */
+  /** normalised key -> answer ids (declared ambiguous). Empty: a surname that is not enough, with nobody to offer. */
   ambiguous: Map<string, string[]>;
   /** keys eligible for typo tolerance (length >= 5, no digit, answer not noFuzzy) */
   fuzzy: FuzzyEntry[];

@@ -1,9 +1,9 @@
 import { formatMoney, MAX_PROFIT_PER_ROUND, SCORING_TIER_IDS, TIERS } from '@quantillion/shared';
 import { useMemo, useRef } from 'react';
-import { towerGeometry } from './geometry';
-import { labelOptions } from './labels';
-import { spread } from './layout';
-import { deviceRatio, paintRising, paintStatic, sizeCanvas } from './paintCanvas';
+import { type TowerGeometry, towerGeometry } from './geometry';
+import { type LabelPlace, labelOptions } from './labels';
+import { HEADROOM, spread } from './layout';
+import { deviceRatio, paintRising, paintStatic, sizeCanvas, skyWidth } from './paintCanvas';
 import { Dimension, Ground, RoofLabel, TowerInk } from './parts';
 import { clamp } from './rng';
 import { revealMs, T } from './timeline';
@@ -13,12 +13,33 @@ import { useBuild } from './useBuild';
 
 /** Width of the axis: a tick and "$1,000". */
 const AXIS = 56;
-/** Room above the $1,000 datum (spire, label) and below the ground, as used by TowerHero. */
+/** Where the tower stands in its box, as a share of the plot, and the ground above the lower edge. */
+const CENTRE = 0.78;
+const GROUND = 18;
+/** Ground, plot line and a little air over the spire. */
+const PAD = 24;
+/** The height of the $1,000 datum that a box of this height leaves room for: the inverse of `heroSize`. */
+export const heroDatum = (boxHeight: number) => Math.floor(((boxHeight - PAD) * MAX_PROFIT_PER_ROUND) / HEADROOM);
+/** Outer box of the drawing whose $1,000 datum stands `heightPx` above the ground. */
 export const heroSize = (heightPx: number) => {
   const u = heightPx / MAX_PROFIT_PER_ROUND;
   const P = clamp(560 * u, 96, 176);
-  return { u, P, w: Math.round(P * 1.5 + 28 + AXIS), h: Math.round(heightPx * 1.29 + 22) };
+  return {
+    u,
+    P,
+    w: Math.round(P * 1.5 + 28 + AXIS),
+    h: Math.round((heightPx * HEADROOM) / MAX_PROFIT_PER_ROUND + PAD),
+  };
 };
+
+/** The first place inside the box: left or right of the spire, smaller, and on a small tower without the name. */
+export function heroLabel(g: TowerGeometry, heightPx: number): LabelPlace {
+  const { P, w, h } = heroSize(heightPx);
+  const x = Math.round(P * CENTRE);
+  const options = labelOptions(g, 'hero');
+  const inside = ({ box: b }: LabelPlace) => x + b.x0 >= 2 && x + b.x1 <= w - AXIS - 5 && h - GROUND + b.y0 >= 4;
+  return options.find(inside) ?? options.at(-1)!;
+}
 
 export function TowerHero(p: TowerHeroProps) {
   const { u, P, w, h } = heroSize(p.heightPx);
@@ -28,8 +49,8 @@ export function TowerHero(p: TowerHeroProps) {
     () => towerGeometry({ tier: p.tier, seed: p.seed, u, pitch: P, lod: u >= 0.15 ? 3 : 2 }),
     [p.tier, p.seed, u, P],
   );
-  const cx = Math.round(P * 0.78);
-  const gy = h - 18;
+  const cx = Math.round(P * CENTRE);
+  const gy = h - GROUND;
   const ax = w - AXIS;
   const def = TIERS[p.tier];
   const y100 = gy - MAX_PROFIT_PER_ROUND * u;
@@ -46,7 +67,7 @@ export function TowerHero(p: TowerHeroProps) {
       const c = canvas.current;
       if (!c) return;
       const dpr = deviceRatio();
-      const ctx = sizeCanvas(c, w, h, dpr, 40, 64);
+      const ctx = sizeCanvas(c, w, h, dpr, 40, side);
       if (!ctx) return;
       const at = { g, x: cx, y: gy };
       if (t === null) paintStatic(ctx, [at], dpr);
@@ -60,8 +81,8 @@ export function TowerHero(p: TowerHeroProps) {
   const ft = p.tier === 'fattail';
   const tm = ft ? [T.ftCrossA, T.ftCrossB, T.ftCrossC, T.ftCrossD] : [T.crossA, T.crossB, T.crossC, T.crossD];
   const ry = gy + g.roofY;
-  // Figure and name need 45 px above the roof. A small Fat Tail has less: then the figure alone, in the small size.
-  const label = ft && ry < 45 ? 'compact' : 'hero';
+  const label = heroLabel(g, p.heightPx);
+  const side = Math.max(64, Math.ceil(skyWidth(g)));
   return (
     // The sky may spill sideways to the edge of the parent, never past it (no horizontal scroll).
     <div className="q-art" style={{ width: '100%', overflowX: 'clip', overflowY: 'visible' }}>
@@ -69,7 +90,14 @@ export function TowerHero(p: TowerHeroProps) {
         <canvas
           ref={canvas}
           aria-hidden
-          style={{ position: 'absolute', left: -64, top: -40, width: w + 128, height: h + 40, pointerEvents: 'none' }}
+          style={{
+            position: 'absolute',
+            left: -side,
+            top: -40,
+            width: w + 2 * side,
+            height: h + 40,
+            pointerEvents: 'none',
+          }}
         />
         <svg
           ref={svg}
@@ -116,7 +144,7 @@ export function TowerHero(p: TowerHeroProps) {
           <g transform={`translate(${cx} ${gy})`}>
             <TowerInk g={g} />
             <Dimension g={g} number />
-            <RoofLabel g={g} size={label} at={labelOptions(g, label)[0]!} />
+            <RoofLabel g={g} size="hero" at={label} />
           </g>
           {def.profit > 0 && (
             <g data-k="cross" data-a={tm[0]} data-b={tm[1]} data-c={tm[2]} data-d={tm[3]} visibility="hidden">

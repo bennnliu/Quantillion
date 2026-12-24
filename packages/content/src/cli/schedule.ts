@@ -4,7 +4,7 @@ import { existsSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { dayIdFor, sheetNoFor } from '@quantillion/shared';
 import { contentRoot, readJson } from '../load';
-import { generateSchedule, SCHEDULE_ROWS, validateConflicts, validateSchedule } from '../schedule';
+import { formatSchedule, generateSchedule, SCHEDULE_ROWS, validateConflicts, validateSchedule } from '../schedule';
 import { hasErrors } from '../validate';
 import { parseArgs, printIssues } from './report';
 
@@ -35,7 +35,7 @@ function run(): void {
     printIssues(issues, true);
     throw new Error('The schedule is not valid; nothing was written.');
   }
-  writeFileSync(path, `[\n${schedule.map((row) => `  ${JSON.stringify(row)}`).join(',\n')}\n]\n`);
+  writeFileSync(path, formatSchedule(schedule));
   console.log(`Wrote ${schedule.length} sheets to ${path} (sheets ${from} to ${rows} generated).`);
 }
 

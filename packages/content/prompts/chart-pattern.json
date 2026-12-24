@@ -116,15 +116,7 @@
     },
     {
       "display": "Rectangle",
-      "aliases": [
-        "trading range",
-        "box",
-        "range",
-        "consolidation",
-        "sideways",
-        "bullish rectangle",
-        "bearish rectangle"
-      ],
+      "aliases": ["trading range", "consolidation", "bullish rectangle", "bearish rectangle"],
       "tier": "offindex"
     },
     {
@@ -153,7 +145,6 @@
         "rounded bottom",
         "u shape",
         "u shaped",
-        "bowl",
         "round bottom",
         "u pattern",
         "frying pan bottom"
@@ -169,7 +160,8 @@
         "expanding triangle",
         "broadening wedge",
         "expanding wedge",
-        "megaphone top"
+        "megaphone top",
+        "broadening"
       ],
       "tier": "offindex"
     },
@@ -208,7 +200,7 @@
     },
     {
       "display": "Rounding top",
-      "aliases": ["rounded top", "inverted saucer", "round top", "dome"],
+      "aliases": ["rounded top", "inverted saucer", "round top"],
       "tier": "edge"
     },
     {
@@ -329,12 +321,11 @@
     },
     {
       "display": "Spike",
-      "aliases": ["tail", "price spike"],
+      "aliases": ["price spike"],
       "tier": "edge"
     },
     {
       "display": "Bollinger squeeze",
-      "aliases": ["squeeze"],
       "tier": "edge"
     },
     {
@@ -374,7 +365,7 @@
     }
   ],
   "tail": [
-    "Wyckoff distribution|distribution",
+    "Wyckoff distribution",
     "Five-O|5-0|5 0 pattern",
     "Three peaks and domed house|domed house|domed house and three peaks|three peaks",
     "Three rising valleys|three rising bottoms",
@@ -409,15 +400,15 @@
     "Dragon pattern|dragon",
     "Nen star",
     "Alternate bat|alt bat",
-    "Wyckoff spring|spring|upthrust",
-    "Hook reversal|j hook|hook",
+    "Wyckoff spring|upthrust",
+    "Hook reversal|j hook",
     "Busted pattern|busted double top",
     "Right-angled broadening|right angled broadening formation",
     "Ascending broadening wedge",
     "Descending broadening wedge",
     "Ugly double bottom",
     "Shakeout",
-    "Leonardo pattern|leonardo",
+    "Leonardo pattern",
     "Navarro 200",
     "121 pattern|harmonic 121",
     "Ross hook",

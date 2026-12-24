@@ -1,5 +1,6 @@
 import { expect, type Locator, type Page, type Request } from '@playwright/test';
 import { promptAt, usd } from './content';
+import type { GameServer } from './server';
 
 const API_HEADERS = { 'x-quantillion': '1' };
 
@@ -103,6 +104,39 @@ export class Game {
   /** The status line, or any other live message, says this. */
   status(text: string | RegExp): Locator {
     return this.page.getByRole('status').filter({ hasText: text });
+  }
+
+  /* ---------- Time ----------
+   * No test waits on a short real clock: a slow machine would lose the race. Rounds and countdowns are long, and the
+   * test moves the server and the page forward together. Needs `page.clock.install()` before the page is opened.
+   */
+
+  /** Moves both clocks to a moment of the open round. The server ends up slightly ahead, so nothing arrives early. */
+  private async skipTo(server: GameServer, moment: (current: NonNullable<RunView['current']>) => number) {
+    const { serverNow, daily } = await this.session();
+    const by = Math.max(0, Math.round(moment(daily!.current!) - serverNow));
+    await server.setClock(serverNow + by + 500);
+    await this.page.clock.fastForward(by);
+  }
+
+  /** Ends the countdown now. */
+  async skipCountdown(server: GameServer): Promise<void> {
+    await expect(this.page.getByText(/clock starts in/i)).toBeVisible();
+    await this.skipTo(server, (current) => current.startsAt);
+  }
+
+  /** Leaves one second on the clock of the running round. */
+  async runDownClock(server: GameServer): Promise<void> {
+    await this.skipTo(server, (current) => current.deadlineAt - 1_000);
+  }
+
+  /** Waits until no movement is under way: entrance animations, fades and drawings. */
+  async settled(): Promise<void> {
+    await this.page.waitForFunction(() =>
+      document
+        .getAnimations()
+        .every((a) => a.playState !== 'running' || a.effect?.getComputedTiming().iterations === Infinity),
+    );
   }
 
   /* ---------- The server, asked directly with the cookie of this browser ---------- */

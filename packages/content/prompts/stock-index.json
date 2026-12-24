@@ -98,7 +98,7 @@
     },
     {
       "display": "Nasdaq-100",
-      "aliases": ["ndx", "qqq index", "us100", "nas100", "nasdaq top 100"],
+      "aliases": ["ndx", "qqq index", "us100", "nas100", "nasdaq top 100", "qqq"],
       "tier": "crowded"
     },
     {
@@ -135,7 +135,6 @@
       "display": "SSE Composite",
       "aliases": [
         "shanghai composite",
-        "shanghai",
         "sse",
         "shcomp",
         "shanghai stock exchange",
@@ -166,7 +165,6 @@
         "tsx composite",
         "toronto stock exchange",
         "s&p tsx",
-        "toronto",
         "canada tsx",
         "toronto composite",
         "gsptse"
@@ -207,7 +205,7 @@
     },
     {
       "display": "FTSE MIB",
-      "aliases": ["mib", "s&p mib", "mib30", "ita40", "italy 40", "milan", "borsa italiana"],
+      "aliases": ["mib", "s&p mib", "mib30", "ita40", "italy 40", "borsa italiana"],
       "tier": "offindex"
     },
     {
@@ -217,7 +215,7 @@
     },
     {
       "display": "AEX",
-      "aliases": ["amsterdam exchange", "aex 25", "amsterdam", "dutch aex"],
+      "aliases": ["amsterdam exchange", "aex 25", "dutch aex"],
       "tier": "offindex"
     },
     {
@@ -338,12 +336,12 @@
     },
     {
       "display": "Dow Jones Utility Average",
-      "aliases": ["dow utilities", "djua", "utilities"],
+      "aliases": ["dow utilities", "djua"],
       "tier": "edge"
     },
     {
       "display": "Philadelphia Semiconductor",
-      "aliases": ["sox", "phlx semiconductor", "semiconductor index", "phlx sox", "semiconductor"],
+      "aliases": ["sox", "phlx semiconductor", "semiconductor index", "phlx sox"],
       "tier": "edge"
     },
     {
@@ -368,7 +366,8 @@
     },
     {
       "display": "VN-Index",
-      "tier": "edge"
+      "tier": "edge",
+      "aliases": ["vn"]
     },
     {
       "display": "Jakarta Composite",
@@ -465,7 +464,7 @@
     },
     {
       "display": "QE Index",
-      "aliases": ["qatar exchange", "dsm 200", "qe general", "qatar"],
+      "aliases": ["qatar exchange", "dsm 200", "qe general"],
       "tier": "edge"
     },
     {
@@ -475,7 +474,7 @@
     },
     {
       "display": "MASI",
-      "aliases": ["moroccan all shares", "casablanca"],
+      "aliases": ["moroccan all shares"],
       "tier": "edge"
     },
     {
@@ -524,7 +523,7 @@
     },
     {
       "display": "Athens General",
-      "aliases": ["athex composite", "asex", "athens composite", "athex", "athens"],
+      "aliases": ["athex composite", "asex", "athens composite", "athex"],
       "tier": "edge",
       "noFuzzy": true
     },
@@ -658,7 +657,7 @@
     },
     {
       "display": "Vancouver Index",
-      "aliases": ["vancouver stock exchange index", "vse index", "vse", "vancouver stock exchange", "vancouver"],
+      "aliases": ["vancouver stock exchange index", "vse index", "vse", "vancouver stock exchange"],
       "tier": "fattail",
       "fact": "Truncating instead of rounding sent it from 1000 to about 525 in under two years; the fix lifted it to about 1099."
     },
@@ -754,8 +753,8 @@
     "Russell Global",
     "NYSE Arca Major Market|major market index|xmi",
     "Amex Oil",
-    "Arca Gold BUGS|hui",
-    "Philadelphia Gold and Silver|xau index",
+    "Arca Gold BUGS",
+    "Philadelphia Gold and Silver|xau index|xau",
     "Nasdaq Financial-100",
     "CRSP US Total Market|crsp",
     "CBOE S&P 500 BuyWrite|bxm",
@@ -804,7 +803,7 @@
     "NEPSE|nepal stock exchange",
     "MSE Top 20|mongolia top 20",
     "LSX Composite|laos composite",
-    "CSX Index|cambodia securities",
+    "CSX Index|cambodia securities|csx",
     "MYANPIX",
     "KSE 30",
     "KSE All Share",
@@ -817,10 +816,10 @@
     "TA-125|ta 100|tase 100",
     "TA-90",
     "Tadawul MT30|mt30",
-    "MSM 30|muscat|msx 30",
+    "MSM 30|msx 30",
     "FTSE ADX General|adx|adx general|abu dhabi general",
-    "Bahrain All Share|bahrain",
-    "Boursa Kuwait All Share|kuwait|kuwait all share",
+    "Bahrain All Share",
+    "Boursa Kuwait All Share|kuwait all share",
     "BLOM Stock|blom",
     "Al-Quds|palestine exchange",
     "TEDPIX|tehran price index",
@@ -865,7 +864,7 @@
     "BEL Small",
     "ISEQ 20",
     "LuxX",
-    "MSE Index|malta stock exchange",
+    "MSE Index|malta stock exchange|mse",
     "SMIM|smi mid",
     "SMI Expanded",
     "Swiss Leader Index|sli",
@@ -906,7 +905,7 @@
     "KASE",
     "UZSE Composite|tashkent",
     "PFTS",
-    "UX Index|ukrainian exchange",
+    "UX Index|ukrainian exchange|ux",
     "MOEX 10",
     "RTX",
     "IBrX 100|ibrx",
@@ -919,12 +918,12 @@
     "IGPA",
     "MSCI COLCAP|colcap",
     "IGBC",
-    "S&P/BVL Peru General|bvl|igbvl|lima general|lima",
+    "S&P/BVL Peru General|bvl|igbvl|lima general",
     "IBC|ibvc|caracas general|bursatil caracas",
-    "ECUINDEX|ecuador",
-    "BVPSI|panama",
+    "ECUINDEX",
+    "BVPSI",
     "JSE Market Index|jamaica market index",
-    "BSX Index|bermuda",
+    "BSX Index|bsx",
     "FTSE BIVA|biva",
     "Bloomberg World|world index bloomberg",
     "Bloomberg European 500|bloomberg 500",

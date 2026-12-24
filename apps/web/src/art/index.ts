@@ -6,7 +6,7 @@ export { deviceRatio } from './paintCanvas';
 export { clamp, stream } from './rng';
 export { Skyline } from './Skyline';
 export { TierGlyph } from './TierGlyph';
-export { heroSize, TowerHero } from './TowerHero';
+export { heroDatum, heroSize, TowerHero } from './TowerHero';
 export { ease, revealMs, span, T } from './timeline';
 export { ACCENT, PIGMENT } from './tokens';
 export type * from './types';

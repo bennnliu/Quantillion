@@ -40,8 +40,8 @@ Answers stay on the server. Never import a prompt file or the bundle into the we
 
 - `tail` is shorthand for Dark Pool answers: the display name, then aliases, separated by `|`.
 - `scope` is one plain line of at most 95 characters. Longer lines are cut off on a phone with the keyboard open, so the check refuses them.
-- `strip` lists words that are optional across the prompt: `prefix` at the start of an answer, `suffix` at the end, such as "capital" in hedge fund names. The entry `{country}` stands for every country, nationality and city state, so `"prefix": ["{country}"]` makes "Japanese CPI" count as "CPI". It is the only placeholder.
-- `ambiguous` makes the game ask which answer the player meant. Players see at most 4 options, so list the best known. It may never list the jackpot.
+- `strip` lists words that are optional across the prompt: `prefix` at the start of an answer, `suffix` at the end, such as "capital" in hedge fund names. The entry `{country}` stands for every country, nationality and city state, so `"prefix": ["{country}"]` makes "Japanese CPI" count as "CPI". The entry `{legal}` stands for company forms: Inc, Ltd, plc, S.p.A., N.V., A/S and so on. There are no other placeholders.
+- `ambiguous` makes the game ask which answer the player meant. Players see at most 4 options, so list the best known. It may never list the jackpot. The four prompts about people (`PEOPLE_PROMPTS` in `src/plan.ts`) also ask by themselves: see "Surnames" below.
 - `noFuzzy: true` turns off typo suggestions for an answer that is easily confused with another real one.
 
 ## Tiers
@@ -51,7 +51,7 @@ Tiers are editors' judgements of how common an answer is. They are not measured 
 | Tier | Profit | Use it for |
 |---|---|---|
 | `consensus` | $100 | The first things most people say. At least 3 |
-| `crowded` | $150 | The clever pick that many people make. 0 to 4 |
+| `crowded` | $150 | The clever pick that many people make. 0 to 4, or 0 to 8 in a list of 200 or more |
 | `offindex` | $300 | Well known, but not first to mind |
 | `edge` | $600 | Known to enthusiasts and practitioners |
 | `darkpool`: leave `tier` out, or use `tail` | $850 | Every other valid answer |
@@ -63,17 +63,24 @@ A household name should never sit in the tail. A bare name shared by several ans
 
 A text is read from the most literal wording to the loosest. The first reading that a listed name shares wins, so an exact name always beats a shortened one, and a shortened one always beats a typo.
 
-1. **As typed.** Case, accents, punctuation, spacing and a leading "the" never matter. Signs count only inside a name: C++, F#, A*.
-2. **Small grammar undone.** A leading "a" or "an", a possessive "'s", a plural on the last word.
+1. **As typed.** Case, accents, punctuation, spacing and a leading "the" never matter. Umlauts may be written out (Goedel for Gödel). Signs count only inside a name: C++, F#, A*, C--. A space before the sign does not matter ("J ++"), and %B is read as "percent B".
+2. **Small grammar undone.** A leading "a" or "an", a possessive "'s", a plural on the last word. Only the player may add a plural: a listed "Citizens" does not make "citizen" count.
 3. **Optional words removed.** The prompt's `strip` words go from the start and end, fewest first. Several can go in a row ("Co., Ltd.").
 4. **Typos.** The player is asked "Did you mean…?" and nothing scores until they confirm.
 
 Rules that keep a wrong answer from scoring:
 
-- What is left after removing words must still name something. "Bank bond" makes "bank" match nothing, because "bank" is a common word. The same goes for a country that only an alias mentions ("Japan bond"). An alias that says exactly "bank" does count, so do not write one unless the bare word is a real answer.
+- **One word that is left over never scores.** "Power Corporation" makes "power" match nothing, "Nepal Stock Exchange" makes "nepal" match nothing. The same goes for longer rests made only of common words and countries. Such a rest still counts together with an optional word that the listed name had: "Power Corp".
+- So **write a short form as an alias if it is a real name for the answer** ("citadel" for Citadel LLC, "shanghai" for an exchange). An alias always counts exactly as written. Do not write one that a player could type without knowing the answer. The check refuses a bare country (`BARE_COUNTRY`), a word like "market" outside Consensus (`GENERIC_ALIAS`), and an everyday word for a little-known person or company (`EVERYDAY_WORD`).
 - When two answers share a shortened form, it matches neither, and the check warns with `DERIVED_KEY_DROPPED`. Give the form to the best-known answer as an alias, or add an `ambiguous` entry.
 - Typos are suggested from 5 letters, with the same first letter and one edit, or two edits from 9 letters. At 8 letters two edits are allowed when only one answer fits and the first two letters agree. Everyday words, countries, cities and texts with digits are never read as typos.
 - A near miss of the jackpot only says "Close. Check the spelling".
+
+### Surnames
+
+In the prompts about people, a surname scores only if it is written as an alias. Write it when the surname alone means that person: "buffett", "euler", "keynes". Any other listed surname makes the game ask for the first name, with a choice when several listed people share it. The check refuses the 150 or so most common surnames (`src/surnames.ts`) as an alias in the Edge, Dark Pool and Fat Tail tiers (`COMMON_SURNAME`).
+
+### Aliases to write
 
 What this means for a list: leave out aliases that differ only in case, accents, punctuation, spacing or a simple plural. Do add tickers, acronyms, former names and short forms. Two names for one thing are one answer with an alias, never two answers. A name can belong to only one answer.
 
@@ -95,6 +102,6 @@ Company, index and exchange lists go out of date. When you move `asOf`, look for
 4. If it overlaps a prompt in another slot, add the pair to `conflicts.json`.
 5. Add 15 answers for it to each file in `panel/`, written before the author sees the list.
 6. Follow the edit steps above.
-7. Regenerate the schedule with `npm run content:schedule -- --from <sheetNo>`, using a sheet number after today's. Published rows must not change.
+7. Regenerate the schedule with `npm run content:schedule -- --from <sheetNo>`, using a sheet number after today's. Published rows must not change. The command keeps the format of the file, so the diff shows only sheets that changed.
 
 The planned bank has six prompts in every slot. Read `src/schedule.ts` and `src/plan.ts` before making slots uneven, because the daily rotation uses each prompt once per six-day cycle.

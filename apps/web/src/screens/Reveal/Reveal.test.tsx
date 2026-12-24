@@ -130,6 +130,14 @@ describe('keys and taps', () => {
     expect(actions.advance).toHaveBeenCalledTimes(1);
   });
 
+  it('the button gets the focus back after a tap on the paper finished the build', () => {
+    const { rerender } = show(state(result('edge')));
+    next().blur();
+    expect(document.activeElement).toBe(document.body);
+    rerender(<RevealPanel game={state(result('edge'), { animating: false })} actions={actions} />);
+    expect(document.activeElement).toBe(next());
+  });
+
   it('is deaf while the next prompt is opening, then gets the focus back after a failure', () => {
     const { rerender } = show(state(result('edge'), { animating: false }));
     const starting = state(result('edge'), { animating: false, phase: 'starting', startingFrom: 'reveal' });
@@ -188,6 +196,13 @@ describe('verdict', () => {
     expect(heroHeight(288, 224)).toBeGreaterThan(150);
     expect(heroHeight(288, 60)).toBe(128);
     expect(heroHeight(0, 0)).toBe(0);
+  });
+
+  it('never counts from a lonely $0', () => {
+    const { container, rerender } = show(state(result('edge')));
+    expect(container.querySelector('.rv-count')?.textContent).toBe('+$50');
+    rerender(<RevealPanel game={state(result('edge'), { animating: false })} actions={actions} />);
+    expect(container.querySelector('.rv-count')?.textContent).toBe('+$600');
   });
 
   it('marks $0, $1,000 and the score on the scale', () => {

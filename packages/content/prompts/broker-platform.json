@@ -10,7 +10,7 @@
   "target": 100,
   "strip": {
     "prefix": [],
-    "suffix": ["securities", "markets", "trading", "app", "terminal", "inc", "financial"]
+    "suffix": ["securities", "markets", "trading", "app", "terminal", "financial", "group", "holdings", "{legal}"]
   },
   "sources": [
     "https://en.wikipedia.org/wiki/List_of_electronic_trading_platforms",
@@ -108,7 +108,7 @@
     },
     {
       "display": "Merrill Lynch",
-      "aliases": ["merrill", "merrill edge", "bank of america", "bofa securities"],
+      "aliases": ["merrill", "merrill edge", "bank of america", "bofa securities", "bofa"],
       "tier": "offindex"
     },
     {
@@ -199,7 +199,6 @@
     },
     {
       "display": "Public.com",
-      "aliases": ["public"],
       "tier": "edge"
     },
     {
@@ -229,7 +228,7 @@
     {
       "display": "Cash App",
       "aliases": ["cash app investing"],
-      "tier": "edge"
+      "tier": "offindex"
     },
     {
       "display": "Firstrade",
@@ -581,6 +580,41 @@
     {
       "display": "Quantopian",
       "tier": "edge"
+    },
+    {
+      "display": "Ameriprise",
+      "tier": "edge"
+    },
+    {
+      "display": "E.F. Hutton",
+      "aliases": ["ef hutton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Capital.com",
+      "tier": "edge"
+    },
+    {
+      "display": "BlockFi",
+      "tier": "edge"
+    },
+    {
+      "display": "ICICI Direct",
+      "aliases": ["icicidirect"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oppenheimer",
+      "tier": "edge"
+    },
+    {
+      "display": "HDFC Securities",
+      "aliases": ["hdfc sec", "hdfc"],
+      "tier": "edge"
+    },
+    {
+      "display": "A.G. Edwards",
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -595,7 +629,6 @@
     "Admirals|admiral markets",
     "FBS",
     "HotForex|hfm|hf markets",
-    "Capital.com",
     "Deriv|binary.com",
     "City Index",
     "Spreadex",
@@ -608,33 +641,30 @@
     "Vantage",
     "RoboForex",
     "Libertex",
-    "ICICI Direct|icicidirect",
-    "HDFC Securities|hdfc sec",
-    "Kotak Securities|kotak neo|neo",
+    "Kotak Securities|kotak neo|neo|kotak",
     "Sharekhan",
     "5paisa",
     "Dhan",
     "Motilal Oswal",
-    "SBI Securities",
+    "SBI Securities|sbi",
     "Rakuten Securities|rakuten",
     "Monex|monex group",
     "Matsui Securities|matsui",
     "Kabu.com|au kabucom",
     "Kiwoom Securities|kiwoom",
     "Mirae Asset|mirae",
-    "Samsung Securities",
+    "Samsung Securities|samsung",
     "FSMOne|fsm one",
-    "POEMS|phillip securities|phillipcapital",
+    "POEMS|phillip securities|phillipcapital|phillip",
     "uSMART|usmart",
     "Syfe",
     "Endowus",
     "BDSwiss",
-    "Gate.io|gate",
+    "Gate.io",
     "MEXC",
     "Bitget",
     "HTX|huobi",
     "dYdX",
-    "BlockFi",
     "Poloniex",
     "Bittrex",
     "QuadrigaCX|quadriga",
@@ -654,14 +684,13 @@
     "TradeKing|trade king|zecco",
     "optionsXpress|optionsxpress|options express",
     "Siebert Financial|muriel siebert|siebert",
-    "Ameriprise",
     "TD Direct Investing|td direct",
     "RBC Direct Investing|rbc",
     "BMO InvestorLine|investorline",
     "Scotia iTrade|itrade",
     "CIBC Investor's Edge|investors edge",
     "Consorsbank|cortal consors",
-    "ING",
+    "ING|ING Groep",
     "Boursorama|boursobank",
     "Directa",
     "Pershing|bny pershing",
@@ -672,13 +701,12 @@
     "StoneX|intl fcstone",
     "Peregrine Financial|pfgbest",
     "Drexel Burnham Lambert|drexel",
-    "E.F. Hutton|ef hutton",
     "Dean Witter|dean witter reynolds",
     "PaineWebber|paine webber",
     "Salomon Brothers",
-    "Prudential Securities|prudential bache|bache",
+    "Prudential Securities|prudential bache|bache|prudential",
     "Liquidnet",
-    "Sterling Trader|sterling",
+    "Sterling Trader",
     "DAS Trader|das",
     "ATAS",
     "Bookmap",
@@ -718,10 +746,8 @@
     "InvestEngine",
     "Qtrade",
     "Longbridge",
-    "Oppenheimer",
     "Piper Sandler",
     "Shearson|shearson lehman|shearson lehman hutton",
-    "A.G. Edwards",
     "Kidder Peabody|kidder",
     "Donaldson, Lufkin & Jenrette|dlj|dljdirect",
     "Bestinvest",
@@ -754,7 +780,9 @@
     "FlexTrade",
     "PredictIt",
     "LYNX Broker|lynx",
-    "CapTrader"
+    "CapTrader",
+    "Clear Corretora",
+    "Rico Investimentos|rico"
   ],
   "ambiguous": [],
   "notes": "Proxy: retail user numbers and fame. Crypto exchanges count as trading platforms. Fat Tail fact: https://en.wikipedia.org/wiki/Quotron and https://www.americanbanker.com/news/ibm-tie-could-help-citicorp-sell-quotron"

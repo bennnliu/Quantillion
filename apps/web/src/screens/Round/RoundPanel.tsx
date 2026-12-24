@@ -22,9 +22,9 @@ export function RoundPanel({ game, actions }: Props) {
   return (
     <>
       <section className="stage-lead round-lead" key={game.round} ref={lead} aria-label={`Prompt ${game.round + 1}`}>
-        <p className="t-kicker round-kicker">{prompt.category}</p>
+        <div className="t-kicker round-kicker">{prompt.category}</div>
         <h1 className="t-prompt">{prompt.text}</h1>
-        <p className="t-scope round-scope">{prompt.scope}</p>
+        <div className="t-scope round-scope">{prompt.scope}</div>
       </section>
       <div className="stage-timer">
         <TimerLine
@@ -75,11 +75,14 @@ function message({ game, actions }: Props): StatusLineProps {
       };
     case 'suggest': {
       const { display } = feedback.suggestion;
+      // One line under the strip: a long name leaves no room to say what the button says anyway.
+      const long = display.length > 30;
       return {
         tone: 'note',
         children: (
           <span key="suggest">
-            Did you mean <strong>{display}</strong>? Press Enter to confirm, or keep typing.
+            Did you mean <strong>{display}</strong>?{' '}
+            <span className={long ? 'visually-hidden' : undefined}>Press Enter to confirm, or keep typing.</span>
           </span>
         ),
         short: (
@@ -95,6 +98,16 @@ function message({ game, actions }: Props): StatusLineProps {
       };
     }
     case 'ambiguous':
+      // A surname that several people on the list share.
+      if (feedback.options.length === 0)
+        return {
+          tone: 'note',
+          children: (
+            <span key="surname">
+              Which <Quoted>{feedback.text}</Quoted>? Add a first name.
+            </span>
+          ),
+        };
       return {
         tone: 'note',
         // The options are printed once, on the chips. Screen readers get the whole sentence.

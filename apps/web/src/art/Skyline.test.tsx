@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, render, screen } from '@testing-library/react';
+import { act, cleanup, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { Skyline, TierGlyph, TowerHero } from '.';
 import type { SkylineProps } from './types';
@@ -47,6 +47,26 @@ it('describes the skyline in words', () => {
   expect(label).toContain('Prompt 2: $600, Edge, Tenge');
   expect(label).toContain('Prompt 3: in progress');
   expect(label).toContain('Your average $300.');
+});
+
+it('is drawn for the new width at once when the window turns', () => {
+  let resized = () => {};
+  vi.stubGlobal(
+    'ResizeObserver',
+    class {
+      constructor(callback: () => void) {
+        resized = callback;
+      }
+      observe() {}
+      disconnect() {}
+    },
+  );
+  const { container } = render(<Skyline {...base} />);
+  const width = () => container.querySelector('svg[role="img"]')!.getAttribute('width');
+  expect(width()).toBe('1200');
+  vi.spyOn(HTMLElement.prototype, 'clientWidth', 'get').mockReturnValue(1000);
+  act(() => resized());
+  expect(width()).toBe('1000');
 });
 
 it('stays under 900 elements with seven towers', () => {

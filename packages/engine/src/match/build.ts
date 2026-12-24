@@ -1,7 +1,7 @@
 import type { PromptData } from '@quantillion/shared';
 import { isFuzzyKey, isNear } from './fuzzy';
 import { namesNothing, readings, stripSequences } from './keys';
-import { normalize } from './normalize';
+import { normalize, spellOut } from './normalize';
 import type { FuzzyEntry, IndexIssue, PromptIndex } from './types';
 
 function addTo(map: Map<string, Set<string>>, key: string, answerId: string): void {
@@ -40,7 +40,8 @@ function nearNeighbours(fuzzy: FuzzyEntry[]): IndexIssue[] {
 /**
  * Builds the lookup index of one prompt. Every display and alias is filed under its literal key (`exact`), its
  * folded keys (`exact`, unless another name is literally that) and the keys left after removing optional words
- * (`shortened`, or `needsContext` when the rest says too little). A folded or shortened key that two answers share is `contested` and matches neither.
+ * (`shortened`, or `needsContext` when the rest says too little). Umlauts written out (Goedel) are folded keys too.
+ * A folded or shortened key that two answers share is `contested` and matches neither.
  * Always returns a usable index: on an ALIAS_COLLISION the answer listed first keeps the key, and faulty
  * ambiguous entries are left out.
  */
@@ -52,24 +53,30 @@ export function buildIndex(prompt: PromptData): { index: PromptIndex; issues: In
   const folded = new Map<string, Set<string>>();
   const cut = new Map<string, Set<string>>();
   const hollow = new Map<string, Set<string>>();
+  /** hollow key -> the optional words that listed names lost to get there */
+  const context = new Map<string, Set<string>>();
   const noFuzzy = new Set<string>();
 
   for (const { id, display, aliases, tier, fact, noFuzzy: exactOnly } of prompt.answers) {
     answers.set(id, fact === undefined ? { id, display, tier } : { id, display, tier, fact });
     if (exactOnly) noFuzzy.add(id);
-    for (const [i, name] of [display, ...aliases].entries()) {
+    const names = [display, ...aliases];
+    for (const [i, name] of [...names, ...names.map(spellOut)].entries()) {
+      if (name === null) continue;
       const all = readings(name, strip, 'listed');
       if (all.length === 0) {
         issues.push({ level: 'error', code: 'EMPTY_KEY', answer: id, alias: name });
         continue;
       }
       const primary = all[0]!.key;
-      addTo(literal, primary, id);
+      addTo(i < names.length ? literal : folded, primary, id);
       for (const reading of all) {
         for (const key of [reading.key, ...reading.folded]) {
           if (key === primary) continue;
-          if (!namesNothing(key, i === 0)) addTo(reading.whole ? folded : cut, key, id);
-          else if (!reading.whole) addTo(hollow, key, id);
+          if (reading.hollow) {
+            addTo(hollow, key, id);
+            for (const word of reading.dropped) addTo(context, key, word);
+          } else if (!namesNothing(key)) addTo(reading.whole ? folded : cut, key, id);
         }
       }
     }
@@ -87,6 +94,7 @@ export function buildIndex(prompt: PromptData): { index: PromptIndex; issues: In
   const ambiguous: PromptIndex['ambiguous'] = new Map();
   for (const entry of prompt.ambiguous) {
     const key = normalize(entry.text);
+    const spelled = spellOut(entry.text);
     for (const answer of entry.answers) {
       if (!answers.has(answer)) {
         issues.push({ level: 'error', code: 'AMBIGUOUS_UNKNOWN_ANSWER', text: entry.text, answer });
@@ -98,24 +106,24 @@ export function buildIndex(prompt: PromptData): { index: PromptIndex; issues: In
       issues.push({ level: 'error', code: 'AMBIGUOUS_SHADOWS_EXACT', key });
     } else {
       const ids = new Set([...(ambiguous.get(key) ?? []), ...entry.answers.filter((id) => answers.has(id))]);
-      if (ids.size > 1) ambiguous.set(key, [...ids]);
+      if (ids.size < 2 && entry.answers.length > 0) continue;
+      ambiguous.set(key, [...ids]);
+      const second = spelled === null ? key : normalize(spelled);
+      if (!literal.has(second)) ambiguous.set(second, [...ids]);
     }
   }
 
   const shortened: PromptIndex['shortened'] = new Map();
   const needsContext: PromptIndex['needsContext'] = new Map();
   const contested: PromptIndex['contested'] = new Set();
-  for (const [from, to] of [
-    [folded, exact],
-    [cut, shortened],
-    [hollow, needsContext],
-  ] as const) {
+  for (const from of [folded, cut, hollow]) {
     for (const [key, ids] of from) {
       // The more literal use of a key wins, and so does an explicit "this is ambiguous" from the author.
       if (exact.has(key) || shortened.has(key) || contested.has(key) || ambiguous.has(key)) continue;
       const [owner] = ids;
       if (ids.size === 1) {
-        to.set(key, owner!);
+        if (from === hollow) needsContext.set(key, { answerId: owner!, dropped: context.get(key)! });
+        else (from === folded ? exact : shortened).set(key, owner!);
         continue;
       }
       contested.add(key);

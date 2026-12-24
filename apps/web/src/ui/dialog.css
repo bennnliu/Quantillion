@@ -48,6 +48,8 @@
   }
   .q-dialog__titles {
     display: grid;
+    /* A line that may not break must not push the title under the button. */
+    grid-template-columns: minmax(0, 1fr);
     gap: 6px;
     min-width: 0;
   }

@@ -83,7 +83,9 @@ describe('Results', () => {
     expect(box.readOnly).toBe(true);
     expect(box.value.slice(box.selectionStart, box.selectionEnd)).toBe(box.value);
     expect(box.value).toContain('$3,000 profit');
-    // It lies over the page and goes away again.
+    // Below the buttons, so that it covers neither of them.
+    const practice = screen.getByRole('button', { name: 'Play a practice sheet' });
+    expect(practice.compareDocumentPosition(box) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     fireEvent.keyDown(box, { key: 'Escape' });
     expect(screen.queryByLabelText('Copy this:')).toBeNull();
     expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Copy result' }));
@@ -159,6 +161,9 @@ describe('AnswersDialog', () => {
     const user = userEvent.setup();
     render(<AnswersDialog prompt={PROMPT} load={async () => sheetOf(150)} onClose={() => {}} />);
     await screen.findByText('Showing 100 of 150');
+    expect(screen.getByRole('dialog').textContent).toContain(
+      'Answer list closed 30 Nov 2026 · Tiers set by our editors',
+    );
     const box = screen.getByRole('searchbox');
     await user.type(box, 'sao p');
     await waitFor(() => expect(rows()).toBe(1));
@@ -183,5 +188,8 @@ describe('AnswersDialog', () => {
     expect(filterAnswers(index, 'c#', null)).toHaveLength(1);
     expect(filterAnswers(index, '?!', null)).toHaveLength(0);
     expect(filterAnswers(index, ' ', null)).toHaveLength(3);
+    // Characters that draw nothing are an empty box, alone or inside a word.
+    expect(filterAnswers(index, '\u200B\u00AD\u200B', null)).toHaveLength(3);
+    expect(filterAnswers(index, 'c\u00AD#', null)).toHaveLength(1);
   });
 });

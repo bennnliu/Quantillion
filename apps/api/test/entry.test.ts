@@ -64,6 +64,15 @@ describe('web server', () => {
     expect((await get('/', { method: 'POST' })).status).toBe(404);
   });
 
+  it('compresses text for a browser that takes it', async () => {
+    writeFileSync(path.join(webRoot, 'assets/big-1a2b.js'), 'let a;'.repeat(500));
+    const res = await get('/assets/big-1a2b.js', { headers: { 'accept-encoding': 'gzip, deflate, br' } });
+    expect(res.headers.get('content-encoding')).toBe('gzip');
+    expect(res.headers.get('vary')).toContain('Accept-Encoding');
+    expect((await res.arrayBuffer()).byteLength).toBeLessThan(200);
+    expect((await get('/assets/big-1a2b.js')).headers.get('content-encoding')).toBeNull();
+  });
+
   it('never leaves the web folder', async () => {
     for (const url of [
       '/../outside.txt',

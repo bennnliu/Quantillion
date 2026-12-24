@@ -1,24 +1,22 @@
 import type { Page } from '@playwright/test';
 import { expect, test } from '../helpers/test';
 
-/** Samples a value on every frame for a while and returns the distinct ones, in order. */
-const distinctValues = (page: Page, ms: number, read: string) =>
-  page.evaluate(
-    ([duration, body]) =>
-      new Promise<string[]>((resolve) => {
-        const get = new Function(`return ${body}`) as () => string;
-        const seen: string[] = [];
-        const start = performance.now();
-        const step = () => {
-          const value = String(get());
-          if (seen.at(-1) !== value) seen.push(value);
-          if (performance.now() - start < Number(duration)) requestAnimationFrame(step);
-          else resolve(seen);
-        };
-        step();
-      }),
-    [String(ms), read] as const,
-  );
+/**
+ * The distinct values seen over a stretch of the page's time, sampled every 100 ms. The page's clock is driven by hand,
+ * so a slow machine sees the same frames as a fast one. Needs `page.clock.install()` and a paused clock.
+ */
+async function distinctValues(page: Page, ms: number, read: string): Promise<string[]> {
+  const seen: string[] = [];
+  for (let t = 0; t <= ms; t += 100) {
+    const value = String(await page.evaluate(read));
+    if (seen.at(-1) !== value) seen.push(value);
+    await page.clock.runFor(100);
+  }
+  return seen;
+}
+
+/** From here on the page's time moves only when the test moves it. */
+const freeze = async (page: Page) => page.clock.pauseAt((await page.evaluate(() => Date.now())) + 500);
 
 /** The drawn length of the timer line: its outline changes with the time that is left. */
 const timerWidth = `(() => {
@@ -29,8 +27,9 @@ const timerWidth = `(() => {
 })()`;
 
 test('9a. the timer steps once a second', async ({ page, game }) => {
+  await page.clock.install();
   await game.begin();
-  await page.waitForTimeout(500);
+  await freeze(page);
   const widths = await distinctValues(page, 2_100, timerWidth);
   expect(widths.length).toBeGreaterThanOrEqual(2);
   expect(widths.length).toBeLessThanOrEqual(4);
@@ -87,12 +86,14 @@ test.describe('with motion', () => {
   test.use({ contextOptions: { reducedMotion: 'no-preference' } });
 
   test('9d. the timer flows and the tower is drawn over time', async ({ page, game }) => {
+    await page.clock.install();
     await game.begin();
+    await freeze(page);
     expect((await distinctValues(page, 2_000, timerWidth)).length).toBeGreaterThan(8);
     await game.say('Smaragdine');
     await expect(game.verdict).toBeVisible();
     const first = await page.screenshot({ animations: 'allow' });
-    await page.waitForTimeout(1_000);
+    await page.clock.runFor(1_000);
     expect((await page.screenshot({ animations: 'allow' })).equals(first)).toBe(false);
   });
 });

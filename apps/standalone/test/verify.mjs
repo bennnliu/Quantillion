@@ -23,6 +23,8 @@ const browser = await chromium.launch();
 
 async function open({ sandboxed, viewport = { width: 1280, height: 800 } }) {
   const context = await browser.newContext({ viewport });
+  // The file reads the device's clock: a run at midnight in New York would otherwise change sheets.
+  await context.clock.install({ time: new Date('2027-01-15T17:00:00Z') });
   const problems = [];
   const page = await context.newPage();
   // Chromium's own notes that a sandboxed frame refused focus or the clipboard: the refusals under test.

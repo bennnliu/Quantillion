@@ -1,4 +1,4 @@
-import { formatMoney, MAX_PROFIT, MAX_PROFIT_PER_ROUND } from '@quantillion/shared';
+import { formatMoney, MAX_PROFIT, MAX_PROFIT_PER_ROUND, RANKS } from '@quantillion/shared';
 import { useEffect } from 'react';
 import { type GameActions, type GameState, screenOf } from '../../state';
 import { Dialog } from '../../ui';
@@ -66,6 +66,19 @@ export function HelpDialog({ game }: { game: GameState; actions: GameActions }) 
         </ol>
         <TierLegend lines />
         <p>Profit is play money: it is simply your score. A perfect sheet makes {formatMoney(MAX_PROFIT)}.</p>
+        <div>
+          <h3 className="q-help__heading">Your rank for the whole sheet</h3>
+          <ul className="q-ranks">
+            {RANKS.map((rank, i) => (
+              <li key={rank.id} className="q-ranks__step">
+                <span className="q-ranks__name">{rank.name}</span>
+                <span className="q-ranks__from">
+                  {i ? `from ${formatMoney(rank.min)}` : `under ${formatMoney(RANKS[1]!.min)}`}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
         <p>Tiers are set by our editors, not by live voting. Counts of players, where shown, are real.</p>
         {game.config.standalone ? (
           <p>

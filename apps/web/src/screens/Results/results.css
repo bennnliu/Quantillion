@@ -28,14 +28,20 @@
 /* Score */
 .results__total {
   display: flex;
+  /* Beside the drawing, or in wide letters, "out of $7,000" goes below the figure. */
+  flex-wrap: wrap;
   align-items: last baseline;
-  gap: 10px;
+  gap: 14px 10px;
   /* The dollar sign stands taller than the figures. */
   margin-top: 24px;
 }
 .results__total .t-total {
   /* The narrowest phones: figure and "out of $7,000" on one line. */
   font-size: min(var(--fs-total), (100vw - 146px) / 3.15);
+}
+/* Beside the drawing: half the sheet holds the figure, in wide letters too. */
+.stage[data-split] .results__total .t-total {
+  font-size: min(var(--fs-total), (50vw - 40px) / 4.2);
 }
 .results__number {
   margin-left: -0.03em;
@@ -91,19 +97,10 @@
 .results__error {
   color: var(--vermilion);
 }
-.results__copy {
-  position: relative;
-  display: grid;
-}
 .results__fallback {
-  position: absolute;
-  z-index: 6;
-  top: calc(100% + 10px);
-  left: 0;
   display: grid;
   gap: 10px;
-  width: 340px;
-  max-width: calc(100vw - 2 * var(--gutter));
+  margin: 3px;
   padding: 12px 14px 14px;
   background: var(--card);
   border: 1px solid var(--ink);
@@ -122,6 +119,8 @@
   background: var(--card);
   font: 400 16px / 22px var(--mono);
   resize: none;
+  overflow: hidden;
+  overflow-wrap: anywhere;
 }
 
 /* Cells shared by the schedule and the dialog */
@@ -363,15 +362,15 @@
   }
 }
 
+/* Figure and "out of $7,000" on one line. */
+@media (min-width: 1000px) and (max-width: 1239.98px) {
+  .stage-summary.results--wide {
+    --fs-total: 88px;
+  }
+}
 @media (min-width: 768px) and (max-width: 999.98px) {
   .stage-summary.results--wide {
     --fs-total: 72px;
-  }
-}
-@media (min-width: 768px) and (max-width: 1239.98px) {
-  .results--wide .results__fallback {
-    right: 0;
-    left: auto;
   }
 }
 @media (min-width: 1240px) {
@@ -405,7 +404,7 @@
     scrollbar-width: none;
   }
 }
-@media (max-height: 399.98px) {
+@media (max-height: 479.98px) {
   .q-dialog .q-dialog__sheet {
     overflow-y: auto;
   }

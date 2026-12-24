@@ -9,11 +9,11 @@
  * Listed names (build.ts) and typed text (match.ts) are read by the same rules, and the most literal meeting
  * point wins. So "Treasury notes" is the Treasury note before it is "Treasury", and "FTSE All-Share Index"
  * loses "index" before "all share index". What is left after folding or stripping must still name something:
- * see `namesNothing`.
+ * see `needsItsWords` and `namesNothing`.
  */
 import { splitWords, stem, stemBareS, stemKeepingE, tokenize } from './normalize';
 import type { PromptIndex } from './types';
-import { COUNTRY_WORDS, isCountryKey, isGenericWord } from './words';
+import { COUNTRY_WORDS, isCountryKey, isGenericWord, LEGAL_FORMS } from './words';
 
 type Strip = PromptIndex['strip'];
 
@@ -25,13 +25,21 @@ export interface Reading {
   folded: string[];
   /** false when optional words of the prompt were removed. */
   whole: boolean;
+  /** What is left is too little to be a name of its own. See `needsItsWords`. */
+  hollow: boolean;
+  /** The optional words that were removed, in one spelling ("corporation" is "corp"). */
+  dropped: string[];
 }
 
-const COUNTRY_SEQUENCES = COUNTRY_WORDS.map((phrase) => phrase.split(' '));
+/** What an entry in braces in a prompt's strip list stands for. */
+export const PLACEHOLDERS: Readonly<Record<string, string[][]>> = {
+  '{country}': COUNTRY_WORDS.map((phrase) => phrase.split(' ')),
+  '{legal}': LEGAL_FORMS.map((phrase) => phrase.split(' ')),
+};
 
-/** Strip entries as token sequences. The entry "{country}" stands for every country name and nationality. */
+/** Strip entries as token sequences, with the placeholders filled in. */
 export function stripSequences(entries: string[]): string[][] {
-  const lists = entries.flatMap((entry) => (entry.trim() === '{country}' ? COUNTRY_SEQUENCES : [tokenize(entry)]));
+  const lists = entries.flatMap((entry) => PLACEHOLDERS[entry.trim()] ?? [tokenize(entry)]);
   return lists.filter((tokens) => tokens.length > 0);
 }
 
@@ -65,18 +73,26 @@ function dropArticle(words: string[]): string[] | null {
   return rest.length > 1 && rest.every((word) => /^[a-z]$/.test(word)) ? null : rest;
 }
 
+interface Wording {
+  words: string[];
+  dropped: string[];
+}
+
 /** All wordings of the words: none removed first, then by the number of words removed. */
-function wordings(words: string[], strip: Strip): string[][] {
+function wordings(words: string[], strip: Strip): Wording[] {
   const cuts: { from: number; to: number }[] = [];
   for (const from of removable(words, strip.prefix, 'start')) {
     for (const end of removable(words, strip.suffix, 'end')) {
       if (from + end < words.length) cuts.push({ from, to: words.length - end });
     }
   }
-  if (cuts.length === 1) return [words];
+  if (cuts.length === 1) return [{ words, dropped: [] }];
   // Equal counts: the ending goes first, because the start carries more meaning ("short put option" is a short put).
   cuts.sort((a, b) => a.from - a.to - (b.from - b.to) || a.from - b.from);
-  return cuts.map(({ from, to }) => words.slice(from, to));
+  return cuts.map(({ from, to }) => ({
+    words: words.slice(from, to),
+    dropped: [...words.slice(0, from), ...words.slice(to)].map(oneSpelling),
+  }));
 }
 
 /** All readings of a text, most literal first. Empty when it holds nothing matchable. */
@@ -85,8 +101,8 @@ export function readings(text: string, strip: Strip, source: 'listed' | 'typed')
   if (words.length === 0) return [];
   const readAll = (list: string[]) =>
     wordings(list, strip)
-      .filter((w) => source === 'typed' || w.length === list.length || !onlyOptional(w, strip))
-      .map((w) => read(w, source, w.length === list.length));
+      .filter((w) => source === 'typed' || w.dropped.length === 0 || !onlyOptional(w.words, strip))
+      .map((w) => read(w, source));
   const all = readAll(words);
   const bare = dropArticle(words);
   if (!bare) return all;
@@ -103,28 +119,56 @@ export function readings(text: string, strip: Strip, source: 'listed' | 'typed')
 const onlyOptional = (words: string[], strip: Strip): boolean =>
   words.every((word) => [strip.prefix, strip.suffix].some((list) => list.some((seq) => seq.includes(plain(word)))));
 
-function read(words: string[], source: 'listed' | 'typed', whole: boolean): Reading {
+const SPELLINGS: Record<string, string> = {
+  corporation: 'corp',
+  company: 'co',
+  incorporated: 'inc',
+  limited: 'ltd',
+  taxes: 'tax',
+};
+/** Optional words that say the same: Power Corp is Power Corporation, "tax" is "taxes". */
+const oneSpelling = (word: string): string => {
+  const bare = withoutPossessive(word);
+  return SPELLINGS[bare] ?? (bare.length > 3 ? stem([bare])[0]! : bare);
+};
+
+function read({ words, dropped }: Wording, source: 'listed' | 'typed'): Reading {
   const key = words.map(plain).join('');
   const folded = new Set<string>();
   for (const tokens of [words.map(plain), words.map(withoutPossessive)]) {
     // The longer singular goes first: "cases" means "case" before it means "cas".
-    const forms = [tokens, stemKeepingE(tokens), stem(tokens), source === 'typed' ? stemBareS(tokens) : null];
+    // The singular of a listed word is another word ("Citizens" is not "citizen", "Jobs" is not "job"), so it has to
+    // be written if it counts. Players may always type a plural.
+    const forms =
+      source === 'typed'
+        ? [tokens, stemKeepingE(tokens), stem(tokens), stemBareS(tokens)]
+        : tokens.length > 1
+          ? [tokens, stemKeepingE(tokens), stem(tokens)]
+          : [tokens];
     for (const form of forms) if (form) folded.add(form.join(''));
     // Without the star when more words follow: "d lite" for D* Lite. A lone "a" is not A*.
     if (source === 'listed' && tokens.length > 1) folded.add(tokens.join('').replaceAll('*', ''));
   }
   folded.delete(key);
-  return { key, folded: [...folded], whole };
+  const whole = dropped.length === 0;
+  return { key, folded: [...folded], whole, hollow: !whole && needsItsWords(words.map(plain)), dropped };
 }
 
 /**
- * True when what is left of a listed name after folding or stripping is only a common word ("company" from
- * "company tax", "price" from "prices"), or a country that an alias mentions ("china" from "China stock exchange").
- * Alone, such a key would score for a player who named nothing. A display name that is a country plus an optional
- * word ("Jamaica Stock Exchange") may be shortened.
+ * Is the rest of a shortened listed name too little to score alone? One word always is: "power" from Power
+ * Corporation, "nepal" from Nepal Stock Exchange and "hotel" from "hotel tax" name nothing, and no list of common
+ * words could be complete. So a bare word counts only where the author wrote it as a display or alias. Longer
+ * rests are names ("silicon valley") unless every word is a country or a common word ("stock market").
+ * Such a rest still counts for a text that lost the same optional words: "Power Corp", "Nepal exchange".
  */
-export function namesNothing(key: string, isDisplay: boolean): boolean {
-  return isGenericWord(key) || (!isDisplay && isCountryKey(key));
+function needsItsWords(words: string[]): boolean {
+  const key = words.join('');
+  return words.length === 1 || namesNothing(key) || words.every((w) => isGenericWord(w) || isCountryKey(w));
+}
+
+/** A plural, possessive or article undone may not turn a listed name into a common word or a country. */
+export function namesNothing(key: string): boolean {
+  return isGenericWord(key) || isCountryKey(key);
 }
 
 /** The keys of a typed text in lookup order, without repeats. */

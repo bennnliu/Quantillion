@@ -9,121 +9,7 @@
   "difficulty": 2,
   "target": 130,
   "strip": {
-    "prefix": [
-      "us",
-      "u s",
-      "uk",
-      "u k",
-      "eurozone",
-      "euro area",
-      "china",
-      "chinese",
-      "german",
-      "germany",
-      "japan",
-      "japanese",
-      "american",
-      "canada",
-      "canadian",
-      "australia",
-      "australian",
-      "uk's",
-      "eu",
-      "european",
-      "british",
-      "swiss",
-      "india",
-      "indian",
-      "monthly",
-      "weekly",
-      "quarterly",
-      "annual",
-      "united states",
-      "united kingdom",
-      "euro zone",
-      "euro",
-      "france",
-      "french",
-      "italy",
-      "italian",
-      "spain",
-      "spanish",
-      "korea",
-      "korean",
-      "south korea",
-      "south korean",
-      "brazil",
-      "brazilian",
-      "mexico",
-      "mexican",
-      "russia",
-      "russian",
-      "turkey",
-      "turkish",
-      "netherlands",
-      "dutch",
-      "sweden",
-      "swedish",
-      "norway",
-      "norwegian",
-      "denmark",
-      "danish",
-      "new zealand",
-      "nz",
-      "switzerland",
-      "poland",
-      "polish",
-      "hong kong",
-      "taiwan",
-      "taiwanese",
-      "indonesia",
-      "indonesian",
-      "south africa",
-      "south african",
-      "singapore",
-      "ireland",
-      "irish",
-      "portugal",
-      "portuguese",
-      "greece",
-      "greek",
-      "belgium",
-      "belgian",
-      "austria",
-      "austrian",
-      "finland",
-      "finnish",
-      "israel",
-      "israeli",
-      "argentina",
-      "argentine",
-      "chile",
-      "chilean",
-      "malaysia",
-      "malaysian",
-      "thailand",
-      "thai",
-      "vietnam",
-      "vietnamese",
-      "saudi",
-      "egypt",
-      "egyptian",
-      "nigeria",
-      "nigerian",
-      "pakistan",
-      "pakistani",
-      "philippines",
-      "philippine",
-      "hungary",
-      "hungarian",
-      "czech",
-      "romania",
-      "romanian",
-      "colombia",
-      "colombian",
-      "global",
-      "world"
-    ],
+    "prefix": ["{country}", "u s", "u k", "euro", "global", "world", "monthly", "weekly", "quarterly", "annual"],
     "suffix": [
       "index",
       "report",
@@ -174,7 +60,8 @@
         "headline inflation",
         "headline cpi",
         "inflation data",
-        "prices"
+        "prices",
+        "ipca"
       ],
       "tier": "consensus"
     },
@@ -213,7 +100,11 @@
         "benchmark rate",
         "key rate",
         "repo rate",
-        "fed funds"
+        "fed funds",
+        "selic",
+        "selic rate",
+        "repo",
+        "cash rate"
       ],
       "tier": "consensus"
     },
@@ -229,7 +120,7 @@
     },
     {
       "display": "Producer Price Index",
-      "aliases": ["ppi", "producer prices", "wholesale price index", "producer inflation", "wholesale prices"],
+      "aliases": ["ppi", "producer prices", "wholesale price index", "producer inflation", "wholesale prices", "wpi"],
       "tier": "consensus"
     },
     {
@@ -278,7 +169,14 @@
     },
     {
       "display": "Industrial production",
-      "aliases": ["industrial output", "ip", "manufacturing output", "manufacturing production"],
+      "aliases": [
+        "industrial output",
+        "ip",
+        "manufacturing output",
+        "manufacturing production",
+        "iip",
+        "index of industrial production"
+      ],
       "tier": "offindex"
     },
     {
@@ -372,7 +270,7 @@
     },
     {
       "display": "Personal income",
-      "aliases": ["personal income and outlays", "income", "household earnings"],
+      "aliases": ["personal income and outlays", "household earnings"],
       "tier": "offindex"
     },
     {
@@ -406,7 +304,9 @@
         "average income",
         "wage inflation",
         "salaries",
-        "hourly earnings"
+        "hourly earnings",
+        "wage",
+        "salary"
       ],
       "tier": "offindex"
     },
@@ -438,7 +338,7 @@
     },
     {
       "display": "Government debt-to-GDP",
-      "aliases": ["debt to gdp", "national debt", "public debt", "government debt", "debt to gdp ratio", "debt"],
+      "aliases": ["debt to gdp", "national debt", "public debt", "government debt", "debt to gdp ratio"],
       "tier": "offindex"
     },
     {
@@ -471,28 +371,23 @@
     },
     {
       "display": "Oil price",
-      "aliases": ["oil prices", "crude oil price", "crude oil", "oil", "brent", "wti", "crude oil prices"],
+      "aliases": ["oil prices", "crude oil price", "crude oil", "wti", "crude oil prices"],
       "tier": "offindex"
     },
     {
       "display": "Exchange rate",
-      "aliases": [
-        "effective exchange rate",
-        "exchange rates",
-        "currency strength",
-        "currency",
-        "usd",
-        "dollar strength"
-      ],
+      "aliases": ["effective exchange rate", "exchange rates", "currency strength", "usd", "dollar strength"],
       "tier": "offindex"
     },
     {
       "display": "Exports",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["export"]
     },
     {
       "display": "Imports",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["import"]
     },
     {
       "display": "House prices",
@@ -509,7 +404,7 @@
     },
     {
       "display": "Stock market",
-      "aliases": ["stock prices", "share prices", "stock market index", "s&p 500", "dow jones", "stocks"],
+      "aliases": ["stock prices", "share prices", "stock market index", "s&p 500", "dow jones"],
       "tier": "offindex"
     },
     {
@@ -592,7 +487,7 @@
     },
     {
       "display": "Business inventories",
-      "aliases": ["inventories"],
+      "aliases": ["inventories", "inventory"],
       "tier": "edge"
     },
     {
@@ -661,7 +556,7 @@
     },
     {
       "display": "Sahm rule",
-      "aliases": ["sahm indicator", "sahm recession indicator"],
+      "aliases": ["sahm indicator", "sahm recession indicator", "sahm"],
       "tier": "edge"
     },
     {
@@ -780,12 +675,12 @@
     },
     {
       "display": "Commodity price index",
-      "aliases": ["crb index", "commodity prices"],
+      "aliases": ["crb index", "commodity prices", "crb"],
       "tier": "edge"
     },
     {
       "display": "Gold price",
-      "aliases": ["gold prices", "gold"],
+      "aliases": ["gold prices"],
       "tier": "edge"
     },
     {
@@ -795,7 +690,7 @@
     },
     {
       "display": "Breakeven inflation rate",
-      "aliases": ["breakeven inflation", "tips breakeven", "breakevens"],
+      "aliases": ["breakeven inflation", "tips breakeven", "breakevens", "breakeven"],
       "tier": "edge"
     },
     {
@@ -856,12 +751,11 @@
     },
     {
       "display": "Bankruptcy filings",
-      "aliases": ["bankruptcies", "insolvencies"],
+      "aliases": ["bankruptcies", "insolvencies", "bankruptcy"],
       "tier": "edge"
     },
     {
       "display": "Population growth",
-      "aliases": ["population"],
       "tier": "edge"
     },
     {
@@ -871,7 +765,7 @@
     },
     {
       "display": "Tax receipts",
-      "aliases": ["tax revenue", "taxes"],
+      "aliases": ["tax revenue"],
       "tier": "edge"
     },
     {
@@ -953,7 +847,7 @@
     "Claimant count|claimant count change",
     "Job vacancies|vacancies",
     "Hires rate",
-    "Challenger job cuts|challenger report|layoffs|mass layoffs",
+    "Challenger job cuts|challenger report|layoffs|mass layoffs|layoff",
     "Average weekly hours|average workweek|hours worked",
     "Help Wanted Index|help wanted online",
     "NFIB Small Business Optimism|nfib|small business optimism",
@@ -987,7 +881,7 @@
     "Export price index|export prices",
     "Terms of trade",
     "Food Price Index|fao food price index",
-    "Copper price|dr copper|copper|copper prices",
+    "Copper price|dr copper|copper prices",
     "Five-year five-year forward|5y5y|5y5y forward",
     "Real interest rate",
     "Bank lending survey|sloos|senior loan officer survey",
@@ -1035,7 +929,7 @@
     "Steel production",
     "Cement production",
     "Restaurant performance index",
-    "Redbook index|johnson redbook",
+    "Redbook index|johnson redbook|redbook",
     "Atlanta Fed Wage Growth Tracker|wage growth tracker",
     "Global PMI|jpmorgan global pmi",
     "Dependency ratio",
@@ -1043,7 +937,7 @@
     "Services inflation",
     "Food inflation",
     "Sovereign credit rating|credit rating",
-    "Remittances",
+    "Remittances|remittance",
     "External debt|foreign debt",
     "Crude oil production|oil production",
     "Gold reserves",

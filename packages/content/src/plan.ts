@@ -83,6 +83,9 @@ export const PROMPT_PLAN: readonly PlannedPrompt[] = [
   { id: 'stat-test', slot: 7, text: 'Name a statistical test.', target: 100, difficulty: 3 },
 ];
 
+/** Prompts whose answers are people, who can be named by surname. */
+export const PEOPLE_PROMPTS: ReadonlySet<string> = new Set(['investor', 'economist', 'nobel-econ', 'mathematician']);
+
 const byId = new Map(PROMPT_PLAN.map((p) => [p.id, p]));
 
 export function plannedPrompt(id: string): PlannedPrompt | undefined {

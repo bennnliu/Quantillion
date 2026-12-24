@@ -45,6 +45,15 @@
   .q-chip[aria-pressed="true"] .q-chip__count {
     color: inherit;
   }
+  /* System colours have one frame colour for all chips. */
+  @media (forced-colors: active) {
+    .q-chip[aria-pressed="true"] {
+      forced-color-adjust: none;
+      border-color: Highlight;
+      background: Highlight;
+      color: HighlightText;
+    }
+  }
   .q-chip:disabled {
     color: var(--ink-3);
     border-color: var(--grid-major);

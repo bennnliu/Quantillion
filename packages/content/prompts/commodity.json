@@ -79,12 +79,23 @@
     },
     {
       "display": "Hogs",
-      "aliases": ["lean hogs", "pigs", "live hogs", "pork", "pork bellies", "pork cutout", "pig", "lean hog", "bacon"],
+      "aliases": [
+        "lean hogs",
+        "pigs",
+        "live hogs",
+        "pork",
+        "pork bellies",
+        "pork cutout",
+        "pig",
+        "lean hog",
+        "bacon",
+        "hog"
+      ],
       "tier": "crowded"
     },
     {
       "display": "Soybeans",
-      "aliases": ["soya", "soya beans", "soy", "beans", "soybean"],
+      "aliases": ["soya", "soya beans", "soy", "beans", "soybean", "bean"],
       "tier": "offindex"
     },
     {
@@ -127,7 +138,7 @@
     },
     {
       "display": "Cattle",
-      "aliases": ["live cattle", "feeder cattle", "beef", "cows", "cow", "livestock", "steers"],
+      "aliases": ["live cattle", "feeder cattle", "beef", "cows", "cow", "livestock", "steers", "steer"],
       "tier": "offindex"
     },
     {
@@ -172,7 +183,8 @@
     },
     {
       "display": "Oats",
-      "tier": "edge"
+      "tier": "edge",
+      "aliases": ["oat"]
     },
     {
       "display": "Lead",
@@ -232,7 +244,7 @@
     },
     {
       "display": "Carbon emissions",
-      "aliases": ["carbon", "carbon credits", "emissions", "eua", "carbon allowances"],
+      "aliases": ["carbon", "carbon credits", "emissions", "eua", "carbon allowances", "emission"],
       "tier": "edge"
     },
     {
@@ -354,6 +366,39 @@
       "display": "Polyethylene",
       "aliases": ["lldpe", "plastic", "plastics"],
       "tier": "edge"
+    },
+    {
+      "display": "Turmeric",
+      "tier": "edge"
+    },
+    {
+      "display": "Paper",
+      "aliases": ["printing paper", "offset paper"],
+      "tier": "edge"
+    },
+    {
+      "display": "Glass",
+      "aliases": ["flat glass"],
+      "tier": "edge"
+    },
+    {
+      "display": "Biodiesel",
+      "aliases": ["fame biodiesel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Methanol",
+      "tier": "edge"
+    },
+    {
+      "display": "Cumin",
+      "aliases": ["jeera"],
+      "tier": "edge"
+    },
+    {
+      "display": "Used cooking oil",
+      "aliases": ["uco", "cooking oil"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -370,29 +415,24 @@
     "Bitumen|asphalt",
     "Butane",
     "Ethane",
-    "Methanol",
     "Whey|dry whey",
     "Whole milk powder",
     "Anhydrous milk fat|milk fat",
     "Cotton yarn",
     "Polyester fibre|polyester|polyester staple fiber|polyester staple fibre",
     "Sorghum|milo",
-    "Jujube|red dates|chinese dates|jujubes|dates",
+    "Jujube|red dates|chinese dates|jujubes",
     "Adzuki beans|azuki beans|red beans|adzuki",
     "Cardamom",
-    "Turmeric",
-    "Cumin|jeera",
     "Coriander|dhania",
     "Mentha oil|mint oil|menthol oil",
     "Guar seed|guar|guar gum",
     "Castor seed|castor",
     "Cottonseed oilcake|cottonseed|cotton seed oil cake",
     "Corn starch|cornstarch|maize starch",
-    "Paper|printing paper|offset paper",
     "Logs|log",
     "Fibreboard|fiberboard|mdf",
     "Plywood|blockboard",
-    "Glass|flat glass",
     "Soda ash|sodium carbonate",
     "Caustic soda|sodium hydroxide|lye",
     "Diammonium phosphate|dap",
@@ -403,17 +443,15 @@
     "Benzene",
     "Paraxylene|p-xylene",
     "Propylene",
-    "PET resin|pet|polyethylene terephthalate",
+    "PET resin|polyethylene terephthalate",
     "Polysilicon",
     "Ferrosilicon",
     "Silicomanganese|manganese|manganese silicon",
     "Isabgol|psyllium|psyllium husk",
     "Sesame seed|sesame",
     "Castor oil",
-    "Yellow peas|peas",
-    "Pearl millet|millet|bajra",
-    "Used cooking oil|uco|cooking oil",
-    "Biodiesel|fame biodiesel"
+    "Yellow peas|peas|pea",
+    "Pearl millet|millet|bajra"
   ],
   "ambiguous": [],
   "notes": "Head ranked by traded volume and familiarity. 'Pork bellies' is an alias of Hogs (pork); the bellies contract itself is delisted. Onions, tea, rhodium, diamonds and honey are excluded (no listed contract found). Potatoes (EEX delisted the contract in 2026) and wool (ASX delisted it in 2013) were removed. Sulphur and ammonium sulphate (listed January 2027) are out. Fat Tail sources: https://www.chinadaily.com.cn/a/201712/22/WS5a3cbffea31008cf16da2ed5.html https://news.cgtn.com/news/7951444e33637a6333566d54/index.html"

@@ -313,14 +313,14 @@ What this access allows: only workflows running on `main` of this one repository
 
 ```powershell
 $o = (Get-Content infra/cdk-outputs.json -Raw | ConvertFrom-Json).Quantillion
-aws logs tail $o.ApiLogGroup --since 1h --format short
+aws logs tail $o.ApiLogGroup --since 1h --format short --region us-east-1
 ```
 
 macOS/Linux:
 
 ```sh
 LOGS=$(node -p "require('./infra/cdk-outputs.json').Quantillion.ApiLogGroup")
-aws logs tail "$LOGS" --since 1h --format short
+aws logs tail "$LOGS" --since 1h --format short --region us-east-1
 ```
 
 Add `--follow` to keep watching. `reject` entries are answers the game did not recognise, stored without any player identity: they show which answers to add.
@@ -420,7 +420,7 @@ Games in progress survive an update.
 
    ```powershell
    $o = (Get-Content infra/cdk-outputs.json -Raw | ConvertFrom-Json).Quantillion
-   aws lambda update-function-configuration --function-name $o.ApiFunctionName --description "Cookie key rotated"
+   aws lambda update-function-configuration --function-name $o.ApiFunctionName --description "Cookie key rotated" --region us-east-1
    ```
 
    macOS/Linux: `FN=$(node -p "require('./infra/cdk-outputs.json').Quantillion.ApiFunctionName")`, then the same command with `"$FN"`.

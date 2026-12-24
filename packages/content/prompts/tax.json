@@ -64,7 +64,6 @@
         "corp tax",
         "profit tax",
         "profits tax",
-        "business",
         "business tax"
       ],
       "tier": "consensus"
@@ -190,7 +189,7 @@
     },
     {
       "display": "Tithe",
-      "aliases": ["tithes", "dime", "dime royale", "church tithe"],
+      "aliases": ["tithes", "dime royale", "church tithe"],
       "tier": "offindex"
     },
     {
@@ -200,7 +199,7 @@
     },
     {
       "display": "Land value tax",
-      "aliases": ["land value", "lvt", "georgist tax", "single tax"],
+      "aliases": ["land value", "lvt", "georgist tax", "single tax", "georgist"],
       "tier": "offindex"
     },
     {
@@ -220,7 +219,7 @@
     },
     {
       "display": "Withholding tax",
-      "aliases": ["withholding", "paye", "pay as you earn", "tax withholding"],
+      "aliases": ["withholding", "paye", "pay as you earn", "tax withholding", "tds", "tax deducted at source"],
       "tier": "offindex"
     },
     {
@@ -255,7 +254,16 @@
     },
     {
       "display": "Tourist tax",
-      "aliases": ["hotel tax", "occupancy tax", "lodging tax", "bed tax", "tourism tax", "visitor levy", "room tax"],
+      "aliases": [
+        "hotel tax",
+        "occupancy tax",
+        "lodging tax",
+        "bed tax",
+        "tourism tax",
+        "visitor levy",
+        "room tax",
+        "tourist"
+      ],
       "tier": "offindex"
     },
     {
@@ -265,17 +273,17 @@
     },
     {
       "display": "Local income tax",
-      "aliases": ["city tax", "municipal income tax", "local tax", "local", "city"],
+      "aliases": ["city tax", "municipal income tax", "local tax"],
       "tier": "offindex"
     },
     {
       "display": "State income tax",
-      "aliases": ["state tax", "state"],
+      "aliases": ["state tax"],
       "tier": "offindex"
     },
     {
       "display": "Financial transaction tax",
-      "aliases": ["ftt", "financial transactions", "transaction tax"],
+      "aliases": ["ftt", "financial transactions", "transaction tax", "ctt", "commodity transaction tax"],
       "tier": "edge"
     },
     {
@@ -334,7 +342,7 @@
     },
     {
       "display": "Pigouvian tax",
-      "aliases": ["pigovian", "pigou", "corrective tax"],
+      "aliases": ["pigovian", "pigou", "corrective tax", "pigouvian"],
       "tier": "edge"
     },
     {
@@ -451,12 +459,12 @@
     },
     {
       "display": "Cannabis tax",
-      "aliases": ["marijuana tax", "weed tax"],
+      "aliases": ["marijuana tax", "weed tax", "cannabis", "marijuana"],
       "tier": "edge"
     },
     {
       "display": "Gambling duty",
-      "aliases": ["gaming tax", "betting duty", "gaming duty"],
+      "aliases": ["gaming tax", "betting duty", "gaming duty", "gambling"],
       "tier": "edge"
     },
     {
@@ -465,7 +473,7 @@
     },
     {
       "display": "Tampon tax",
-      "aliases": ["pink tax", "period tax"],
+      "aliases": ["pink tax", "period tax", "tampon"],
       "tier": "edge"
     },
     {
@@ -510,7 +518,7 @@
     },
     {
       "display": "Export tax",
-      "aliases": ["export duty"],
+      "aliases": ["export duty", "export"],
       "tier": "edge"
     },
     {
@@ -520,7 +528,7 @@
     },
     {
       "display": "Solidarity surcharge",
-      "aliases": ["solidarity tax", "solidaritätszuschlag"],
+      "aliases": ["solidarity tax", "solidaritätszuschlag", "soli"],
       "tier": "edge"
     },
     {
@@ -559,7 +567,7 @@
     },
     {
       "display": "Commercial rent tax",
-      "aliases": ["rent tax", "rent", "rental income tax"],
+      "aliases": ["rent tax", "rental income tax"],
       "tier": "edge"
     },
     {
@@ -575,7 +583,7 @@
     },
     {
       "display": "Inflation tax",
-      "aliases": ["seigniorage"],
+      "aliases": ["seigniorage", "inflation"],
       "tier": "edge"
     },
     {
@@ -614,6 +622,33 @@
     {
       "display": "Robot tax",
       "tier": "edge"
+    },
+    {
+      "display": "Internet tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Electricity tax",
+      "aliases": ["electricity duty", "energy tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Education tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Gas guzzler tax",
+      "aliases": ["gas guzzler"],
+      "tier": "edge"
+    },
+    {
+      "display": "Horse tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Second home tax",
+      "aliases": ["holiday home tax"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -624,7 +659,7 @@
     "Ad valorem tax|ad valorem",
     "Specific tax|per unit tax|unit tax",
     "Lump-sum tax|lump sum",
-    "Expenditure tax",
+    "Expenditure tax|expenditure",
     "FairTax",
     "Conveyance tax|deed transfer tax",
     "Parcel tax",
@@ -635,14 +670,13 @@
     "Automated payment transaction tax|apt tax",
     "Insurance premium tax|ipt",
     "Climate change levy",
-    "Mining royalty|royalty|resource rent tax",
+    "Mining royalty|resource rent tax",
     "Petroleum revenue tax",
     "Sulfur tax|sulphur tax",
     "Methane fee|cow tax|burp tax|fart tax|flatulence tax|methane tax",
     "Carbon border adjustment|cbam",
     "Amusement tax|entertainment tax|entertainments duty",
     "Telephone excise tax|telephone tax",
-    "Internet tax",
     "Bit tax",
     "Link tax",
     "Jock tax",
@@ -653,7 +687,7 @@
     "Brick tax",
     "Wallpaper tax",
     "Glove tax",
-    "Hair powder tax|wig powder tax|wig tax|wig",
+    "Hair powder tax|wig powder tax|wig tax",
     "Soap tax",
     "Playing card tax|playing cards duty",
     "Dice tax",
@@ -662,7 +696,6 @@
     "Almanac tax",
     "Clock and watch tax|clock tax|watch tax",
     "Carriage tax",
-    "Horse tax",
     "Servant tax|male servants tax",
     "Sugar duty|molasses tax|molasses duty",
     "Malt tax",
@@ -710,7 +743,7 @@
     "Apprenticeship levy",
     "Octroi de mer|dock dues",
     "Stock transaction tax|securities transaction tax|stt",
-    "Minimum alternate tax|mat",
+    "Minimum alternate tax",
     "Luxury car tax",
     "Medical device excise tax|medical device tax",
     "Tanning tax|tan tax",
@@ -726,7 +759,6 @@
     "Annual tax on enveloped dwellings|ated",
     "Capital transfer tax",
     "Selective employment tax",
-    "Electricity tax|electricity duty|energy tax",
     "Health and social care levy|health levy",
     "Legacy duty",
     "Succession duty|succession tax",
@@ -746,7 +778,6 @@
     "Bonus tax|bank payroll tax",
     "Remittance tax",
     "Share buyback tax|buyback tax|stock buyback tax",
-    "Second home tax|holiday home tax",
     "Pepper duty",
     "Silk duty",
     "Wool tax|maltolt|maletote",
@@ -755,8 +786,6 @@
     "Lighter duty|mechanical lighters duty",
     "Streaming tax|netflix tax",
     "Canadian provincial sales tax|pst|provincial sales tax",
-    "Hut tax",
-    "Education tax",
-    "Gas guzzler tax|gas guzzler"
+    "Hut tax"
   ]
 }

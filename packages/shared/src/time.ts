@@ -37,12 +37,6 @@ export function dayIdFor(epochMs: number): string {
   return `${pad(w.y, 4)}-${pad(w.m)}-${pad(w.d)}`;
 }
 
-export function isDayId(v: string): boolean {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) return false;
-  const t = Date.parse(`${v}T00:00:00Z`);
-  return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === v;
-}
-
 /** Whole calendar days from a to b (b - a). Both are YYYY-MM-DD. */
 export function daysBetween(a: string, b: string): number {
   return Math.round((Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) / DAY_MS);

@@ -26,8 +26,7 @@ import { Results } from '../Results';
 import { RevealPanel } from '../Reveal';
 import { RoundPanel, RoundStatus, STATUS_ID } from '../Round';
 import { BootView, FatalView, SystemBanner } from '../System';
-import { useStageLayout } from './layout';
-import { Massing } from './Massing';
+import { useRowHeights, useStageLayout } from './layout';
 import './stage.css';
 
 type Screen = 'boot' | 'fatal' | 'landing' | 'round' | 'reveal' | 'results';
@@ -44,6 +43,8 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
   const reducedMotion = usePrefersReducedMotion();
   const root = useRef<HTMLDivElement>(null);
   const strip = useRef<CommandStripHandle>(null);
+
+  useRowHeights(root);
 
   const phase = screenOf(game);
   const playing = phase === 'countdown' || phase === 'answering' || phase === 'closing';
@@ -186,9 +187,6 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
           </div>
 
           <div className="stage-sky" hidden={screen === 'fatal' && compact}>
-            {screen === 'round' || (screen === 'reveal' && size !== 'mini') ? (
-              <Massing towers={towers} size={size} />
-            ) : null}
             <Skyline
               towers={towers}
               size={size}
@@ -199,6 +197,8 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
               // For the moment a sheet is finished, like the count of the total.
               drawAverage={screen === 'results' && !game.alreadyPlayed}
               specimen={screen === 'landing' && dayId ? { dayId } : null}
+              // A practice sheet has plans of its own, like its prompts.
+              plans={screen === 'round' || screen === 'reveal' ? (practice ? run?.runId : dayId) : null}
               reducedMotion={reducedMotion}
             />
           </div>
@@ -207,7 +207,11 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
           {screen === 'fatal' ? <FatalView game={game} actions={actions} /> : null}
           {screen === 'landing' ? <Landing game={game} actions={actions} /> : null}
           {screen === 'round' ? <RoundPanel game={game} actions={actions} /> : null}
-          {screen === 'reveal' ? <h1 className="stage-question">{prompt?.text}</h1> : null}
+          {screen === 'reveal' ? (
+            <h1 className="stage-question">
+              <span data-question="">{prompt?.text}</span>
+            </h1>
+          ) : null}
 
           {/* biome-ignore lint/a11y/noStaticElementInteractions: Tab from the box goes to Confirm, not to the box's own key. */}
           <div className="stage-strip" data-hidden={stripShown ? undefined : ''} onKeyDown={toConfirm}>

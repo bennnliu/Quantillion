@@ -904,6 +904,68 @@
     {
       "display": "GAMS",
       "tier": "edge"
+    },
+    {
+      "display": "Batch",
+      "aliases": ["batch file", "dos batch"],
+      "tier": "edge"
+    },
+    {
+      "display": "zsh",
+      "aliases": ["z shell"],
+      "tier": "edge"
+    },
+    {
+      "display": "sh",
+      "aliases": ["bourne shell"],
+      "tier": "edge"
+    },
+    {
+      "display": "XSLT",
+      "tier": "edge"
+    },
+    {
+      "display": "XPath",
+      "tier": "edge"
+    },
+    {
+      "display": "BCPL",
+      "tier": "edge"
+    },
+    {
+      "display": "LiveScript",
+      "tier": "edge"
+    },
+    {
+      "display": "G-code",
+      "aliases": ["gcode"],
+      "tier": "edge"
+    },
+    {
+      "display": "B",
+      "tier": "edge"
+    },
+    {
+      "display": "PL/pgSQL",
+      "aliases": ["plpgsql"],
+      "tier": "edge"
+    },
+    {
+      "display": "J#",
+      "aliases": ["j sharp"],
+      "tier": "edge"
+    },
+    {
+      "display": "J++",
+      "tier": "edge"
+    },
+    {
+      "display": "LINQ",
+      "tier": "edge"
+    },
+    {
+      "display": "Turing",
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -1005,7 +1067,6 @@
     "Futhark",
     "Game Maker Language|gml",
     "GAP",
-    "G-code|gcode",
     "GEORGE",
     "GNU E",
     "Guile|gnu guile",
@@ -1153,10 +1214,9 @@
     "Tom",
     "TRAC",
     "TAL",
-    "LiveCode|transcript",
+    "LiveCode",
     "TTCN",
     "TTM",
-    "Turing",
     "TUTOR",
     "TXL",
     "Tynker",
@@ -1189,8 +1249,6 @@
     "Hope",
     "HyperTalk",
     "Inform|inform 7",
-    "J#|j sharp",
-    "J++",
     "Jai",
     "JASS",
     "JOSS",
@@ -1203,12 +1261,10 @@
     "Lasso",
     "Limbo",
     "Lingo",
-    "LINQ",
     "Logtalk",
     "LotusScript",
     "LPC",
     "LSL|linden scripting language",
-    "LiveScript",
     "Lucid",
     "Lustre",
     "Lynx",
@@ -1239,9 +1295,6 @@
     "Nickel",
     "Dhall",
     "Nushell|nu shell",
-    "zsh|z shell",
-    "sh|bourne shell",
-    "Batch|batch file|dos batch",
     "BBC BASIC",
     "Sinclair BASIC",
     "PureBasic",
@@ -1267,8 +1320,6 @@
     "Fe",
     "Huff",
     "XQuery",
-    "XSLT",
-    "XPath",
     "MDX",
     "Gremlin",
     "KQL|kusto|kusto query language",
@@ -1299,20 +1350,13 @@
     "Cow",
     "BQN",
     "Uiua",
-    "PL/pgSQL|plpgsql",
-    "BCPL",
-    "B",
     "X10",
     "TLA+",
     "MiniZinc",
-    "Typst",
     "EViews",
     "GAUSS",
     "Alloy",
-    "SageMath|sage",
-    "Make|makefile",
-    "CMake",
-    "Regular expressions|regex|regexp"
+    "SageMath|sage"
   ],
   "ambiguous": [],
   "notes": "Head ranked by common popularity in developer surveys and textbooks (judgement). Stylesheet and markup languages (HTML, CSS, XML, Markdown, LaTeX) left out. Fat Tail fact: https://en.wikipedia.org/wiki/Malbolge and https://esolangs.org/wiki/Malbolge (first program found by beam search). LaTeX is accepted as TeX, which is a macro language; HTML and CSS stay out."

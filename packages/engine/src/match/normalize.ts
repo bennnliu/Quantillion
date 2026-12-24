@@ -3,13 +3,20 @@ import { isKnownWord } from './words';
 /** Letters that NFKD does not decompose. Applied after lower-casing. */
 const LETTERS: Record<string, string> = { ł: 'l', ø: 'o', ß: 'ss', æ: 'ae', đ: 'd', ı: 'i' };
 
+const SPELLED: Record<string, string> = { ä: 'ae', ö: 'oe', ü: 'ue', ø: 'oe', å: 'aa' };
+
 /**
  * Splits raw text into lower-case ASCII words. A possessive keeps its mark ("gauss's"), so that keys.ts can read
  * it both ways; every other apostrophe is gone. Signs survive only where they are part of a name: `+` and `#`
- * straight after a letter or digit (c++, f#), `*` after a single letter (A*).
+ * straight after a letter or digit (c++, f#), `*` after a single letter (A*), "--" after a lone letter (C-- is not C).
+ * A sign typed with a space before it still belongs to the name, whatever the name is: "J #", "B + tree",
+ * "k-means ++", "C + +". Reading it as a separator would lock in another answer (J, B-tree, k-means).
  */
 export function splitWords(text: string): string[] {
   const clean = text
+    // Pasted text can hold invisible characters inside a word.
+    .replace(/(?!\s)\p{Default_Ignorable_Code_Point}/gu, '')
+    .replaceAll('♯', '#')
     .normalize('NFKD')
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
@@ -18,20 +25,33 @@ export function splitWords(text: string): string[] {
     .replace(/([a-z0-9])['’‘`]s(?![a-z0-9])/g, '$1’s')
     .replace(/['‘"“”`]|(?<![a-z0-9])’|’(?!s(?![a-z0-9]))/g, '')
     .replace(/&/g, ' and ')
-    // "C #", "C ++" and "F #" are the language names typed with a space.
-    .replace(/\b([cf])\s+(#|\+\+)(?![a-z0-9+#])/g, '$1$2')
+    // %B and %R are read as they are said; the bare letter names nothing.
+    .replace(/%\s?(?=[a-z](?![a-z0-9]))/g, ' percent ')
     // Dotted or slashed initials are one word: A.I.G., N.V., U.S., S/A, P/E.
     .replace(/(?<![a-z0-9])[a-z](?:(?:\.\s?|\/)[a-z](?![a-z0-9+#*’]))+/g, (run) => run.replace(/[^a-z]/g, ''))
+    .replace(/\+\s+\+/g, '++')
+    .replace(/([a-z0-9])\.?\s*(\+\+)(?![a-z0-9+#])/g, '$1$2')
+    .replace(/(?<![a-z0-9])([a-z])\s+#(?![a-z0-9+#])/g, '$1#')
+    // One "+" may also mean "and": it joins only a lone letter that a whole word follows (not "S + P 500").
+    .replace(/(?<![a-z0-9])([a-z])\s+\+(?=\s+[a-z]{2})/g, '$1+')
+    .replace(/(?<![a-z0-9])([a-z])--(?![a-z0-9-])/g, '$1¦')
     // An "a" tied to the next word by a sign is part of the name, not an article: A.NET, A-0, A-Mark.
     .replace(/(?<![a-z0-9])a[^a-z0-9\s*+#’]+(?=[a-z0-9])/g, 'a')
     // Signs are kept where described above; anything else that is not [a-z0-9] is a separator.
     .replace(
-      /((?<![a-z0-9])[a-z]\*(?![a-z0-9*])|[a-z0-9][+#]*|’)|[^a-z0-9]/g,
+      /((?<![a-z0-9])[a-z]\*(?![a-z0-9*])|[a-z0-9][+#]*|[’¦])|[^a-z0-9]/g,
       (_, kept: string | undefined) => kept ?? ' ',
     )
-    .replaceAll('’', "'");
+    .replaceAll('’', "'")
+    .replaceAll('¦', '--');
   const tokens = clean.split(' ').filter(Boolean);
   return tokens.length > 1 && tokens[0] === 'the' ? tokens.slice(1) : tokens;
+}
+
+/** The umlauts written out, as Germans do without the key: Goedel, Hoelder. null for a text without any. */
+export function spellOut(text: string): string | null {
+  const out = text.normalize('NFC').replace(/[äöüøå]/gi, (c) => SPELLED[c.toLowerCase()]!);
+  return out === text.normalize('NFC') ? null : out;
 }
 
 /** Lower-case ASCII tokens, without a leading "the". "a" and "an" stay: they may be initials (see keys.ts). */
@@ -51,8 +71,12 @@ export function isBlank(text: string): boolean {
 
 function singular(token: string): string {
   if (token.length < 4) return token;
-  if (token.endsWith('ies')) return `${token.slice(0, -3)}y`;
-  if (/(?:s|x|z|ch|sh)es$/.test(token)) return token.slice(0, -2);
+  // Short words lose the "s" alone: ties, pies, uses.
+  if (token.endsWith('ies') && token.length > 4) return `${token.slice(0, -3)}y`;
+  // Of the -ses words of five letters only these two lose "es"; roses, cases and Moses are not ros, cas and mos.
+  if (/^(?:gas|bus)es$/.test(token)) return token.slice(0, -2);
+  if (/^.{2}ses$/.test(token)) return token.slice(0, -1);
+  if (/(?:s|x|z|ch|sh)es$/.test(token) && token.length > 4) return token.slice(0, -2);
   if (/[^sui]s$/.test(token)) return token.slice(0, -1);
   return token;
 }

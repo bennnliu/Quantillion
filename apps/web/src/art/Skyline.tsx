@@ -2,13 +2,14 @@ import { formatMoney, hash8, MAX_PROFIT_PER_ROUND, ROUNDS, TIERS, type TierId } 
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { AverageLine, Axis } from './Axis';
 import { type TowerGeometry, towerGeometry } from './geometry';
-import { placeLabels } from './labels';
-import { type SkylineLayout, skylineLayout, wrapCaption } from './layout';
-import { deviceRatio, paintRising, paintStatic, type Placed, sizeCanvas, towerArea } from './paintCanvas';
+import { type Caption, placeCaptions, placeLabels } from './labels';
+import { type Box, lineAround, type SkylineLayout, skylineLayout } from './layout';
+import { type PlanState, Plans } from './Plans';
+import { deviceRatio, type Placed, paintRising, paintStatic, sizeCanvas, skyWidth, towerArea } from './paintCanvas';
 import { Bubble, Dimension, Footprint, Ground, HALO, RoofLabel, TowerInk } from './parts';
 import { mulberry32, seedNumber } from './rng';
 import { rest, revealMs, T } from './timeline';
-import { BLUE, HAND, INK2, MONO, PAPER, PENCIL } from './tokens';
+import { BLUE, HAND, INK2, MONO, PAPER, PENCIL, RULE } from './tokens';
 import type { SkylineProps, SkylineTower } from './types';
 import { useBuild } from './useBuild';
 import { bloomReady, warmOne, washReady } from './wash';
@@ -28,7 +29,8 @@ export function specimenTowers(dayId: string): SkylineTower[] {
 }
 
 /**
- * Size of the drawing. A drag of the window is read once it settles; a change of screen (`when`) before the next paint.
+ * Size of the drawing. A turn of the phone is read at once, a drag of the window again once it settles; a change of
+ * screen (`when`) before the next paint.
  * A hidden drawing has no size: it draws nothing and plays nothing.
  */
 function useBox(ref: React.RefObject<HTMLElement | null>, when: string) {
@@ -47,8 +49,12 @@ function useBox(ref: React.RefObject<HTMLElement | null>, when: string) {
     // Repaint once a drag settles: washes are costly, a stretched frame is not.
     let timer: ReturnType<typeof setTimeout> | undefined;
     const ro = new ResizeObserver(() => {
+      if (timer === undefined) read();
       clearTimeout(timer);
-      timer = setTimeout(read, 90);
+      timer = setTimeout(() => {
+        timer = undefined;
+        read();
+      }, 90);
     });
     ro.observe(el);
     return () => {
@@ -72,7 +78,7 @@ function describe(towers: readonly SkylineTower[], average: number | null): stri
 }
 
 /** The Fat Tail sky may run this far above the box; it fades out before the edge. */
-const BLEED = 48;
+const BLEED = 90;
 
 const isBuilt = (t: SkylineTower) => t.state === 'built' && t.tier !== undefined;
 
@@ -81,6 +87,12 @@ export function Skyline(p: SkylineProps) {
   const [ghost, setGhost] = useState<string | null>(null);
   const day = p.specimen?.dayId ?? null;
   const lastDay = useRef(day);
+  const root = useRef<HTMLDivElement>(null);
+  /** Size of the specimen while it stood. */
+  const stood = useRef<{ w: number; h: number } | null>(null);
+  useLayoutEffect(() => {
+    if (day !== null && root.current) stood.current = { w: root.current.clientWidth, h: root.current.clientHeight };
+  });
   useEffect(() => {
     const was = lastDay.current;
     lastDay.current = day;
@@ -95,6 +107,7 @@ export function Skyline(p: SkylineProps) {
 
   return (
     <div
+      ref={root}
       style={{
         position: 'relative',
         width: '100%',
@@ -110,7 +123,20 @@ export function Skyline(p: SkylineProps) {
         <Drawing {...p} key="run" />
       )}
       {ghost !== null && day === null && (
-        <div ref={fadeOut} style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }} aria-hidden>
+        <div
+          ref={fadeOut}
+          // It fades at the size it had: a skyline never changes its scale.
+          style={{
+            position: 'absolute',
+            bottom: 0,
+            left: '50%',
+            translate: '-50%',
+            width: stood.current?.w ?? '100%',
+            height: stood.current?.h ?? '100%',
+            pointerEvents: 'none',
+          }}
+          aria-hidden
+        >
           <Drawing
             {...p}
             specimen={{ dayId: ghost }}
@@ -206,6 +232,17 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
   const rising = revealing === null ? null : placed[revealing]!;
   const area = l && rising ? towerArea(rising, l, BLEED) : null;
 
+  // The sky of a Fat Tail on the first or last plot runs on into the margin.
+  const side = useMemo(
+    () =>
+      l
+        ? Math.ceil(
+            Math.max(0, ...placed.map((q) => (q ? Math.max(skyWidth(q.g) - q.x, q.x + skyWidth(q.g) - l.w) : 0))),
+          )
+        : 0,
+    [placed, l],
+  );
+
   const swept = useRef<unknown>(null);
   const paint = (t: number | null) => {
     const c = canvas.current;
@@ -221,7 +258,7 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
     cancelAnimationFrame(job.current);
     const gs = all.map((q) => q.g);
     if (t === null) {
-      const ctx = sizeCanvas(c, l.w, l.h, dpr, BLEED);
+      const ctx = sizeCanvas(c, l.w, l.h, dpr, BLEED, side);
       if (!ctx) return;
       still.current = null;
       c.style.opacity = '';
@@ -229,7 +266,7 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
       // Ink is on screen first; missing washes follow one per frame, so nothing blocks.
       const step = () => {
         const more = warmOne(gs, dpr);
-        const cx = sizeCanvas(c, l.w, l.h, dpr, BLEED);
+        const cx = sizeCanvas(c, l.w, l.h, dpr, BLEED, side);
         if (cx) paintStatic(cx, all, dpr, true);
         if (more) job.current = requestAnimationFrame(step);
       };
@@ -244,7 +281,7 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
     const first = revealing === null ? null : geos[revealing];
     if (t > 0) warmOne(first ? [first, ...gs] : gs, dpr);
     if (specimen) {
-      const ctx = sizeCanvas(c, l.w, l.h, dpr, BLEED);
+      const ctx = sizeCanvas(c, l.w, l.h, dpr, BLEED, side);
       if (!ctx) return;
       placed.forEach((q, i) => {
         if (!q) return;
@@ -255,7 +292,7 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
     }
     const id = `${sig}|${l.w}x${l.h}|${revealing}|${dpr}`;
     if (still.current?.sig !== id || !still.current.whole) {
-      const ctx = sizeCanvas(c, l.w, l.h, dpr, BLEED);
+      const ctx = sizeCanvas(c, l.w, l.h, dpr, BLEED, side);
       const done = placed.filter((q, i): q is Placed => q !== null && i !== revealing);
       // At a scale not seen before, their paint is mixed one bitmap a frame, never all at once.
       const whole = done.every((q) => washReady(q.g, dpr) && bloomReady(q.g, dpr));
@@ -287,6 +324,21 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
 
   const others = towers.filter((t) => isBuilt(t) && t.index !== revealing);
   const { places, boxes } = useMemo(() => (l ? placeLabels(l, geos) : { places: [], boxes: [] }), [l, geos]);
+  const answers = towers.map((t) => (isBuilt(t) ? (t.caption ?? '') : '')).join('\n');
+  const captions = useMemo(() => (l && !specimen ? placeCaptions(l, answers.split('\n')) : []), [l, answers, specimen]);
+  const planned = specimen || p.bare ? null : (p.plans ?? null);
+  const planStates = towers.map(
+    (t, i): PlanState =>
+      i === revealing
+        ? p.reducedMotion
+          ? null
+          : 'leaving'
+        : geos[i]
+          ? null
+          : t.state === 'active'
+            ? 'active'
+            : 'idle',
+  );
   const clip = `${useId().replaceAll(':', '')}avg`;
   const prevAverage = others.length ? others.reduce((n, t) => n + TIERS[t.tier!].profit, 0) / others.length : null;
 
@@ -296,14 +348,15 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
       className="q-art"
       style={{ position: 'absolute', inset: 0, transformOrigin: `50% ${l?.groundY ?? 0}px` }}
     >
+      {l && planned && <Plans l={l} seed={planned} states={planStates} />}
       <canvas
         ref={canvas}
         aria-hidden
         style={{
           position: 'absolute',
-          left: 0,
+          left: -side,
           top: -BLEED,
-          width: l?.w ?? 0,
+          width: (l?.w ?? 0) + 2 * side,
           height: (l?.h ?? 0) + BLEED,
           pointerEvents: 'none',
         }}
@@ -340,6 +393,8 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
               average={average}
               prevAverage={revealing === null ? average : prevAverage}
               building={revealing !== null}
+              boxes={boxes}
+              captions={captions}
             />
           )}
           {geos.map((g, i) => {
@@ -423,6 +478,8 @@ function Sheet({
   average,
   prevAverage,
   building,
+  boxes,
+  captions,
 }: {
   l: SkylineLayout;
   geos: Array<TowerGeometry | null>;
@@ -430,6 +487,9 @@ function Sheet({
   average: number | null;
   prevAverage: number | null;
   building: boolean;
+  /** Lettering above the roofs: no line runs through it. */
+  boxes: readonly Box[];
+  captions: ReadonlyArray<Caption | null>;
 }) {
   const full = l.size === 'full';
   const mini = l.size === 'mini';
@@ -444,7 +504,7 @@ function Sheet({
   return (
     <>
       <g {...(building ? { 'data-build': '' } : {})}>
-        <Axis l={l} average={average} prevAverage={prevAverage} />
+        <Axis l={l} average={average} prevAverage={prevAverage} avoid={boxes} />
       </g>
       {/* Plot centre-lines: the wick of each candle runs up to the sheet high. */}
       {!mini && (
@@ -459,7 +519,7 @@ function Sheet({
             const on = t.state === 'active';
             return (
               <g key={t.index} stroke={on ? BLUE : PENCIL} strokeWidth={on ? 1.2 : 0.8} opacity={on ? 0.95 : 0.85}>
-                {from > top + 6 && <path d={`M${x} ${from}V${top}`} strokeDasharray="12 3 2 3" />}
+                {from > top + 6 && <path d={plumb(x, from, top, boxes)} strokeDasharray="12 3 2 3" />}
                 {g?.tier !== 'fattail' && <path d={`M${x - 3.5} ${y100}h7`} strokeWidth={0.7} opacity={0.7} />}
                 <path d={`M${x} ${l.groundY + 3}V${by - br - 1}`} />
               </g>
@@ -486,29 +546,38 @@ function Sheet({
             mode={t.state === 'active' ? 'active' : isBuilt(t) ? 'built' : 'empty'}
           />
         ))}
-      {full &&
-        towers.map((t) =>
-          t.caption && isBuilt(t) ? (
-            <text
-              key={t.index}
-              x={l.cx[t.index]}
-              y={by + 26}
-              textAnchor="middle"
-              fontFamily={MONO}
-              fontSize={l.type}
-              fill={INK2}
-            >
-              {wrapCaption(t.caption, Math.floor((l.P + 3) / (l.type * 0.6))).map((line, k) => (
+      {captions.map((c, i) =>
+        c ? (
+          <g key={towers[i]!.index}>
+            {c.y > 60 && (
+              <path
+                d={`M${l.cx[i]} ${by + br + 3}V${l.groundY + c.y - 13}`}
+                stroke={RULE}
+                strokeWidth={0.8}
+                fill="none"
+              />
+            )}
+            <text textAnchor="middle" fontFamily={MONO} fontSize={l.type} fill={INK2}>
+              {c.lines.map((line, k) => (
                 // biome-ignore lint/suspicious/noArrayIndexKey: "Bora Bora" has two equal lines.
-                <tspan key={k} x={l.cx[t.index]} dy={k ? 14 : 0}>
+                <tspan key={k} x={l.cx[i]} y={l.groundY + c.y + k * 14}>
                   {line}
                 </tspan>
               ))}
             </text>
-          ) : null,
-        )}
+          </g>
+        ) : null,
+      )}
     </>
   );
+}
+
+/** A vertical line that breaks around the lettering in its way. */
+function plumb(x: number, from: number, to: number, boxes: readonly Box[]) {
+  const turned = boxes.map((b) => ({ x0: -b.y1, x1: -b.y0, y0: b.x0, y1: b.x1 }));
+  return lineAround(-from, -to, x, turned, 3)
+    .map(([a, b]) => `M${x} ${(-a).toFixed(1)}V${(-b).toFixed(1)}`)
+    .join('');
 }
 
 function Crosshair({ l, x, g }: { l: SkylineLayout; x: number; g: TowerGeometry }) {

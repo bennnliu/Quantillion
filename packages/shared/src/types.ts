@@ -138,11 +138,6 @@ export interface SessionResponse {
   practice: RunSnapshot | null;
 }
 
-/** POST /api/runs */
-export interface CreateRunRequest {
-  mode: RunMode;
-}
-
 /** POST /api/runs/:runId/rounds/:n/answer */
 export interface AnswerRequest {
   /** Raw text, 1..MAX_ANSWER_CHARS after trim. May be empty only when suggestionId is set. */
@@ -166,8 +161,6 @@ export type AnswerResponse =
   | { status: 'ambiguous'; options: string[]; attemptsLeft: number; serverNow: number }
   /** MAX_ATTEMPTS_PER_ROUND reached. The round stays open until the clock ends. */
   | { status: 'locked'; attemptsLeft: 0; serverNow: number };
-
-export type AnswerStatus = AnswerResponse['status'];
 
 export interface SheetAnswer {
   display: string;

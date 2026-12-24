@@ -26,13 +26,13 @@ export function Header({ game }: { game: GameState; actions: GameActions }) {
         />
       ) : (
         <>
-          <p className="q-header__mark">
+          <div className="q-header__mark">
             <svg className="q-header__glyph" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M1 21.500h22M3.500 23V13h4.500v10M10 23V2h5v21M17 23V9h4v14M12.500 2V0" />
             </svg>
             Quantillion
-          </p>
-          <p className="q-header__sheet">
+          </div>
+          <div className="q-header__sheet">
             {practice ? (
               'Practice sheet'
             ) : dayId && sheetNo ? (
@@ -45,7 +45,7 @@ export function Header({ game }: { game: GameState; actions: GameActions }) {
                 <span className="q-header__date">{dayLabel(dayId)}</span>
               </span>
             ) : null}
-          </p>
+          </div>
           <button
             type="button"
             className="q-header__help"

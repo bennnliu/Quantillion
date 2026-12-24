@@ -25,12 +25,13 @@
     },
     {
       "display": "pandas",
-      "aliases": ["pd"],
+      "aliases": ["pd", "panda"],
       "tier": "consensus"
     },
     {
       "display": "requests",
-      "tier": "consensus"
+      "tier": "consensus",
+      "aliases": ["request"]
     },
     {
       "display": "Matplotlib",
@@ -145,7 +146,7 @@
     },
     {
       "display": "Transformers",
-      "aliases": ["hugging face transformers", "huggingface transformers"],
+      "aliases": ["hugging face transformers", "huggingface transformers", "transformer"],
       "tier": "offindex"
     },
     {
@@ -1092,6 +1093,92 @@
     {
       "display": "einops",
       "tier": "edge"
+    },
+    {
+      "display": "Markdown",
+      "tier": "edge"
+    },
+    {
+      "display": "regex",
+      "tier": "edge"
+    },
+    {
+      "display": "PyMySQL",
+      "tier": "edge"
+    },
+    {
+      "display": "pyodbc",
+      "tier": "edge"
+    },
+    {
+      "display": "PyJWT",
+      "aliases": ["jwt"],
+      "tier": "edge"
+    },
+    {
+      "display": "termcolor",
+      "tier": "edge"
+    },
+    {
+      "display": "fuzzywuzzy",
+      "tier": "edge"
+    },
+    {
+      "display": "emoji",
+      "tier": "edge"
+    },
+    {
+      "display": "qrcode",
+      "tier": "edge"
+    },
+    {
+      "display": "youtube-dl",
+      "tier": "edge"
+    },
+    {
+      "display": "azure",
+      "tier": "edge"
+    },
+    {
+      "display": "RPi.GPIO",
+      "tier": "edge"
+    },
+    {
+      "display": "TextBlob",
+      "tier": "edge"
+    },
+    {
+      "display": "simplejson",
+      "tier": "edge"
+    },
+    {
+      "display": "jsonschema",
+      "tier": "edge"
+    },
+    {
+      "display": "MCP",
+      "tier": "edge"
+    },
+    {
+      "display": "toml",
+      "tier": "edge"
+    },
+    {
+      "display": "awscli",
+      "aliases": ["aws cli"],
+      "tier": "edge"
+    },
+    {
+      "display": "google-cloud-storage",
+      "tier": "edge"
+    },
+    {
+      "display": "docker-compose",
+      "tier": "edge"
+    },
+    {
+      "display": "keyboard",
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -1107,11 +1194,9 @@
     "iniconfig",
     "MarkupSafe",
     "httpcore",
-    "PyJWT|jwt",
     "s3transfer",
     "tzdata",
     "rpds-py",
-    "jsonschema",
     "platformdirs",
     "referencing",
     "pathspec",
@@ -1139,7 +1224,6 @@
     "tenacity",
     "hatchling",
     "greenlet",
-    "regex",
     "pyparsing",
     "zipp",
     "watchfiles",
@@ -1147,7 +1231,6 @@
     "soupsieve",
     "sse-starlette",
     "google-api-core",
-    "MCP",
     "distro",
     "shellingham",
     "mypy-extensions",
@@ -1191,14 +1274,11 @@
     "rsa",
     "contourpy",
     "async-timeout",
-    "awscli|aws cli",
-    "google-cloud-storage",
     "google-api-python-client|googleapiclient",
     "google-genai",
     "azure-core",
     "azure-identity",
     "azure-storage-blob",
-    "docker-compose",
     "PyNaCl|nacl",
     "argon2-cffi",
     "passlib",
@@ -1213,10 +1293,8 @@
     "aiofiles",
     "aiosqlite",
     "asyncpg",
-    "PyMySQL",
     "mysqlclient|mysqldb",
     "mysql-connector-python",
-    "pyodbc",
     "cx-Oracle|cx_oracle",
     "oracledb",
     "sqlparse",
@@ -1245,15 +1323,12 @@
     "cattrs",
     "dacite",
     "dataclasses-json",
-    "simplejson",
     "ujson",
-    "toml",
     "ruamel.yaml",
     "xmltodict",
     "html5lib",
     "bleach",
     "nh3",
-    "Markdown",
     "mistune",
     "docutils",
     "mkdocs-material",
@@ -1311,7 +1386,6 @@
     "urwid",
     "blessed",
     "colorlog",
-    "termcolor",
     "blessings",
     "alive-progress",
     "halo",
@@ -1423,7 +1497,6 @@
     "splinter",
     "Appium|Appium-Python-Client",
     "pynput",
-    "keyboard",
     "mouse",
     "cx-Freeze",
     "Nuitka",
@@ -1491,16 +1564,12 @@
     "chardet",
     "ftfy",
     "inflect",
-    "TextBlob",
     "VADER|vaderSentiment",
     "flashtext",
-    "fuzzywuzzy",
     "thefuzz",
     "RapidFuzz",
     "Levenshtein|python-Levenshtein",
     "jellyfish",
-    "emoji",
-    "qrcode",
     "python-barcode",
     "humanize",
     "boltons",
@@ -1553,7 +1622,6 @@
     "pwntools",
     "Frida",
     "volatility3",
-    "RPi.GPIO",
     "gpiozero",
     "pyusb",
     "bleak",
@@ -1677,12 +1745,11 @@
     "alpaca-trade-api",
     "gurobipy|gurobi",
     "pycrypto",
-    "youtube-dl",
     "Whoosh",
     "bitsandbytes",
     "DeepSpeed",
     "ffn",
-    "azure"
+    "kiteconnect|kite connect"
   ],
   "ambiguous": [],
   "notes": "Head ranked by PyPI download ranking (hugovk) blended with developer familiarity. Every entry checked to resolve at https://pypi.org/pypi/<name>/json. Standard library modules excluded. Fat Tail fact: https://pypi.org/project/cowsay/ and https://github.com/VaasuDevanS/cowsay-python (a talking ASCII cow ported from the Unix tool)."

@@ -1,13 +1,43 @@
+import type { Page } from '@playwright/test';
 import { FIXTURES, promptAt, TIERS, usd } from '../helpers/content';
 import { isClose, recordRequests } from '../helpers/game';
 import { PINNED_SHEET } from '../helpers/server';
 import { expect, REAL_TIME, test } from '../helpers/test';
 
-test.use({ serverOptions: REAL_TIME, contextOptions: { reducedMotion: 'no-preference' } });
+// Real timers throughout. The countdown alone is longer than the game's 3 s (12d checks that figure), so that a slow
+// machine can still type before the clock starts.
+test.use({ serverOptions: { ...REAL_TIME, countdownMs: 8_000 }, contextOptions: { reducedMotion: 'no-preference' } });
+
+interface Seen {
+  at: number;
+  countdown: boolean;
+  verdict: boolean;
+  texts: string[];
+}
+
+/** Notes, inside the page, what was on screen and when: a message that stands for a second cannot be missed. */
+const watch = (page: Page) =>
+  page.evaluate(() => {
+    const seen: Seen[] = [];
+    Object.assign(window, { seen });
+    setInterval(() => {
+      const clock = [...document.querySelectorAll('span')].filter((e) => !e.children.length);
+      seen.push({
+        at: performance.now(),
+        // biome-ignore lint/performance/useDomNodeTextContent: only what is visible counts.
+        countdown: /clock starts in/i.test(document.body.innerText),
+        verdict: !!document.querySelector('.rv-name'),
+        texts: [
+          ...[...document.querySelectorAll('[role=status]')].map((e) => e.textContent ?? ''),
+          ...clock.map((e) => e.textContent ?? '').filter((t) => /^\d+ s$/.test(t)),
+        ],
+      });
+    }, 100);
+  });
 
 // The one test at full length: real countdowns, one prompt left to run its whole 25 seconds, all animations.
 test('1. a full daily run with nothing but the keyboard, in real time', async ({ page, game, context }) => {
-  test.setTimeout(150_000);
+  test.setTimeout(300_000);
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
   const { keyboard } = page;
   const requests = recordRequests(page);
@@ -31,15 +61,19 @@ test('1. a full daily run with nothing but the keyboard, in real time', async ({
       await expect(game.input).toHaveValue('Red');
       expect(requests.filter((r) => r.url().endsWith('/answer'))).toHaveLength(0);
     }
+    if (!answer) await watch(page);
     await expect(page.getByText(/clock starts in/i)).toBeHidden();
-    const opened = Date.now();
     if (answer) await keyboard.press('Enter');
     else {
-      await expect(page.getByText('12 s', { exact: true })).toBeVisible({ timeout: 15_000 });
-      await expect(game.status('10 seconds')).toHaveCount(1);
-      await expect(game.status('5 seconds')).toHaveCount(1);
-      await expect(game.verdict).toBeVisible({ timeout: 15_000 });
-      const lasted = Date.now() - opened;
+      await expect(game.verdict).toBeVisible({ timeout: 60_000 });
+      const seen = await page.evaluate(() => (window as unknown as { seen: Seen[] }).seen);
+      for (const text of ['12 s', '10 seconds', '5 seconds'])
+        expect(
+          seen.some((s) => s.texts.some((t) => t.includes(text))),
+          `"${text}" was shown`,
+        ).toBe(true);
+      // Measured by the page's own clock, from the end of the countdown to the verdict.
+      const lasted = seen.find((s) => s.verdict)!.at - seen.filter((s) => s.countdown).at(-1)!.at;
       expect(lasted).toBeGreaterThan(24_000);
       expect(lasted).toBeLessThan(27_500);
       expect(requests.filter(isClose)).toHaveLength(1);

@@ -10,21 +10,7 @@
   "target": 200,
   "strip": {
     "prefix": [],
-    "suffix": [
-      "bank",
-      "banking group",
-      "group",
-      "financial group",
-      "holdings",
-      "financial",
-      "and co",
-      "plc",
-      "inc",
-      "corp",
-      "corporation",
-      "ag",
-      "sa"
-    ]
+    "suffix": ["bank", "banking group", "group", "financial group", "holdings", "financial", "{legal}"]
   },
   "sources": [
     "https://en.wikipedia.org/wiki/List_of_largest_banks",
@@ -69,7 +55,8 @@
     },
     {
       "display": "Barclays",
-      "tier": "consensus"
+      "tier": "consensus",
+      "aliases": ["barclay"]
     },
     {
       "display": "Lehman Brothers",
@@ -153,7 +140,7 @@
     },
     {
       "display": "ING",
-      "aliases": ["ing group", "ing diba"],
+      "aliases": ["ing group", "ing diba", "ING Groep"],
       "tier": "offindex"
     },
     {
@@ -163,7 +150,6 @@
     },
     {
       "display": "Bear Stearns",
-      "aliases": ["bear"],
       "tier": "offindex"
     },
     {
@@ -211,7 +197,7 @@
     },
     {
       "display": "Commonwealth Bank",
-      "aliases": ["commbank", "cba", "commonwealth bank of australia"],
+      "aliases": ["commbank", "cba", "commonwealth bank of australia", "commonwealth"],
       "tier": "offindex"
     },
     {
@@ -498,7 +484,7 @@
     },
     {
       "display": "American Express Bank",
-      "aliases": ["amex bank"],
+      "aliases": ["amex bank", "amex"],
       "tier": "edge"
     },
     {
@@ -521,7 +507,7 @@
     },
     {
       "display": "Nubank",
-      "aliases": ["nu bank"],
+      "aliases": ["nu bank", "nu"],
       "noFuzzy": true,
       "tier": "edge"
     },
@@ -701,7 +687,8 @@
     },
     {
       "display": "Ulster Bank",
-      "tier": "edge"
+      "tier": "edge",
+      "aliases": ["ulster"]
     },
     {
       "display": "IndyMac",
@@ -831,6 +818,114 @@
       "display": "Schroders",
       "aliases": ["schroder"],
       "tier": "edge"
+    },
+    {
+      "display": "Bank of India",
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Baroda",
+      "tier": "edge"
+    },
+    {
+      "display": "Yes Bank",
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of New Zealand",
+      "aliases": ["bnz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kiwibank",
+      "tier": "edge"
+    },
+    {
+      "display": "First Union",
+      "tier": "edge"
+    },
+    {
+      "display": "Tesco Bank",
+      "aliases": ["tesco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dean Witter",
+      "tier": "edge"
+    },
+    {
+      "display": "Piper Sandler",
+      "aliases": ["piper jaffray"],
+      "tier": "edge"
+    },
+    {
+      "display": "William Blair",
+      "tier": "edge"
+    },
+    {
+      "display": "Clydesdale Bank",
+      "aliases": ["clydesdale"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yorkshire Bank",
+      "tier": "edge"
+    },
+    {
+      "display": "Tangerine",
+      "tier": "edge"
+    },
+    {
+      "display": "BTG Pactual",
+      "aliases": ["btg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crédit Lyonnais",
+      "aliases": ["lcl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Abbey National",
+      "aliases": ["abbey"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sparkasse",
+      "aliases": ["sparkassen"],
+      "tier": "edge"
+    },
+    {
+      "display": "KfW",
+      "aliases": ["kreditanstalt fur wiederaufbau"],
+      "tier": "edge"
+    },
+    {
+      "display": "Webster Bank",
+      "aliases": ["webster"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of East Asia",
+      "aliases": ["bea"],
+      "tier": "edge"
+    },
+    {
+      "display": "Banco Popular",
+      "aliases": ["banco popular español"],
+      "tier": "edge"
+    },
+    {
+      "display": "HBOS",
+      "tier": "edge"
+    },
+    {
+      "display": "KakaoBank",
+      "tier": "edge"
+    },
+    {
+      "display": "Vietcombank",
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -839,12 +934,12 @@
     "Industrial Bank|industrial bank co",
     "China CITIC Bank|citic",
     "Japan Post Bank|japan post",
-    "Shanghai Pudong Development Bank|spdb|pudong bank|spd bank|shanghai pudong",
+    "Shanghai Pudong Development Bank|spdb|pudong bank|spd bank|shanghai pudong|pudong|spd",
     "China Minsheng Bank|minsheng",
     "China Everbright Bank|everbright",
     "La Banque postale|banque postale",
     "Ping An Bank|ping an",
-    "DZ Bank",
+    "DZ Bank|dz",
     "Bank of Jiangsu",
     "Bank of Beijing",
     "Hua Xia Bank|huaxia",
@@ -867,7 +962,6 @@
     "Anglo Irish Bank|anglo irish",
     "Permanent TSB",
     "Bankinter",
-    "Banco Popular|banco popular español",
     "Bankia",
     "Banco Espírito Santo|bes|espirito santo",
     "Millennium BCP|bcp|millennium",
@@ -918,14 +1012,12 @@
     "PJT Partners|pjt",
     "Perella Weinberg|perella",
     "Guggenheim Securities|guggenheim",
-    "William Blair",
     "Cowen",
     "Kuhn Loeb|kuhn loeb and co",
     "Dillon Read",
     "HypoVereinsbank|hvb",
     "WestLB",
     "Hypo Real Estate",
-    "HBOS",
     "Bradford & Bingley|bradford and bingley",
     "Midland Bank|midland",
     "Close Brothers",
@@ -942,7 +1034,7 @@
     "National Bank of Egypt",
     "Saudi National Bank|snb|national commercial bank|ncb",
     "Al Rajhi Bank|al rajhi",
-    "Riyad Bank",
+    "Riyad Bank|riyad",
     "Mashreq",
     "Bank Hapoalim|hapoalim",
     "Bank Leumi|leumi",
@@ -965,12 +1057,9 @@
     "Glitnir",
     "Kaupthing",
     "Parex Bank|parex",
-    "Bank of Baroda",
-    "Bank of India",
     "Canara Bank|canara",
-    "Yes Bank",
-    "Habib Bank|hbl",
-    "BRAC Bank",
+    "Habib Bank|hbl|habib",
+    "BRAC Bank|brac",
     "Bank Mandiri|mandiri",
     "Bank Central Asia|bca",
     "BRI|bank rakyat indonesia",
@@ -981,8 +1070,6 @@
     "Siam Commercial Bank|scb",
     "BDO Unibank|bdo|banco de oro",
     "Bank of the Philippine Islands|bpi",
-    "Vietcombank",
-    "Bank of East Asia|bea",
     "CTBC|chinatrust",
     "Cathay United Bank|cathay",
     "Industrial Bank of Korea|ibk",
@@ -999,55 +1086,45 @@
     "BBVA Bancomer|bancomer",
     "Banco Galicia|galicia",
     "Banco Macro",
-    "BTG Pactual|btg",
     "Banco Safra|safra",
     "Banco de Chile",
     "Bancolombia",
     "Credicorp|banco de credito del peru|bcp peru",
     "Banco de Venezuela",
     "Desjardins",
-    "Laurentian Bank",
+    "Laurentian Bank|laurentian",
     "ATB Financial|atb",
     "Bendigo Bank|bendigo and adelaide bank|bendigo",
     "Suncorp",
     "Bank of Queensland|boq",
     "St.George Bank|st george",
-    "Kiwibank",
-    "Crédit Lyonnais|lcl",
     "Greensill Bank|greensill",
     "Wirecard Bank|wirecard",
     "Manufacturers Hanover|manny hanny",
     "Bank One",
     "NationsBank",
-    "FleetBoston|fleet",
+    "FleetBoston|fleet bank",
     "Bank of the West",
     "Union Bank",
     "Western Alliance",
     "PacWest",
     "East West Bank",
     "Synovus",
-    "Webster Bank|webster",
     "Popular|banco popular de puerto rico",
-    "Frost Bank|cullen frost|frost",
+    "Frost Bank|cullen frost",
     "Umpqua Bank|umpqua",
-    "Valley National Bank|valley national|valley",
+    "Valley National Bank|valley national",
     "Penn Square Bank",
     "Crocker National",
-    "Dean Witter",
     "Donaldson, Lufkin & Jenrette|dlj",
     "Alex. Brown",
     "Hambros|hambros bank",
     "Morgan Grenfell",
     "Robertson Stephens",
-    "Piper Sandler|piper jaffray",
-    "Abbey National|abbey",
     "Alliance & Leicester",
-    "Clydesdale Bank|clydesdale",
-    "Yorkshire Bank",
     "OakNorth",
     "Atom Bank",
     "Zopa",
-    "Tesco Bank",
     "Aldermore",
     "Shawbrook",
     "Lunar",
@@ -1089,19 +1166,13 @@
     "TymeBank|tyme",
     "KCB|kenya commercial bank",
     "First Bank of Nigeria",
-    "Tangerine",
-    "EQ Bank",
+    "EQ Bank|eq",
     "Bankwest",
     "ASB Bank|asb",
-    "Bank of New Zealand|bnz",
     "Bank Audi",
     "Safra Sarasin|j safra sarasin",
-    "Sparkasse|sparkassen",
-    "KfW|kreditanstalt fur wiederaufbau",
     "China Development Bank|cdb",
-    "First Union",
     "BankBoston|bank boston",
-    "KakaoBank",
     "WeBank",
     "mBank",
     "UMB",
@@ -1114,6 +1185,10 @@
     {
       "text": "Morgan",
       "answers": ["jpmorgan-chase", "morgan-stanley"]
+    },
+    {
+      "text": "Caixa",
+      "answers": ["caixabank", "caixa-economica-federal", "caixa-geral-de-depositos"]
     }
   ],
   "notes": "Proxy: total assets and fame. 'Morgan' is ambiguous. Fat Tail fact: https://en.wikipedia.org/wiki/Medici_Bank and https://bigthink.com/culture-religion/how-the-medici-family-created-and-lost-their-banking-empire Not accepted on purpose: central and development banks, including the World Bank, and credit unions."

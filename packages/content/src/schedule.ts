@@ -1,6 +1,6 @@
-import type { ContentIssue } from './validate';
 import { hash8 } from '@quantillion/shared';
 import { plannedPrompt, plannedSlots } from './plan';
+import type { ContentIssue } from './validate';
 
 /** Days in which every prompt is used exactly once (= prompts per slot). */
 export const CYCLE_DAYS = 6;
@@ -191,4 +191,18 @@ export function validateSchedule(raw: unknown, conflicts: Conflicts): { schedule
       );
   }
   return { schedule: raw, issues };
+}
+
+/** The most characters that `npm run format` leaves on one line. */
+const LINE_WIDTH = 120;
+
+/** schedule.json as `npm run format` writes it, so that a new schedule only changes the lines of changed sheets. */
+export function formatSchedule(rows: readonly (readonly string[])[]): string {
+  const lines = rows.map((row, i) => {
+    const comma = i < rows.length - 1 ? ',' : '';
+    const ids = row.map((id) => JSON.stringify(id));
+    const line = `  [${ids.join(', ')}]${comma}`;
+    return line.length <= LINE_WIDTH ? line : `  [\n    ${ids.join(',\n    ')}\n  ]${comma}`;
+  });
+  return `[\n${lines.join('\n')}\n]\n`;
 }

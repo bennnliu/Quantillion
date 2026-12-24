@@ -1,4 +1,3 @@
-import { formatMoney } from '@quantillion/shared';
 import { ease, rest, span } from './timeline';
 
 /**
@@ -8,7 +7,6 @@ import { ease, rest, span } from './timeline';
  *   data-k="fade"  data-a data-b          opacity
  *   data-k="cross" data-a data-b data-c data-d   in between a and b, out between c and d
  *   data-k="move"  data-a data-b data-y   slides from y px away
- *   data-k="count" data-a data-b data-v   counts up to v dollars
  *   data-k="rest"  data-a                 pale while another tower of a build lasting `a` ms goes up
  *   data-k="wipe"  data-a data-b data-v   grows the width attribute (a clip) to v
  */
@@ -73,11 +71,6 @@ export class Reveal {
         case 'wipe':
           it.el.setAttribute('width', String(it.v * (1 - (1 - q) ** 1.7)));
           break;
-        case 'count': {
-          const node = it.el.firstChild;
-          if (node) node.nodeValue = formatMoney(it.v * (q >= 1 ? 1 : ease(q)));
-          break;
-        }
       }
     }
   }
@@ -94,9 +87,7 @@ export class Reveal {
         s.opacity = '';
       } else if (k === 'move') s.transform = '';
       else if (k === 'wipe') el.setAttribute('width', String(v));
-      else if (k === 'count') {
-        if (el.firstChild) el.firstChild.nodeValue = formatMoney(v);
-      } else s.opacity = '';
+      else s.opacity = '';
     }
   }
 }

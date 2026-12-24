@@ -73,6 +73,11 @@ export class ServerClock {
     return best?.offset ?? 0;
   }
 
+  /** How far the estimate may be off: half a round trip, if one of its two ways took all the time. */
+  get error(): number {
+    return this.samples.length ? Math.min(...this.samples.map((s) => s.rtt)) / 2 : 0;
+  }
+
   now(): number {
     return this.steady() + this.offset;
   }

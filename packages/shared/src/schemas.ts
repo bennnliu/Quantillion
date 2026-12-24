@@ -80,6 +80,4 @@ export const PromptFileSchema = z
   })
   .strict();
 
-export type AnswerFile = z.infer<typeof AnswerFileSchema>;
 export type PromptFile = z.infer<typeof PromptFileSchema>;
-export type AnswerRequestInput = z.infer<typeof AnswerRequestSchema>;

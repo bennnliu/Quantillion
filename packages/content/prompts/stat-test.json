@@ -61,7 +61,7 @@
     },
     {
       "display": "Z-test",
-      "aliases": ["z", "one sample z", "two sample z", "proportion", "two proportion z", "one proportion z"],
+      "aliases": ["z", "one sample z", "two sample z", "two proportion z", "one proportion z"],
       "tier": "consensus",
       "noFuzzy": true
     },
@@ -132,7 +132,7 @@
     },
     {
       "display": "Likelihood-ratio test",
-      "aliases": ["likelihood ratio", "lr test", "lrt"],
+      "aliases": ["likelihood ratio", "lr test", "lrt", "lr"],
       "tier": "offindex"
     },
     {
@@ -217,7 +217,7 @@
     },
     {
       "display": "Phillips-Perron",
-      "aliases": ["phillips perron", "pp test"],
+      "aliases": ["phillips perron", "pp test", "pp"],
       "tier": "edge"
     },
     {
@@ -291,7 +291,7 @@
     },
     {
       "display": "Mann-Kendall",
-      "aliases": ["mann kendall trend", "trend"],
+      "aliases": ["mann kendall trend"],
       "tier": "edge"
     },
     {
@@ -329,7 +329,7 @@
     },
     {
       "display": "Score test",
-      "aliases": ["score", "lagrange multiplier", "lm test", "rao score"],
+      "aliases": ["lagrange multiplier", "lm test", "rao score", "lm"],
       "noFuzzy": true,
       "tier": "edge"
     },
@@ -359,7 +359,7 @@
     },
     {
       "display": "Mood's median test",
-      "aliases": ["mood median", "median"],
+      "aliases": ["mood median"],
       "tier": "edge"
     },
     {
@@ -422,8 +422,6 @@
     "Siegel-Tukey|siegel tukey",
     "Conover test|conover|squared ranks",
     "Klotz test|klotz",
-    "Šidák correction|sidak",
-    "Holm-Bonferroni|holm",
     "Duncan's multiple range|duncan|duncan mrt",
     "Games-Howell|games howell",
     "Nemenyi test|nemenyi",
@@ -434,7 +432,7 @@
     "Box's M|box m",
     "Mauchly's sphericity test|mauchly|sphericity",
     "Alexander-Govern|alexander govern",
-    "Page's trend test|page|page trend",
+    "Page's trend test|page trend",
     "Jonckheere-Terpstra|jonckheere",
     "Cochran-Armitage|cochran armitage|armitage",
     "Breslow-Day|breslow day",
@@ -445,7 +443,7 @@
     "Median runs test",
     "Shapiro-Francia|shapiro francia",
     "D'Agostino's K-squared|dagostino|d'agostino pearson|omnibus|k squared",
-    "Skewness test|skew",
+    "Skewness test|skew|skewness",
     "Kurtosis test|kurtosis",
     "Kuiper's test|kuiper",
     "Watson's U-squared|watson u2|watson",
@@ -470,7 +468,7 @@
     "Elliott-Rothenberg-Stock|ers|dfgls|df-gls",
     "Goldfeld-Quandt|goldfeld quandt",
     "Glejser test|glejser",
-    "Park test|park",
+    "Park test",
     "ARCH-LM test|arch|engle arch|lagrange multiplier arch",
     "Sargan test|sargan",
     "Hansen J-test|j test|hansen|overidentification",
@@ -479,14 +477,14 @@
     "Quandt-Andrews|quandt andrews|qlr",
     "Bai-Perron|bai perron",
     "Vuong test|vuong",
-    "Cox test|cox non nested",
+    "Cox test|cox non nested|cox",
     "Pesaran CD test|pesaran",
     "BDS test|bds|brock dechert scheinkman",
     "Im-Pesaran-Shin|ips",
     "Levin-Lin-Chu|llc",
     "Hadri test|hadri",
     "Gibbons-Ross-Shanken|grs",
-    "Kupiec test|kupiec|pof test",
+    "Kupiec test|kupiec|pof test|pof",
     "Christoffersen test|christoffersen",
     "Henriksson-Merton|henriksson merton",
     "TOST|two one-sided tests|equivalence",
@@ -501,5 +499,5 @@
     "Hardy-Weinberg test|hardy weinberg"
   ],
   "ambiguous": [],
-  "notes": "Head ranked by frequency in introductory statistics and econometrics courses. Multiple-comparison procedures are accepted as tests. Fat Tail sources: https://en.wikipedia.org/wiki/Tukey%E2%80%93Duckworth_test https://www.qimacros.com/hypothesis-testing/tukey-quick-test-excel/"
+  "notes": "Head ranked by frequency in introductory statistics and econometrics courses. Multiple-comparison corrections (Bonferroni, Holm, Šidák) are not tests and are not accepted. Fat Tail sources: https://en.wikipedia.org/wiki/Tukey%E2%80%93Duckworth_test https://www.qimacros.com/hypothesis-testing/tukey-quick-test-excel/"
 }

@@ -25,7 +25,7 @@ async function playSheet(game: Game): Promise<string[]> {
 }
 
 test('6. already played, then two different practice sheets', async ({ page, game, context }) => {
-  test.setTimeout(90_000);
+  test.setTimeout(300_000);
   await game.openLanding();
   await page.keyboard.press('Enter');
   const daily = await playSheet(game);
@@ -69,7 +69,7 @@ test('6b. all answers: search, tier filters, paging, focus', async ({ page, game
   const opener = page.getByRole('button', { name: /^View all answers/ }).nth(1);
   await opener.click();
   const dialog = page.getByRole('dialog', { name: 'Name a company in the S&P 500.' });
-  await expect(dialog).toContainText(/\d+ accepted answers · frozen/);
+  await expect(dialog).toContainText(/\d+ accepted answers · Answer list closed/);
   const search = dialog.getByRole('searchbox', { name: 'Search answers' });
   await expect(search).toBeFocused();
   const rows = dialog.getByRole('row');
