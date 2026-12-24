@@ -129,6 +129,7 @@ export class QuantillionStack extends Stack {
       removalPolicy: RemovalPolicy.DESTROY,
       autoDeleteObjects: true,
     });
+    this.expireAutoDeleteLogs();
 
     const webAcl = settings.enableWaf || settings.freePlan ? this.createWebAcl(settings.freePlan) : undefined;
     const domain = this.resolveDomain(settings);
@@ -209,6 +210,21 @@ export class QuantillionStack extends Stack {
     new CfnRule(this, 'PlaceholderBuild', {
       assertions: [{ assert: Fn.conditionEquals('placeholder', 'real build'), assertDescription: message }],
     });
+  }
+
+  /**
+   * CDK creates the function behind autoDeleteObjects without a log group, and Lambda would then make one that never
+   * expires and outlives the stack. The function refers to this group, so it is deleted after the function.
+   */
+  private expireAutoDeleteLogs(): void {
+    const handler = this.node
+      .findChild('Custom::S3AutoDeleteObjectsCustomResourceProvider')
+      .node.findChild('Handler') as CfnResource;
+    const logGroup = new LogGroup(this, 'AutoDeleteLogs', {
+      retention: RetentionDays.ONE_MONTH,
+      removalPolicy: RemovalPolicy.DESTROY,
+    });
+    handler.addPropertyOverride('LoggingConfig.LogGroup', logGroup.logGroupName);
   }
 
   private createOriginVerify(secret: Secret): CustomResource {

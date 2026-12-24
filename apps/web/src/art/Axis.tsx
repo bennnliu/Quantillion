@@ -107,13 +107,11 @@ export function AverageLine({
   const ys = axisLabels(l, average);
   const tagY = ys[ys.length - 1]!;
   const right = l.w - 1;
-  // Whose average it is has to be said: a bare number reads as other players' result.
+  // Whose average it is has to be said: a bare number reads as another price of the axis.
   const figure = formatMoney(average);
-  const start = full ? tx : tx - 1;
-  const words =
-    [`YOUR AVG ${figure}`, `AVG ${figure}`]
-      .slice(full ? 0 : 1)
-      .find((s) => start + s.length * l.type * 0.6 + 2 <= l.w) ?? figure;
+  const start = full ? tx : tx - 3;
+  const long = `YOUR AVG ${figure}`;
+  const words = full && start + long.length * l.type * 0.6 + 2 <= l.w ? long : `AVG ${figure}`;
   const wide = words.length * l.type * 0.6;
   const d = lineAround(l.left - 6, x, y, avoid)
     .map(([a, b]) => `M${n2(a)} ${n2(y)}H${n2(b)}`)
@@ -134,7 +132,7 @@ export function AverageLine({
           d={
             full
               ? `M${tx - 9} ${n2(tagY)}l6 -8.5H${Math.min(right, tx + wide + 6)}v17H${tx - 3}z`
-              : `M${tx - 9} ${n2(tagY)}l5 -7H${Math.min(right, tx + wide + 3)}v14H${tx - 4}z`
+              : `M${tx - 10} ${n2(tagY)}l5 -8H${Math.min(right, tx + wide + 1)}v16H${tx - 5}z`
           }
           fill={AMBER_INK}
         />

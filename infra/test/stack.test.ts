@@ -108,6 +108,20 @@ describe('API', () => {
   it('keeps application logs for 30 days', () => {
     base.allResourcesProperties('AWS::Logs::LogGroup', { RetentionInDays: 30 });
   });
+  it('gives every function a log group that expires and leaves with the stack', () => {
+    for (const t of [base, synth({ freePlan: true })]) {
+      const groups = t.findResources('AWS::Logs::LogGroup');
+      const functions = Object.values(t.findResources('AWS::Lambda::Function'));
+      expect(functions.length).toBeGreaterThanOrEqual(4);
+      for (const fn of functions) {
+        const group = groups[fn.Properties.LoggingConfig?.LogGroup?.Ref];
+        expect(group, fn.Properties.Handler).toMatchObject({
+          DeletionPolicy: 'Delete',
+          Properties: { RetentionInDays: 30 },
+        });
+      }
+    }
+  });
 });
 
 describe('CloudFront', () => {

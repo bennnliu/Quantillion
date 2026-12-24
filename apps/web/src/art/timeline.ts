@@ -18,9 +18,9 @@ export const T = {
   crossB: 1400,
   crossC: 1500,
   crossD: 1680,
-  // The figure climbs first; the tier is named only when it has stopped.
-  countA: 1050,
-  countB: 1390,
+  // Tier name and figure come together, once the tower stands: an earlier figure would give the tier away.
+  countA: 1400,
+  countB: 1700,
   avgA: 1300,
   avgB: 1600,
   nameA: 1400,
@@ -37,8 +37,8 @@ export const T = {
   ftCrossB: 2100,
   ftCrossC: 2300,
   ftCrossD: 2500,
-  ftCountA: 1600,
-  ftCountB: 2040,
+  ftCountA: 2050,
+  ftCountB: 2450,
   ftNameA: 2050,
   ftNameB: 2500,
   ftEnd: 2800,

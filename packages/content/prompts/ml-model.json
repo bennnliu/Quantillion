@@ -56,7 +56,7 @@
     },
     {
       "display": "K-means",
-      "aliases": ["kmeans", "k means clustering", "k-means clustering", "clustering"],
+      "aliases": ["kmeans", "k means clustering", "k-means clustering"],
       "tier": "consensus"
     },
     {
@@ -764,6 +764,41 @@
       "display": "State space model",
       "aliases": ["ssm"],
       "tier": "edge"
+    },
+    {
+      "display": "Markov decision process",
+      "aliases": ["mdp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exponential smoothing",
+      "aliases": ["holt-winters"],
+      "tier": "edge"
+    },
+    {
+      "display": "Autoregressive model",
+      "aliases": ["autoregression", "autoregressive"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dynamic programming",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kernel density estimation",
+      "aliases": ["kde"],
+      "tier": "edge"
+    },
+    {
+      "display": "Federated learning",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Encoder-decoder",
+      "aliases": [],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -825,7 +860,6 @@
     "TD3",
     "Value iteration",
     "Policy iteration",
-    "Dynamic programming",
     "Inverse reinforcement learning",
     "Imitation learning",
     "DPO|direct preference optimization",
@@ -844,7 +878,6 @@
     "DistilBERT",
     "XLNet",
     "ALBERT",
-    "Encoder-decoder",
     "Neural Turing machine",
     "Memory network",
     "Capsule network|capsnet|capsule",
@@ -855,7 +888,6 @@
     "SimCLR",
     "Active learning",
     "Online learning",
-    "Federated learning",
     "Meta-learning",
     "Few-shot learning",
     "Voting classifier",
@@ -879,9 +911,7 @@
     "Nadaraya-Watson",
     "Splines|smoothing spline",
     "Markov random field",
-    "Markov decision process|mdp",
     "POMDP",
-    "Kernel density estimation|kde",
     "Mean shift",
     "OPTICS",
     "BIRCH",
@@ -897,7 +927,6 @@
     "Isomap",
     "Locally linear embedding|lle",
     "Laplacian eigenmaps",
-    "Autoregressive model|autoregression|autoregressive",
     "Sparse autoencoder",
     "Denoising autoencoder",
     "Normalizing flow",
@@ -910,7 +939,6 @@
     "N-BEATS",
     "Temporal fusion transformer|tft",
     "DeepAR",
-    "Exponential smoothing|holt-winters",
     "Particle filter",
     "Variational inference",
     "Gibbs sampling",
@@ -969,6 +997,11 @@
     "Linear classifier",
     "Triplet network"
   ],
-  "ambiguous": [],
+  "ambiguous": [
+    {
+      "text": "clustering",
+      "answers": ["k-means", "hierarchical-clustering", "dbscan", "spectral-clustering"]
+    }
+  ],
   "notes": "Head ranked by frequency in standard ML textbooks and courses (judgement). Libraries (PyTorch) and metrics excluded. Fat Tail fact: https://en.wikipedia.org/wiki/Wake-sleep_algorithm and https://www.cs.toronto.edu/~hinton/absps/ws.htm."
 }

@@ -1,4 +1,4 @@
-import { readFileSync, renameSync } from 'node:fs';
+import { existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import react from '@vitejs/plugin-react';
 import { defineConfig, type Plugin } from 'vite';
@@ -23,7 +23,18 @@ function contentBundle(): Plugin {
 function outputName(): Plugin {
   return {
     name: 'quantillion:output-name',
-    closeBundle: () => renameSync(here('dist/index.html'), here('dist/quantillion.html')),
+    closeBundle: () => {
+      renameSync(here('dist/index.html'), here('dist/quantillion.html'));
+      // The licences of the inlined packages and fonts travel with the file, as a comment at its end.
+      const licences = here('../web/dist/third-party-licenses.txt');
+      if (!existsSync(licences)) {
+        console.warn('No third-party licences in the file: run `npm run build` first.');
+        return;
+      }
+      const text = readFileSync(licences, 'utf8').replaceAll('-->', '--').replaceAll('--!>', '--');
+      const page = readFileSync(here('dist/quantillion.html'), 'utf8');
+      writeFileSync(here('dist/quantillion.html'), `${page.trimEnd()}\n<!--\n${text}-->\n`);
+    },
   };
 }
 

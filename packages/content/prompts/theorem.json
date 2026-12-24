@@ -30,6 +30,30 @@
     {
       "text": "König's",
       "answers": ["konig-s-lemma", "konig-s-theorem"]
+    },
+    {
+      "text": "little theorem",
+      "answers": ["fermat-s-little-theorem", "little-s-law", "wedderburn-s-little-theorem"]
+    },
+    {
+      "text": "Euler's theorem",
+      "answers": ["euler-s-formula", "euler-s-totient-theorem", "euler-characteristic-theorem"]
+    },
+    {
+      "text": "welfare theorem",
+      "answers": ["first-welfare-theorem", "second-welfare-theorem"]
+    },
+    {
+      "text": "welfare",
+      "answers": ["first-welfare-theorem", "second-welfare-theorem"]
+    },
+    {
+      "text": "fundamental theorem of welfare economics",
+      "answers": ["first-welfare-theorem", "second-welfare-theorem"]
+    },
+    {
+      "text": "Jordan",
+      "answers": ["jordan-curve-theorem", "jordan-holder-theorem", "jordan-s-inequality"]
     }
   ],
   "notes": "Head ranked by frequency in school and university textbooks. Fat Tail fact: https://mathworld.wolfram.com/PizzaTheorem.html and https://en.wikipedia.org/wiki/Pizza_theorem",
@@ -139,7 +163,7 @@
     {
       "display": "Fermat's little theorem",
       "tier": "offindex",
-      "aliases": ["fermat little"]
+      "aliases": ["fermat little", "little fermat", "fermats little"]
     },
     {
       "display": "Zorn's lemma",
@@ -174,7 +198,7 @@
     {
       "display": "Arrow's impossibility theorem",
       "tier": "offindex",
-      "aliases": ["arrow", "arrow theorem", "impossibility theorem", "arrow impossibility"]
+      "aliases": ["arrow", "arrow theorem", "impossibility theorem", "arrow impossibility", "impossibility"]
     },
     {
       "display": "Prime number theorem",
@@ -189,7 +213,14 @@
     {
       "display": "Modigliani-Miller theorem",
       "tier": "offindex",
-      "aliases": ["modigliani miller", "m and m", "mm theorem", "miller modigliani", "capital structure irrelevance"]
+      "aliases": [
+        "modigliani miller",
+        "m and m",
+        "mm theorem",
+        "miller modigliani",
+        "capital structure irrelevance",
+        "mm"
+      ]
     },
     {
       "display": "Girsanov theorem",
@@ -370,7 +401,7 @@
     },
     {
       "display": "No free lunch theorem",
-      "aliases": ["no free lunch", "nfl theorem"],
+      "aliases": ["no free lunch", "nfl theorem", "nfl"],
       "tier": "edge"
     },
     {
@@ -380,7 +411,7 @@
     },
     {
       "display": "Nyquist-Shannon sampling theorem",
-      "aliases": ["sampling theorem", "nyquist"],
+      "aliases": ["sampling theorem", "nyquist", "sampling"],
       "tier": "edge"
     },
     {
@@ -395,7 +426,7 @@
     },
     {
       "display": "Little's law",
-      "aliases": ["little lemma", "little theorem", "little"],
+      "aliases": ["little lemma", "little"],
       "tier": "edge"
     },
     {
@@ -440,7 +471,7 @@
     },
     {
       "display": "First welfare theorem",
-      "aliases": ["fundamental theorem of welfare economics", "welfare theorem", "second welfare theorem"],
+      "aliases": [],
       "tier": "edge"
     },
     {
@@ -465,7 +496,7 @@
     },
     {
       "display": "Handshaking lemma",
-      "aliases": ["handshake lemma"],
+      "aliases": ["handshake lemma", "handshaking"],
       "tier": "edge"
     },
     {
@@ -484,12 +515,13 @@
     },
     {
       "display": "Remainder theorem",
-      "aliases": ["polynomial remainder theorem"],
+      "aliases": ["polynomial remainder theorem", "remainder"],
       "tier": "edge"
     },
     {
       "display": "Factor theorem",
-      "tier": "edge"
+      "tier": "edge",
+      "aliases": ["factor"]
     },
     {
       "display": "De Morgan's laws",
@@ -610,7 +642,7 @@
     {
       "display": "Euler's formula",
       "tier": "offindex",
-      "aliases": ["euler formula", "euler identity", "eulers theorem", "euler"]
+      "aliases": ["euler formula", "euler identity", "euler"]
     },
     {
       "display": "De Moivre's theorem",
@@ -680,7 +712,7 @@
     {
       "display": "Squeeze theorem",
       "tier": "edge",
-      "aliases": ["sandwich theorem", "pinching theorem", "squeeze"]
+      "aliases": ["sandwich theorem", "pinching theorem", "squeeze", "sandwich", "pinching"]
     },
     {
       "display": "Stone-Weierstrass theorem",
@@ -710,7 +742,7 @@
     {
       "display": "Hall's marriage theorem",
       "tier": "edge",
-      "aliases": ["hall", "marriage theorem", "hall marriage"]
+      "aliases": ["hall", "marriage theorem", "hall marriage", "marriage"]
     },
     {
       "display": "Max-flow min-cut theorem",
@@ -740,7 +772,7 @@
     {
       "display": "Rank-nullity theorem",
       "tier": "edge",
-      "aliases": ["rank nullity", "dimension theorem"]
+      "aliases": ["rank nullity", "dimension theorem", "dimension"]
     },
     {
       "display": "Liouville's theorem",
@@ -794,7 +826,7 @@
     },
     {
       "display": "Modularity theorem",
-      "aliases": ["taniyama-shimura", "taniyama shimura weil", "taniyama"],
+      "aliases": ["taniyama-shimura", "taniyama shimura weil", "taniyama", "modularity"],
       "tier": "edge"
     },
     {
@@ -881,6 +913,11 @@
       "display": "Riemann mapping theorem",
       "aliases": ["riemann mapping"],
       "tier": "edge"
+    },
+    {
+      "display": "Second welfare theorem",
+      "aliases": [],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -900,7 +937,7 @@
     "Lehmann-Scheffé theorem|lehmann scheffe",
     "Basu's theorem|basu",
     "Cochran's theorem|cochran",
-    "Fisher-Neyman factorization theorem|factorization theorem",
+    "Fisher-Neyman factorization theorem|factorization theorem|factorization",
     "Wilks' theorem|wilks",
     "De Finetti's theorem|de finetti",
     "Wald's lemma|wald|wald identity|wald equation",
@@ -929,15 +966,15 @@
     "Heckscher-Ohlin theorem|heckscher ohlin",
     "Factor price equalization theorem|factor price equalization",
     "Gibbard-Satterthwaite theorem|gibbard satterthwaite",
-    "May's theorem",
+    "May's theorem|may's",
     "Revenue equivalence theorem|revenue equivalence",
     "Revelation principle",
     "Myerson-Satterthwaite theorem|myerson satterthwaite",
     "Sonnenschein-Mantel-Debreu theorem|smd",
-    "Folk theorem",
-    "Aumann's agreement theorem|agreement theorem|aumann",
+    "Folk theorem|folk",
+    "Aumann's agreement theorem|agreement theorem|aumann|agreement",
     "No-trade theorem|milgrom stokey",
-    "Mutual fund separation theorem|two fund separation|separation theorem|tobin separation|mutual fund theorem|two fund theorem",
+    "Mutual fund separation theorem|two fund separation|separation theorem|tobin separation|mutual fund theorem|two fund theorem|separation",
     "Fisher separation theorem",
     "Hansen-Jagannathan bound|hansen jagannathan",
     "Euler characteristic theorem|polyhedron formula|euler polyhedron formula",
@@ -955,7 +992,7 @@
     "Butterfly theorem|butterfly",
     "British flag theorem|british flag",
     "Alternate segment theorem|tangent chord theorem",
-    "Intercept theorem|basic proportionality theorem",
+    "Intercept theorem|basic proportionality theorem|intercept",
     "Power of a point theorem|intersecting chords theorem",
     "Viviani's theorem|viviani",
     "Varignon's theorem|varignon",
@@ -1001,7 +1038,7 @@
     "Roth's theorem|roth|thue siegel roth",
     "Van der Waerden's theorem|van der waerden",
     "Dilworth's theorem|dilworth",
-    "Sperner's theorem|sperner lemma|sperner",
+    "Sperner's theorem|sperner|sperners",
     "König's theorem",
     "Menger's theorem|menger",
     "Turán's theorem|turan",
@@ -1028,7 +1065,7 @@
     "Schur's lemma|schur|schurs",
     "Schur decomposition theorem",
     "Cayley's theorem",
-    "Isomorphism theorems|first isomorphism theorem|noether isomorphism",
+    "Isomorphism theorems|first isomorphism theorem|noether isomorphism|isomorphism",
     "Orbit-stabilizer theorem|orbit stabilizer",
     "Classification of finite simple groups|enormous theorem|cfsg",
     "Feit-Thompson theorem|odd order theorem|feit thompson",
@@ -1036,9 +1073,9 @@
     "Hilbert's Nullstellensatz|nullstellensatz",
     "Wedderburn's little theorem|wedderburn",
     "Artin-Wedderburn theorem|artin wedderburn",
-    "Structure theorem for finitely generated modules|structure theorem",
+    "Structure theorem for finitely generated modules|structure theorem|structure",
     "Gershgorin circle theorem|gershgorin|gerschgorin",
-    "Sylvester's law of inertia|law of inertia",
+    "Sylvester's law of inertia",
     "Eckart-Young theorem|eckart young|eckart young mirsky",
     "Courant-Fischer theorem|min max theorem courant|courant fischer",
     "Singular value decomposition theorem|svd",
@@ -1050,7 +1087,7 @@
     "Banach-Alaoglu theorem|alaoglu",
     "Krein-Milman theorem|krein milman",
     "Schauder fixed-point theorem|schauder",
-    "Hilbert projection theorem|projection theorem",
+    "Hilbert projection theorem|projection theorem|projection",
     "Plancherel theorem|plancherel",
     "Fourier inversion theorem|fourier|fourier theorem",
     "Carleson's theorem|carleson",
@@ -1075,7 +1112,7 @@
     "Argument principle",
     "Maximum modulus principle|maximum principle",
     "Schwarz lemma|schwarz",
-    "Picard's great theorem|great picard|little picard",
+    "Picard's great theorem|great picard",
     "Casorati-Weierstrass theorem|casorati weierstrass",
     "Mittag-Leffler theorem|mittag leffler",
     "Weierstrass factorization theorem|weierstrass factorization",
@@ -1087,7 +1124,7 @@
     "Fundamental lemma of calculus of variations",
     "Fundamental lemma|langlands fundamental lemma",
     "Farkas' lemma|farkas",
-    "Strong duality theorem|duality theorem|weak duality",
+    "Strong duality theorem|duality theorem|duality",
     "Separating hyperplane theorem|separating hyperplane",
     "Bellman's principle of optimality|principle of optimality",
     "Pontryagin maximum principle|pontryagin",
@@ -1149,7 +1186,7 @@
     "Fisher-Tippett-Gnedenko theorem|extreme value theory theorem|fisher tippett",
     "Palm-Khintchine theorem",
     "Campbell's theorem|campbell",
-    "Blackwell's renewal theorem|renewal theorem|blackwell",
+    "Blackwell's renewal theorem|renewal theorem|blackwell|renewal",
     "Perron's theorem|perron",
     "Stein's lemma|stein",
     "Isserlis' theorem|isserlis|wick theorem|wick",
@@ -1185,6 +1222,9 @@
     "Work-energy theorem|work energy",
     "Okishio's theorem|okishio",
     "Representer theorem|representer",
-    "Fundamental theorem of Galois theory|galois"
+    "Fundamental theorem of Galois theory|galois",
+    "Picard's little theorem|little picard",
+    "Weak duality theorem|weak duality",
+    "Sperner's lemma"
   ]
 }

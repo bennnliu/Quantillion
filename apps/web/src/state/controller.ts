@@ -449,7 +449,9 @@ export class GameController implements GameActions {
     }
     if (phase !== 'answering' || feedback.kind === 'locked') return;
     if (feedback.kind === 'suggest') {
-      void this.send({ text: '', suggestionId: feedback.suggestion.id }, feedback.text);
+      // The server keeps the suggestion over a reload, but not what was typed.
+      const { id, display } = feedback.suggestion;
+      void this.send({ text: '', suggestionId: id }, feedback.text || display);
       return;
     }
     const text = input.trim();

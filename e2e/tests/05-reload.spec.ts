@@ -41,6 +41,20 @@ test('5b. reload while answering: the clock runs on from the server deadline', a
   await game.expectVerdict('Consensus', 'Red', 100);
 });
 
+test('5f. reload with a suggestion showing: Enter still confirms it', async ({ page, game, server }) => {
+  await game.openLanding();
+  await page.keyboard.press('Enter');
+  await game.skipCountdown(server);
+  await game.running(0);
+  await game.say('Purpel');
+  await expect(page.getByRole('button', { name: 'Confirm' })).toBeVisible();
+  await page.reload();
+  await expect(game.status(/Did you mean Purple\? Press Enter to confirm/)).toBeVisible();
+  await expect(game.input).toBeFocused();
+  await page.keyboard.press('Enter');
+  await game.expectVerdict('Off-Index', 'Purple', 300);
+});
+
 test('5c. reload on the verdict and between rounds', async ({ page, game, server }) => {
   await game.openLanding();
   await page.keyboard.press('Enter');

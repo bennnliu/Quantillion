@@ -1,4 +1,4 @@
-import { isFuzzyKey, isNear, isNearLonger, isTypable } from './fuzzy';
+import { isFuzzyKey, isNear, isNearByWord, isNearLonger, isTypable } from './fuzzy';
 import { type Reading, readings } from './keys';
 import { tokenize } from './normalize';
 import type { MatchOutcome, PromptIndex } from './types';
@@ -50,25 +50,26 @@ function lookUp(index: PromptIndex, typed: Reading[]): MatchOutcome | null {
  * spelled on purpose, so "Central bank of Panama" is not a misspelled "Central bank of Canada".
  */
 function suggestFor(index: PromptIndex, typed: Reading[], text: string): MatchOutcome {
-  const keys = typed.map((r) => r.key).filter(isTypable);
+  const usable = typed.filter((r) => isTypable(r.key, r.words));
   // The text itself has to be fit for it: a digit or an everyday word is not rescued by removing words.
-  if (keys.length === 0 || keys[0] !== typed[0]!.key) return { kind: 'unknown' };
+  if (usable.length === 0 || usable[0] !== typed[0]) return { kind: 'unknown' };
   const places = tokenize(text).filter(isPlaceWord);
-  const near = (key: string, test: typeof isNear) =>
+  const near = ({ key, words }: Reading, test: typeof isNear) =>
     new Set(
       index.fuzzy
-        .filter((entry) => test(key, entry.key) && places.every((place) => entry.key.includes(place)))
+        .filter((entry) => test(key, entry.key) && isNearByWord(words, entry.words))
+        .filter((entry) => places.every((place) => entry.key.includes(place)))
         .map((entry) => entry.answerId),
     );
   const questions = [...index.ambiguous].filter(([key, ids]) => ids.length > 0 && isFuzzyKey(key)).map(([key]) => key);
-  for (const key of keys) {
+  for (const reading of usable) {
     // "dolar" is a slip for "dollar", which asks a question, so no single answer can be offered.
-    if (questions.some((question) => isNear(key, question))) return { kind: 'close' };
-    const ids = near(key, isNear);
+    if (questions.some((question) => isNear(reading.key, question))) return { kind: 'close' };
+    const ids = near(reading, isNear);
     if (ids.size > 0) return named(index, ids);
   }
-  for (const key of keys) {
-    const ids = near(key, isNearLonger);
+  for (const reading of usable) {
+    const ids = near(reading, isNearLonger);
     // Two edits in eight letters is a stretch, so it only counts when it can mean one answer.
     if (ids.size === 1) return named(index, ids);
   }

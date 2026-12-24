@@ -1,7 +1,7 @@
 import type { PromptData } from '@quantillion/shared';
 import { isFuzzyKey, isNear } from './fuzzy';
 import { namesNothing, readings, stripSequences } from './keys';
-import { normalize, spellOut } from './normalize';
+import { normalize, spellOut, tokenize } from './normalize';
 import type { FuzzyEntry, IndexIssue, PromptIndex } from './types';
 
 function addTo(map: Map<string, Set<string>>, key: string, answerId: string): void {
@@ -56,6 +56,8 @@ export function buildIndex(prompt: PromptData): { index: PromptIndex; issues: In
   /** hollow key -> the optional words that listed names lost to get there */
   const context = new Map<string, Set<string>>();
   const noFuzzy = new Set<string>();
+  /** literal key -> its words, as the first author spaced them */
+  const wordsOf = new Map<string, string[]>();
 
   for (const { id, display, aliases, tier, fact, noFuzzy: exactOnly } of prompt.answers) {
     answers.set(id, fact === undefined ? { id, display, tier } : { id, display, tier, fact });
@@ -70,6 +72,7 @@ export function buildIndex(prompt: PromptData): { index: PromptIndex; issues: In
       }
       const primary = all[0]!.key;
       addTo(i < names.length ? literal : folded, primary, id);
+      if (i < names.length && !wordsOf.has(primary)) wordsOf.set(primary, tokenize(name));
       for (const reading of all) {
         for (const key of [reading.key, ...reading.folded]) {
           if (key === primary) continue;
@@ -88,7 +91,7 @@ export function buildIndex(prompt: PromptData): { index: PromptIndex; issues: In
     const [owner] = ids;
     exact.set(key, owner!);
     if (ids.size > 1) issues.push({ level: 'error', code: 'ALIAS_COLLISION', key, answers: [...ids] });
-    if (isFuzzyKey(key) && !noFuzzy.has(owner!)) fuzzy.push({ key, answerId: owner! });
+    if (isFuzzyKey(key) && !noFuzzy.has(owner!)) fuzzy.push({ key, words: wordsOf.get(key)!, answerId: owner! });
   }
 
   const ambiguous: PromptIndex['ambiguous'] = new Map();

@@ -2,14 +2,14 @@
 
 Quantillion's questions live in `packages/content/`. There are 42 prompts in 7 slots of 6. Slot number is round number, so a sheet runs from everyday knowledge (slot 1) to specialist topics (slot 7). Lists are frozen at the date in each file's `asOf`, currently 30 November 2026.
 
-| Path | What it holds |
-|---|---|
-| `prompts/<id>.json` | One prompt and every answer it accepts |
+| Path                   | What it holds                                                  |
+| ---------------------- | -------------------------------------------------------------- |
+| `prompts/<id>.json`    | One prompt and every answer it accepts                         |
 | `panel/<persona>.json` | Answers written blind by three personas, used to test coverage |
-| `conflicts.json` | Pairs of prompts that must not share a sheet |
-| `schedule.json` | Generated daily sheets, one row per day |
-| `src/plan.ts` | The list of prompts and their slots |
-| `dist/bundle.json` | Build output that the API loads. Git-ignored |
+| `conflicts.json`       | Pairs of prompts that must not share a sheet                   |
+| `schedule.json`        | Generated daily sheets, one row per day                        |
+| `src/plan.ts`          | The list of prompts and their slots                            |
+| `dist/bundle.json`     | Build output that the API loads. Git-ignored                   |
 
 Answers stay on the server. Never import a prompt file or the bundle into the web app; `npm run check:leak` tests for this.
 
@@ -48,14 +48,14 @@ Answers stay on the server. Never import a prompt file or the bundle into the we
 
 Tiers are editors' judgements of how common an answer is. They are not measured from play.
 
-| Tier | Profit | Use it for |
-|---|---|---|
-| `consensus` | $100 | The first things most people say. At least 3 |
-| `crowded` | $150 | The clever pick that many people make. 0 to 4, or 0 to 8 in a list of 200 or more |
-| `offindex` | $300 | Well known, but not first to mind |
-| `edge` | $600 | Known to enthusiasts and practitioners |
-| `darkpool`: leave `tier` out, or use `tail` | $850 | Every other valid answer |
-| `fattail` | $1,000 | Exactly one, with a `fact` |
+| Tier                                        | Profit | Use it for                                                                        |
+| ------------------------------------------- | ------ | --------------------------------------------------------------------------------- |
+| `consensus`                                 | $100   | The first things most people say. At least 3                                      |
+| `crowded`                                   | $150   | The clever pick that many people make. 0 to 4, or 0 to 8 in a list of 200 or more |
+| `offindex`                                  | $300   | Well known, but not first to mind                                                 |
+| `edge`                                      | $600   | Known to enthusiasts and practitioners                                            |
+| `darkpool`: leave `tier` out, or use `tail` | $850   | Every other valid answer                                                          |
+| `fattail`                                   | $1,000 | Exactly one, with a `fact`                                                        |
 
 A household name should never sit in the tail. A bare name shared by several answers of similar fame ("peso", "krone", "Bernoulli") goes in `ambiguous`, not on one of them. If one holder is far better known than the rest ("Graham" for Benjamin Graham), make the name an alias of that one.
 
@@ -74,6 +74,7 @@ Rules that keep a wrong answer from scoring:
 - So **write a short form as an alias if it is a real name for the answer** ("citadel" for Citadel LLC, "shanghai" for an exchange). An alias always counts exactly as written. Do not write one that a player could type without knowing the answer. The check refuses a bare country (`BARE_COUNTRY`), a word like "market" outside Consensus (`GENERIC_ALIAS`), and an everyday word for a little-known person or company (`EVERYDAY_WORD`).
 - When two answers share a shortened form, it matches neither, and the check warns with `DERIVED_KEY_DROPPED`. Give the form to the best-known answer as an alias, or add an `ambiguous` entry.
 - Typos are suggested from 5 letters, with the same first letter and one edit, or two edits from 9 letters. At 8 letters two edits are allowed when only one answer fits and the first two letters agree. Everyday words, countries, cities and texts with digits are never read as typos.
+- In a text of several words the edits are also counted word by word: the same first letter, and one edit, or two from 6 letters. So "Tom Basso" is not offered Tom Russo. A text made only of everyday words, such as "national bank", is never a typo.
 - A near miss of the jackpot only says "Close. Check the spelling".
 
 ### Surnames
@@ -83,6 +84,13 @@ In the prompts about people, a surname scores only if it is written as an alias.
 ### Aliases to write
 
 What this means for a list: leave out aliases that differ only in case, accents, punctuation, spacing or a simple plural. Do add tickers, acronyms, former names and short forms. Two names for one thing are one answer with an alias, never two answers. A name can belong to only one answer.
+
+A locked answer costs the player the round, so do not write an alias that they may not have meant:
+
+- **The opposite is another answer.** "Out of the money" is not an alias of "In the money". Only a scope line such as "Bull, bear and inverse count once" allows it.
+- **A general word that fits several answers** ("recession", "clustering") goes in `ambiguous`. One that names no answer ("crash", or "bitcoin" for a crash) is left out.
+- **The right kind of thing only.** An ETF or an exchange is not an index, an exchange is not a token, and an author is not a book.
+- **Keep the promise of the scope line.** If it says that a word is optional ("bond", "ratio"), list the bare form of every one-word name ("agency" for Agency bond). `src/judging.test.ts` tests this and the opposites.
 
 ## Edit a prompt
 

@@ -225,6 +225,8 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
                 if (game.feedback.kind === 'suggest') actions.dismiss();
               }}
               onStart={actions.start}
+              // After a reload the suggestion stands under an empty box.
+              confirms={game.feedback.kind === 'suggest'}
               busy={game.phase === 'starting'}
               placeholder={
                 game.round > 0

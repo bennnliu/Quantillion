@@ -326,6 +326,8 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
   const { places, boxes } = useMemo(() => (l ? placeLabels(l, geos) : { places: [], boxes: [] }), [l, geos]);
   const answers = towers.map((t) => (isBuilt(t) ? (t.caption ?? '') : '')).join('\n');
   const captions = useMemo(() => (l && !specimen ? placeCaptions(l, answers.split('\n')) : []), [l, answers, specimen]);
+  // On the smallest specimen the stamp needs the room of the figures. The axis has them all.
+  const crowded = specimen !== null && l !== null && l.P < 34;
   const planned = specimen || p.bare ? null : (p.plans ?? null);
   const planStates = towers.map(
     (t, i): PlanState =>
@@ -458,7 +460,7 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
                   {i === revealing && <Crosshair l={l} x={l.cx[i]!} g={g} />}
                   <g transform={`translate(${l.cx[i]} ${l.groundY})`}>
                     {size === 'full' && <Dimension g={g} />}
-                    {places[i] && <RoofLabel g={g} size={size} at={places[i]} />}
+                    {places[i] && !crowded && <RoofLabel g={g} size={size} at={places[i]} />}
                   </g>
                 </g>
               );
@@ -495,8 +497,8 @@ function Sheet({
   const mini = l.size === 'mini';
   const y100 = l.groundY - MAX_PROFIT_PER_ROUND * l.u;
   const right = mini ? l.w - 10 : l.axisX;
-  const br = full ? 11.5 : 7.5;
-  const by = l.groundY + (full ? 26 : 17);
+  const br = full ? 11.5 : 9;
+  const by = l.groundY + (full ? 26 : 18);
   const built = towers
     .filter(isBuilt)
     .map((t) => (l.cx[t.index]! - l.P * 0.2).toFixed(0))
@@ -599,7 +601,7 @@ function Crosshair({ l, x, g }: { l: SkylineLayout; x: number; g: TowerGeometry 
       />
       <circle cx={x} cy={y} r={4.5} fill="none" stroke={BLUE} strokeWidth={1.5} />
       <path d={`M${l.axisX} ${y}l${tx - l.axisX - 4} -9h${w}v18h-${w}z`} fill={BLUE} />
-      <text x={tx} y={y + 4} fontFamily={MONO} fontSize={full ? 13 : 12} fontWeight={600} fill="#FFFDF8">
+      <text x={tx} y={y + 4} fontFamily={MONO} fontSize={13} fontWeight={600} fill="#FFFDF8">
         {formatMoney(TIERS[g.tier].profit)}
       </text>
     </g>
@@ -633,13 +635,13 @@ function Stamp({ l, geos }: { l: SkylineLayout; geos: Array<TowerGeometry | null
     const y = l.groundY - Math.min(l.groundY - 9, Math.max(top(best), top(best + 1)) + 14);
     return (
       <g transform={`translate(${x} ${y}) rotate(-3)`} opacity={0.9}>
-        <rect x={-36} y={-7.5} width={72} height={15} fill={PAPER} fillOpacity={0.92} stroke={red} strokeWidth={1.1} />
+        <rect x={-41} y={-9} width={82} height={18} fill={PAPER} fillOpacity={0.92} stroke={red} strokeWidth={1.1} />
         <text
           x={0.5}
-          y={3.8}
+          y={4.5}
           textAnchor="middle"
           fontFamily={MONO}
-          fontSize={11}
+          fontSize={13}
           fontWeight={600}
           letterSpacing="1"
           fill={red}

@@ -304,7 +304,7 @@
     },
     {
       "display": "Weak hands",
-      "aliases": ["strong hands"],
+      "aliases": [],
       "tier": "offindex"
     },
     {
@@ -535,7 +535,8 @@
     },
     {
       "display": "Death cross",
-      "tier": "edge"
+      "tier": "edge",
+      "aliases": ["dead cross", "death crossover"]
     },
     {
       "display": "Poison pill",
@@ -706,7 +707,7 @@
     },
     {
       "display": "Wash trading",
-      "aliases": ["wash trade", "wash sale"],
+      "aliases": ["wash trade"],
       "tier": "edge"
     },
     {
@@ -804,7 +805,7 @@
     },
     {
       "display": "Hopium",
-      "aliases": ["copium", "cope"],
+      "aliases": [],
       "tier": "edge"
     },
     {
@@ -847,12 +848,12 @@
     },
     {
       "display": "Bear steepener",
-      "aliases": ["bull steepener", "bear flattener", "bull flattener"],
+      "aliases": [],
       "tier": "edge"
     },
     {
       "display": "In the money",
-      "aliases": ["out of the money", "at the money", "itm", "otm", "atm"],
+      "aliases": ["itm"],
       "tier": "offindex"
     },
     {
@@ -884,7 +885,7 @@
     },
     {
       "display": "Shill",
-      "aliases": ["shilling", "shiller"],
+      "aliases": ["shilling"],
       "tier": "edge"
     },
     {
@@ -1058,12 +1059,12 @@
     },
     {
       "display": "Gap up",
-      "aliases": ["gap down", "gapper", "gapping"],
+      "aliases": ["gapper", "gapping"],
       "tier": "edge"
     },
     {
       "display": "Limit up",
-      "aliases": ["limit down", "limit up limit down"],
+      "aliases": ["limit up limit down"],
       "tier": "edge"
     },
     {
@@ -1186,6 +1187,56 @@
       "display": "Buck",
       "aliases": ["bucks"],
       "tier": "edge"
+    },
+    {
+      "display": "Out of the money",
+      "aliases": ["otm", "out of money"],
+      "tier": "offindex"
+    },
+    {
+      "display": "At the money",
+      "aliases": ["atm", "near the money"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Strong hands",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gap down",
+      "aliases": ["gapping down", "gap lower"],
+      "tier": "edge"
+    },
+    {
+      "display": "Limit down",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Flat",
+      "aliases": ["going flat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fade",
+      "aliases": ["fading", "fade the move"],
+      "tier": "edge"
+    },
+    {
+      "display": "Done",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Crowded trade",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Momo",
+      "aliases": ["momentum", "momentum trading"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -1202,9 +1253,7 @@
     "Bear market rally",
     "Gap and go",
     "Gap fill",
-    "Fade|fading|fade the move",
     "Trim|trimming",
-    "Flat|going flat",
     "Square|squared off|square up",
     "Pyramiding|pyramid",
     "Position sizing|sizing in|size in|sizing up",
@@ -1219,23 +1268,21 @@
     "Days to cover",
     "Hard to borrow|htb",
     "Locate",
-    "Uptick|uptick rule|downtick",
+    "Uptick|uptick rule",
     "Yard",
-    "Big figure|the figure|handle|big fig",
+    "Big figure|handle|big fig",
     "Clip|clips",
     "Stick|sticks",
     "Size|real size",
     "Hit the bid|hitting the bid",
     "Lift the offer|lifting the offer|lift",
-    "Mine|yours|mine and yours",
-    "Done",
+    "Mine|mine and yours",
     "Thin market|illiquid",
     "Block trade|block",
     "Unusual options activity|unusual activity",
     "Vega",
     "Gamma scalping",
     "Pin risk|pinning|pinned",
-    "Momo|momentum|momentum trading",
     "Darling|market darling",
     "Sleeper",
     "Black knight",
@@ -1263,7 +1310,6 @@
     "Overtrading",
     "Tilt|on tilt",
     "Analysis paralysis",
-    "Crowded trade",
     "Herd|herding|herd mentality",
     "Rubber band effect",
     "Cockroach theory",
@@ -1287,11 +1333,11 @@
     "Dead money",
     "Hot money",
     "Steenth|teenie",
-    "On the run|off the run",
+    "On the run",
     "Turnaround Tuesday",
-    "ZIRP|nirp",
+    "ZIRP",
     "Guh",
-    "Smooth brain|wrinkle brain",
+    "Smooth brain",
     "Kitchen sink|kitchen sinking",
     "Uncle point|crying uncle",
     "Vig|juice|vigorish",
@@ -1303,7 +1349,7 @@
     "Buy high sell low",
     "Fedspeak",
     "Toxic asset|toxic assets",
-    "Paper loss|paper gains|paper profit|unrealized loss",
+    "Paper loss|unrealized loss",
     "Diworsification",
     "Stub|stub quote",
     "Hammered|getting hammered|crushed|smashed",
@@ -1314,7 +1360,7 @@
     "Edge",
     "Trend is your friend|the trend is your friend",
     "Tailwind|tailwinds",
-    "Loss porn|gain porn",
+    "Loss porn",
     "FDs|fd",
     "Green candle|big green candle",
     "Froth|frothy",
@@ -1332,8 +1378,22 @@
     "Trap",
     "Elephant hunting|elephant",
     "Operator",
-    "Upper circuit|lower circuit|circuit limit"
+    "Upper circuit|circuit limit",
+    "Bull steepener",
+    "Bear flattener",
+    "Bull flattener",
+    "Off the run",
+    "Downtick",
+    "NIRP|negative rates",
+    "Wrinkle brain",
+    "Paper gain|paper profit|unrealized gain|unrealised gain",
+    "Gain porn",
+    "Lower circuit",
+    "Yours",
+    "Wash sale",
+    "Copium|cope|coping",
+    "Pain trade|max pain trade"
   ],
   "ambiguous": [],
-  "notes": "Head ranked by frequency across retail glossaries. Fat tail sources: https://en.wikipedia.org/wiki/Texas_hedge and https://cropwatch.unl.edu/2020/beware-texas-hedge"
+  "notes": "Head ranked by frequency across retail glossaries. Fat tail sources: https://en.wikipedia.org/wiki/Texas_hedge and https://cropwatch.unl.edu/2020/beware-texas-hedge Opposites are answers of their own (in, at and out of the money; gap up and down; strong and weak hands), so nobody is credited with the reverse of what they typed."
 }

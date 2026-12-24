@@ -72,6 +72,11 @@ g.q-plan-draw {
   }
 }
 
+/* Letters keep their true widths, as measured in labels.ts, where a system rounds them to whole pixels (Linux). */
+.q-art svg text {
+  text-rendering: geometricPrecision;
+}
+
 /*
  * Lettering in a drawing is laid out to the pixel, like a map's. A reader's own text spacing (WCAG 1.4.12) is for the
  * page: there the same answers and figures stand as text.

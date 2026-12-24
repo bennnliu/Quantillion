@@ -143,7 +143,7 @@
     },
     {
       "display": "Tweezer top",
-      "aliases": ["tweezers top", "tweezer", "tweezers", "kenuki"],
+      "aliases": ["tweezers top", "kenuki"],
       "tier": "offindex"
     },
     {
@@ -182,12 +182,12 @@
     },
     {
       "display": "Three inside up",
-      "aliases": ["three inside down", "3 inside up", "three inside"],
+      "aliases": ["3 inside up"],
       "tier": "edge"
     },
     {
       "display": "Three outside up",
-      "aliases": ["three outside down", "3 outside up", "three outside", "three outside up down"],
+      "aliases": ["3 outside up"],
       "tier": "edge"
     },
     {
@@ -249,7 +249,7 @@
     },
     {
       "display": "Rising window",
-      "aliases": ["gap up", "ku", "falling window", "gap down", "windows", "rising gap", "falling gap"],
+      "aliases": ["gap up", "ku", "rising gap"],
       "tier": "edge"
     },
     {
@@ -347,6 +347,21 @@
       "display": "Three Buddha top",
       "aliases": ["three buddha", "sanzon"],
       "noFuzzy": true
+    },
+    {
+      "display": "Three inside down",
+      "aliases": ["3 inside down"],
+      "tier": "edge"
+    },
+    {
+      "display": "Three outside down",
+      "aliases": ["3 outside down"],
+      "tier": "edge"
+    },
+    {
+      "display": "Falling window",
+      "aliases": ["gap down", "falling gap"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -364,11 +379,11 @@
     "Short line|short day|short white|short black",
     "Closing marubozu",
     "Opening marubozu",
-    "Last engulfing top|last engulfing bottom|last engulfing",
+    "Last engulfing top",
     "Northern doji",
     "Southern doji",
     "Four price doji|4 price doji",
-    "Gapping up doji|gapping doji|gapping down doji",
+    "Gapping up doji",
     "Collapsing doji star",
     "Above the stomach",
     "Below the stomach",
@@ -391,8 +406,43 @@
     "Umbrella|umbrella line|karakasa|paper umbrella",
     "Star|hoshi",
     "Railroad tracks|railway tracks",
-    "Fakey|fakey pattern"
+    "Fakey|fakey pattern",
+    "Gapping down doji",
+    "Last engulfing bottom"
   ],
-  "ambiguous": [],
+  "ambiguous": [
+    {
+      "text": "three inside",
+      "answers": ["three-inside-up", "three-inside-down"]
+    },
+    {
+      "text": "three outside",
+      "answers": ["three-outside-up", "three-outside-down"]
+    },
+    {
+      "text": "window",
+      "answers": ["rising-window", "falling-window"]
+    },
+    {
+      "text": "windows",
+      "answers": ["rising-window", "falling-window"]
+    },
+    {
+      "text": "gapping doji",
+      "answers": ["gapping-up-doji", "gapping-down-doji"]
+    },
+    {
+      "text": "last engulfing",
+      "answers": ["last-engulfing-top", "last-engulfing-bottom"]
+    },
+    {
+      "text": "tweezer",
+      "answers": ["tweezer-top", "tweezer-bottom"]
+    },
+    {
+      "text": "tweezers",
+      "answers": ["tweezer-top", "tweezer-bottom"]
+    }
+  ],
   "notes": "Head ranked by frequency in platform menus and textbooks (TA-Lib, Bulkowski, Nison). Fat tail sources: https://dhan.co/blog/technical-analysis/concealing-baby-swallow-candlestick-pattern/ and https://stockmarketwatch.com/edu/technical-analysis/bullish-candlesticks/bullish-concealing-baby-swallow"
 }

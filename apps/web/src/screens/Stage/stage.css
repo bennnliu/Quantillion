@@ -178,12 +178,31 @@
 }
 /* The clock stands between the counter and the score. */
 .stage[data-screen="round"][data-bar] {
+  --over: 6px;
   --timer-h: 0px;
   --status-h: 62px;
   --strip-h: 48px;
   --sky-b: calc(12px + var(--strip-h) + var(--row-h));
   --status-y: calc(var(--strip-y) - var(--row-h) - 4px);
   --strip-y: calc(var(--vvh) - 8px - var(--strip-h));
+}
+/* Lying down there is width instead of height: message and options share one row, and the rule keeps its own. */
+@media (min-width: 560px) {
+  .stage[data-screen="round"][data-bar] {
+    --status-h: 46px;
+  }
+  .stage[data-screen="round"][data-bar] .q-status,
+  .stage[data-screen="round"][data-bar] .q-status[data-actions="below"] {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    padding-block: 0;
+  }
+  .stage[data-screen="round"][data-bar] .q-status[data-actions="below"] .q-status__actions {
+    flex: 0 1 auto;
+    margin-right: calc(var(--gutter) * -1);
+  }
 }
 /* Landing has neither progress nor clock: its text may use their rows. */
 .stage[data-screen="landing"] {
@@ -235,6 +254,20 @@
 }
 .stage[data-screen="reveal"][data-short] {
   --question-h: max(32px, var(--question-need, 0px) + 6px);
+}
+/* Air above and below the question where the sheet has it. */
+@media (min-width: 1000px) {
+  .stage[data-screen="reveal"] {
+    --question-h: max(54px, var(--question-need, 0px) + 14px);
+  }
+  .stage[data-screen="reveal"][data-short] {
+    --question-h: max(40px, var(--question-need, 0px) + 8px);
+  }
+  .stage[data-screen="reveal"]:not([data-short]) .stage-question {
+    padding-bottom: 8px;
+    font-size: 20px;
+    line-height: 24px;
+  }
 }
 .stage[data-screen="reveal"]:not([data-layout="wide"]) {
   --question-h: max(44px, var(--question-need, 0px) + 6px);
@@ -623,7 +656,7 @@
 /* A narrow sheet: score, schedule and drawing on one page. */
 @media (max-width: 999.98px) {
   .stage[data-screen="results"][data-layout="wide"]:not([data-low]) {
-    --sky-h: clamp(260px, var(--vvh) - 768px, 484px);
+    --sky-h: clamp(290px, var(--vvh) - 738px, 514px);
   }
 }
 /* A low landscape window: the drawing beside the score, as in the rounds. */

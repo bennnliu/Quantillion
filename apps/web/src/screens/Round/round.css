@@ -20,6 +20,10 @@
   letter-spacing: -0.02em;
   text-wrap: pretty;
 }
+/* One line of a low window lying down is as wide as the window. */
+[data-bar] .round-scope {
+  max-width: none;
+}
 @keyframes round-in {
   from {
     opacity: 0;

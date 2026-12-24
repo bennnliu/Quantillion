@@ -468,6 +468,38 @@ test.each([
   ['円', false],
 ])('isBlank(%j) is %s', (text, blank) => expect(isBlank(text)).toBe(blank));
 
+describe('a suggestion never swaps one word for another', () => {
+  const { index } = buildIndex(
+    prompt([
+      answer('Thomas Russo', { aliases: ['tom russo'] }),
+      answer('Pairs trade'),
+      answer('Danmarks Nationalbank', { aliases: ['nationalbanken'] }),
+      answer('Energy tax'),
+      answer('Fibonacci retracement'),
+      answer('Stanley Druckenmiller'),
+    ]),
+  );
+  test.each([
+    // Two edits in one short word make another word.
+    ['tom basso', 'unknown'],
+    ['pain trade', 'unknown'],
+    ['entry tax', 'unknown'],
+    // Every word is spelled right.
+    ['national bank', 'unknown'],
+    // Slips spread over the words, or inside a long one.
+    ['tom ruso', 'thomas-russo'],
+    ['stanley ruckenmiller', 'stanley-druckenmiller'],
+    ['pares trade', 'unknown'],
+    ['pairs trad', 'pairs-trade'],
+    ['fibonaci retracment', 'fibonacci-retracement'],
+    ['stanley drukenmiler', 'stanley-druckenmiller'],
+    ['fibonaciretracment', 'fibonacci-retracement'],
+  ])('%s: %s', (text, expected) => {
+    const out = matchAnswer(index, text, { allowFuzzy: true });
+    expect(out.kind === 'suggest' ? out.answerId : out.kind).toBe(expected);
+  });
+});
+
 describe('buildIndex', () => {
   test.each(fixtures)('%s has no errors', (f) => {
     expect(buildIndex(prompts[f]).issues.filter((i) => i.level === 'error')).toEqual([]);
@@ -547,7 +579,7 @@ describe('buildIndex', () => {
     const { index } = buildIndex(
       prompt([answer('Gold'), answer('Nikkei 225', { aliases: ['nikkei'] }), answer('Ether', { noFuzzy: true })]),
     );
-    expect(index.fuzzy).toEqual([{ key: 'nikkei', answerId: 'nikkei-225' }]);
+    expect(index.fuzzy).toEqual([{ key: 'nikkei', words: ['nikkei'], answerId: 'nikkei-225' }]);
   });
 });
 

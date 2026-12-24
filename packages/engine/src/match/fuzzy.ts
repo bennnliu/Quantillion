@@ -1,8 +1,10 @@
-import { isOrdinaryKey } from './words';
+import { isOrdinaryKey, saysWhatItMeans } from './words';
 
 const MIN_FUZZY_LENGTH = 5;
 const TWO_EDIT_LENGTH = 9;
 const LONGER_LENGTH = 8;
+/** Shorter words of a longer text may hold one slip only. */
+const TWO_EDIT_WORD_LENGTH = 6;
 
 /** Typo tolerance never applies to short keys or to keys with a digit (tickers, codes, years). */
 export function isFuzzyKey(key: string): boolean {
@@ -11,10 +13,11 @@ export function isFuzzyKey(key: string): boolean {
 
 /**
  * May this typed key be read as a misspelling? Not when it is a word the player meant as typed ("money" is not
- * Monkey), and not when its length only comes from a spelled-out "&" ("s&j").
+ * Monkey), and not when its length only comes from a spelled-out "&" ("s&j"). A text made of everyday words only has no
+ * misspelled word in it: "national bank" is not Nationalbank.
  */
-export function isTypable(key: string): boolean {
-  return isFuzzyKey(key) && !isOrdinaryKey(key) && !/^[a-z]and[a-z]$/.test(key);
+export function isTypable(key: string, words: string[]): boolean {
+  return isFuzzyKey(key) && !isOrdinaryKey(key) && !saysWhatItMeans(words) && !/^[a-z]and[a-z]$/.test(key);
 }
 
 /**
@@ -75,4 +78,24 @@ export function isNear(a: string, b: string): boolean {
 export function isNearLonger(a: string, b: string): boolean {
   if (a[0] !== b[0] || a[1] !== b[1] || Math.min(a.length, b.length) < LONGER_LENGTH) return false;
   return Math.abs(a.length - b.length) <= 2 && editDistance(a, b, 2) <= 2;
+}
+
+/**
+ * Slips are spread over a text; two of them in one short word make another word. "Tom Basso" is not Tom Russo and
+ * "pain trade" is not a pairs trade, although two edits in eight or nine letters would allow it. So, word by word:
+ * the same first letter (or the first two swapped, or a longer word without its first), and one edit, or two from
+ * six letters. When the words do not line up, one edit in all, unless the typed text has no spaces to line up.
+ */
+export function isNearByWord(typed: string[], listed: string[]): boolean {
+  if (typed.length !== listed.length) {
+    return typed.length === 1 || editDistance(typed.join(''), listed.join(''), 1) <= 1;
+  }
+  if (typed.length === 1) return true;
+  return typed.every((a, i) => {
+    const b = listed[i]!;
+    const sameStart = a[0] === b[0] || (a[0] === b[1] && a[1] === b[0]);
+    if (!sameStart && !(a.length >= 5 && a === b.slice(1))) return false;
+    const max = Math.min(a.length, b.length) >= TWO_EDIT_WORD_LENGTH ? 2 : 1;
+    return editDistance(a, b, max) <= max;
+  });
 }

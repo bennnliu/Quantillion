@@ -19,6 +19,8 @@ type Strip = PromptIndex['strip'];
 
 /** One wording of a text: all of it, or what is left after removing optional words. */
 export interface Reading {
+  /** The words of this wording. */
+  words: string[];
   /** The words joined, nothing folded. */
   key: string;
   /** Keys after folding, without `key`. Closest first. */
@@ -151,7 +153,8 @@ function read({ words, dropped }: Wording, source: 'listed' | 'typed'): Reading 
   }
   folded.delete(key);
   const whole = dropped.length === 0;
-  return { key, folded: [...folded], whole, hollow: !whole && needsItsWords(words.map(plain)), dropped };
+  const bare = words.map(plain);
+  return { words: bare, key, folded: [...folded], whole, hollow: !whole && needsItsWords(bare), dropped };
 }
 
 /**

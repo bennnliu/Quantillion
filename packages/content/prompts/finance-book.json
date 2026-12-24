@@ -127,7 +127,7 @@
     },
     {
       "display": "Das Kapital",
-      "aliases": ["capital", "kapital"],
+      "aliases": ["kapital"],
       "tier": "offindex"
     },
     {
@@ -260,7 +260,7 @@
     },
     {
       "display": "Options, Futures, and Other Derivatives",
-      "aliases": ["hull", "options futures and derivatives", "john hull"],
+      "aliases": ["options futures and derivatives"],
       "tier": "edge"
     },
     {
@@ -758,9 +758,9 @@
     "Quantitative Trading",
     "Trading and Exchanges",
     "Algorithmic and High-Frequency Trading",
-    "Principles of Corporate Finance|brealey myers",
+    "Principles of Corporate Finance",
     "Corporate Finance",
-    "Investments|bodie kane marcus",
+    "Investments",
     "Valuation",
     "Investment Valuation",
     "Damodaran on Valuation",
@@ -795,7 +795,7 @@
     "The Complete TurtleTrader|turtle trader",
     "The Disciplined Trader",
     "Trading for a Living",
-    "Technical Analysis of Stock Trends|edwards and magee",
+    "Technical Analysis of Stock Trends",
     "Secrets for Profiting in Bull and Bear Markets",
     "How I Made $2,000,000 in the Stock Market|how i made 2 million in the stock market",
     "How to Trade in Stocks",
@@ -912,6 +912,11 @@
     "Coffee Can Investing",
     "Let's Talk Money"
   ],
-  "ambiguous": [],
+  "ambiguous": [
+    {
+      "text": "capital",
+      "answers": ["das-kapital", "capital-in-the-twenty-first-century"]
+    }
+  ],
   "notes": "Head ranked by popularity on reading lists and sales. Fat Tail fact sources: https://en.wikipedia.org/wiki/Joseph_de_la_Vega ; https://www.bloomberg.com/news/articles/2018-12-04/the-first-book-written-about-a-stock-market-is-selling-for-300-000"
 }

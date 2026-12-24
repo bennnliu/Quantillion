@@ -46,10 +46,12 @@ export interface CommandStripProps {
   mode: StripMode;
   value: string;
   onChange: (value: string) => void;
-  /** Called with the typed text, only in live mode and only when it is not blank. */
+  /** Called with the typed text, only in live mode and only when it is not blank or `confirms` is set. */
   onSubmit: (value: string) => void;
   onEscape?: () => void;
   onStart?: () => void;
+  /** Enter confirms something that is on screen, so it works with an empty box too. */
+  confirms?: boolean;
   /** A start or answer request is in flight: the keycap dims and ignores presses. */
   busy?: boolean;
   placeholder?: string;
@@ -76,6 +78,7 @@ export function CommandStrip({
   onSubmit,
   onEscape,
   onStart,
+  confirms = false,
   busy = false,
   placeholder = 'Type one answer',
   label,
@@ -142,12 +145,13 @@ export function CommandStrip({
   }, [busy, mode]);
 
   const covered = mode === 'start' || mode === 'stamped';
-  const armed = mode === 'live' && !isBlank(value) && !busy;
+  const ready = confirms || !isBlank(value);
+  const armed = mode === 'live' && ready && !busy;
 
   const submit = () => {
     if (mode !== 'live' || busy) return;
-    if (isBlank(value)) shake();
-    else onSubmit(value);
+    if (ready) onSubmit(value);
+    else shake();
   };
   const left = MAX_CHARS - value.length;
 
@@ -222,7 +226,7 @@ export function CommandStrip({
             onClick={submit}
           >
             <span className="visually-hidden">Submit answer</span>
-            <span className="only-wide">ENTER</span>
+            <span className="only-keys">ENTER</span>
             <EnterIcon size={16} />
           </button>
         ) : null}
@@ -241,10 +245,10 @@ export function CommandStrip({
               &gt;
             </span>
             <span className="q-strip__cta">
-              <span className="only-wide">
+              <span className="only-keys">
                 Press <kbd>ENTER</kbd> to break ground
               </span>
-              <span className="only-phone">Break ground</span>
+              <span className="only-touch">Break ground</span>
               <span className="visually-hidden">: start today's sheet</span>
               <i className="q-strip__cursor" />
             </span>

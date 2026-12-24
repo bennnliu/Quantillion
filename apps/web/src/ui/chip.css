@@ -59,8 +59,9 @@
     border-color: var(--grid-major);
     background: transparent;
   }
+  /* A selected chip keeps its colours: with system colours blue on Highlight cannot be read. */
   @media (hover: hover) {
-    .q-chip:not(:disabled):hover {
+    .q-chip:not(:disabled, [aria-pressed="true"]):hover {
       border-color: var(--blue);
       color: var(--blue);
     }

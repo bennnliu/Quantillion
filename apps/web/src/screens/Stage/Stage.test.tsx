@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { type FakeOptions, FakeServer } from '../../api/fake';
@@ -141,6 +141,22 @@ describe('round', () => {
     await waitFor(() => expect(document.querySelector('[data-screen="reveal"]')).not.toBeNull());
     expect(answers(server)).toHaveLength(2);
     expect(document.activeElement).not.toBe(input());
+  });
+
+  it('confirms with Enter after a reload, when the suggestion stands under an empty box', async () => {
+    const user = userEvent.setup();
+    const server = inRound();
+    await ready();
+    await user.keyboard('Pariss{Enter}');
+    await screen.findByRole('button', { name: /confirm/i });
+    cleanup();
+    render(<Game server={server} />);
+    await screen.findByRole('button', { name: /confirm/i });
+    await ready();
+    expect(input().value).toBe('');
+    await user.keyboard('{Enter}');
+    await waitFor(() => expect(document.querySelector('[data-screen="reveal"]')).not.toBeNull());
+    expect(answers(server)).toHaveLength(2);
   });
 
   it('goes from the box straight to Confirm with Tab, and back', async () => {

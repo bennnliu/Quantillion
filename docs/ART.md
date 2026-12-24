@@ -2,14 +2,14 @@
 
 `apps/web/src/art` draws the skyline: ink in SVG, watercolour on a canvas underneath. It has no dependencies beyond React and `@quantillion/shared`.
 
-| Export | Use |
-|---|---|
-| `Skyline` | Seven plots, axis, average line, reveal, specimen. Fills its parent, which must have a height. |
-| `TowerHero` | One tower at full detail. `heroSize(heightPx)` gives its outer box. |
-| `TierGlyph` | 16–32 px silhouette for tables and legends. |
-| `PaperSheet` | Paper, grid, clouds, grain, frame, title block. Optional `dayId`, `sheetLabel`, `clear`, `frame`. |
-| `revealMs(tier)`, `T`, `ease`, `span` | Length and moments of the build animation, and its easing. |
-| `fields`, `at`, `stream`, `clamp`, `deviceRatio`, `ACCENT`, `PIGMENT` | Noise, seeds and pigments, for screens that paint a stroke of their own. |
+| Export                                                                | Use                                                                                               |
+| --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| `Skyline`                                                             | Seven plots, axis, average line, reveal, specimen. Fills its parent, which must have a height.    |
+| `TowerHero`                                                           | One tower at full detail. `heroSize(heightPx)` gives its outer box.                               |
+| `TierGlyph`                                                           | 16–32 px silhouette for tables and legends.                                                       |
+| `PaperSheet`                                                          | Paper, grid, clouds, grain, frame, title block. Optional `dayId`, `sheetLabel`, `clear`, `frame`. |
+| `revealMs(tier)`, `T`, `ease`, `span`                                 | Length and moments of the build animation, and its easing.                                        |
+| `fields`, `at`, `stream`, `clamp`, `deviceRatio`, `ACCENT`, `PIGMENT` | Noise, seeds and pigments, for screens that paint a stroke of their own.                          |
 
 `Skyline` options worth knowing: `drawAverage` draws the average line across once when it turns true (results). `specimen` stamps the sheet at every size, `mini` included. `plans` is a seed (day or practice run): the open plots carry pencil plans. A change of `size` is measured before the next paint, so no fade is needed to hide a stretched frame.
 

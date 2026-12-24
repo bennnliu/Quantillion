@@ -179,7 +179,7 @@ export function PaperSheet({ children, dayId, sheetLabel, clear, frame = true }:
                 position: 'absolute',
                 right: 20,
                 bottom: 20,
-                width: 232,
+                width: 216,
                 height: 60,
                 background: PAPER,
                 color: INK2,
@@ -187,16 +187,14 @@ export function PaperSheet({ children, dayId, sheetLabel, clear, frame = true }:
                 borderLeft: `1px solid ${INK}`,
                 gridTemplateRows: '1fr 1fr 1fr',
                 fontFamily: MONO,
-                fontSize: 11,
+                fontSize: 13,
                 lineHeight: '19px',
-                letterSpacing: '0.02em',
                 whiteSpace: 'nowrap',
               }}
             >
               <div style={{ padding: '0 8px', color: INK, fontWeight: 600, letterSpacing: '0.22em' }}>QUANTILLION</div>
               <div style={{ padding: '0 8px', borderTop: `0.5px solid ${INK}` }}>
-                {sheetLabel ??
-                  (dayId ? `SHEET No. ${sheetNoFor(dayId)} · ${dayLabel(dayId)}` : 'SEVEN PLOTS, ONE SHEET')}
+                {sheetLabel ?? (dayId ? `No. ${sheetNoFor(dayId)} · ${dayLabel(dayId)}` : 'SEVEN PLOTS, ONE SHEET')}
               </div>
               <div style={{ padding: '0 8px', borderTop: `0.5px solid ${INK}` }}>
                 SCALE 1 FLOOR = {formatMoney(PROFIT_PER_FLOOR)}

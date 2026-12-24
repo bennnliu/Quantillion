@@ -68,7 +68,7 @@ export function Dimension({ g, number = false }: { g: TowerGeometry; number?: bo
   const mid = y / 2;
   const figure = formatMoney(profit);
   // Half the room its lettering takes along the line.
-  const half = figure.length * 3.3 + 4;
+  const half = figure.length * 3.9 + 4;
   const showNum = number && -y >= 2 * half + 8;
   const tick = (yy: number) => `M${x - 3} ${yy + 3}L${x + 3} ${yy - 3}`;
   return (
@@ -82,10 +82,10 @@ export function Dimension({ g, number = false }: { g: TowerGeometry; number?: bo
       <path d={`${tick(0)}${tick(y)}`} stroke={INK} strokeWidth={1.1} />
       {showNum && (
         <text
-          transform={`translate(${x + 3.8} ${mid}) rotate(-90)`}
+          transform={`translate(${x + 4.4} ${mid}) rotate(-90)`}
           textAnchor="middle"
           fontFamily={MONO}
-          fontSize={11}
+          fontSize={13}
           fill={INK2}
           {...HALO}
           strokeWidth={3}
@@ -212,10 +212,10 @@ export function Bubble({
         />
       )}
       <text
-        y={r > 9 ? 4.5 : 3.8}
+        y={4.5}
         textAnchor="middle"
         fontFamily={MONO}
-        fontSize={r > 9 ? 13 : 11}
+        fontSize={13}
         fontWeight={600}
         fill={mode === 'active' ? '#FFFDF8' : mode === 'built' ? INK : '#5B6B82'}
       >
@@ -256,7 +256,7 @@ export function Footprint({ P, active, lod }: { P: number; active: boolean; lod:
             y={-flag + 12.6}
             textAnchor="middle"
             fontFamily={MONO}
-            fontSize={12}
+            fontSize={13}
             fontWeight={600}
             fill={BLUE}
             stroke="none"

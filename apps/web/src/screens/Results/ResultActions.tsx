@@ -94,7 +94,7 @@ export function ResultActions({
       {copy === 'copied' ? 'Copied' : 'Copy result'}
     </KeycapButton>
   );
-  // A row of its own between the buttons and the rest: it covers no other control.
+  // A card laid over the drawing or the score, never over another control. Nothing moves when it opens.
   const fallback =
     copy === 'blocked' ? (
       // biome-ignore lint/a11y/noStaticElementInteractions: Esc closes the box from the text inside it.

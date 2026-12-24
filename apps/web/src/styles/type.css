@@ -75,3 +75,14 @@
     display: none !important;
   }
 }
+/* Words about keys, for devices that are likely to have some. A tablet or a phone on its side has none. */
+@media (min-width: 768px) and (not (pointer: coarse)) {
+  .only-touch {
+    display: none !important;
+  }
+}
+@media (max-width: 767.98px), (pointer: coarse) {
+  .only-keys {
+    display: none !important;
+  }
+}

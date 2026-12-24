@@ -32,7 +32,7 @@ export function RoundsTable({ rounds, onOpen }: { rounds: readonly RoundView[]; 
       key: 'tier',
       header: 'Tier',
       hideOnPhone: true,
-      width: '160px',
+      width: 'var(--tier-w)',
       cell: (r) => <TierName tier={tierOf(r)} />,
     },
     {

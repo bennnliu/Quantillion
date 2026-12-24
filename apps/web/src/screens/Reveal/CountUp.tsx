@@ -4,7 +4,7 @@ import { span } from '../../art';
 import { beatsOf, climb } from './verdict';
 
 /**
- * The profit, climbing one storey ($50) at a time while the tower goes up. It starts at the first one: a $0 would read
+ * The profit, climbing one storey ($50) at a time as the tier is named. It starts at the first one: a $0 would read
  * like the result. Written straight to the DOM.
  */
 export function CountUp({ tier, playing }: { tier: TierId; playing: boolean }) {

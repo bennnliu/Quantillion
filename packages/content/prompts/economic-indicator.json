@@ -328,7 +328,6 @@
         "budget balance",
         "deficit",
         "treasury statement",
-        "government spending",
         "fiscal deficit",
         "budget surplus",
         "federal deficit",
@@ -376,7 +375,7 @@
     },
     {
       "display": "Exchange rate",
-      "aliases": ["effective exchange rate", "exchange rates", "currency strength", "usd", "dollar strength"],
+      "aliases": ["effective exchange rate", "exchange rates", "currency strength", "dollar strength"],
       "tier": "offindex"
     },
     {
@@ -812,6 +811,46 @@
       ],
       "tier": "fattail",
       "fact": "Alan Greenspan is said to have watched men's underwear sales: in hard times men put off buying new pairs."
+    },
+    {
+      "display": "Government spending",
+      "aliases": ["public spending"],
+      "tier": "offindex"
+    },
+    {
+      "display": "National income",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Net exports",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Job vacancies",
+      "aliases": ["vacancies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Life expectancy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Real interest rate",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Food inflation",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sovereign credit rating",
+      "aliases": ["credit rating"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -830,7 +869,6 @@
     "Gross value added|gva",
     "Output gap",
     "Potential GDP",
-    "National income",
     "Consumer leverage ratio",
     "Credit card delinquency rate|delinquency rate|delinquencies",
     "Mortgage delinquencies",
@@ -845,7 +883,6 @@
     "Underemployment rate|u6",
     "Long-term unemployment",
     "Claimant count|claimant count change",
-    "Job vacancies|vacancies",
     "Hires rate",
     "Challenger job cuts|challenger report|layoffs|mass layoffs|layoff",
     "Average weekly hours|average workweek|hours worked",
@@ -883,13 +920,11 @@
     "Food Price Index|fao food price index",
     "Copper price|dr copper|copper prices",
     "Five-year five-year forward|5y5y|5y5y forward",
-    "Real interest rate",
     "Bank lending survey|sloos|senior loan officer survey",
     "Commercial and industrial loans",
     "Total social financing|tsf",
     "Financial conditions index|nfci|financial conditions",
     "TIC data|treasury international capital",
-    "Net exports",
     "Fixed asset investment|fai",
     "Gross fixed capital formation|capex|investment spending",
     "Core capital goods orders|capital goods orders",
@@ -933,10 +968,7 @@
     "Atlanta Fed Wage Growth Tracker|wage growth tracker",
     "Global PMI|jpmorgan global pmi",
     "Dependency ratio",
-    "Life expectancy",
     "Services inflation",
-    "Food inflation",
-    "Sovereign credit rating|credit rating",
     "Remittances|remittance",
     "External debt|foreign debt",
     "Crude oil production|oil production",

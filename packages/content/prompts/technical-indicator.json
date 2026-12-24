@@ -339,7 +339,7 @@
     },
     {
       "display": "Golden cross",
-      "aliases": ["death cross", "golden crossover"],
+      "aliases": ["golden crossover"],
       "tier": "offindex"
     },
     {
@@ -675,6 +675,46 @@
       "display": "McGinley Dynamic",
       "aliases": ["mcginley"],
       "tier": "edge"
+    },
+    {
+      "display": "Death cross",
+      "aliases": ["dead cross", "death crossover"],
+      "tier": "offindex"
+    },
+    {
+      "display": "52-week high/low",
+      "aliases": ["52 week high"],
+      "tier": "edge"
+    },
+    {
+      "display": "Average volume",
+      "aliases": ["volume moving average"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spread",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Average price",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Z-score",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "True range",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MACD divergence",
+      "aliases": ["rsi divergence", "divergence"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -764,7 +804,6 @@
     "Relative rotation graph|rrg",
     "Mansfield relative strength",
     "IBD RS rating|rs rating",
-    "True range",
     "Normalized average true range|natr",
     "Average true range percent|atrp",
     "Average day range|adr|average daily range|average range",
@@ -774,19 +813,16 @@
     "Parkinson volatility",
     "Rogers-Satchell volatility|rogers satchell",
     "Yang-Zhang volatility|yang zhang",
-    "Z-score",
     "Kurtosis",
     "Skewness|skew",
     "Variance",
     "Median price",
     "Typical price|pivot price",
     "Weighted close|wclprice",
-    "Average price",
     "Price channel|price channels",
     "Highest high value|highest high",
     "Lowest low value|lowest low",
     "High low bands",
-    "52-week high/low|52 week high",
     "New highs new lows|net new highs|high low index|nh nl|record high percent",
     "Percent above moving average|stocks above 200 day|breadth",
     "Advance-decline volume line|up down volume",
@@ -806,7 +842,6 @@
     "Holt-Winters",
     "Kalman filter",
     "Hurst exponent|hurst",
-    "Spread",
     "Time series forecast|tsf",
     "AAII sentiment survey|aaii sentiment",
     "QQE|quantitative qualitative estimation",
@@ -819,11 +854,9 @@
     "UT Bot|ut bot alerts",
     "HalfTrend",
     "Hamming moving average",
-    "MACD divergence|rsi divergence|divergence",
     "Majority Rule",
     "Ichimoku Kijun|kijun sen|tenkan sen",
     "Value area|point of control|poc",
-    "Average volume|volume moving average",
     "Volume weighted MACD",
     "Range filter",
     "Gann Hi-Lo|gann hilo activator",

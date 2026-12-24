@@ -31,7 +31,6 @@
         "gspc",
         "standard and poors 500",
         "standard and poors",
-        "spy",
         "us500",
         "inx",
         "sp"
@@ -59,7 +58,7 @@
     },
     {
       "display": "Nasdaq Composite",
-      "aliases": ["nasdaq", "ixic", "comp", "nasdaq comp", "nasdaq stock market"],
+      "aliases": ["nasdaq", "ixic", "comp", "nasdaq comp"],
       "tier": "consensus"
     },
     {
@@ -98,7 +97,7 @@
     },
     {
       "display": "Nasdaq-100",
-      "aliases": ["ndx", "qqq index", "us100", "nas100", "nasdaq top 100", "qqq"],
+      "aliases": ["ndx", "us100", "nas100", "nasdaq top 100"],
       "tier": "crowded"
     },
     {
@@ -123,7 +122,7 @@
     },
     {
       "display": "BSE SENSEX",
-      "aliases": ["sensex", "bombay sensex", "bse 30", "bse", "sensex 30", "s&p bse sensex"],
+      "aliases": ["sensex", "bombay sensex", "bse 30", "sensex 30", "s&p bse sensex", "bse index"],
       "tier": "offindex"
     },
     {
@@ -135,11 +134,11 @@
       "display": "SSE Composite",
       "aliases": [
         "shanghai composite",
-        "sse",
         "shcomp",
-        "shanghai stock exchange",
         "shanghai se composite",
-        "china composite"
+        "china composite",
+        "sse index",
+        "shanghai index"
       ],
       "tier": "offindex"
     },
@@ -160,15 +159,7 @@
     },
     {
       "display": "S&P/TSX Composite",
-      "aliases": [
-        "tsx",
-        "tsx composite",
-        "toronto stock exchange",
-        "s&p tsx",
-        "canada tsx",
-        "toronto composite",
-        "gsptse"
-      ],
+      "aliases": ["tsx", "tsx composite", "s&p tsx", "canada tsx", "toronto composite", "gsptse"],
       "tier": "offindex"
     },
     {
@@ -205,7 +196,7 @@
     },
     {
       "display": "FTSE MIB",
-      "aliases": ["mib", "s&p mib", "mib30", "ita40", "italy 40", "borsa italiana"],
+      "aliases": ["mib", "s&p mib", "mib30", "ita40", "italy 40"],
       "tier": "offindex"
     },
     {
@@ -220,12 +211,12 @@
     },
     {
       "display": "IPC",
-      "aliases": ["mexbol", "indice de precios y cotizaciones", "ipc mexico", "s&p bmv ipc", "bmv ipc", "bmv"],
+      "aliases": ["mexbol", "indice de precios y cotizaciones", "ipc mexico", "s&p bmv ipc", "bmv ipc", "bmv index"],
       "tier": "offindex"
     },
     {
       "display": "TAIEX",
-      "aliases": ["twse", "taiwan weighted", "tsec", "taiwan stock exchange", "taiwan capitalization weighted"],
+      "aliases": ["taiwan weighted", "taiwan capitalization weighted", "twse index", "taiwan index"],
       "tier": "offindex"
     },
     {
@@ -255,7 +246,7 @@
     },
     {
       "display": "NYSE Composite",
-      "aliases": ["nyse", "nya"],
+      "aliases": ["nya", "nyse index"],
       "tier": "offindex"
     },
     {
@@ -265,7 +256,7 @@
     },
     {
       "display": "SZSE Component",
-      "aliases": ["shenzhen component", "shenzhen", "szse"],
+      "aliases": ["shenzhen component", "szse index", "shenzhen index"],
       "tier": "offindex"
     },
     {
@@ -299,7 +290,7 @@
     },
     {
       "display": "TA-35",
-      "aliases": ["ta 25", "tel aviv 35", "tel aviv 25", "tase"],
+      "aliases": ["ta 25", "tel aviv 35", "tel aviv 25", "tase index"],
       "tier": "edge"
     },
     {
@@ -346,7 +337,7 @@
     },
     {
       "display": "MOEX Russia",
-      "aliases": ["moex", "micex", "imoex", "moscow exchange"],
+      "aliases": ["moex", "micex", "imoex"],
       "tier": "edge"
     },
     {
@@ -356,7 +347,7 @@
     },
     {
       "display": "PSEi",
-      "aliases": ["psei composite", "pse composite", "philippine stock exchange", "philippines composite"],
+      "aliases": ["psei composite", "pse composite", "philippines composite"],
       "tier": "edge"
     },
     {
@@ -371,12 +362,12 @@
     },
     {
       "display": "Jakarta Composite",
-      "aliases": ["idx composite", "jci", "ihsg", "jakarta", "idx"],
+      "aliases": ["idx composite", "jci", "ihsg", "jakarta index", "idx index"],
       "tier": "edge"
     },
     {
       "display": "FTSE Bursa Malaysia KLCI",
-      "aliases": ["klci", "kuala lumpur composite", "bursa malaysia"],
+      "aliases": ["klci", "kuala lumpur composite"],
       "tier": "edge"
     },
     {
@@ -464,12 +455,12 @@
     },
     {
       "display": "QE Index",
-      "aliases": ["qatar exchange", "dsm 200", "qe general"],
+      "aliases": ["dsm 200", "qe general"],
       "tier": "edge"
     },
     {
       "display": "DFM General",
-      "aliases": ["dfm", "dubai financial market"],
+      "aliases": ["dfm index", "dubai index"],
       "tier": "edge"
     },
     {
@@ -479,7 +470,7 @@
     },
     {
       "display": "NGX All-Share",
-      "aliases": ["nse all share", "nigeria all share", "ngx asi", "ngx", "nigerian stock exchange"],
+      "aliases": ["nse all share", "nigeria all share", "ngx asi", "ngx index"],
       "tier": "edge"
     },
     {
@@ -657,7 +648,7 @@
     },
     {
       "display": "Vancouver Index",
-      "aliases": ["vancouver stock exchange index", "vse index", "vse", "vancouver stock exchange"],
+      "aliases": ["vancouver stock exchange index", "vse index"],
       "tier": "fattail",
       "fact": "Truncating instead of rounding sent it from 1000 to about 525 in under two years; the fix lifted it to about 1099."
     },
@@ -698,7 +689,7 @@
     },
     {
       "display": "NYSE American Composite",
-      "aliases": ["amex composite", "xax", "amex", "nyse american"],
+      "aliases": ["amex composite", "xax", "amex index"],
       "tier": "edge"
     },
     {
@@ -760,7 +751,7 @@
     "CBOE S&P 500 BuyWrite|bxm",
     "CBOE Nasdaq-100 Volatility|vxn",
     "Nikkei Stock Average Volatility|nikkei vi",
-    "Barron's 400|barrons",
+    "Barron's 400",
     "IBD 50",
     "DJ Sustainability|dow jones sustainability",
     "BBC Global 30",
@@ -774,7 +765,7 @@
     "Nikkei 400|jpx nikkei 400|jpx 400",
     "Nikkei 500",
     "JASDAQ",
-    "Tokyo Mothers|mothers",
+    "Tokyo Mothers",
     "Hang Seng MidCap 50",
     "SSE 180",
     "SZSE 100",
@@ -800,7 +791,7 @@
     "DS30|dse 30",
     "All Share Price Index|aspi|colombo all share",
     "S&P Sri Lanka 20|sl20",
-    "NEPSE|nepal stock exchange",
+    "NEPSE",
     "MSE Top 20|mongolia top 20",
     "LSX Composite|laos composite",
     "CSX Index|cambodia securities|csx",
@@ -821,12 +812,12 @@
     "Bahrain All Share",
     "Boursa Kuwait All Share|kuwait all share",
     "BLOM Stock|blom",
-    "Al-Quds|palestine exchange",
+    "Al-Quds",
     "TEDPIX|tehran price index",
-    "ISX 60|iraq stock exchange",
+    "ISX 60",
     "MADEX",
     "CFG 25",
-    "TUNINDEX|tunis",
+    "TUNINDEX",
     "EGX 70",
     "EGX 100",
     "Nairobi All Share|nasi",
@@ -844,7 +835,7 @@
     "ZSE All Share|zimbabwe industrial",
     "SEMDEX|semdex mauritius",
     "SEM-10",
-    "BRVM Composite|brvm",
+    "BRVM Composite",
     "BRVM 10|brvm 30",
     "FTSE/JSE Mid Cap",
     "NEMAX 50",
@@ -864,7 +855,7 @@
     "BEL Small",
     "ISEQ 20",
     "LuxX",
-    "MSE Index|malta stock exchange|mse",
+    "MSE Index|mse",
     "SMIM|smi mid",
     "SMI Expanded",
     "Swiss Leader Index|sli",
@@ -903,9 +894,9 @@
     "MNSE10|moste",
     "ALBIX",
     "KASE",
-    "UZSE Composite|tashkent",
+    "UZSE Composite",
     "PFTS",
-    "UX Index|ukrainian exchange|ux",
+    "UX Index|ux",
     "MOEX 10",
     "RTX",
     "IBrX 100|ibrx",
@@ -918,7 +909,7 @@
     "IGPA",
     "MSCI COLCAP|colcap",
     "IGBC",
-    "S&P/BVL Peru General|bvl|igbvl|lima general",
+    "S&P/BVL Peru General|igbvl|lima general",
     "IBC|ibvc|caracas general|bursatil caracas",
     "ECUINDEX",
     "BVPSI",
@@ -971,5 +962,5 @@
     "Bloomberg Magnificent 7|magnificent 7|mag 7|magnificent seven"
   ],
   "ambiguous": [],
-  "notes": "Head ranked by global prominence: tracked assets and media coverage (judgement). Fat Tail fact: https://en.wikipedia.org/wiki/Vancouver_Stock_Exchange and https://nolongerset.com/vse-rounding-in-vba/."
+  "notes": "Head ranked by global prominence: tracked assets and media coverage (judgement). Fat Tail fact: https://en.wikipedia.org/wiki/Vancouver_Stock_Exchange and https://nolongerset.com/vse-rounding-in-vba/. An ETF (SPY, QQQ) or an exchange (NYSE, Bombay Stock Exchange) is not an index and is not accepted. Exceptions are names that the press uses for the index itself: Nasdaq, TSX, ASX, JSE, MOEX and the like."
 }

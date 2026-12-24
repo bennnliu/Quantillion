@@ -18,12 +18,15 @@ export interface SkylineLayout {
   groundY: number;
   axisX: number;
   lod: Lod;
-  /** Size of the lettering a player must read: 13 on every wide sheet, 11 on a phone. */
-  type: 11 | 13;
+  /** Size of the lettering a player must read. */
+  type: 13;
 }
 export const PLOTS = 7;
 /** Narrower charts leave the tier names to the roofs and give the axis' room to the towers. */
 export const NAMES_FROM = 860;
+
+/** Height from which a narrow chart has a second pair of rows for its captions. */
+const DEEP_FROM = 280;
 
 /** Height of the sheet above the ground, in dollars: the highest roof and the spire of a Fat Tail. */
 export const HEADROOM = MAX_PROFIT_PER_ROUND + SPIRE_RISE;
@@ -32,8 +35,10 @@ const LETTERS = { full: 44, compact: 32, mini: 0 } as const;
 
 export function skylineLayout(size: SkylineSize, w: number, h: number): SkylineLayout {
   // Room for "$1,000", and on wide sheets for the tier names beside it.
-  const axisW = size === 'full' ? (w < NAMES_FROM ? 124 : 178) : size === 'compact' ? (w < 560 ? 60 : 88) : 0;
-  const below = size === 'full' ? 72 : size === 'compact' ? 30 : 6;
+  // On a phone just "AVG $1,000": the tag must always say whose figure it is.
+  const axisW = size === 'full' ? (w < NAMES_FROM ? 124 : 178) : size === 'compact' ? (w < 560 ? 80 : 88) : 0;
+  // Narrow plots stagger their captions, two lines each. A low sheet needs the height for its towers.
+  const below = size === 'full' ? (w < NAMES_FROM && h >= DEEP_FROM ? 100 : 72) : size === 'compact' ? 30 : 6;
   // On narrow plots, as on phones, the label of a Fat Tail stands on the tip of its spire and not beside it.
   const beside = size === 'full' && w >= NAMES_FROM;
   const letters = size === 'full' && !beside ? 40 : LETTERS[size];
@@ -57,7 +62,7 @@ export function skylineLayout(size: SkylineSize, w: number, h: number): SkylineL
     cx: Array.from({ length: PLOTS }, (_, i) => left + P / 2 + i * P),
     groundY: h - below,
     axisX: left + PLOTS * P + (size === 'full' ? 4 : 2),
-    type: size === 'full' || w >= 560 ? 13 : 11,
+    type: 13,
     lod: size === 'mini' ? 1 : size === 'full' && u >= 0.26 ? 3 : 2,
   };
 }
@@ -197,7 +202,7 @@ export const LEVELS = [...SCORING_TIER_IDS].reverse().map((id) => TIERS[id]);
 /** Label heights beside the axis: one per level, then the average tag. They never touch and never pass zero. */
 export function axisLabels(l: SkylineLayout, average: number | null): number[] {
   const yOf = (b: number) => l.groundY - b * l.u;
-  const items = LEVELS.map((t) => ({ y: yOf(t.profit), gap: l.size === 'full' ? 14.5 : l.type === 13 ? 13.5 : 12.5 }));
+  const items = LEVELS.map((t) => ({ y: yOf(t.profit), gap: l.size === 'full' ? 14.5 : 13 }));
   if (average !== null) items.push({ y: yOf(average), gap: l.size === 'full' ? 20 : 17 });
   return spreadAbove(items, { y: l.groundY, gap: 12 });
 }

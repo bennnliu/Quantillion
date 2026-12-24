@@ -8,6 +8,8 @@ export interface IndexedAnswer {
 }
 export interface FuzzyEntry {
   key: string;
+  /** The words that `key` joins. */
+  words: string[];
   answerId: string;
 }
 export interface PromptIndex {

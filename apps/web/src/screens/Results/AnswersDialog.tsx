@@ -8,10 +8,20 @@ import {
   type SheetResponse,
   TIERS,
 } from '@quantillion/shared';
-import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
+import { useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { TierGlyph } from '../../art';
 import { isBlank } from '../../state/blank';
-import { Chip, type Column, DataTable, Dialog, KeycapButton, Quoted, SearchField, useIsPhone } from '../../ui';
+import {
+  Chip,
+  type Column,
+  DataTable,
+  Dialog,
+  KeycapButton,
+  Quoted,
+  SearchField,
+  useIsPhone,
+  useVisualViewport,
+} from '../../ui';
 import { filterAnswers, indexAnswers } from './filterAnswers';
 import { TierName } from './TierName';
 
@@ -62,6 +72,16 @@ export function AnswersDialog({ prompt, load, onClose }: AnswersDialogProps) {
   const found = useMemo(() => filterAnswers(index, wanted, tier), [index, wanted, tier]);
   const rows = useMemo(() => found.slice(0, limit), [found, limit]);
   const counted = sheet?.total != null;
+
+  // In a low window, as with the keyboard of a phone open, title and filters leave no room for a single match.
+  const { height, keyboard } = useVisualViewport();
+  // biome-ignore lint/correctness/useExhaustiveDependencies: another window or other rows move the box again.
+  useLayoutEffect(() => {
+    const box = search.current;
+    if (!keyboard || !box || isBlank(wanted) || document.activeElement !== box) return;
+    const sheet = box.closest('.q-dialog__sheet');
+    if (sheet) sheet.scrollTop += box.getBoundingClientRect().top - sheet.getBoundingClientRect().top - 8;
+  }, [keyboard, height, wanted, rows]);
 
   const table = useMemo(() => {
     const columns: Column<SheetAnswer>[] = [

@@ -46,7 +46,7 @@ test('6. already played, then two different practice sheets', async ({ page, gam
   const first = await playSheet(visit);
   expect(first.filter((p) => daily.includes(p))).toEqual([]);
   await expect(visit.complete).toHaveText(/Practice sheet · Complete/i);
-  await expect(again.getByText(/^Practice sheets do not count toward today[’']s result\.$/)).toBeVisible();
+  await expect(again.getByText(/^Practice does not count toward today[’']s result\.$/)).toBeVisible();
 
   await expect(visit.complete).toBeFocused();
   await again.waitForTimeout(450);

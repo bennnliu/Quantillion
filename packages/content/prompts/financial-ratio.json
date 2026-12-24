@@ -31,12 +31,12 @@
     },
     {
       "display": "Current ratio",
-      "aliases": ["current", "working capital ratio", "liquidity"],
+      "aliases": ["current", "working capital ratio"],
       "tier": "consensus"
     },
     {
       "display": "Price-to-book",
-      "aliases": ["price book", "pb", "pbv", "price to book value", "market to book", "m/b", "book to market"],
+      "aliases": ["price book", "pb", "pbv", "price to book value", "market to book", "m/b"],
       "tier": "consensus"
     },
     {
@@ -179,7 +179,7 @@
     },
     {
       "display": "Cash conversion cycle",
-      "aliases": ["ccc", "cash cycle", "operating cycle"],
+      "aliases": ["ccc", "cash cycle"],
       "tier": "edge"
     },
     {
@@ -462,6 +462,41 @@
       "display": "Loan-to-deposit",
       "aliases": ["ldr", "loans to deposits"],
       "tier": "edge"
+    },
+    {
+      "display": "Book-to-market",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dividends per share",
+      "aliases": ["dps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Effective tax rate",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Churn rate",
+      "aliases": ["churn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Current yield",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Total expense ratio",
+      "aliases": ["ter"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turnover ratio",
+      "aliases": ["portfolio turnover"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -512,7 +547,6 @@
     "Buyback yield",
     "Shareholder yield",
     "Cash flow per share|cfps",
-    "Dividends per share|dps",
     "Sales per share|revenue per share",
     "Liquidity coverage ratio|lcr",
     "Net stable funding ratio|nsfr",
@@ -525,8 +559,6 @@
     "Price-to-rent|price rent ratio",
     "Price-to-income",
     "Operating expense ratio|oer",
-    "Total expense ratio|ter",
-    "Turnover ratio|portfolio turnover",
     "Advance-decline ratio|advance decline",
     "Gold-silver ratio|gold silver",
     "Modigliani ratio|m2|m squared|modigliani",
@@ -540,7 +572,6 @@
     "Accrual ratio|sloan ratio|sloan",
     "Pre-tax margin",
     "Free cash flow margin|fcf margin",
-    "Effective tax rate",
     "R&D intensity|research intensity",
     "Revenue per employee|sales per employee",
     "Sales per square foot",
@@ -548,7 +579,6 @@
     "Magic number|saas magic number",
     "Book-to-bill|book to bill ratio",
     "Times preferred dividend earned|preferred dividend coverage",
-    "Current yield",
     "Texas ratio",
     "Price-to-dividend|price dividend",
     "Berry ratio",
@@ -558,8 +588,17 @@
     "TVPI|total value to paid in",
     "DPI|distributions to paid in",
     "Cash-on-cash return|cash on cash",
-    "Churn rate|churn"
+    "Operating cycle"
   ],
-  "ambiguous": [],
+  "ambiguous": [
+    {
+      "text": "liquidity",
+      "answers": ["current-ratio", "quick-ratio", "cash-ratio"]
+    },
+    {
+      "text": "liquidity ratio",
+      "answers": ["current-ratio", "quick-ratio", "cash-ratio"]
+    }
+  ],
   "notes": "Head ranked by frequency in textbooks and terminal menus. Fat Tail fact sources: https://medium.com/craft-ventures/applying-the-burn-multiple-to-marketplace-business-models-6b8e9e4f8c94 ; https://www.netsuite.com/portal/resource/articles/accounting/burn-rate-arr.shtml"
 }

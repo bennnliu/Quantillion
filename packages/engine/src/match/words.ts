@@ -109,7 +109,7 @@ const EVERYDAY = words(`
   classic clean clear clever client climb clock close cloth clothes cloud coach coffee color colour column
   comfort common company compare complete computer concern contact control cookie correct corner cost could
   count country couple course court cousin cover crazy cream create credit crime cross crowd crown customer cycle
-  daily damage dance danger daughter dealer death debate decide decision deep degree delay deliver demand depend
+  daily damage dance danger daughter dealer death debate decide decision deep degree delay deliver demand depend depression
   describe desert design detail develop device dialog different difficult digital dinner direct director dirty
   doctor document dollar donkey double doubt dozen draft drama dream dress drink drive driver during
   eager earth easily effort eight either electric element eleven email empty enemy energy engine enjoy enough
@@ -122,7 +122,7 @@ const EVERYDAY = words(`
   growth guard guess guest guide guilty guitar
   habit handle happen happy health heart heavy height hello helpful hidden history holiday honest hotel
   house household however hundred husband
-  ideal image imagine important include income indeed index industry inside instead interest internet island issue
+  ideal image imagine important include income indeed index industry inflation inside instead interest internet island issue
   jacket jewel judge juice junior justice
   kitchen knife knock known
   label labor labour ladder language large laser later laugh layer leader learn least leather leave legal lemon length
@@ -139,7 +139,7 @@ const EVERYDAY = words(`
   print prison private prize problem process product profit program promise proper protect proud prove public
   purple purpose
   quality quarter queen question quick quickly quiet quite
-  rabbit radio rain raise random range rapid rather reach ready reason recent record red refer region relax remain
+  rabbit radio rain raise random range rapid rather reach ready reason recent recession record red refer region relax remain
   remember remove repeat reply report require result return review reward right river robot rocket rough round royal
   rubber
   sadly salad same sample sauce scale scene school science score screen search season second secret section sector
@@ -177,3 +177,9 @@ export const isKnownWord = (word: string): boolean => ORDINARY.has(word);
 /** `key` is an everyday word, a country, a nationality or a big city, or the plural of one. */
 export const isOrdinaryKey = (key: string): boolean =>
   ORDINARY.has(key) || (/[^s]s$/.test(key) && ORDINARY.has(key.slice(0, -1)));
+
+const JOINING = new Set(words('a an and at by for from in of on or the to with'));
+
+/** Several words, and every one is an everyday word, a country or a big city, spelled right. */
+export const saysWhatItMeans = (text: string[]): boolean =>
+  text.length > 1 && text.every((word) => JOINING.has(word) || isKnownWord(word));

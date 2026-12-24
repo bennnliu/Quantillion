@@ -78,6 +78,14 @@ const reveal = (tier: Tier, server: FakeOptions = {}): State => ({
   ...(tier !== 'none' && { play: type(LONG[tier]) }),
   ready: '.rv-name',
 });
+/** A finished practice sheet is not resumed: its results only follow the last prompt. */
+const finish = async (page: Page) => {
+  await type(LONG.fattail)(page);
+  await page.locator('.rv-name').waitFor();
+  await page.waitForTimeout(450);
+  await page.keyboard.press('Enter');
+  await page.getByText('Practice does not count toward').waitFor();
+};
 const start = async (page: Page) => page.locator('.q-strip__start').click();
 
 export const STATES: Record<string, State> = {
@@ -174,10 +182,13 @@ export const STATES: Record<string, State> = {
     },
     ready: '.results .q-banner',
   },
-  practice: { server: { mode: 'practice', done: PERFECT }, ready: '.results__rank' },
+  practice: { server: { mode: 'practice', done: RICH, open }, play: finish, ready: '.results__rank' },
   'practice-copy': {
-    server: { mode: 'practice', done: PERFECT },
-    play: (page) => page.getByRole('button', { name: 'Copy result' }).click(),
+    server: { mode: 'practice', done: RICH, open },
+    play: async (page) => {
+      await finish(page);
+      await page.getByRole('button', { name: 'Copy result' }).click();
+    },
     ready: '.results__fallback',
   },
   help: { play: (page) => page.locator('.q-header__help').click(), ready: 'dialog[open]' },
@@ -198,6 +209,12 @@ export const STATES: Record<string, State> = {
 const SPACING =
   '*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}p{margin-bottom:2em!important}';
 
+/**
+ * Some systems round the width of every letter to whole pixels: 8 instead of 7.8 px for the mono at 13 px. A long line
+ * is then 6 px wider than anywhere else, as on GitHub's machines. Drawn lettering has to have room for that.
+ */
+const ROUNDED = '.q-art.q-art.q-art svg :is(text, tspan):not([letter-spacing]) { letter-spacing: 0.2px !important; }';
+
 const DIST = process.env.LAYOUT_DIST ?? path.join(ROOT, 'apps/web/dist');
 const MIME: Record<string, string> = {
   '.html': 'text/html',
@@ -209,7 +226,11 @@ const MIME: Record<string, string> = {
 export const ORIGIN = 'http://quantillion.example';
 
 /** Loads the page into a state. No server process: page and API are answered here. */
-export async function enter(page: Page, name: string, options: { spacing?: boolean } = {}): Promise<void> {
+export async function enter(
+  page: Page,
+  name: string,
+  options: { spacing?: boolean; rounded?: boolean } = {},
+): Promise<void> {
   const state = STATES[name]!;
   const server = new FakeServer(state.server);
   // The watercolour is slow to paint and nothing here depends on it.
@@ -262,6 +283,7 @@ export async function enter(page: Page, name: string, options: { spacing?: boole
   if (state.offline) await page.evaluate(() => window.dispatchEvent(new Event('offline')));
   await page.locator(state.ready).first().waitFor({ state: 'attached' });
   if (options.spacing) await page.addStyleTag({ content: SPACING });
+  if (options.rounded) await page.addStyleTag({ content: ROUNDED });
   await page.evaluate(() => (window as unknown as { stopClock(): void }).stopClock());
 }
 

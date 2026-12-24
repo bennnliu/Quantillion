@@ -83,7 +83,7 @@
     },
     {
       "display": "Vertical spread",
-      "aliases": ["vertical", "spread", "spreads", "option spread", "options spread", "verticals"],
+      "aliases": ["vertical", "verticals"],
       "tier": "offindex"
     },
     {
@@ -149,9 +149,7 @@
         "sell calls",
         "call writing",
         "writing calls",
-        "sell a call",
-        "naked option",
-        "uncovered option"
+        "sell a call"
       ],
       "tier": "offindex"
     },
@@ -210,14 +208,7 @@
     },
     {
       "display": "Synthetic long stock",
-      "aliases": [
-        "synthetic long",
-        "synthetic stock",
-        "synthetic future",
-        "synthetic",
-        "synthetics",
-        "synthetic forward"
-      ],
+      "aliases": ["synthetic long", "synthetic stock", "synthetic future", "synthetic forward"],
       "tier": "edge"
     },
     {
@@ -402,6 +393,39 @@
     "Three-way collar|three way",
     "Tail hedge|tail risk hedge"
   ],
-  "ambiguous": [],
+  "ambiguous": [
+    {
+      "text": "naked option",
+      "answers": ["naked-call", "naked-put"]
+    },
+    {
+      "text": "uncovered option",
+      "answers": ["naked-call", "naked-put"]
+    },
+    {
+      "text": "spread",
+      "answers": ["vertical-spread", "credit-spread", "debit-spread", "calendar-spread"]
+    },
+    {
+      "text": "spreads",
+      "answers": ["vertical-spread", "credit-spread", "debit-spread", "calendar-spread"]
+    },
+    {
+      "text": "option spread",
+      "answers": ["vertical-spread", "credit-spread", "debit-spread", "calendar-spread"]
+    },
+    {
+      "text": "options spread",
+      "answers": ["vertical-spread", "credit-spread", "debit-spread", "calendar-spread"]
+    },
+    {
+      "text": "synthetic",
+      "answers": ["synthetic-long-stock", "synthetic-short-stock"]
+    },
+    {
+      "text": "synthetics",
+      "answers": ["synthetic-long-stock", "synthetic-short-stock"]
+    }
+  ],
   "notes": "Head ranked by frequency in OIC and broker strategy menus. Fat tail sources: https://www.tastylive.com/concepts-strategies/jade-lizard and https://spotgamma.com/jade-lizard-strategy/ 0DTE is an expiry choice, not a structure, so it is not accepted."
 }

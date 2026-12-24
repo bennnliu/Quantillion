@@ -101,7 +101,7 @@
     },
     {
       "display": "Information ratio",
-      "aliases": ["ir"],
+      "aliases": ["ir", "information"],
       "tier": "offindex"
     },
     {
@@ -154,7 +154,7 @@
     },
     {
       "display": "Win rate",
-      "aliases": ["hit rate", "hit ratio", "batting average", "winning percentage"],
+      "aliases": ["hit rate", "hit ratio", "batting average", "winning percentage", "hit"],
       "tier": "edge"
     },
     {
@@ -385,7 +385,7 @@
     },
     {
       "display": "Appraisal ratio",
-      "aliases": ["treynor black ratio"],
+      "aliases": ["treynor black ratio", "appraisal"],
       "tier": "edge"
     },
     {
@@ -405,20 +405,45 @@
     },
     {
       "display": "Payoff ratio",
-      "aliases": ["win loss ratio"],
+      "aliases": ["win loss ratio", "payoff"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean absolute deviation",
+      "aliases": ["average absolute deviation", "mad"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interquartile range",
+      "aliases": ["iqr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Range",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Effective duration",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Autocorrelation",
+      "aliases": [],
       "tier": "edge"
     }
   ],
   "tail": [
     "Modified Burke ratio",
     "Pain index",
-    "Pain ratio",
+    "Pain ratio|pain",
     "Kappa ratio|kappa|kappa three",
     "Upside potential ratio|upside potential",
     "Upside risk",
     "Bernardo Ledoit ratio|bernardo and ledoit ratio",
     "Gain to pain ratio|gain pain ratio",
-    "Tail ratio",
+    "Tail ratio|tail",
     "Common sense ratio",
     "CPC index",
     "Serenity index",
@@ -432,16 +457,13 @@
     "Total risk",
     "Fama decomposition|fama beta",
     "Net selectivity|selectivity",
-    "Prospect ratio",
+    "Prospect ratio|prospect",
     "Skewness-kurtosis ratio",
     "Volatility skewness",
     "Variability skewness",
     "d ratio",
     "Downside frequency",
-    "Mean absolute deviation|average absolute deviation|mad",
-    "Interquartile range|iqr",
     "Gini mean difference",
-    "Range",
     "Entropic value at risk|evar|entropic var",
     "Spectral risk measure",
     "Distortion risk measure",
@@ -471,13 +493,11 @@
     "Volga|vomma",
     "Charm",
     "Key rate duration",
-    "Effective duration",
     "Liquidity-adjusted VaR|lvar",
     "CoVaR",
     "Marginal expected shortfall",
     "SRISK",
     "Down capture ratio|downside capture",
-    "Autocorrelation",
     "Hurst exponent",
     "Money-weighted return|mwr|mwrr|dollar weighted return",
     "System quality number|sqn",

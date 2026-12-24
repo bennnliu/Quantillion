@@ -106,3 +106,7 @@ The stack in `infra/` puts CloudFront in front of S3 for the page and API Gatewa
 - [docs/AWS.md](docs/AWS.md): hosting, cost and operations
 - [docs/CONTENT.md](docs/CONTENT.md): the prompt bank and answer matching
 - [docs/ART.md](docs/ART.md): how the skyline is drawn
+
+## Licences
+
+No licence has been chosen for this project yet. The licences of the software and fonts the page is built from are written to `third-party-licenses.txt` beside it by `npm run build`.

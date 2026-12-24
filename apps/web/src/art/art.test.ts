@@ -231,9 +231,11 @@ describe('layout', () => {
                 expect(p.x0, at).toBeGreaterThanOrEqual(sheetEdge(l).x0);
                 expect(p.x1, at).toBeLessThanOrEqual(l.axisX + 24);
                 expect(p.y1, at).toBeLessThanOrEqual(l.h);
+                // Clearly under its own plot, never a heading over three.
+                expect(p.x1 - p.x0, at).toBeLessThanOrEqual(l.P * 1.76);
               }
               for (let i = 0; i < boxes.length; i++)
-                for (let j = Math.max(0, i - 2); j < i; j++) {
+                for (let j = 0; j < i; j++) {
                   const [p, q] = [boxes[j]!, boxes[i]!];
                   expect(p.x1 + 12 <= q.x0 || p.y1 <= q.y0 || q.y1 <= p.y0, at).toBe(true);
                 }
@@ -252,6 +254,15 @@ describe('layout', () => {
       ['Bull', 'Gold', 'Restricted Boltzmann machine', 'Hipparchus', 'Wake-sleep algorithm', 'Oboe', 'Euler'],
     ])
       expect(read(1060, 310, row)).toEqual(row);
+    // The same at 768 and 1024 px, on two pairs of rows.
+    const answers = ['Average true range', 'Russian financial crisis of 1998', 'Semi-supervised learning'];
+    for (const [w, h] of [
+      [704, 290],
+      [760, 358],
+    ] as const)
+      expect(read(w, h, ['No Fill', 'Robinhood', 'Big Mac Index', ...answers, 'Nicolas Bourbaki']).slice(3, 6)).toEqual(
+        answers,
+      );
   }, 60_000);
   it('keeps the lettering of a hero inside its box, for every tier and window', () => {
     for (let h = 128; h <= 420; h += 4)
@@ -262,7 +273,7 @@ describe('layout', () => {
           const { box: b } = heroLabel(g, h);
           const x = Math.round(P * 0.78);
           expect(x + b.x0, `${tier} ${h}`).toBeGreaterThanOrEqual(0);
-          expect(x + b.x1, `${tier} ${h}`).toBeLessThan(w - 56);
+          expect(x + b.x1, `${tier} ${h}`).toBeLessThan(w - 64);
           expect(box - 18 + b.y0, `${tier} ${h}`).toBeGreaterThanOrEqual(0);
         }
     for (const h of [200, 257, 380]) expect(heroSize(heroDatum(h)).h).toBeLessThanOrEqual(h);
@@ -314,8 +325,11 @@ describe('timeline', () => {
         expect(b).toBeLessThanOrEqual(revealMs(tier));
       }
     }
-    expect(T.countB).toBeLessThanOrEqual(T.nameA);
-    expect(T.ftCountB).toBeLessThanOrEqual(T.ftNameA);
+    // Tier name and figure come together: the figure alone would give the tier away.
+    expect(T.countA).toBe(T.nameA);
+    expect(T.ftCountA).toBe(T.ftNameA);
+    expect(T.countB).toBeLessThan(T.end);
+    expect(T.ftCountB).toBeLessThan(T.ftEnd);
     expect(Math.max(T.crossD - T.end, T.ftCrossD - T.ftEnd)).toBeLessThan(0);
     expect(T.end).toBeLessThanOrEqual(1800);
     expect(T.ftEnd).toBeLessThanOrEqual(2800);

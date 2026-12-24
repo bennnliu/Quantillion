@@ -144,6 +144,14 @@ it('says whose average the line is', () => {
   expect(screen.getByText('YOUR AVG $300')).toBeTruthy();
   rerender(<Skyline {...base} size="compact" />);
   expect(screen.getByText('AVG $300')).toBeTruthy();
+  // The widest figure on the narrowest phone still says what it is, and ends inside the sheet.
+  for (const width of [320, 390, 559]) {
+    vi.spyOn(HTMLElement.prototype, 'clientWidth', 'get').mockReturnValue(width);
+    cleanup();
+    render(<Skyline {...base} size="compact" average={1000} />);
+    const tag = screen.getByText('AVG $1,000');
+    expect(Number(tag.getAttribute('x')) + Number(tag.getAttribute('textLength'))).toBeLessThanOrEqual(width - 2);
+  }
 });
 
 it('draws and plays nothing while it is hidden', () => {

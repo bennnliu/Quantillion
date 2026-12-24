@@ -5,7 +5,7 @@ import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { type GameState, initialState } from '../../state';
 import { heroHeight, RevealPanel } from './RevealPanel';
-import { aliasOf } from './verdict';
+import { aliasOf, beatsOf } from './verdict';
 
 // jsdom has no layout: the strokes and towers are looked at in the browser.
 vi.stubGlobal(
@@ -196,6 +196,14 @@ describe('verdict', () => {
     expect(heroHeight(288, 224)).toBeGreaterThan(150);
     expect(heroHeight(288, 60)).toBe(128);
     expect(heroHeight(0, 0)).toBe(0);
+  });
+
+  it('shows no figure before the tier is named', () => {
+    for (const tier of ['consensus', 'edge', 'darkpool', 'fattail'] as const) {
+      const { countA, countB, name, line, end } = beatsOf(tier);
+      expect([countA, line]).toEqual([name, name]);
+      expect(countB).toBeLessThan(end);
+    }
   });
 
   it('never counts from a lonely $0', () => {

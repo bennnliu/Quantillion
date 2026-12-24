@@ -82,7 +82,7 @@ function message({ game, actions }: Props): StatusLineProps {
         children: (
           <span key="suggest">
             Did you mean <strong>{display}</strong>?{' '}
-            <span className={long ? 'visually-hidden' : undefined}>Press Enter to confirm, or keep typing.</span>
+            <span className={long ? 'visually-hidden' : 'only-keys'}>Press Enter to confirm, or keep typing.</span>
           </span>
         ),
         short: (

@@ -12,7 +12,7 @@ import type { TowerHeroProps } from './types';
 import { useBuild } from './useBuild';
 
 /** Width of the axis: a tick and "$1,000". */
-const AXIS = 56;
+const AXIS = 64;
 /** Where the tower stands in its box, as a share of the plot, and the ground above the lower edge. */
 const CENTRE = 0.78;
 const GROUND = 18;
@@ -77,7 +77,7 @@ export function TowerHero(p: TowerHeroProps) {
   });
 
   const levels = [...SCORING_TIER_IDS].reverse().map((id) => TIERS[id].profit);
-  const ys = spread(levels.map((b) => ({ y: gy - b * u, gap: 12 })));
+  const ys = spread(levels.map((b) => ({ y: gy - b * u, gap: 13 })));
   const ft = p.tier === 'fattail';
   const tm = ft ? [T.ftCrossA, T.ftCrossB, T.ftCrossC, T.ftCrossD] : [T.crossA, T.crossB, T.crossC, T.crossD];
   const ry = gy + g.roofY;
@@ -109,7 +109,7 @@ export function TowerHero(p: TowerHeroProps) {
           aria-label={`${def.name}, ${formatMoney(def.profit)}. ${def.structure}, ${def.floors} floors.`}
           style={{ position: 'absolute', inset: 0, overflow: 'visible' }}
         >
-          <g fontFamily={MONO} fontSize={11}>
+          <g fontFamily={MONO} fontSize={13}>
             <path d={`M${ax} ${gy + 6}V${y100 - 10}`} stroke={RULE} />
             <path d={levels.map((b) => `M${ax - 4} ${gy - b * u}H${ax + 4}`).join('')} stroke={INK} strokeWidth={1.1} />
             <path
@@ -123,7 +123,7 @@ export function TowerHero(p: TowerHeroProps) {
               <text
                 key={b}
                 x={ax + 14}
-                y={ys[i]! + 3.8}
+                y={ys[i]! + 4.4}
                 fill={b === def.profit ? INK : INK3}
                 fontWeight={b === def.profit ? 600 : 400}
               >
@@ -149,8 +149,8 @@ export function TowerHero(p: TowerHeroProps) {
           {def.profit > 0 && (
             <g data-k="cross" data-a={tm[0]} data-b={tm[1]} data-c={tm[2]} data-d={tm[3]} visibility="hidden">
               <path d={`M6 ${ry}H${ax}`} stroke={BLUE} strokeWidth={1.1} strokeDasharray="5 3" />
-              <path d={`M${ax} ${ry}l9 -9h47v18h-47z`} fill={BLUE} />
-              <text x={ax + 13} y={ry + 4} fontFamily={MONO} fontSize={12} fontWeight={600} fill="#FFFDF8">
+              <path d={`M${ax} ${ry}l9 -9h54v18h-54z`} fill={BLUE} />
+              <text x={ax + 13} y={ry + 4} fontFamily={MONO} fontSize={13} fontWeight={600} fill="#FFFDF8">
                 {formatMoney(def.profit)}
               </text>
             </g>

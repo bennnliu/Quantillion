@@ -269,10 +269,10 @@
   text-align: left;
 }
 
-/* Beside a small drawing the clock takes two lines. */
+/* Beside a small drawing the clock takes two lines, and the line above it closes up to stay on one. */
 @media (max-width: 719.98px) {
   [data-split] .landing-same {
-    display: none;
+    letter-spacing: -0.03em;
   }
   [data-split] .landing-reset {
     letter-spacing: -0.06em;

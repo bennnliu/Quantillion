@@ -50,10 +50,17 @@ const SIZES = FULL ? HEIGHTS.flatMap((h) => WIDTHS.map((w) => [w, h] as const)) 
 test.use({ contextOptions: { reducedMotion: 'reduce' } });
 
 for (const name of Object.keys(STATES)) {
-  for (const spacing of [false, true]) {
-    test(`15. ${name}${spacing ? ', text spacing' : ''}`, async ({ page }) => {
+  // The drawing with the longest names under it, once more with wider letters.
+  const variants = [
+    '',
+    'text spacing',
+    ...(/^(results|results-mixed|reveal-fattail)$/.test(name) ? ['wide letters'] : []),
+  ];
+  for (const variant of variants) {
+    const spacing = variant === 'text spacing';
+    test(`15. ${name}${variant && `, ${variant}`}`, async ({ page }) => {
       test.setTimeout(FULL ? 1_800_000 : 60_000);
-      await enter(page, name, { spacing });
+      await enter(page, name, { spacing, rounded: variant === 'wide letters' });
       const found: string[] = [];
       for (const [width, height] of spacing && !FULL ? SPACED : SIZES) {
         await resize(page, width, height);
@@ -67,7 +74,9 @@ for (const name of Object.keys(STATES)) {
         found.push(...problems.map((p) => `${width}x${height} ${p}`));
         if (SHOTS && problems.length) {
           mkdirSync(SHOTS, { recursive: true });
-          await page.screenshot({ path: `${SHOTS}/${name}${spacing ? '-spacing' : ''}-${width}x${height}.png` });
+          await page.screenshot({
+            path: `${SHOTS}/${name}${variant && `-${variant.replace(' ', '-')}`}-${width}x${height}.png`,
+          });
         }
       }
       expect(found).toEqual([]);
