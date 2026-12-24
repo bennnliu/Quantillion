@@ -75,6 +75,60 @@ export function spread(items: readonly LabelIn[]): number[] {
   return out;
 }
 
+/** `spread`, but nothing sinks past `floor`: labels near the ground stack upwards instead. */
+export function spreadAbove(items: readonly LabelIn[], floor: LabelIn): number[] {
+  const out = spread(items);
+  const order = items.map((_, i) => i).sort((a, b) => out[a]! - out[b]! || a - b);
+  let below = floor;
+  for (let k = order.length - 1; k >= 0; k--) {
+    const i = order[k]!;
+    const gap = items[i]!.gap;
+    out[i] = Math.min(out[i]!, below.y - (below.gap + gap) / 2);
+    below = { y: out[i]!, gap };
+  }
+  return out;
+}
+
+export interface Box {
+  x0: number;
+  x1: number;
+  y0: number;
+  y1: number;
+}
+export const hits = (a: Box, b: Box, pad = 0) =>
+  a.x0 < b.x1 + pad && b.x0 < a.x1 + pad && a.y0 < b.y1 + pad && b.y0 < a.y1 + pad;
+
+/** What is left of the span a..b at height y once every box near it is taken out. */
+export function lineAround(a: number, b: number, y: number, boxes: readonly Box[], pad = 5): Array<[number, number]> {
+  const cuts = boxes
+    .filter((q) => y > q.y0 - 4 && y < q.y1 + 3)
+    .map((q) => [q.x0 - pad, q.x1 + pad] as const)
+    .sort((p, q) => p[0] - q[0]);
+  const out: Array<[number, number]> = [];
+  let x = a;
+  for (const [p, q] of cuts) {
+    if (p - x > 6) out.push([x, p]);
+    x = Math.max(x, q);
+  }
+  if (b - x > 2) out.push([x, b]);
+  return out;
+}
+
+/** Caption on at most two lines of `max` characters, broken at spaces or inside a very long word. Only line two is cut. */
+export function wrapCaption(s: string, max: number): string[] {
+  const words = s.trim().split(/\s+/);
+  let first = words.shift() ?? '';
+  const chars = [...first];
+  if (chars.length > max) {
+    first = `${chars.slice(0, max - 1).join('')}-`;
+    words.unshift(chars.slice(max - 1).join(''));
+    return [first, shortCaption(words.join(' '), max)];
+  }
+  while (words.length && [...first].length + 1 + [...words[0]!].length <= max) first += ` ${words.shift()}`;
+  if (!words.length) return [first];
+  return [first, shortCaption(words.join(' '), max)];
+}
+
 export function shortCaption(s: string, max = 16): string {
   const c = [...s.trim()];
   return c.length <= max

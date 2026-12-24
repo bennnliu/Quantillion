@@ -1,4 +1,4 @@
-import type { TierId } from '@quantillion/shared';
+import { TIERS, type TierId } from '@quantillion/shared';
 
 export const INK = '#132238';
 export const INK2 = '#48586E';
@@ -18,9 +18,20 @@ export const HAND = "'Architects Daughter', 'Bradley Hand', cursive";
 export const ACCENT: Record<TierId, readonly [string, string]> = {
   none: ['#C9CFD6', '#C9CFD6'],
   consensus: ['#8FD0E4', '#A9B4E2'],
-  crowded: ['#A8C3D2', '#C2B8CC'],
+  crowded: ['#DDC9A2', '#B4B2C6'],
   offindex: ['#4FC4DE', '#6C8FE0'],
   edge: ['#24B2DA', '#3A48C8'],
   darkpool: ['#1C86C9', '#2B2A86'],
   fattail: ['#1F78D2', '#8A3FA6'],
+};
+
+/** Glass pigments, light to deep. Crowded Trade is mixed with buff here: plain grey reads as switched off. */
+export const PIGMENT: Record<TierId, readonly [string, string]> = {
+  none: TIERS.none.wash,
+  consensus: TIERS.consensus.wash,
+  crowded: ['#EDE3D0', '#CFBA9C'],
+  offindex: TIERS.offindex.wash,
+  edge: TIERS.edge.wash,
+  darkpool: TIERS.darkpool.wash,
+  fattail: TIERS.fattail.wash,
 };

@@ -1,7 +1,9 @@
 import { SCORING_TIER_IDS, TIER_IDS, TIERS } from '@quantillion/shared';
 import { describe, expect, it } from 'vitest';
-import { PANE_DARK, PANE_LIT, SPIRE_BPS, towerGeometry } from './geometry';
-import { FRAME_BPS, shortCaption, skylineLayout, spread } from './layout';
+import { DRY_SHARE, PANE_DARK, PANE_DRY, PANE_LIT, SPIRE_BPS, towerGeometry } from './geometry';
+import { axisLabels } from './Axis';
+import { placeLabels } from './labels';
+import { FRAME_BPS, hits, lineAround, shortCaption, skylineLayout, spread, wrapCaption } from './layout';
 import { specimenTowers } from './Skyline';
 import { ease, inkWindow, revealMs, T } from './timeline';
 
@@ -60,6 +62,29 @@ describe('tower geometry', () => {
     expect(make('none').glazing).toHaveLength(0);
   });
 
+  it('leaves about one pane in eight as paper, and more of them in the upper half', () => {
+    let up = 0;
+    let all = 0;
+    for (const tier of ['offindex', 'edge', 'darkpool', 'fattail'] as const)
+      for (let s = 0; s < 40; s++) {
+        const g = make(tier, (s * 0x9e3779b).toString(16));
+        const kinds = g.glazing.flatMap((z) => z.kind);
+        const dry = kinds.filter((k) => k === PANE_DRY).length;
+        expect(Math.abs(dry / kinds.length - DRY_SHARE)).toBeLessThan(0.03);
+        for (const z of g.glazing)
+          z.kind.forEach((k, i) => {
+            if (k !== PANE_DRY) return;
+            all++;
+            if (z.mass.f0 + Math.floor(i / z.mass.bays) >= g.storeys / 2) up++;
+          });
+      }
+    expect(up / all).toBeGreaterThan(0.5);
+  });
+
+  it('stops the scaffold clear of the 30 datum', () => {
+    for (const seed of SEEDS) expect(-make('crowded', seed).topY / 3.2).toBeLessThan(29);
+  });
+
   it('keeps the identity cues', () => {
     for (const seed of SEEDS) {
       const kinds = make('darkpool', seed).glazing.flatMap((z) => z.kind);
@@ -108,6 +133,55 @@ describe('layout', () => {
     ]);
     expect(ys).toEqual([-3.5, 8.5, 100]);
   });
+  it('never lets labels touch, on the roofs or on the axis', () => {
+    const ids = SCORING_TIER_IDS;
+    for (const [size, w, h] of [
+      ['full', 1200, 488],
+      ['full', 704, 300],
+      ['full', 768, 300],
+      ['compact', 390, 200],
+      ['compact', 320, 200],
+    ] as const) {
+      const l = skylineLayout(size, w, h);
+      for (let k = 0; k < 120; k++) {
+        // At most one Fat Tail, as in the game.
+        const jackpot = k % 8;
+        const geos = l.cx.map((_, i) =>
+          towerGeometry({
+            tier: i === jackpot ? 'fattail' : ids[(k * 7 + i * (1 + (k % 5))) % 5]!,
+            seed: `${k}${i}`,
+            u: l.u,
+            pitch: l.P,
+            lod: l.lod,
+          }),
+        );
+        const { boxes } = placeLabels(l, geos);
+        for (let i = 1; i < boxes.length; i++) expect(hits(boxes[i - 1]!, boxes[i]!), `${size} ${w} ${k}`).toBe(false);
+      }
+      for (let avg = 0; avg <= 100; avg += 1) {
+        const ys = axisLabels(l, avg);
+        const tag = ys.pop()!;
+        for (let i = 1; i < ys.length; i++) expect(ys[i]! - ys[i - 1]!).toBeGreaterThanOrEqual(12);
+        for (const y of ys) expect(Math.abs(y - tag)).toBeGreaterThanOrEqual(14);
+        expect(tag).toBeLessThanOrEqual(l.groundY - 14);
+      }
+    }
+  });
+  it('breaks a line around boxes', () => {
+    const box = (x0: number, x1: number) => ({ x0, x1, y0: 0, y1: 10 });
+    expect(lineAround(0, 100, 5, [box(60, 70), box(20, 30)], 5)).toEqual([
+      [0, 15],
+      [35, 55],
+      [75, 100],
+    ]);
+    expect(lineAround(0, 100, 50, [box(20, 30)])).toEqual([[0, 100]]);
+  });
+  it('wraps captions on two lines and cuts only the second', () => {
+    expect(wrapCaption('Tristan da Cunha', 21)).toEqual(['Tristan da Cunha']);
+    expect(wrapCaption('Tristan da Cunha', 11)).toEqual(['Tristan da', 'Cunha']);
+    expect(wrapCaption('Counterparty risk', 11)).toEqual(['Counterpar-', 'ty risk']);
+    expect(wrapCaption('Democratic Republic of the Congo', 11)[1]!.length).toBeLessThanOrEqual(11);
+  });
   it('shortens captions', () => {
     expect(shortCaption('Tristan da Cunha dollar')).toBe('Tristan da Cunh…');
     expect(shortCaption('Gold')).toBe('Gold');
@@ -124,6 +198,9 @@ describe('timeline', () => {
         expect(b).toBeLessThanOrEqual(revealMs(tier));
       }
     }
+    expect(T.countB).toBeLessThanOrEqual(T.nameA);
+    expect(T.ftCountB).toBeLessThanOrEqual(T.ftNameA);
+    expect(Math.max(T.crossD - T.end, T.ftCrossD - T.ftEnd)).toBeLessThan(0);
     expect(T.end).toBeLessThanOrEqual(1800);
     expect(T.ftEnd).toBeLessThanOrEqual(2800);
     expect(T.specimenEnd).toBeLessThanOrEqual(1600);

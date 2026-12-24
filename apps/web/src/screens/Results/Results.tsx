@@ -67,7 +67,7 @@ export function Results({ game, actions }: ResultsProps) {
       ) : null}
       {practice ? (
         <p className="t-scope results__note">Practice sheets do not count toward today’s result.</p>
-      ) : game.alreadyPlayed ? (
+      ) : game.alreadyPlayed && !game.newDay ? (
         <p className="t-scope results__note">You have filled today’s sheet.</p>
       ) : null}
     </div>

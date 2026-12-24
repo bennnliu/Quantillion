@@ -1,0 +1,79 @@
+import { expect, QUICK, test } from '../helpers/test';
+
+test.use({ serverOptions: { ...QUICK, countdownMs: 2_500 } });
+
+test('5a. reload during the countdown keeps the start time', async ({ page, game }) => {
+  await game.openLanding();
+  await page.keyboard.press('Enter');
+  await expect(page.getByText(/clock starts in/i)).toBeVisible();
+  const before = (await game.session()).daily!.current!;
+  await page.reload();
+  await expect(page.getByText(/clock starts in/i)).toBeVisible();
+  await expect(game.input).toBeFocused();
+  expect((await game.session()).daily!.current).toMatchObject({
+    startsAt: before.startsAt,
+    deadlineAt: before.deadlineAt,
+  });
+  await game.running(0);
+});
+
+test('5b. reload while answering: the clock runs on from the server deadline', async ({ page, game }) => {
+  await game.begin();
+  await page.waitForTimeout(1_500);
+  const { deadlineAt } = (await game.session()).daily!.current!;
+  await page.reload();
+  await game.running(0);
+  await expect(game.input).toBeFocused();
+  const after = await game.session();
+  expect(after.daily!.current!.deadlineAt).toBe(deadlineAt);
+  const left = (deadlineAt - after.serverNow) / 1000;
+  const shown = Number.parseInt(await page.getByText(/^\d+ s$/).innerText(), 10);
+  expect(Math.abs(shown - left)).toBeLessThan(1.6);
+  expect(shown).toBeLessThanOrEqual(24);
+  await game.say('Red');
+  await game.expectVerdict('Consensus', 'Red', 10);
+});
+
+test('5c. reload on the verdict and between rounds', async ({ page, game }) => {
+  await game.begin();
+  await game.say('Magenta');
+  await game.expectVerdict('Edge', 'Magenta', 60);
+  await page.reload();
+  await game.expectVerdict('Edge', 'Magenta', 60);
+  await expect(game.nextButton).toBeFocused();
+  // Between rounds there is no clock.
+  await page.waitForTimeout(500);
+  expect((await game.session()).daily!.phase).toBe('idle');
+  await game.advance();
+  await game.running(1);
+  expect((await game.session()).daily!.total).toBe(60);
+});
+
+test('5d. reload on the results', async ({ page, game }) => {
+  await game.seed(['Red', 'Rust', 'UBS', 'Zeta', 'Hafnium', 'Medlar', null]);
+  await game.open();
+  await expect(game.complete).toBeVisible();
+  await page.reload();
+  await expect(game.complete).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Contrarian' })).toBeVisible();
+  await expect(page.getByRole('table').getByRole('row')).toHaveCount(8);
+});
+
+test('5e. two tabs follow the same server', async ({ page, game, context, problems }) => {
+  // The tab that loses the race is told so with a 409 and redraws.
+  problems.allow(/409/);
+  await game.begin();
+  const other = await context.newPage();
+  await other.goto('/');
+  await expect(other.getByRole('textbox', { name: 'Name a colour.' })).toBeEditable();
+  await game.say('Red');
+  await game.expectVerdict('Consensus', 'Red', 10);
+  await other.keyboard.type('Magenta');
+  await other.keyboard.press('Enter');
+  const verdict = other.getByRole('region', { name: 'Result', exact: true });
+  await expect(verdict.getByRole('heading', { name: 'Consensus' })).toBeVisible();
+  expect((await game.session()).daily!.total).toBe(10);
+  await page.bringToFront();
+  await game.advance();
+  await game.running(1);
+});

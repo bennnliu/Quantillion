@@ -79,6 +79,16 @@ shot('zoom-pavilion', 'view=skyline&set=a', {
   clip: { x: 125, y: 660, width: 180, height: 95 },
   wait: 1500,
 });
+shot('skyline-low-average', 'view=skyline&set=d');
+shot('skyline-last-plot', 'view=skyline&set=e');
+shot('skyline-768-e', 'view=skyline&set=e&h=300', { w: 768, h: 620 });
+shot('skyline-768-d', 'view=skyline&set=d&h=300', { w: 768, h: 620 });
+shot('skyline-compact-390-e', 'view=skyline&set=e&size=compact&h=230', { w: 390, h: 250, dpr: 2 });
+shot('skyline-compact-390-d', 'view=skyline&set=d&size=compact&h=200', { w: 390, h: 220, dpr: 2 });
+shot('average-sweep', 'view=skyline&set=e&sweep&t=480');
+shot('specimen-mini', 'view=landing&size=mini&h=56&t=99999', { w: 390, h: 200, dpr: 3 });
+shot('specimen-compact', 'view=landing&size=compact&h=230&t=99999', { w: 390, h: 400, dpr: 2 });
+shot('zoom-glass', 'view=skyline&set=b', { dpr: 3, clip: { x: 290, y: 400, width: 440, height: 345 }, wait: 1500 });
 shot('landing-specimen', 'view=landing&t=99999');
 shot('paper-only', 'view=paper');
 

@@ -1,6 +1,7 @@
 import { SCORING_TIER_IDS, TIERS } from '@quantillion/shared';
 import { useMemo, useRef } from 'react';
 import { towerGeometry } from './geometry';
+import { labelOptions } from './labels';
 import { spread } from './layout';
 import { deviceRatio, paintRising, paintStatic, sizeCanvas } from './paintCanvas';
 import { Dimension, Ground, RoofLabel, TowerInk } from './parts';
@@ -100,7 +101,7 @@ export function TowerHero(p: TowerHeroProps) {
           </g>
           {!ft && (
             <path
-              d={`M${cx} ${ry + (g.topY - g.roofY) - 52}V${y100 - 8}`}
+              d={`M${cx} ${ry + (g.topY - g.roofY) - (g.tier === 'none' ? 80 : 52)}V${y100 - 8}`}
               stroke={PENCIL}
               strokeWidth={0.8}
               strokeDasharray="12 3 2 3"
@@ -110,8 +111,8 @@ export function TowerHero(p: TowerHeroProps) {
           <Ground x0={14} x1={ax} y={gy} lod={3} spots={`${cx - P * 0.2}`} />
           <g transform={`translate(${cx} ${gy})`}>
             <TowerInk g={g} />
-            <Dimension g={g} />
-            <RoofLabel g={g} size="hero" />
+            <Dimension g={g} number />
+            <RoofLabel g={g} size="hero" at={labelOptions(g, 'hero')[0]!} />
           </g>
           {def.bps > 0 && (
             <g data-k="cross" data-a={tm[0]} data-b={tm[1]} data-c={tm[2]} data-d={tm[3]} visibility="hidden">

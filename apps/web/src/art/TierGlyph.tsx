@@ -1,6 +1,6 @@
-import { TIERS, type TierId } from '@quantillion/shared';
+import type { TierId } from '@quantillion/shared';
 import type { TierGlyphProps } from './types';
-import { INK } from './tokens';
+import { INK, PIGMENT } from './tokens';
 
 /** Silhouettes on a 32 x 32 grid, ground at y = 29. Heights follow the tiers but are not to scale. */
 const BODY: Record<TierId, string> = {
@@ -13,7 +13,7 @@ const BODY: Record<TierId, string> = {
   fattail: 'M14 7H18V11H20V15H22V24H25V29H7V24H10V15H12V11H14Z',
 };
 const LINES: Record<TierId, string> = {
-  none: 'M6 29H22L27 25H11ZM14.5 27H18.5',
+  none: 'M4.5 28.6H21.5L28 22.6H11Z',
   consensus: 'M2.5 20.5H27L30 18.5M2.5 22.4H27M9.5 22.5V29M15 22.5V29M20.5 22.5V29M26 22V29',
   crowded: 'M8 24.5H22M12.7 20V29M17.3 20V29M22 20V29',
   offindex: 'M8 18H22M8 21.6H22M8 25.2H22M12.7 14V29M17.3 14V29M22 14V29',
@@ -23,7 +23,6 @@ const LINES: Record<TierId, string> = {
 };
 
 export function TierGlyph({ tier, size, title }: TierGlyphProps) {
-  const d = TIERS[tier];
   const thin = Math.max(0.7, 32 / size) * 0.8;
   return (
     // biome-ignore lint/a11y/noSvgWithoutTitle: labelled by aria-label, or hidden.
@@ -39,7 +38,7 @@ export function TierGlyph({ tier, size, title }: TierGlyphProps) {
       {BODY[tier] && (
         <path
           d={BODY[tier]}
-          fill={d.wash[1]}
+          fill={PIGMENT[tier][1]}
           transform="translate(-.7 .5)"
           opacity={tier === 'consensus' || tier === 'crowded' ? 1 : 0.88}
         />
@@ -49,10 +48,11 @@ export function TierGlyph({ tier, size, title }: TierGlyphProps) {
       <path
         d={LINES[tier]}
         stroke={INK}
-        strokeWidth={thin * 0.8}
-        opacity={0.75}
-        strokeDasharray={tier === 'none' ? '3 2' : undefined}
+        strokeWidth={thin * (tier === 'none' ? 1.1 : 0.8)}
+        opacity={tier === 'none' ? 0.95 : 0.75}
       />
+      {/* A struck-out plot. */}
+      {tier === 'none' && <path d="M12 28L20.5 23.2M12.5 23.2L20 28" stroke={INK} strokeWidth={thin * 1.1} />}
       {tier === 'crowded' && (
         <path
           d="M8 20V6M15 20V6M22 20V6M6 8.5H24M6 14H24M8 20L15 14L22 20M8 14L15 8.5L22 14"

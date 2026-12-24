@@ -16,8 +16,11 @@ export const T = {
   dimB: 1400,
   crossA: 1250,
   crossB: 1400,
-  crossC: 1620,
-  crossD: 1800,
+  crossC: 1500,
+  crossD: 1680,
+  // The figure climbs first; the tier is named only when it has stopped.
+  countA: 1050,
+  countB: 1390,
   avgA: 1300,
   avgB: 1600,
   nameA: 1400,
@@ -32,13 +35,17 @@ export const T = {
   litB: 2550,
   ftCrossA: 1950,
   ftCrossB: 2100,
-  ftCrossC: 2550,
-  ftCrossD: 2800,
+  ftCrossC: 2300,
+  ftCrossD: 2500,
+  ftCountA: 1600,
+  ftCountB: 2040,
   ftNameA: 2050,
   ftNameB: 2500,
   ftEnd: 2800,
   noneEnd: 400,
   fade: 150,
+  /** The average line drawn across the finished sheet (results). */
+  avgDraw: 950,
   specimenEnd: 1550,
 } as const;
 

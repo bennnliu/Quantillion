@@ -1,8 +1,7 @@
-import { TIERS } from '@quantillion/shared';
-import { PANE_DARK, PANE_DRY, PANE_LIT, pavSlab, type TowerGeometry } from './geometry';
+import { PANE_DARK, PANE_DRY, PANE_LIT, PANE_NORMAL, pavSlab, type TowerGeometry } from './geometry';
 import { N, fields } from './noise';
 import { clamp, mulberry32, range, seedNumber, stream } from './rng';
-import { ACCENT, PAPER_RGB } from './tokens';
+import { ACCENT, PAPER_RGB, PIGMENT } from './tokens';
 
 /**
  * Watercolour by subtractive mixing. Every pixel accumulates pigment density from an underwash,
@@ -45,18 +44,18 @@ function makeCanvas(w: number, h: number): HTMLCanvasElement {
 /** Strength of the two washes and the panes, by tier order. */
 const DEPTH: Record<string, { under: number; glaze: number; pane: number }> = {
   consensus: { under: 0.62, glaze: 0.7, pane: 1.5 },
-  crowded: { under: 0.6, glaze: 0.7, pane: 1.7 },
-  offindex: { under: 0.5, glaze: 0.56, pane: 1.5 },
-  edge: { under: 0.33, glaze: 0.52, pane: 1.35 },
-  darkpool: { under: 0.24, glaze: 0.42, pane: 1.36 },
-  fattail: { under: 0.22, glaze: 0.38, pane: 1.34 },
+  crowded: { under: 0.45, glaze: 0.42, pane: 1.05 },
+  offindex: { under: 0.5, glaze: 0.72, pane: 1.25 },
+  edge: { under: 0.35, glaze: 0.72, pane: 1.1 },
+  darkpool: { under: 0.26, glaze: 0.6, pane: 1.14 },
+  fattail: { under: 0.24, glaze: 0.56, pane: 1.12 },
 };
 
 export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
   if (!g.glazing.length) return null;
   const { tier, lod, u } = g;
   const r = stream(g.seed, 4);
-  const pad = lod === 1 ? 10 : 34;
+  const pad = lod === 1 ? 10 : 42;
   const drop = lod === 1 ? 4 : 26;
   const left = Math.floor(g.left - pad);
   const top = Math.floor(g.roofY - pad);
@@ -73,9 +72,8 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
   const E = lut();
   const ES = EXP_N / EXP_MAX;
 
-  const def = TIERS[tier];
-  const c0 = lnT(def.wash[0]);
-  const c1 = lnT(def.wash[1]);
+  const c0 = lnT(PIGMENT[tier][0]);
+  const c1 = lnT(PIGMENT[tier][1]);
   const k0 = lnT(ACCENT[tier][0]);
   const k1 = lnT(ACCENT[tier][1]);
   const shade = lnT('#5B7FA6');
@@ -100,14 +98,59 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
     ry: Math.max(26, H * 0.3),
   };
 
-  // Where the paint got away: one or two loose lobes leaving the outline.
-  const lobes = Array.from({ length: mini ? 1 : 3 }, (_, i) => {
-    const s = i === 0 ? r() < 0.5 : r() < 0.5;
+  // Where the paint got away. Number, side, size and hue all vary: some towers barely leak, some flood one corner.
+  const W2 = (g.right - g.left) / 2;
+  const mid = (g.right + g.left) / 2;
+  const crownM = g.masses[g.masses.length - 1]!;
+  const lobes = Array.from({ length: mini ? 1 : 1 + Math.floor(r() * 4) }, (_, i) => {
+    const q = r();
+    // Big ones are rare and thin; small ones are common and dark.
+    const big = i === 0 ? range(r, 0.45, 1) : r() ** 2.2;
+    const at =
+      q < 0.36
+        ? { x: g.left, y: -H * range(r, 0.06, 0.9) }
+        : q < 0.72
+          ? { x: g.right, y: -H * range(r, 0.06, 0.9) }
+          : q < 0.86
+            ? { x: r() < 0.5 ? crownM.x0 : crownM.x1 + crownM.dx, y: -H }
+            : { x: mid + W2 * range(r, -0.9, 0.9), y: 2 };
     return {
-      x: s ? g.right : g.left,
-      y: -H * range(r, 0.12, 0.98),
-      ry: loose * range(r, 12, 34) + H * 0.05,
-      amp: loose * range(r, 9, 21) * (i === 2 ? 0.6 : 1),
+      ...at,
+      rx: loose * range(r, 18, 40),
+      ry: loose * (7 + 30 * big) + H * 0.05 * r(),
+      amp: loose * (5 + 19 * big) * range(r, 0.8, 1.15),
+      tint: Math.floor(r() * 3),
+      thin: 1 - 0.45 * big,
+    };
+  });
+  // The brush leaned one way: that side is flooded, the other stops short of the ink.
+  const lean = range(r, 2, 5) * (r() < 0.5 ? -1 : 1) * loose;
+  // Long strips just inside the outline that were never painted.
+  const bare = Array.from({ length: mini ? 0 : 2 + Math.floor(r() * 2) }, (_, i) => {
+    const m =
+      g.masses[Math.min(g.masses.length - 1, i === 0 ? Math.min(1, g.masses.length - 1) : Math.floor(r() * 3))]!;
+    const y0 = m.f0 * 5 * u;
+    const y1 = m.f1 * 5 * u;
+    return {
+      m,
+      left: r() < 0.6,
+      y: -range(r, y0 + (y1 - y0) * 0.35, y1),
+      ry: Math.max(9, (y1 - y0) * range(r, 0.16, 0.38)),
+      w: range(r, 3, 6) * loose,
+    };
+  });
+  // Wet drops that spread across the frames: they ignore every line.
+  const wet = Array.from({ length: mini ? 0 : 2 + Math.floor(r() * 2 + H / 130) }, () => {
+    const m = g.masses[Math.floor(r() * g.masses.length)]!;
+    const sz = loose * range(r, 14, 32);
+    return {
+      x: range(r, m.x0, m.x1),
+      y: -range(r, m.f0, m.f1) * 5 * u,
+      rx: sz,
+      ry: sz * range(r, 0.8, 1.7),
+      // A backrun pushes pigment to its rim and leaves the middle pale.
+      back: r() < 0.4,
+      tint: r() < 0.5 ? 0 : 1,
     };
   });
   // One raking band of light across the glass, and the city opposite reflected in the lower floors.
@@ -121,7 +164,7 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
   const gs = g.glazing.map((gl, gi) => {
     const m = gl.mass;
     // Pavilion glass starts under the slab roof.
-    const y1 = -m.f1 * 5 * u + (tier === 'consensus' ? pavSlab(5 * u) : 0);
+    const y1 = -m.f1 * 5 * u + (tier === 'consensus' ? (mini ? m.dy : pavSlab(5 * u)) : 0);
     return {
       gl,
       care: care[gi]!,
@@ -159,9 +202,10 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
       let d = 1e3;
       let pane = 0;
       let tone = 0;
-      let isLit = 0;
       let side = 0;
       let slabHere = 0;
+      // How wet this spot got: 1 painted, near 0 bare paper.
+      let wash = 1;
       for (let q = 0; q < gs.length; q++) {
         const m = gs[q]!;
         const cx = (m.x0 + m.x1) / 2;
@@ -189,18 +233,29 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
           const rowTop = m.y0 - (fl + 1) * sh;
           const inY = fy - Math.max(rowTop + (rowTop < m.y1 - 0.1 ? 0 : m.gl.slab), m.y1);
           const botY = m.y0 - fl * sh - fy;
-          let e = inX - 0.55;
-          const e2 = m.bw - inX - 0.75;
-          if (e2 < e) e = e2;
-          if (inY < e) e = inY;
-          if (botY - 0.2 < e) e = botY - 0.2;
           const id = fl * m.bays + col;
+          const br = m.gl.brush[id]!;
+          // Runs: the frame between two wet panes is flooded.
+          let e = col > 0 && m.gl.brush[id - 1]!.right ? 4 : inX - 0.55;
+          const e2 = br.right ? 4 : m.bw - inX - 0.75;
+          if (e2 < e) e = e2;
+          if (inY < e) e = br.up ? Math.max(inY, 1.2) : inY;
+          if (botY - 0.2 < e) e = botY - 0.2;
           e += (c - 0.5) * 2.2 + (a - 0.5) * 1.6 + (mini ? 0.4 : m.care[id]!);
-          const kind = m.gl.kind[id]!;
+          if (br.cut && !mini) {
+            const k = br.cut[0] * inX + br.cut[1] * inY + br.cut[2] + (c - 0.5) * 3.2 + (a - 0.5) * 4.5 * loose;
+            if (k < 1) wash = Math.min(wash, k < 0 ? 0.26 : 0.26 + 0.74 * k);
+            if (k < e) e = k;
+          }
+          // Three storeys at 6 px: one white pane would empty the building.
+          const kind = mini && tier === 'crowded' ? PANE_NORMAL : m.gl.kind[id]!;
           const tn = m.gl.tone[id]!;
           if (e > 0) {
             const cover = e > 0.8 ? 1 : e / 0.8;
-            const dry = kind === PANE_DRY ? 0.12 : 1;
+            // Near-white panes keep a breath of colour at the foot.
+            const dry = kind === PANE_DRY ? 0.05 + 0.1 * clamp(inY / sh - 0.45, 0, 1) : 1;
+            // The Fat Tail glows through its pale panes; bare white would look like a hole.
+            if (kind === PANE_DRY) wash = Math.min(wash, 1 - (tier === 'fattail' ? 0.5 : 0.86) * cover);
             // Each pane is its own little graded puddle, darker at the rim and toward one end.
             const rim = e < 1.6 ? 0.16 * (1.6 - e) : 0;
             const hgt = sh - m.gl.slab;
@@ -210,12 +265,21 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
             if (kind === PANE_DARK) {
               pane *= 1.22;
               tone = Math.min(1, tn + 0.25);
-            } else if (kind === PANE_LIT) {
-              isLit = cover;
-              pane = 0;
             }
             if (groundOpen && fl === 0 && m.gl.mass.f0 === 0) pane *= 1.25;
           } else slabHere = 1;
+        }
+        for (let k = 0; k < bare.length; k++) {
+          const o = bare[k]!;
+          if (o.m !== m.gl.mass) continue;
+          const v = (y - o.y) / o.ry;
+          const into = o.left ? wx - (b - 0.5) * 5 - m.x0 : m.x1 - wx + (b - 0.5) * 5;
+          const lim = o.w * (1 - v * v) * (0.55 + 0.9 * c);
+          if (v * v < 1 && into > -20 && into < lim && fx < m.x1) {
+            const f = clamp((lim - into) / 0.9, 0, 1);
+            wash = Math.min(wash, 1 - 0.92 * f);
+            pane *= 1 - 0.95 * f;
+          }
         }
         if (fx > m.x1 && fx < m.x1 + m.dx) {
           const st = (fx - m.x1) / m.dx;
@@ -225,13 +289,23 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
       }
 
       // Underwash: loose, spreads past the ink in places and stops short in others.
-      let spread = (-4.5 + 13 * (b * 0.6 + a * 0.4)) * loose;
+      let spread = (-5 + 12 * (b * 0.6 + a * 0.4)) * loose + clamp((x - mid) / W2, -1, 1) * lean;
+      let tint0 = 0;
+      let tint1 = 0;
+      let thin = 1;
       for (let q = 0; q < lobes.length; q++) {
         const o = lobes[q]!;
         const ly = (y - o.y) / o.ry;
-        const lx = (x - o.x) / (40 * loose);
+        const lx = (x - o.x) / o.rx;
         const v = ly * ly + lx * lx;
-        if (v < 1) spread += o.amp * (1 - v) * (0.35 + b);
+        if (v < 1) {
+          spread += o.amp * (1 - v) * (0.35 + b);
+          if (d > -2) {
+            if (o.tint === 0) tint0 = Math.max(tint0, 1 - v);
+            else if (o.tint === 1) tint1 = Math.max(tint1, 1 - v);
+            thin = Math.min(thin, o.thin + v * (1 - o.thin));
+          }
+        }
       }
       const du = d - spread + (gr - 0.5) * 1.1;
       let dens = 0;
@@ -263,6 +337,25 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
         dens += pane * D.pane * cloud;
       }
       if (slabHere && dens > 0) dens *= 0.62;
+      if (d > 0) dens *= thin;
+      dens *= wash;
+      if (d < 3) {
+        for (let q = 0; q < wet.length; q++) {
+          const o = wet[q]!;
+          const ex = (x + (a - 0.5) * 22 * loose - o.x) / o.rx;
+          const ey = (y + (b - 0.5) * 22 * loose - o.y) / o.ry;
+          const v = 1 - ex * ex - ey * ey + (c - 0.5) * 0.16;
+          if (v <= 0) continue;
+          const rim = Math.exp(-v * 15);
+          const k = wash < 0.5 ? 0.35 : 1;
+          if (o.back) dens = dens * (1 - 0.42 * Math.min(1, v * 5)) + 0.5 * rim * k;
+          else {
+            dens += (0.2 + 0.22 * v + 0.42 * rim) * k * Math.min(1, v * 12);
+            if (o.tint) tint1 = Math.max(tint1, 0.6);
+            else tint0 = Math.max(tint0, 0.6);
+          }
+        }
+      }
       let door = 0;
       if (po && x > po.x0 && x < po.x1 + 3.4 && y > -po.ht - 1.5 && y < 0.5) {
         const t = Math.min(3.6, (po.x1 - po.x0) * 0.17);
@@ -272,7 +365,7 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
         } else dens *= 0.1;
       }
       if (side) dens = dens * 0.62 + D.pane * 0.3;
-      if (dens <= 0.004 && !isLit) continue;
+      if (dens <= 0.004) continue;
       // Granulation settles in the tooth of the paper.
       dens *= 0.86 + 0.3 * gr;
       // Fade to nothing below ground: a wet reflection.
@@ -281,15 +374,14 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
       let t = 0.1 + 0.62 * tone + 0.42 * pool + (b - 0.5) * 0.7;
       t = t < 0 ? 0 : Math.min(t, 1);
       const kk = c * 0.35 + b * 0.65;
-      const s0 = a > 0.56 ? Math.min(0.75, (a - 0.56) * 4.2) : 0;
-      const s1 = kk < 0.42 ? Math.min(0.6, (0.42 - kk) * 4) : 0;
+      const s0 = Math.min(0.85, (a > 0.56 ? Math.min(0.75, (a - 0.56) * 4.2) : 0) + tint0 * 0.7);
+      const s1 = Math.min(0.85, (kk < 0.42 ? Math.min(0.6, (0.42 - kk) * 4) : 0) + tint1 * 0.7);
       const s = Math.max(1 - s0 - s1, 0);
+      if (mini && tier === 'consensus') dens = Math.max(dens, d < 0.5 ? 3 : dens);
       const o = (j * pw + i) * 4;
       let lr = (c0[0] + (c1[0] - c0[0]) * t) * s + k0[0] * s0 + k1[0] * s1;
       let lg = (c0[1] + (c1[1] - c0[1]) * t) * s + k0[1] * s0 + k1[1] * s1;
       let lb = (c0[2] + (c1[2] - c0[2]) * t) * s + k0[2] * s0 + k1[2] * s1;
-      // Lit panes stay dry here: they are switched on one by one, over the top (paintLit).
-      if (isLit) dens *= 0.08;
       if (door) {
         lr = shade[0];
         lg = shade[1];
@@ -321,7 +413,6 @@ function splatter(
   top: number,
   r: () => number,
 ) {
-  const def = TIERS[g.tier];
   ctx.save();
   ctx.scale(dpr, dpr);
   ctx.translate(-left, -top);
@@ -347,7 +438,7 @@ function splatter(
     const off = r() ** 1.7 * 28 + 2;
     const x = side ? g.right + off : g.left - off;
     const y = -H * range(r, 0.05, 1.02) - r() * 10;
-    ctx.fillStyle = r() < 0.3 ? ACCENT[g.tier][0] : def.wash[1];
+    ctx.fillStyle = r() < 0.3 ? ACCENT[g.tier][0] : PIGMENT[g.tier][1];
     ctx.globalAlpha = range(r, 0.25, 0.7);
     blob(ctx, x, y, 0.5 + r() ** 3 * 2, r);
   }
@@ -513,7 +604,7 @@ export function warmOne(gs: readonly TowerGeometry[], dpr: number): boolean {
   return false;
 }
 
-/** Warm windows, one at a time. `on(i, n)` is 0..1 for the i-th of n. */
+/** Warm windows, one at a time, over ordinary glass. `on(i, n)` is 0..1 for the i-th of n. */
 export function paintLit(ctx: CanvasRenderingContext2D, g: TowerGeometry, on: (i: number, n: number) => number) {
   if (g.tier !== 'fattail') return;
   const r = stream(g.seed, 7);
@@ -538,7 +629,7 @@ export function paintLit(ctx: CanvasRenderingContext2D, g: TowerGeometry, on: (i
     f.addColorStop(0.45, '#FFC857');
     f.addColorStop(deep ? 0 : 1, '#F5A83C');
     ctx.save();
-    ctx.globalAlpha *= 0.95 * a;
+    ctx.globalAlpha *= a;
     ctx.fillStyle = f;
     ctx.beginPath();
     ctx.moveTo(pts[0], pts[1]);

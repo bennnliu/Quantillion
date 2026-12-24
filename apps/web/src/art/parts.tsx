@@ -1,6 +1,7 @@
 import { TIERS, type TierId } from '@quantillion/shared';
 import { memo, useMemo } from 'react';
 import type { TowerGeometry } from './geometry';
+import type { LabelPlace, LabelSize } from './labels';
 import { Pen, type LineClass } from './pen';
 import { mulberry32, range } from './rng';
 import { inkWindow, T } from './timeline';
@@ -12,7 +13,7 @@ interface Stroke {
   o: number;
 }
 const PENS: Record<LineClass, Stroke> = {
-  C: { stroke: PENCIL, w: 0.6, o: 0.6 },
+  C: { stroke: PENCIL, w: 0.75, o: 0.78 },
   P: { stroke: '#3F6E9E', w: 0.8, o: 0.95 },
   S: { stroke: INK, w: 0.55, o: 0.5 },
   H: { stroke: INK, w: 0.5, o: 0.58 },
@@ -58,14 +59,14 @@ export const TowerInk = memo(function TowerInk({ g }: { g: TowerGeometry }) {
   );
 });
 
-/** Vertical dimension with 45-degree ticks; the number is the score. */
-export function Dimension({ g }: { g: TowerGeometry }) {
+/** Vertical dimension with 45-degree ticks. The hero writes the score on it. */
+export function Dimension({ g, number = false }: { g: TowerGeometry; number?: boolean }) {
   const bps = TIERS[g.tier].bps;
   const x = g.dimX;
   const y = g.roofY;
   if (!bps || g.lod === 1) return null;
   const mid = y / 2;
-  const showNum = -y >= 26;
+  const showNum = number && -y >= 26;
   const tick = (yy: number) => `M${x - 3} ${yy + 3}L${x + 3} ${yy - 3}`;
   return (
     <g data-k="fade" data-a={T.dimA} data-b={T.dimB}>
@@ -93,119 +94,84 @@ export function Dimension({ g }: { g: TowerGeometry }) {
   );
 }
 
-/** Tier name and score above the roof. */
-export function RoofLabel({ g, size }: { g: TowerGeometry; size: 'full' | 'compact' | 'hero' }) {
+/** Tier name and score above the roof. The name waits until the figure has stopped. */
+export function RoofLabel({ g, size, at }: { g: TowerGeometry; size: LabelSize; at: LabelPlace }) {
   const def = TIERS[g.tier];
   const ft = g.tier === 'fattail';
-  const a = ft ? T.ftNameA : g.tier === 'none' ? 200 : T.nameA;
-  const b = ft ? T.ftNameB : g.tier === 'none' ? 380 : T.nameB;
-  const timed = { 'data-k': 'fade', 'data-a': a, 'data-b': b } as const;
-  if (g.tier === 'none') {
-    if (size === 'compact') {
-      return (
+  const none = g.tier === 'none';
+  const a = none ? 200 : ft ? T.ftCountA : T.countA;
+  const b = none ? 380 : ft ? T.ftCountB : T.countB;
+  const appears = { 'data-k': 'fade', 'data-a': a, 'data-b': none ? b : a + 160 } as const;
+  const named = none
+    ? appears
+    : ({ 'data-k': 'fade', 'data-a': ft ? T.ftNameA : T.nameA, 'data-b': ft ? T.ftNameB : T.nameB } as const);
+  const count = none ? {} : ({ 'data-k': 'count', 'data-a': a, 'data-b': b, 'data-v': def.bps } as const);
+  const halo = ft
+    ? ({ ...HALO, stroke: '#FBEFF0', strokeWidth: 3, strokeOpacity: 0.55 } as const)
+    : ({ ...HALO, strokeWidth: 3.5 } as const);
+  if (size === 'compact') {
+    return (
+      <g {...appears}>
         <text
-          {...timed}
-          y={-17}
-          textAnchor="middle"
+          x={at.x}
+          y={at.y}
+          textAnchor={at.anchor}
           fontFamily={MONO}
           fontSize={12}
           fontWeight={600}
           fill={def.ink}
-          {...HALO}
+          {...halo}
+          {...count}
         >
-          0
-        </text>
-      );
-    }
-    // A small site board on two legs.
-    return (
-      <g {...timed}>
-        <path d="M-20 -21V-3M20 -21V-2" stroke={INK2} strokeWidth={0.9} />
-        <rect
-          x={-31}
-          y={-40}
-          width={62}
-          height={19}
-          fill={PAPER}
-          stroke={def.ink}
-          strokeWidth={1}
-          transform="rotate(-1.2)"
-        />
-        <text
-          y={-26.6}
-          textAnchor="middle"
-          fontFamily={MONO}
-          fontSize={11}
-          fontWeight={600}
-          fill={def.ink}
-          transform="rotate(-1.2)"
-        >
-          No Fill
-        </text>
-      </g>
-    );
-  }
-  if (size === 'compact') {
-    const y = ft ? g.roofY - 5 : g.topY - 5;
-    return (
-      <text
-        {...timed}
-        x={ft ? -7 : 0}
-        y={y}
-        textAnchor={ft ? 'end' : 'middle'}
-        fontFamily={MONO}
-        fontSize={12}
-        fontWeight={600}
-        fill={def.ink}
-        {...HALO}
-        strokeWidth={3}
-      >
-        {def.bps}
-      </text>
-    );
-  }
-  const big = size === 'hero' ? 30 : g.u >= 2.2 ? 22 : 19;
-  const count = { 'data-k': 'count', 'data-a': a, 'data-b': b, 'data-v': def.bps } as const;
-  const name = { fontFamily: MONO, fontSize: size === 'hero' ? 13 : 11, fontWeight: 600, fill: def.ink } as const;
-  const num = {
-    fontFamily: SERIF,
-    fontSize: big,
-    fontWeight: 500,
-    fill: INK,
-    style: { fontVariantNumeric: 'lining-nums' },
-  } as const;
-  if (ft) {
-    const x = -11;
-    const halo = {
-      paintOrder: 'stroke',
-      stroke: '#FBEFF0',
-      strokeWidth: 3,
-      strokeOpacity: 0.55,
-      strokeLinejoin: 'round',
-    } as const;
-    return (
-      <g {...timed} textAnchor="end">
-        <text x={x - 11 * g.u ** 0.5} y={g.roofY - (size === 'hero' ? 21 : 18)} {...num} {...halo} {...count}>
           {def.bps}
         </text>
-        <text x={x - 11 * g.u ** 0.5} y={g.roofY - 6} {...name} fill="#54298C" {...halo}>
-          {def.name}
-        </text>
       </g>
     );
   }
-  const y = g.topY - 6;
-  const words = g.pitch < 112 && def.name.length > 10 ? def.name.split(' ') : [def.name];
+  const lines = at.words.length;
   return (
-    <g {...timed} textAnchor="middle">
-      <text y={y - words.length * 12 - (size === 'hero' ? 3 : 0)} {...num} {...HALO} {...count}>
-        {def.bps}
-      </text>
-      {words.map((w, i) => (
-        <text key={w} y={y - (words.length - 1 - i) * 12} {...name} {...HALO} strokeWidth={7}>
-          {w}
+    <g textAnchor={at.anchor}>
+      <g {...appears}>
+        <text
+          x={at.x}
+          y={at.y - lines * 12 - (size === 'hero' && lines ? 3 : 0)}
+          fontFamily={SERIF}
+          fontSize={at.big}
+          fontWeight={500}
+          fill={INK}
+          style={{ fontVariantNumeric: 'lining-nums' }}
+          {...halo}
+          {...count}
+        >
+          {def.bps}
         </text>
-      ))}
+      </g>
+      <g {...named}>
+        {none && (
+          // A small site board on two legs.
+          <g transform="rotate(-1.2)" textAnchor="middle">
+            <path d="M-20 -21V-3M20 -21V-2" stroke={INK2} strokeWidth={0.9} />
+            <rect x={-31} y={-40} width={62} height={19} fill={PAPER} stroke={def.ink} strokeWidth={1} />
+            <text y={-26.6} fontFamily={MONO} fontSize={11} fontWeight={600} fill={def.ink}>
+              {def.name}
+            </text>
+          </g>
+        )}
+        {at.words.map((w, i) => (
+          <text
+            key={w}
+            x={at.x}
+            y={at.y - (lines - 1 - i) * 12}
+            fontFamily={MONO}
+            fontSize={size === 'hero' ? 13 : 11}
+            fontWeight={600}
+            fill={ft ? '#54298C' : def.ink}
+            {...halo}
+          >
+            {w}
+          </text>
+        ))}
+      </g>
     </g>
   );
 }
@@ -336,66 +302,6 @@ export const Ground = memo(function Ground({
       <path d={second} strokeWidth={0.6} opacity={0.5} />
       {earth && <path d={earth} strokeWidth={0.6} opacity={0.55} />}
     </g>
-  );
-});
-
-/** Scale figures and scribbled trees, in pencil. */
-export const Entourage = memo(function Entourage({
-  x,
-  y,
-  kind,
-  seed,
-}: {
-  x: number;
-  y: number;
-  kind: 'tree' | 'people';
-  seed: number;
-}) {
-  const d = useMemo(() => {
-    const r = mulberry32(seed);
-    const n = (v: number) => v.toFixed(1);
-    if (kind === 'people') {
-      let s = '';
-      for (const ox of [0, 5.5 + r() * 2]) {
-        s += `M${n(ox - 1.4)} 0L${n(ox)} -4.2L${n(ox + 1.3)} 0M${n(ox)} -4.2V-7.4M${n(ox - 1.5)} -5L${n(ox)} -7.2L${n(ox + 1.5)} -4.8M${n(ox - 0.9)} -8.8a1 1.1 0 1 0 1.9 0a1 1.1 0 1 0 -1.9 0`;
-      }
-      return s;
-    }
-    const h = range(r, 23, 29);
-    const cy = -h * 0.66;
-    const rx = h * range(r, 0.27, 0.33);
-    const ry = h * 0.34;
-    let s = `M-0.7 0L-0.4 ${n(cy + ry * 0.4)}M0.8 0L0.5 ${n(cy)}M0 ${n(cy + ry * 0.75)}L${n(-rx * 0.5)} ${n(cy)}M0.3 ${n(cy + ry * 0.6)}L${n(rx * 0.5)} ${n(cy - 2)}`;
-    // Leafy outline: small loops round an oval, left open where the pen lifted.
-    const k = 11;
-    for (let i = 0; i <= k; i++) {
-      const a = 1.9 + (i / k) * 5.7;
-      const q = range(r, 0.92, 1.08);
-      const px = Math.cos(a) * rx * q;
-      const py = cy + Math.sin(a) * ry * q;
-      const m = a - 2.85 / k;
-      s +=
-        i === 0
-          ? `M${n(px)} ${n(py)}`
-          : `Q${n(Math.cos(m) * rx * 1.42)} ${n(cy + Math.sin(m) * ry * 1.36)} ${n(px)} ${n(py)}`;
-    }
-    // Shade on the right.
-    for (let i = 0; i < 5; i++) {
-      const y0 = cy - ry * 0.35 + i * ry * 0.27;
-      s += `M${n(rx * 0.15)} ${n(y0 + 2)}L${n(rx * range(r, 0.6, 0.85))} ${n(y0 - 1.6)}`;
-    }
-    return s;
-  }, [kind, seed]);
-  return (
-    <path
-      transform={`translate(${x} ${y})`}
-      d={d}
-      fill="none"
-      stroke={kind === 'tree' ? '#5D7F9E' : INK2}
-      strokeWidth={kind === 'tree' ? 0.55 : 0.75}
-      strokeLinecap="round"
-      opacity={kind === 'tree' ? 0.7 : 0.85}
-    />
   );
 });
 

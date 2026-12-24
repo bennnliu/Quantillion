@@ -28,6 +28,19 @@
     display: flex;
     gap: 8px;
   }
+  /* Chips: the message keeps its size, the row of options gives way and scrolls sideways. */
+  .q-status[data-actions="below"] .q-status__text {
+    flex: none;
+  }
+  .q-status[data-actions="below"] .q-status__actions {
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    /* Room for a 44 px touch and the focus ring. */
+    margin-block: -5px;
+    padding: 5px 2px;
+  }
   .q-quoted {
     white-space: nowrap;
   }
@@ -64,7 +77,8 @@
       flex-direction: column;
       align-items: stretch;
       justify-content: center;
-      gap: 4px;
+      gap: 0;
+      padding-bottom: 0;
     }
     .q-status[data-actions="below"] .q-status__text {
       overflow: hidden;
@@ -72,10 +86,8 @@
       white-space: nowrap;
     }
     .q-status[data-actions="below"] .q-status__actions {
-      overflow-x: auto;
-      scrollbar-width: none;
-      margin-inline: calc(var(--gutter) * -1);
-      padding: 2px var(--gutter);
+      margin: 0 calc(var(--gutter) * -1);
+      padding: 5px var(--gutter);
     }
   }
 }

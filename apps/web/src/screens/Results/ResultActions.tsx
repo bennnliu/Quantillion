@@ -1,6 +1,7 @@
 import { type RefObject, useEffect, useRef, useState } from 'react';
 import { type GameActions, type GameState, shareText, useResetCountdown } from '../../state';
 import { Banner, KeycapButton } from '../../ui';
+import { useStageLayout } from '../Stage/layout';
 
 const COPIED_MS = 2_000;
 /** A second Enter from the last prompt must not open a practice sheet. */
@@ -40,6 +41,8 @@ export function ResultActions({
   const busy = game.phase === 'starting';
   const text = shareText(run, game.config.standalone ? null : window.location.origin);
   const [copy, copyResult] = useCopy(text);
+  // Beside the schedule there is room for one long label a row: the way back becomes a link.
+  const wide = useStageLayout().layout === 'wide';
   const box = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => {
@@ -65,13 +68,19 @@ export function ResultActions({
 
   const copyButton = (
     <KeycapButton
-      variant={practice ? 'quiet' : 'primary'}
+      variant={practice ? (wide ? 'secondary' : 'quiet') : 'primary'}
       keycap={copy === 'copied' ? 'check' : undefined}
       onClick={copyResult}
     >
       {copy === 'copied' ? 'Copied' : 'Copy result'}
     </KeycapButton>
   );
+
+  const backButton = game.daily ? (
+    <KeycapButton variant={wide ? 'quiet' : 'secondary'} busy={busy} onClick={actions.showDaily}>
+      Back to today’s result
+    </KeycapButton>
+  ) : null;
 
   return (
     <div className="results__actions">
@@ -81,11 +90,7 @@ export function ResultActions({
             <KeycapButton variant="primary" keycap="enter" busy={busy} onClick={actions.practice}>
               New practice sheet
             </KeycapButton>
-            {game.daily ? (
-              <KeycapButton busy={busy} onClick={actions.showDaily}>
-                Back to today’s result
-              </KeycapButton>
-            ) : null}
+            {wide ? copyButton : backButton}
           </>
         ) : (
           <>
@@ -121,7 +126,7 @@ export function ResultActions({
       ) : null}
       {practice || !game.newDay ? (
         <div className="results__last">
-          {practice ? copyButton : null}
+          {practice ? (wide ? backButton : copyButton) : null}
           {game.newDay ? null : <NextSheet game={game} actions={actions} />}
         </div>
       ) : null}

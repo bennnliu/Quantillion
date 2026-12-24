@@ -52,8 +52,7 @@ export function RoundsTable({ rounds, onOpen }: { rounds: readonly RoundView[]; 
           aria-label={`View all answers: ${labelOf(r)}`}
           onClick={() => onOpen(r.index)}
         >
-          <span className="only-wide">View all answers</span>
-          <span className="only-phone">View all</span>
+          View all<span className="results-view__more"> answers</span>
         </KeycapButton>
       ),
       width: 'var(--view-w)',

@@ -91,7 +91,8 @@
   --strip-y: calc(var(--vvh) - var(--end) - var(--strip-h));
   --status-y: calc(var(--strip-y) - var(--status-h) - 8px);
   --sky-w: 100vw;
-  --sky-h: clamp(200px, var(--vvh) * 0.29, 260px);
+  /* The drawing takes what the longest prompt leaves, so a short one stands in an even margin, not over a hole. */
+  --sky-h: clamp(150px, var(--vvh) - 544px, 360px);
   --sky-b: calc(var(--end) + var(--strip-h) + var(--status-h) + 8px);
   --fs-prompt: 32px;
   --lh-prompt: 36px;
@@ -129,6 +130,15 @@
   --timer-h: 30px;
   --reveal-foot: 64px;
   --reveal-sky: 0px;
+}
+/* An open keyboard on a common phone leaves room for a prompt that can be read at arm's length. */
+@media (min-width: 360px) {
+  .stage[data-screen="round"][data-layout="keyboard"]:not([data-tiny]) .stage-lead:not([data-long]) {
+    --fs-prompt: 25px;
+    --lh-prompt: 29px;
+    --fs-scope: 13px;
+    --lh-scope: 17px;
+  }
 }
 .stage[data-screen="round"][data-tiny] {
   --fs-prompt: 20px;
@@ -174,6 +184,15 @@
 }
 .stage[data-screen="reveal"][data-layout="keyboard"] {
   --question-h: 24px;
+}
+@media (max-width: 767.98px) {
+  .stage[data-screen="reveal"][data-layout="keyboard"] {
+    --question-h: 38px;
+  }
+  .stage[data-screen="reveal"][data-layout="keyboard"] .stage-question {
+    font-size: 15px;
+    line-height: 16px;
+  }
 }
 
 /* ---------- Slots ---------- */
@@ -289,35 +308,48 @@
   height: calc(var(--sky-y) - var(--strip-y) - var(--strip-h));
 }
 
-/* Banner: the message row in a round, the masthead elsewhere (its help button stays free). */
+/* Banner: it takes the message row, and that row's words step aside. The masthead stays readable. */
 .stage-banner {
   z-index: 5;
   top: var(--status-y);
+}
+.stage-banner:has(.q-banner) ~ .stage-under {
+  visibility: hidden;
+}
+/* The reveal has no message row: progress and question make room for a moment. */
+.stage[data-screen="reveal"] .stage-banner {
+  top: calc(var(--strip-y) - 6px);
+  translate: 0 -100%;
+}
+.stage[data-screen="reveal"]:has(.stage-banner .q-banner) :is(.stage-progress, .stage-question) {
+  visibility: hidden;
+}
+/* Results flows: the banner is its first row and stays in view. */
+.stage[data-screen="results"] .stage-banner {
+  position: sticky;
+  order: 0;
+  top: 8px;
+  left: 0;
+  margin: 0;
+  flex: none;
+}
+.stage[data-screen="results"] .stage-banner:has(.q-banner) {
+  margin-block: 8px;
 }
 .stage-banner .q-system {
   position: static;
   width: 100%;
   transform: none;
 }
-.stage[data-layout="wide"] .stage-banner {
+.stage[data-layout="wide"]:is([data-screen="round"], [data-screen="landing"]) .stage-banner {
   margin-top: 12px;
 }
-.stage[data-layout="wide"][data-short] .stage-banner {
+.stage[data-layout="wide"][data-short]:is([data-screen="round"], [data-screen="landing"]) .stage-banner {
   margin-top: 8px;
 }
 .stage[data-layout="wide"][data-short] .stage-banner .q-banner {
   min-height: 44px;
   padding-block: 3px;
-}
-.stage:not([data-screen="round"]) .stage-banner {
-  top: calc(var(--head-y) + (var(--head-h) - 52px) / 2);
-  left: var(--gutter);
-  width: calc(100% - 2 * var(--gutter) - 48px);
-  margin: 0;
-}
-.stage[data-layout="wide"]:not([data-screen="round"]) .stage-banner {
-  left: 48px;
-  width: calc(100% - 160px);
 }
 
 /* ---------- Phone: the clock follows the prompt, the strip stays at the thumb ---------- */
@@ -327,6 +359,9 @@
   align-items: flex-start;
   justify-content: flex-start;
   text-align: left;
+}
+.stage[data-screen="round"]:not([data-layout="wide"], [data-tiny]) .stage-lead {
+  justify-content: center;
 }
 .stage:not([data-layout="wide"]) .stage-timer {
   top: calc(var(--sky-y) - var(--timer-h));
@@ -389,6 +424,10 @@
 .stage-schedule {
   width: var(--col);
   flex: none;
+}
+/* Score and schedule are as wide as the drawing under them. */
+.stage[data-screen="results"][data-layout="wide"] {
+  --col: var(--sky-w);
 }
 .stage[data-screen="fatal"] .stage-header,
 .stage[data-screen="boot"] .stage-header {

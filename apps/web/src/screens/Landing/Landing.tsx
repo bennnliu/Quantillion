@@ -1,4 +1,3 @@
-import { dayLabel } from '@quantillion/shared';
 import { type GameActions, type GameState, useResetCountdown } from '../../state';
 import { KeycapButton } from '../../ui';
 import { openHelp, TierLegend } from '../Help';
@@ -29,13 +28,7 @@ export function Landing({ game, actions }: { game: GameState; actions: GameActio
           </p>
         ) : day ? (
           <>
-            <p className="landing-sheet">
-              <span>
-                Sheet No. {day.sheetNo} · {dayLabel(day.dayId)}
-              </span>
-              <span className="landing-dot"> · </span>
-              <span>the same seven prompts for everyone</span>
-            </p>
+            <p>The same seven prompts for everyone.</p>
             <ResetClock game={game} actions={actions} />
           </>
         ) : null}
@@ -56,7 +49,7 @@ function ResetClock(props: { game: GameState; actions: GameActions }) {
   const left = useResetCountdown(props);
   return (
     <p className="landing-reset">
-      New sheet in <b>{left}</b> (midnight, New York)
+      New sheet in <b>{left}</b> (midnight, New York).
     </p>
   );
 }

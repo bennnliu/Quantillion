@@ -7,6 +7,7 @@
 }
 .round-scope {
   max-width: 88ch;
+  text-wrap: balance;
   margin-top: var(--lead-gap);
 }
 /* Long texts give up the category or a little size, never a line. */
@@ -36,25 +37,7 @@
   max-width: none;
 }
 
-/* Option chips: one row that never wraps, with room for a 44 px touch. */
-.stage-status .q-status[data-actions="below"] .q-status__text {
-  flex: none;
-}
-.stage-status .q-status[data-actions="below"] .q-status__actions {
-  flex: 0 1 auto;
-  min-width: 0;
-  overflow-x: auto;
-  scrollbar-width: none;
-  padding-block: 5px;
-}
-[data-layout="wide"] .q-status[data-actions="below"] .q-status__actions {
-  margin-block: -5px;
-  padding-inline: 2px;
-}
-.stage:not([data-layout="wide"]) .q-status[data-actions="below"] {
-  gap: 0;
-  padding-bottom: 0;
-}
+/* No room for the question above the chips; screen readers still get it. */
 .stage[data-tiny] .q-status[data-actions="below"] .q-status__text {
   position: absolute;
   width: 1px;

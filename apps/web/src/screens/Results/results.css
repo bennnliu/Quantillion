@@ -129,9 +129,6 @@
   position: absolute;
   inset: -8px 0;
 }
-.results-view .only-phone {
-  display: inline;
-}
 
 /* Dialog */
 .results-tools {
@@ -182,6 +179,11 @@
   white-space: nowrap;
 }
 
+@media (max-width: 767.98px), (min-width: 1240px) and (max-width: 1399.98px) {
+  .results-view__more {
+    display: none;
+  }
+}
 @media (max-width: 767.98px) {
   /* The schedule is its own strip of paper, edge to edge. */
   .results__table {
@@ -214,8 +216,6 @@
 .stage-summary.results--wide {
   --view-w: 144px;
   --n-w: 32px;
-  /* As wide as the drawing under it. */
-  width: min(1200px, 100vw - 80px);
   grid-template: "score actions" auto "table table" auto / minmax(0, 1fr) 300px;
   gap: 20px 32px;
   padding-bottom: 16px;
@@ -263,8 +263,8 @@
 }
 @media (min-width: 1240px) {
   .stage-summary.results--wide {
-    grid-template: "score table" auto "actions table" auto / 448px minmax(0, 1fr);
-    gap: 18px 40px;
+    grid-template: "score table" auto "actions table" auto / clamp(376px, 100vw - 972px, 448px) minmax(0, 1fr);
+    gap: 18px 32px;
   }
   .results--wide .results__buttons {
     grid-auto-flow: column;
@@ -275,5 +275,57 @@
     padding-inline: 14px;
     letter-spacing: 0.02em;
     white-space: nowrap;
+  }
+}
+@media (min-width: 1240px) and (max-width: 1399.98px) {
+  .stage-summary.results--wide {
+    --view-w: 80px;
+  }
+}
+/* Laptop height: score, schedule and drawing on one page. A row still holds two lines. */
+@media (min-width: 1240px) {
+  .results--wide .results__actions {
+    gap: 10px;
+  }
+  [data-short] > .stage-summary.results--wide {
+    --fs-total: 80px;
+    row-gap: 8px;
+    padding-bottom: 8px;
+  }
+  [data-short] .results--wide .results__total {
+    margin-top: 12px;
+  }
+  [data-short] .results--wide .results__rank {
+    margin-top: 14px;
+  }
+  [data-short] .results--wide .t-verdict {
+    font-size: 19px;
+  }
+  [data-short] .results--wide .results__note {
+    margin-top: 4px;
+  }
+  [data-short] .results--wide .q-banner {
+    min-height: 44px;
+    padding-block: 3px;
+  }
+  [data-short] .results--wide .results__last {
+    column-gap: 12px;
+    font-size: 13px;
+  }
+  [data-short] .results--wide .results__last :is(.q-btn, .t-scope) {
+    font-size: 13px;
+    letter-spacing: 0;
+  }
+  [data-short] .results--wide .results__table {
+    padding: 10px 20px 4px;
+  }
+  [data-short] .results--wide .q-table thead th {
+    padding-bottom: 5px;
+  }
+  [data-short] .results--wide .results__table .q-table tbody :is(td, th) {
+    height: 38px;
+    padding-block: 2px;
+    font-size: 13px;
+    line-height: 16px;
   }
 }

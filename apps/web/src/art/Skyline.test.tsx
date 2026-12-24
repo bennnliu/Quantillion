@@ -75,6 +75,31 @@ it('skips to the finished drawing, fires onRevealDone once and leaves no overrid
   expect(screen.getAllByText('60').length).toBeGreaterThan(1);
 });
 
+it('draws the average across once, without reporting a reveal', () => {
+  const done = vi.fn();
+  const { container, rerender } = render(<Skyline {...base} drawAverage onRevealDone={done} />);
+  expect(Number(container.querySelector('[data-k="wipe"]')!.getAttribute('width'))).toBe(0);
+  rerender(<Skyline {...base} drawAverage onRevealDone={done} skipToken={1} />);
+  expect(Number(container.querySelector('[data-k="wipe"]')!.getAttribute('width'))).toBeGreaterThan(900);
+  expect(done).not.toHaveBeenCalled();
+});
+
+it('measures its box again as soon as the size changes', () => {
+  const { container, rerender } = render(<Skyline {...base} />);
+  vi.spyOn(HTMLElement.prototype, 'clientWidth', 'get').mockReturnValue(390);
+  vi.spyOn(HTMLElement.prototype, 'clientHeight', 'get').mockReturnValue(56);
+  rerender(<Skyline {...base} size="mini" />);
+  expect(container.querySelector('svg')!.getAttribute('viewBox')).toBe('0 0 390 56');
+});
+
+it('marks the specimen at every size', () => {
+  for (const size of ['full', 'compact', 'mini'] as const) {
+    render(<Skyline {...base} size={size} specimen={{ dayId: '2026-12-24' }} average={null} />);
+    expect(screen.getByText('SPECIMEN')).toBeTruthy();
+    cleanup();
+  }
+});
+
 it('hero can be skipped', () => {
   const done = vi.fn();
   const p = { tier: 'fattail' as const, seed: 'abc', animate: true, onDone: done, reducedMotion: false, heightPx: 300 };

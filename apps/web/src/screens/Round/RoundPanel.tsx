@@ -20,7 +20,7 @@ export function RoundPanel({ game, actions }: Props) {
       <section
         className="stage-lead round-lead"
         key={game.round}
-        data-long={prompt.text.length + prompt.scope.length > 180 || undefined}
+        data-long={prompt.text.length > 55 || prompt.text.length + prompt.scope.length > 165 || undefined}
         aria-label={`Prompt ${game.round + 1}`}
       >
         <p className="t-kicker round-kicker">{prompt.category}</p>

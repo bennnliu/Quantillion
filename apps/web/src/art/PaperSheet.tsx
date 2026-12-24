@@ -40,7 +40,10 @@ function grain(): string {
   return grainUrl;
 }
 
-/** Soft grey-blue clouds with a few dried edges, painted small and stretched over the sheet. */
+/**
+ * Thin grey-blue washes dragged across the sheet, painted small and stretched. Long soft sweeps at one angle,
+ * two tones, lifted holes, and here and there an edge that dried before it could blend.
+ */
 function clouds(c: HTMLCanvasElement, seed: number) {
   const w = 640;
   const h = 420;
@@ -50,38 +53,53 @@ function clouds(c: HTMLCanvasElement, seed: number) {
   if (!x) return;
   const { a, b, g } = fields();
   const r = mulberry32(seed);
-  const n = 4 + Math.floor(r() * 2);
-  const blobs = Array.from({ length: n }, (_, i) => ({
-    x: w * ((i + 0.1 + 0.8 * r()) / n),
-    // Clear of the middle, where the prompt sits.
-    y: h * (i === 0 || i === n - 1 ? 0.12 + 0.3 * r() : 0.02 + 0.07 * r()),
-    rx: w * (0.14 + 0.1 * r()),
-    ry: h * (0.12 + 0.1 * r()),
-    k: 0.6 + 0.4 * r(),
-  }));
+  const tilt = (0.16 + 0.3 * r()) * (r() < 0.5 ? -1 : 1);
+  const blobs = Array.from({ length: 7 }, (_, i) => {
+    // Upper corners first, then smaller ones along the top and down the sides.
+    const left = i % 2 === 0;
+    const small = i > 1;
+    return {
+      x: w * (small ? r() : left ? 0.02 + 0.16 * r() : 0.84 + 0.16 * r()),
+      y: h * (small ? 0.02 + 0.5 * r() ** 1.6 : 0.08 + 0.28 * r()),
+      rx: w * (small ? 0.09 + 0.15 * r() : 0.24 + 0.14 * r()),
+      ry: h * (small ? 0.05 + 0.1 * r() : 0.2 + 0.14 * r()),
+      k: small ? 0.35 + 0.5 * r() : 0.75 + 0.25 * r(),
+      warm: r(),
+      hard: r() < 0.3,
+    };
+  });
   const ox = Math.floor(r() * 512);
   const im = x.createImageData(w, h);
   for (let j = 0; j < h; j++) {
     for (let i = 0; i < w; i++) {
-      const k = (((j * 0.8) | 0) & 511) * 512 + (((i * 0.8 + ox) | 0) & 511);
+      const k = (((j * 0.7) | 0) & 511) * 512 + (((i * 0.7 + ox) | 0) & 511);
+      // Slow noise, sampled wide along the stroke, bends everything.
+      const m = (((j * 0.33 + i * 0.05) | 0) & 511) * 512 + (((i * 0.19 + ox * 2) | 0) & 511);
       const na = a[k]!;
-      const nb = b[k]!;
-      let v = 0;
+      const sa = a[m]!;
+      const sb = b[m]!;
+      let den = 0;
+      let tone = 0;
       for (const o of blobs) {
-        const dx = (i + (na - 0.5) * 110 - o.x) / o.rx;
-        const dy = (j + (nb - 0.5) * 90 - o.y) / o.ry;
-        const q = 1 - (dx * dx + dy * dy);
-        if (q > 0) v = Math.max(v, q * o.k);
+        const ux = i - o.x;
+        const uy = j - o.y - ux * tilt;
+        const dx = (ux + (sa - 0.5) * 190 + (na - 0.5) * 26) / o.rx;
+        const dy = (uy + (sb - 0.5) * 130 + (na - 0.5) * 20) / o.ry;
+        const q = 1 - (dx * dx + dy * dy) * 0.62;
+        if (q <= 0) continue;
+        const s = q * q * (3 - 2 * q) * o.k;
+        const v = s + (o.hard && sb < 0.5 ? Math.exp(-q * 26) * 0.14 * clamp((0.5 - sb) * 8, 0, 1) : 0);
+        den += v * (1 - den * 0.45);
+        tone += v * o.warm;
       }
-      if (v <= 0) continue;
-      const soft = nb > 0.5 ? 0.5 : 0.06;
-      const m = clamp(v / soft, 0, 1);
-      const rim = nb <= 0.5 ? Math.exp(-v * 14) * 0.5 : 0;
+      if (den <= 0.002) continue;
+      const lift = 0.45 + 0.75 * sa + 0.25 * (na - 0.5);
+      const t = tone / den;
       const o = (j * w + i) * 4;
-      im.data[o] = 154;
-      im.data[o + 1] = 178;
-      im.data[o + 2] = 203;
-      im.data[o + 3] = 255 * clamp(m * (0.08 + 0.2 * v * (0.4 + na) + 0.12 * rim), 0, 0.3) * (0.88 + 0.24 * g[k]!);
+      im.data[o] = 146 + 22 * t;
+      im.data[o + 1] = 172 + 4 * t;
+      im.data[o + 2] = 200 - 8 * t;
+      im.data[o + 3] = 255 * clamp(den * 0.36 * lift, 0, 0.34) * (0.9 + 0.2 * g[k]!);
     }
   }
   x.putImageData(im, 0, 0);
@@ -98,6 +116,8 @@ export function PaperSheet({ children, dayId, sheetLabel, clear, frame = true }:
   }, [dayId]);
   const { x = '50%', y = '232px', w = '520px', h = '170px' } = clear ?? {};
   const mask = `radial-gradient(ellipse ${w} ${h} at ${x} ${y}, transparent 0 62%, #000 100%)`;
+  // The clouds stay well clear of the lettering, further out than the grid.
+  const sky = `radial-gradient(ellipse calc(${w} * 1.35) calc(${h} * 1.45) at ${x} ${y}, transparent 0 48%, #000 100%)`;
   const line = (c: string, s: number) =>
     `linear-gradient(to right, ${c} 1px, transparent 1px) 0 0 / ${s}px ${s}px, linear-gradient(to bottom, ${c} 1px, transparent 1px) 0 0 / ${s}px ${s}px`;
   return (
@@ -107,7 +127,10 @@ export function PaperSheet({ children, dayId, sheetLabel, clear, frame = true }:
     >
       <style>{'.q-paper-frame{display:none}@media (min-width:768px){.q-paper-frame{display:block}}'}</style>
       <div aria-hidden style={{ ...layer, zIndex: -1, overflow: 'hidden' }}>
-        <canvas ref={canvas} style={{ ...layer, width: '100%', height: 'min(100%, 900px)' }} />
+        <canvas
+          ref={canvas}
+          style={{ ...layer, width: '100%', height: 'min(100%, 900px)', maskImage: sky, WebkitMaskImage: sky }}
+        />
         <div
           style={{
             ...layer,

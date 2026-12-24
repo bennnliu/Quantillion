@@ -6,8 +6,10 @@ export type Lod = 1 | 2 | 3;
 export const BPS_PER_STOREY = 5;
 /** Height of the Fat Tail spire above its roof. */
 export const SPIRE_BPS = 25;
-/** Storeys of open scaffold above a Crowded Trade. A tier cue, never a score. */
-export const SCAFFOLD_STOREYS = 3;
+/** Lifts of open scaffold above a Crowded Trade. A tier cue, never a score. */
+export const SCAFFOLD_LIFTS = 3;
+/** Height of one lift in storeys. Not a whole storey, so the scaffold never stops on the 30 datum. */
+export const LIFT = 0.6;
 
 export interface Mass {
   role: 'block' | 'podium' | 'shaft' | 'crown';
@@ -21,6 +23,17 @@ export interface Mass {
   /** Oblique depth of the side face. dy is negative (up). */
   dx: number;
   dy: number;
+}
+
+/**
+ * How the brush filled one pane.
+ * `cut` is a strip left dry: a half-plane a*x + b*y + c < 0, from the pane's top-left corner, px.
+ * `right` and `up`: wet paint ran over that edge into the next pane.
+ */
+export interface Brush {
+  cut: readonly [number, number, number] | null;
+  right: boolean;
+  up: boolean;
 }
 
 export type PaneKind = 0 | 1 | 2 | 3;
@@ -38,7 +51,11 @@ export interface Glazing {
   slab: number;
   tone: number[];
   kind: PaneKind[];
+  brush: Brush[];
 }
+
+/** Share of panes left as near-white paper. */
+export const DRY_SHARE = 0.12;
 
 export interface TowerGeometry {
   tier: TierId;
@@ -169,18 +186,20 @@ function glaze(tier: TierId, seed: string, masses: Mass[], h: number, lod: Lod):
         tone.push(clamp(0.2 + 0.52 * pool + 0.3 * r() + 0.12 * n - 0.16 * py, 0, 1));
         const q = r();
         const wantDark = darkShare > 0 && q < darkShare * (0.55 + 0.95 * n);
-        kind.push(wantDark ? PANE_DARK : r() < 0.12 ? PANE_DRY : PANE_NORMAL);
+        kind.push(wantDark ? PANE_DARK : PANE_NORMAL);
       }
     }
-    return { mass: m, xs, ys, slab, tone, kind };
+    return { mass: m, xs, ys, slab, tone, kind, brush: brushwork(seed, m, h) };
   });
+  leaveDry(out, seed, top);
   if (tier === 'darkpool') ensureDark(out, 0.32, r);
   if (tier === 'fattail') {
     // Lit windows, clustered high in the shaft and crown.
     const all: Array<[Glazing, number]> = [];
     for (const g of out) {
       if (g.mass.role === 'podium') continue;
-      g.kind.forEach((_, i) => {
+      g.kind.forEach((k, i) => {
+        if (k === PANE_DRY) return;
         const fl = g.mass.f0 + Math.floor(i / g.mass.bays);
         if (fl >= 7) all.push([g, i]);
       });
@@ -192,6 +211,59 @@ function glaze(tier: TierId, seed: string, masses: Mass[], h: number, lod: Lod):
     }
   }
   return out;
+}
+
+/** Seeded gaps and runs, pane by pane. */
+function brushwork(seed: string, m: Mass, h: number): Brush[] {
+  const r = stream(seed, 20 + m.f0);
+  const bw = (m.x1 - m.x0) / m.bays;
+  const k = clamp(Math.min(bw, h) / 15, 0.3, 1.8);
+  return Array.from({ length: m.bays * (m.f1 - m.f0) }, (_, i) => {
+    const q = r();
+    const w = range(r, 0.6, 2.3) * k;
+    const slope = range(r, 0.02, 0.15) * (r() < 0.5 ? 1 : -1);
+    let cut: Brush['cut'] = null;
+    if (q < 0.09) cut = [1, slope, -w];
+    else if (q < 0.18) cut = [-1, slope, bw - w];
+    else if (q < 0.25) cut = [slope, 1, -w];
+    else if (q < 0.29) cut = [slope, -1, h * 0.86 - w];
+    else if (q < 0.36) {
+      // A corner the brush never reached.
+      const c = range(r, 2.4, 5.4) * k;
+      const lean = range(r, 0.6, 1.5);
+      cut = r() < 0.5 ? [1, lean, -c] : [-1, lean, bw - c];
+    }
+    const last = i % m.bays === m.bays - 1;
+    return { cut, right: !last && r() < 0.36, up: i < m.bays * (m.f1 - m.f0 - 1) && r() < 0.24 };
+  });
+}
+
+/** Leaves about one pane in eight as bare paper: loose clusters, more of them higher up where the light falls. */
+function leaveDry(gs: Glazing[], seed: string, top: number) {
+  const r = stream(seed, 8);
+  const seeds = Array.from({ length: 3 + Math.floor(r() * 2) }, () => ({ x: r(), y: 1 - r() ** 1.7 * 0.85 }));
+  const all: Array<{ g: Glazing; i: number; v: number }> = [];
+  for (const g of gs) {
+    const m = g.mass;
+    g.kind.forEach((_, i) => {
+      const x = ((i % m.bays) + 0.5) / m.bays;
+      const y = (m.f0 + Math.floor(i / m.bays) + 0.5) / top;
+      const near = Math.min(...seeds.map((s) => Math.hypot((x - s.x) * 0.55, (y - s.y) * Math.max(1, top / 9))));
+      all.push({ g, i, v: near - 0.12 * y + r() * 0.55 });
+    });
+  }
+  all.sort((a, b) => a.v - b.v);
+  let left = Math.max(1, Math.round(all.length * DRY_SHARE));
+  const used = new Map<Glazing, number>();
+  for (const { g, i } of all) {
+    if (left === 0) break;
+    // No stage goes blank: at most a third of its panes.
+    const n = used.get(g) ?? 0;
+    if (n >= Math.ceil(g.kind.length * 0.3)) continue;
+    used.set(g, n + 1);
+    g.kind[i] = PANE_DRY;
+    left--;
+  }
 }
 
 function portalOf(seed: string, m: Mass, h: number): Portal {
@@ -208,7 +280,7 @@ function ensureDark(gs: Glazing[], share: number, r: Rng) {
   while (dark < share * total && guard-- > 0) {
     const g = pick(r, gs);
     const i = Math.floor(r() * g.kind.length);
-    if (g.kind[i] !== PANE_DARK) {
+    if (g.kind[i] === PANE_NORMAL) {
       g.kind[i] = PANE_DARK;
       dark++;
     }
@@ -291,6 +363,10 @@ function drawVacant(p: Pen, P: number, lod: Lod) {
     p.edge(0, 1, x, y + 3, x + range(p.r, -0.6, 0.6), y - (lod === 1 ? 6 : 10), 0.2, lod > 1);
     if (lod > 1) p.seg('L2', 1, 2, x - 2.2, y - 7, x + 2.4, y - 8);
   }
+  if (lod === 1) {
+    // Too small for a sign: the plot is struck out.
+    for (const k of [-1, 1]) p.edge(0, 1, -5.5 * k, -10.5, 5.5 * k, -1.5, 0.1);
+  }
   // Doji tick on the centre-line at ground.
   p.edge(1, 2, -8, 0, 8, 0, 0.3);
 }
@@ -302,7 +378,8 @@ function construction(p: Pen, g: TowerGeometry, h: number) {
   const topM = g.masses[g.masses.length - 1]!;
   const topY = g.roofY;
   const n = g.storeys;
-  const ext = () => range(r, 12, 28) * (g.lod === 3 ? 1 : 0.75);
+  // Run past the mass on tall towers; the pen shortens overshoot on small drawings, so undo that here.
+  const ext = () => (n >= 6 ? range(r, 12, g.lod === 3 ? 28 : 18) : range(r, 7, 14)) / p.k;
   // Setting-out verticals through the main shaft and the top stage.
   for (const x of [main.x0, main.x1, main.x1 + main.dx])
     p.seg('C', 0, n, x, 9, x + range(r, -0.5, 0.5), topY, 0, ext(), 0.6);
@@ -372,14 +449,15 @@ function drawMass(p: Pen, g: TowerGeometry, m: Mass, gl: Glazing, above: Mass | 
   const gTop = pav ? y1 + pavSlab(h) : y1;
   for (let fl = m.f0 + 1; fl <= m.f1; fl++) {
     const y = -fl * h;
-    const hor = (cls: 'L2' | 'L3', yy: number, q: number) => {
+    const hor = (cls: 'L1' | 'L2' | 'L3', yy: number, q: number) => {
       const o = g.portal;
       if (o && yy > -o.ht) {
         p.line(cls, fl - 1, fl, m.x0, yy, o.x0 - 1, yy, 0);
         p.line(cls, fl - 1, fl, o.x1 + 4, yy, m.x1, yy, q);
       } else p.line(cls, fl - 1, fl, m.x0, yy, m.x1, yy, q);
     };
-    if (fl < m.f1) hor('L2', y, 0.3);
+    // Compact: Off-Index is all floors, Edge is all piers, so the two never look alike.
+    if (fl < m.f1) hor(lod === 2 && tier === 'offindex' ? 'L1' : lod === 2 && tier === 'edge' ? 'L3' : 'L2', y, 0.3);
     if (!pav || fl < m.f1) {
       hor(lod === 3 ? 'L2' : 'L3', y + slab, 0.15);
       if (fl < m.f1 || lod === 3) p.line(fl < m.f1 ? 'L2' : 'L3', fl - 1, fl, m.x1, y, sx, y + m.dy, 0.15);
@@ -394,7 +472,16 @@ function drawMass(p: Pen, g: TowerGeometry, m: Mass, gl: Glazing, above: Mass | 
       p.line('L2', s, e, x - 0.55, -o.ht - 2.5, x, gTop, 0);
       return;
     }
-    p.line('L2', s, e, x - 0.55, open ? y0 - h : y0, x + range(r, -0.4, 0.4), gTop);
+    if (lod === 2 && tier === 'offindex' && i % 2 === 0) return;
+    p.line(
+      lod === 2 && tier === 'edge' ? 'L1' : 'L2',
+      s,
+      e,
+      x - 0.55,
+      open ? y0 - h : y0,
+      x + range(r, -0.4, 0.4),
+      gTop,
+    );
     // Second line of the mullion: the white strip between the two is what makes it read as glass in a frame.
     if (lod === 3) p.line('L3', s, e, x + 1.05, open ? y0 - h : y0, x + 1.05 + range(r, -0.3, 0.3), gTop, 0.12);
   });
@@ -477,6 +564,10 @@ function drawMass(p: Pen, g: TowerGeometry, m: Mass, gl: Glazing, above: Mass | 
       p.seg('S', fl, fl + 1, m.x1 + 0.5, y, sx - 0.5, Math.min(y + m.dy + 9, y0 + m.dy), 0, 0, 0.25);
     }
   }
+  // Compact Dark Pool: louvred plant floors, three dark bands.
+  if (lod === 2 && tier === 'darkpool' && m.role !== 'podium')
+    for (const fl of m.role === 'shaft' ? [5, 10] : [15])
+      for (let y = -fl * h - 1; y > -(fl + 1) * h + 0.6; y -= 1.9) p.seg('L1', fl, fl + 1, m.x0, y, m.x1, y, 0, 0, 0.1);
   if (m.f0 === 0) groundShadow(p, m, h * m.f1, lod);
   // Shadow thrown on the roof of the mass below.
   if (m.f0 > 0 && lod === 3) p.hatch('H', s, s + 1, m.x1 + 2, y0 + m.dy + 1, sx + 5, y0 - 1, 2.6, 1);
@@ -516,6 +607,8 @@ function pavilion(p: Pen, g: TowerGeometry, h: number) {
   p.edge(1, 2, a, y, a + dx, y + dy, 0.6);
   p.edge(1, 2, a + dx, y + dy, b + dx, y + dy, 0.8);
   if (g.lod === 1) {
+    // The slab is the whole building at this size: draw it as one solid bar.
+    for (const q of [0.6, 1.5]) p.seg('L1', 1, 2, a, y + q, b, y + q, 1, 1, 0.2);
     p.edge(0, 1, m.x0, 0, m.x0, y + t, 0.4);
     p.edge(0, 1, m.x1, 0, m.x1, y + t, 0.4);
     return;
@@ -548,43 +641,55 @@ function scaffold(p: Pen, g: TowerGeometry, h: number): number {
   const m = g.masses[0]!;
   const r = p.r;
   const f0 = 3;
-  const f1 = f0 + SCAFFOLD_STOREYS;
-  const top = -f1 * h;
+  const f1 = f0 + SCAFFOLD_LIFTS;
+  const at = (f: number) => -(f0 + (f - f0) * LIFT) * h;
+  const top = at(f1);
   const base = -f0 * h;
   if (g.lod === 1) {
     for (const x of [m.x0, 0, m.x1]) p.seg('P', f0, f1, x, base, x, top, 0, 4, 0.3);
-    for (let f = f0 + 1; f <= f1; f++) p.seg('P', f - 1, f, m.x0, -f * h, m.x1, -f * h, 3, 3, 0.3);
+    for (let f = f0 + 1; f <= f1; f++) p.seg('P', f - 1, f, m.x0, at(f), m.x1, at(f), 3, 3, 0.3);
     p.seg('P', f0, f1, m.x0, base, m.x1, top, 0, 0, 0.3);
     return top;
   }
   const n = m.bays;
   const xs = Array.from({ length: n + 1 }, (_, i) => m.x0 + ((m.x1 - m.x0) * i) / n);
+  // The top lift has only been started: it covers part of the bays, from one side.
+  const part = clamp(Math.round(n * range(r, 0.45, 0.7)), 1, n - 1);
+  const fromLeft = r() < 0.5;
+  const upper = (i: number) => (fromLeft ? i <= part : i >= n - part);
+  const topAt = (i: number) => (upper(i) ? top : at(f1 - 1));
   // Standards, each running to its own height.
   xs.forEach((x, i) => {
-    const up = range(r, 3, 13) * (g.lod === 3 ? 1 : 0.6);
-    p.seg('P', f0, f1, x, base + 3, x + range(r, -0.8, 0.8), top - up, 0, 0, 0.7);
+    const up = range(r, 2, 8) * (g.lod === 3 ? 1 : 0.6);
+    p.seg('P', f0, f1, x, base + 3, x + range(r, -0.8, 0.8), topAt(i) - up, 0, 0, 0.7);
     if (i % 2 === 0)
-      p.seg('P', f0, f1, x + 1.3, base, x + 1.3 + range(r, -0.6, 0.6), top - up + range(r, 2, 6), 0, 0, 0.6);
+      p.seg('P', f0, f1, x + 1.3, base, x + 1.3 + range(r, -0.6, 0.6), topAt(i) - up + range(r, 2, 6), 0, 0, 0.6);
   });
   // Back row.
-  for (const x of [m.x0 + m.dx, m.x1 + m.dx]) p.seg('P', f0, f1, x, base + m.dy, x, top + m.dy, 2, range(r, 4, 9), 0.6);
+  for (const i of [0, n]) {
+    const x = xs[i]! + m.dx;
+    p.seg('P', f0, f1, x, base + m.dy, x, topAt(i) + m.dy, 2, range(r, 3, 6), 0.6);
+  }
   for (let f = f0 + 1; f <= f1; f++) {
-    const y = -f * h;
-    p.seg('P', f - 1, f, m.x0, y, m.x1, y, range(r, 4, 9), range(r, 4, 9), 0.7);
+    const y = at(f);
+    const a = f === f1 && !fromLeft ? xs[n - part]! : m.x0;
+    const b = f === f1 && fromLeft ? xs[part]! : m.x1;
+    p.seg('P', f - 1, f, a, y, b, y, range(r, 4, 9), range(r, 4, 9), 0.7);
     // Boards.
-    p.seg('P', f - 1, f, m.x0, y + 1.8, m.x1, y + 1.8, range(r, 1, 6), range(r, 1, 6), 0.5);
-    p.seg('P', f - 1, f, m.x0 + m.dx, y + m.dy, m.x1 + m.dx, y + m.dy, 2, 5, 0.5);
-    p.seg('P', f - 1, f, m.x1, y, m.x1 + m.dx, y + m.dy, 2, 3, 0);
-    p.seg('P', f - 1, f, m.x0, y, m.x0 + m.dx, y + m.dy, 2, 3, 0);
+    p.seg('P', f - 1, f, a, y + 1.8, b, y + 1.8, range(r, 1, 6), range(r, 1, 6), 0.5);
+    p.seg('P', f - 1, f, a + m.dx, y + m.dy, b + m.dx, y + m.dy, 2, 5, 0.5);
+    p.seg('P', f - 1, f, b, y, b + m.dx, y + m.dy, 2, 3, 0);
+    p.seg('P', f - 1, f, a, y, a + m.dx, y + m.dy, 2, 3, 0);
     // Guard rail.
-    if (g.lod === 3) p.seg('P', f - 1, f, m.x0, y - h * 0.32, m.x1, y - h * 0.32, 1, 1, 0.4);
+    if (g.lod === 3 && f < f1) p.seg('P', f - 1, f, a, y - h * 0.28, b, y - h * 0.28, 1, 1, 0.4);
   }
   // X bracing, two bays by one lift, skipping some.
   for (let f = f0; f < f1; f++) {
     for (let b = 0; b < n; b++) {
+      if (f === f1 - 1 && !(upper(b) && upper(b + 1))) continue;
       if ((b + f) % 2 === 0 || r() < 0.2) {
-        p.seg('P', f, f + 1, xs[b]!, -f * h, xs[b + 1]!, -(f + 1) * h, 1.5, 1.5, 0.4);
-        p.seg('P', f, f + 1, xs[b + 1]!, -f * h, xs[b]!, -(f + 1) * h, 1.5, 1.5, 0.4);
+        p.seg('P', f, f + 1, xs[b]!, at(f), xs[b + 1]!, at(f + 1), 1.5, 1.5, 0.4);
+        p.seg('P', f, f + 1, xs[b + 1]!, at(f), xs[b]!, at(f + 1), 1.5, 1.5, 0.4);
       }
     }
   }
@@ -600,7 +705,7 @@ function scaffold(p: Pen, g: TowerGeometry, h: number): number {
       for (const o of [-1.4, 0.4, 2])
         p.seg('L3', f0, f0 + 1, x + o, base, x + o + range(r, -0.5, 0.5), base - range(r, 3, 6));
   }
-  return top - (g.lod === 3 ? 12 : 8);
+  return top + m.dy * 0.4 - (g.lod === 3 ? 8 : 5);
 }
 
 function lowrise(p: Pen, g: TowerGeometry, h: number): number {

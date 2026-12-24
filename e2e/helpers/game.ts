@@ -1,0 +1,177 @@
+import { expect, type Locator, type Page, type Request } from '@playwright/test';
+import { promptAt } from './content';
+
+const API_HEADERS = { 'x-quantillion': '1' };
+
+export interface RunView {
+  runId: string;
+  sheetNo: number | null;
+  phase: 'idle' | 'countdown' | 'answering' | 'finished';
+  roundIndex: number;
+  total: number;
+  current: { index: number; startsAt: number; deadlineAt: number; attemptsLeft: number } | null;
+  rounds: {
+    status: string;
+    prompt: { text: string } | null;
+    result: { bps: number; answer: { display: string } | null } | null;
+  }[];
+}
+export interface SessionView {
+  serverNow: number;
+  day: { sheetNo: number; dayId: string };
+  daily: RunView | null;
+  practice: RunView | null;
+}
+
+/** The game as a player meets it: found by role, label and copy, never by structure. */
+export class Game {
+  /** The six labels a player can act on. */
+  readonly startButton: Locator;
+  readonly submitButton: Locator;
+  readonly nextButton: Locator;
+  readonly resultsButton: Locator;
+  readonly helpButton: Locator;
+  /** The one text input. Only visible to assistive technology during a round. */
+  readonly input: Locator;
+  readonly prompt: Locator;
+  /** The verdict of a round. */
+  readonly verdict: Locator;
+  /** The heading of the finished sheet. */
+  readonly complete: Locator;
+
+  constructor(readonly page: Page) {
+    this.startButton = page.getByRole('button', { name: /break ground/i });
+    this.submitButton = page.getByRole('button', { name: /submit answer/i });
+    this.nextButton = page.getByRole('button', { name: 'Next prompt' });
+    this.resultsButton = page.getByRole('button', { name: 'See results' });
+    this.helpButton = page.getByRole('button', { name: 'How it works' }).first();
+    this.input = page.getByRole('textbox', { name: /^Name / });
+    this.prompt = page.getByRole('heading', { level: 1, name: /^Name (?!the answer)/ });
+    this.verdict = page.getByRole('region', { name: 'Result', exact: true });
+    this.complete = page.getByRole('heading', { level: 1, name: /complete$/i });
+  }
+
+  /* ---------- Moving through the game ---------- */
+
+  async open(): Promise<void> {
+    await this.page.goto('/');
+  }
+
+  async openLanding(): Promise<void> {
+    await this.open();
+    await expect(this.startButton).toBeVisible();
+  }
+
+  /** Landing to a running clock, by keyboard. */
+  async begin(): Promise<void> {
+    await this.openLanding();
+    await expect(this.startButton).toBeFocused();
+    await this.page.keyboard.press('Enter');
+    await this.running(0);
+  }
+
+  /** Waits until the clock of this round runs and the box takes answers. */
+  async running(round?: number): Promise<void> {
+    if (round !== undefined) await expect(this.prompt).toHaveText(promptAt(round).text);
+    await expect(this.input).toBeEditable();
+    await expect(this.submitButton).toBeEnabled();
+  }
+
+  /** Types over what is in the box and presses Enter. */
+  async say(text: string): Promise<void> {
+    await expect(this.input).toBeFocused();
+    await this.input.selectText();
+    await this.page.keyboard.type(text);
+    await this.page.keyboard.press('Enter');
+  }
+
+  async expectVerdict(tier: string, answer: string | null, bps: number): Promise<void> {
+    await expect(this.verdict.getByRole('heading', { name: tier })).toBeVisible();
+    if (answer !== null) await expect(this.page.getByText(answer, { exact: true }).first()).toBeVisible();
+    await expect(this.verdict).toContainText(`+${bps}`);
+  }
+
+  /** Leaves the verdict by Enter: the first press may only finish the drawing. */
+  async advance(): Promise<void> {
+    await expect(this.verdict).toBeVisible();
+    await expect(async () => {
+      if (await this.verdict.isVisible()) await this.page.keyboard.press('Enter');
+      await expect(this.verdict).toBeHidden({ timeout: 500 });
+    }).toPass({ intervals: [100], timeout: 10_000 });
+  }
+
+  /** The status line, or any other live message, says this. */
+  status(text: string | RegExp): Locator {
+    return this.page.getByRole('status').filter({ hasText: text });
+  }
+
+  /* ---------- The server, asked directly with the cookie of this browser ---------- */
+
+  async session(): Promise<SessionView> {
+    const res = await this.page.request.get('/api/session', { headers: API_HEADERS });
+    expect(res.ok()).toBe(true);
+    return res.json();
+  }
+
+  private async post<T>(path: string, data: object): Promise<T> {
+    const res = await this.page.request.post(`/api${path}`, { headers: API_HEADERS, data });
+    expect(res.ok(), `${path} ${res.status()}`).toBe(true);
+    return res.json();
+  }
+
+  /**
+   * Plays rounds without the browser. An answer per round; null closes the round without one.
+   * The server takes answers during the countdown, so this needs no waiting.
+   */
+  async seed(answers: readonly (string | null)[]): Promise<RunView> {
+    await this.session();
+    let run = await this.post<RunView>('/runs', { mode: 'daily' });
+    for (const text of answers) {
+      const round = `/runs/${run.runId}/rounds/${run.roundIndex}`;
+      await this.post(`${round}/start`, {});
+      if (text === null) run = await this.post(`${round}/close`, {});
+      else {
+        const res = await this.post<{ status: string; run: RunView }>(`${round}/answer`, {
+          text,
+          attemptId: attemptId(),
+        });
+        expect(res.status, text).toBe('accepted');
+        run = res.run;
+      }
+    }
+    return run;
+  }
+
+  /** Uses up refused attempts in the open round. */
+  async wasteAttempts(count: number): Promise<void> {
+    const { daily } = await this.session();
+    const url = `/runs/${daily!.runId}/rounds/${daily!.current!.index}/answer`;
+    for (let i = 0; i < count; i++) await this.post(url, { text: `zzqx ${i}`, attemptId: attemptId() });
+  }
+}
+
+let attempts = 0;
+const attemptId = () => `e2e-attempt-${Date.now()}-${attempts++}`;
+
+export const isAnswer = (r: Request) => r.method() === 'POST' && r.url().endsWith('/answer');
+export const isStart = (r: Request) => r.method() === 'POST' && r.url().endsWith('/start');
+export const isClose = (r: Request) => r.method() === 'POST' && r.url().endsWith('/close');
+
+/** Records the API calls the page makes. */
+export function recordRequests(page: Page): Request[] {
+  const list: Request[] = [];
+  page.on('request', (r) => {
+    if (r.url().includes('/api/')) list.push(r);
+  });
+  return list;
+}
+
+/** Everything that must be on screen is, without scrolling. */
+export async function expectOnScreen(page: Page, ...locators: Locator[]): Promise<void> {
+  for (const locator of locators) await expect(locator).toBeInViewport({ ratio: 0.99 });
+  const scroll = await page.evaluate(() => {
+    const el = document.documentElement;
+    return { x: el.scrollWidth - el.clientWidth, y: Math.round(window.scrollY) };
+  });
+  expect(scroll, 'no sideways overflow, not scrolled').toEqual({ x: 0, y: 0 });
+}

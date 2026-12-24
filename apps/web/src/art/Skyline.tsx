@@ -1,13 +1,14 @@
 import { hash8, ROUNDS, TIERS, type TierId } from '@quantillion/shared';
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { Axis } from './Axis';
+import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { AverageLine, Axis } from './Axis';
 import { type TowerGeometry, towerGeometry } from './geometry';
-import { FRAME_BPS, shortCaption, type SkylineLayout, skylineLayout } from './layout';
+import { placeLabels } from './labels';
+import { FRAME_BPS, type SkylineLayout, skylineLayout, wrapCaption } from './layout';
 import { deviceRatio, paintRising, paintStatic, type Placed, sizeCanvas } from './paintCanvas';
-import { Bubble, Dimension, Entourage, Footprint, Ground, HALO, Note, RoofLabel, TowerInk } from './parts';
+import { Bubble, Dimension, Footprint, Ground, HALO, Note, RoofLabel, TowerInk } from './parts';
 import { mulberry32, seedNumber } from './rng';
 import { revealMs, T } from './timeline';
-import { BLUE, HAND, INK, INK2, MONO, PENCIL } from './tokens';
+import { BLUE, HAND, INK2, MONO, PAPER, PENCIL, RULE } from './tokens';
 import type { SkylineProps, SkylineTower } from './types';
 import { useBuild } from './useBuild';
 import { bloomReady, warmOne, washReady } from './wash';
@@ -26,8 +27,10 @@ export function specimenTowers(dayId: string): SkylineTower[] {
   return set.map((tier, index) => ({ index, state: 'built', tier, seed: hash8(`${seed}|${index}`) }));
 }
 
-function useBox(ref: React.RefObject<HTMLElement | null>) {
+/** Size of the drawing. A drag of the window is read once it settles; a change of `size` before the next paint. */
+function useBox(ref: React.RefObject<HTMLElement | null>, size: SkylineProps['size']) {
   const [box, setBox] = useState<{ w: number; h: number } | null>(null);
+  // biome-ignore lint/correctness/useExhaustiveDependencies: `size` changes the box from outside.
   useLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
@@ -48,7 +51,7 @@ function useBox(ref: React.RefObject<HTMLElement | null>) {
       clearTimeout(timer);
       ro.disconnect();
     };
-  }, [ref]);
+  }, [ref, size]);
   return box;
 }
 
@@ -127,7 +130,7 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
   const root = useRef<HTMLDivElement>(null);
   const svg = useRef<SVGSVGElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
-  const box = useBox(root);
+  const box = useBox(root, size);
   const l = useMemo(() => (box ? skylineLayout(size, box.w, box.h) : null), [box, size]);
 
   // Geometry depends only on what is built, not on the identity of the props.
@@ -150,14 +153,23 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
   const specimen = p.specimen ?? null;
   const ri = p.revealIndex;
   const revealing = !specimen && ri !== null && geos[ri] ? ri : null;
+  const sweeping = !specimen && revealing === null && p.drawAverage === true && average !== null && size !== 'mini';
   const key = specimen
     ? p.bare
       ? null
       : `specimen|${specimen.dayId}`
     : revealing !== null
       ? `${revealing}|${towers[revealing]!.tier}|${towers[revealing]!.seed}`
-      : null;
-  const duration = specimen ? T.specimenEnd : revealing !== null ? revealMs(towers[revealing]!.tier!) : 0;
+      : sweeping
+        ? 'average'
+        : null;
+  const duration = specimen
+    ? T.specimenEnd
+    : revealing !== null
+      ? revealMs(towers[revealing]!.tier!)
+      : sweeping
+        ? T.avgDraw
+        : 0;
   const plan = (i: number) => {
     const tier = towers[i]?.tier ?? 'none';
     if (!specimen) return { delay: 0, rate: 1 };
@@ -173,9 +185,16 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
   useEffect(() => () => cancelAnimationFrame(job.current), []);
   const still = useRef<{ sig: string; c: HTMLCanvasElement } | null>(null);
 
+  const swept = useRef<unknown>(null);
   const paint = (t: number | null) => {
     const c = canvas.current;
     if (!c || !l) return;
+    // Only the average line moves: the paint stays as it is.
+    if (sweeping && t !== null) {
+      if (swept.current === placed) return;
+      swept.current = placed;
+      t = null;
+    }
     const dpr = deviceRatio();
     const ctx = sizeCanvas(c, l.w, l.h, dpr, BLEED);
     if (!ctx) return;
@@ -239,6 +258,8 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
   });
 
   const others = towers.filter((t) => isBuilt(t) && t.index !== revealing);
+  const { places, boxes } = useMemo(() => (l ? placeLabels(l, geos) : { places: [], boxes: [] }), [l, geos]);
+  const clip = `${useId().replaceAll(':', '')}avg`;
   const prevAverage = others.length ? others.reduce((n, t) => n + TIERS[t.tier!].bps, 0) / others.length : null;
 
   return (
@@ -265,7 +286,16 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
           aria-label={specimen ? 'Specimen skyline: an example, not your score.' : describe(towers, average)}
           style={{ position: 'absolute', inset: 0, overflow: 'visible', display: 'block' }}
         >
-          <Sheet l={l} geos={geos} towers={towers} bare={p.bare ?? false} average={average} prevAverage={prevAverage} />
+          {!p.bare && (
+            <Sheet
+              l={l}
+              geos={geos}
+              towers={towers}
+              average={average}
+              prevAverage={revealing === null ? average : prevAverage}
+              building={revealing !== null}
+            />
+          )}
           {geos.map((g, i) => {
             if (!g) return null;
             const pl = plan(i);
@@ -283,8 +313,29 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
             );
           })}
           {average !== null && size !== 'mini' && (
-            <g {...(revealing !== null ? { 'data-build': '' } : {})}>
-              <Axis part="average" l={l} average={average} prevAverage={revealing === null ? null : prevAverage} />
+            <g {...(revealing !== null || sweeping ? { 'data-build': '' } : {})}>
+              {sweeping && (
+                <clipPath id={clip}>
+                  <rect
+                    x={l.left - 8}
+                    y={0}
+                    width={l.axisX - l.left + 10}
+                    height={l.h}
+                    data-k="wipe"
+                    data-a={0}
+                    data-b={T.avgDraw}
+                    data-v={l.axisX - l.left + 10}
+                  />
+                </clipPath>
+              )}
+              {revealing !== null && prevAverage !== null && (
+                <g data-k="cross" data-a={-2} data-b={-1} data-c={T.avgA} data-d={T.avgB} visibility="hidden">
+                  <AverageLine l={l} average={prevAverage} avoid={boxes} />
+                </g>
+              )}
+              <g {...(revealing !== null ? { 'data-k': 'fade', 'data-a': T.avgA, 'data-b': T.avgB } : {})}>
+                <AverageLine l={l} average={average} avoid={boxes} clip={sweeping ? clip : undefined} />
+              </g>
             </g>
           )}
           {/* Lettering last, so no line runs through a number. */}
@@ -302,7 +353,7 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
                   {i === revealing && <Crosshair l={l} x={l.cx[i]!} g={g} />}
                   <g transform={`translate(${l.cx[i]} ${l.groundY})`}>
                     {size === 'full' && <Dimension g={g} />}
-                    <RoofLabel g={g} size={size} />
+                    {places[i] && <RoofLabel g={g} size={size} at={places[i]} />}
                   </g>
                 </g>
               );
@@ -312,7 +363,7 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
               <SpireNote l={l} geos={geos} />
             </g>
           )}
-          {specimen && size !== 'mini' && <Stamp l={l} geos={geos} />}
+          {specimen && !p.bare && <Stamp l={l} geos={geos} />}
         </svg>
       )}
     </div>
@@ -324,16 +375,16 @@ function Sheet({
   l,
   geos,
   towers,
-  bare,
   average,
   prevAverage,
+  building,
 }: {
   l: SkylineLayout;
   geos: Array<TowerGeometry | null>;
   towers: SkylineTower[];
-  bare: boolean;
   average: number | null;
   prevAverage: number | null;
+  building: boolean;
 }) {
   const full = l.size === 'full';
   const mini = l.size === 'mini';
@@ -341,22 +392,21 @@ function Sheet({
   const yF = l.groundY - FRAME_BPS * l.u;
   const right = mini ? l.w - 10 : l.axisX;
   const br = full ? 11.5 : 7.5;
-  const by = l.groundY + (full ? 28 : 17);
+  const by = l.groundY + (full ? 26 : 17);
+  const type = l.P < 118 ? 11 : 12;
   const built = towers
     .filter(isBuilt)
     .map((t) => (l.cx[t.index]! - l.P * 0.2).toFixed(0))
     .join(',');
-  const extras = l.lod === 3 && !bare ? entourage(l, geos) : [];
-  if (bare) return null;
   return (
     <>
       {full && (
-        <g stroke={INK} fill="none" opacity={0.75}>
-          <path d={`M${l.left - 12} ${yF}H${right + 6}`} strokeWidth={0.9} />
-          <path d={`M${l.left - 8} ${yF - 3}H${right + 2}`} strokeWidth={0.5} />
-        </g>
+        // The edge of the drawing. Only a spire crosses it.
+        <path d={`M${l.left - 12} ${yF}H${right + 6}`} stroke={RULE} strokeWidth={0.8} opacity={0.55} fill="none" />
       )}
-      <Axis part="levels" l={l} average={average} prevAverage={prevAverage} />
+      <g {...(building ? { 'data-build': '' } : {})}>
+        <Axis l={l} average={average} prevAverage={prevAverage} />
+      </g>
       {/* Plot centre-lines: the wick of each candle runs up to the sheet high. */}
       {!mini && (
         <g fill="none" strokeLinecap="round">
@@ -365,22 +415,19 @@ function Sheet({
             const x = l.cx[t.index]!;
             const top = y100 - 9;
             const from = g
-              ? l.groundY + (g.tier === 'none' ? -42 : g.topY - (full ? 34 : 20))
+              ? l.groundY + (g.tier === 'none' ? (full ? -68 : -34) : g.topY - (full ? 34 : 20))
               : l.groundY - (t.state === 'active' ? 44 : 0);
             const on = t.state === 'active';
             return (
               <g key={t.index} stroke={on ? BLUE : PENCIL} strokeWidth={on ? 1.2 : 0.8} opacity={on ? 0.95 : 0.85}>
                 {from > top + 6 && <path d={`M${x} ${from}V${top}`} strokeDasharray="12 3 2 3" />}
-                {g?.tier !== 'fattail' && <path d={`M${x - 5} ${y100}h10`} strokeWidth={1} />}
+                {g?.tier !== 'fattail' && <path d={`M${x - 3.5} ${y100}h7`} strokeWidth={0.7} opacity={0.7} />}
                 <path d={`M${x} ${l.groundY + 3}V${by - br - 1}`} />
               </g>
             );
           })}
         </g>
       )}
-      {extras.map((e) => (
-        <Entourage key={`${e.kind}${e.x}`} {...e} y={l.groundY} />
-      ))}
       {towers.map((t) =>
         geos[t.index] ? null : (
           <g key={t.index} transform={`translate(${l.cx[t.index]} ${l.groundY})`}>
@@ -406,36 +453,22 @@ function Sheet({
             <text
               key={t.index}
               x={l.cx[t.index]}
-              y={by + 30}
+              y={by + 26}
               textAnchor="middle"
               fontFamily={MONO}
-              fontSize={l.P < 118 ? 11 : 12}
+              fontSize={type}
               fill={INK2}
             >
-              {shortCaption(t.caption, Math.min(16, Math.floor(l.P / 7)))}
+              {wrapCaption(t.caption, Math.floor((l.P + 3) / (type * 0.6))).map((line, k) => (
+                <tspan key={line} x={l.cx[t.index]} dy={k ? 13 : 0}>
+                  {line}
+                </tspan>
+              ))}
             </text>
           ) : null,
         )}
     </>
   );
-}
-
-/** Trees and figures go only where two neighbours leave room, at most five a sheet. */
-function entourage(l: SkylineLayout, geos: Array<TowerGeometry | null>) {
-  const out: Array<{ x: number; kind: 'tree' | 'people'; seed: number }> = [];
-  for (let i = 0; i < geos.length && out.length < 5; i++) {
-    const g = geos[i];
-    if (!g || g.tier === 'none') continue;
-    const n = geos[i + 1];
-    const a = l.cx[i]! + g.right;
-    const b = i + 1 < geos.length ? l.cx[i + 1]! + (n ? n.dimX - 6 : -l.P * 0.3) : l.axisX - 8;
-    const room = b - a;
-    const seed = seedNumber(g.seed) ^ i;
-    if (room >= 17)
-      out.push({ x: a + room * 0.5, kind: out.filter((e) => e.kind === 'tree').length < 3 ? 'tree' : 'people', seed });
-    else if (room >= 11) out.push({ x: a + room * 0.5, kind: 'people', seed });
-  }
-  return out;
 }
 
 function Crosshair({ l, x, g }: { l: SkylineLayout; x: number; g: TowerGeometry }) {
@@ -468,13 +501,16 @@ function SpireNote({ l, geos }: { l: SkylineLayout; geos: Array<TowerGeometry | 
   if (i < 0 || l.P < 112) return null;
   const x = l.cx[i]!;
   const y = l.groundY - FRAME_BPS * l.u;
-  // Behind the finished drawing only: appears with the tower's own label.
+  // Written toward the middle of the sheet, away from the axis.
+  const k = i > 4 ? -1 : 1;
+  const at = (v: number) => x + v * k;
   return (
     <g data-k="fade" data-a={T.ftNameA} data-b={T.ftNameB}>
       <Note
-        x={x + 30}
+        x={at(30)}
         y={y - 9}
-        to={`M${x + 27} ${y - 12}C${x + 19} ${y - 13} ${x + 13} ${y - 9} ${x + 6} ${y - 2}M${x + 11} ${y - 3}l-5 1.4l1.4 -5`}
+        anchor={k > 0 ? 'start' : 'end'}
+        to={`M${at(27)} ${y - 12}C${at(19)} ${y - 13} ${at(13)} ${y - 9} ${at(6)} ${y - 2}M${at(11)} ${y - 3}L${at(6)} ${y - 1.6}L${at(7.4)} ${y - 6.6}`}
       >
         through the frame
       </Note>
@@ -484,36 +520,53 @@ function SpireNote({ l, geos }: { l: SkylineLayout; geos: Array<TowerGeometry | 
 
 function Stamp({ l, geos }: { l: SkylineLayout; geos: Array<TowerGeometry | null> }) {
   // Where the sky is emptiest: over the lowest pair of neighbours.
+  const top = (i: number) => -(geos[i]?.topY ?? 0);
   let best = 0;
   let low = Number.POSITIVE_INFINITY;
   for (let i = 0; i < geos.length - 1; i++) {
-    const h = Math.max(-(geos[i]?.topY ?? 0), -(geos[i + 1]?.topY ?? 0));
+    const h = Math.max(top(i), top(i + 1));
     const near =
-      Math.max(-(geos[i - 1]?.topY ?? 0), -(geos[i + 2]?.topY ?? 0)) * 0.1 +
+      Math.max(top(i - 1), top(i + 2)) * 0.1 +
       (geos[i - 1]?.tier === 'fattail' || geos[i + 2]?.tier === 'fattail' ? 40 * l.u : 0);
     if (h + near < low) {
       low = h + near;
       best = i;
     }
   }
+  const mini = l.size === 'mini';
   const full = l.size === 'full';
-  const x = (l.cx[best]! + l.cx[best + 1]!) / 2;
-  const y = l.groundY - (full ? 88 : 84) * l.u;
+  // Out of the coloured sky of a Fat Tail next door.
+  const shy = geos[best - 1]?.tier === 'fattail' ? 0.36 : geos[best + 2]?.tier === 'fattail' ? -0.36 : 0;
+  const x = (l.cx[best]! + l.cx[best + 1]!) / 2 + shy * l.P;
   const s = full ? Math.min(1, l.P / 140) : 0.5;
+  const red = '#B8401F';
+  if (mini) {
+    const y = l.groundY - Math.min(l.groundY - 9, Math.max(top(best), top(best + 1)) + 14);
+    return (
+      <g transform={`translate(${x} ${y}) rotate(-3)`} opacity={0.9}>
+        <rect x={-36} y={-7.5} width={72} height={15} fill={PAPER} fillOpacity={0.8} stroke={red} strokeWidth={1.1} />
+        <text
+          x={0.5}
+          y={3.8}
+          textAnchor="middle"
+          fontFamily={MONO}
+          fontSize={11}
+          fontWeight={600}
+          letterSpacing="1"
+          fill={red}
+        >
+          SPECIMEN
+        </text>
+      </g>
+    );
+  }
+  const y = l.groundY - (full ? 88 : 84) * l.u;
   return (
     <g transform={`translate(${x} ${y}) rotate(-5) scale(${s})`}>
       <g opacity={0.82}>
-        <rect x={-92} y={-21} width={184} height={40} fill="none" stroke="#B8401F" strokeWidth={2.2} />
-        <rect x={-88} y={-17} width={176} height={32} fill="none" stroke="#B8401F" strokeWidth={0.8} />
-        <text
-          y={7}
-          textAnchor="middle"
-          fontFamily={MONO}
-          fontSize={23}
-          fontWeight={600}
-          letterSpacing="5"
-          fill="#B8401F"
-        >
+        <rect x={-92} y={-21} width={184} height={40} fill="none" stroke={red} strokeWidth={2.2} />
+        <rect x={-88} y={-17} width={176} height={32} fill="none" stroke={red} strokeWidth={0.8} />
+        <text y={7} textAnchor="middle" fontFamily={MONO} fontSize={23} fontWeight={600} letterSpacing="5" fill={red}>
           SPECIMEN
         </text>
       </g>

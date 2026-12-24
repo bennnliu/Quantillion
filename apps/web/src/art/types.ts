@@ -24,6 +24,8 @@ export interface SkylineProps {
   average: number | null;
   /** Landing only: draws the specimen skyline with its stamp. */
   specimen?: { dayId: string } | null;
+  /** Results: when this turns true the average line is drawn across the sheet once, left to right. */
+  drawAverage?: boolean;
   reducedMotion: boolean;
 }
 /** One tower at full detail (16 px per storey). Phone reveal and art lab. */

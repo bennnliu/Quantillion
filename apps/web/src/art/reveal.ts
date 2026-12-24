@@ -8,6 +8,7 @@ import { ease, span } from './timeline';
  *   data-k="cross" data-a data-b data-c data-d   in between a and b, out between c and d
  *   data-k="move"  data-a data-b data-y   slides from y px away
  *   data-k="count" data-a data-b data-v   counts up to v
+ *   data-k="wipe"  data-a data-b data-v   grows the width attribute (a clip) to v
  */
 type Item = { el: SVGElement; k: string; a: number; b: number; c: number; d: number; v: number };
 
@@ -61,6 +62,9 @@ export class Reveal {
           s.transform = m === 0 ? '' : `translateY(${m}px)`;
           break;
         }
+        case 'wipe':
+          it.el.setAttribute('width', String(it.v * (1 - (1 - q) ** 1.7)));
+          break;
         case 'count': {
           const node = it.el.firstChild;
           if (node) node.nodeValue = String(Math.round(it.v * (q >= 1 ? 1 : ease(q))));
@@ -81,6 +85,7 @@ export class Reveal {
         s.visibility = '';
         s.opacity = '';
       } else if (k === 'move') s.transform = '';
+      else if (k === 'wipe') el.setAttribute('width', String(v));
       else if (k === 'count') {
         if (el.firstChild) el.firstChild.nodeValue = String(v);
       } else s.opacity = '';

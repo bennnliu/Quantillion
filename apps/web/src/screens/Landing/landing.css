@@ -51,9 +51,6 @@
   font: 400 13px / 18px var(--mono);
   color: var(--ink-2);
 }
-.landing-sheet {
-  text-wrap: balance;
-}
 .landing-reset {
   color: var(--ink-3);
 }
@@ -142,12 +139,6 @@
 [data-layout="phone"] .landing-under {
   justify-content: flex-end;
 }
-[data-layout="phone"] .landing-sheet .landing-dot {
-  display: none;
-}
-[data-layout="phone"] .landing-sheet span {
-  display: block;
-}
 [data-layout="phone"] .landing-foot {
   justify-content: space-between;
   gap: 10px;
@@ -172,6 +163,7 @@
 /* No room for silhouettes: name and number carry the tier, and How it works has the drawings. */
 [data-layout="phone"][data-short] .landing-lead .q-legend__item {
   display: block;
+  justify-items: normal;
   padding: 2px 1px;
   text-align: center;
 }
@@ -203,21 +195,10 @@
   display: none;
 }
 
-/* The narrowest phones: the start control's words and its keycap both have to fit. */
 @media (max-width: 359.98px) {
-  .stage[data-screen="landing"] .q-strip__cta {
-    font-size: 16px;
-  }
-  .stage[data-screen="landing"] .q-strip__cursor {
-    display: none;
-  }
-  .stage[data-screen="landing"] .q-strip__start .q-strip__key {
-    padding-inline: 10px;
-    gap: 8px;
-  }
   .landing-reset {
-    letter-spacing: -0.02em;
     font-size: 11px;
+    letter-spacing: -0.02em;
   }
 }
 

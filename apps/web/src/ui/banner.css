@@ -19,4 +19,13 @@
   .q-banner[data-tone="error"] .q-banner__text {
     color: var(--vermilion);
   }
+  /* A message row on the narrowest phones is 68 px high. */
+  @media (max-width: 359.98px) {
+    .q-banner {
+      gap: 8px;
+      padding: 4px 6px 4px 10px;
+      font-size: 12px;
+      line-height: 16px;
+    }
+  }
 }

@@ -33,6 +33,25 @@ const SETS: Record<string, Array<[TierId, string, string]>> = {
     ['edge', 'b7a90e15', 'Gamma'],
     ['crowded', '6e2f8d04', 'Tulips'],
   ],
+  // Worst case for lettering: low average, neighbours of equal height, long answers, Fat Tail against the axis.
+  d: [
+    ['consensus', '3c61a7b3', 'Counterparty risk'],
+    ['crowded', '5a2f8d14', 'Collateralised debt obligation'],
+    ['crowded', '99ab8d04', 'Tristan da Cunha'],
+    ['consensus', '77c61d7b', 'Gold'],
+    ['none', '00000002', 'No Fill'],
+    ['none', '00000003', 'No Fill'],
+    ['consensus', '01c6d7b3', 'Apple'],
+  ],
+  e: [
+    ['offindex', '21be22f0', 'Cocoa'],
+    ['none', '00000005', 'No Fill'],
+    ['edge', 'a7a90e15', 'Democratic Republic of the Congo'],
+    ['crowded', '1e2f8d04', 'Tulips'],
+    ['offindex', '01be22f0', 'Vanuatu vatu'],
+    ['darkpool', '5410acde', 'Tenge'],
+    ['fattail', 'a00d5eed', 'Turk’s Head'],
+  ],
   c: [
     ['edge', '12fe45a9', 'Rapeseed'],
     ['consensus', '8d3b6c20', 'Apple'],
@@ -227,7 +246,7 @@ function View() {
       return (
         <Page foot={Number(q.get('foot') ?? 92)}>
           <Box w="100%" h={h}>
-            <Skyline {...base(q.get('set') ?? 'a')} />
+            <Skyline {...base(q.get('set') ?? 'a')} drawAverage={q.has('sweep')} />
           </Box>
         </Page>
       );
@@ -256,6 +275,7 @@ function Landing() {
       </button>
       <Skyline
         {...base('c')}
+        size={(q.get('size') ?? 'full') as SkylineProps['size']}
         towers={towersOf('c').map((t) => ({ index: t.index, state: t.index ? 'empty' : 'active' }))}
         average={null}
         specimen={on ? { dayId: q.get('day') ?? DAY } : null}

@@ -81,10 +81,21 @@
       letter-spacing: 0.14em;
       gap: 8px;
     }
-    /* The date is repeated on the landing page; the number is enough here. */
+    /* No room for the date; the number is enough here. */
     .q-header__date,
     .q-header__sheet > span {
       display: none;
+    }
+  }
+  @media (max-width: 359.98px) {
+    .q-header__mark {
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      gap: 6px;
+    }
+    .q-header__sheet {
+      font-size: 12px;
+      letter-spacing: 0.02em;
     }
   }
 }
