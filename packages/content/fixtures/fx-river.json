@@ -1,0 +1,112 @@
+{
+  "id": "fx-river",
+  "slot": 7,
+  "text": "Name a river.",
+  "label": "River",
+  "category": "Fixture",
+  "scope": "Fixture prompt for tests. Accents, articles and the optional word river.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 40,
+  "sources": [
+    "https://example.com/fixture"
+  ],
+  "strip": {
+    "prefix": [
+      "river",
+      "rio"
+    ],
+    "suffix": [
+      "river"
+    ]
+  },
+  "answers": [
+    {
+      "display": "Nile",
+      "tier": "consensus"
+    },
+    {
+      "display": "Amazon",
+      "tier": "consensus"
+    },
+    {
+      "display": "Thames",
+      "tier": "consensus"
+    },
+    {
+      "display": "Mississippi",
+      "tier": "consensus"
+    },
+    {
+      "display": "Danube",
+      "aliases": [
+        "donau"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yangtze",
+      "aliases": [
+        "chang jiang",
+        "yangzi"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mekong",
+      "tier": "crowded"
+    },
+    {
+      "display": "Ganges",
+      "aliases": [
+        "ganga"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rhine",
+      "aliases": [
+        "rhein"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Seine",
+      "tier": "offindex"
+    },
+    {
+      "display": "Zambezi",
+      "tier": "edge"
+    },
+    {
+      "display": "Orinoco",
+      "tier": "edge"
+    },
+    {
+      "display": "Loire",
+      "tier": "edge"
+    },
+    {
+      "display": "Paraná",
+      "tier": "edge"
+    },
+    {
+      "display": "Okavango",
+      "aliases": [
+        "cubango",
+        "kavango"
+      ],
+      "tier": "fattail",
+      "fact": "It never reaches the sea: it empties into an inland delta in the Kalahari basin of Botswana."
+    }
+  ],
+  "tail": [
+    "Irrawaddy|ayeyarwady",
+    "Dniester|dnister",
+    "Vistula|wisla|wisła",
+    "Tagus|tejo|tajo",
+    "São Francisco",
+    "Guadalquivir",
+    "Pilcomayo"
+  ]
+}

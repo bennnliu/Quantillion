@@ -1,0 +1,135 @@
+{
+  "id": "fx-bank",
+  "slot": 3,
+  "text": "Name a bank.",
+  "label": "Bank",
+  "category": "Fixture",
+  "scope": "Fixture prompt for tests. Has an ambiguous name and optional suffix words.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 40,
+  "sources": [
+    "https://example.com/fixture"
+  ],
+  "strip": {
+    "prefix": [
+      "bank of"
+    ],
+    "suffix": [
+      "bank",
+      "group",
+      "and co"
+    ]
+  },
+  "answers": [
+    {
+      "display": "JPMorgan Chase",
+      "aliases": [
+        "jp morgan",
+        "jpmorgan",
+        "chase",
+        "jpm"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Goldman Sachs",
+      "aliases": [
+        "goldman",
+        "gs"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Morgan Stanley",
+      "aliases": [
+        "ms"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "HSBC",
+      "tier": "consensus"
+    },
+    {
+      "display": "Barclays",
+      "tier": "offindex"
+    },
+    {
+      "display": "Deutsche Bank",
+      "aliases": [
+        "deutsche",
+        "db"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "UBS",
+      "tier": "offindex"
+    },
+    {
+      "display": "Citigroup",
+      "aliases": [
+        "citi",
+        "citibank"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Santander",
+      "aliases": [
+        "banco santander"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lehman Brothers",
+      "aliases": [
+        "lehman"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Nomura",
+      "tier": "edge"
+    },
+    {
+      "display": "Macquarie",
+      "tier": "edge"
+    },
+    {
+      "display": "Standard Chartered",
+      "aliases": [
+        "stanchart"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Monte dei Paschi di Siena",
+      "aliases": [
+        "monte dei paschi",
+        "mps",
+        "monte paschi"
+      ],
+      "tier": "fattail",
+      "fact": "Founded in 1472 in Siena, it is widely described as the oldest bank still operating."
+    }
+  ],
+  "tail": [
+    "Barings|barings bank|baring brothers",
+    "Rabobank",
+    "Nordea",
+    "Mizuho|mizuho financial",
+    "Itaú Unibanco|itau",
+    "DBS|dbs bank"
+  ],
+  "ambiguous": [
+    {
+      "text": "Morgan",
+      "answers": [
+        "jpmorgan-chase",
+        "morgan-stanley"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "fx-language",
+  "slot": 2,
+  "text": "Name a programming language.",
+  "label": "Language",
+  "category": "Fixture",
+  "scope": "Fixture prompt for tests. Short names that must never fuzzy-match each other.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 40,
+  "sources": [
+    "https://example.com/fixture"
+  ],
+  "answers": [
+    {
+      "display": "Python",
+      "tier": "consensus"
+    },
+    {
+      "display": "JavaScript",
+      "aliases": [
+        "js",
+        "java script"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Java",
+      "tier": "consensus"
+    },
+    {
+      "display": "C",
+      "tier": "consensus"
+    },
+    {
+      "display": "C++",
+      "aliases": [
+        "cpp",
+        "c plus plus"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "C#",
+      "aliases": [
+        "c sharp",
+        "csharp"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rust",
+      "tier": "crowded"
+    },
+    {
+      "display": "Go",
+      "aliases": [
+        "golang"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ruby",
+      "tier": "offindex"
+    },
+    {
+      "display": "Kotlin",
+      "tier": "edge"
+    },
+    {
+      "display": "Haskell",
+      "tier": "edge"
+    },
+    {
+      "display": "OCaml",
+      "tier": "edge"
+    },
+    {
+      "display": "Fortran",
+      "tier": "edge"
+    },
+    {
+      "display": "Plankalkül",
+      "aliases": [
+        "plankalkul"
+      ],
+      "tier": "fattail",
+      "fact": "Designed by Konrad Zuse in the 1940s, it is often called the first high-level programming language."
+    }
+  ],
+  "tail": [
+    "Erlang",
+    "Elixir",
+    "F#|f sharp|fsharp",
+    "APL",
+    "q",
+    "k",
+    "COBOL",
+    "Julia",
+    "Scala"
+  ]
+}

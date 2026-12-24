@@ -1,0 +1,45 @@
+{
+  "name": "quantillion",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "infra"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run content:build && npm run build -w @quantillion/web && node scripts/build-api.mjs",
+    "start": "node scripts/start.mjs",
+    "typecheck": "npm run typecheck --workspaces --if-present && tsc --noEmit -p e2e/tsconfig.json",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "test": "vitest run --passWithNoTests",
+    "e2e": "playwright test -c e2e/playwright.config.ts",
+    "content:check": "tsx packages/content/src/cli/check.ts",
+    "content:build": "tsx packages/content/src/cli/build.ts",
+    "content:try": "tsx packages/content/src/cli/try.ts",
+    "content:panel": "tsx packages/content/src/cli/panel.ts",
+    "content:schedule": "tsx packages/content/src/cli/schedule.ts",
+    "art:shots": "node scripts/art-shots.mjs",
+    "screens:shots": "node scripts/screens-shots.mjs",
+    "check:leak": "node scripts/check-leak.mjs",
+    "standalone": "npm run content:build && npm run build -w @quantillion/standalone",
+    "synth": "npm run synth -w @quantillion/infra"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.12",
+    "@playwright/test": "1.63.0",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "playwright": "1.63.0",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}
