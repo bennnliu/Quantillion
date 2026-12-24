@@ -1,0 +1,369 @@
+/* The verdict. Unlayered on purpose: it wins over the primitives. Place and size come from .stage-reveal. */
+.rv {
+  isolation: isolate;
+}
+
+/* ---------- The stroke ---------- */
+.rv-reading {
+  position: relative;
+  z-index: -1;
+  height: 16px;
+  margin-top: 16px;
+  pointer-events: none;
+}
+.rv-reading canvas {
+  position: absolute;
+  top: calc(50% - 26px);
+  left: 0;
+  max-width: none;
+  mix-blend-mode: multiply;
+}
+.rv-reading__rule {
+  position: absolute;
+  inset: 50% 0 auto;
+  border-top: 1px solid var(--rule);
+  opacity: 0.7;
+}
+[data-tier="none"] .rv-reading__rule {
+  border-top-style: dashed;
+}
+.rv-reading__tick {
+  position: absolute;
+  top: calc(50% - 4px);
+  left: calc(var(--at) * 100%);
+  width: 1px;
+  height: 9px;
+  margin-left: -1px;
+  background: var(--rule);
+}
+.rv-reading__tick[data-on] {
+  top: calc(50% - 8px);
+  width: 2px;
+  height: 17px;
+  margin-left: -2px;
+  background: var(--ink);
+}
+
+/* ---------- The words ---------- */
+.rv-body {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  column-gap: 32px;
+  padding-top: 16px;
+}
+.rv-score {
+  display: flex;
+  align-items: baseline;
+  white-space: nowrap;
+  font: 500 var(--fs-bps) / 1 var(--serif);
+  letter-spacing: -0.02em;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--ink);
+}
+.rv-score__plus {
+  margin-right: 2px;
+  font-size: 0.72em;
+  color: var(--ink-2);
+}
+.rv-count {
+  display: inline-block;
+  text-align: right;
+}
+.rv-count::after {
+  content: attr(data-final);
+  display: block;
+  /* The smaller plus sign. */
+  padding-left: 0.38em;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
+.rv-score__unit {
+  margin-left: 8px;
+  font: 400 14px / 1 var(--mono);
+  letter-spacing: 0;
+  color: var(--ink-2);
+}
+.rv-name {
+  font: 500 34px / 38px var(--serif);
+  letter-spacing: -0.015em;
+  color: var(--ink-tier);
+  transform-origin: 0 60%;
+}
+.rv-line {
+  margin-top: 1px;
+  text-wrap: balance;
+}
+.rv-note {
+  margin-top: 4px;
+  font: 400 13px / 18px var(--mono);
+  color: var(--ink-2);
+}
+.rv-next {
+  position: relative;
+  padding-top: 8px;
+}
+.rv-error {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: 24ch;
+  text-align: right;
+  font: 400 13px / 18px var(--mono);
+  color: var(--vermilion);
+}
+
+/* The jackpot's fact, in a ruled box with drafted corners. */
+.rv-fact {
+  position: relative;
+  margin-top: 6px;
+  padding: 10px 14px 11px;
+  background: var(--card);
+  font: 400 13px / 19px var(--mono);
+  color: var(--ink);
+  text-wrap: pretty;
+}
+.rv-fact::before,
+.rv-fact::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  border: 0 solid var(--ink);
+}
+.rv-fact::before {
+  inset: 0 -6px;
+  border-block-width: 1px;
+}
+.rv-fact::after {
+  inset: -6px 0;
+  border-inline-width: 1px;
+}
+
+.rv-fact + .rv-note {
+  margin-top: 13px;
+}
+
+/* ---------- Tiers ---------- */
+.rv[data-tier="none"] .rv-score,
+.rv[data-tier="none"] .rv-score__plus {
+  color: var(--ink-3);
+}
+.rv[data-tier="fattail"] .rv-name {
+  font-size: 44px;
+  line-height: 44px;
+}
+
+/* ---------- Choreography ---------- */
+@keyframes rv-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes rv-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@keyframes rv-stamp {
+  from {
+    opacity: 0;
+    transform: scale(1.09);
+  }
+}
+@keyframes rv-ink {
+  from {
+    color: var(--pencil);
+  }
+}
+/* Until the verdict the button is only a pencil outline, so it does not compete with the tower. */
+@keyframes rv-solid {
+  from {
+    background-color: rgb(255 253 248 / 0.5);
+    color: var(--ink-3);
+    box-shadow: inset 0 0 0 1px var(--grid-major);
+  }
+}
+.rv[data-playing] .rv-score {
+  animation: rv-ink 200ms var(--t-name) var(--ease) both;
+}
+.rv[data-playing] .rv-name {
+  animation: rv-stamp 220ms var(--t-name) var(--ease) both;
+}
+.rv[data-playing] .rv-line {
+  animation: rv-rise 260ms var(--t-line) var(--ease) both;
+}
+.rv[data-playing] :is(.rv-note, .rv-fact) {
+  animation: rv-rise 260ms var(--t-notes) var(--ease) both;
+}
+.rv[data-playing] .rv-next .q-btn {
+  animation: rv-solid 220ms var(--t-next) var(--ease) both;
+}
+.rv[data-playing] .rv-reading__tick[data-on] {
+  animation: rv-in 160ms calc(var(--t-name) - 100ms) var(--ease) both;
+}
+/* Settled or skipped: the price simply stands. Chrome sometimes failed to paint the end of that fade. */
+:root:has(.rv:not([data-playing])) .q-strip__fill {
+  animation: none;
+}
+/* The strip stamps the answer at once. The price waits for the verdict, or it would give the ending away. */
+:root:has(.rv[data-playing]:not([data-tier="none"])) .q-strip__fill {
+  animation-delay: 1400ms;
+}
+:root:has(.rv[data-playing][data-tier="fattail"]) .q-strip__fill {
+  animation-delay: 2050ms;
+}
+
+/* The jackpot has the most to say: the count goes beside the name, clear of the spire. */
+@media (min-width: 1000px) {
+  .rv[data-tier="fattail"]:not([data-compact]) .rv-verdict {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .rv[data-tier="fattail"]:not([data-compact]) .rv-verdict > * {
+    grid-column: 1 / -1;
+  }
+  .rv[data-tier="fattail"]:not([data-compact]) .rv-name {
+    grid-area: 1 / 1;
+  }
+  .rv[data-tier="fattail"]:not([data-compact]) .rv-tally {
+    grid-area: 1 / 2;
+    align-self: end;
+    justify-self: end;
+    margin: 0 0 7px 24px;
+  }
+}
+
+/* A small landscape window: the jackpot keeps its fact and gives up the count. */
+@media (max-width: 999.98px) and (max-height: 799.98px) {
+  .rv[data-tier="fattail"]:not([data-compact]) {
+    --fs-verdict: 17px;
+  }
+  .rv[data-tier="fattail"]:not([data-compact]) .rv-name {
+    font-size: 38px;
+    line-height: 38px;
+  }
+  .rv[data-tier="fattail"]:not([data-compact]) .rv-fact {
+    padding: 6px 12px 7px;
+    line-height: 17px;
+  }
+  .rv[data-tier="fattail"]:not([data-compact]) .rv-tally {
+    display: none;
+  }
+}
+
+/* ---------- Tall wide sheets have room for a larger verdict ---------- */
+@media (min-width: 1000px) and (min-height: 800px) {
+  .rv:not([data-compact]) {
+    --fs-bps: 72px;
+    --fs-verdict: 24px;
+  }
+  .rv:not([data-compact]) .rv-reading {
+    margin-top: 20px;
+  }
+  .rv:not([data-compact]) .rv-body {
+    padding-top: 22px;
+  }
+  .rv:not([data-compact]) .rv-name {
+    font-size: 42px;
+    line-height: 44px;
+  }
+  .rv[data-tier="fattail"]:not([data-compact]) .rv-name {
+    font-size: 54px;
+    line-height: 52px;
+  }
+}
+
+/* ---------- Phone ---------- */
+.rv[data-compact] {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto auto var(--sky-h, 56px) var(--reveal-foot, 72px);
+}
+.rv[data-compact] .rv-hero {
+  grid-row: 1;
+  display: flex;
+  align-items: flex-end;
+  min-height: 0;
+}
+.rv[data-compact] .rv-reading {
+  grid-row: 2;
+  margin-top: 4px;
+}
+/* The words read like the caption under a drawing: name at the left, price at the right. */
+.rv[data-compact] .rv-body {
+  grid-row: 3;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 12px;
+  padding: 6px 0 10px;
+}
+.rv[data-compact] .rv-verdict {
+  display: contents;
+}
+.rv[data-compact] .rv-verdict > * {
+  grid-column: 1 / -1;
+}
+.rv[data-compact] .rv-name {
+  grid-area: 1 / 1;
+  align-self: end;
+  font-size: 30px;
+  line-height: 40px;
+  white-space: nowrap;
+}
+.rv[data-compact][data-tier="fattail"] .rv-name {
+  font-size: 40px;
+}
+.rv[data-compact] .rv-score {
+  grid-area: 1 / 2;
+  align-self: end;
+  font-size: 40px;
+  line-height: 40px;
+}
+.rv[data-compact] .rv-score__unit {
+  margin-left: 5px;
+  font-size: 13px;
+}
+.rv[data-compact] .rv-fact {
+  margin: 12px 6px 6px;
+  padding: 8px 12px 9px;
+  line-height: 18px;
+}
+.rv[data-compact] .rv-next {
+  position: relative;
+  grid-row: 5;
+  align-self: start;
+  padding-top: 10px;
+}
+.rv[data-compact] .rv-next .q-btn {
+  min-height: 48px;
+}
+/* Above the button, over the drawing: the button must not move under the thumb. */
+.rv[data-compact] .rv-error {
+  position: absolute;
+  inset: auto 0 calc(100% - 4px);
+  width: auto;
+  padding: 6px 10px;
+  background: var(--card);
+  border: 1px solid var(--vermilion);
+  text-align: center;
+}
+@media (max-width: 767.98px) and (max-height: 640px) {
+  .rv[data-compact] {
+    --fs-verdict: 17px;
+  }
+  .rv[data-compact][data-tier="fattail"] {
+    --fs-verdict: 15px;
+  }
+  .rv[data-compact] .rv-body {
+    padding: 0 0 4px;
+  }
+  .rv[data-compact] .rv-fact {
+    margin: 8px 6px 4px;
+    padding: 5px 10px 6px;
+    font-size: 13px;
+    line-height: 17px;
+  }
+  .rv[data-compact] .rv-fact + .rv-note {
+    margin-top: 8px;
+  }
+}

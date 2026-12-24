@@ -1,0 +1,35 @@
+@layer reset, base, ui;
+@layer ui {
+  .q-help {
+    display: grid;
+    gap: 16px;
+    font: 400 14px / 22px var(--mono);
+    color: var(--ink);
+    text-wrap: pretty;
+  }
+  .q-help__rules {
+    counter-reset: rule;
+    display: grid;
+    gap: 10px;
+  }
+  .q-help__rules li {
+    counter-increment: rule;
+    position: relative;
+    padding-left: 40px;
+    min-height: 24px;
+  }
+  /* The numbered bubbles under the plots. */
+  .q-help__rules li::before {
+    content: counter(rule);
+    position: absolute;
+    left: 0;
+    top: -1px;
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    border: 1px solid var(--ink);
+    border-radius: 50%;
+    font: 600 12px / 1 var(--mono);
+  }
+}

@@ -1,0 +1,63 @@
+import { useEffect } from 'react';
+import { type GameActions, type GameState, screenOf } from '../../state';
+import { Dialog } from '../../ui';
+import { closeHelp, openHelp, useHelpOpen } from './store';
+import { TierLegend } from './TierLegend';
+import './help.css';
+
+const RULES = [
+  'Seven prompts. Each asks you to name one thing.',
+  'You have 25 seconds. Type an answer and press Enter.',
+  'Wrong or unlisted answers cost only time. Keep trying.',
+  'Your first accepted answer is locked in: one per prompt.',
+  'Rarer answers score more basis points of alpha and build taller towers.',
+  'Everyone gets the same sheet each day. It resets at midnight, New York time.',
+];
+
+/** `?` opens help where no one is typing against the clock. */
+const KEY_SCREENS = new Set(['landing', 'reveal', 'results']);
+
+export function HelpDialog({ game }: { game: GameState; actions: GameActions }) {
+  const open = useHelpOpen();
+  const listens = KEY_SCREENS.has(screenOf(game));
+
+  useEffect(() => {
+    if (!listens) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== '?' || e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (document.querySelector('dialog[open]')) return;
+      const el = e.target as HTMLElement | null;
+      // A box that can be typed in keeps its characters.
+      if (el instanceof HTMLInputElement && !el.readOnly && el.tabIndex !== -1) return;
+      e.preventDefault();
+      openHelp();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [listens]);
+
+  // The flag lives outside React: do not leave it set for the next mount.
+  useEffect(() => closeHelp, []);
+
+  return (
+    <Dialog open={open} onClose={closeHelp} title="How it works">
+      <div className="q-help">
+        <ol className="q-help__rules">
+          {RULES.map((rule) => (
+            <li key={rule}>{rule}</li>
+          ))}
+        </ol>
+        <TierLegend />
+        <p>
+          A basis point (bp) is one hundredth of a percent. Here it is simply the score: up to 100 per prompt, 700 per
+          sheet.
+        </p>
+        <p>Tiers are set by our editors, not by live voting. Counts of players, where shown, are real.</p>
+        <p>
+          No account. One anonymous cookie keeps your place. Answers are checked on our server; unrecognised ones are
+          logged without identity to improve the lists.
+        </p>
+      </div>
+    </Dialog>
+  );
+}

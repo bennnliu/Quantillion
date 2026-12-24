@@ -1,0 +1,70 @@
+import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import { afterEach, describe, expect, it } from 'vitest';
+import { type GameActions, type GameState, initialState } from '../../state';
+import { HelpDialog } from './HelpDialog';
+import { closeHelp, openHelp } from './store';
+
+afterEach(() => {
+  cleanup();
+  act(closeHelp);
+});
+
+const actions = {} as GameActions;
+const inPhase = (phase: GameState['phase']): GameState => ({ ...initialState, phase });
+
+function Page({ phase = 'landing' as GameState['phase'] }) {
+  return (
+    <>
+      <button type="button" onClick={openHelp}>
+        opener
+      </button>
+      <input aria-label="answer" />
+      <HelpDialog game={inPhase(phase)} actions={actions} />
+    </>
+  );
+}
+
+const dialog = () => screen.queryByRole('dialog', { name: 'How it works' });
+
+describe('HelpDialog', () => {
+  it('takes focus, keeps Tab inside and returns focus on Esc', async () => {
+    render(<Page />);
+    const user = userEvent.setup();
+    const opener = screen.getByRole('button', { name: 'opener' });
+    await user.click(opener);
+    expect(document.activeElement).toBe(screen.getByRole('heading', { name: 'How it works' }));
+    await user.tab();
+    expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Close' }));
+    await user.tab();
+    expect(dialog()?.contains(document.activeElement)).toBe(true);
+    await user.keyboard('{Escape}');
+    expect(dialog()).toBeNull();
+    expect(document.activeElement).toBe(opener);
+  });
+
+  it('closes from the Close button', async () => {
+    render(<Page />);
+    act(openHelp);
+    await userEvent.setup().click(screen.getByRole('button', { name: 'Close' }));
+    expect(dialog()).toBeNull();
+  });
+
+  it.each(['landing', 'reveal', 'results'] as const)('opens on ? on the %s screen', (phase) => {
+    render(<Page phase={phase} />);
+    fireEvent.keyDown(document.body, { key: '?', shiftKey: true });
+    expect(dialog()).not.toBeNull();
+  });
+
+  it.each(['countdown', 'answering', 'closing'] as const)('ignores ? during %s', (phase) => {
+    render(<Page phase={phase} />);
+    fireEvent.keyDown(document.body, { key: '?' });
+    expect(dialog()).toBeNull();
+  });
+
+  it('leaves ? to a box that is being typed in', async () => {
+    render(<Page />);
+    await userEvent.setup().type(screen.getByLabelText('answer'), '?');
+    expect(dialog()).toBeNull();
+  });
+});

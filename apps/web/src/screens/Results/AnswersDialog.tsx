@@ -1,0 +1,202 @@
+import {
+  dayLabel,
+  type PromptPublic,
+  SCORING_TIER_IDS,
+  type ScoringTierId,
+  type SheetAnswer,
+  type SheetResponse,
+  TIERS,
+} from '@quantillion/shared';
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
+import { TierGlyph } from '../../art';
+import { Chip, type Column, DataTable, Dialog, KeycapButton, Quoted, SearchField, useIsPhone } from '../../ui';
+import { filterAnswers, indexAnswers } from './filterAnswers';
+import { TierName } from './TierName';
+
+export const PAGE = 100;
+/** Same order as the list: rarest first. */
+const TIER_ORDER = [...SCORING_TIER_IDS].reverse();
+const count = (n: number) => n.toLocaleString('en-US');
+
+export interface AnswersDialogProps {
+  prompt: PromptPublic | null;
+  load: () => Promise<SheetResponse>;
+  onClose: () => void;
+}
+
+export function AnswersDialog({ prompt, load, onClose }: AnswersDialogProps) {
+  const [sheet, setSheet] = useState<SheetResponse | null>(null);
+  const [failed, setFailed] = useState(false);
+  const [attempt, setAttempt] = useState(0);
+  const [query, setQuery] = useState('');
+  const [tier, setTier] = useState<ScoringTierId | null>(null);
+  const [limit, setLimit] = useState(PAGE);
+  const search = useRef<HTMLInputElement>(null);
+  const showing = useRef<HTMLParagraphElement>(null);
+  const phone = useIsPhone();
+
+  // biome-ignore lint/correctness/useExhaustiveDependencies: the dialog is mounted for one prompt; attempt repeats the request.
+  useEffect(() => {
+    let live = true;
+    setFailed(false);
+    load().then(
+      (s) => live && setSheet(s),
+      () => live && setFailed(true),
+    );
+    return () => {
+      live = false;
+    };
+  }, [attempt]);
+
+  const index = useMemo(() => indexAnswers(sheet?.answers ?? []), [sheet]);
+  // Typing stays instant; the list follows.
+  const wanted = useDeferredValue(query);
+  const found = useMemo(() => filterAnswers(index, wanted, tier), [index, wanted, tier]);
+  const rows = useMemo(() => found.slice(0, limit), [found, limit]);
+  const counted = sheet?.total != null;
+
+  const table = useMemo(() => {
+    const columns: Column<SheetAnswer>[] = [
+      {
+        key: 'answer',
+        header: 'Answer',
+        rowHeader: true,
+        cell: (a) => (
+          <>
+            <span className="results-answer">{a.display}</span>
+            {a.yours ? <span className="results-yours">Yours</span> : null}
+            {a.fact ? <span className="results-fact">{a.fact}</span> : null}
+          </>
+        ),
+        phoneNote: (a) => (
+          <>
+            <TierName tier={a.tier} size={18} />
+            {a.count === undefined ? null : <span className="results-dim">named by {count(a.count)}</span>}
+          </>
+        ),
+      },
+      { key: 'tier', header: 'Tier', hideOnPhone: true, width: '190px', cell: (a) => <TierName tier={a.tier} /> },
+    ];
+    if (counted)
+      columns.push({
+        key: 'count',
+        header: 'Named by',
+        align: 'right',
+        hideOnPhone: true,
+        width: '120px',
+        cell: (a) => (a.count === undefined ? '' : count(a.count)),
+      });
+    columns.push({
+      key: 'bps',
+      header: 'bps',
+      align: 'right',
+      width: '64px',
+      cell: (a) => <b className="results-bps">{a.bps}</b>,
+    });
+    return columns;
+  }, [counted]);
+
+  const pick = (next: ScoringTierId | null) => {
+    setTier(next);
+    setLimit(PAGE);
+  };
+
+  const more = () => {
+    // The button is about to go: keep the keyboard where the reader is.
+    if (limit + PAGE >= found.length) showing.current?.focus({ preventScroll: true });
+    setLimit(limit + PAGE);
+  };
+
+  const total = sheet?.answers.length ?? 0;
+  return (
+    <Dialog
+      open
+      onClose={onClose}
+      title={prompt?.text ?? 'All answers'}
+      width="wide"
+      // A phone would open its keyboard over the list.
+      initialFocus={phone ? undefined : search}
+      subtitle={
+        <>
+          {sheet ? `${count(total)} accepted answers` : 'Accepted answers'}
+          {prompt ? (
+            <>
+              {' · '}
+              <span className="results-nowrap">frozen {dayLabel(prompt.asOf).slice(4)}</span>
+            </>
+          ) : null}
+        </>
+      }
+      toolbar={
+        <div className="results-tools">
+          <SearchField
+            ref={search}
+            label="Search answers"
+            value={query}
+            onChange={(v) => {
+              setQuery(v);
+              setLimit(PAGE);
+            }}
+          />
+          {/* biome-ignore lint/a11y/useSemanticElements: a row of toggles, not a form. */}
+          <div className="results-chips" role="group" aria-label="Filter by tier">
+            <Chip selected={tier === null} count={sheet ? total : undefined} onClick={() => pick(null)}>
+              ALL
+            </Chip>
+            {TIER_ORDER.map((id) => (
+              <Chip
+                key={id}
+                selected={tier === id}
+                count={sheet?.tierCounts[id]}
+                disabled={!sheet?.tierCounts[id]}
+                mark={<TierGlyph tier={id} size={18} />}
+                onClick={() => pick(id)}
+              >
+                {TIERS[id].name}
+              </Chip>
+            ))}
+          </div>
+        </div>
+      }
+    >
+      {sheet ? (
+        <>
+          <DataTable
+            caption={`Accepted answers: ${prompt?.text ?? ''}`}
+            dense
+            columns={table}
+            rows={rows}
+            rowKey={(a) => a.display}
+            highlight={(a) => a.yours === true}
+            empty={
+              wanted.trim() ? (
+                <>
+                  No answer matches <Quoted>{wanted.trim()}</Quoted>.
+                </>
+              ) : (
+                'No answers in this tier.'
+              )
+            }
+          />
+          <div className="results-more">
+            <p className="t-caption" role="status" tabIndex={-1} ref={showing}>
+              {found.length ? `Showing ${count(rows.length)} of ${count(found.length)}` : ''}
+            </p>
+            {rows.length < found.length ? (
+              <KeycapButton onClick={more}>Show {Math.min(PAGE, found.length - rows.length)} more</KeycapButton>
+            ) : null}
+          </div>
+        </>
+      ) : failed ? (
+        <div className="results-wait" role="alert">
+          <p>Couldn’t load the answers.</p>
+          <KeycapButton onClick={() => setAttempt(attempt + 1)}>Retry</KeycapButton>
+        </div>
+      ) : (
+        <p className="results-wait" role="status">
+          Loading answers…
+        </p>
+      )}
+    </Dialog>
+  );
+}

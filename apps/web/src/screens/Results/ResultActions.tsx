@@ -1,0 +1,141 @@
+import { type RefObject, useEffect, useRef, useState } from 'react';
+import { type GameActions, type GameState, shareText, useResetCountdown } from '../../state';
+import { Banner, KeycapButton } from '../../ui';
+
+const COPIED_MS = 2_000;
+/** A second Enter from the last prompt must not open a practice sheet. */
+const ENTER_GUARD_MS = 400;
+
+type Copy = 'idle' | 'copied' | 'blocked';
+
+function useCopy(text: string) {
+  const [copy, setCopy] = useState<Copy>('idle');
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  useEffect(() => () => clearTimeout(timer.current), []);
+  const run = async () => {
+    clearTimeout(timer.current);
+    try {
+      // Missing on plain http and in some embedded frames: that throws here too.
+      await navigator.clipboard.writeText(text);
+      setCopy('copied');
+      timer.current = setTimeout(() => setCopy('idle'), COPIED_MS);
+    } catch {
+      setCopy('blocked');
+    }
+  };
+  return [copy, run] as const;
+}
+
+export function ResultActions({
+  game,
+  actions,
+  heading,
+}: {
+  game: GameState;
+  actions: GameActions;
+  heading: RefObject<HTMLElement | null>;
+}) {
+  const run = game.run!;
+  const practice = run.mode === 'practice';
+  const busy = game.phase === 'starting';
+  const text = shareText(run, game.config.standalone ? null : window.location.origin);
+  const [copy, copyResult] = useCopy(text);
+  const box = useRef<HTMLTextAreaElement>(null);
+
+  useEffect(() => {
+    if (copy !== 'blocked') return;
+    box.current?.focus();
+    box.current?.select();
+  }, [copy]);
+
+  // The practice button shows the Enter key, so Enter works before anything has been focused.
+  const { practice: play } = actions;
+  useEffect(() => {
+    if (!practice || busy) return;
+    const since = performance.now();
+    const onKey = (e: KeyboardEvent) => {
+      const idle = e.target === document.body || e.target === heading.current;
+      if (e.key !== 'Enter' || e.repeat || !idle || performance.now() - since < ENTER_GUARD_MS) return;
+      e.preventDefault();
+      play();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [practice, busy, play, heading]);
+
+  const copyButton = (
+    <KeycapButton
+      variant={practice ? 'quiet' : 'primary'}
+      keycap={copy === 'copied' ? 'check' : undefined}
+      onClick={copyResult}
+    >
+      {copy === 'copied' ? 'Copied' : 'Copy result'}
+    </KeycapButton>
+  );
+
+  return (
+    <div className="results__actions">
+      <div className="results__buttons">
+        {practice ? (
+          <>
+            <KeycapButton variant="primary" keycap="enter" busy={busy} onClick={actions.practice}>
+              New practice sheet
+            </KeycapButton>
+            {game.daily ? (
+              <KeycapButton busy={busy} onClick={actions.showDaily}>
+                Back to today’s result
+              </KeycapButton>
+            ) : null}
+          </>
+        ) : (
+          <>
+            {copyButton}
+            <KeycapButton busy={busy} onClick={actions.practice}>
+              Play a practice sheet
+            </KeycapButton>
+          </>
+        )}
+      </div>
+      <span className="visually-hidden" role="status">
+        {copy === 'copied' ? 'Result copied' : ''}
+      </span>
+      {copy === 'blocked' ? (
+        <label className="results__fallback">
+          <span className="t-scope">Copy this:</span>
+          <textarea
+            ref={box}
+            readOnly
+            rows={text.split('\n').length}
+            value={text}
+            onFocus={(e) => e.currentTarget.select()}
+          />
+        </label>
+      ) : null}
+      {game.error === 'start' ? (
+        <p className="t-scope results__error" role="alert">
+          Couldn’t open the prompt. Try again.
+        </p>
+      ) : null}
+      {game.newDay ? (
+        <Banner action={{ label: 'Open it', onClick: actions.reload }}>A new sheet is ready.</Banner>
+      ) : null}
+      {practice || !game.newDay ? (
+        <div className="results__last">
+          {practice ? copyButton : null}
+          {game.newDay ? null : <NextSheet game={game} actions={actions} />}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+/** Alone in its component: it renders again every quarter second. */
+function NextSheet({ game, actions }: { game: GameState; actions: GameActions }) {
+  const left = useResetCountdown({ game, actions });
+  if (left === null) return null;
+  return (
+    <p className="t-scope results__next">
+      Next sheet in <b role="timer">{left}</b>
+    </p>
+  );
+}

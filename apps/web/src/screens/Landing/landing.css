@@ -1,0 +1,229 @@
+/* Positions come from the .stage-* slots. This is only what stands inside them. */
+.landing-lead {
+  animation: landing-in 320ms var(--ease) both;
+}
+.landing-title {
+  font: 500 clamp(36px, min(6.2vw, 7.2vh), 66px) / 1.06 var(--serif);
+  font-optical-sizing: auto;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+  color: var(--ink);
+}
+.landing-title em {
+  font-style: italic;
+  font-weight: 500;
+  color: var(--blue);
+}
+.landing-sub {
+  margin-top: 6px;
+  font: 400 14px / 20px var(--mono);
+  color: var(--ink-2);
+  text-wrap: balance;
+}
+.landing-lead .q-legend {
+  width: auto;
+  margin-top: 14px;
+  grid-template-columns: repeat(6, auto);
+}
+/* Silhouette beside its name: one low band instead of a tall table. */
+.landing-lead .q-legend__item {
+  grid-template-columns: 32px auto;
+  grid-template-areas: "glyph name" "glyph bps";
+  justify-items: start;
+  align-content: center;
+  column-gap: 8px;
+  row-gap: 0;
+  padding: 5px 14px;
+  text-align: left;
+}
+.landing-lead .q-legend svg {
+  grid-area: glyph;
+}
+.landing-lead .q-legend__name {
+  grid-area: name;
+  white-space: nowrap;
+}
+.landing-lead .q-legend__bps {
+  grid-area: bps;
+}
+
+.landing-under {
+  font: 400 13px / 18px var(--mono);
+  color: var(--ink-2);
+}
+.landing-sheet {
+  text-wrap: balance;
+}
+.landing-reset {
+  color: var(--ink-3);
+}
+.landing-reset b {
+  font-weight: 600;
+  color: var(--ink);
+}
+.landing-error {
+  font-weight: 600;
+  color: var(--vermilion);
+}
+
+.landing-foot {
+  font: 400 13px / 18px var(--mono);
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+.landing-foot .q-btn {
+  flex: none;
+  font-size: 13px;
+}
+
+/* Wide but low, or narrower than the legend: the band closes up. */
+@media (min-width: 768px) and (max-width: 999.98px) {
+  .landing-lead .q-legend {
+    grid-template-columns: repeat(3, auto);
+  }
+  .landing-lead .q-legend__item:nth-child(3n + 1) {
+    border-left: 0;
+  }
+  .landing-lead .q-legend__item:nth-child(n + 4) {
+    border-top: 1px solid var(--grid-major);
+  }
+}
+
+/* A narrow sheet has the title block beside the foot: the note takes two lines and stays clear of it. */
+@media (min-width: 768px) and (max-width: 999.98px) {
+  .landing-foot p {
+    max-width: 250px;
+    white-space: normal;
+  }
+}
+
+/* ---------- Phone: everything reads from the left edge ---------- */
+
+[data-layout="phone"] .landing-title,
+[data-layout="keyboard"] .landing-title {
+  font-size: clamp(38px, 11.4vw, 56px);
+  line-height: 1.02;
+}
+[data-layout="phone"] .landing-title em {
+  display: block;
+}
+[data-layout="phone"] .landing-sub {
+  margin-top: 10px;
+  text-wrap: pretty;
+}
+[data-layout="phone"] .landing-lead .q-legend,
+[data-layout="keyboard"] .landing-lead .q-legend {
+  width: 100%;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+/* Silhouette beside its name; a two-word name takes two lines. */
+[data-layout="phone"] .landing-lead .q-legend__item {
+  grid-template-columns: 20px minmax(0, max-content);
+  grid-template-areas: "glyph name" "glyph bps";
+  justify-content: center;
+  justify-items: start;
+  column-gap: 4px;
+  padding: 6px 1px;
+  text-align: left;
+}
+[data-layout="phone"] .landing-lead .q-legend__item:nth-child(3n + 1) {
+  border-left: 0;
+}
+[data-layout="phone"] .landing-lead .q-legend__item:nth-child(n + 4) {
+  border-top: 1px solid var(--grid-major);
+}
+[data-layout="phone"] .landing-lead .q-legend svg {
+  width: 20px;
+  height: 20px;
+}
+[data-layout="phone"] .landing-lead .q-legend__name {
+  white-space: normal;
+}
+[data-layout="phone"] .landing-under {
+  justify-content: flex-end;
+}
+[data-layout="phone"] .landing-sheet .landing-dot {
+  display: none;
+}
+[data-layout="phone"] .landing-sheet span {
+  display: block;
+}
+[data-layout="phone"] .landing-foot {
+  justify-content: space-between;
+  gap: 10px;
+  height: 44px;
+  font-size: 11px;
+  line-height: 15px;
+  white-space: normal;
+}
+
+/* Short phones: a smaller headline, and the legend turns its silhouettes sideways. */
+[data-layout="phone"][data-short] .landing-title {
+  font-size: clamp(28px, 8.6vw, 38px);
+}
+[data-layout="phone"][data-short] .landing-sub {
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 17px;
+}
+[data-layout="phone"][data-short] .landing-lead .q-legend {
+  margin-top: 8px;
+}
+/* No room for silhouettes: name and number carry the tier, and How it works has the drawings. */
+[data-layout="phone"][data-short] .landing-lead .q-legend__item {
+  display: block;
+  padding: 2px 1px;
+  text-align: center;
+}
+[data-layout="phone"][data-short] .landing-lead .q-legend svg {
+  display: none;
+}
+[data-layout="phone"][data-short] .landing-lead .q-legend__name {
+  display: block;
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+[data-layout="phone"][data-short] .landing-lead .q-legend__bps {
+  font-size: 11px;
+  line-height: 14px;
+}
+[data-layout="phone"][data-short] .landing-under {
+  font-size: 12px;
+  line-height: 16px;
+}
+
+/* A very low window: the headline and the way in are what matter. */
+[data-layout="keyboard"] .landing-title {
+  font-size: 28px;
+}
+[data-layout="keyboard"] .landing-lead .q-legend,
+[data-layout="keyboard"] .landing-foot {
+  display: none;
+}
+
+/* The narrowest phones: the start control's words and its keycap both have to fit. */
+@media (max-width: 359.98px) {
+  .stage[data-screen="landing"] .q-strip__cta {
+    font-size: 16px;
+  }
+  .stage[data-screen="landing"] .q-strip__cursor {
+    display: none;
+  }
+  .stage[data-screen="landing"] .q-strip__start .q-strip__key {
+    padding-inline: 10px;
+    gap: 8px;
+  }
+  .landing-reset {
+    letter-spacing: -0.02em;
+    font-size: 11px;
+  }
+}
+
+@keyframes landing-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}

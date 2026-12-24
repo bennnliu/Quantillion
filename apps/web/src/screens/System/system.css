@@ -1,0 +1,52 @@
+@layer reset, base, ui;
+@layer ui {
+  .q-system {
+    position: fixed;
+    z-index: 20;
+    left: 50%;
+    top: calc(var(--vvt) + 64px);
+    width: min(560px, calc(100% - 32px));
+    transform: translateX(-50%);
+  }
+  .q-view {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    min-height: var(--vvh);
+    padding: 32px 24px;
+    text-align: center;
+  }
+  .q-view__card {
+    display: grid;
+    justify-items: center;
+    gap: 16px;
+    max-width: 560px;
+  }
+  .q-view__card .q-btn {
+    margin-top: 16px;
+    min-width: 200px;
+  }
+  .q-view__boot {
+    display: grid;
+    justify-items: center;
+    gap: 16px;
+    animation: q-boot-in 200ms 250ms var(--ease) both;
+  }
+  .q-view__datum {
+    width: 240px;
+    height: 1px;
+    background: var(--ink);
+    transform-origin: 0 50%;
+    animation: q-boot-line 900ms 250ms var(--ease) both;
+  }
+  @keyframes q-boot-in {
+    from {
+      opacity: 0;
+    }
+  }
+  @keyframes q-boot-line {
+    from {
+      transform: scaleX(0);
+    }
+  }
+}
