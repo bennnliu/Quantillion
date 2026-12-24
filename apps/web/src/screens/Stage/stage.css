@@ -199,9 +199,8 @@
     gap: 12px;
     padding-block: 0;
   }
-  .stage[data-screen="round"][data-bar] .q-status[data-actions="below"] .q-status__actions {
+  .stage[data-screen="round"][data-bar] .q-options {
     flex: 0 1 auto;
-    margin-right: calc(var(--gutter) * -1);
   }
 }
 /* Landing has neither progress nor clock: its text may use their rows. */
@@ -237,11 +236,11 @@
   --sky-h: calc(var(--strip-y) - var(--head-h) - 10px);
   --sky-b: calc(var(--vvh) - var(--strip-y) + 8px);
 }
-/* A sideways phone keeps the last line of the sheet, a shorter one. */
+/* A sideways phone keeps the last line of the sheet, closer to the strip. */
 @media (min-height: 350px) {
   .stage[data-screen="landing"][data-split] {
-    --foot-h: max(32px, var(--foot-need, 0px) + 8px);
-    --strip-y: calc(var(--vvh) - var(--foot-h) - 8px - var(--strip-h));
+    --foot-h: max(44px, var(--foot-need, 0px));
+    --strip-y: calc(var(--vvh) - var(--foot-h) - 4px - var(--strip-h));
   }
 }
 .stage[data-screen="results"]:not([data-layout="wide"]) {
@@ -681,6 +680,8 @@
 .stage[data-screen="results"][data-split] .stage-summary {
   grid-area: score;
   width: auto;
+  /* The ground line runs a little past the drawing's own box. */
+  padding-right: 24px;
 }
 .stage[data-screen="results"][data-split] .stage-sky {
   grid-area: sky;

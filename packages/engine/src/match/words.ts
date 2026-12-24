@@ -70,6 +70,9 @@ export const LEGAL_FORMS: readonly string[] = lines(`
   pty ltd, pte ltd, pvt ltd, private limited, llc, llp, lp, ag, se, kgaa, gmbh, sa, s a, sas, sca, nv, n v, bv, spa,
   s p a, ab, publ, asa, as, a s, oyj, kk, k k, bhd, berhad, tbk, pjsc, pao, sab, sab de cv, s a b de c v, ltda`);
 
+/** What "{title}" stands for in a prompt's strip list. A prompt that has it asks for people. */
+export const TITLES: readonly string[] = words('sir dame lord lady dr doctor prof professor mr mrs ms');
+
 /** Also Dalal Street, Mumbai, so that its Wolf is not taken for the one of Wall Street. */
 const CITIES = lines(`
   amsterdam, athens, auckland, bangkok, barcelona, beijing, berlin, boston, brussels, chicago, copenhagen, delhi,
@@ -179,6 +182,13 @@ export const isOrdinaryKey = (key: string): boolean =>
   ORDINARY.has(key) || (/[^s]s$/.test(key) && ORDINARY.has(key.slice(0, -1)));
 
 const JOINING = new Set(words('a an and at by for from in of on or the to with'));
+/** The same in the languages that names come in: Banco do Brasil, Pierre de Fermat. */
+const JOINING_ABROAD = new Set(
+  words('da das de degli dei del della den der des di do dos du e el et la las le les los und van von y'),
+);
+
+/** A word that a player may leave out without naming another thing. */
+export const isSmallWord = (word: string): boolean => JOINING.has(word) || JOINING_ABROAD.has(word);
 
 /** Several words, and every one is an everyday word, a country or a big city, spelled right. */
 export const saysWhatItMeans = (text: string[]): boolean =>

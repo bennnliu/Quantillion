@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { useIsPhone } from './hooks';
+import { OptionRow } from './OptionRow';
 import './status.css';
 
 export interface StatusLineProps {
@@ -12,15 +13,25 @@ export interface StatusLineProps {
   short?: ReactNode;
   /** A Confirm button or option chips. */
   actions?: ReactNode;
-  /** beside: at the end of the line. below: on phones, a second row that scrolls sideways (chips). */
+  /** beside: at the end of the line. below: options (chips), on phones in a second row. See OptionRow. */
   actionsAt?: 'beside' | 'below';
+  /** Names the set of options: another set starts at its beginning. */
+  optionsKey?: string;
 }
 
 /**
  * Takes the same height (one line on desktop, two on phones), so nothing moves when a message appears. Only a message
  * that a reader's own text settings make longer takes more: the Stage reads the height of [data-row].
  */
-export function StatusLine({ id, tone = 'quiet', children, short, actions, actionsAt = 'beside' }: StatusLineProps) {
+export function StatusLine({
+  id,
+  tone = 'quiet',
+  children,
+  short,
+  actions,
+  actionsAt = 'beside',
+  optionsKey,
+}: StatusLineProps) {
   return (
     <div className="q-status" data-row="" data-tone={tone} data-actions={actions ? actionsAt : undefined}>
       <div className="q-status__text" id={id} role="status">
@@ -35,7 +46,8 @@ export function StatusLine({ id, tone = 'quiet', children, short, actions, actio
           children
         )}
       </div>
-      {actions ? <div className="q-status__actions">{actions}</div> : null}
+      {actions && actionsAt === 'below' ? <OptionRow key={optionsKey}>{actions}</OptionRow> : null}
+      {actions && actionsAt === 'beside' ? <div className="q-status__actions">{actions}</div> : null}
     </div>
   );
 }

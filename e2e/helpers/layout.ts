@@ -28,6 +28,13 @@ const FACT =
 const PROMPT = 'Name a company that has been in the Dow Jones Industrial Average.';
 const SCOPE = 'Named option structures. Long, short, call and put versions count once unless the name differs.';
 const OPTIONS = ['Canadian Dollar', 'Singapore Dollar', 'Australian Dollar', 'United States Dollar'];
+/** Longer than any four that the question bank offers together. */
+export const LONG_OPTIONS = [
+  'Hyperinflation in Weimar Germany',
+  'Capital in the Twenty-First Century',
+  'American International Group',
+  'Euler characteristic theorem',
+];
 
 for (const prompt of FAKE_SHEET) {
   prompt.text = PROMPT;
@@ -72,6 +79,11 @@ const type = (text: string) => async (page: Page) => {
 const fail = (match: (r: TransportRequest) => boolean, fault: 'hang' | 'network' | TransportResponse) => ({
   fault: (r: TransportRequest) => (match(r) ? fault : undefined),
 });
+const ambiguous = (options: string[]) =>
+  fail(POST('/answer'), {
+    status: 200,
+    body: { status: 'ambiguous', options, attemptsLeft: 30, serverNow: Date.now() },
+  });
 /** The last prompt, so that the total is as wide as it gets. */
 const reveal = (tier: Tier, server: FakeOptions = {}): State => ({
   server: { done: RICH, open: tier === 'none' ? { elapsedMs: 24_500 } : open, ...server },
@@ -107,14 +119,30 @@ export const STATES: Record<string, State> = {
     ready: '.q-status__actions .q-btn',
   },
   'round-ambiguous': { server: { done: RICH, open }, play: type('dollar'), ready: '.q-status__actions .q-chip' },
+  'round-ambiguous-long': {
+    server: { done: RICH, open, ...ambiguous(LONG_OPTIONS) },
+    play: type('American'),
+    ready: '.q-status__actions .q-chip',
+  },
+  'round-ambiguous-bernoulli': {
+    server: {
+      done: RICH,
+      open,
+      ...ambiguous(['Daniel Bernoulli', 'Jacob Bernoulli', 'Johann Bernoulli', 'Nicolaus Bernoulli']),
+    },
+    play: type('Bernoulli'),
+    ready: '.q-status__actions .q-chip',
+  },
+  'round-ambiguous-cds': {
+    server: { done: RICH, open, ...ambiguous(['Credit default swap', 'Certificate of deposit']) },
+    play: type('CDS'),
+    ready: '.q-status__actions .q-chip',
+  },
   'round-ambiguous-name': {
     server: {
       done: RICH,
       open,
-      ...fail(POST('/answer'), {
-        status: 200,
-        body: { status: 'ambiguous', options: [], attemptsLeft: 30, serverNow: Date.now() },
-      }),
+      ...ambiguous([]),
     },
     play: type('Featherstonehaugh-Cholmondeley'),
     ready: '.q-quoted',

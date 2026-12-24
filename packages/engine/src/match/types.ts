@@ -12,6 +12,15 @@ export interface FuzzyEntry {
   words: string[];
   answerId: string;
 }
+/** A listed name in words, for the readings that only ever suggest (loose.ts). */
+export interface ListedName {
+  answerId: string;
+  /** Without years. */
+  words: string[];
+  years: string[];
+  /** The author excluded the answer from suggestions. */
+  noFuzzy: boolean;
+}
 export interface PromptIndex {
   promptId: string;
   answers: Map<string, IndexedAnswer>;
@@ -32,6 +41,13 @@ export interface PromptIndex {
   /** keys eligible for typo tolerance (length >= 5, no digit, answer not noFuzzy) */
   fuzzy: FuzzyEntry[];
   strip: { prefix: string[][]; suffix: string[][] };
+  names: ListedName[];
+  /** answer id -> the years its names give, and the years that ask a question it is part of */
+  years: Map<string, Set<string>>;
+  /** Many answers carry a year: a prompt about events, where a year behind a name is a date and not a version. */
+  dated: boolean;
+  /** The answers are people (the prompt strips "{title}"). */
+  people: boolean;
 }
 export type IndexIssue =
   | { level: 'error'; code: 'ALIAS_COLLISION'; key: string; answers: string[] }

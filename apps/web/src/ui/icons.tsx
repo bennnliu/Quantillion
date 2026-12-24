@@ -15,6 +15,14 @@ export function EnterIcon({ size = 14 }: { size?: number }) {
   );
 }
 
+export function NextIcon({ size = 16 }: { size?: number }) {
+  return (
+    <svg className="q-icon" width={size} height={size} viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+      <path {...line} d="M5.5 2.5 11 8l-5.5 5.500" />
+    </svg>
+  );
+}
+
 export function CheckIcon({ size = 14 }: { size?: number }) {
   return (
     <svg className="q-icon" width={size} height={size} viewBox="0 0 16 16" aria-hidden="true" focusable="false">

@@ -1,4 +1,13 @@
-import { type ReactNode, type RefObject, useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
+import {
+  type ReactNode,
+  type MouseEvent as ReactMouseEvent,
+  type RefObject,
+  useEffect,
+  useId,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from 'react';
 import './dialog.css';
 import { KeycapButton } from './KeycapButton';
 
@@ -39,10 +48,28 @@ export function Dialog({
   const returnTo = useRef(returnFocus);
   returnTo.current = returnFocus;
 
+  /** The press that opened it, until the dialog has had one of its own: the rest of a double-click is not for it. */
+  const openedBy = useRef<{ x: number; y: number; at: number } | null>(null);
+  const swallow = (e: ReactMouseEvent) => {
+    const by = openedBy.current;
+    if (!by) return;
+    // The second tap of a finger may count as a first one: then it is told by its time and place.
+    const soon = e.timeStamp - by.at < 400 && Math.hypot(e.clientX - by.x, e.clientY - by.y) < 24;
+    if (e.detail > 1 || (e.detail === 1 && soon)) {
+      e.preventDefault();
+      e.stopPropagation();
+    } else openedBy.current = null;
+  };
+
   // biome-ignore lint/correctness/useExhaustiveDependencies: runs once per opening; refs are read at that moment.
   useEffect(() => {
     const el = dialog.current;
     if (!open || !el) return;
+    const cause = window.event;
+    openedBy.current =
+      cause instanceof MouseEvent && cause.detail > 0
+        ? { x: cause.clientX, y: cause.clientY, at: cause.timeStamp }
+        : { x: 0, y: 0, at: Number.NEGATIVE_INFINITY };
     const opener = document.activeElement as HTMLElement | null;
     const page = document.documentElement;
     const bar = window.innerWidth - page.clientWidth;
@@ -73,6 +100,8 @@ export function Dialog({
       ref={dialog}
       className={`q-dialog q-dialog--${width}`}
       aria-labelledby={titleId}
+      onMouseDownCapture={swallow}
+      onClickCapture={swallow}
       onCancel={(e) => {
         e.preventDefault();
         onClose();

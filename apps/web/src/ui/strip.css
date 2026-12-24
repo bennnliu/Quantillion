@@ -162,7 +162,6 @@
     /* An answer that does not fit takes two lines: it is never cut. */
     display: -webkit-box;
     overflow: hidden;
-    overflow-wrap: anywhere;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
     line-clamp: 2;
@@ -172,6 +171,10 @@
     color: var(--strip-amber);
     transform-origin: 0 50%;
     animation: q-stamp 180ms var(--ease) both;
+  }
+  /* Smaller steps for a long one (StampedAnswer); only the last one may break a word. */
+  .q-strip__answer[data-fit="4"] {
+    overflow-wrap: anywhere;
   }
   .q-strip__profit {
     flex: none;
@@ -261,10 +264,22 @@
       line-height: 21px;
       letter-spacing: 0.02em;
     }
-    .q-strip__answer[data-long] {
+    .q-strip__answer:is([data-fit="1"], [data-fit="2"], [data-fit="3"], [data-fit="4"]) {
+      letter-spacing: 0;
+    }
+    .q-strip__answer[data-fit="1"] {
+      font-size: 17px;
+      line-height: 20px;
+    }
+    .q-strip__answer[data-fit="2"] {
+      font-size: 15px;
+      line-height: 17px;
+      -webkit-line-clamp: 3;
+      line-clamp: 3;
+    }
+    .q-strip__answer:is([data-fit="3"], [data-fit="4"]) {
       font-size: 13px;
       line-height: 16px;
-      letter-spacing: 0;
       -webkit-line-clamp: 3;
       line-clamp: 3;
     }
@@ -277,17 +292,6 @@
 
   /* The narrowest phones: the answer, and the start label and its keycap both have to fit. */
   @media (max-width: 359.98px) {
-    .q-strip__answer {
-      font-size: 15px;
-      line-height: 17px;
-      letter-spacing: 0;
-      -webkit-line-clamp: 3;
-      line-clamp: 3;
-    }
-    .q-strip__answer[data-long] {
-      font-size: 13px;
-      line-height: 15px;
-    }
     .q-strip__profit {
       padding: 0 8px 0 10px;
       font-size: 15px;

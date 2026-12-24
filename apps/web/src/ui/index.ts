@@ -20,6 +20,7 @@ export {
 } from './hooks';
 export { CheckIcon, EnterIcon, SearchIcon } from './icons';
 export { KeycapButton, type KeycapButtonProps } from './KeycapButton';
+export { OptionText } from './OptionRow';
 export { ProgressPips, type ProgressPipsProps } from './ProgressPips';
 export { SearchField, type SearchFieldProps } from './SearchField';
 export { Quoted, StatusLine, type StatusLineProps } from './StatusLine';

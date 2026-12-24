@@ -65,6 +65,10 @@ const indexOf = (promptId: string): PromptIndex => ({
   ambiguous: new Map([['crown', ['ouguiya', 'koruna', 'krona', 'krone', 'dollar']]]),
   fuzzy: [],
   strip: { prefix: [], suffix: [] },
+  names: [],
+  years: new Map(),
+  dated: false,
+  people: false,
 });
 
 let ids = 0;

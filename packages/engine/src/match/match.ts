@@ -1,5 +1,14 @@
 import { isFuzzyKey, isNear, isNearByWord, isNearLonger, isTypable } from './fuzzy';
 import { type Reading, readings } from './keys';
+import {
+  peopleNamed,
+  sameButSmallWords,
+  sameButYear,
+  sameEvent,
+  splitAbbreviation,
+  splitYears,
+  surnameOf,
+} from './loose';
 import { tokenize } from './normalize';
 import type { MatchOutcome, PromptIndex } from './types';
 import { isCountryKey, isPlaceWord, LEGAL_FORMS } from './words';
@@ -10,9 +19,85 @@ import { isCountryKey, isPlaceWord, LEGAL_FORMS } from './words';
  * search: a looser reading would lock in an answer the player may not have meant.
  */
 export function matchAnswer(index: PromptIndex, text: string, opts: { allowFuzzy: boolean }): MatchOutcome {
-  const typed = readings(text, index.strip, 'typed');
-  return lookUp(index, typed) ?? (opts.allowFuzzy ? suggestFor(index, typed, text) : { kind: 'unknown' });
+  const typed = read(index, text);
+  const found = lookUp(index, typed) ?? withAbbreviation(index, text);
+  const person = index.people ? byPerson(index, text, found) : null;
+  if (person && (person.kind === 'exact' || opts.allowFuzzy)) return person;
+  if (found) return found;
+  const event = withYear(index, text);
+  if (event?.kind === 'exact') return event;
+  if (!opts.allowFuzzy) return { kind: 'unknown' };
+  return event ?? sameWords(index, typed, text) ?? suggestFor(index, typed, text);
 }
+
+/**
+ * A surname with an initial or without the middle names. It counts where the bare surname would, because it says more:
+ * "W. Buffett", "Carl Gauss". Otherwise it is asked. A text that is a listed name stays that, but not by its letters
+ * alone: "T. Hales" is Thomas Hales and not Thales.
+ */
+function byPerson(index: PromptIndex, text: string, found: MatchOutcome | null): MatchOutcome | null {
+  if (found && !/^\s*[a-z][.\s]/i.test(text)) return null;
+  const people = peopleNamed(index, text);
+  if (people.size === 0 || (found?.kind === 'exact' && people.has(found.answerId))) return null;
+  const [answerId] = people;
+  const bare = lookUp(index, read(index, surnameOf(text)!));
+  if (people.size === 1 && bare?.kind === 'exact' && bare.answerId === answerId) return bare;
+  return offer(index, people);
+}
+
+/** "Value at risk (VaR)": a listed name and its own abbreviation. Any other text in brackets changes the meaning. */
+function withAbbreviation(index: PromptIndex, text: string): MatchOutcome | null {
+  const split = splitAbbreviation(text);
+  if (!split) return null;
+  const [name, short] = [split.name, split.short].map((part) => lookUp(index, read(index, part)));
+  if (name?.kind !== 'exact') return null;
+  if (short?.kind === 'exact') return short.answerId === name.answerId ? name : null;
+  return split.initials ? name : null;
+}
+
+/**
+ * A listed name with a year before or after it: "Tulip mania of 1637". It counts when the answer has that year too.
+ * Where answers are dated events, a name without a year, or a year off by one, is offered. Any other year means
+ * another event: "Black Monday 1929" is not the one of 1987.
+ */
+function withYear(index: PromptIndex, text: string): MatchOutcome | null {
+  const { words, years } = splitYears(tokenize(text));
+  if (years.length === 0 || words.length === 0) return null;
+  const same = sameEvent(index, words, years);
+  if (same.size === 1) return { kind: 'exact', answerId: [...same][0]! };
+  const found = lookUp(index, read(index, words.join(' ')));
+  const has = (id: string) => years.every((year) => index.years.get(id)?.has(year));
+  if (found?.kind === 'ambiguous') {
+    const ids = found.answerIds.filter(has);
+    return ids.length === 1 ? offer(index, new Set(ids)) : null;
+  }
+  if (found?.kind !== 'exact') return null;
+  if (has(found.answerId)) return found;
+  if (!index.dated) return null;
+  const own = [...(index.years.get(found.answerId) ?? [])].map(Number);
+  const close =
+    (own.length === 0 && words.length > 1) || years.every((year) => own.some((y) => Math.abs(y - Number(year)) <= 1));
+  return close ? offer(index, new Set([found.answerId])) : null;
+}
+
+/** The words of a listed name, but for a part that people leave out. Spelled right, so it is asked, never scored. */
+function sameWords(index: PromptIndex, typed: Reading[], text: string): MatchOutcome | null {
+  for (const { words } of typed) {
+    const ids = sameButSmallWords(index, words);
+    if (ids.size > 0) return offer(index, ids);
+  }
+  const events = sameButYear(index, tokenize(text));
+  // Several events mean that the words are a kind of event ("bear market"), which names none of them.
+  return events.size === 1 ? offer(index, events) : null;
+}
+
+/** Asks for the one answer, or which of several. The jackpot is never named. */
+function offer(index: PromptIndex, ids: Set<string>): MatchOutcome {
+  const jackpot = [...ids].some((id) => index.answers.get(id)?.tier === 'fattail');
+  return ids.size === 1 || jackpot ? named(index, ids) : { kind: 'ambiguous', answerIds: [...ids] };
+}
+
+const read = (index: PromptIndex, text: string): Reading[] => readings(text, index.strip, 'typed', index.people);
 
 /** Words any firm may carry. They say nothing about what kind of thing in a country is meant ("UK Group"). */
 const FIRM_WORDS = new Set([...LEGAL_FORMS, 'group', 'holding', 'financial']);

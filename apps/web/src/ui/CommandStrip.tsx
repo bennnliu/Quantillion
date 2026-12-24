@@ -1,5 +1,5 @@
 import { formatGain } from '@quantillion/shared';
-import { type Ref, useEffect, useImperativeHandle, useRef, useState } from 'react';
+import { type Ref, useEffect, useImperativeHandle, useLayoutEffect, useRef, useState } from 'react';
 import './strip.css';
 import { isBlank } from '../state/blank';
 import { EnterIcon } from './icons';
@@ -264,13 +264,44 @@ export function CommandStrip({
             <span className="q-strip__glyph" aria-hidden="true">
               &gt;
             </span>
-            <span className="q-strip__answer" data-long={stamp.text.length > 24 || undefined} title={stamp.text}>
-              {stamp.text}
-            </span>
+            <StampedAnswer text={stamp.text} />
             <span className="q-strip__profit">{formatGain(stamp.profit)}</span>
           </div>
         ) : null}
       </div>
     </form>
+  );
+}
+
+/** Sizes in the ladder of `.q-strip__answer[data-fit]` in strip.css. */
+const FIT_STEPS = 4;
+
+/** The answer in the largest size in which it is whole and no word is broken. */
+function StampedAnswer({ text }: { text: string }) {
+  const answer = useRef<HTMLSpanElement>(null);
+  // biome-ignore lint/correctness/useExhaustiveDependencies: another text is measured again.
+  useLayoutEffect(() => {
+    const el = answer.current;
+    if (!el) return;
+    const measure = () => {
+      let step = 0;
+      do el.dataset.fit = String(step);
+      while ((el.scrollHeight > el.clientHeight + 1 || el.scrollWidth > el.clientWidth + 1) && ++step < FIT_STEPS);
+    };
+    measure();
+    // The slab and the figure beside it change width with the window; the web font may arrive late.
+    const watch = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(measure);
+    watch?.observe(el);
+    let live = true;
+    document.fonts?.ready.then(() => live && measure());
+    return () => {
+      live = false;
+      watch?.disconnect();
+    };
+  }, [text]);
+  return (
+    <span className="q-strip__answer" ref={answer} title={text}>
+      {text}
+    </span>
   );
 }

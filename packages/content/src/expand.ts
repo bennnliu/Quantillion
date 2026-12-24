@@ -21,6 +21,7 @@ export function expandPrompt(file: PromptFile): PromptData {
       ...(a.noFuzzy && { noFuzzy: true }),
     };
   });
+  const people = PEOPLE_PROMPTS.has(file.id);
   const answers = [...head, ...file.tail.map(expandTailEntry)];
   const ambiguous = file.ambiguous.map((e) => ({ text: e.text, answers: [...e.answers] }));
   return {
@@ -32,8 +33,8 @@ export function expandPrompt(file: PromptFile): PromptData {
     scope: file.scope,
     asOf: file.asOf,
     difficulty: file.difficulty,
-    strip: { prefix: [...file.strip.prefix], suffix: [...file.strip.suffix] },
+    strip: { prefix: [...file.strip.prefix, ...(people ? ['{title}'] : [])], suffix: [...file.strip.suffix] },
     answers,
-    ambiguous: PEOPLE_PROMPTS.has(file.id) ? [...ambiguous, ...openSurnames(answers, ambiguous)] : ambiguous,
+    ambiguous: people ? [...ambiguous, ...openSurnames(answers, ambiguous)] : ambiguous,
   };
 }

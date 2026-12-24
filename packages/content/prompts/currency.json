@@ -95,17 +95,17 @@
     },
     {
       "display": "Australian dollar",
-      "aliases": ["aud", "aussie", "aussie dollar", "australia dollar", "ozzie"],
+      "aliases": ["aud", "aussie", "aussie dollar", "australia dollar", "ozzie", "a$"],
       "tier": "offindex"
     },
     {
       "display": "Canadian dollar",
-      "aliases": ["cad", "loonie", "canada dollar"],
+      "aliases": ["cad", "loonie", "canada dollar", "c$"],
       "tier": "offindex"
     },
     {
       "display": "Brazilian real",
-      "aliases": ["real", "brl", "reais", "brazil real"],
+      "aliases": ["real", "brl", "reais", "brazil real", "r$"],
       "tier": "offindex"
     },
     {
@@ -150,12 +150,12 @@
     },
     {
       "display": "Singapore dollar",
-      "aliases": ["sgd", "sing dollar", "singapore dollars"],
+      "aliases": ["sgd", "sing dollar", "singapore dollars", "s$"],
       "tier": "offindex"
     },
     {
       "display": "Hong Kong dollar",
-      "aliases": ["hkd"],
+      "aliases": ["hkd", "hk dollar"],
       "tier": "offindex"
     },
     {
@@ -260,7 +260,7 @@
     },
     {
       "display": "New Taiwan dollar",
-      "aliases": ["twd", "taiwan dollar", "ntd", "taiwanese dollar"],
+      "aliases": ["twd", "taiwan dollar", "ntd", "taiwanese dollar", "nt dollar"],
       "tier": "edge"
     },
     {
@@ -597,5 +597,5 @@
       "answers": ["cfa-franc-bceao", "cfa-franc-beac"]
     }
   ],
-  "notes": "Snapshot from Wikipedia circulating list, cross-checked with ISO 4217 (iso-codes package). Head ranked by share of global FX turnover (BIS triennial ordering, editorial). Excluded: retired codes (BGN, HRK, ANG, SLL, CUC, ZWL), fund and metal codes, non-ISO notes (Manx, Jersey). Fat Tail sources: https://en.wikipedia.org/wiki/Khoums https://en.wikipedia.org/wiki/Mauritanian_ouguiya 'Krona' and 'krone' are one letter apart but both are exact names, so the near-neighbour warning is accepted. Bare unit names shared by several listed currencies (dollar, pound, franc, peso, rupee, krone, dinar and so on) are ambiguous and ask the player to choose; this replaces the earlier mapping to the best-known holder. The Zimbabwe dollar is retired, so it is not accepted."
+  "notes": "NT dollar and NZ dollar are one letter apart; the matcher never reads one two-letter code as another. Snapshot from Wikipedia circulating list, cross-checked with ISO 4217 (iso-codes package). Head ranked by share of global FX turnover (BIS triennial ordering, editorial). Excluded: retired codes (BGN, HRK, ANG, SLL, CUC, ZWL), fund and metal codes, non-ISO notes (Manx, Jersey). Fat Tail sources: https://en.wikipedia.org/wiki/Khoums https://en.wikipedia.org/wiki/Mauritanian_ouguiya 'Krona' and 'krone' are one letter apart but both are exact names, so the near-neighbour warning is accepted. Bare unit names shared by several listed currencies (dollar, pound, franc, peso, rupee, krone, dinar and so on) are ambiguous and ask the player to choose; this replaces the earlier mapping to the best-known holder. The Zimbabwe dollar is retired, so it is not accepted."
 }

@@ -2,7 +2,11 @@ import type { PromptData } from '@quantillion/shared';
 import { isFuzzyKey, isNear } from './fuzzy';
 import { namesNothing, readings, stripSequences } from './keys';
 import { normalize, spellOut, tokenize } from './normalize';
-import type { FuzzyEntry, IndexIssue, PromptIndex } from './types';
+import { splitYears } from './loose';
+import type { FuzzyEntry, IndexIssue, ListedName, PromptIndex } from './types';
+
+/** From one answer in ten with a year on, a prompt is about dated events. */
+const DATED_SHARE = 10;
 
 function addTo(map: Map<string, Set<string>>, key: string, answerId: string): void {
   const ids = map.get(key);
@@ -134,9 +138,37 @@ export function buildIndex(prompt: PromptData): { index: PromptIndex; issues: In
     }
   }
 
+  const names: ListedName[] = [];
+  const years: PromptIndex['years'] = new Map();
+  for (const { id, display, aliases, noFuzzy: exactOnly } of prompt.answers) {
+    for (const name of [display, ...aliases]) {
+      const split = splitYears(tokenize(name));
+      names.push({ answerId: id, ...split, noFuzzy: exactOnly === true });
+      for (const year of split.years) addTo(years, id, year);
+    }
+  }
+  for (const entry of prompt.ambiguous) {
+    const { words, years: asked } = splitYears(tokenize(entry.text));
+    if (words.length === 0) for (const year of asked) for (const id of entry.answers) addTo(years, id, year);
+  }
+
   issues.push(...nearNeighbours(fuzzy));
   return {
-    index: { promptId: prompt.id, answers, exact, shortened, needsContext, contested, ambiguous, fuzzy, strip },
+    index: {
+      promptId: prompt.id,
+      answers,
+      exact,
+      shortened,
+      needsContext,
+      contested,
+      ambiguous,
+      fuzzy,
+      strip,
+      names,
+      years,
+      dated: years.size * DATED_SHARE > answers.size,
+      people: prompt.strip.prefix.some((entry) => entry.trim() === '{title}'),
+    },
     issues,
   };
 }

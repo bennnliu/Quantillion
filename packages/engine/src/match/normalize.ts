@@ -27,6 +27,9 @@ export function splitWords(text: string): string[] {
     .replace(/&/g, ' and ')
     // %B and %R are read as they are said; the bare letter names nothing.
     .replace(/%\s?(?=[a-z](?![a-z0-9]))/g, ' percent ')
+    // Read as they are said: ".com bubble", and "NT$", "A$" as one word, so that this "a" is no article.
+    .replace(/(?<![a-z0-9])\.com(?![a-z0-9])/g, ' dot com')
+    .replace(/(?<![a-z0-9])([a-z]{1,3})\$(?![a-z0-9])/g, '$1dollar')
     // Dotted or slashed initials are one word: A.I.G., N.V., U.S., S/A, P/E.
     .replace(/(?<![a-z0-9])[a-z](?:(?:\.\s?|\/)[a-z](?![a-z0-9+#*’]))+/g, (run) => run.replace(/[^a-z]/g, ''))
     .replace(/\+\s+\+/g, '++')
@@ -106,4 +109,27 @@ export function stemBareS(tokens: string[]): string[] | null {
   const last = tokens.at(-1);
   if (last === undefined || !/^(?:.{2,}[iu]|.+[0-9])s$/.test(last) || /[sx]is$/.test(last)) return null;
   return isKnownWord(last) ? null : [...tokens.slice(0, -1), last.slice(0, -1)];
+}
+
+/** Currencies whose plural is not made with "s", as players write it: 100 Swedish kronor. */
+const PLURALS: Record<string, string> = {
+  kronor: 'krona',
+  kronur: 'krona',
+  kroner: 'krone',
+  reais: 'real',
+  lei: 'leu',
+  leva: 'lev',
+  koruny: 'koruna',
+  korun: 'koruna',
+  zlote: 'zloty',
+  zlotych: 'zloty',
+  lire: 'lira',
+};
+
+/** Plurals that follow no "s" rule: kronor, reais, potatoes. Only for typed text. null for any other last token. */
+export function stemIrregular(tokens: string[]): string[] | null {
+  const last = tokens.at(-1);
+  if (last === undefined) return null;
+  const one = PLURALS[last] ?? PLURALS[singular(last)] ?? (/^.{3,}oes$/.test(last) ? last.slice(0, -2) : null);
+  return one === null ? null : [...tokens.slice(0, -1), one];
 }

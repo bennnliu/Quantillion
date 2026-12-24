@@ -1,4 +1,4 @@
-import { isOrdinaryKey, saysWhatItMeans } from './words';
+import { isOrdinaryKey, isSmallWord, saysWhatItMeans } from './words';
 
 const MIN_FUZZY_LENGTH = 5;
 const TWO_EDIT_LENGTH = 9;
@@ -67,11 +67,18 @@ export function editDistance(a: string, b: string, max: number): number {
   return Math.min(previous[cols]!, over);
 }
 
-/** The one definition of "near": same first character and at most 1 edit (2 when both keys have 9+ characters). */
+/** Both have the same letters and differ only in which of them are double: tarrif and tariff, Riemman and Riemann. */
+const doublesOnly = (a: string, b: string): boolean =>
+  Math.min(a.length, b.length) >= MIN_FUZZY_LENGTH && a.replace(/(.)\1/g, '$1') === b.replace(/(.)\1/g, '$1');
+
+/**
+ * The one definition of "near": same first character and at most 1 edit (2 when both keys have 9+ characters).
+ * Doubling the wrong letter is one slip, although it takes two edits.
+ */
 export function isNear(a: string, b: string): boolean {
   if (a[0] !== b[0]) return false;
   const max = Math.min(a.length, b.length) >= TWO_EDIT_LENGTH ? 2 : 1;
-  return Math.abs(a.length - b.length) <= max && editDistance(a, b, max) <= max;
+  return (Math.abs(a.length - b.length) <= max && editDistance(a, b, max) <= max) || doublesOnly(a, b);
 }
 
 /** Two edits from eight characters up, when the first two letters agree (Ichimuko, Ichimoku). See match.ts. */
@@ -80,22 +87,32 @@ export function isNearLonger(a: string, b: string): boolean {
   return Math.abs(a.length - b.length) <= 2 && editDistance(a, b, 2) <= 2;
 }
 
+/** The two texts are the same after two letters, and one of these two is another letter (not just swapped). */
+const otherCode = (a: string, b: string): boolean =>
+  a.length === b.length &&
+  a.slice(2) === b.slice(2) &&
+  a.slice(0, 2) !== b.slice(0, 2) &&
+  a.slice(0, 2) !== b[1]! + b[0]!;
+
 /**
  * Slips are spread over a text; two of them in one short word make another word. "Tom Basso" is not Tom Russo and
  * "pain trade" is not a pairs trade, although two edits in eight or nine letters would allow it. So, word by word:
  * the same first letter (or the first two swapped, or a longer word without its first), and one edit, or two from
- * six letters. When the words do not line up, one edit in all, unless the typed text has no spaces to line up.
+ * six letters. A code of two letters with one letter changed is another code: the NT dollar is not the NZ dollar.
+ * When the words do not line up, one edit in all, unless the typed text has no spaces to line up.
  */
 export function isNearByWord(typed: string[], listed: string[]): boolean {
   if (typed.length !== listed.length) {
-    return typed.length === 1 || editDistance(typed.join(''), listed.join(''), 1) <= 1;
+    if (typed.length === 1) return listed[0]!.length !== 2 || !otherCode(typed[0]!, listed.join(''));
+    return editDistance(typed.join(''), listed.join(''), 1) <= 1;
   }
   if (typed.length === 1) return true;
   return typed.every((a, i) => {
     const b = listed[i]!;
     const sameStart = a[0] === b[0] || (a[0] === b[1] && a[1] === b[0]);
     if (!sameStart && !(a.length >= 5 && a === b.slice(1))) return false;
+    if (a.length === 2 && b.length === 2 && !isSmallWord(b) && otherCode(a, b)) return false;
     const max = Math.min(a.length, b.length) >= TWO_EDIT_WORD_LENGTH ? 2 : 1;
-    return editDistance(a, b, max) <= max;
+    return editDistance(a, b, max) <= max || doublesOnly(a, b);
   });
 }

@@ -794,3 +794,112 @@ describe('placeholders and open questions', () => {
     expect(matchAnswer(index, 'fred wilson', { allowFuzzy: true })).toEqual({ kind: 'exact', answerId: 'fred-wilson' });
   });
 });
+
+describe('round 4: parts that people leave out or add', () => {
+  const judge = (data: PromptData) => {
+    const { index } = buildIndex(data);
+    return (text: string, allowFuzzy = true): string => {
+      const out = matchAnswer(index, text, { allowFuzzy });
+      if (out.kind === 'ambiguous') return `ask:${out.answerIds.join(',')}`;
+      return 'answerId' in out ? `${out.kind}:${out.answerId}` : out.kind;
+    };
+  };
+
+  it('offers a name with a small word missing or too many, and never one small word for another', () => {
+    const at = judge(
+      prompt([answer('Bank of England'), answer('Hull-White'), answer('Out of the money'), answer('Wall Street')]),
+    );
+    expect(at('Bank England')).toBe('suggest:bank-of-england');
+    expect(at('Bank England', false)).toBe('unknown');
+    expect(at('Hull and White')).toBe('suggest:hull-white');
+    expect(at('Wall St')).toBe('suggest:wall-street');
+    expect(at('at the money')).toBe('unknown');
+    expect(at('Wall Street of')).toBe('unknown');
+    expect(at('England')).toBe('unknown');
+  });
+
+  it('keeps the jackpot unnamed', () => {
+    const at = judge(prompt([answer('Bank of Botswana', { tier: 'fattail', fact: 'x' })]));
+    expect(at('Bank Botswana')).toBe('close');
+  });
+
+  it('reads given names and initials in a prompt about people only', () => {
+    const list = [
+      answer('Carl Friedrich Gauss', { aliases: ['Gauss'] }),
+      answer('Jacob Bernoulli'),
+      answer('Johann Bernoulli'),
+      answer('Raphael Robinson'),
+      answer('Thales of Miletus', { aliases: ['Thales'] }),
+      answer('Thomas Hales'),
+    ];
+    const at = judge(prompt(list, { strip: { prefix: ['{title}'], suffix: [] } }));
+    for (const text of ['C. Gauss', 'C. F. Gauss', 'CF Gauss', 'Carl Gauss', 'Sir Gauss', 'Dr. Carl Gauss']) {
+      expect(at(text, false), text).toBe('exact:carl-friedrich-gauss');
+    }
+    // The bare surname does not score, so this only asks.
+    expect(at('R. Robinson')).toBe('suggest:raphael-robinson');
+    expect(at('J. Bernoulli')).toBe('ask:jacob-bernoulli,johann-bernoulli');
+    expect(at('T. Hales')).toBe('suggest:thomas-hales');
+    for (const text of ['A. Gauss', 'B. Gauss', 'Friedrich Gauss', 'Carl Gauss Jr'])
+      expect(at(text), text).toBe('unknown');
+    expect(judge(prompt(list))('C. Gauss')).toBe('unknown');
+  });
+
+  it('takes a year that the answer has, and no other', () => {
+    const at = judge(
+      prompt([
+        answer('Tulip mania', { aliases: ['1637'] }),
+        answer('Panic of 1907'),
+        answer('Great Slump'),
+        answer('Rio crisis of 1989'),
+      ]),
+    );
+    expect(at('Tulip mania of 1637', false)).toBe('exact:tulip-mania');
+    expect(at('1907 panic', false)).toBe('exact:panic-of-1907');
+    expect(at('Tulip mania 1987')).toBe('unknown');
+    expect(at('Tulip mania 1638')).toBe('suggest:tulip-mania');
+    expect(at('Great Slump of 1440')).toBe('unknown');
+    expect(at('Great Slump of 1540')).toBe('suggest:great-slump');
+    expect(at('Rio crisis')).toBe('suggest:rio-crisis-of-1989');
+    expect(at('panic')).toBe('unknown');
+    // Elsewhere a number like that may be a version or a size.
+    expect(judge(prompt([answer('Great Slump')]))('Great Slump 1540')).toBe('unknown');
+  });
+
+  it('takes the abbreviation of the same answer in brackets', () => {
+    const at = judge(
+      prompt([
+        answer('Value at risk', { aliases: ['VaR'] }),
+        answer('Expected shortfall', { aliases: ['CVaR'] }),
+        answer('Return on equity'),
+      ]),
+    );
+    expect(at('Value at risk (VaR)', false)).toBe('exact:value-at-risk');
+    expect(at('VaR [value at risk]', false)).toBe('exact:value-at-risk');
+    expect(at('Return on equity (ROE)', false)).toBe('exact:return-on-equity');
+    expect(at('Value at risk (CVaR)')).toBe('unknown');
+    expect(at('Value at risk (stressed)')).toBe('unknown');
+  });
+
+  it('knows plurals without a plain "s", and currency signs', () => {
+    const at = judge(
+      prompt([
+        answer('Swedish krona'),
+        answer('Potato'),
+        answer('New Taiwan dollar', { aliases: ['NT dollar'] }),
+        answer('New Zealand dollar', { aliases: ['NZ dollar'] }),
+      ]),
+    );
+    expect(at('Swedish kronor')).toBe('exact:swedish-krona');
+    expect(at('potatoes')).toBe('exact:potato');
+    expect(at('NT$')).toBe('exact:new-taiwan-dollar');
+    expect(at('NA dollar')).toBe('unknown');
+    expect(at('NA$')).toBe('unknown');
+  });
+
+  it('counts a wrong double letter as one slip', () => {
+    const at = judge(prompt([answer('Tariff'), answer('Riemann')]));
+    expect(at('tarrif')).toBe('suggest:tariff');
+    expect(at('Riemman')).toBe('suggest:riemann');
+  });
+});

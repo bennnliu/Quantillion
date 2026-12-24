@@ -28,18 +28,78 @@
     display: flex;
     gap: 8px;
   }
-  /* Chips: the message keeps its size, the row of options gives way and scrolls sideways. */
+  /* Options: the message keeps its size, the row of chips gives way (OptionRow). */
   .q-status[data-actions="below"] .q-status__text {
     flex: none;
   }
-  .q-status[data-actions="below"] .q-status__actions {
+  .q-options {
     flex: 0 1 auto;
+    display: flex;
+    align-items: center;
     min-width: 0;
-    overflow-x: auto;
-    scrollbar-width: none;
     /* Room for a 44 px touch and the focus ring. */
     margin-block: -5px;
+  }
+  .q-options .q-status__actions {
+    flex: 0 1 auto;
+    min-width: 0;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
     padding: 5px 2px;
+  }
+  /* A cut chip fades out: there is more this way. */
+  .q-options[data-scrolls] .q-status__actions {
+    --cut-l: 0px;
+    --cut-r: 0px;
+    mask-image: linear-gradient(
+      to right,
+      transparent 0,
+      #000 var(--cut-l),
+      #000 calc(100% - var(--cut-r)),
+      transparent 100%
+    );
+  }
+  .q-options[data-before] .q-status__actions {
+    --cut-l: 24px;
+  }
+  .q-options[data-after] .q-status__actions {
+    --cut-r: 24px;
+  }
+  .q-options__turn {
+    flex: none;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-left: 4px;
+    border: 1px solid var(--blue);
+    border-radius: var(--radius);
+    background: var(--card);
+    color: var(--blue);
+  }
+  .q-options[data-scrolls] .q-options__turn {
+    display: flex;
+  }
+  .q-options:not([data-after]) .q-options__turn svg {
+    rotate: 180deg;
+  }
+  .q-status[data-two-line] .q-options .q-chip {
+    padding: 0 8px;
+    font-size: 13px;
+    line-height: 15px;
+    text-align: left;
+  }
+  .q-status[data-two-line] .q-options__part {
+    display: block;
+  }
+  .q-status__brief,
+  .q-status[data-brief] .q-status__long {
+    display: none;
+  }
+  .q-status[data-brief] .q-status__brief {
+    display: inline;
   }
   .q-quoted {
     white-space: nowrap;
@@ -74,28 +134,33 @@
       text-overflow: ellipsis;
       white-space: nowrap;
     }
-    .q-status[data-actions="below"] .q-status__actions {
+    /* From edge to edge. */
+    .q-options {
       flex: none;
       margin: 0 calc(var(--gutter) * -1);
+    }
+    .q-options .q-status__actions {
       padding: 2px var(--gutter);
+    }
+    /* Four surnames fit side by side on a phone of 390 px. */
+    .q-status[data-two-line] .q-status__actions {
+      gap: 4px;
+    }
+    .q-status[data-two-line] .q-options .q-chip {
+      padding-inline: 6px;
+    }
+    .q-options[data-scrolls] {
+      margin-right: 0;
+    }
+    .q-options[data-scrolls] .q-status__actions {
+      padding-right: 2px;
     }
     /* The row clips what stands outside it. */
     .q-status[data-actions="below"] .q-chip:focus-visible {
       outline-offset: -3px;
     }
   }
-  /* Options that run past the edge fade out there, so a cut one reads as "more this way". */
   @media (max-width: 767.98px) {
-    .q-status[data-actions="below"] .q-status__actions {
-      gap: 6px;
-      mask-image: linear-gradient(
-        to right,
-        transparent 0,
-        #000 var(--gutter),
-        #000 calc(100% - 28px),
-        transparent 100%
-      );
-    }
     .q-status__actions .q-btn--sm {
       min-height: 44px;
     }

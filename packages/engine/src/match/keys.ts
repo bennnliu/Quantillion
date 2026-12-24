@@ -11,9 +11,9 @@
  * loses "index" before "all share index". What is left after folding or stripping must still name something:
  * see `needsItsWords` and `namesNothing`.
  */
-import { splitWords, stem, stemBareS, stemKeepingE, tokenize } from './normalize';
+import { splitWords, stem, stemBareS, stemIrregular, stemKeepingE, tokenize } from './normalize';
 import type { PromptIndex } from './types';
-import { COUNTRY_WORDS, isCountryKey, isGenericWord, LEGAL_FORMS } from './words';
+import { COUNTRY_WORDS, isCountryKey, isGenericWord, LEGAL_FORMS, TITLES } from './words';
 
 type Strip = PromptIndex['strip'];
 
@@ -37,6 +37,7 @@ export interface Reading {
 export const PLACEHOLDERS: Readonly<Record<string, string[][]>> = {
   '{country}': COUNTRY_WORDS.map((phrase) => phrase.split(' ')),
   '{legal}': LEGAL_FORMS.map((phrase) => phrase.split(' ')),
+  '{title}': TITLES.map((title) => [title]),
 };
 
 /** Strip entries as token sequences, with the placeholders filled in. */
@@ -97,8 +98,11 @@ function wordings(words: string[], strip: Strip): Wording[] {
   }));
 }
 
-/** All readings of a text, most literal first. Empty when it holds nothing matchable. */
-export function readings(text: string, strip: Strip, source: 'listed' | 'typed'): Reading[] {
+/**
+ * All readings of a text, most literal first. Empty when it holds nothing matchable. In a prompt about people an "a" is
+ * an initial and never an article: "A. Keynes" is not Keynes.
+ */
+export function readings(text: string, strip: Strip, source: 'listed' | 'typed', people = false): Reading[] {
   const words = splitWords(text);
   if (words.length === 0) return [];
   const readAll = (list: string[]) =>
@@ -106,7 +110,7 @@ export function readings(text: string, strip: Strip, source: 'listed' | 'typed')
       .filter((w) => source === 'typed' || w.dropped.length === 0 || !onlyOptional(w.words, strip))
       .map((w) => read(w, source));
   const all = readAll(words);
-  const bare = dropArticle(words);
+  const bare = people ? null : dropArticle(words);
   if (!bare) return all;
   // "A Random Walk" is listed as "Random Walk" too, but "a star" (A*) is not listed as "star".
   if (source === 'listed') return bare.length > 1 ? [...all, ...readAll(bare)] : all;
@@ -143,7 +147,7 @@ function read({ words, dropped }: Wording, source: 'listed' | 'typed'): Reading 
     // be written if it counts. Players may always type a plural.
     const forms =
       source === 'typed'
-        ? [tokens, stemKeepingE(tokens), stem(tokens), stemBareS(tokens)]
+        ? [tokens, stemKeepingE(tokens), stem(tokens), stemBareS(tokens), stemIrregular(tokens)]
         : tokens.length > 1
           ? [tokens, stemKeepingE(tokens), stem(tokens)]
           : [tokens];

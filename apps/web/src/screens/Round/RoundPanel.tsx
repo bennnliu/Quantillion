@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { type GameActions, type GameState, promptOf } from '../../state';
-import { Chip, KeycapButton, Quoted, StatusLine, type StatusLineProps, TimerLine } from '../../ui';
+import { Chip, KeycapButton, OptionText, Quoted, StatusLine, type StatusLineProps, TimerLine } from '../../ui';
 import { useFit } from '../Stage/layout';
 import './round.css';
 
@@ -116,17 +116,21 @@ function message({ game, actions }: Props): StatusLineProps {
             <span className="visually-hidden">
               “{feedback.text}” could be {either(feedback.options)}. Type the one you mean.
             </span>
-            <span aria-hidden="true">
+            <span className="q-status__long" aria-hidden="true">
               Which <Quoted>{feedback.text}</Quoted> do you mean?
+            </span>
+            <span className="q-status__brief" aria-hidden="true">
+              Which one?
             </span>
           </span>
         ),
         actions: feedback.options.map((option) => (
           <Chip key={option} onClick={() => actions.submitOption(option)}>
-            {option}
+            <OptionText>{option}</OptionText>
           </Chip>
         )),
         actionsAt: 'below',
+        optionsKey: feedback.options.join('|'),
       };
     case 'locked':
       return { tone: 'note', children: 'No more tries for this prompt. The clock is still running.' };

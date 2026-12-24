@@ -10,6 +10,7 @@ import {
   DataTable,
   Dialog,
   KeycapButton,
+  OptionText,
   ProgressPips,
   Quoted,
   SearchField,
@@ -80,7 +81,7 @@ const STATUS: Record<string, StatusLineProps> = {
     ),
     actions: ['Red River (Asia)', 'Red River (US)'].map((o) => (
       <Chip key={o} onClick={noop}>
-        {o}
+        <OptionText>{o}</OptionText>
       </Chip>
     )),
     actionsAt: 'below',
