@@ -156,7 +156,7 @@ describe('Node entry', () => {
     const run = (await call('/runs', { mode: 'daily' })).body;
     await call(`/runs/${run.runId}/rounds/0/start`, {});
     const accepted = await call(`/runs/${run.runId}/rounds/0/answer`, { text: 'violet', attemptId: 'attempt-1' });
-    expect(accepted.body).toMatchObject({ status: 'accepted', result: { answer: { display: 'Purple' }, bps: 30 } });
+    expect(accepted.body).toMatchObject({ status: 'accepted', result: { answer: { display: 'Purple' }, profit: 300 } });
     expect((await call('/runs', { mode: 'daily', pad: 'x'.repeat(20_000) })).status).toBe(400);
 
     // The adapter refuses these before the app sees them.

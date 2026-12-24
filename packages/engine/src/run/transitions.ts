@@ -244,11 +244,11 @@ function accepted(
     status: 'done',
     result: {
       tier: answer.tier,
-      bps: TIERS[answer.tier].bps,
+      profit: TIERS[answer.tier].profit,
       reason: 'accepted',
       answerId: answer.id,
       display: answer.display,
-      fact: answer.tier === 'fattail' ? (answer.fact ?? null) : null,
+      fact: answer.tier === 'jackpot' ? (answer.fact ?? null) : null,
       typed: typed ?? answer.display,
       viaSuggestion: typed === null,
       elapsedMs: Math.max(0, Math.min(cfg.roundMs, now - round.startsAt!)),
@@ -265,8 +265,8 @@ function timedOut(round: RoundRecord, resolvedAt: number): RoundRecord {
     status: 'done',
     suggestion: null,
     result: {
-      tier: 'none',
-      bps: 0,
+      tier: 'miss',
+      profit: 0,
       reason: 'timeout',
       answerId: null,
       display: null,
@@ -275,7 +275,7 @@ function timedOut(round: RoundRecord, resolvedAt: number): RoundRecord {
       viaSuggestion: false,
       elapsedMs: null,
       attempts: round.attempts,
-      seed: hash8(`${round.promptId}:none`),
+      seed: hash8(`${round.promptId}:miss`),
       resolvedAt,
     },
   };
@@ -285,8 +285,8 @@ function timedOut(round: RoundRecord, resolvedAt: number): RoundRecord {
 function commitRound(run: RunRecord, n: number, round: RoundRecord, now: number): Transition {
   const next: RunRecord = { ...run, rounds: run.rounds.map((r, i) => (i === n ? round : r)), updatedAt: now };
   if (!round.result) return { run: next, effects: [], changed: true };
-  const { answerId, bps } = round.result;
-  const done = finishIfDone({ ...next, total: run.total + bps });
+  const { answerId, profit } = round.result;
+  const done = finishIfDone({ ...next, total: run.total + profit });
   const tally: Effect[] = run.mode === 'daily' ? [{ type: 'tally', promptId: round.promptId, answerId }] : [];
   return { run: done.run, effects: [...tally, ...done.effects], changed: true };
 }

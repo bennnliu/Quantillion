@@ -25,12 +25,12 @@ export function buildSheet(
     return id === own ? Math.max(count, 1) : count;
   };
   const tierCounts: Record<ScoringTierId, number> = {
-    consensus: 0,
-    crowded: 0,
-    offindex: 0,
-    edge: 0,
-    darkpool: 0,
-    fattail: 0,
+    obvious: 0,
+    popular: 0,
+    uncommon: 0,
+    rare: 0,
+    veryrare: 0,
+    jackpot: 0,
   };
   const collator = new Intl.Collator('en');
   const answers = [...prompt.answers]
@@ -40,8 +40,8 @@ export function buildSheet(
       return {
         display: a.display,
         tier: a.tier,
-        bps: TIERS[a.tier].bps,
-        ...(a.tier === 'fattail' && a.fact !== undefined && { fact: a.fact }),
+        profit: TIERS[a.tier].profit,
+        ...(a.tier === 'jackpot' && a.fact !== undefined && { fact: a.fact }),
         ...(tallies && { count: countOf(a.id) }),
         ...(a.id === yours && { yours: true }),
       };

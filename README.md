@@ -1,6 +1,6 @@
 # Quantillion
 
-A daily trivia game about markets, money and quantitative finance, played in the browser. Seven prompts, 25 seconds each, one scoring answer per prompt. The rarer your answer, the more basis points it earns and the taller the tower it builds.
+A daily trivia game about markets, money and quantitative finance, played in the browser. Seven prompts, 25 seconds each, one scoring answer per prompt. The rarer your answer, the more you make and the taller you build.
 
 ![The landing page: the six tiers, the command strip and an example skyline](docs/images/landing.jpg)
 
@@ -8,23 +8,26 @@ A daily trivia game about markets, money and quantitative finance, played in the
 
 1. Each round asks for one thing from a broad list, such as "Name a currency in circulation."
 2. Type an answer and press Enter. An answer that is not on the list costs only time. A near miss may bring a "did you mean" question.
-3. The first accepted answer locks in and builds a tower. Its height is your score.
-4. After seven rounds you have a score out of 700 basis points (bps), a rank and a skyline to share.
+3. The first accepted answer locks in and builds a tower. Its height is your profit: one floor for every $50.
+4. After seven rounds you have a profit out of $7,000, a rank and a skyline to share.
 
-| Tier | bps |
+| Tier | Profit |
 |---|---|
-| Consensus | 10 |
-| Crowded Trade | 15 |
-| Off-Index | 30 |
-| Edge | 60 |
-| Dark Pool | 85 |
-| Fat Tail (one answer per prompt) | 100 |
+| Miss (no answer in time) | $0 |
+| Obvious | $100 |
+| Popular | $150 |
+| Uncommon | $300 |
+| Rare | $600 |
+| Very rare | $850 |
+| Jackpot (one answer per prompt) | $1,000 |
+
+Profit is play money: it is simply your score.
 
 Tiers are editors' judgements of how common an answer is, not measurements from play. Everyone gets the same sheet each day, and a new one starts at midnight, New York time. Practice sheets do not count. There are no accounts: one anonymous cookie keeps your place.
 
 | The reveal | The finished sheet |
 |---|---|
-| ![A Fat Tail answer and its tower](docs/images/reveal.jpg) | ![Results: score, rank, answers and the seven towers](docs/images/results.jpg) |
+| ![A Jackpot answer and its tower](docs/images/reveal.jpg) | ![Results: profit, rank, answers and the seven towers](docs/images/results.jpg) |
 
 ## Run it locally
 

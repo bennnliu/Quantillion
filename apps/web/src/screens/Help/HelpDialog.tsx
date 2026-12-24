@@ -1,3 +1,4 @@
+import { formatMoney, MAX_PROFIT, MAX_PROFIT_PER_ROUND } from '@quantillion/shared';
 import { useEffect } from 'react';
 import { type GameActions, type GameState, screenOf } from '../../state';
 import { Dialog } from '../../ui';
@@ -10,7 +11,7 @@ const RULES = [
   'You have 25 seconds. Type an answer and press Enter.',
   'Wrong or unlisted answers cost only time. Keep trying.',
   'Your first accepted answer is locked in: one per prompt.',
-  'Rarer answers score more basis points of alpha and build taller towers.',
+  `The rarer your answer, the more you make and the taller you build: up to ${formatMoney(MAX_PROFIT_PER_ROUND)} each.`,
   'Everyone gets the same sheet each day. It resets at midnight, New York time.',
 ];
 
@@ -64,10 +65,7 @@ export function HelpDialog({ game }: { game: GameState; actions: GameActions }) 
           ))}
         </ol>
         <TierLegend />
-        <p>
-          A basis point (bp) is one hundredth of a percent. Here it is simply the score: up to 100 per prompt, 700 per
-          sheet.
-        </p>
+        <p>Profit is play money: it is simply your score. A perfect sheet makes {formatMoney(MAX_PROFIT)}.</p>
         <p>Tiers are set by our editors, not by live voting. Counts of players, where shown, are real.</p>
         {game.config.standalone ? (
           <p>

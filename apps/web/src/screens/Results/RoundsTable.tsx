@@ -1,9 +1,9 @@
-import type { RoundView } from '@quantillion/shared';
+import { formatMoney, type RoundView } from '@quantillion/shared';
 import { type Column, DataTable, KeycapButton } from '../../ui';
 import { TierName } from './TierName';
 
 const labelOf = (r: RoundView) => r.prompt?.label ?? `Prompt ${r.index + 1}`;
-const tierOf = (r: RoundView) => r.result?.tier ?? 'none';
+const tierOf = (r: RoundView) => r.result?.tier ?? 'miss';
 
 export function RoundsTable({ rounds, onOpen }: { rounds: readonly RoundView[]; onOpen: (round: number) => void }) {
   const columns: Column<RoundView>[] = [
@@ -36,11 +36,11 @@ export function RoundsTable({ rounds, onOpen }: { rounds: readonly RoundView[]; 
       cell: (r) => <TierName tier={tierOf(r)} />,
     },
     {
-      key: 'bps',
-      header: 'bps',
+      key: 'profit',
+      header: 'Profit',
       align: 'right',
-      width: '48px',
-      cell: (r) => <b className="results-bps">{r.result?.bps ?? 0}</b>,
+      width: '64px',
+      cell: (r) => <b className="results-profit">{formatMoney(r.result?.profit ?? 0)}</b>,
     },
     {
       key: 'all',

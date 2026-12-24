@@ -26,30 +26,30 @@ export const T = {
   nameA: 1400,
   nameB: 1750,
   end: 1800,
-  // Fat Tail coda
+  // Jackpot coda
   spireA: 1250,
   spireB: 2000,
   bloomA: 1300,
   bloomB: 2500,
   litA: 1800,
   litB: 2550,
-  ftCrossA: 1950,
-  ftCrossB: 2100,
-  ftCrossC: 2300,
-  ftCrossD: 2500,
-  ftCountA: 1600,
-  ftCountB: 2040,
-  ftNameA: 2050,
-  ftNameB: 2500,
-  ftEnd: 2800,
-  noneEnd: 400,
+  jackpotCrossA: 1950,
+  jackpotCrossB: 2100,
+  jackpotCrossC: 2300,
+  jackpotCrossD: 2500,
+  jackpotCountA: 1600,
+  jackpotCountB: 2040,
+  jackpotNameA: 2050,
+  jackpotNameB: 2500,
+  jackpotEnd: 2800,
+  missEnd: 400,
   fade: 150,
   /** The average line drawn across the finished sheet (results). */
   avgDraw: 950,
   specimenEnd: 1550,
 } as const;
 
-export const revealMs = (tier: TierId) => (tier === 'none' ? T.noneEnd : tier === 'fattail' ? T.ftEnd : T.end);
+export const revealMs = (tier: TierId) => (tier === 'miss' ? T.missEnd : tier === 'jackpot' ? T.jackpotEnd : T.end);
 
 /** cubic-bezier(.2,.8,.2,1), solved numerically. */
 export function ease(x: number): number {
@@ -73,13 +73,13 @@ export const rest = (t: number, duration: number) =>
 
 /** When an ink group is drawn. Storeys stack from the ground; the spire waits for the crown. */
 export function inkWindow(p: InkPath, tier: TierId, storeys: number, lastStorey: number): [number, number] {
-  if (tier === 'none') return [p.s * 110, 200 + p.e * 90];
+  if (tier === 'miss') return [p.s * 110, 200 + p.e * 90];
   if (p.cls === 'C') {
-    if (tier === 'fattail' && p.s >= storeys) return [T.spireA, T.spireA + 500];
+    if (tier === 'jackpot' && p.s >= storeys) return [T.spireA, T.spireA + 500];
     const a = (p.s / Math.max(1, lastStorey)) * 60;
     return [a, a + 190];
   }
-  if (tier === 'fattail' && p.s >= storeys) {
+  if (tier === 'jackpot' && p.s >= storeys) {
     const k = p.s - storeys;
     return [T.spireA + k * 200, Math.min(T.spireB, T.spireA + 300 + k * 450)];
   }

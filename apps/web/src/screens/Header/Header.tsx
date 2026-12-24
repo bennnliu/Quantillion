@@ -22,7 +22,7 @@ export function Header({ game }: { game: GameState; actions: GameActions }) {
           total={game.config.rounds}
           done={game.run?.rounds.filter((r) => r.status === 'done').length ?? 0}
           current={game.round + 1}
-          alpha={game.run?.total ?? 0}
+          profit={game.run?.total ?? 0}
         />
       ) : (
         <>

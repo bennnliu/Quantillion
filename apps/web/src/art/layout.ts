@@ -1,3 +1,4 @@
+import { MAX_PROFIT_PER_ROUND } from '@quantillion/shared';
 import type { Lod } from './geometry';
 import { clamp } from './rng';
 
@@ -8,7 +9,7 @@ export interface SkylineLayout {
   size: SkylineSize;
   axisW: number;
   below: number;
-  /** px per bps */
+  /** px per dollar */
   u: number;
   /** Plot pitch */
   P: number;
@@ -25,11 +26,12 @@ export const PLOTS = 7;
 export const NAMES_FROM = 860;
 
 export function skylineLayout(size: SkylineSize, w: number, h: number): SkylineLayout {
-  const axisW = size === 'full' ? (w < NAMES_FROM ? 104 : 152) : size === 'compact' ? 58 : 0;
+  // Room for "$1,000", and on wide sheets for the tier names beside it.
+  const axisW = size === 'full' ? (w < NAMES_FROM ? 124 : 158) : size === 'compact' ? (w < 560 ? 60 : 88) : 0;
   const below = size === 'full' ? 72 : size === 'compact' ? 30 : 6;
-  const u = clamp((h - below) / 130, 0.4, 5.4);
+  const u = clamp((h - below) / (1.3 * MAX_PROFIT_PER_ROUND), 0.04, 0.54);
   // Tall sheets get wider plots, so the towers keep their proportions.
-  const P = Math.max(20, Math.min(clamp(u * 46, 150, 200), (w - axisW - 24) / PLOTS));
+  const P = Math.max(20, Math.min(clamp(u * 460, 150, 200), (w - axisW - 24) / PLOTS));
   const left = Math.max(12, (w - axisW - PLOTS * P) / 2);
   return {
     w,
@@ -44,7 +46,7 @@ export function skylineLayout(size: SkylineSize, w: number, h: number): SkylineL
     groundY: h - below,
     axisX: left + PLOTS * P + (size === 'full' ? 4 : 2),
     type: size === 'full' || w >= 560 ? 13 : 11,
-    lod: size === 'mini' ? 1 : size === 'full' && u >= 2.6 ? 3 : 2,
+    lod: size === 'mini' ? 1 : size === 'full' && u >= 0.26 ? 3 : 2,
   };
 }
 

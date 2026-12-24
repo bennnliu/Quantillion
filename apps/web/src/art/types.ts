@@ -5,7 +5,7 @@ export interface SkylineTower {
   /** 0..6 */
   index: number;
   state: TowerState;
-  /** Set when built (includes 'none' for a vacant lot). */
+  /** Set when built (includes 'miss' for a vacant lot). */
   tier?: TierId;
   seed?: string;
   /** Canonical answer for the plot caption and alt text. */
@@ -20,7 +20,7 @@ export interface SkylineProps {
   /** Changing this number finishes any running animation at once. */
   skipToken: number;
   onRevealDone?: (index: number) => void;
-  /** Mean bps of resolved rounds: draws the dashed level line and its axis tag. null hides it. */
+  /** Mean profit of resolved rounds: draws the dashed level line and its axis tag. null hides it. */
   average: number | null;
   /** Landing only: draws the specimen skyline with its stamp. */
   specimen?: { dayId: string } | null;
@@ -37,7 +37,7 @@ export interface TowerHeroProps {
   skipToken: number;
   onDone?: () => void;
   reducedMotion: boolean;
-  /** The 100 bps datum is drawn at this height above the ground line. */
+  /** The $1,000 datum is drawn at this height above the ground line. */
   heightPx: number;
 }
 /** Small tower icon (16-32 px) for legends, table rows and chips. Pure SVG, no canvas. */

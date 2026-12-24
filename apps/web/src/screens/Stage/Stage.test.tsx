@@ -20,7 +20,7 @@ function play(options: FakeOptions = {}) {
   return server;
 }
 /** A daily run in prompt 4 (capital city), clock running. */
-const inRound = (options: FakeOptions = {}) => play({ done: ['edge', 'none', 'consensus'], open: OPEN, ...options });
+const inRound = (options: FakeOptions = {}) => play({ done: ['rare', 'miss', 'obvious'], open: OPEN, ...options });
 
 const input = () => document.querySelector<HTMLInputElement>('.q-strip__input')!;
 const answers = (server: FakeServer) => server.requests.filter((r) => r.path.endsWith('/answer'));

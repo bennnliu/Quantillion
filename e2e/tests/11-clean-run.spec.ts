@@ -63,9 +63,9 @@ for (const viewport of VIEWPORTS) {
       const sum = shifts.reduce((total, s) => total + s.value, 0);
       expect(sum, JSON.stringify(shifts)).toBeLessThan(0.05);
 
-      await game.say(promptAt(0).fattail);
+      await game.say(promptAt(0).jackpot);
       await expect(game.nextButton).toBeVisible();
-      await expectOnScreen(page, game.nextButton, game.verdict.getByRole('heading', { name: 'Fat Tail' }));
+      await expectOnScreen(page, game.nextButton, game.verdict.getByRole('heading', { name: 'Jackpot' }));
       await game.advance();
       await game.running(1);
     });

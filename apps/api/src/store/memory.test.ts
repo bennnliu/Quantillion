@@ -13,7 +13,7 @@ describe('MemoryStore', () => {
     await s.putGuestMeta(run.guestId, { practiceRunId: 'p-1', lastPracticePromptIds: ['a'] });
     await s.applyEffects([
       { type: 'tally', promptId: 'q', answerId: 'constructor' },
-      { type: 'finish', dayId: '2026-12-24', total: 85 },
+      { type: 'finish', dayId: '2026-12-24', total: 850 },
     ]);
     return { s, run };
   }
@@ -25,7 +25,7 @@ describe('MemoryStore', () => {
     expect(await restored.getRun(run.guestId, run.runId)).toEqual(run);
     expect(await restored.getGuestMeta(run.guestId)).toEqual({ practiceRunId: 'p-1', lastPracticePromptIds: ['a'] });
     expect(await restored.getTallies('q')).toEqual({ total: 1, counts: { constructor: 1 } });
-    expect(await restored.getHistogram('2026-12-24')).toEqual({ total: 1, buckets: { '85': 1 } });
+    expect(await restored.getHistogram('2026-12-24')).toEqual({ total: 1, buckets: { '850': 1 } });
     expect(await restored.commitRun(run, 1)).toBe(true);
   });
 
@@ -36,9 +36,10 @@ describe('MemoryStore', () => {
       'x',
       [],
       {},
-      { v: 2, runs: [], meta: {}, tallies: {}, histograms: {} },
-      { v: 1, runs: [null], meta: {}, tallies: {}, histograms: {} },
-      { v: 1, runs: [], meta: {}, tallies: { q: null }, histograms: {} },
+      // The preview before profit was counted in dollars.
+      { v: 1, runs: [], meta: {}, tallies: {}, histograms: {} },
+      { v: 2, runs: [null], meta: {}, tallies: {}, histograms: {} },
+      { v: 2, runs: [], meta: {}, tallies: { q: null }, histograms: {} },
     ];
     for (const snapshot of bad) expect(s.importSnapshot(snapshot)).toBe(false);
     expect(await s.getRun(run.guestId, run.runId)).toEqual(run);

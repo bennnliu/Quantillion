@@ -139,7 +139,7 @@ export class DynamoStore implements Store {
         const pk = `HIST#${e.dayId}`;
         const ttl = histogramTtl(e.dayId);
         await Promise.all([
-          this.increment(pk, `B#${String(e.total).padStart(3, '0')}`, ttl),
+          this.increment(pk, `B#${String(e.total).padStart(4, '0')}`, ttl),
           this.increment(pk, TOTAL, ttl),
         ]);
       }

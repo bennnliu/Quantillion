@@ -1,17 +1,17 @@
-import { TIERS } from '@quantillion/shared';
+import { MAX_PROFIT_PER_ROUND, TIERS } from '@quantillion/shared';
 import { useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { skylineLayout } from '../../art/layout';
 import { mulberry32 } from '../../art/rng';
 import type { SkylineProps, SkylineTower } from '../../art/types';
 
-/** Storeys at which the envelope steps back, as shares of the plot. */
+/** Profit at which the envelope steps back, as shares of the plot. */
 const STEPS = [
-  { to: 10, w: 0.66 },
-  { to: 60, w: 0.5 },
-  { to: 85, w: 0.4 },
-  { to: 100, w: 0.28 },
+  { to: TIERS.obvious.profit, w: 0.66 },
+  { to: TIERS.rare.profit, w: 0.5 },
+  { to: TIERS.veryrare.profit, w: 0.4 },
+  { to: MAX_PROFIT_PER_ROUND, w: 0.28 },
 ] as const;
-const LEVELS = [TIERS.crowded.bps, TIERS.offindex.bps, TIERS.edge.bps, TIERS.darkpool.bps];
+const LEVELS = [TIERS.popular.profit, TIERS.uncommon.profit, TIERS.rare.profit, TIERS.veryrare.profit];
 
 /** A pencil line that runs past both ends, never quite straight. */
 function pencil(r: () => number, x1: number, y1: number, x2: number, y2: number, over: number): string {
@@ -25,7 +25,7 @@ function pencil(r: () => number, x1: number, y1: number, x2: number, y2: number,
 }
 
 /**
- * What may still be built: on every open plot the largest building the sheet allows, 100 bps, in construction pencil.
+ * What may still be built: on every open plot the largest building the sheet allows, $1,000 tall, in construction pencil.
  * It stands behind the skyline and uses the same coordinates.
  */
 export function Massing(props: { towers: readonly SkylineTower[]; size: SkylineProps['size'] }) {
@@ -69,8 +69,8 @@ function Envelopes({
       l.cx.map((_, index) => {
         const r = mulberry32(0x5e7 + index * 97);
         const over = size === 'full' ? 9 : size === 'compact' ? 4 : 2;
-        const y = (bps: number) => -bps * l.u;
-        const P = size === 'mini' ? Math.min(l.P, l.u * 64) : l.P;
+        const y = (profit: number) => -profit * l.u;
+        const P = size === 'mini' ? Math.min(l.P, l.u * 640) : l.P;
         const dx = Math.min(22, P * 0.12);
         const dy = dx * -0.55;
         const lines: string[] = [];
@@ -91,9 +91,9 @@ function Envelopes({
           );
           from = s.to;
         }
-        const floors = LEVELS.map((bps) => {
-          const h = (P * STEPS.find((s) => bps <= s.to)!.w) / 2;
-          return pencil(r, -h, y(bps), h, y(bps), 2);
+        const floors = LEVELS.map((profit) => {
+          const h = (P * STEPS.find((s) => profit <= s.to)!.w) / 2;
+          return pencil(r, -h, y(profit), h, y(profit), 2);
         });
         return { lines: lines.join(''), faces: faces.join(''), floors: floors.join('') };
       }),
@@ -103,7 +103,14 @@ function Envelopes({
     <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} aria-hidden="true">
       <defs>
         {/* The higher, the less certain. */}
-        <linearGradient id="massing-wash" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="0" y2={-100 * l.u}>
+        <linearGradient
+          id="massing-wash"
+          gradientUnits="userSpaceOnUse"
+          x1="0"
+          x2="0"
+          y1="0"
+          y2={-MAX_PROFIT_PER_ROUND * l.u}
+        >
           <stop offset="0" stopColor="#7FA9D8" stopOpacity="0.42" />
           <stop offset="0.5" stopColor="#9DBCE0" stopOpacity="0.2" />
           <stop offset="1" stopColor="#C9D9EA" stopOpacity="0.05" />

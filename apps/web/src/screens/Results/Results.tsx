@@ -1,4 +1,4 @@
-import { RANKS, rankFor } from '@quantillion/shared';
+import { formatMoney, MAX_PROFIT_PER_ROUND, RANKS, rankFor } from '@quantillion/shared';
 import { useEffect, useRef, useState } from 'react';
 import './results.css';
 import { type GameActions, type GameState, percentHigherThan } from '../../state';
@@ -44,25 +44,21 @@ export function Results({ game, actions }: ResultsProps) {
         {practice ? 'Practice sheet' : `Sheet No. ${run.sheetNo ?? 1}`} · Complete
       </h1>
       <p className="results__total">
-        <span className="visually-hidden">{run.total} </span>
-        <span
-          className="t-total results__number"
-          aria-hidden="true"
-          style={{ minWidth: `${String(run.total).length}ch` }}
-        >
-          {shown}
+        <span className="visually-hidden">{formatMoney(run.total)} </span>
+        <span className="t-total results__number" aria-hidden="true" data-final={formatMoney(run.total)}>
+          {formatMoney(shown)}
         </span>
         <span className="results__unit">
-          <b>bps of alpha</b>
+          <b>profit</b>
           <span className="visually-hidden">, </span>
-          <span>out of {run.rounds.length * 100}</span>
+          <span>out of {formatMoney(run.rounds.length * MAX_PROFIT_PER_ROUND)}</span>
         </span>
       </p>
       <h2 className="results__rank">{rank.name}</h2>
       <p className="t-verdict">{rank.line}</p>
       {next ? (
         <p className="t-scope results__note">
-          <b>{next.min - run.total} bps</b> to {next.name}
+          <b>{formatMoney(next.min - run.total)}</b> more to reach {next.name}
         </p>
       ) : null}
       {percentile ? (
@@ -74,7 +70,7 @@ export function Results({ game, actions }: ResultsProps) {
       {practice ? (
         <p className="t-scope results__note">Practice sheets do not count toward today’s result.</p>
       ) : game.alreadyPlayed && !game.newDay ? (
-        <p className="t-scope results__note">You have filled today’s sheet.</p>
+        <p className="t-scope results__note">You have finished today’s sheet.</p>
       ) : null}
     </div>
   );

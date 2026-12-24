@@ -1,4 +1,4 @@
-import { TIERS } from '@quantillion/shared';
+import { speakMoney, TIERS } from '@quantillion/shared';
 import { type CSSProperties, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { heroSize, revealMs, TowerHero } from '../../art';
 import { type GameActions, type GameState, resultOf } from '../../state';
@@ -36,7 +36,7 @@ export function RevealPanel({ game, actions }: RevealPanelProps) {
   const waiting = game.phase === 'starting';
   const animating = game.phase === 'reveal' && game.animating;
   const playing = animating && !reduced;
-  const tier = result?.tier ?? 'none';
+  const tier = result?.tier ?? 'miss';
   const { revealDone } = actions;
 
   useAdvance({ active: game.phase === 'reveal' && result !== null, animating, advance: actions.advance });
@@ -66,8 +66,8 @@ export function RevealPanel({ game, actions }: RevealPanelProps) {
   const display = result?.answer?.display;
   useEffect(() => {
     const words = display
-      ? `${display}. ${def.name}. Plus ${def.bps} basis points. Total ${total}.`
-      : `${def.name}. ${def.line} Total ${total}.`;
+      ? `${display}. ${def.name}. Plus ${speakMoney(def.profit)}. Total ${speakMoney(total)}.`
+      : `${def.name}. ${def.line} Total ${speakMoney(total)}.`;
     // Once the live region exists and the focus has moved.
     const id = setTimeout(() => setSpoken(words), 120);
     return () => clearTimeout(id);
@@ -127,7 +127,6 @@ export function RevealPanel({ game, actions }: RevealPanelProps) {
       <div className="rv-body">
         <p className="rv-score">
           <CountUp tier={tier} playing={playing} />
-          <span className="rv-score__unit"> bps</span>
         </p>
         <div className="rv-verdict">
           <h2 className="rv-name">{def.name}</h2>
@@ -158,8 +157,8 @@ export function RevealPanel({ game, actions }: RevealPanelProps) {
 }
 
 /**
- * Height of the 100 bps level for a cell of this size. It never looks at the tier: every tower of a window is drawn on
- * the same scale, so a Fat Tail is always taller than a Dark Pool.
+ * Height of the $1,000 level for a cell of this size. It never looks at the tier: every tower of a window is drawn on
+ * the same scale, so a Jackpot is always taller than a Very rare answer.
  */
 export function heroHeight(width: number, height: number): number {
   // Jsdom, or a sheet that is not laid out yet.

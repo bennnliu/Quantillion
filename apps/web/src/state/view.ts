@@ -13,7 +13,7 @@ export function skylineTowers(state: GameState): SkylineTower[] {
         state: 'built',
         tier: result.tier,
         seed: result.seed,
-        caption: result.answer?.display ?? TIERS.none.name,
+        caption: result.answer?.display ?? TIERS.miss.name,
       };
     }
     return { index, state: playing && index === state.round ? 'active' : 'empty' };
@@ -25,9 +25,9 @@ export function revealIndex(state: GameState): number | null {
   return state.phase === 'reveal' && state.animating ? state.round : null;
 }
 
-/** Mean bps of the resolved rounds, or null before the first one. */
-export function averageBps(run: RunSnapshot | null): number | null {
-  const done = run?.rounds.flatMap((r) => (r.result ? [r.result.bps] : [])) ?? [];
+/** Mean profit of the resolved rounds, or null before the first one. */
+export function averageProfit(run: RunSnapshot | null): number | null {
+  const done = run?.rounds.flatMap((r) => (r.result ? [r.result.profit] : [])) ?? [];
   return done.length ? done.reduce((a, b) => a + b, 0) / done.length : null;
 }
 

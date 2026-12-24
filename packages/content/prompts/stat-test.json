@@ -33,7 +33,7 @@
         "two sample",
         "two sample t"
       ],
-      "tier": "consensus",
+      "tier": "obvious",
       "noFuzzy": true
     },
     {
@@ -51,271 +51,271 @@
         "chi2",
         "x2"
       ],
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "F-test",
       "aliases": ["f"],
-      "tier": "consensus",
+      "tier": "obvious",
       "noFuzzy": true
     },
     {
       "display": "Z-test",
       "aliases": ["z", "one sample z", "two sample z", "proportion", "two proportion z", "one proportion z"],
-      "tier": "consensus",
+      "tier": "obvious",
       "noFuzzy": true
     },
     {
       "display": "ANOVA",
       "aliases": ["analysis of variance", "one way anova", "two way anova", "f anova"],
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "Kolmogorov-Smirnov",
       "aliases": ["ks", "k-s", "kolmogorov", "smirnov"],
-      "tier": "crowded"
+      "tier": "popular"
     },
     {
       "display": "Shapiro-Wilk",
       "aliases": ["shapiro", "shapiro wilks", "normality"],
-      "tier": "crowded"
+      "tier": "popular"
     },
     {
       "display": "Paired t-test",
       "aliases": ["paired t", "paired difference", "dependent t-test"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Welch's t-test",
       "aliases": ["welch", "welch t", "welchs"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Mann-Whitney U",
       "aliases": ["mann whitney", "u test", "mann whitney wilcoxon", "wilcoxon rank sum", "rank sum"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Wilcoxon signed-rank",
       "aliases": ["wilcoxon", "signed rank", "wilcoxon signed rank"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Kruskal-Wallis",
       "aliases": ["kruskal", "kruskal wallis h", "h test"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Augmented Dickey-Fuller",
       "aliases": ["adf", "augmented dickey fuller", "unit root"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Fisher's exact test",
       "aliases": ["fisher exact", "fisher's exact", "fishers exact", "fisher"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Binomial test",
       "aliases": ["binomial", "exact binomial"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Jarque-Bera",
       "aliases": ["jarque bera", "jb"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Durbin-Watson",
       "aliases": ["durbin watson", "dw"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Likelihood-ratio test",
       "aliases": ["likelihood ratio", "lr test", "lrt"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Dickey-Fuller",
       "aliases": ["df test"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Sign test",
       "aliases": ["sign"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "McNemar's test",
       "aliases": ["mcnemar"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Friedman test",
       "aliases": ["friedman"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Levene's test",
       "aliases": ["levene"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Bartlett's test",
       "aliases": ["bartlett"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Tukey's HSD",
       "aliases": ["tukey", "tukey hsd", "hsd", "honestly significant difference", "tukey range"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Anderson-Darling",
       "aliases": ["anderson darling"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Granger causality",
       "aliases": ["granger"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Permutation test",
       "aliases": ["permutation", "randomization", "randomisation"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Wald test",
       "aliases": ["wald"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Log-rank test",
       "aliases": ["log rank", "logrank", "mantel cox"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "MANOVA",
       "aliases": ["multivariate analysis of variance"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Pearson correlation test",
       "aliases": ["pearson", "pearson r", "correlation"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Spearman rank correlation",
       "aliases": ["spearman", "spearman rho"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Kwiatkowski-Phillips-Schmidt-Shin",
       "aliases": ["kpss"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Phillips-Perron",
       "aliases": ["phillips perron", "pp test"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Ljung-Box",
       "aliases": ["ljung box", "ljung"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Breusch-Pagan",
       "aliases": ["breusch pagan", "heteroskedasticity", "heteroscedasticity"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "White test",
       "aliases": ["white"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Hausman test",
       "aliases": ["hausman", "durbin wu hausman"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Johansen test",
       "aliases": ["johansen"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Chow test",
       "aliases": ["chow"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Runs test",
       "aliases": ["runs", "wald wolfowitz", "wald-wolfowitz"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Kendall's tau",
       "aliases": ["kendall", "kendall tau"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Engle-Granger",
       "aliases": ["engle granger", "cointegration"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Mantel-Haenszel",
       "aliases": ["cochran mantel haenszel", "cmh", "mantel haenszel"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Dunnett's test",
       "aliases": ["dunnett"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Cramér-von Mises",
       "aliases": ["cramer von mises"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Lilliefors",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Ramsey RESET",
       "aliases": ["reset", "ramsey"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Mann-Kendall",
       "aliases": ["mann kendall trend", "trend"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Bootstrap test",
       "aliases": ["bootstrap", "bootstrapping"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Tukey's quick test",
       "aliases": ["tukey duckworth", "tukey quick", "quick test"],
-      "tier": "fattail",
+      "tier": "jackpot",
       "fact": "John Tukey built it to be run from memory: compare the end counts with 7, 10 and 13."
     },
     {
       "display": "Cochran's Q",
       "aliases": ["cochran q", "cochran"],
       "noFuzzy": true,
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "ANCOVA",
       "aliases": ["analysis of covariance"],
       "noFuzzy": true,
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "G-test",
@@ -331,86 +331,86 @@
       "display": "Score test",
       "aliases": ["score", "lagrange multiplier", "lm test", "rao score"],
       "noFuzzy": true,
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Hosmer-Lemeshow",
       "aliases": ["hosmer lemeshow"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Grubbs' test",
       "aliases": ["grubbs", "grubbs's"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Dixon's Q",
       "aliases": ["dixon", "q test", "dixon q"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Breusch-Godfrey",
       "aliases": ["breusch godfrey"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "MANCOVA",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Mood's median test",
       "aliases": ["mood median", "median"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Variance ratio test",
       "aliases": ["lo mackinlay", "variance ratio"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Brown-Forsythe",
       "aliases": ["brown forsythe"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Diebold-Mariano",
       "aliases": ["diebold mariano"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Hotelling's T-squared",
       "aliases": ["hotelling", "hotellings t2", "t squared"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Scheffé's method",
       "aliases": ["scheffe"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Box-Pierce",
       "aliases": ["box pierce", "portmanteau"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Barnard's exact test",
       "aliases": ["barnard"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Newman-Keuls",
       "aliases": ["student newman keuls", "snk", "newman keuls"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Dunn's test",
       "aliases": ["dunn"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Sequential probability ratio test",
       "aliases": ["sprt", "wald sequential"],
-      "tier": "edge"
+      "tier": "rare"
     }
   ],
   "tail": [
@@ -501,5 +501,5 @@
     "Hardy-Weinberg test|hardy weinberg"
   ],
   "ambiguous": [],
-  "notes": "Head ranked by frequency in introductory statistics and econometrics courses. Multiple-comparison procedures are accepted as tests. Fat Tail sources: https://en.wikipedia.org/wiki/Tukey%E2%80%93Duckworth_test https://www.qimacros.com/hypothesis-testing/tukey-quick-test-excel/"
+  "notes": "Head ranked by frequency in introductory statistics and econometrics courses. Multiple-comparison procedures are accepted as tests. Jackpot sources: https://en.wikipedia.org/wiki/Tukey%E2%80%93Duckworth_test https://www.qimacros.com/hypothesis-testing/tukey-quick-test-excel/"
 }

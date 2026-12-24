@@ -1,16 +1,18 @@
-import { SCORING_TIER_IDS, TIERS } from '@quantillion/shared';
+import { formatMoney, MAX_PROFIT_PER_ROUND, SCORING_TIER_IDS, TIERS } from '@quantillion/shared';
 import { type Box, lineAround, NAMES_FROM, type SkylineLayout, spreadAbove } from './layout';
 import { HALO } from './parts';
 import { T } from './timeline';
 import { AMBER_INK, INK, INK3, MONO, PENCIL, RULE } from './tokens';
 
 const LEVELS = [...SCORING_TIER_IDS].reverse().map((id) => TIERS[id]);
+/** Six characters of the axis lettering: the figures end on one line, like a column of prices. */
+const FIGURES = formatMoney(MAX_PROFIT_PER_ROUND).length * 13 * 0.6;
 const n2 = (v: number) => v.toFixed(2);
 
 /** Label heights beside the axis: one per level, then the average tag. They never touch and never pass zero. */
 export function axisLabels(l: SkylineLayout, average: number | null): number[] {
   const yOf = (b: number) => l.groundY - b * l.u;
-  const items = LEVELS.map((t) => ({ y: yOf(t.bps), gap: l.size === 'full' ? 14.5 : l.type === 13 ? 13.5 : 12.5 }));
+  const items = LEVELS.map((t) => ({ y: yOf(t.profit), gap: l.size === 'full' ? 14.5 : l.type === 13 ? 13.5 : 12.5 }));
   if (average !== null) items.push({ y: yOf(average), gap: l.size === 'full' ? 20 : 17 });
   return spreadAbove(items, { y: l.groundY, gap: 12 });
 }
@@ -32,22 +34,23 @@ export function Axis({
   const yOf = (b: number) => l.groundY - b * l.u;
   const x = l.axisX;
   const tx = x + (full ? 19 : 13);
+  const column = names ? ({ x: tx + FIGURES, textAnchor: 'end' } as const) : { x: tx };
   const now = axisLabels(l, average);
   const was = axisLabels(l, prevAverage);
   const leaders = (ys: number[]) =>
-    LEVELS.map((t, i) => `M${x + 4} ${n2(yOf(t.bps))}L${tx - 5} ${n2(ys[i]!)}`).join('');
+    LEVELS.map((t, i) => `M${x + 4} ${n2(yOf(t.profit))}L${tx - 5} ${n2(ys[i]!)}`).join('');
   const moved = LEVELS.some((_, i) => Math.abs(now[i]! - was[i]!) > 0.5);
   return (
     <g fontFamily={MONO} fontSize={l.type}>
-      <path d={`M${x} ${l.groundY + 8}V${yOf(100) - 14}`} stroke={RULE} strokeWidth={1} />
+      <path d={`M${x} ${l.groundY + 8}V${yOf(MAX_PROFIT_PER_ROUND) - 14}`} stroke={RULE} strokeWidth={1} />
       <path
-        d={LEVELS.map((t) => `M${l.left - 6} ${n2(yOf(t.bps))}H${x}`).join('')}
+        d={LEVELS.map((t) => `M${l.left - 6} ${n2(yOf(t.profit))}H${x}`).join('')}
         stroke={PENCIL}
         strokeWidth={0.5}
         strokeDasharray="1.5 4"
         opacity={0.75}
       />
-      <path d={LEVELS.map((t) => `M${x - 5} ${n2(yOf(t.bps))}H${x + 4}`).join('')} stroke={INK} strokeWidth={1.1} />
+      <path d={LEVELS.map((t) => `M${x - 5} ${n2(yOf(t.profit))}H${x + 4}`).join('')} stroke={INK} strokeWidth={1.1} />
       <g stroke={RULE} strokeWidth={0.7} fill="none">
         {moved && (
           <path
@@ -65,24 +68,23 @@ export function Axis({
       {LEVELS.map((t, i) => (
         <text
           key={t.id}
-          x={tx}
           y={now[i]! + 3.8}
           {...HALO}
           strokeOpacity={0.7}
           {...(moved ? { 'data-k': 'move', 'data-a': T.avgA, 'data-b': T.avgB, 'data-y': n2(was[i]! - now[i]!) } : {})}
         >
-          <tspan fill={INK} fontWeight={600}>
-            {t.bps}
+          <tspan {...column} fill={INK} fontWeight={600}>
+            {formatMoney(t.profit)}
           </tspan>
           {names && (
-            <tspan x={tx + 32} fill={INK3}>
+            <tspan x={tx + FIGURES + 9} textAnchor="start" fill={INK3}>
               {t.name}
             </tspan>
           )}
         </text>
       ))}
-      <text x={tx} y={l.groundY + 3.8} fill={INK3}>
-        0{names && <tspan x={tx + 32}>bps</tspan>}
+      <text {...column} y={l.groundY + 3.8} fill={INK3}>
+        {formatMoney(0)}
       </text>
     </g>
   );
@@ -109,7 +111,12 @@ export function AverageLine({
   const tagY = ys[ys.length - 1]!;
   const right = l.w - 1;
   // Whose average it is has to be said: a bare number reads as other players' result.
-  const words = `${full ? 'YOUR AVG' : 'AVG'} ${Math.round(average)}`;
+  const figure = formatMoney(average);
+  const start = full ? tx : tx - 1;
+  const words =
+    [`YOUR AVG ${figure}`, `AVG ${figure}`]
+      .slice(full ? 0 : 1)
+      .find((s) => start + s.length * l.type * 0.6 + 2 <= l.w) ?? figure;
   const wide = words.length * l.type * 0.6;
   const d = lineAround(l.left - 6, x, y, avoid)
     .map(([a, b]) => `M${n2(a)} ${n2(y)}H${n2(b)}`)
@@ -134,7 +141,7 @@ export function AverageLine({
           }
           fill={AMBER_INK}
         />
-        <text x={full ? tx : tx - 1} y={tagY + 4.3}>
+        <text x={start} y={tagY + 4.3}>
           {words}
         </text>
       </g>

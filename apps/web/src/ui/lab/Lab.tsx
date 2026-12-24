@@ -1,4 +1,4 @@
-import { TIERS, type TierId } from '@quantillion/shared';
+import { formatGain, formatMoney, TIERS, type TierId } from '@quantillion/shared';
 import { type ReactNode, useEffect, useRef, useState } from 'react';
 import {
   Banner,
@@ -87,7 +87,7 @@ const STATUS: Record<string, StatusLineProps> = {
   },
   locked: {
     tone: 'note',
-    children: 'That is the order limit for this prompt. The clock is still running.',
+    children: 'No more tries for this prompt. The clock is still running.',
   },
   closing: { tone: 'note', children: 'Clock closed. Settling…' },
   retrying: { tone: 'error', children: 'Connection lost. Retrying…' },
@@ -121,7 +121,7 @@ function LiveStrip() {
         id="lab-live"
         label={PROMPT}
         mode={stamped ? 'stamped' : 'live'}
-        stamp={stamped ? { text: 'Zambezi', bps: 60 } : null}
+        stamp={stamped ? { text: 'Zambezi', profit: 600 } : null}
         value={value}
         onChange={setValue}
         signal={signal}
@@ -163,13 +163,13 @@ interface Row {
   tier: TierId;
 }
 const ROWS: Row[] = [
-  { prompt: 'A fruit', answer: 'Mangosteen', tier: 'edge' },
-  { prompt: 'A river that flows through more than one country', answer: 'Zambezi', tier: 'offindex' },
-  { prompt: 'A chemical element', answer: 'Gold', tier: 'consensus' },
-  { prompt: 'A bank', answer: 'No fill', tier: 'none' },
-  { prompt: 'A language', answer: 'Basque', tier: 'crowded' },
-  { prompt: 'A Greek letter', answer: 'Xi', tier: 'darkpool' },
-  { prompt: 'A colour', answer: 'Eau de nil', tier: 'fattail' },
+  { prompt: 'A fruit', answer: 'Mangosteen', tier: 'rare' },
+  { prompt: 'A river that flows through more than one country', answer: 'Zambezi', tier: 'uncommon' },
+  { prompt: 'A chemical element', answer: 'Gold', tier: 'obvious' },
+  { prompt: 'A bank', answer: 'No answer', tier: 'miss' },
+  { prompt: 'A language', answer: 'Basque', tier: 'popular' },
+  { prompt: 'A Greek letter', answer: 'Xi', tier: 'veryrare' },
+  { prompt: 'A colour', answer: 'Eau de nil', tier: 'jackpot' },
 ];
 const TierName = ({ tier }: { tier: TierId }) => (
   <span style={{ color: TIERS[tier].ink, fontWeight: 600 }}>{TIERS[tier].name}</span>
@@ -191,10 +191,10 @@ const COLUMNS: Column<Row>[] = [
   },
   { key: 'tier', header: 'Tier', cell: (r) => <TierName tier={r.tier} />, width: '150px', hideOnPhone: true },
   {
-    key: 'bps',
-    header: 'bps',
+    key: 'profit',
+    header: 'Profit',
     align: 'right',
-    cell: (r) => TIERS[r.tier].bps,
+    cell: (r) => formatMoney(TIERS[r.tier].profit),
     phoneNote: (r) => <TierName tier={r.tier} />,
     width: '72px',
   },
@@ -222,7 +222,7 @@ function LabDialog({ kind, onClose }: { kind: string | null; onClose: () => void
           <li>You have 25 seconds. Type an answer and press Enter.</li>
           <li>Wrong or unlisted answers cost only time. Keep trying.</li>
           <li>Your first accepted answer is locked in: one per prompt.</li>
-          <li>Rarer answers score more basis points of alpha and build taller towers.</li>
+          <li>The rarer your answer, the more you make and the taller you build.</li>
           <li>Everyone gets the same sheet each day. It resets at midnight, New York time.</li>
         </ol>
       </Dialog>
@@ -237,7 +237,7 @@ function LabDialog({ kind, onClose }: { kind: string | null; onClose: () => void
           <div style={{ display: 'grid', gap: 12 }}>
             <SearchField ref={search} label="Search answers" value={q} onChange={setQ} />
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-              {['ALL', 'Fat Tail', 'Dark Pool', 'Edge', 'Off-Index', 'Crowded Trade', 'Consensus'].map((f, i) => (
+              {['ALL', 'Jackpot', 'Very rare', 'Rare', 'Uncommon', 'Popular', 'Obvious'].map((f, i) => (
                 <Chip
                   key={f}
                   selected={filter === f}
@@ -261,7 +261,13 @@ function LabDialog({ kind, onClose }: { kind: string | null; onClose: () => void
           columns={[
             { key: 'a', header: 'Answer', cell: (r) => r.answer, rowHeader: true },
             { key: 't', header: 'Tier', cell: (r) => <TierName tier={r.tier} />, width: '160px' },
-            { key: 'b', header: 'bps', align: 'right', cell: (r) => TIERS[r.tier].bps, width: '72px' },
+            {
+              key: 'b',
+              header: 'Profit',
+              align: 'right',
+              cell: (r) => formatMoney(TIERS[r.tier].profit),
+              width: '72px',
+            },
           ]}
         />
       </Dialog>
@@ -298,7 +304,7 @@ function Sheet({ state }: { state: string }) {
     );
   }
   const reveal = state === 'reveal' || state === 'miss';
-  const tier = TIERS[state === 'miss' ? 'none' : 'darkpool'];
+  const tier = TIERS[state === 'miss' ? 'miss' : 'veryrare'];
   const typed: Record<string, string> = {
     typed: 'okavango',
     unknown: 'missisippi delta',
@@ -318,7 +324,7 @@ function Sheet({ state }: { state: string }) {
           <span className="t-caption">Sheet No. 12</span>
         </header>
       )}
-      <ProgressPips done={reveal ? 4 : 3} current={4} alpha={180} compact={keyboard} />
+      <ProgressPips done={reveal ? 4 : 3} current={4} profit={1_800} compact={keyboard} />
       <div className="lab-prompt">
         {keyboard ? null : <span className="t-kicker">Prompt 4 of 7 · Geography</span>}
         <h1 className="t-prompt">{PROMPT}</h1>
@@ -337,7 +343,7 @@ function Sheet({ state }: { state: string }) {
         ref={strip}
         label={PROMPT}
         mode={reveal ? 'stamped' : state === 'countdown' ? 'ready' : state === 'closed' ? 'closed' : 'live'}
-        stamp={reveal ? { text: state === 'miss' ? 'No Fill' : 'Okavango', bps: tier.bps } : null}
+        stamp={reveal ? { text: state === 'miss' ? 'Miss' : 'Okavango', profit: tier.profit } : null}
         value={typed[state] ?? ''}
         onChange={noop}
         onSubmit={noop}
@@ -348,7 +354,7 @@ function Sheet({ state }: { state: string }) {
             <p className="t-kicker" style={{ color: tier.ink }}>
               {tier.name}
             </p>
-            <p className="t-bps">+{tier.bps} bps</p>
+            <p className="t-profit">{formatGain(tier.profit)}</p>
             <p className="t-verdict">{tier.line}</p>
           </div>
           <div className="lab-actions">
@@ -408,13 +414,13 @@ export function Lab() {
             <Strip mode="closed" value="okav" />
           </Case>
           <Case name="stamped">
-            <Strip mode="stamped" stamp={{ text: 'Okavango', bps: 85 }} />
+            <Strip mode="stamped" stamp={{ text: 'Okavango', profit: 850 }} />
           </Case>
           <Case name="stamped, long answer">
-            <Strip mode="stamped" stamp={{ text: 'The Hongkong and Shanghai Banking Corporation', bps: 100 }} />
+            <Strip mode="stamped" stamp={{ text: 'The Hongkong and Shanghai Banking Corporation', profit: 1_000 }} />
           </Case>
           <Case name="stamped, miss">
-            <Strip mode="stamped" stamp={{ text: 'No Fill', bps: 0 }} />
+            <Strip mode="stamped" stamp={{ text: 'Miss', profit: 0 }} />
           </Case>
         </div>
       </section>
@@ -451,16 +457,16 @@ export function Lab() {
         <h2 className="t-heading">Progress</h2>
         <div className="lab-grid">
           <Case name="first prompt">
-            <ProgressPips done={0} current={1} alpha={0} />
+            <ProgressPips done={0} current={1} profit={0} />
           </Case>
           <Case name="fourth prompt">
-            <ProgressPips done={3} current={4} alpha={180} />
+            <ProgressPips done={3} current={4} profit={1_800} />
           </Case>
           <Case name="all done">
-            <ProgressPips done={7} current={7} alpha={430} />
+            <ProgressPips done={7} current={7} profit={4_300} />
           </Case>
           <Case name="compact">
-            <ProgressPips done={3} current={4} alpha={180} compact />
+            <ProgressPips done={3} current={4} profit={1_800} compact />
           </Case>
         </div>
       </section>
@@ -506,10 +512,10 @@ export function Lab() {
                 ALL
               </Chip>
               <Chip onClick={noop} selected={false} count={12}>
-                Edge
+                Rare
               </Chip>
               <Chip onClick={noop} disabled count={0}>
-                Consensus
+                Obvious
               </Chip>
             </div>
           </Case>
@@ -542,7 +548,7 @@ export function Lab() {
           columns={COLUMNS}
           rows={ROWS}
           rowKey={(r) => r.prompt}
-          highlight={(r) => r.tier === 'fattail'}
+          highlight={(r) => r.tier === 'jackpot'}
         />
       </section>
 
@@ -551,8 +557,8 @@ export function Lab() {
         <div className="lab-grid">
           <p className="t-prompt">{PROMPT}</p>
           <p className="t-total">430</p>
-          <p className="t-bps">+85 bps</p>
-          <p className="t-verdict">Almost nobody saw this print.</p>
+          <p className="t-profit">{formatGain(850)}</p>
+          <p className="t-verdict">{TIERS.veryrare.line}</p>
           <p className="t-kicker">Prompt 4 of 7 · Geography</p>
           <p className="t-scope">{SCOPE}</p>
           <p className="t-hand">not your score</p>

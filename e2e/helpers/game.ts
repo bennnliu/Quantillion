@@ -1,5 +1,5 @@
 import { expect, type Locator, type Page, type Request } from '@playwright/test';
-import { promptAt } from './content';
+import { promptAt, usd } from './content';
 
 const API_HEADERS = { 'x-quantillion': '1' };
 
@@ -13,7 +13,7 @@ export interface RunView {
   rounds: {
     status: string;
     prompt: { text: string } | null;
-    result: { bps: number; answer: { display: string } | null } | null;
+    result: { profit: number; answer: { display: string } | null } | null;
   }[];
 }
 export interface SessionView {
@@ -85,10 +85,10 @@ export class Game {
     await this.page.keyboard.press('Enter');
   }
 
-  async expectVerdict(tier: string, answer: string | null, bps: number): Promise<void> {
+  async expectVerdict(tier: string, answer: string | null, profit: number): Promise<void> {
     await expect(this.verdict.getByRole('heading', { name: tier })).toBeVisible();
     if (answer !== null) await expect(this.page.getByText(answer, { exact: true }).first()).toBeVisible();
-    await expect(this.verdict).toContainText(`+${bps}`);
+    await expect(this.verdict).toContainText(profit ? `+${usd(profit)}` : '$0');
   }
 
   /** Leaves the verdict by Enter: the first press may only finish the drawing. */

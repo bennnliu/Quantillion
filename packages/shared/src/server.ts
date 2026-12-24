@@ -51,7 +51,7 @@ export type AttemptOutcome =
 
 export interface StoredResult {
   tier: TierId;
-  bps: number;
+  profit: number;
   reason: 'accepted' | 'timeout';
   answerId: string | null;
   display: string | null;
@@ -113,7 +113,7 @@ export interface PromptTallies {
 
 export interface ScoreHistogram {
   total: number;
-  /** key = total bps as a string. */
+  /** key = total profit in dollars as a string. */
   buckets: Record<string, number>;
 }
 

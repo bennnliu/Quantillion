@@ -44,7 +44,7 @@ for (const reducedMotion of ['reduce', 'no-preference'] as const) {
       expect(requests.filter(isStart)).toHaveLength(1);
       await keyboard.type('Red');
       await Promise.all([keyboard.press('Enter'), keyboard.press('Enter'), keyboard.press('Enter')]);
-      await game.expectVerdict('Consensus', 'Red', 10);
+      await game.expectVerdict('Obvious', 'Red', 100);
       await page.waitForTimeout(600);
       await expect(game.verdict).toBeVisible();
       expect(requests.filter(isAnswer)).toHaveLength(1);

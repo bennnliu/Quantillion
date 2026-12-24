@@ -1,14 +1,13 @@
-import { TIERS, type TierId } from '@quantillion/shared';
+import { PROFIT_PER_FLOOR, TIERS, type TierId } from '@quantillion/shared';
 import { Pen, type InkPath } from './pen';
 import { clamp, pick, range, stream, type Rng } from './rng';
 
 export type Lod = 1 | 2 | 3;
-export const BPS_PER_STOREY = 5;
-/** Height of the Fat Tail spire above its roof. */
-export const SPIRE_BPS = 25;
-/** Lifts of open scaffold above a Crowded Trade. A tier cue, never a score. */
+/** Height of the Jackpot spire above its roof, in dollars of the axis. It never counts. */
+export const SPIRE_RISE = 250;
+/** Lifts of open scaffold above a Popular tower. A tier cue, never a score. */
 export const SCAFFOLD_LIFTS = 3;
-/** Height of one lift in storeys. Not a whole storey, so the scaffold never stops on the 30 datum. */
+/** Height of one lift in storeys. Not a whole storey, so the scaffold never stops on the $300 datum. */
 export const LIFT = 0.6;
 
 export interface Mass {
@@ -64,7 +63,7 @@ export interface TowerGeometry {
   pitch: number;
   lod: Lod;
   storeys: number;
-  /** Exactly -bps * u. */
+  /** Exactly -profit * u. */
   roofY: number;
   /** Highest drawn point including scaffold, plant and spire. */
   topY: number;
@@ -83,7 +82,7 @@ export interface TowerGeometry {
 export interface TowerInput {
   tier: TierId;
   seed: string;
-  /** Pixels per bps. */
+  /** Pixels per dollar. */
   u: number;
   /** Plot pitch in px. */
   pitch: number;
@@ -117,15 +116,15 @@ export function massing(tier: TierId, seed: string, P: number, h = 16): Mass[] {
   const k = range(r, 0.96, 1.04);
   const sh = (a: number) => range(r, -a, a) * P;
   switch (tier) {
-    case 'none':
+    case 'miss':
       return [];
-    case 'consensus':
+    case 'obvious':
       return [box('block', 0.71 * P, 0, 2, pick(r, [6, 6, 7]))];
-    case 'crowded':
+    case 'popular':
       return [box('block', 0.51 * P * k, 0, 3, pick(r, [4, 4, 5]))];
-    case 'offindex':
+    case 'uncommon':
       return [box('block', 0.6 * P * k, 0, 6, pick(r, [5, 5, 6]), sh(0.012))];
-    case 'edge': {
+    case 'rare': {
       const s = sh(0.045);
       const w = 0.51 * P * k;
       const up = w * range(r, 0.72, 0.84);
@@ -136,7 +135,7 @@ export function massing(tier: TierId, seed: string, P: number, h = 16): Mass[] {
         box('crown', up, 9, 12, 4, s + (lean * (w - up)) / 2),
       ];
     }
-    case 'darkpool': {
+    case 'veryrare': {
       const s = sh(0.04);
       const w = 0.49 * P * k;
       const up = 0.37 * P;
@@ -147,7 +146,7 @@ export function massing(tier: TierId, seed: string, P: number, h = 16): Mass[] {
         box('crown', up, 13, 17, 4, s + (lean * (w - up)) / 2),
       ];
     }
-    case 'fattail':
+    case 'jackpot':
       return [
         box('podium', 0.66 * P, 0, 2, pick(r, [6, 7]), sh(0.02)),
         box('shaft', 0.46 * P, 2, 14, 5),
@@ -166,7 +165,7 @@ function glaze(tier: TierId, seed: string, masses: Mass[], h: number, lod: Lod):
   const hy = range(r, 0.3, 0.6);
   const top = Math.max(1, ...masses.map((m) => m.f1));
   const darkShare =
-    tier === 'darkpool' ? 0.36 : tier === 'fattail' ? 0.16 : tier === 'edge' ? 0.12 : tier === 'offindex' ? 0.07 : 0;
+    tier === 'veryrare' ? 0.36 : tier === 'jackpot' ? 0.16 : tier === 'rare' ? 0.12 : tier === 'uncommon' ? 0.07 : 0;
   const out: Glazing[] = masses.map((m) => {
     const w = m.x1 - m.x0;
     const xs: number[] = [];
@@ -192,8 +191,8 @@ function glaze(tier: TierId, seed: string, masses: Mass[], h: number, lod: Lod):
     return { mass: m, xs, ys, slab, tone, kind, brush: brushwork(seed, m, h) };
   });
   leaveDry(out, seed, top);
-  if (tier === 'darkpool') ensureDark(out, 0.32, r);
-  if (tier === 'fattail') {
+  if (tier === 'veryrare') ensureDark(out, 0.32, r);
+  if (tier === 'jackpot') {
     // Lit windows, clustered high in the shaft and crown.
     const all: Array<[Glazing, number]> = [];
     for (const g of out) {
@@ -289,9 +288,9 @@ function ensureDark(gs: Glazing[], share: number, r: Rng) {
 
 export function towerGeometry(input: TowerInput): TowerGeometry {
   const { tier, seed, u, pitch: P, lod } = input;
-  const h = BPS_PER_STOREY * u;
+  const h = PROFIT_PER_FLOOR * u;
   const def = TIERS[tier];
-  const roofY = -def.bps * u || 0;
+  const roofY = -def.profit * u || 0;
   const masses = massing(tier, seed, P, h);
   const glazing = glaze(tier, seed, masses, h, lod);
   const pen = new Pen(stream(seed, 3), clamp(0.3 + (0.7 * h) / 14.5, 0.3, 1), def.floors > 12 ? 2 : 1);
@@ -309,18 +308,18 @@ export function towerGeometry(input: TowerInput): TowerGeometry {
     ink: [],
     left: masses.length ? Math.min(...masses.map((m) => m.x0)) : -0.3 * P,
     right: masses.length ? Math.max(...masses.map((m) => m.x1 + m.dx)) : 0.3 * P,
-    portal: tier === 'consensus' && lod > 1 ? portalOf(seed, masses[0]!, h) : null,
+    portal: tier === 'obvious' && lod > 1 ? portalOf(seed, masses[0]!, h) : null,
     dimX: 0,
   };
-  if (tier === 'none') drawVacant(pen, P, lod);
+  if (tier === 'miss') drawVacant(pen, P, lod);
   else {
     construction(pen, base, h);
     for (const [i, m] of masses.entries()) drawMass(pen, base, m, glazing[i]!, masses[i + 1], h);
-    if (tier === 'consensus') pavilion(pen, base, h);
-    if (tier === 'crowded') base.topY = scaffold(pen, base, h);
-    if (tier === 'offindex') base.topY = lowrise(pen, base, h);
-    if (tier === 'edge' || tier === 'darkpool') base.topY = plant(pen, base, h);
-    if (tier === 'fattail') base.topY = spire(pen, base);
+    if (tier === 'obvious') pavilion(pen, base, h);
+    if (tier === 'popular') base.topY = scaffold(pen, base, h);
+    if (tier === 'uncommon') base.topY = lowrise(pen, base, h);
+    if (tier === 'rare' || tier === 'veryrare') base.topY = plant(pen, base, h);
+    if (tier === 'jackpot') base.topY = spire(pen, base);
     entrance(pen, base, h);
   }
   const crown = masses[masses.length - 1];
@@ -383,13 +382,13 @@ function construction(p: Pen, g: TowerGeometry, h: number) {
   // Setting-out verticals through the main shaft and the top stage.
   for (const x of [main.x0, main.x1, main.x1 + main.dx])
     p.seg('C', 0, n, x, 9, x + range(r, -0.5, 0.5), topY, 0, ext(), 0.6);
-  if (topM !== main && g.tier !== 'fattail')
+  if (topM !== main && g.tier !== 'jackpot')
     for (const x of [topM.x0, topM.x1]) p.seg('C', 0, n, x, -main.f0 * h, x, topY, 6, ext(), 0.6);
   // Roof and setback levels, run past both sides.
   for (const m of g.masses) p.seg('C', m.f1 - 1, m.f1, m.x0, -m.f1 * h, m.x1 + m.dx, -m.f1 * h, ext(), ext(), 0.5);
   // The back of the box, seen through the glass.
   for (const m of g.masses) {
-    if (m.role === 'crown' && g.tier === 'fattail') continue;
+    if (m.role === 'crown' && g.tier === 'jackpot') continue;
     const x = m.x0 + m.dx;
     p.seg('C', m.f0, m.f1, x, -m.f0 * h + m.dy, x, -m.f1 * h + m.dy, 3, 8, 0.5);
     p.seg('C', m.f0, m.f0 + 1, m.x0, -m.f0 * h, x, -m.f0 * h + m.dy, 3, 6, 0);
@@ -412,7 +411,7 @@ function drawMass(p: Pen, g: TowerGeometry, m: Mass, gl: Glazing, above: Mass | 
   const y0 = -m.f0 * h || 0;
   const y1 = -m.f1 * h;
   const sx = m.x1 + m.dx;
-  const pav = tier === 'consensus';
+  const pav = tier === 'obvious';
   const s = m.f0;
   const e = m.f1;
 
@@ -440,7 +439,7 @@ function drawMass(p: Pen, g: TowerGeometry, m: Mass, gl: Glazing, above: Mass | 
   }
   if (lod === 1) {
     for (let fl = m.f0 + 2; fl < m.f1; fl += 2) p.line('L2', fl - 1, fl, m.x0, -fl * h, m.x1, -fl * h, 0.1);
-    if (tier === 'darkpool') p.hatch('H', s, e, m.x0, y1, m.x1, y0, 4, 1);
+    if (tier === 'veryrare') p.hatch('H', s, e, m.x0, y1, m.x1, y0, 4, 1);
     return;
   }
 
@@ -456,15 +455,15 @@ function drawMass(p: Pen, g: TowerGeometry, m: Mass, gl: Glazing, above: Mass | 
         p.line(cls, fl - 1, fl, o.x1 + 4, yy, m.x1, yy, q);
       } else p.line(cls, fl - 1, fl, m.x0, yy, m.x1, yy, q);
     };
-    // Compact: Off-Index is all floors, Edge is all piers, so the two never look alike.
-    if (fl < m.f1) hor(lod === 2 && tier === 'offindex' ? 'L1' : lod === 2 && tier === 'edge' ? 'L3' : 'L2', y, 0.3);
+    // Compact: Uncommon is all floors, Rare is all piers, so the two never look alike.
+    if (fl < m.f1) hor(lod === 2 && tier === 'uncommon' ? 'L1' : lod === 2 && tier === 'rare' ? 'L3' : 'L2', y, 0.3);
     if (!pav || fl < m.f1) {
       hor(lod === 3 ? 'L2' : 'L3', y + slab, 0.15);
       if (fl < m.f1 || lod === 3) p.line(fl < m.f1 ? 'L2' : 'L3', fl - 1, fl, m.x1, y, sx, y + m.dy, 0.15);
       if (lod === 3) p.line('L3', fl - 1, fl, m.x1, y + slab, sx, y + slab + m.dy, 0.1);
     }
   }
-  const open = tier === 'offindex' && m.f0 === 0;
+  const open = tier === 'uncommon' && m.f0 === 0;
   gl.xs.forEach((x, i) => {
     if (i === 0 || i === gl.xs.length - 1) return;
     const o = g.portal;
@@ -472,9 +471,9 @@ function drawMass(p: Pen, g: TowerGeometry, m: Mass, gl: Glazing, above: Mass | 
       p.line('L2', s, e, x - 0.55, -o.ht - 2.5, x, gTop, 0);
       return;
     }
-    if (lod === 2 && tier === 'offindex' && i % 2 === 0) return;
+    if (lod === 2 && tier === 'uncommon' && i % 2 === 0) return;
     p.line(
-      lod === 2 && tier === 'edge' ? 'L1' : 'L2',
+      lod === 2 && tier === 'rare' ? 'L1' : 'L2',
       s,
       e,
       x - 0.55,
@@ -536,11 +535,11 @@ function drawMass(p: Pen, g: TowerGeometry, m: Mass, gl: Glazing, above: Mass | 
     const top = -(fl + 1) * h + slab + 0.6;
     const bot = -fl * h - 0.4;
     p.hatch('H', fl, fl + 1, xa, top, xb, bot, lod === 3 ? 2.5 : 2.9, 1);
-    if (lod === 3 || tier === 'darkpool') p.hatch('H', fl, fl + 1, xa, top, xb, bot, lod === 3 ? 3 : 3.6, -1);
+    if (lod === 3 || tier === 'veryrare') p.hatch('H', fl, fl + 1, xa, top, xb, bot, lod === 3 ? 3 : 3.6, -1);
   });
 
   /* Side face: raked hatching, denser on darker towers. */
-  const gap = tier === 'darkpool' ? 2.6 : tier === 'fattail' ? 2.9 : tier === 'consensus' ? 3.6 : 3.2;
+  const gap = tier === 'veryrare' ? 2.6 : tier === 'jackpot' ? 2.9 : tier === 'obvious' ? 3.6 : 3.2;
   const rise = m.dx * 1.15 + m.dy;
   for (let y = gTop - rise; y < y0 + 2; y += gap * range(r, 0.8, 1.22)) {
     if (r() < 0.05) continue;
@@ -558,14 +557,14 @@ function drawMass(p: Pen, g: TowerGeometry, m: Mass, gl: Glazing, above: Mass | 
     const fl = clamp(Math.floor(-y / h), m.f0, m.f1 - 1);
     p.seg('S', fl, fl + 1, px(t0), py(t0), px(t1), py(t1), 0, 0, 0.25);
   }
-  if (tier === 'darkpool') {
+  if (tier === 'veryrare') {
     for (let y = y1 + 3; y < y0; y += 4.2 * range(r, 0.8, 1.2)) {
       const fl = clamp(Math.floor(-y / h), m.f0, m.f1 - 1);
       p.seg('S', fl, fl + 1, m.x1 + 0.5, y, sx - 0.5, Math.min(y + m.dy + 9, y0 + m.dy), 0, 0, 0.25);
     }
   }
-  // Compact Dark Pool: louvred plant floors, three dark bands.
-  if (lod === 2 && tier === 'darkpool' && m.role !== 'podium')
+  // Compact Very rare: louvred plant floors, three dark bands.
+  if (lod === 2 && tier === 'veryrare' && m.role !== 'podium')
     for (const fl of m.role === 'shaft' ? [5, 10] : [15])
       for (let y = -fl * h - 1; y > -(fl + 1) * h + 0.6; y -= 1.9) p.seg('L1', fl, fl + 1, m.x0, y, m.x1, y, 0, 0, 0.1);
   if (m.f0 === 0) groundShadow(p, m, h * m.f1, lod);
@@ -760,10 +759,10 @@ function plant(p: Pen, g: TowerGeometry, h: number): number {
   const yb = y + m.dy * 0.45;
   roofBox(p, x, yb, w * 0.42, ht, f, g.lod);
   // Mast or cleaning cradle.
-  const mx = x + w * (g.tier === 'edge' ? 0.12 : 0.34);
-  const mt = yb - ht - (g.tier === 'edge' ? 13 : 9);
+  const mx = x + w * (g.tier === 'rare' ? 0.12 : 0.34);
+  const mt = yb - ht - (g.tier === 'rare' ? 13 : 9);
   p.seg('L2', f, f + 1, mx, yb - ht, mx, mt, 0, 1);
-  if (g.tier === 'edge') {
+  if (g.tier === 'rare') {
     p.seg('L3', f, f + 1, mx - 2.6, mt + 4, mx + 2.6, mt + 4);
     p.seg('L3', f, f + 1, mx - 1.8, mt + 7, mx + 1.8, mt + 7);
   } else {
@@ -787,7 +786,7 @@ function spire(p: Pen, g: TowerGeometry): number {
   const f = g.storeys;
   const y = g.roofY;
   const m = g.masses[g.masses.length - 1]!;
-  const tip = y - SPIRE_BPS * g.u;
+  const tip = y - SPIRE_RISE * g.u;
   const cx = (m.x0 + m.x1) / 2 + m.dx * 0.12;
   const H = y - tip;
   const w = Math.min(5.5, (m.x1 - m.x0) * 0.2);
@@ -808,8 +807,8 @@ function spire(p: Pen, g: TowerGeometry): number {
     }
     // Guy lines and the compass arc that set the crown out.
     const sh = g.masses[1]!;
-    p.seg('C', f, f + 2, sh.x0, -sh.f1 * 5 * g.u, cx, tip, 8, 14, 0.5);
-    p.seg('C', f, f + 2, sh.x1, -sh.f1 * 5 * g.u, cx, tip, 8, 14, 0.5);
+    p.seg('C', f, f + 2, sh.x0, -sh.f1 * PROFIT_PER_FLOOR * g.u, cx, tip, 8, 14, 0.5);
+    p.seg('C', f, f + 2, sh.x1, -sh.f1 * PROFIT_PER_FLOOR * g.u, cx, tip, 8, 14, 0.5);
     const R = H * 0.55;
     p.raw('C', f, f + 2, arc(cx, y, R, -2.95, -0.2), R * 3);
     p.raw('C', f, f + 2, arc(cx, y, R * 1.62, -2.75, -0.42), R * 4);

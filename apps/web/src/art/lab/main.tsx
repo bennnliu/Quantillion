@@ -10,53 +10,53 @@ import { ArtClock } from '../useBuild';
 
 const q = new URLSearchParams(location.search);
 const view = q.get('view') ?? 'skyline';
-const tier = (q.get('tier') ?? 'edge') as TierId;
+const tier = (q.get('tier') ?? 'rare') as TierId;
 const DAY = '2026-12-24';
 const SEEDS = ['1a2b3c4d', '9f04e7d1', '5ce81b07'];
 
 const SETS: Record<string, Array<[TierId, string, string]>> = {
   a: [
-    ['consensus', '1a2b3c4d', 'US dollar'],
-    ['edge', '7c1d90aa', 'Botswana pula'],
-    ['offindex', '3b77f012', 'Swedish krona'],
-    ['darkpool', 'c0ffee11', 'Samoan tala'],
-    ['crowded', '55aa1290', 'Bitcoin'],
-    ['offindex', 'e41b0c77', 'Straddle'],
-    ['edge', '0d9e2b41', 'Lean hogs'],
+    ['obvious', '1a2b3c4d', 'US dollar'],
+    ['rare', '7c1d90aa', 'Botswana pula'],
+    ['uncommon', '3b77f012', 'Swedish krona'],
+    ['veryrare', 'c0ffee11', 'Samoan tala'],
+    ['popular', '55aa1290', 'Bitcoin'],
+    ['uncommon', 'e41b0c77', 'Straddle'],
+    ['rare', '0d9e2b41', 'Lean hogs'],
   ],
   b: [
-    ['offindex', '91be22f0', 'Cocoa'],
-    ['darkpool', '4410acde', 'Tenge'],
-    ['none', '00000001', ''],
-    ['fattail', 'f00d5eed', 'Tristan da Cunha dollar'],
-    ['consensus', '2c61d7b3', 'Gold'],
-    ['edge', 'b7a90e15', 'Gamma'],
-    ['crowded', '6e2f8d04', 'Tulips'],
+    ['uncommon', '91be22f0', 'Cocoa'],
+    ['veryrare', '4410acde', 'Tenge'],
+    ['miss', '00000001', ''],
+    ['jackpot', 'f00d5eed', 'Tristan da Cunha dollar'],
+    ['obvious', '2c61d7b3', 'Gold'],
+    ['rare', 'b7a90e15', 'Gamma'],
+    ['popular', '6e2f8d04', 'Tulips'],
   ],
-  // Worst case for lettering: low average, neighbours of equal height, long answers, Fat Tail against the axis.
+  // Worst case for lettering: low average, neighbours of equal height, long answers, Jackpot against the axis.
   d: [
-    ['consensus', '3c61a7b3', 'Counterparty risk'],
-    ['crowded', '5a2f8d14', 'Collateralised debt obligation'],
-    ['crowded', '99ab8d04', 'Tristan da Cunha'],
-    ['consensus', '77c61d7b', 'Gold'],
-    ['none', '00000002', 'No Fill'],
-    ['none', '00000003', 'No Fill'],
-    ['consensus', '01c6d7b3', 'Apple'],
+    ['obvious', '3c61a7b3', 'Counterparty risk'],
+    ['popular', '5a2f8d14', 'Collateralised debt obligation'],
+    ['popular', '99ab8d04', 'Tristan da Cunha'],
+    ['obvious', '77c61d7b', 'Gold'],
+    ['miss', '00000002', 'Miss'],
+    ['miss', '00000003', 'Miss'],
+    ['obvious', '01c6d7b3', 'Apple'],
   ],
   e: [
-    ['offindex', '21be22f0', 'Cocoa'],
-    ['none', '00000005', 'No Fill'],
-    ['edge', 'a7a90e15', 'Democratic Republic of the Congo'],
-    ['crowded', '1e2f8d04', 'Tulips'],
-    ['offindex', '01be22f0', 'Vanuatu vatu'],
-    ['darkpool', '5410acde', 'Tenge'],
-    ['fattail', 'a00d5eed', 'Turk’s Head'],
+    ['uncommon', '21be22f0', 'Cocoa'],
+    ['miss', '00000005', 'Miss'],
+    ['rare', 'a7a90e15', 'Democratic Republic of the Congo'],
+    ['popular', '1e2f8d04', 'Tulips'],
+    ['uncommon', '01be22f0', 'Vanuatu vatu'],
+    ['veryrare', '5410acde', 'Tenge'],
+    ['jackpot', 'a00d5eed', 'Turk’s Head'],
   ],
   c: [
-    ['edge', '12fe45a9', 'Rapeseed'],
-    ['consensus', '8d3b6c20', 'Apple'],
-    ['darkpool', 'a9015f7e', 'Vanna'],
-    ['crowded', '77c4e1b8', 'GameStop'],
+    ['rare', '12fe45a9', 'Rapeseed'],
+    ['obvious', '8d3b6c20', 'Apple'],
+    ['veryrare', 'a9015f7e', 'Vanna'],
+    ['popular', '77c4e1b8', 'GameStop'],
   ],
 };
 const towersOf = (set: string): SkylineTower[] =>
@@ -67,7 +67,7 @@ const towersOf = (set: string): SkylineTower[] =>
   });
 const mean = (ts: SkylineTower[]) => {
   const b = ts.filter((t) => t.tier);
-  return b.length ? b.reduce((n, t) => n + TIERS[t.tier!].bps, 0) / b.length : null;
+  return b.length ? b.reduce((n, t) => n + TIERS[t.tier!].profit, 0) / b.length : null;
 };
 const base = (set: string): SkylineProps => ({
   towers: towersOf(set),

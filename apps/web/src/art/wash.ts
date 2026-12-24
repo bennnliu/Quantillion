@@ -1,3 +1,4 @@
+import { PROFIT_PER_FLOOR } from '@quantillion/shared';
 import { PANE_DARK, PANE_DRY, PANE_LIT, PANE_NORMAL, pavSlab, type TowerGeometry } from './geometry';
 import { N, fields } from './noise';
 import { clamp, mulberry32, range, seedNumber, stream } from './rng';
@@ -43,12 +44,12 @@ function makeCanvas(w: number, h: number): HTMLCanvasElement {
 
 /** Strength of the two washes and the panes, by tier order. */
 const DEPTH: Record<string, { under: number; glaze: number; pane: number }> = {
-  consensus: { under: 0.62, glaze: 0.7, pane: 1.5 },
-  crowded: { under: 0.45, glaze: 0.42, pane: 1.05 },
-  offindex: { under: 0.5, glaze: 0.72, pane: 1.25 },
-  edge: { under: 0.35, glaze: 0.72, pane: 1.1 },
-  darkpool: { under: 0.26, glaze: 0.6, pane: 1.14 },
-  fattail: { under: 0.24, glaze: 0.56, pane: 1.12 },
+  obvious: { under: 0.62, glaze: 0.7, pane: 1.5 },
+  popular: { under: 0.45, glaze: 0.42, pane: 1.05 },
+  uncommon: { under: 0.5, glaze: 0.72, pane: 1.25 },
+  rare: { under: 0.35, glaze: 0.72, pane: 1.1 },
+  veryrare: { under: 0.26, glaze: 0.6, pane: 1.14 },
+  jackpot: { under: 0.24, glaze: 0.56, pane: 1.12 },
 };
 
 export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
@@ -87,7 +88,7 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
   const oy = Math.floor(r() * N);
   const seed2 = seedNumber(g.seed);
   // Looseness of the brush follows the size of the drawing.
-  const loose = clamp(u / 2.8, 0.18, 1);
+  const loose = clamp(u / 0.28, 0.18, 1);
   const bend = 13 * loose;
   // Heavier drop of colour, and the corner where the brush lifted.
   const H = -g.roofY;
@@ -129,8 +130,8 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
   const bare = Array.from({ length: mini ? 0 : 2 + Math.floor(r() * 2) }, (_, i) => {
     const m =
       g.masses[Math.min(g.masses.length - 1, i === 0 ? Math.min(1, g.masses.length - 1) : Math.floor(r() * 3))]!;
-    const y0 = m.f0 * 5 * u;
-    const y1 = m.f1 * 5 * u;
+    const y0 = m.f0 * PROFIT_PER_FLOOR * u;
+    const y1 = m.f1 * PROFIT_PER_FLOOR * u;
     return {
       m,
       left: r() < 0.6,
@@ -145,7 +146,7 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
     const sz = loose * range(r, 14, 32);
     return {
       x: range(r, m.x0, m.x1),
-      y: -range(r, m.f0, m.f1) * 5 * u,
+      y: -range(r, m.f0, m.f1) * PROFIT_PER_FLOOR * u,
       rx: sz,
       ry: sz * range(r, 0.8, 1.7),
       // A backrun pushes pigment to its rim and leaves the middle pale.
@@ -164,13 +165,13 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
   const gs = g.glazing.map((gl, gi) => {
     const m = gl.mass;
     // Pavilion glass starts under the slab roof.
-    const y1 = -m.f1 * 5 * u + (tier === 'consensus' ? (mini ? m.dy : pavSlab(5 * u)) : 0);
+    const y1 = -m.f1 * PROFIT_PER_FLOOR * u + (tier === 'obvious' ? (mini ? m.dy : pavSlab(PROFIT_PER_FLOOR * u)) : 0);
     return {
       gl,
       care: care[gi]!,
       x0: m.x0,
       x1: m.x1,
-      y0: -m.f0 * 5 * u,
+      y0: -m.f0 * PROFIT_PER_FLOOR * u,
       y1,
       dx: m.dx,
       dy: m.dy,
@@ -179,9 +180,9 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
       rows: m.f1 - m.f0,
     };
   });
-  const sh = 5 * u;
+  const sh = PROFIT_PER_FLOOR * u;
   const po = g.portal;
-  const groundOpen = tier === 'offindex';
+  const groundOpen = tier === 'uncommon';
 
   for (let j = 0; j < ph; j++) {
     const y = top + (j + 0.5) / dpr;
@@ -248,14 +249,14 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
             if (k < e) e = k;
           }
           // Three storeys at 6 px: one white pane would empty the building.
-          const kind = mini && tier === 'crowded' ? PANE_NORMAL : m.gl.kind[id]!;
+          const kind = mini && tier === 'popular' ? PANE_NORMAL : m.gl.kind[id]!;
           const tn = m.gl.tone[id]!;
           if (e > 0) {
             const cover = e > 0.8 ? 1 : e / 0.8;
             // Near-white panes keep a breath of colour at the foot.
             const dry = kind === PANE_DRY ? 0.05 + 0.1 * clamp(inY / sh - 0.45, 0, 1) : 1;
-            // The Fat Tail glows through its pale panes; bare white would look like a hole.
-            if (kind === PANE_DRY) wash = Math.min(wash, 1 - (tier === 'fattail' ? 0.5 : 0.86) * cover);
+            // The Jackpot glows through its pale panes; bare white would look like a hole.
+            if (kind === PANE_DRY) wash = Math.min(wash, 1 - (tier === 'jackpot' ? 0.5 : 0.86) * cover);
             // Each pane is its own little graded puddle, darker at the rim and toward one end.
             const rim = e < 1.6 ? 0.16 * (1.6 - e) : 0;
             const hgt = sh - m.gl.slab;
@@ -377,7 +378,7 @@ export function paintWash(g: TowerGeometry, dpr: number): WashBitmap | null {
       const s0 = Math.min(0.85, (a > 0.56 ? Math.min(0.75, (a - 0.56) * 4.2) : 0) + tint0 * 0.7);
       const s1 = Math.min(0.85, (kk < 0.42 ? Math.min(0.6, (0.42 - kk) * 4) : 0) + tint1 * 0.7);
       const s = Math.max(1 - s0 - s1, 0);
-      if (mini && tier === 'consensus') dens = Math.max(dens, d < 0.5 ? 3 : dens);
+      if (mini && tier === 'obvious') dens = Math.max(dens, d < 0.5 ? 3 : dens);
       const o = (j * pw + i) * 4;
       let lr = (c0[0] + (c1[0] - c0[0]) * t) * s + k0[0] * s0 + k1[0] * s1;
       let lg = (c0[1] + (c1[1] - c0[1]) * t) * s + k0[1] * s0 + k1[1] * s1;
@@ -451,11 +452,11 @@ function blob(ctx: CanvasRenderingContext2D, x: number, y: number, R: number, r:
   ctx.fill();
 }
 
-/* ---------- Fat Tail sky ---------- */
+/* ---------- Jackpot sky ---------- */
 
 /** Peach, rose and lilac wet-in-wet behind the crown. The only warm colour in the game. */
 export function paintBloom(g: TowerGeometry, dpr: number): WashBitmap | null {
-  if (g.tier !== 'fattail' || g.lod === 1) return null;
+  if (g.tier !== 'jackpot' || g.lod === 1) return null;
   const H = -g.roofY;
   const R = clamp(H * 0.41, 34, 150);
   const r = stream(g.seed, 5);
@@ -582,11 +583,11 @@ function remember(key: string, make: () => WashBitmap | null): WashBitmap | null
   return v;
 }
 const keyOf = (g: TowerGeometry, dpr: number, k: string) =>
-  `${k}|${g.tier}|${g.seed}|${g.lod}|${dpr}|${g.u.toFixed(3)}|${g.pitch.toFixed(2)}`;
+  `${k}|${g.tier}|${g.seed}|${g.lod}|${dpr}|${g.u.toFixed(4)}|${g.pitch.toFixed(2)}`;
 export const washFor = (g: TowerGeometry, dpr: number) => remember(keyOf(g, dpr, 'w'), () => paintWash(g, dpr));
 export const bloomFor = (g: TowerGeometry, dpr: number) => remember(keyOf(g, dpr, 'b'), () => paintBloom(g, dpr));
 const drawable = (g: TowerGeometry) => g.glazing.length > 0;
-const blooms = (g: TowerGeometry) => g.tier === 'fattail' && g.lod > 1;
+const blooms = (g: TowerGeometry) => g.tier === 'jackpot' && g.lod > 1;
 export const washReady = (g: TowerGeometry, dpr: number) => !drawable(g) || cache.has(keyOf(g, dpr, 'w'));
 export const bloomReady = (g: TowerGeometry, dpr: number) => !blooms(g) || cache.has(keyOf(g, dpr, 'b'));
 /** Paints one missing bitmap. False when everything is already in the cache. */
@@ -606,9 +607,9 @@ export function warmOne(gs: readonly TowerGeometry[], dpr: number): boolean {
 
 /** Warm windows, one at a time, over ordinary glass. `on(i, n)` is 0..1 for the i-th of n. */
 export function paintLit(ctx: CanvasRenderingContext2D, g: TowerGeometry, on: (i: number, n: number) => number) {
-  if (g.tier !== 'fattail') return;
+  if (g.tier !== 'jackpot') return;
   const r = stream(g.seed, 7);
-  const h = 5 * g.u;
+  const h = PROFIT_PER_FLOOR * g.u;
   const all: Array<[number, number, number, number]> = [];
   for (const gl of g.glazing) {
     gl.kind.forEach((k, i) => {

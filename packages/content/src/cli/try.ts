@@ -1,7 +1,7 @@
 // npm run content:try -- <id> "<text>" ["<text>" ...]
 // Shows how the game would judge each text.
 import { buildIndex, matchAnswer, normalize } from '@quantillion/engine';
-import { TIERS } from '@quantillion/shared';
+import { formatMoney, TIERS } from '@quantillion/shared';
 import { checkPromptFile } from '../check';
 import { hasErrors } from '../validate';
 import { printIssues } from './report';
@@ -21,7 +21,7 @@ if (!id || texts.length === 0) {
     const { index } = buildIndex(report.prompt);
     const name = (answerId: string) => {
       const a = index.answers.get(answerId)!;
-      return `${a.display} [${TIERS[a.tier].name}, ${TIERS[a.tier].bps} bps]`;
+      return `${a.display} [${TIERS[a.tier].name}, ${formatMoney(TIERS[a.tier].profit)}]`;
     };
     for (const text of texts) {
       const m = matchAnswer(index, text, { allowFuzzy: true });

@@ -70,33 +70,33 @@ export function describeCore(name: string, bundle: ContentBundle, makeStore?: ()
         const answer = answers[n];
         if (!answer) {
           expect((await timeOut(w, guest, runId, n)).body.rounds[n]!.result).toMatchObject({
-            tier: 'none',
+            tier: 'miss',
             reason: 'timeout',
           });
           continue;
         }
         const typed = `  ${answer.display.toUpperCase()} `;
         const { body } = await guest.answer(runId, n, typed);
-        expected += TIERS[answer.tier].bps;
+        expected += TIERS[answer.tier].profit;
         expect(body).toMatchObject({
           status: 'accepted',
           result: {
             tier: answer.tier,
-            bps: TIERS[answer.tier].bps,
+            profit: TIERS[answer.tier].profit,
             answer: { display: answer.display },
             typed: typed.trim(),
             elapsedMs: 4_000,
           },
           run: { total: expected },
         });
-        expect((body as Accepted).result.answer!.fact).toBe(answer.tier === 'fattail' ? answer.fact : undefined);
+        expect((body as Accepted).result.answer!.fact).toBe(answer.tier === 'jackpot' ? answer.fact : undefined);
       }
 
       const finished = (await guest.run(runId)).body;
       expect(finished).toMatchObject({
         phase: 'finished',
         roundIndex: 7,
-        total: 300,
+        total: 3000,
         rank: 'contrarian',
         current: null,
       });
@@ -111,7 +111,7 @@ export function describeCore(name: string, bundle: ContentBundle, makeStore?: ()
         expect(body.answers.filter((a) => a.yours).map((a) => a.display)).toEqual(
           answers[n] ? [answers[n]!.display] : [],
         );
-        expect(body.answers.filter((a) => a.fact)).toEqual([expect.objectContaining({ tier: 'fattail' })]);
+        expect(body.answers.filter((a) => a.fact)).toEqual([expect.objectContaining({ tier: 'jackpot' })]);
         const orders = body.answers.map((a) => TIERS[a.tier].order);
         expect(orders).toEqual([...orders].sort((a, b) => b - a));
         expect(Object.values(body.tierCounts).reduce((a, b) => a + b)).toBe(prompt.answers.length);
@@ -124,7 +124,7 @@ export function describeCore(name: string, bundle: ContentBundle, makeStore?: ()
       }
       const histogram = await w.store.getHistogram('2026-12-24');
       expect(histogram.total - histogramBefore.total).toBe(1);
-      expect(histogram.buckets['300']).toBe((histogramBefore.buckets['300'] ?? 0) + 1);
+      expect(histogram.buckets['3000']).toBe((histogramBefore.buckets['3000'] ?? 0) + 1);
     });
 
     it('keeps one daily run per guest and day', async () => {
@@ -143,13 +143,13 @@ export function describeCore(name: string, bundle: ContentBundle, makeStore?: ()
       const { guest, runId } = await newPlayer(w);
       await openRound(w, guest, runId, 0);
       const [prompt] = todaysPrompts(w);
-      const answer = prompt!.answers.find((a) => a.tier === 'edge')!;
+      const answer = prompt!.answers.find((a) => a.tier === 'rare')!;
       const before = await w.store.getTallies(prompt!.id);
       const same = { attemptId: attemptId() };
       const replies = await Promise.all(Array.from({ length: 20 }, () => guest.answer(runId, 0, answer.display, same)));
       for (const { status, body } of replies) {
         expect(status).toBe(200);
-        expect(body).toMatchObject({ status: 'accepted', run: { total: 60 }, result: { attempts: 1 } });
+        expect(body).toMatchObject({ status: 'accepted', run: { total: 600 }, result: { attempts: 1 } });
       }
       const after = await w.store.getTallies(prompt!.id);
       expect(after.total - before.total).toBe(1);
@@ -169,9 +169,9 @@ export function describeCore(name: string, bundle: ContentBundle, makeStore?: ()
       expect(winner.status).toBe('accepted');
       for (const { status, body } of replies.filter((r) => r !== winners[0])) {
         expect(status).toBe(409);
-        expect(body).toMatchObject({ error: { code: 'ROUND_NOT_OPEN' }, run: { total: winner.result.bps } });
+        expect(body).toMatchObject({ error: { code: 'ROUND_NOT_OPEN' }, run: { total: winner.result.profit } });
       }
-      expect((await guest.run(runId)).body.total).toBe(winner.result.bps);
+      expect((await guest.run(runId)).body.total).toBe(winner.result.profit);
       expect((await w.store.getTallies(prompt!.id)).total - before.total).toBe(1);
     });
 
@@ -315,7 +315,7 @@ export function describeFull(name: string, bundle: ContentBundle): void {
         await openRound(w, guest, runId, 1);
         w.clock.now += ROUND_MS;
         const late = await guest.answer(runId, 1, NONSENSE, { final: true });
-        expect(late).toMatchObject({ status: 200, body: { status: 'late', result: { tier: 'none', answer: null } } });
+        expect(late).toMatchObject({ status: 200, body: { status: 'late', result: { tier: 'miss', answer: null } } });
       });
 
       it('replays an attempt, also after the round is done', async () => {
@@ -351,7 +351,7 @@ export function describeFull(name: string, bundle: ContentBundle): void {
           status: 200,
           body: {
             status: 'late',
-            result: { tier: 'none', bps: 0, reason: 'timeout' },
+            result: { tier: 'miss', profit: 0, reason: 'timeout' },
             run: { phase: 'idle', roundIndex: 2 },
           },
         });
@@ -495,7 +495,7 @@ export function describeFull(name: string, bundle: ContentBundle): void {
       const bot = (answerId: string | null) => ({ type: 'tally', promptId: prompt.id, answerId }) as const;
       await w.store.applyEffects([...Array(30).fill(bot(other.id)), ...Array(18).fill(bot(null))]);
       await w.store.applyEffects(
-        Array.from({ length: 98 }, (_, i) => ({ type: 'finish', dayId: '2026-12-24', total: i < 40 ? 0 : 700 })),
+        Array.from({ length: 98 }, (_, i) => ({ type: 'finish', dayId: '2026-12-24', total: i < 40 ? 0 : 7000 })),
       );
       const finish = async () => {
         w.clock.now = Math.max(w.clock.now, NOON) + 16_000;
@@ -515,7 +515,7 @@ export function describeFull(name: string, bundle: ContentBundle): void {
       // 50 and 100.
       const after = await finish();
       expect(after.later.rounds[0]!.result!.tally).toEqual({ count: 2, total: 50 });
-      expect(after.later.percentile).toEqual({ below: TIERS[mine.tier].bps > 0 ? 40 : 0, sample: 100 });
+      expect(after.later.percentile).toEqual({ below: TIERS[mine.tier].profit > 0 ? 40 : 0, sample: 100 });
       expect(after.sheet.total).toBe(50);
       const counts = Object.fromEntries(after.sheet.answers.map((a) => [a.display, a.count]));
       expect(counts[mine.display]).toBe(2);
@@ -532,7 +532,7 @@ export function describeFull(name: string, bundle: ContentBundle): void {
         const prompts = todaysPrompts(w);
         for (let n = 0; n < 7; n++) {
           const prompt = prompts[n]!;
-          const jackpot = prompt.answers.find((a) => a.tier === 'fattail')!.display;
+          const jackpot = prompt.answers.find((a) => a.tier === 'jackpot')!.display;
           let allowed: string[] = [];
           let scanned = 0;
           guest.onReply = (reply) => {

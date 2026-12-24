@@ -13,10 +13,10 @@
  *   Round     round (empty box) · round-typing · round-low (4 s left) · round-checking · round-unknown · round-close
  *             round-suggest · round-ambiguous · round-locked · round-retrying · round-rate-limited · round-offline
  *   Zero      closing · closing-down (banner with RETRY, after about 1 s)
- *   Reveal    reveal-none · reveal-consensus · reveal-crowded · reveal-offindex · reveal-edge · reveal-darkpool
- *             reveal-fattail (these animate; add &settled=1 for the end state)
+ *   Reveal    reveal-miss · reveal-obvious · reveal-popular · reveal-uncommon · reveal-rare · reveal-veryrare
+ *             reveal-jackpot (these animate; add &settled=1 for the end state)
  *             reveal-alias (typed another name) · reveal-starting (Next pressed) · reveal-start-failed
- *   Results   results (just finished) · results-returning ("You have filled today's sheet.") · results-low
+ *   Results   results (just finished) · results-returning ("You have finished today's sheet.") · results-low
  *             results-perfect · results-new-day (midnight has passed)
  *
  * MODIFIERS
@@ -46,7 +46,7 @@ import type { GameState } from './machine';
 
 /** Sheet No. 12, a Monday afternoon in New York. */
 const LAB_TIME = Date.parse('2027-01-04T19:26:35Z');
-const HISTORY: TierId[] = ['offindex', 'consensus', 'edge', 'darkpool', 'crowded', 'none', 'fattail'];
+const HISTORY: TierId[] = ['uncommon', 'obvious', 'rare', 'veryrare', 'popular', 'miss', 'jackpot'];
 
 class LabClock {
   private startedAt: number | null = null;
@@ -99,7 +99,7 @@ function until(game: GameController, test: (s: GameState) => boolean): Promise<v
 const isStart = (path: string) => path.endsWith('/start');
 const isAnswer = (path: string) => path.endsWith('/answer');
 const OPEN = { elapsedMs: 10_600 };
-const EDGE_429: TransportResponse = { status: 429, body: undefined };
+const GATEWAY_429: TransportResponse = { status: 429, body: undefined };
 
 const firstOf = (prompt: FakePrompt, tier: ScoringTierId) => prompt.answers.find((a) => a.tier === tier)!;
 /** The last letter typed twice. */
@@ -164,23 +164,23 @@ const scenarios = (): Record<string, Scenario> => ({
   },
   'landing-rate-limited': {
     done: [],
-    server: { fault: once((p) => p === '/runs', EDGE_429) },
+    server: { fault: once((p) => p === '/runs', GATEWAY_429) },
     script: ({ game }) => game.start(),
   },
 
   countdown: { server: { open: { elapsedMs: -2_400 } } },
 
   round: round(),
-  'round-typing': round(({ game, prompt }) => game.setInput(firstOf(prompt, 'edge').display.slice(0, 4))),
+  'round-typing': round(({ game, prompt }) => game.setInput(firstOf(prompt, 'rare').display.slice(0, 4))),
   'round-low': { server: { open: { elapsedMs: ROUND_MS - 3_600 } } },
   'round-checking': round(
-    enter((p) => firstOf(p, 'edge').display),
+    enter((p) => firstOf(p, 'rare').display),
     hang(isAnswer),
   ),
   'round-unknown': round(enter(() => 'zzz')),
-  'round-close': round(enter((p) => typo(firstOf(p, 'fattail').display))),
+  'round-close': round(enter((p) => typo(firstOf(p, 'jackpot').display))),
   'round-suggest': round(
-    enter((p) => typo(p.answers.find((a) => a.display.length > 4 && a.tier !== 'fattail')!.display)),
+    enter((p) => typo(p.answers.find((a) => a.display.length > 4 && a.tier !== 'jackpot')!.display)),
   ),
   'round-ambiguous': round(enter((p) => p.ambiguous.text)),
   'round-locked': {
@@ -193,15 +193,15 @@ const scenarios = (): Record<string, Scenario> => ({
     },
   },
   'round-retrying': round(
-    enter((p) => firstOf(p, 'edge').display),
+    enter((p) => firstOf(p, 'rare').display),
     (() => {
       const first = once(isAnswer, 'network');
       return (req) => first?.(req) ?? (isAnswer(req.path) ? 'hang' : undefined);
     })(),
   ),
   'round-rate-limited': round(
-    enter((p) => firstOf(p, 'edge').display),
-    once(isAnswer, EDGE_429),
+    enter((p) => firstOf(p, 'rare').display),
+    once(isAnswer, GATEWAY_429),
   ),
   'round-offline': round(() => {
     window.dispatchEvent(new Event('offline'));
@@ -224,12 +224,12 @@ const scenarios = (): Record<string, Scenario> => ({
   ),
 
   ...reveals,
-  'reveal-none': round(({ clock }) => clock.jump(ROUND_MS - OPEN.elapsedMs)),
-  'reveal-alias': round(enter((p) => p.answers.find((a) => a.aka.length > 0 && a.tier !== 'consensus')!.aka[0]!)),
+  'reveal-miss': round(({ clock }) => clock.jump(ROUND_MS - OPEN.elapsedMs)),
+  'reveal-alias': round(enter((p) => p.answers.find((a) => a.aka.length > 0 && a.tier !== 'obvious')!.aka[0]!)),
   'reveal-starting': {
     server: { open: OPEN, fault: hang(isStart) },
     script: async (stage) => {
-      enter((p) => firstOf(p, 'darkpool').display)(stage);
+      enter((p) => firstOf(p, 'veryrare').display)(stage);
       await until(stage.game, (s) => s.phase === 'reveal');
       stage.game.revealDone();
       await pressNext(stage);
@@ -238,7 +238,7 @@ const scenarios = (): Record<string, Scenario> => ({
   'reveal-start-failed': {
     server: { open: OPEN, fault: once(isStart, 'network') },
     script: async (stage) => {
-      enter((p) => firstOf(p, 'darkpool').display)(stage);
+      enter((p) => firstOf(p, 'veryrare').display)(stage);
       await until(stage.game, (s) => s.phase === 'reveal');
       stage.game.revealDone();
       await pressNext(stage);
@@ -249,15 +249,15 @@ const scenarios = (): Record<string, Scenario> => ({
     done: HISTORY.slice(0, ROUNDS - 1),
     server: { open: OPEN },
     script: async (stage) => {
-      enter((p) => firstOf(p, 'fattail').display)(stage);
+      enter((p) => firstOf(p, 'jackpot').display)(stage);
       await until(stage.game, (s) => s.phase === 'reveal');
       stage.game.revealDone();
       await pressNext(stage);
     },
   },
   'results-returning': { done: HISTORY },
-  'results-low': { done: ['consensus', 'none', 'none', 'crowded', 'consensus', 'none', 'none'] },
-  'results-perfect': { done: Array.from({ length: ROUNDS }, (): TierId => 'fattail') },
+  'results-low': { done: ['obvious', 'miss', 'miss', 'popular', 'obvious', 'miss', 'miss'] },
+  'results-perfect': { done: Array.from({ length: ROUNDS }, (): TierId => 'jackpot') },
   'results-new-day': {
     done: HISTORY,
     script: ({ game, clock }) => clock.jump(game.getState().day!.resetsAt - clock.now() + 1_000),

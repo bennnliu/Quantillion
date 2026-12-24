@@ -30,15 +30,30 @@
   display: flex;
   align-items: last baseline;
   gap: 10px;
-  margin-top: 18px;
+  /* The dollar sign stands taller than the figures. */
+  margin-top: 24px;
+}
+.results__total .t-total {
+  /* The narrowest phones: figure and "out of $7,000" on one line. */
+  font-size: min(var(--fs-total), (100vw - 146px) / 3.15);
 }
 .results__number {
   margin-left: -0.03em;
   text-align: left;
   line-height: 0.8;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+/* The final figure, unseen, holds the width while it counts. */
+.results__number::after {
+  content: attr(data-final);
+  display: block;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
 }
 .results__unit {
   display: grid;
+  white-space: nowrap;
   font: 400 13px / 18px var(--mono);
   color: var(--ink-2);
 }
@@ -126,7 +141,7 @@
 .results-dim {
   color: var(--ink-3);
 }
-.results-bps {
+.results-profit {
   font-weight: 600;
 }
 :is(.results, .q-dialog) .q-table__note {
@@ -280,6 +295,7 @@
 }
 @media (min-width: 1240px) {
   .stage-summary.results--wide {
+    --fs-total: 84px;
     grid-template: "score table" auto "actions table" auto / clamp(376px, 100vw - 972px, 448px) minmax(0, 1fr);
     gap: 18px 32px;
   }
@@ -305,12 +321,12 @@
     gap: 10px;
   }
   [data-short] > .stage-summary.results--wide {
-    --fs-total: 80px;
+    --fs-total: 78px;
     row-gap: 8px;
     padding-bottom: 8px;
   }
   [data-short] .results--wide .results__total {
-    margin-top: 12px;
+    margin-top: 18px;
   }
   [data-short] .results--wide .results__rank {
     margin-top: 14px;
@@ -347,6 +363,11 @@
   }
 }
 
+@media (min-width: 768px) and (max-width: 999.98px) {
+  .stage-summary.results--wide {
+    --fs-total: 72px;
+  }
+}
 @media (min-width: 768px) and (max-width: 1239.98px) {
   .results--wide .results__fallback {
     right: 0;

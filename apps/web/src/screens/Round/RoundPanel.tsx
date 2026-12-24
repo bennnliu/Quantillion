@@ -116,7 +116,7 @@ function message({ game, actions }: Props): StatusLineProps {
         actionsAt: 'below',
       };
     case 'locked':
-      return { tone: 'note', children: 'That is the order limit for this prompt. The clock is still running.' };
+      return { tone: 'note', children: 'No more tries for this prompt. The clock is still running.' };
   }
 }
 

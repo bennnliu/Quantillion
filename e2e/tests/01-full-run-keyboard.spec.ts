@@ -1,4 +1,4 @@
-import { FIXTURES, promptAt, TIERS } from '../helpers/content';
+import { FIXTURES, promptAt, TIERS, usd } from '../helpers/content';
 import { isClose, recordRequests } from '../helpers/game';
 import { PINNED_SHEET } from '../helpers/server';
 import { expect, REAL_TIME, test } from '../helpers/test';
@@ -18,7 +18,7 @@ test('1. a full daily run with nothing but the keyboard, in real time', async ({
   await keyboard.press('Enter');
 
   const answers = ['Red', null, 'monte paschi', 'Zeta', 'Hafnium', 'Dragon fruit', 'Seine'] as const;
-  const tiers = ['consensus', 'none', 'fattail', 'edge', 'darkpool', 'crowded', 'offindex'] as const;
+  const tiers = ['obvious', 'miss', 'jackpot', 'rare', 'veryrare', 'popular', 'uncommon'] as const;
   let total = 0;
   for (const [round, answer] of answers.entries()) {
     await expect(game.prompt).toHaveText(promptAt(round).text);
@@ -43,15 +43,15 @@ test('1. a full daily run with nothing but the keyboard, in real time', async ({
       expect(lasted).toBeGreaterThan(24_000);
       expect(lasted).toBeLessThan(27_500);
       expect(requests.filter(isClose)).toHaveLength(1);
-      await expect(page.getByText('The clock closed before an answer filled.', { exact: true })).toBeVisible();
+      await expect(page.getByText('The clock closed before an answer landed.', { exact: true })).toBeVisible();
     }
 
     const tier = TIERS[tiers[round]!];
-    total += tier.bps;
+    total += tier.profit;
     await expect(game.verdict.getByRole('heading', { name: tier.name })).toBeVisible();
-    await expect(game.status(`${tier.name}. ${tier.bps ? `Plus ${tier.bps} basis points. ` : ''}`)).toContainText(
-      `Total ${total}.`,
-    );
+    await expect(
+      game.status(`${tier.name}. ${tier.profit ? `Plus ${tier.profit.toLocaleString('en-US')} dollars. ` : ''}`),
+    ).toContainText(`Total ${total.toLocaleString('en-US')} dollars.`);
     if (round === 2) {
       await expect(page.getByText('“monte paschi” counts as Monte dei Paschi di Siena.')).toBeVisible();
       await expect(page.getByText(/^Founded in 1472 in Siena/)).toBeVisible();
@@ -66,10 +66,10 @@ test('1. a full daily run with nothing but the keyboard, in real time', async ({
 
   await expect(game.complete).toHaveText(new RegExp(`Sheet No\\. ${PINNED_SHEET} · Complete`, 'i'));
   await expect(game.complete).toBeFocused();
-  expect(total).toBe(300);
+  expect(total).toBe(3_000);
   await expect(page.getByRole('heading', { name: 'Contrarian' })).toBeVisible();
-  await expect(page.getByText('Reliably off the consensus.')).toBeVisible();
-  await expect(page.getByText('out of 700')).toBeVisible();
+  await expect(page.getByText('You rarely took the easy answer.')).toBeVisible();
+  await expect(page.getByText('out of $7,000')).toBeVisible();
   await expect(page.getByText(/of \d+ players today/)).toHaveCount(0);
 
   const rows = page.getByRole('table').getByRole('row');
@@ -77,8 +77,8 @@ test('1. a full daily run with nothing but the keyboard, in real time', async ({
   for (const [round, tier] of tiers.entries()) {
     const row = rows.nth(round + 1);
     await expect(row).toContainText(TIERS[tier].name);
-    await expect(row).toContainText(String(TIERS[tier].bps));
-    if (tier !== 'none') await expect(row).toContainText(FIXTURES[round]![tier]);
+    await expect(row).toContainText(usd(TIERS[tier].profit));
+    if (tier !== 'miss') await expect(row).toContainText(FIXTURES[round]![tier]);
   }
 
   await keyboard.press('Tab');
@@ -87,7 +87,7 @@ test('1. a full daily run with nothing but the keyboard, in real time', async ({
   await expect(page.getByRole('button', { name: 'Copied' })).toBeVisible();
   const origin = new URL(page.url()).origin;
   expect((await page.evaluate(() => navigator.clipboard.readText())).replaceAll('\r\n', '\n')).toBe(
-    `QUANTILLION No. ${PINNED_SHEET}\n300 bps · Contrarian\n▁·█▅▇▂▃\n${origin}`,
+    `QUANTILLION No. ${PINNED_SHEET}\n$3,000 profit · Contrarian\n▁·█▅▇▂▃\n${origin}`,
   );
   await expect(page.getByRole('button', { name: 'Copy result' })).toBeVisible();
 });

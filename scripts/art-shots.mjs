@@ -67,7 +67,7 @@ shot('skyline-768', 'view=skyline&set=b&h=360', { w: 768, h: 700 });
 shot('skyline-compact-390', 'view=skyline&set=b&size=compact&h=230', { w: 390, h: 250, dpr: 2 });
 shot('skyline-mini-390', 'view=skyline&set=b&size=mini&h=56', { w: 390, h: 70, dpr: 3 });
 shot('sizes-and-glyphs', 'view=sizes', { w: 420, h: 690, dpr: 2 });
-for (const t of ['none', 'consensus', 'crowded', 'offindex', 'edge', 'darkpool', 'fattail'])
+for (const t of ['none', 'obvious', 'popular', 'uncommon', 'rare', 'veryrare', 'jackpot'])
   shot(`hero-${t}`, `view=hero&tier=${t}`, { w: 420, h: 690, dpr: 2 });
 shot('zoom-corner', 'view=skyline&set=a', {
   dpr: 4,
@@ -101,9 +101,9 @@ const frames = (tier, n, end) => {
       frame,
     );
 };
-frames('edge', 11, 1800);
-frames('fattail', 15, 2800);
-frames('none', 5, 400);
+frames('rare', 11, 1800);
+frames('jackpot', 15, 2800);
+frames('miss', 5, 400);
 
 // Three pages at a time.
 await Promise.all(

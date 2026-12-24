@@ -30,7 +30,7 @@ const VIEWPORTS = [
   { name: '320x568', width: 320, height: 568, phone: true },
 ];
 /** One tier per round, so that a run shows them all. */
-const TIERS = ['offindex', 'none', 'consensus', 'edge', 'crowded', 'darkpool', 'fattail'];
+const TIERS = ['uncommon', 'miss', 'obvious', 'rare', 'popular', 'veryrare', 'jackpot'];
 
 for (const file of ['apps/web/dist/index.html', 'packages/content/dist/bundle.json']) {
   if (existsSync(path.join(root, file))) continue;
@@ -166,8 +166,8 @@ async function findSamples() {
         .filter((a) => a.tier === tier && /^[A-Za-z ]{7,18}$/.test(a.display))
         .map((a) => a.display.slice(0, -2) + a.display.slice(-1));
     const tries = {
-      suggest: [...typos('consensus'), ...typos('offindex'), ...typos('edge')].slice(0, 12),
-      close: typos('fattail'),
+      suggest: [...typos('obvious'), ...typos('uncommon'), ...typos('rare')].slice(0, 12),
+      close: typos('jackpot'),
       ambiguous: prompt.ambiguous.map((a) => a.text),
     };
     for (const kind of wanted) {
@@ -182,7 +182,7 @@ async function findSamples() {
     }
     run = (await call('/session')).daily;
     if (run.current) {
-      const text = answerFor(prompt.text, 'consensus');
+      const text = answerFor(prompt.text, 'obvious');
       ({ run } = await call(`${base}/answer`, { text, attemptId: attempt() }));
     }
   }
@@ -244,7 +244,7 @@ async function playRun(viewport, samples) {
         await r.continue();
       });
       await page.keyboard.press('Enter');
-      await page.getByText('That is the order limit for this prompt.').waitFor();
+      await page.getByText('No more tries for this prompt.').waitFor();
       await shot('locked', { settle: 0 });
       await page.getByText('Clock closed. Settling…').waitFor();
       await shot('closing', { settle: 0 });
@@ -278,15 +278,15 @@ async function playRun(viewport, samples) {
     const dialog = page.getByRole('dialog');
     await dialog.getByRole('table').waitFor();
     await shot('answers');
-    await dialog.getByRole('button', { name: /^Fat Tail/ }).click();
-    await shot('answers-fat-tail');
+    await dialog.getByRole('button', { name: /^Jackpot/ }).click();
+    await shot('answers-jackpot');
     await dialog.getByRole('button', { name: /^ALL/ }).click();
     await dialog.getByRole('searchbox').fill('teapot');
     await shot('answers-no-match');
     await page.keyboard.press('Escape');
     if (await dialog.isVisible()) await page.keyboard.press('Escape');
     await page.reload();
-    await page.getByText(/^You have filled today/).waitFor();
+    await page.getByText(/^You have finished today/).waitFor();
     await shot('already-played', { settle: 900 });
     await page.getByRole('button', { name: 'Play a practice sheet' }).click();
     await live(page).waitFor();
@@ -297,12 +297,12 @@ async function playRun(viewport, samples) {
       const run = await call(`${base}/start`, {});
       // Six from code and the last one by hand, or a reload would show the daily result.
       if (round === 6) break;
-      const text = answerFor(run.rounds[round].prompt.text, 'consensus');
+      const text = answerFor(run.rounds[round].prompt.text, 'obvious');
       await call(`${base}/answer`, { text, attemptId: attempt() });
     }
     await page.reload();
     await live(page).waitFor();
-    await type(answerFor(await input.getAttribute('aria-label'), 'fattail'));
+    await type(answerFor(await input.getAttribute('aria-label'), 'jackpot'));
     await verdict(page).waitFor();
     for (let i = 0; i < 8 && (await verdict(page).isVisible()); i++) {
       await page.waitForTimeout(450);
@@ -362,7 +362,7 @@ async function towerFrames(viewport) {
   await start(page).click();
   await live(page).waitFor();
   const { daily } = await call('/session');
-  await page.keyboard.type(answerFor(daily.rounds[0].prompt.text, 'fattail'));
+  await page.keyboard.type(answerFor(daily.rounds[0].prompt.text, 'jackpot'));
   await page.keyboard.press('Enter');
   await verdict(page).waitFor();
   for (let i = 0; i < 8; i++) await shot(`frame-${i}`, { settle: 150 });

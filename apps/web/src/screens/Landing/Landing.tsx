@@ -20,7 +20,7 @@ export function Landing({ game, actions }: { game: GameState; actions: GameActio
           Name the answer <em>nobody else names.</em>
         </h1>
         <p className="landing-sub">
-          Seven prompts, 25 seconds each. The rarer your answer, the taller you build. Scored in basis points (bps).
+          Seven prompts. 25 seconds each. The rarer your answer, the more you make and the taller you build.
         </p>
         <TierLegend />
       </section>

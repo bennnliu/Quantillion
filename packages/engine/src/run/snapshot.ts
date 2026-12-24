@@ -84,7 +84,7 @@ function resultView(r: StoredResult, mode: RunMode, tallies: PromptTallies | und
   const tally = tallyView(r.answerId, mode, tallies);
   return {
     tier: r.tier,
-    bps: r.bps,
+    profit: r.profit,
     reason: r.reason,
     answer: r.display === null ? null : { display: r.display, ...(r.fact !== null && { fact: r.fact }) },
     typed: r.typed,

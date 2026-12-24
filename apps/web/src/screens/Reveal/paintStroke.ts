@@ -15,7 +15,7 @@ const streak = (f: Float32Array, x: number, y: number) => {
   return at(f, x0, y) * (1 - t) + at(f, x0 + 1, y) * t;
 };
 
-/** Colour strength by tier order: pale glass at 10 bps, saturated ink-blue at 85. */
+/** Colour strength by tier order: pale glass for Obvious, saturated ink-blue for Very rare. */
 const DEPTH = [0, 1, 1.05, 1, 0.95, 1.25, 0.8];
 
 export interface StrokeSpec {
@@ -29,7 +29,7 @@ export interface StrokeSpec {
 
 /**
  * One pull of a flat brush in the tier's own pigment, mixed like the towers (art/wash.ts): density per pixel,
- * colour = pigment ^ density, a dark rim where the paint dried and a dry end. The Fat Tail grows a little fatter and
+ * colour = pigment ^ density, a dark rim where the paint dried and a dry end. The Jackpot grows a little fatter and
  * turns warm toward its end. No paint lies past `length`: the end is a reading.
  */
 export function paintStroke(canvas: HTMLCanvasElement, { def, seed, length, height, dpr }: StrokeSpec) {
@@ -45,7 +45,7 @@ export function paintStroke(canvas: HTMLCanvasElement, { def, seed, length, heig
   const oy = r() * 512;
   const [p0, p1] = [ln(def.wash[0]), ln(def.wash[1])];
   const [a0, a1] = [ln(ACCENT[def.id][0]), ln(ACCENT[def.id][1])];
-  const ft = def.id === 'fattail';
+  const jackpot = def.id === 'jackpot';
   const depth = DEPTH[def.order]!;
   const img = ctx.createImageData(w, h);
   const px = img.data;
@@ -53,8 +53,8 @@ export function paintStroke(canvas: HTMLCanvasElement, { def, seed, length, heig
   for (let i = 0; i < w; i++) {
     const x = (i + 0.5) / dpr;
     const f = x / Math.max(1, length);
-    const tail = ft ? clamp((f - 0.62) / 0.38, 0, 1.2) : 0;
-    const half = ft ? 2.6 + 3 * tail ** 1.7 : 2.9;
+    const tail = jackpot ? clamp((f - 0.62) / 0.38, 0, 1.2) : 0;
+    const half = jackpot ? 2.6 + 3 * tail ** 1.7 : 2.9;
     const sway = (at(A, x * 0.22 + ox, oy) - 0.5) * 1.8;
     for (let j = 0; j < h; j++) {
       const y = (j + 0.5) / dpr;
@@ -62,20 +62,20 @@ export function paintStroke(canvas: HTMLCanvasElement, { def, seed, length, heig
       const m = at(B, x * 0.5 + oy, y * 0.8 + ox);
       const grain = at(G, x * 1.9, y * 1.9);
       // Distance to the edge of the paint, bent by the paper.
-      const rough = ft ? 1.8 + tail * 3 : 1.9;
+      const rough = jackpot ? 1.8 + tail * 3 : 1.9;
       const dy = half - Math.abs(y - mid - sway) + n * rough;
       const d = Math.min(dy, (length - x) * 1.6, x + 2 + n * 3);
       if (d <= 0) continue;
       // Streaks left by the bristles get longer toward the dry end.
       const bristle = 0.75 * streak(G, x * 0.06 + ox, y * 0.9 + oy) + 0.25 * grain;
-      const dry = ft ? 0 : clamp(1 - (length - x) / 60, 0, 1) * 0.42;
+      const dry = jackpot ? 0 : clamp(1 - (length - x) / 60, 0, 1) * 0.42;
       const hold = dry === 0 ? 1 : clamp((bristle - dry) * 7 + 0.5, 0, 1);
       const rim = Math.exp(-d * 1.6) * 0.45;
       let v = depth * (0.62 + 0.62 * m + rim) + (grain - 0.5) * 0.22;
       const k = clamp(f * 0.9 + (m - 0.5) * 0.9, 0, 1);
       const q = clamp((at(B, x * 0.33 + 90, y * 0.6 + oy) - 0.52) * 3.4, 0, 0.75);
       const acc = m > 0.5 ? a0 : a1;
-      const warm = ft ? clamp((f - 0.66 + n * 0.22) / 0.2, 0, 1) : 0;
+      const warm = jackpot ? clamp((f - 0.66 + n * 0.22) / 0.2, 0, 1) : 0;
       let cr = (p0[0] * (1 - k) + p1[0] * k) * (1 - q) + acc[0] * q;
       let cg = (p0[1] * (1 - k) + p1[1] * k) * (1 - q) + acc[1] * q;
       let cb = (p0[2] * (1 - k) + p1[2] * k) * (1 - q) + acc[2] * q;

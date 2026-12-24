@@ -9,7 +9,7 @@ import { AnswersDialog, PAGE } from './AnswersDialog';
 import { filterAnswers, indexAnswers } from './filterAnswers';
 import { Results } from './Results';
 
-const DONE: FakeOptions['done'] = ['offindex', 'consensus', 'edge', 'darkpool', 'crowded', 'none', 'fattail'];
+const DONE: FakeOptions['done'] = ['uncommon', 'obvious', 'rare', 'veryrare', 'popular', 'miss', 'jackpot'];
 let live: { game: GameState; actions: GameActions };
 
 function Page({ options }: { options: FakeOptions }) {
@@ -40,16 +40,16 @@ describe('Results', () => {
     expect(document.activeElement).toBe(screen.getByRole('heading', { level: 1, name: /Sheet No\. \d+ · Complete/ }));
     expect(screen.getByRole('heading', { name: 'Contrarian' })).toBeTruthy();
     expect(screen.getAllByRole('button', { name: /^View all answers/ })).toHaveLength(7);
-    expect(screen.getByText('You have filled today’s sheet.')).toBeTruthy();
+    expect(screen.getByText('You have finished today’s sheet.')).toBeTruthy();
     expect(document.body.textContent).not.toContain('Higher than');
   });
 
   it('says how far the next rank is, and nothing at the top', async () => {
     await open();
-    expect(document.body.textContent).toContain('100 bps to Alpha Hunter');
+    expect(document.body.textContent).toContain('$1,000 more to reach Alpha Hunter');
     cleanup();
-    await open({ done: Array.from({ length: 7 }, () => 'fattail' as const) });
-    expect(document.body.textContent).not.toMatch(/bps to /);
+    await open({ done: Array.from({ length: 7 }, () => 'jackpot' as const) });
+    expect(document.body.textContent).not.toMatch(/more to reach/);
   });
 
   it('shows the whole answer in the table', async () => {
@@ -68,7 +68,7 @@ describe('Results', () => {
     clipboard(write);
     await user.click(screen.getByRole('button', { name: 'Copy result' }));
     expect(await screen.findByRole('button', { name: 'Copied' })).toBeTruthy();
-    expect(write.mock.calls[0]![0]).toMatch(/^QUANTILLION No\. \d+\n300 bps · Contrarian\n▃▁▅▇▂·█\nhttp/);
+    expect(write.mock.calls[0]![0]).toMatch(/^QUANTILLION No\. \d+\n\$3,000 profit · Contrarian\n▃▁▅▇▂·█\nhttp/);
   });
 
   it.each([
@@ -82,7 +82,7 @@ describe('Results', () => {
     expect(document.activeElement).toBe(box);
     expect(box.readOnly).toBe(true);
     expect(box.value.slice(box.selectionStart, box.selectionEnd)).toBe(box.value);
-    expect(box.value).toContain('300 bps');
+    expect(box.value).toContain('$3,000 profit');
     // It lies over the page and goes away again.
     fireEvent.keyDown(box, { key: 'Escape' });
     expect(screen.queryByLabelText('Copy this:')).toBeNull();
@@ -112,8 +112,8 @@ describe('Results', () => {
 const make = (n: number): SheetAnswer[] =>
   Array.from({ length: n }, (_, i) => ({
     display: i === 0 ? 'São Paulo' : `Answer ${i}`,
-    tier: i === 0 ? 'fattail' : 'darkpool',
-    bps: i === 0 ? 100 : 85,
+    tier: i === 0 ? 'jackpot' : 'veryrare',
+    profit: i === 0 ? 1_000 : 850,
     ...(i === 0 && { fact: 'A fact.' }),
     ...(i === n - 1 && { yours: true }),
   }));
@@ -130,7 +130,7 @@ const sheetOf = (n: number): SheetResponse => ({
   index: 0,
   prompt: PROMPT,
   answers: make(n),
-  tierCounts: { consensus: 0, crowded: 0, offindex: 0, edge: 0, darkpool: n - 1, fattail: 1 },
+  tierCounts: { obvious: 0, popular: 0, uncommon: 0, rare: 0, veryrare: n - 1, jackpot: 1 },
   total: null,
   serverNow: 0,
 });
@@ -162,12 +162,12 @@ describe('AnswersDialog', () => {
     const box = screen.getByRole('searchbox');
     await user.type(box, 'sao p');
     await waitFor(() => expect(rows()).toBe(1));
-    await user.click(screen.getByRole('button', { name: /Dark Pool/ }));
+    await user.click(screen.getByRole('button', { name: /Very rare/ }));
     await waitFor(() => expect(document.body.textContent).toContain('No answer matches “sao p”.'));
     expect(screen.getByRole('status').textContent).toBe('No answer matches sao p.');
     await user.clear(box);
     await waitFor(() => expect(screen.getByText('Showing 100 of 149')).toBeTruthy());
-    expect(screen.getByRole<HTMLButtonElement>('button', { name: /Consensus/ }).disabled).toBe(true);
+    expect(screen.getByRole<HTMLButtonElement>('button', { name: /Obvious/ }).disabled).toBe(true);
   });
 
   it('offers a retry when the answers do not load', async () => {
@@ -179,7 +179,7 @@ describe('AnswersDialog', () => {
   });
 
   it('finds + and # but nothing for bare punctuation', () => {
-    const index = indexAnswers(['C', 'C++', 'C#'].map((display) => ({ display, tier: 'edge', bps: 60 })));
+    const index = indexAnswers(['C', 'C++', 'C#'].map((display) => ({ display, tier: 'rare', profit: 600 })));
     expect(filterAnswers(index, 'c#', null)).toHaveLength(1);
     expect(filterAnswers(index, '?!', null)).toHaveLength(0);
     expect(filterAnswers(index, ' ', null)).toHaveLength(3);

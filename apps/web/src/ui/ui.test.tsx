@@ -71,7 +71,7 @@ describe('CommandStrip', () => {
     const { container, rerender } = render(<Harness mode="start" />);
     const input = container.querySelector('input');
     for (const mode of ['ready', 'live', 'closed', 'stamped', 'start'] as const) {
-      rerender(<Harness mode={mode} stamp={{ text: 'Nile', bps: 10 }} />);
+      rerender(<Harness mode={mode} stamp={{ text: 'Nile', profit: 100 }} />);
       expect(container.querySelector('input')).toBe(input);
       expect(input?.readOnly).toBe(mode === 'closed');
     }

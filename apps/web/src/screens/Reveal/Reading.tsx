@@ -1,4 +1,4 @@
-import { SCORING_TIER_IDS, TIERS, type TierId } from '@quantillion/shared';
+import { formatMoney, MAX_PROFIT_PER_ROUND, SCORING_TIER_IDS, TIERS, type TierId } from '@quantillion/shared';
 import { type CSSProperties, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { deviceRatio, span } from '../../art';
 import { paintStroke } from './paintStroke';
@@ -7,7 +7,7 @@ import { beatsOf, climb } from './verdict';
 const HEIGHT = 26;
 
 /**
- * The score as one brush stroke along a rule that runs from 0 to 100 bps, with a tick at every tier level.
+ * The score as one brush stroke along a rule that runs from $0 to $1,000, with a tick at every tier level.
  * It ends exactly at the score. It repeats the height of the tower, so it is hidden from screen readers.
  */
 export function Reading({ tier, seed, playing }: { tier: TierId; seed: string; playing: boolean }) {
@@ -15,7 +15,7 @@ export function Reading({ tier, seed, playing }: { tier: TierId; seed: string; p
   const root = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const [width, setWidth] = useState(0);
-  const length = (width * def.bps) / 100;
+  const length = (width * def.profit) / MAX_PROFIT_PER_ROUND;
 
   useLayoutEffect(() => {
     const el = root.current;
@@ -83,7 +83,7 @@ export function Reading({ tier, seed, playing }: { tier: TierId; seed: string; p
 
   return (
     <div className="rv-reading" aria-hidden="true">
-      <span>0</span>
+      <span>{formatMoney(0)}</span>
       <div className="rv-reading__scale" ref={root}>
         {length > 0 ? <canvas ref={canvas} style={{ width: length, height: HEIGHT }} /> : null}
         <i className="rv-reading__rule" />
@@ -92,11 +92,11 @@ export function Reading({ tier, seed, playing }: { tier: TierId; seed: string; p
             key={id}
             className="rv-reading__tick"
             data-on={id === tier || undefined}
-            style={{ '--at': TIERS[id].bps / 100 } as CSSProperties}
+            style={{ '--at': TIERS[id].profit / MAX_PROFIT_PER_ROUND } as CSSProperties}
           />
         ))}
       </div>
-      <span>100</span>
+      <span>{formatMoney(MAX_PROFIT_PER_ROUND)}</span>
     </div>
   );
 }

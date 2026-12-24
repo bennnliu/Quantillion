@@ -57,7 +57,7 @@ for (const [device, viewport] of [
       await game.say('Monte Paschi');
       await expect(game.nextButton).toBeVisible();
       await page.waitForTimeout(300);
-      await audit(page, 'Fat Tail verdict');
+      await audit(page, 'Jackpot verdict');
       await game.seed(['Zeta', 'Hafnium', 'Dragon fruit', null]);
       await page.reload();
       await expect(game.complete).toBeVisible();
@@ -154,8 +154,8 @@ test('10e. what a screen reader hears', async ({ page, game }) => {
   await game.say('zebra');
   await expect(game.input).toHaveAccessibleDescription(/^“\s?zebra\s?” is not on this sheet\. Try another\.$/);
   await game.say('Teal');
-  await expect(game.status('Teal. Crowded Trade. Plus 15 basis points. Total 15.')).toHaveCount(1);
+  await expect(game.status('Teal. Popular. Plus 150 dollars. Total 150 dollars.')).toHaveCount(1);
   await game.advance();
-  await expect(page.getByText('Prompt 2 of 7. Alpha 15 basis points.')).toHaveCount(1);
+  await expect(page.getByText('Prompt 2 of 7. Profit 150 dollars.')).toHaveCount(1);
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
 });

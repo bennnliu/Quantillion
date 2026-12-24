@@ -1,4 +1,4 @@
-import { SCORING_TIER_IDS, TIERS } from '@quantillion/shared';
+import { formatMoney, MAX_PROFIT_PER_ROUND, SCORING_TIER_IDS, TIERS } from '@quantillion/shared';
 import { useMemo, useRef } from 'react';
 import { towerGeometry } from './geometry';
 import { labelOptions } from './labels';
@@ -11,11 +11,13 @@ import { BLUE, INK, INK3, MONO, PENCIL, RULE } from './tokens';
 import type { TowerHeroProps } from './types';
 import { useBuild } from './useBuild';
 
-/** Room above the 100 datum (spire, label) and below the ground, as used by TowerHero. */
+/** Width of the axis: a tick and "$1,000". */
+const AXIS = 56;
+/** Room above the $1,000 datum (spire, label) and below the ground, as used by TowerHero. */
 export const heroSize = (heightPx: number) => {
-  const u = heightPx / 100;
-  const P = clamp(56 * u, 96, 176);
-  return { u, P, w: Math.round(P * 1.5 + 74), h: Math.round(heightPx * 1.29 + 22) };
+  const u = heightPx / MAX_PROFIT_PER_ROUND;
+  const P = clamp(560 * u, 96, 176);
+  return { u, P, w: Math.round(P * 1.5 + 28 + AXIS), h: Math.round(heightPx * 1.29 + 22) };
 };
 
 export function TowerHero(p: TowerHeroProps) {
@@ -23,14 +25,14 @@ export function TowerHero(p: TowerHeroProps) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const svg = useRef<SVGSVGElement>(null);
   const g = useMemo(
-    () => towerGeometry({ tier: p.tier, seed: p.seed, u, pitch: P, lod: u >= 1.5 ? 3 : 2 }),
+    () => towerGeometry({ tier: p.tier, seed: p.seed, u, pitch: P, lod: u >= 0.15 ? 3 : 2 }),
     [p.tier, p.seed, u, P],
   );
   const cx = Math.round(P * 0.78);
   const gy = h - 18;
-  const ax = w - 46;
+  const ax = w - AXIS;
   const def = TIERS[p.tier];
-  const y100 = gy - 100 * u;
+  const y100 = gy - MAX_PROFIT_PER_ROUND * u;
 
   useBuild({
     key: p.animate ? `hero|${p.tier}|${p.seed}` : null,
@@ -53,13 +55,15 @@ export function TowerHero(p: TowerHeroProps) {
     onDone: p.onDone,
   });
 
-  const levels = [...SCORING_TIER_IDS].reverse().map((id) => TIERS[id].bps);
+  const levels = [...SCORING_TIER_IDS].reverse().map((id) => TIERS[id].profit);
   const ys = spread(levels.map((b) => ({ y: gy - b * u, gap: 12 })));
-  const ft = p.tier === 'fattail';
-  const tm = ft ? [T.ftCrossA, T.ftCrossB, T.ftCrossC, T.ftCrossD] : [T.crossA, T.crossB, T.crossC, T.crossD];
+  const jackpot = p.tier === 'jackpot';
+  const tm = jackpot
+    ? [T.jackpotCrossA, T.jackpotCrossB, T.jackpotCrossC, T.jackpotCrossD]
+    : [T.crossA, T.crossB, T.crossC, T.crossD];
   const ry = gy + g.roofY;
-  // Figure and name need 45 px above the roof. A small Fat Tail has less: then the figure alone, in the small size.
-  const label = ft && ry < 45 ? 'compact' : 'hero';
+  // Figure and name need 45 px above the roof. A small Jackpot has less: then the figure alone, in the small size.
+  const label = jackpot && ry < 45 ? 'compact' : 'hero';
   return (
     // The sky may spill sideways to the edge of the parent, never past it (no horizontal scroll).
     <div className="q-art" style={{ width: '100%', overflowX: 'clip', overflowY: 'visible' }}>
@@ -76,7 +80,7 @@ export function TowerHero(p: TowerHeroProps) {
           height={h}
           viewBox={`0 0 ${w} ${h}`}
           role="img"
-          aria-label={`${def.name}, ${def.bps} bps. ${def.structure}, ${def.floors} floors.`}
+          aria-label={`${def.name}, ${formatMoney(def.profit)}. ${def.structure}, ${def.floors} floors.`}
           style={{ position: 'absolute', inset: 0, overflow: 'visible' }}
         >
           <g fontFamily={MONO} fontSize={11}>
@@ -94,16 +98,16 @@ export function TowerHero(p: TowerHeroProps) {
                 key={b}
                 x={ax + 14}
                 y={ys[i]! + 3.8}
-                fill={b === def.bps ? INK : INK3}
-                fontWeight={b === def.bps ? 600 : 400}
+                fill={b === def.profit ? INK : INK3}
+                fontWeight={b === def.profit ? 600 : 400}
               >
-                {b}
+                {formatMoney(b)}
               </text>
             ))}
           </g>
-          {!ft && (
+          {!jackpot && (
             <path
-              d={`M${cx} ${ry + (g.topY - g.roofY) - (g.tier === 'none' ? 80 : 52)}V${y100 - 8}`}
+              d={`M${cx} ${ry + (g.topY - g.roofY) - (g.tier === 'miss' ? 80 : 52)}V${y100 - 8}`}
               stroke={PENCIL}
               strokeWidth={0.8}
               strokeDasharray="12 3 2 3"
@@ -116,12 +120,12 @@ export function TowerHero(p: TowerHeroProps) {
             <Dimension g={g} number />
             <RoofLabel g={g} size={label} at={labelOptions(g, label)[0]!} />
           </g>
-          {def.bps > 0 && (
+          {def.profit > 0 && (
             <g data-k="cross" data-a={tm[0]} data-b={tm[1]} data-c={tm[2]} data-d={tm[3]} visibility="hidden">
               <path d={`M6 ${ry}H${ax}`} stroke={BLUE} strokeWidth={1.1} strokeDasharray="5 3" />
-              <path d={`M${ax} ${ry}l9 -9h36v18h-36z`} fill={BLUE} />
+              <path d={`M${ax} ${ry}l9 -9h47v18h-47z`} fill={BLUE} />
               <text x={ax + 13} y={ry + 4} fontFamily={MONO} fontSize={12} fontWeight={600} fill="#FFFDF8">
-                {def.bps}
+                {formatMoney(def.profit)}
               </text>
             </g>
           )}

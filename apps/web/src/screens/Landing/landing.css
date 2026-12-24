@@ -29,7 +29,7 @@
 /* Silhouette beside its name: one low band instead of a tall table. */
 .landing-lead .q-legend__item {
   grid-template-columns: 32px auto;
-  grid-template-areas: "glyph name" "glyph bps";
+  grid-template-areas: "glyph name" "glyph profit";
   justify-items: start;
   align-content: center;
   column-gap: 8px;
@@ -44,8 +44,8 @@
   grid-area: name;
   white-space: nowrap;
 }
-.landing-lead .q-legend__bps {
-  grid-area: bps;
+.landing-lead .q-legend__profit {
+  grid-area: profit;
 }
 
 .landing-under {
@@ -196,7 +196,7 @@
   width: 16px;
   height: 16px;
 }
-:is([data-layout="phone"][data-short], [data-layout="keyboard"]) .landing-lead :is(.q-legend__name, .q-legend__bps) {
+:is([data-layout="phone"][data-short], [data-layout="keyboard"]) .landing-lead :is(.q-legend__name, .q-legend__profit) {
   line-height: 14px;
   letter-spacing: -0.03em;
 }
@@ -210,7 +210,7 @@
 [data-layout="keyboard"] .landing-lead .q-legend__item,
 [data-layout="phone"] .landing-lead:not([data-fit="0"], [data-fit="1"], [data-fit="2"]) .q-legend__item {
   display: grid;
-  grid-template: "glyph" auto "bps" auto / auto;
+  grid-template: "glyph" auto "profit" auto / auto;
   justify-items: center;
   row-gap: 1px;
   padding: 3px 0;

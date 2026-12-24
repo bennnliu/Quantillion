@@ -50,7 +50,7 @@ test('9b. the verdict is drawn at once: no frames, no counting up', async ({ pag
   // One 150 ms fade is allowed. On a busy machine it can end late, so wait for it rather than for a fixed time.
   expect((await durations()).filter((ms) => ms > 150)).toEqual([]);
   await expect.poll(durations).toEqual([]);
-  await expect(game.verdict).toContainText('+100');
+  await expect(game.verdict).toContainText('+$1,000');
   const first = await page.screenshot({ animations: 'allow' });
   await page.waitForTimeout(900);
   const second = await page.screenshot({ animations: 'allow' });
@@ -80,7 +80,7 @@ test('9c. the final total stands from the first frame', async ({ page, game }) =
   await page.waitForTimeout(700);
   const seen = await page.evaluate(() => (window as unknown as { seen: string[] }).seen);
   expect(seen).toHaveLength(1);
-  expect(seen[0]).toContain('460');
+  expect(seen[0]).toContain('$4,600');
 });
 
 test.describe('with motion', () => {

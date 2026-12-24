@@ -80,7 +80,7 @@ export interface GameState {
   error: GameError | null;
   /** One sentence for a screen the player did not ask for. Gone with the next start. */
   notice: Notice | null;
-  /** The page opened on a daily run that was already finished: "You have filled today's sheet." */
+  /** The page opened on a daily run that was already finished: "You have finished today's sheet." */
   alreadyPlayed: boolean;
   /** Midnight in New York has passed since `day` was fetched. Results can offer the new sheet. */
   newDay: boolean;

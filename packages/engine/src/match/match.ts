@@ -65,6 +65,6 @@ function suggestFor(index: PromptIndex, typed: Reading[], text: string): MatchOu
 /** The jackpot is never named, and neither is a choice between several answers. */
 function named(index: PromptIndex, ids: Set<string>): MatchOutcome {
   const [answerId] = ids;
-  if (ids.size > 1 || index.answers.get(answerId!)?.tier === 'fattail') return { kind: 'close' };
+  if (ids.size > 1 || index.answers.get(answerId!)?.tier === 'jackpot') return { kind: 'close' };
   return { kind: 'suggest', answerId: answerId! };
 }

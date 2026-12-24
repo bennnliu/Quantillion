@@ -14,7 +14,7 @@
  *                                 (phone, keyboard). On phones the mini skyline is drawn on top of it, `--reveal-foot`
  *                                 (72 px) above the end and `--sky-h` (56 px) tall: lay out as
  *                                 `grid-template-rows: 1fr var(--sky-h) var(--reveal-foot)` and put the button in the
- *                                 last row. Wide: the Fat Tail sky uses the last 48 px, `--reveal-sky`.
+ *                                 last row. Wide: the Jackpot sky uses the last 48 px, `--reveal-sky`.
  *   .stage-summary      Results   Above the skyline. Results is the one screen that flows and may scroll.
  *   .stage-schedule     Results   Below the skyline: table and actions.
  *

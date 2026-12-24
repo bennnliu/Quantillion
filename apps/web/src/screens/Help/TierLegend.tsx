@@ -1,4 +1,4 @@
-import { SCORING_TIER_IDS, TIERS } from '@quantillion/shared';
+import { formatMoney, SCORING_TIER_IDS, TIERS } from '@quantillion/shared';
 import { TierGlyph } from '../../art';
 import './legend.css';
 
@@ -12,7 +12,7 @@ export function TierLegend() {
           <span className="q-legend__name" style={{ color: TIERS[id].ink }}>
             {TIERS[id].name}
           </span>
-          <span className="q-legend__bps">{TIERS[id].bps} bps</span>
+          <span className="q-legend__profit">{formatMoney(TIERS[id].profit)}</span>
         </li>
       ))}
     </ul>

@@ -29,7 +29,7 @@ export interface PanelReport {
 }
 
 const FIRST_ANSWERS = 5;
-const RARE: readonly ScoringTierId[] = ['edge', 'darkpool', 'fattail'];
+const SELDOM: readonly ScoringTierId[] = ['rare', 'veryrare', 'jackpot'];
 
 /** How one prompt judges the panel's answers, and which tiers break the calibration rules. */
 export function judgePanel(index: PromptIndex, answers: ReadonlyMap<string, readonly string[]>): PanelReport {
@@ -55,7 +55,7 @@ export function judgePanel(index: PromptIndex, answers: ReadonlyMap<string, read
   for (const row of rows) if (row.answer) hits.set(row.answer.id, [...(hits.get(row.answer.id) ?? []), row]);
   for (const group of hits.values()) {
     const { display, tier } = group[0]!.answer!;
-    if (!RARE.includes(tier)) continue;
+    if (!SELDOM.includes(tier)) continue;
     const early = [...new Set(group.filter((r) => r.position <= FIRST_ANSWERS).map((r) => r.persona))];
     const everyone = [...new Set(group.map((r) => r.persona))];
     if (early.length >= 2) violations.push({ rule: 'TOP5_TOO_RARE', display, tier, personas: early });

@@ -1,5 +1,6 @@
 import {
   dayLabel,
+  formatMoney,
   type PromptPublic,
   SCORING_TIER_IDS,
   type ScoringTierId,
@@ -87,11 +88,11 @@ export function AnswersDialog({ prompt, load, onClose }: AnswersDialogProps) {
         cell: (a) => (a.count === undefined ? '' : count(a.count)),
       });
     columns.push({
-      key: 'bps',
-      header: 'bps',
+      key: 'profit',
+      header: 'Profit',
       align: 'right',
-      width: '64px',
-      cell: (a) => <b className="results-bps">{a.bps}</b>,
+      width: '72px',
+      cell: (a) => <b className="results-profit">{formatMoney(a.profit)}</b>,
     });
     return columns;
   }, [counted]);

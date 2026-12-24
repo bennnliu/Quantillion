@@ -8,7 +8,7 @@ import {
 } from 'react';
 import { PaperSheet, Skyline } from '../../art';
 import {
-  averageBps,
+  averageProfit,
   type GameActions,
   type GameState,
   modeOf,
@@ -174,7 +174,7 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
                   done={game.run?.rounds.filter((r) => r.status === 'done').length ?? 0}
                   current={game.round + 1}
                   // The total moves when the verdict lands, not before.
-                  alpha={(game.run?.total ?? 0) - (game.animating ? (result?.bps ?? 0) : 0)}
+                  profit={(game.run?.total ?? 0) - (game.animating ? (result?.profit ?? 0) : 0)}
                   compact={compact}
                 />
               )}
@@ -195,7 +195,7 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
               revealIndex={revealIndex(game)}
               skipToken={game.skipToken}
               onRevealDone={actions.revealDone}
-              average={run ? averageBps(run) : null}
+              average={run ? averageProfit(run) : null}
               // For the moment a sheet is finished, like the count of the total.
               drawAverage={screen === 'results' && !game.alreadyPlayed}
               specimen={screen === 'landing' && dayId ? { dayId } : null}
@@ -231,7 +231,7 @@ export function Stage({ game, actions }: { game: GameState; actions: GameActions
               }
               label={prompt?.text ?? 'Your answer'}
               describedBy={playing ? STATUS_ID : undefined}
-              stamp={result ? { text: result.answer?.display ?? TIERS.none.name, bps: result.bps } : null}
+              stamp={result ? { text: result.answer?.display ?? TIERS.miss.name, profit: result.profit } : null}
               signal={game.nudge > 0 ? { token: game.nudge, kind: 'reject' } : null}
             />
           </div>

@@ -48,9 +48,9 @@ for (const blocked of [false, true]) {
           await page.reload();
           await game.running();
         }
-        const answer = realAnswer(await game.prompt.innerText(), 'darkpool');
+        const answer = realAnswer(await game.prompt.innerText(), 'veryrare');
         await game.say(answer);
-        await game.expectVerdict('Dark Pool', answer, 85);
+        await game.expectVerdict('Very rare', answer, 850);
         await game.advance();
       }
       await expect(game.complete).toBeVisible();
@@ -63,7 +63,9 @@ for (const blocked of [false, true]) {
       await page.keyboard.press('Escape');
       if (blocked) {
         await page.getByRole('button', { name: 'Copy result' }).click();
-        await expect(page.getByLabel('Copy this:')).toHaveValue(/^QUANTILLION No\. \d+\n595 bps · Arbitrageur\n▇{7}$/);
+        await expect(page.getByLabel('Copy this:')).toHaveValue(
+          /^QUANTILLION No\. \d+\n\$5,950 profit · Arbitrageur\n▇{7}$/,
+        );
       } else {
         await page.reload();
         await expect(game.complete).toBeVisible();

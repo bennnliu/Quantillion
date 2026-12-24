@@ -1,4 +1,4 @@
-import { dayLabel, sheetNoFor } from '@quantillion/shared';
+import { dayLabel, formatMoney, PROFIT_PER_FLOOR, sheetNoFor } from '@quantillion/shared';
 import { type CSSProperties, type ReactNode, useEffect, useState } from 'react';
 import { fields } from './noise';
 import { clamp, mulberry32, seedNumber } from './rng';
@@ -198,7 +198,9 @@ export function PaperSheet({ children, dayId, sheetLabel, clear, frame = true }:
                 {sheetLabel ??
                   (dayId ? `SHEET No. ${sheetNoFor(dayId)} · ${dayLabel(dayId)}` : 'SEVEN PLOTS, ONE SHEET')}
               </div>
-              <div style={{ padding: '0 8px', borderTop: `0.5px solid ${INK}` }}>SCALE 1 FLOOR = 5 bps</div>
+              <div style={{ padding: '0 8px', borderTop: `0.5px solid ${INK}` }}>
+                SCALE 1 FLOOR = {formatMoney(PROFIT_PER_FLOOR)}
+              </div>
             </div>
           </div>
         )}

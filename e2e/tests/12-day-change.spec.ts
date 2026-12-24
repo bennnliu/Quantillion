@@ -35,14 +35,14 @@ test('12c. a run in progress at midnight can be finished', async ({ page, game, 
   await game.running(5);
   await expect.poll(async () => (await game.session()).day.sheetNo, { timeout: 10_000 }).toBe(PINNED_SHEET + 1);
   await game.say('Mango');
-  await game.expectVerdict('Off-Index', 'Mango', 30);
+  await game.expectVerdict('Uncommon', 'Mango', 300);
   await game.advance();
   await game.running(6);
   await game.say('Seine');
-  await game.expectVerdict('Off-Index', 'Seine', 30);
+  await game.expectVerdict('Uncommon', 'Seine', 300);
   await game.advance();
   await expect(game.complete).toHaveText(sheet(PINNED_SHEET));
-  await expect(page.getByText('out of 700')).toBeVisible();
+  await expect(page.getByText('out of $7,000')).toBeVisible();
   // The new sheet is offered, or a reload brings it.
   await page.reload();
   await expect(game.startButton).toBeVisible();

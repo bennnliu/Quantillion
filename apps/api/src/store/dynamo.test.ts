@@ -70,12 +70,12 @@ describe('DynamoStore items', () => {
     expect((await item('G#g-ttl', 'META'))?.ttl).toBe(1000 + 400 * 86_400);
     await store.applyEffects([
       { type: 'tally', promptId: 'keys', answerId: 'a' },
-      { type: 'finish', dayId: '2027-05-05', total: 30 },
+      { type: 'finish', dayId: '2027-05-05', total: 300 },
     ]);
     const dayTtl = Date.UTC(2027, 4, 5) / 1000 + DAILY_RUN_TTL_S;
     expect(await item('TALLY#keys', 'A#a')).toEqual({ pk: 'TALLY#keys', sk: 'A#a', n: 1 });
     expect(await item('TALLY#keys', '#TOTAL')).toMatchObject({ n: 1 });
-    expect(await item('HIST#2027-05-05', 'B#030')).toMatchObject({ n: 1, ttl: dayTtl });
+    expect(await item('HIST#2027-05-05', 'B#0300')).toMatchObject({ n: 1, ttl: dayTtl });
     expect(await item('HIST#2027-05-05', '#TOTAL')).toMatchObject({ n: 1, ttl: dayTtl });
   });
 

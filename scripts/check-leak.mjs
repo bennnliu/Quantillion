@@ -66,11 +66,11 @@ export function checkLeak(root) {
 
   const bundle = JSON.parse(readFileSync(bundleFile, 'utf8'));
   const answers = bundle.prompts.flatMap((prompt) => prompt.answers);
-  const jackpots = answers.filter((a) => a.tier === 'fattail').map((a) => a.display);
+  const jackpots = answers.filter((a) => a.tier === 'jackpot').map((a) => a.display);
   // The default tier is what the compact "tail" of a prompt file expands to.
-  const tail = [...new Set(answers.filter((a) => a.tier === 'darkpool').map((a) => a.display))];
+  const tail = [...new Set(answers.filter((a) => a.tier === 'veryrare').map((a) => a.display))];
   if (jackpots.length === 0 || tail.length === 0)
-    return ['content bundle has no Fat Tail or tail answers to search for'];
+    return ['content bundle has no Jackpot or tail answers to search for'];
 
   const needles = [...new Set([...jackpots, ...sample(tail, TAIL_SAMPLE, String(bundle.version))])].map((display) => ({
     display,
@@ -105,11 +105,11 @@ function selfTest() {
     writeFileSync(full, text);
   };
   const answers = [
-    { display: 'Bhutanese ngultrum', tier: 'fattail' },
-    { display: 'Xi', tier: 'fattail' },
-    { display: 'Vanuatu vatu', tier: 'darkpool' },
-    { display: 'Samoan tālā', tier: 'darkpool' },
-    { display: 'Map', tier: 'darkpool' },
+    { display: 'Bhutanese ngultrum', tier: 'jackpot' },
+    { display: 'Xi', tier: 'jackpot' },
+    { display: 'Vanuatu vatu', tier: 'veryrare' },
+    { display: 'Samoan tālā', tier: 'veryrare' },
+    { display: 'Map', tier: 'veryrare' },
   ];
   const cleanJs = 'var Xi=new Map;const copy="tail risk, details";import("./chunk.js")';
   const cleanSource = "import { TIERS } from '@quantillion/shared';\nimport x from '../api/client';\n";

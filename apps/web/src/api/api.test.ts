@@ -140,7 +140,7 @@ describe('ApiClient', () => {
   });
 
   it('carries the snapshot of a round conflict', async () => {
-    const server = new FakeServer({ done: ['edge'] });
+    const server = new FakeServer({ done: ['rare'] });
     const client = new ApiClient(server);
     const { daily } = await client.session();
     const err = await client.startRound(daily!.runId, 4).catch((e: unknown) => e);

@@ -35,7 +35,7 @@ export interface StageMetrics {
   sky: { width: number; height: number; zoom: number };
 }
 
-/** The skyline draws at most 3.2 px per bps: from here on it is enlarged instead. */
+/** The skyline draws at most 0.32 px per dollar: from here on it is enlarged instead. */
 const DRAWING = { width: 1200, height: 490 };
 
 export function stageMetrics(width: number, height: number): StageMetrics {

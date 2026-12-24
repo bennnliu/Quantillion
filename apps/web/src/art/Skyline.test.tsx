@@ -10,7 +10,7 @@ const base: SkylineProps = {
       ? {
           index,
           state: 'built' as const,
-          tier: index ? ('edge' as const) : ('none' as const),
+          tier: index ? ('rare' as const) : ('miss' as const),
           seed: '1a2b3c4d',
           caption: index ? 'Tenge' : undefined,
         }
@@ -19,7 +19,7 @@ const base: SkylineProps = {
   size: 'full',
   revealIndex: null,
   skipToken: 0,
-  average: 30,
+  average: 300,
   reducedMotion: false,
 };
 beforeEach(() => {
@@ -43,17 +43,17 @@ afterEach(() => {
 it('describes the skyline in words', () => {
   render(<Skyline {...base} />);
   const label = screen.getByRole('img').getAttribute('aria-label')!;
-  expect(label).toContain('Prompt 1: 0 bps, No Fill');
-  expect(label).toContain('Prompt 2: 60 bps, Edge, Tenge');
+  expect(label).toContain('Prompt 1: $0, Miss');
+  expect(label).toContain('Prompt 2: $600, Rare, Tenge');
   expect(label).toContain('Prompt 3: in progress');
-  expect(label).toContain('Average 30 bps');
+  expect(label).toContain('Your average $300.');
 });
 
 it('stays under 900 elements with seven towers', () => {
   const towers = base.towers.map((t) => ({
     index: t.index,
     state: 'built' as const,
-    tier: 'fattail' as const,
+    tier: 'jackpot' as const,
     seed: `${t.index}abc`,
   }));
   const { container } = render(<Skyline {...base} towers={towers} />);
@@ -72,7 +72,7 @@ it('skips to the finished drawing, fires onRevealDone once and leaves no overrid
   rerender(<Skyline {...p} skipToken={2} />);
   expect(done).toHaveBeenCalledTimes(1);
   expect(built).not.toMatch(/stroke-dashoffset/);
-  expect(screen.getAllByText('60').length).toBeGreaterThan(1);
+  expect(screen.getAllByText('$600').length).toBeGreaterThan(1);
 });
 
 it('draws the average across once, without reporting a reveal', () => {
@@ -102,7 +102,7 @@ it('marks the specimen at every size', () => {
 
 it('hero can be skipped', () => {
   const done = vi.fn();
-  const p = { tier: 'fattail' as const, seed: 'abc', animate: true, onDone: done, reducedMotion: false, heightPx: 300 };
+  const p = { tier: 'jackpot' as const, seed: 'abc', animate: true, onDone: done, reducedMotion: false, heightPx: 300 };
   const { rerender } = render(<TowerHero {...p} skipToken={0} />);
   rerender(<TowerHero {...p} skipToken={1} />);
   expect(done).toHaveBeenCalledTimes(1);
@@ -111,19 +111,19 @@ it('hero can be skipped', () => {
 it('glyph is hidden from assistive tech unless titled', () => {
   const { container } = render(
     <>
-      <TierGlyph tier="edge" size={20} />
-      <TierGlyph tier="edge" size={20} title="Edge" />
+      <TierGlyph tier="rare" size={20} />
+      <TierGlyph tier="rare" size={20} title="Rare" />
     </>,
   );
   expect(container.querySelectorAll('[aria-hidden]').length).toBe(1);
-  expect(screen.getByRole('img', { name: 'Edge' })).toBeTruthy();
+  expect(screen.getByRole('img', { name: 'Rare' })).toBeTruthy();
 });
 
 it('says whose average the line is', () => {
   const { rerender } = render(<Skyline {...base} />);
-  expect(screen.getByText('YOUR AVG 30')).toBeTruthy();
+  expect(screen.getByText('YOUR AVG $300')).toBeTruthy();
   rerender(<Skyline {...base} size="compact" />);
-  expect(screen.getByText('AVG 30')).toBeTruthy();
+  expect(screen.getByText('AVG $300')).toBeTruthy();
 });
 
 it('draws and plays nothing while it is hidden', () => {

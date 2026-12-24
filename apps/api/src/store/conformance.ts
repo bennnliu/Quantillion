@@ -162,8 +162,8 @@ export function describeStoreConformance(name: string, getStore: () => Store): v
       it('buckets finished totals under unpadded keys', async () => {
         const dayId = '2027-03-01';
         const finish = (total: number): Effect => ({ type: 'finish', dayId, total });
-        await getStore().applyEffects([finish(0), finish(30), finish(30), finish(700)]);
-        expect(await getStore().getHistogram(dayId)).toEqual({ total: 4, buckets: { '0': 1, '30': 2, '700': 1 } });
+        await getStore().applyEffects([finish(0), finish(300), finish(300), finish(7000)]);
+        expect(await getStore().getHistogram(dayId)).toEqual({ total: 4, buckets: { '0': 1, '300': 2, '7000': 1 } });
       });
 
       it('loses no count under parallel writes', async () => {

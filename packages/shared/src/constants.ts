@@ -12,8 +12,10 @@ export const MAX_AMBIGUOUS_OPTIONS = 4;
 export const TALLY_MIN_SAMPLE = 50;
 /** A percentile is shown only when at least this many daily runs have finished that day. */
 export const PERCENTILE_MIN_SAMPLE = 100;
-export const MAX_BPS_PER_ROUND = 100;
-export const MAX_BPS = ROUNDS * MAX_BPS_PER_ROUND;
+export const MAX_PROFIT_PER_ROUND = 1_000;
+export const MAX_PROFIT = ROUNDS * MAX_PROFIT_PER_ROUND;
+/** Dollars per storey: the height of a tower is its profit. */
+export const PROFIT_PER_FLOOR = 50;
 export const TIME_ZONE = 'America/New_York';
 /** Your launch day (New York): it becomes Sheet No. 1. This is the only line to change for a launch. */
 const LAUNCH_DAY = '2026-12-24';

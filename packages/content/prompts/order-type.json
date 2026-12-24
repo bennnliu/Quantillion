@@ -20,22 +20,22 @@
     {
       "display": "Market order",
       "aliases": ["market", "mkt", "at market", "buy at market", "sell at market", "market buy", "market sell"],
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "Limit order",
       "aliases": ["limit", "lmt", "limit buy", "limit sell", "limits"],
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "Stop order",
       "aliases": ["stop", "stop loss", "stp", "stop market", "sl", "stop-loss order"],
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "Stop-limit order",
       "aliases": ["stop limit", "stop loss limit"],
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "Trailing stop",
@@ -48,27 +48,27 @@
         "trail",
         "trail stop"
       ],
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "Buy order",
       "aliases": ["buy", "purchase order", "buy long"],
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "Sell order",
       "aliases": ["sell"],
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "Fill or kill",
       "aliases": ["fok", "kill or fill"],
-      "tier": "crowded"
+      "tier": "popular"
     },
     {
       "display": "Iceberg order",
       "aliases": ["iceberg", "reserve", "reserve order"],
-      "tier": "crowded"
+      "tier": "popular"
     },
     {
       "display": "Good till cancelled",
@@ -82,32 +82,32 @@
         "good til cancel",
         "good until canceled"
       ],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Immediate or cancel",
       "aliases": ["ioc", "fill and kill", "fak"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Day order",
       "aliases": ["day", "good for day", "gfd", "good for the day", "today only", "day only"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "All or none",
       "aliases": ["aon"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Market on close",
       "aliases": ["moc", "at close"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Market on open",
       "aliases": ["moo"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "One cancels other",
@@ -119,274 +119,274 @@
         "one cancels the other order",
         "one cancels another"
       ],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "VWAP",
       "aliases": ["volume weighted average price"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "TWAP",
       "aliases": ["time weighted average price"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Good till date",
       "aliases": ["gtd", "good til date", "good till time", "good til time", "gtt"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Bracket order",
       "aliases": ["bracket", "bracket oco"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Conditional order",
       "aliases": ["conditional", "contingent order", "contingent", "alert order", "if then order"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Buy stop",
       "aliases": ["buy stop order", "stop entry"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Buy limit",
       "aliases": ["buy limit order"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Sell short",
       "aliases": ["short", "short sale", "short sell", "short order", "short selling", "shorting"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Buy to cover",
       "aliases": ["cover", "buy cover"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Take profit",
       "aliases": ["take-profit order", "tp", "profit target", "profit taker"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "Trailing stop limit",
       "aliases": ["trailing limit"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Limit on close",
       "aliases": ["loc", "close limit"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Limit on open",
       "aliases": ["loo"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "One triggers other",
       "aliases": ["oto", "one sends other", "oso", "one triggers another"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Market if touched",
       "aliases": ["mit"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Limit if touched",
       "aliases": ["lit"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Pegged order",
       "aliases": ["peg", "pegged"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Midpoint peg",
       "aliases": ["pegged to midpoint", "mid peg", "midpoint", "mid price"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Hidden order",
       "aliases": ["hidden", "non-displayed", "hidden limit"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Post-only",
       "aliases": ["maker only", "add liquidity only", "alo", "maker"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Reduce-only",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Participation of volume",
       "aliases": ["pov", "percentage of volume", "percent of volume", "participate", "participation"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Implementation shortfall",
       "aliases": ["is algo"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Basket order",
       "aliases": ["basket"],
-      "tier": "edge",
+      "tier": "rare",
       "noFuzzy": true
     },
     {
       "display": "At the open",
       "aliases": ["opg", "at the opening", "opening only"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "At the close",
       "aliases": ["closing order"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Extended hours order",
       "aliases": ["extended hours", "after hours", "pre-market"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Sell stop",
       "aliases": ["sell stop order"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Sell limit",
       "aliases": ["sell limit order"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Discretionary order",
       "aliases": ["discretionary", "d quote"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Scale order",
       "aliases": ["scale", "scale in", "scaled order", "ladder"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Block order",
       "aliases": ["block", "block trade", "block trade order"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Spread order",
       "aliases": ["spread", "combo", "combination order"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Request for quote",
       "aliases": ["rfq"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Buy to open",
       "aliases": ["bto"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Sell to open",
       "aliases": ["sto"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Buy to close",
       "aliases": ["btc"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Sell to close",
       "aliases": ["stc"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Fractional order",
       "aliases": ["fractional shares"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Guaranteed stop",
       "aliases": ["guaranteed stop loss", "gslo", "gsl"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Smart order routing",
       "aliases": ["smart routing", "sor"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Recurring order",
       "aliases": ["recurring buy", "recurring investment", "dollar cost averaging", "dca", "auto invest"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Sweep to fill",
       "aliases": ["sweep", "sweep order"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Pairs order",
       "aliases": ["pair trade", "pairs trade"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "24/7 order",
       "aliases": ["overnight order", "24/5 order"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Funari",
       "aliases": ["funari order", "funaris"],
-      "tier": "fattail",
+      "tier": "jackpot",
       "fact": "A Japanese order: a limit order that turns into a market-on-close order if it is still unfilled."
     },
     {
       "display": "Cross order",
       "aliases": ["cross", "crossing order"],
       "noFuzzy": true,
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Arrival price",
       "aliases": ["arrival"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Market to limit",
       "aliases": ["mtl"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Intermarket sweep order",
       "aliases": ["iso", "intermarket sweep"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Sniper",
       "aliases": ["sniper algo"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Good this week",
       "aliases": ["gtw", "good for week"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "Auction order",
       "aliases": ["auction", "at auction"],
-      "tier": "edge"
+      "tier": "rare"
     }
   ],
   "tail": [
@@ -442,5 +442,5 @@
     "At best order|at best"
   ],
   "ambiguous": [],
-  "notes": "Head ranked by how commonly broker platforms offer them. Fat Tail sources: https://www.interactivebrokers.com.au/en/trading/orders/funari.php https://help.tradestation.com/09_05/monex/eng/tradestationhelp/ob_definitions/place_funari_orders_jpeq.htm"
+  "notes": "Head ranked by how commonly broker platforms offer them. Jackpot sources: https://www.interactivebrokers.com.au/en/trading/orders/funari.php https://help.tradestation.com/09_05/monex/eng/tradestationhelp/ob_definitions/place_funari_orders_jpeq.htm"
 }

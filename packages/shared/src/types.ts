@@ -37,7 +37,7 @@ export interface TallyView {
 
 export interface RoundResult {
   tier: TierId;
-  bps: number;
+  profit: number;
   reason: 'accepted' | 'timeout';
   /** Canonical answer. null on timeout. fact is set only for the jackpot answer. */
   answer: { display: string; fact?: string } | null;
@@ -172,7 +172,7 @@ export type AnswerStatus = AnswerResponse['status'];
 export interface SheetAnswer {
   display: string;
   tier: ScoringTierId;
-  bps: number;
+  profit: number;
   /** Jackpot answer only. */
   fact?: string;
   /** Real tally. Present only when the sheet's total is present. */
@@ -185,7 +185,7 @@ export interface SheetAnswer {
 export interface SheetResponse {
   index: number;
   prompt: PromptPublic;
-  /** Sorted by tier (fattail first), then display A-Z. */
+  /** Sorted by tier (jackpot first), then display A-Z. */
   answers: SheetAnswer[];
   tierCounts: Record<ScoringTierId, number>;
   /** Daily players who completed this prompt. null below TALLY_MIN_SAMPLE. */

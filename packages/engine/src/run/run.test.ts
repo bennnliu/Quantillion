@@ -35,12 +35,12 @@ const DEADLINE = STARTS + cfg.roundMs;
 const LIMIT = DEADLINE + cfg.graceMs;
 
 const ANSWERS: PromptData['answers'] = [
-  { id: 'dollar', display: 'US dollar', aliases: ['buck'], tier: 'consensus' },
-  { id: 'zloty', display: 'Polish złoty', aliases: [], tier: 'edge' },
-  { id: 'krona', display: 'Swedish krona', aliases: [], tier: 'offindex' },
-  { id: 'krone', display: 'Danish krone', aliases: [], tier: 'offindex' },
-  { id: 'koruna', display: 'Czech koruna', aliases: [], tier: 'darkpool' },
-  { id: 'ouguiya', display: 'Mauritanian ouguiya', aliases: [], tier: 'fattail', fact: 'It divides into fifths.' },
+  { id: 'dollar', display: 'US dollar', aliases: ['buck'], tier: 'obvious' },
+  { id: 'zloty', display: 'Polish złoty', aliases: [], tier: 'rare' },
+  { id: 'krona', display: 'Swedish krona', aliases: [], tier: 'uncommon' },
+  { id: 'krone', display: 'Danish krone', aliases: [], tier: 'uncommon' },
+  { id: 'koruna', display: 'Czech koruna', aliases: [], tier: 'veryrare' },
+  { id: 'ouguiya', display: 'Mauritanian ouguiya', aliases: [], tier: 'jackpot', fact: 'It divides into fifths.' },
 ];
 const promptOf = (id: string): PromptData => ({
   id,
@@ -187,8 +187,8 @@ describe('settle', () => {
     expect(t.run).toMatchObject({ total: 0, updatedAt: LIMIT + 1, finishedAt: null });
     expect(t.run.rounds[0]).toMatchObject({ status: 'done', suggestion: null });
     expect(t.run.rounds[0]!.result).toEqual({
-      tier: 'none',
-      bps: 0,
+      tier: 'miss',
+      profit: 0,
       reason: 'timeout',
       answerId: null,
       display: null,
@@ -197,7 +197,7 @@ describe('settle', () => {
       viaSuggestion: false,
       elapsedMs: null,
       attempts: 1,
-      seed: hash8('p0:none'),
+      seed: hash8('p0:miss'),
       resolvedAt: DEADLINE,
     });
     expect(settle(t.run, LIMIT + 2, cfg)).toEqual({ run: t.run, effects: [], changed: false });
@@ -210,7 +210,7 @@ describe('settle', () => {
     expect(t.run.finishedAt).toBe(deadline);
     expect(t.effects).toEqual([
       { type: 'tally', promptId: 'p6', answerId: null },
-      { type: 'finish', dayId: '2027-01-15', total: 360 },
+      { type: 'finish', dayId: '2027-01-15', total: 3600 },
     ]);
     expect(settle(t.run, deadline + 86_400_001, cfg).changed).toBe(false);
   });
@@ -218,7 +218,7 @@ describe('settle', () => {
     const { run } = play(7);
     const t = settle(freeze({ ...run, finishedAt: null }), T0 * 2, cfg);
     expect(t.run).toEqual({ ...run, updatedAt: T0 * 2 });
-    expect(t.effects).toEqual([{ type: 'finish', dayId: '2027-01-15', total: 420 }]);
+    expect(t.effects).toEqual([{ type: 'finish', dayId: '2027-01-15', total: 4200 }]);
     expect(settle(t.run, T0 * 2, cfg).changed).toBe(false);
   });
   it('emits nothing for practice', () => {
@@ -231,10 +231,10 @@ describe('submitAnswer: accepting', () => {
     const t = send(opened(), { text: '  Buck ' }, STARTS + 1_234);
     expect(t.outcome).toEqual({ status: 'accepted' });
     expect(t.effects).toEqual([{ type: 'tally', promptId: 'p0', answerId: 'dollar' }]);
-    expect(t.run).toMatchObject({ total: 10, updatedAt: STARTS + 1_234, finishedAt: null, version: 1 });
+    expect(t.run).toMatchObject({ total: 100, updatedAt: STARTS + 1_234, finishedAt: null, version: 1 });
     expect(t.run.rounds[0]!.result).toEqual({
-      tier: 'consensus',
-      bps: 10,
+      tier: 'obvious',
+      profit: 100,
       reason: 'accepted',
       answerId: 'dollar',
       display: 'US dollar',
@@ -256,7 +256,7 @@ describe('submitAnswer: accepting', () => {
   ])('counts an answer %s', (_, now, elapsedMs) => {
     const t = send(opened(), { text: 'zloty' }, now);
     expect(t.outcome.status).toBe('accepted');
-    expect(t.run.rounds[0]!.result).toMatchObject({ bps: 60, elapsedMs, resolvedAt: now });
+    expect(t.run.rounds[0]!.result).toMatchObject({ profit: 600, elapsedMs, resolvedAt: now });
   });
   it('never scores 1 ms after the grace, settled or not', () => {
     const run = opened();
@@ -265,16 +265,16 @@ describe('submitAnswer: accepting', () => {
   });
   it('keeps the fact of the jackpot only', () => {
     expect(send(opened(), { text: 'ouguiya' }).run.rounds[0]!.result).toMatchObject({
-      bps: 100,
+      profit: 1000,
       fact: 'It divides into fifths.',
     });
   });
   it('finishes on round 7, with one tally per round and one finish', () => {
     const { run, effects } = play(7);
-    expect(run).toMatchObject({ total: 7 * TIERS.edge.bps, finishedAt: T0 + 6 * 60_000 + 4_000 });
+    expect(run).toMatchObject({ total: 7 * TIERS.rare.profit, finishedAt: T0 + 6 * 60_000 + 4_000 });
     expect(effects).toEqual([
       ...IDS.map((promptId) => ({ type: 'tally', promptId, answerId: 'zloty' })),
-      { type: 'finish', dayId: '2027-01-15', total: 420 },
+      { type: 'finish', dayId: '2027-01-15', total: 4200 },
     ]);
   });
   it('gives practice runs no tally and no finish', () => {
@@ -388,7 +388,7 @@ describe('attempt cap', () => {
   it('scores on the 40th attempt', () => {
     let run = opened();
     for (let i = 0; i < 39; i++) run = send(run, { text: 'moon' }).run;
-    expect(send(run, { text: 'zloty' }).run.rounds[0]!.result).toMatchObject({ bps: 60, attempts: 40 });
+    expect(send(run, { text: 'zloty' }).run.rounds[0]!.result).toMatchObject({ profit: 600, attempts: 40 });
   });
   it.each<[string, Partial<AnswerRequest>]>([
     ['a correct answer', { text: 'zloty' }],
@@ -423,7 +423,7 @@ describe('final', () => {
       status: 'done',
       suggestion: null,
       last: { outcome: { status: 'late' } },
-      result: { tier: 'none', bps: 0, reason: 'timeout', typed: null, attempts: 1, resolvedAt: DEADLINE + 200 },
+      result: { tier: 'miss', profit: 0, reason: 'timeout', typed: null, attempts: 1, resolvedAt: DEADLINE + 200 },
     });
     expect(t.effects.filter((e) => e.type === 'tally')).toEqual([{ type: 'tally', promptId: 'p0', answerId: null }]);
   });
@@ -493,7 +493,7 @@ describe('closeRound', () => {
     const at = T0 + 6 * 60_000;
     const t = closeRound(start(play(6).run, 6, at).run, 6, at + 5_000, cfg);
     expect(t.run.finishedAt).toBe(at + 5_000);
-    expect(t.effects.at(-1)).toEqual({ type: 'finish', dayId: '2027-01-15', total: 360 });
+    expect(t.effects.at(-1)).toEqual({ type: 'finish', dayId: '2027-01-15', total: 3600 });
   });
 });
 
@@ -512,8 +512,8 @@ describe('toSnapshot', () => {
     expect(at(play(7).run, T0)).toEqual(['finished', 7, null]);
   });
   it('sends rank only when finished', () => {
-    expect(toSnapshot(play(6).run, T0, extras)).toMatchObject({ rank: null, total: 360, finishedAt: null });
-    expect(toSnapshot(play(7).run, T0, extras)).toMatchObject({ rank: 'hunter', total: 420, serverNow: T0 });
+    expect(toSnapshot(play(6).run, T0, extras)).toMatchObject({ rank: null, total: 3600, finishedAt: null });
+    expect(toSnapshot(play(7).run, T0, extras)).toMatchObject({ rank: 'hunter', total: 4200, serverNow: T0 });
   });
   it('sends the open round, with the pending suggestion but not its answer id', () => {
     const s = toSnapshot(send(opened(), { text: 'typo zloty' }).run, STARTS, extras);
@@ -528,8 +528,8 @@ describe('toSnapshot', () => {
   it('sends an accepted and a missed result without internal fields', () => {
     const [hit] = toSnapshot(play(1, 'ouguiya').run, T0, extras).rounds;
     expect(hit!.result).toEqual({
-      tier: 'fattail',
-      bps: 100,
+      tier: 'jackpot',
+      profit: 1000,
       reason: 'accepted',
       answer: { display: 'Mauritanian ouguiya', fact: 'It divides into fifths.' },
       typed: 'ouguiya',
@@ -607,14 +607,14 @@ describe('toSnapshot', () => {
 
 describe('percentileOf', () => {
   it('counts strictly lower totals, comparing as numbers', () => {
-    expect(percentileOf(100, { total: 10, buckets: { '95': 2, '100': 3, '105': 1, '700': 4 } })).toEqual({
+    expect(percentileOf(1000, { total: 10, buckets: { '950': 2, '1000': 3, '1050': 1, '7000': 4 } })).toEqual({
       below: 2,
       sample: 10,
     });
     expect(percentileOf(0, { total: 4, buckets: { '0': 4 } })).toEqual({ below: 0, sample: 4 });
   });
   it('adds this run when the cached histogram does not have it yet', () => {
-    expect(percentileOf(420, { total: 0, buckets: {} })).toEqual({ below: 0, sample: 1 });
-    expect(percentileOf(420, { total: 100, buckets: { '10': 100 } })).toEqual({ below: 100, sample: 101 });
+    expect(percentileOf(4200, { total: 0, buckets: {} })).toEqual({ below: 0, sample: 1 });
+    expect(percentileOf(4200, { total: 100, buckets: { '100': 100 } })).toEqual({ below: 100, sample: 101 });
   });
 });

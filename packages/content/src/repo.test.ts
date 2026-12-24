@@ -64,20 +64,20 @@ describe('judgePanel', () => {
   const index = repo.index('fx-river')!;
   const at = (tier: string) => [...index.answers.values()].find((a) => a.tier === tier)!.display;
   it('accepts, rejects and applies both calibration rules', () => {
-    const rare = at('darkpool');
-    const edge = at('edge');
+    const veryRare = at('veryrare');
+    const rare = at('rare');
     const filler = ['zz1', 'zz2', 'zz3', 'zz4'];
     const r = judgePanel(
       index,
       new Map([
-        ['a', [rare, 'Nile', 'zz3', 'zz4', 'zz5', edge]],
-        ['b', [rare, 'Nile', ...filler, edge]],
-        ['c', ['Nile', ...filler, edge]],
+        ['a', [veryRare, 'Nile', 'zz3', 'zz4', 'zz5', rare]],
+        ['b', [veryRare, 'Nile', ...filler, rare]],
+        ['c', ['Nile', ...filler, rare]],
       ]),
     );
     expect(r.violations.map((v) => [v.rule, v.display])).toEqual([
-      ['TOP5_TOO_RARE', rare],
-      ['UNANIMOUS_TOO_RARE', edge],
+      ['TOP5_TOO_RARE', veryRare],
+      ['UNANIMOUS_TOO_RARE', rare],
     ]);
     expect(r.rejected.every((x) => x.kind === 'unknown')).toBe(true);
     expect(r.rejected).toHaveLength(11);

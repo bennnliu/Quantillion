@@ -1,3 +1,4 @@
+import { formatGain } from '@quantillion/shared';
 import { type Ref, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import './strip.css';
 import { isBlank } from '../state/blank';
@@ -13,7 +14,7 @@ export type StripMode =
   | 'ready'
   /** Round: Enter submits. */
   | 'live'
-  /** Clock at zero or order limit reached: read-only. */
+  /** Clock at zero or attempt limit reached: read-only. */
   | 'closed'
   /** Reveal: shows the stamped answer. */
   | 'stamped';
@@ -21,7 +22,7 @@ export type StripMode =
 export interface StripStamp {
   /** Canonical answer; shown in capitals. */
   text: string;
-  bps: number;
+  profit: number;
 }
 
 /** A one-shot reaction. Change `token` to play it. nudge: small shake. reject: shake, and the prompt glyph shows a cross. */
@@ -262,7 +263,7 @@ export function CommandStrip({
             <span className="q-strip__answer" data-long={stamp.text.length > 24 || undefined} title={stamp.text}>
               {stamp.text}
             </span>
-            <span className="q-strip__fill">+{stamp.bps} bps</span>
+            <span className="q-strip__profit">{formatGain(stamp.profit)}</span>
           </div>
         ) : null}
       </div>

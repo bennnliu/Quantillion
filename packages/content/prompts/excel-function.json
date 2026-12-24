@@ -22,800 +22,800 @@
   "answers": [
     {
       "display": "SUM",
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "VLOOKUP",
       "aliases": ["vertical lookup"],
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "IF",
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "AVERAGE",
       "aliases": ["mean", "avg"],
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "COUNT",
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "XLOOKUP",
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "SUMIF",
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "INDEX",
-      "tier": "consensus",
+      "tier": "obvious",
       "aliases": ["index match"]
     },
     {
       "display": "MAX",
       "aliases": ["maximum"],
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "MIN",
       "aliases": ["minimum"],
-      "tier": "consensus"
+      "tier": "obvious"
     },
     {
       "display": "INDIRECT",
-      "tier": "crowded"
+      "tier": "popular"
     },
     {
       "display": "OFFSET",
-      "tier": "crowded"
+      "tier": "popular"
     },
     {
       "display": "LAMBDA",
-      "tier": "crowded"
+      "tier": "popular"
     },
     {
       "display": "MATCH",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "HLOOKUP",
       "aliases": ["horizontal lookup"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "COUNTIF",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "SUMIFS",
-      "tier": "offindex",
+      "tier": "uncommon",
       "noFuzzy": true
     },
     {
       "display": "COUNTIFS",
-      "tier": "offindex",
+      "tier": "uncommon",
       "noFuzzy": true
     },
     {
       "display": "COUNTA",
-      "tier": "offindex",
+      "tier": "uncommon",
       "noFuzzy": true
     },
     {
       "display": "IFERROR",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "CONCATENATE",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "CONCAT",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "LEFT",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "RIGHT",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "MID",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "LEN",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "TRIM",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "AND",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "OR",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "NOT",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "ROUND",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "TODAY",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "NOW",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "DATE",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "SUMPRODUCT",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "NPV",
       "aliases": ["net present value"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "IRR",
       "aliases": ["internal rate of return"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "PMT",
       "aliases": ["payment"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "STDEV",
       "aliases": ["standard deviation", "std dev"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "MEDIAN",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "UPPER",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "LOWER",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "PROPER",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "TEXT",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "VALUE",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "FILTER",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "SORT",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "UNIQUE",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "LET",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "XMATCH",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "TEXTJOIN",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "ROUNDUP",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "ROUNDDOWN",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "ABS",
       "aliases": ["absolute value"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "RAND",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "RANDBETWEEN",
       "aliases": ["random between"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "AVERAGEIF",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "IFS",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "LOOKUP",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "CHOOSE",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "TRANSPOSE",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "FV",
       "aliases": ["future value"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "PV",
       "aliases": ["present value"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "MODE",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "FIND",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "SEARCH",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "SUBSTITUTE",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "YEAR",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "MONTH",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "DAY",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "POWER",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "SQRT",
       "aliases": ["square root"],
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "PRODUCT",
-      "tier": "offindex"
+      "tier": "uncommon"
     },
     {
       "display": "REPLACE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "SUBTOTAL",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "AGGREGATE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "LARGE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "SMALL",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "RANK",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "RANK.EQ",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "CORREL",
       "aliases": ["correlation"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "STDEV.P",
-      "tier": "edge",
+      "tier": "rare",
       "noFuzzy": true
     },
     {
       "display": "STDEV.S",
-      "tier": "edge",
+      "tier": "rare",
       "noFuzzy": true
     },
     {
       "display": "VAR",
       "aliases": ["variance"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "LN",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "LOG",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "LOG10",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "EXP",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "INT",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "MOD",
       "aliases": ["modulo", "modulus"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "CEILING",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "FLOOR",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "PI",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "EDATE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "EOMONTH",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "NETWORKDAYS",
       "aliases": ["network days"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "WORKDAY",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "WEEKDAY",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "WEEKNUM",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "DATEDIF",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "DATEVALUE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "HOUR",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "MINUTE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "SECOND",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "XIRR",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "XNPV",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "RATE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "NPER",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "IPMT",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "PPMT",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "ISBLANK",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "ISNUMBER",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "ISERROR",
-      "tier": "edge",
+      "tier": "rare",
       "noFuzzy": true
     },
     {
       "display": "ISNA",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "ISTEXT",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "IFNA",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "SWITCH",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "SEQUENCE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "SORTBY",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "RANDARRAY",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "VSTACK",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "HSTACK",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "TEXTSPLIT",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "TEXTBEFORE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "TEXTAFTER",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "GETPIVOTDATA",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "HYPERLINK",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "COLUMN",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "ROW",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "COLUMNS",
-      "tier": "edge",
+      "tier": "rare",
       "noFuzzy": true
     },
     {
       "display": "ROWS",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "ADDRESS",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "CHAR",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "CODE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "CLEAN",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "EXACT",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "REPT",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "COUNTBLANK",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "MAXIFS",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "MINIFS",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "NORM.DIST",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "NORM.INV",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "NORM.S.DIST",
-      "tier": "edge",
+      "tier": "rare",
       "noFuzzy": true
     },
     {
       "display": "NORM.S.INV",
-      "tier": "edge",
+      "tier": "rare",
       "noFuzzy": true
     },
     {
       "display": "FORECAST",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "TREND",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "SLOPE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "INTERCEPT",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "LINEST",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "QUARTILE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "PERCENTILE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "COVARIANCE.S",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "TRUE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "FALSE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "XOR",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "CONVERT",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "MIRR",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "SLN",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "DDB",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "DB",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "YIELD",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "PRICE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "DURATION",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "GROUPBY",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "PIVOTBY",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "MAP",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "REDUCE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "SCAN",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "BYROW",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "BYCOL",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "REGEXEXTRACT",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "IMAGE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "STOCKHISTORY",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "COPILOT",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "TIME",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "SIN",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "COS",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "TAN",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "DAYS",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "GCD",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "LCM",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "FREQUENCY",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "FACT",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "ROMAN",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "TRUNC",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "ODD",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "EVEN",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "SUMSQ",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "MROUND",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "QUOTIENT",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "RADIANS",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "BAHTTEXT",
       "aliases": ["baht text"],
-      "tier": "fattail",
+      "tier": "jackpot",
       "fact": "It spells out a number in Thai words and adds Baht, a built-in gift for writing cheques in Thailand."
     },
     {
@@ -833,7 +833,7 @@
     {
       "display": "AVERAGEIFS",
       "noFuzzy": true,
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "BESSELJ",
@@ -965,48 +965,48 @@
     },
     {
       "display": "COVAR",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "MMULT",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "COMBIN",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "DOLLAR",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "N",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "T",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "CELL",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "PY",
       "aliases": ["python"],
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "TRANSLATE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "WEBSERVICE",
-      "tier": "edge"
+      "tier": "rare"
     },
     {
       "display": "RSQ",
-      "tier": "edge"
+      "tier": "rare"
     }
   ],
   "tail": [
@@ -1277,5 +1277,5 @@
     "REGISTER.ID"
   ],
   "ambiguous": [],
-  "notes": "Names from Microsoft's function reference pages; head ranked by prominence in Microsoft's popular-function guidance and common spreadsheet use. Dotted and undotted compatibility twins (NORM.DIST/NORMDIST) normalise to one key and are one answer. Fat tail sources: https://support.microsoft.com/en-us/excel/functions/bahttext-function and https://help.libreoffice.org/latest/ar/text/scalc/01/func_bahttext.html"
+  "notes": "Names from Microsoft's function reference pages; head ranked by prominence in Microsoft's popular-function guidance and common spreadsheet use. Dotted and undotted compatibility twins (NORM.DIST/NORMDIST) normalise to one key and are one answer. Jackpot sources: https://support.microsoft.com/en-us/excel/functions/bahttext-function and https://help.libreoffice.org/latest/ar/text/scalc/01/func_bahttext.html"
 }

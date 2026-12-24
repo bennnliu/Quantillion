@@ -26,7 +26,7 @@ for (const { hero, ...viewport } of PHONES) {
   }) => {
     await page.setViewportSize(viewport);
     const scales: number[] = [];
-    for (const [round, tier] of (['darkpool', 'fattail'] as const).entries()) {
+    for (const [round, tier] of (['veryrare', 'jackpot'] as const).entries()) {
       await game.seed([FIXTURES[round]![tier]]);
       await page.goto('/');
       await expect(game.nextButton).toBeInViewport({ ratio: 1 });
@@ -39,7 +39,7 @@ for (const { hero, ...viewport } of PHONES) {
       expect(tower.bottom <= name.top + 1 || tower.right <= name.left, 'clear of the words').toBe(true);
       scales.push(tower.height);
     }
-    expect(scales[0], 'a Dark Pool and a Fat Tail share a scale').toBe(scales[1]);
+    expect(scales[0], 'Very rare and Jackpot share a scale').toBe(scales[1]);
   });
 }
 
@@ -50,7 +50,7 @@ for (const viewport of [
 ]) {
   test(`14. Next needs no scrolling at ${viewport.width} × ${viewport.height}`, async ({ page, game }) => {
     await page.setViewportSize(viewport);
-    for (const [round, tier] of (['consensus', 'fattail'] as const).entries()) {
+    for (const [round, tier] of (['obvious', 'jackpot'] as const).entries()) {
       await game.seed([FIXTURES[round]![tier]]);
       await page.goto('/');
       await expect(game.nextButton).toBeInViewport({ ratio: 1 });
@@ -64,11 +64,11 @@ for (const viewport of [
 }
 
 test('14. the skyline fills the sheet at 1440 × 900 during the reveal', async ({ page, game }) => {
-  await game.seed([FIXTURES[0]!.fattail]);
+  await game.seed([FIXTURES[0]!.jackpot]);
   await page.goto('/');
   await expect(game.nextButton).toBeVisible();
   const [sky, words] = [await box(page, '.stage-sky'), await box(page, '.rv-verdict')];
-  // 72 px of captions, 130 bps of drawing: 500 px make a jackpot 320 px tall.
+  // 72 px of captions, $1,300 of drawing: 500 px make a jackpot 320 px tall.
   expect(sky.height).toBeGreaterThanOrEqual(488);
   expect(words.bottom).toBeLessThanOrEqual(sky.top + 4);
 });

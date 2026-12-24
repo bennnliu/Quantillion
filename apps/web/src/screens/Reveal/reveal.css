@@ -48,7 +48,7 @@
   clip-path: inset(50%);
 }
 /* The score is said once, large, beside the name of its tier. */
-:root:has(.rv) .q-strip__fill {
+:root:has(.rv) .q-strip__profit {
   display: none;
 }
 
@@ -80,7 +80,7 @@
   border-top: 1px solid var(--rule);
   opacity: 0.7;
 }
-[data-tier="none"] .rv-reading__rule {
+[data-tier="miss"] .rv-reading__rule {
   border-top-style: dashed;
 }
 .rv-reading__tick {
@@ -112,7 +112,7 @@
   display: flex;
   align-items: baseline;
   white-space: nowrap;
-  font: 500 var(--fs-bps) / 1 var(--serif);
+  font: 500 var(--fs-profit) / 1 var(--serif);
   letter-spacing: -0.02em;
   font-variant-numeric: lining-nums tabular-nums;
   color: var(--ink);
@@ -134,12 +134,6 @@
   height: 0;
   overflow: hidden;
   visibility: hidden;
-}
-.rv-score__unit {
-  margin-left: 8px;
-  font: 400 14px / 1 var(--mono);
-  letter-spacing: 0;
-  color: var(--ink-2);
 }
 .rv-name {
   font: 500 34px / 38px var(--serif);
@@ -215,11 +209,14 @@
 }
 
 /* ---------- Tiers ---------- */
-.rv[data-tier="none"] .rv-score,
-.rv[data-tier="none"] .rv-score__plus {
+.rv[data-tier="miss"] .rv-score,
+.rv[data-tier="miss"] .rv-score__plus {
   color: var(--ink-3);
 }
-.rv[data-tier="fattail"] .rv-name {
+.rv[data-tier="miss"] .rv-count::after {
+  padding-left: 0;
+}
+.rv[data-tier="jackpot"] .rv-name {
   font-size: 42px;
   line-height: 42px;
 }
@@ -282,7 +279,8 @@
 }
 @media (min-width: 1000px) and (min-height: 800px) {
   .rv:not([data-compact]) {
-    --fs-bps: 76px;
+    /* "+$1,000" leaves the jackpot's line two rows. */
+    --fs-profit: clamp(62px, 5.2vw, 76px);
     --fs-verdict: 22px;
   }
   .rv:not([data-compact]) .rv-body {
@@ -292,10 +290,10 @@
     font-size: 44px;
     line-height: 46px;
   }
-  .rv[data-tier="fattail"]:not([data-compact]) .rv-name {
+  .rv[data-tier="jackpot"]:not([data-compact]) .rv-name {
     font-size: 52px;
   }
-  .rv[data-tier="fattail"]:not([data-compact]) .rv-line {
+  .rv[data-tier="jackpot"]:not([data-compact]) .rv-line {
     --fs-verdict: 19px;
   }
 }
@@ -332,7 +330,7 @@
 }
 /* And low as well: the jackpot's fact says more than its line, and the count can wait for the results. */
 @media (max-width: 999.98px) and (max-height: 799.98px) {
-  .rv[data-tier="fattail"]:not([data-compact]) :is(.rv-line, .rv-tally) {
+  .rv[data-tier="jackpot"]:not([data-compact]) :is(.rv-line, .rv-tally) {
     display: none;
   }
 }
@@ -365,7 +363,8 @@
   grid-template-columns: minmax(0, 1fr) auto;
   grid-auto-rows: max-content;
   column-gap: 12px;
-  padding: 2px 0 8px;
+  /* The dollar sign rises above the figures: keep it off the scale. */
+  padding: 8px 0;
 }
 .rv[data-compact] .rv-verdict {
   display: contents;
@@ -380,7 +379,7 @@
   line-height: 42px;
   white-space: nowrap;
 }
-.rv[data-compact][data-tier="fattail"] .rv-name {
+.rv[data-compact][data-tier="jackpot"] .rv-name {
   font-size: 40px;
 }
 .rv[data-compact] .rv-score {
@@ -388,10 +387,6 @@
   align-self: end;
   font-size: 42px;
   line-height: 42px;
-}
-.rv[data-compact] .rv-score__unit {
-  margin-left: 5px;
-  font-size: 13px;
 }
 .rv[data-compact] .rv-line {
   --fs-verdict: 18px;
@@ -435,13 +430,13 @@
 }
 /* The narrowest: the fact takes a line more, and says more than the jackpot's line. */
 @media (max-width: 359.98px) {
-  .rv[data-compact][data-tier="fattail"] .rv-line {
+  .rv[data-compact][data-tier="jackpot"] .rv-line {
     display: none;
   }
   .rv[data-compact] .rv-name {
     font-size: 26px;
   }
-  .rv[data-compact][data-tier="fattail"] .rv-name {
+  .rv[data-compact][data-tier="jackpot"] .rv-name {
     font-size: 36px;
   }
 }

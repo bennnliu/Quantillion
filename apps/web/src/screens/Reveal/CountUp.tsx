@@ -1,36 +1,36 @@
-import { TIERS, type TierId } from '@quantillion/shared';
+import { formatMoney, PROFIT_PER_FLOOR, TIERS, type TierId } from '@quantillion/shared';
 import { useLayoutEffect, useRef } from 'react';
 import { span } from '../../art';
 import { beatsOf, climb } from './verdict';
 
-/** The score, climbing in fives (one storey each) while the tower goes up. Written straight to the DOM. */
+/** The profit, climbing one storey ($50) at a time while the tower goes up. Written straight to the DOM. */
 export function CountUp({ tier, playing }: { tier: TierId; playing: boolean }) {
   const node = useRef<HTMLSpanElement>(null);
-  const { bps } = TIERS[tier];
+  const { profit } = TIERS[tier];
   useLayoutEffect(() => {
     const el = node.current;
-    if (!playing || !el || bps === 0) return;
+    if (!playing || !el || profit === 0) return;
     const { countA, countB } = beatsOf(tier);
     let start = -1;
     let frame = 0;
     const step = (now: number) => {
       if (start < 0) start = now;
       const q = climb(span(now - start, countA, countB));
-      el.textContent = String(q >= 1 ? bps : Math.floor((q * bps) / 5) * 5);
+      el.textContent = formatMoney(q >= 1 ? profit : Math.floor((q * profit) / PROFIT_PER_FLOOR) * PROFIT_PER_FLOOR);
       if (q < 1) frame = requestAnimationFrame(step);
     };
-    el.textContent = '0';
+    el.textContent = formatMoney(0);
     frame = requestAnimationFrame(step);
     return () => {
       cancelAnimationFrame(frame);
-      el.textContent = String(bps);
+      el.textContent = formatMoney(profit);
     };
-  }, [playing, tier, bps]);
+  }, [playing, tier, profit]);
   return (
     // The final number, invisible, holds the width from the start: nothing beside it moves.
-    <span className="rv-count" data-final={bps}>
-      <span className="rv-score__plus">+</span>
-      <span ref={node}>{bps}</span>
+    <span className="rv-count" data-final={formatMoney(profit)}>
+      {profit > 0 ? <span className="rv-score__plus">+</span> : null}
+      <span ref={node}>{formatMoney(profit)}</span>
     </span>
   );
 }

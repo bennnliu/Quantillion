@@ -18,7 +18,7 @@ function expand(json: unknown): PromptData {
   });
   const answers = [...file.answers, ...tail].map((a) => ({
     id: slugify(a.display),
-    tier: 'darkpool',
+    tier: 'veryrare',
     ...a,
     aliases: a.aliases ?? [],
   })) as AnswerData[];
@@ -49,7 +49,7 @@ function run(fixture: Fixture, text: string, allowFuzzy = true): string {
 }
 
 function answer(display: string, extra: Partial<AnswerData> = {}): AnswerData {
-  return { id: slugify(display) || 'x', display, aliases: [], tier: 'darkpool', ...extra };
+  return { id: slugify(display) || 'x', display, aliases: [], tier: 'veryrare', ...extra };
 }
 
 function prompt(answers: AnswerData[], extra: Partial<PromptData> = {}): PromptData {
@@ -620,7 +620,7 @@ describe.each(fixtures)('properties of %s', (f) => {
   });
 
   it('never names the jackpot or a wrong answer for a one-letter typo', () => {
-    const jackpot = prompts[f].answers.find((a) => a.tier === 'fattail')!;
+    const jackpot = prompts[f].answers.find((a) => a.tier === 'jackpot')!;
     for (const { a, text } of names) {
       const key = normalize(text);
       for (let i = 1; i < key.length; i++) {
