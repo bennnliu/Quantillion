@@ -1,5 +1,19 @@
 import { describe, expect, it } from 'vitest';
-import { AnswerRequestSchema, PromptFileSchema, RANKS, SCORING_TIER_IDS, TIERS, TIER_IDS, dayIdFor, dayLabel, hash8, nextResetAt, rankFor, sheetNoFor, slugify } from './index';
+import {
+  AnswerRequestSchema,
+  PromptFileSchema,
+  RANKS,
+  SCORING_TIER_IDS,
+  TIERS,
+  TIER_IDS,
+  dayIdFor,
+  dayLabel,
+  hash8,
+  nextResetAt,
+  rankFor,
+  sheetNoFor,
+  slugify,
+} from './index';
 
 describe('tiers and ranks', () => {
   it('has seven tiers with the agreed points and floors of 5 bps', () => {
@@ -62,18 +76,32 @@ describe('slug and schemas', () => {
     expect(AnswerRequestSchema.safeParse({ text: 'vanna', attemptId: 'abcdefgh' }).success).toBe(true);
     expect(AnswerRequestSchema.safeParse({ text: '  ', attemptId: 'abcdefgh' }).success).toBe(false);
     expect(AnswerRequestSchema.safeParse({ text: '', attemptId: 'abcdefgh', final: true }).success).toBe(true);
-    expect(AnswerRequestSchema.safeParse({ text: '', attemptId: 'abcdefgh', suggestionId: 'sg_12345678' }).success).toBe(true);
+    expect(
+      AnswerRequestSchema.safeParse({ text: '', attemptId: 'abcdefgh', suggestionId: 'sg_12345678' }).success,
+    ).toBe(true);
     expect(AnswerRequestSchema.safeParse({ text: 'x'.repeat(61), attemptId: 'abcdefgh' }).success).toBe(false);
     expect(AnswerRequestSchema.safeParse({ text: 'x', attemptId: 'abcdefgh', extra: 1 }).success).toBe(false);
   });
   it('validates a prompt file and applies defaults', () => {
     const answers = Array.from({ length: 12 }, (_, i) => ({ display: `Answer ${i}` }));
     const r = PromptFileSchema.safeParse({
-      id: 'currency', slot: 1, text: 'Name a currency in circulation.', label: 'Currency', category: 'World markets',
-      scope: 'National and supranational currencies in ISO 4217.', asOf: '2026-11-30', difficulty: 1, target: 150,
-      sources: ['https://www.six-group.com/'], answers,
+      id: 'currency',
+      slot: 1,
+      text: 'Name a currency in circulation.',
+      label: 'Currency',
+      category: 'World markets',
+      scope: 'National and supranational currencies in ISO 4217.',
+      asOf: '2026-11-30',
+      difficulty: 1,
+      target: 150,
+      sources: ['https://www.six-group.com/'],
+      answers,
     });
     expect(r.success).toBe(true);
-    if (r.success) { expect(r.data.tail).toEqual([]); expect(r.data.strip.suffix).toEqual([]); expect(r.data.answers[0]!.aliases).toEqual([]); }
+    if (r.success) {
+      expect(r.data.tail).toEqual([]);
+      expect(r.data.strip.suffix).toEqual([]);
+      expect(r.data.answers[0]!.aliases).toEqual([]);
+    }
   });
 });

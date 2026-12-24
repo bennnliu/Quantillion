@@ -73,7 +73,6 @@
   top: calc(50% - 13px);
   left: 0;
   max-width: none;
-  mix-blend-mode: multiply;
 }
 .rv-reading__rule {
   position: absolute;
@@ -481,9 +480,45 @@
     align-self: center;
   }
 }
-/* A window this low is a zoomed page: everything flows, nothing is pinned. */
+/*
+ * A window this low is a zoomed page. Score, tier and Next come first and need no scrolling; the tower, the line and the
+ * notes follow. Nothing is pinned.
+ */
 @media (max-height: 339.98px) {
+  .rv[data-compact] {
+    grid-template: "name score" auto "next next" auto "hero hero" auto / minmax(0, 1fr) auto;
+    grid-auto-rows: max-content;
+    column-gap: 12px;
+    padding-block: 6px 12px;
+  }
+  .rv[data-compact] .rv-body {
+    display: contents;
+  }
+  .rv[data-compact] .rv-name {
+    grid-area: name;
+  }
+  .rv[data-compact] .rv-score {
+    grid-area: score;
+  }
+  .rv[data-compact] .rv-hero {
+    height: var(--rv-hero);
+  }
   .rv[data-compact] .rv-next {
     position: relative;
+  }
+  .rv[data-compact] .rv-fact {
+    margin-top: 12px;
+  }
+}
+@media (min-width: 560px) and (max-height: 339.98px) {
+  .rv[data-compact] {
+    grid-template: "hero name score" auto "hero next next" auto / minmax(0, 5fr) minmax(0, 6fr) auto;
+  }
+  .rv[data-compact] .rv-hero {
+    /* Beside all the words, however many rows they take. */
+    grid-row-end: span 6;
+  }
+  .rv[data-compact] :is(.rv-verdict > .rv-line, .rv-verdict > .rv-note, .rv-notes) {
+    grid-column: 2 / -1;
   }
 }

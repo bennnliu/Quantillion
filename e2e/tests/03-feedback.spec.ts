@@ -63,7 +63,7 @@ test('3e. suggestion: Esc dismisses it, the Confirm button accepts it', async ({
   await expect(game.input).toHaveValue('Purpel');
   await game.say('Magneta');
   await expect(game.status('Did you mean Magenta?')).toBeVisible();
-  await page.keyboard.press('Tab');
+  // One Tab: the box's own key is not in the way.
   await page.keyboard.press('Tab');
   await expect(confirm).toBeFocused();
   await confirm.click();
@@ -116,7 +116,8 @@ test('3i. an empty box sends nothing; 60 characters is the limit', async ({ page
   await expect(game.input).toHaveValue('w'.repeat(60));
   expect(requests).toHaveLength(0);
   await page.keyboard.press('Enter');
-  await expect(game.status(`“${'w'.repeat(60)}” is not on this sheet. Try another.`)).toBeVisible();
+  // The message shows the start of it: a long quote must not push the words away.
+  await expect(game.status(`“${'w'.repeat(31)}…” is not on this sheet. Try another.`)).toBeVisible();
   // Markup is text.
   await game.say('<b>red</b>&amp;');
   await expect(game.status('“<b>red</b>&amp;” is not on this sheet.')).toBeVisible();

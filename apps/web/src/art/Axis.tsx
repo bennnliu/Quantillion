@@ -10,7 +10,7 @@ const n2 = (v: number) => v.toFixed(2);
 /** Label heights beside the axis: one per level, then the average tag. They never touch and never pass zero. */
 export function axisLabels(l: SkylineLayout, average: number | null): number[] {
   const yOf = (b: number) => l.groundY - b * l.u;
-  const items = LEVELS.map((t) => ({ y: yOf(t.bps), gap: l.size === 'full' ? 14.5 : 12.5 }));
+  const items = LEVELS.map((t) => ({ y: yOf(t.bps), gap: l.size === 'full' ? 14.5 : l.type === 13 ? 13.5 : 12.5 }));
   if (average !== null) items.push({ y: yOf(average), gap: l.size === 'full' ? 20 : 17 });
   return spreadAbove(items, { y: l.groundY, gap: 12 });
 }
@@ -38,7 +38,7 @@ export function Axis({
     LEVELS.map((t, i) => `M${x + 4} ${n2(yOf(t.bps))}L${tx - 5} ${n2(ys[i]!)}`).join('');
   const moved = LEVELS.some((_, i) => Math.abs(now[i]! - was[i]!) > 0.5);
   return (
-    <g fontFamily={MONO} fontSize={full ? 13 : 11}>
+    <g fontFamily={MONO} fontSize={l.type}>
       <path d={`M${x} ${l.groundY + 8}V${yOf(100) - 14}`} stroke={RULE} strokeWidth={1} />
       <path
         d={LEVELS.map((t) => `M${l.left - 6} ${n2(yOf(t.bps))}H${x}`).join('')}
@@ -110,12 +110,12 @@ export function AverageLine({
   const right = l.w - 1;
   // Whose average it is has to be said: a bare number reads as other players' result.
   const words = `${full ? 'YOUR AVG' : 'AVG'} ${Math.round(average)}`;
-  const wide = words.length * (full ? 7.2 : 6.6);
+  const wide = words.length * l.type * 0.6;
   const d = lineAround(l.left - 6, x, y, avoid)
     .map(([a, b]) => `M${n2(a)} ${n2(y)}H${n2(b)}`)
     .join('');
   return (
-    <g fontFamily={MONO} fontSize={full ? 12 : 11} fontWeight={600} fill="#FFFDF8">
+    <g fontFamily={MONO} fontSize={l.type} fontWeight={600} fill="#FFFDF8">
       <path
         d={d}
         stroke={AMBER_INK}
@@ -134,7 +134,7 @@ export function AverageLine({
           }
           fill={AMBER_INK}
         />
-        <text x={full ? tx : tx - 1} y={tagY + 3.9}>
+        <text x={full ? tx : tx - 1} y={tagY + 4.3}>
           {words}
         </text>
       </g>

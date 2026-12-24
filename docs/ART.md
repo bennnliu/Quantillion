@@ -47,3 +47,11 @@ The Fat Tail sky may reach 48 px above the `Skyline` box. Leave that space free 
 `node scripts/art-shots.mjs` starts Vite on port 5201 and writes every picture to `artifacts/art/`. Add part of a name to take only some: `node scripts/art-shots.mjs hero- zoom`.
 
 Views in `art-lab.html`: `?view=tiers`, `skyline&set=a|b|c|d|e` (d: low average, e: Fat Tail on plot 7; add `&sweep` for the average line), `hero&tier=`, `motion&tier=` (add `&t=900` to freeze a frame, `&hero` for the phone version, `&reduced`), `sizes`, `landing`, `paper`.
+
+## Keeping the reveal smooth
+
+Without a graphics processor, every blend mode, mask or canvas that the browser has to compose costs a pass over the whole window on every frame. So:
+
+- `PaperSheet` is one opaque layer. Its clouds and grain are images, never a `<canvas>`, so masks and blending are worked out once.
+- `Skyline` holds the finished towers on one canvas that is not repainted during a reveal; only its opacity changes. The new tower has a canvas of its own, as large as its paint can reach (`towerArea`).
+- Paint is mixed with the paper colour in the bitmap. Do not add `mix-blend-mode`, `mask-image` or `filter` to anything that shows during a reveal.

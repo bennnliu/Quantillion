@@ -28,6 +28,11 @@
     stroke: var(--ink);
     stroke-width: 1.4;
   }
+  @media (forced-colors: active) {
+    .q-header__glyph {
+      stroke: CanvasText;
+    }
+  }
   .q-header__sheet {
     margin-left: auto;
     min-width: 0;

@@ -1,4 +1,5 @@
 import { isAnswer, recordRequests } from '../helpers/game';
+import { PINNED_NOW } from '../helpers/server';
 import { expect, test } from '../helpers/test';
 
 test('7a. dropped answer requests are retried with the same attempt id', async ({ page, game, problems }) => {
@@ -51,7 +52,7 @@ test('7d. a failed start says so in place, and the next try works', async ({ pag
   await game.openLanding();
   const fail = () =>
     page.route('**/api/runs**', (route) =>
-      route.fulfill({ status: 500, json: { error: { code: 'INTERNAL', message: 'x' }, serverNow: Date.now() } }),
+      route.fulfill({ status: 500, json: { error: { code: 'INTERNAL', message: 'x' }, serverNow: PINNED_NOW } }),
     );
   const message = page.getByRole('alert').filter({ hasText: /^Couldn[’']t open the prompt\. Try again\.$/ });
   await fail();
@@ -65,7 +66,7 @@ test('7d. a failed start says so in place, and the next try works', async ({ pag
 
   await expect(game.nextButton).toBeFocused();
   await page.route('**/start', (route) =>
-    route.fulfill({ status: 500, json: { error: { code: 'INTERNAL', message: 'x' }, serverNow: Date.now() } }),
+    route.fulfill({ status: 500, json: { error: { code: 'INTERNAL', message: 'x' }, serverNow: PINNED_NOW } }),
   );
   await expect(async () => {
     await page.keyboard.press('Enter');
@@ -85,7 +86,7 @@ test('7e. a 401 in the middle of a round is repaired silently', async ({ page, g
   await page.route('**/answer', (route) => {
     if (refused) return route.continue();
     refused = true;
-    return route.fulfill({ status: 401, json: { error: { code: 'NO_SESSION', message: 'x' }, serverNow: Date.now() } });
+    return route.fulfill({ status: 401, json: { error: { code: 'NO_SESSION', message: 'x' }, serverNow: PINNED_NOW } });
   });
   await game.say('Red');
   await game.expectVerdict('Consensus', 'Red', 10);

@@ -26,14 +26,17 @@ async function open({ sandboxed, viewport = { width: 1280, height: 800 } }) {
   const problems = [];
   const page = await context.newPage();
   // Chromium's own notes that a sandboxed frame refused focus or the clipboard: the refusals under test.
-  const expected = sandboxed ? /^Permissions policy violation: (focus-without-user-activation|The Clipboard API)/ : /(?!)/;
+  const expected = sandboxed
+    ? /^Permissions policy violation: (focus-without-user-activation|The Clipboard API)/
+    : /(?!)/;
   page.on('console', (m) => {
     if (['error', 'warning'].includes(m.type()) && !expected.test(m.text())) problems.push(`console: ${m.text()}`);
   });
   page.on('pageerror', (e) => problems.push(`pageerror: ${e.message}`));
   context.on('request', (r) => {
     const url = r.url();
-    if (!url.startsWith('file:') && !url.startsWith('data:') && !url.startsWith('blob:')) problems.push(`request: ${url}`);
+    if (!url.startsWith('file:') && !url.startsWith('data:') && !url.startsWith('blob:'))
+      problems.push(`request: ${url}`);
   });
   if (!sandboxed) {
     await page.goto(pathToFileURL(file).href);
@@ -101,7 +104,9 @@ async function fullRun(name, sandboxed, { reload = false } = {}) {
       await app.locator('body').getByText(/./).first().waitFor();
       await page.waitForTimeout(800);
       await page.screenshot({ path: join(shots, `${name}-resumed.png`) });
-      console.log(`${name}: after reload: ${(await app.locator('body').innerText()).replace(/\s+/g, ' ').slice(0, 200)}`);
+      console.log(
+        `${name}: after reload: ${(await app.locator('body').innerText()).replace(/\s+/g, ' ').slice(0, 200)}`,
+      );
       const start = app.getByRole('button', { name: /Break ground|Resume|Next|Continue/i }).first();
       await start.click();
       continue;

@@ -1,7 +1,7 @@
 import { TIERS, type TierId } from '@quantillion/shared';
 import { memo, useMemo } from 'react';
 import type { TowerGeometry } from './geometry';
-import { type LabelPlace, type LabelSize, nameSize } from './labels';
+import { type LabelPlace, type LabelSize, NAME_SIZE } from './labels';
 import { Pen, type LineClass } from './pen';
 import { mulberry32, range } from './rng';
 import { inkWindow, T } from './timeline';
@@ -117,7 +117,7 @@ export function RoofLabel({ g, size, at }: { g: TowerGeometry; size: LabelSize; 
           y={at.y}
           textAnchor={at.anchor}
           fontFamily={MONO}
-          fontSize={12}
+          fontSize={at.big}
           fontWeight={600}
           fill={def.ink}
           {...halo}
@@ -152,7 +152,7 @@ export function RoofLabel({ g, size, at }: { g: TowerGeometry; size: LabelSize; 
           <g transform="rotate(-1.2)" textAnchor="middle">
             <path d="M-20 -21V-3M20 -21V-2" stroke={INK2} strokeWidth={0.9} />
             <rect x={-31} y={-40} width={62} height={19} fill={PAPER} stroke={def.ink} strokeWidth={1} />
-            <text y={-26.6} fontFamily={MONO} fontSize={11} fontWeight={600} fill={def.ink}>
+            <text y={-26} fontFamily={MONO} fontSize={13} fontWeight={600} fill={def.ink}>
               {def.name}
             </text>
           </g>
@@ -163,7 +163,7 @@ export function RoofLabel({ g, size, at }: { g: TowerGeometry; size: LabelSize; 
             x={at.x}
             y={at.y - (lines - 1 - i) * at.line}
             fontFamily={MONO}
-            fontSize={nameSize(g, size)}
+            fontSize={NAME_SIZE}
             fontWeight={600}
             fill={ft ? '#54298C' : def.ink}
             {...halo}
@@ -208,10 +208,10 @@ export function Bubble({
         />
       )}
       <text
-        y={r > 9 ? 4 : 3.8}
+        y={r > 9 ? 4.5 : 3.8}
         textAnchor="middle"
         fontFamily={MONO}
-        fontSize={r > 9 ? 12 : 11}
+        fontSize={r > 9 ? 13 : 11}
         fontWeight={600}
         fill={mode === 'active' ? '#FFFDF8' : mode === 'built' ? INK : '#5B6B82'}
       >

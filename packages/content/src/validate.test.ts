@@ -77,6 +77,11 @@ describe('expand', () => {
 });
 
 describe('validatePrompt', () => {
+  it('limits the scope line to 95 characters', () => {
+    expect(codes(edit((f) => (f.scope = 'x'.repeat(95))))).toEqual([]);
+    expect(codes(edit((f) => (f.scope = 'x'.repeat(96))))).toEqual(['error SCOPE_TOO_LONG']);
+  });
+
   it('accepts a valid file without any issue', () => {
     expect(validatePrompt('currency', valid()).issues).toEqual([]);
   });

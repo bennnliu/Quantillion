@@ -86,10 +86,12 @@ export function roundRoutes(deps: AppDeps, service: Service, guests: Guests): Ho
       const [runId, n] = [runIdParam(c), roundParam(c)];
       await readBody(c, EmptyBodySchema);
       const now = deps.now();
-      return c.json(await advance(guestId, runId, now, (run) => {
+      return c.json(
+        await advance(guestId, runId, now, (run) => {
           refuseEarly(run, n, now);
           return closeRound(run, n, now, config);
-        }));
+        }),
+      );
     })
     .get('/runs/:runId/rounds/:n/sheet', async (c) => {
       const guestId = await guests.require(c);

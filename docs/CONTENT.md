@@ -39,8 +39,8 @@ Answers stay on the server. Never import a prompt file or the bundle into the we
 ```
 
 - `tail` is shorthand for Dark Pool answers: the display name, then aliases, separated by `|`.
-- `scope` is one plain line of at most 95 characters. Longer lines are cut off on a phone with the keyboard open.
-- `strip` lists words that are optional across the prompt, such as "capital" in hedge fund names.
+- `scope` is one plain line of at most 95 characters. Longer lines are cut off on a phone with the keyboard open, so the check refuses them.
+- `strip` lists words that are optional across the prompt: `prefix` at the start of an answer, `suffix` at the end, such as "capital" in hedge fund names. The entry `{country}` stands for every country, nationality and city state, so `"prefix": ["{country}"]` makes "Japanese CPI" count as "CPI". It is the only placeholder.
 - `ambiguous` makes the game ask which answer the player meant. Players see at most 4 options, so list the best known. It may never list the jackpot.
 - `noFuzzy: true` turns off typo suggestions for an answer that is easily confused with another real one.
 
@@ -61,7 +61,21 @@ A household name should never sit in the tail. A bare name shared by several ans
 
 ## How matching works
 
-Matching ignores case, accents, punctuation, spacing, a leading "the" and simple plurals, so do not add aliases that differ only in those. Do add tickers, acronyms, former names and short forms. Two names for one thing are one answer with an alias, never two answers. A name can belong to only one answer. An exact name always beats a typo match. Near misses of longer names produce a suggestion, and near misses of the jackpot never reveal it.
+A text is read from the most literal wording to the loosest. The first reading that a listed name shares wins, so an exact name always beats a shortened one, and a shortened one always beats a typo.
+
+1. **As typed.** Case, accents, punctuation, spacing and a leading "the" never matter. Signs count only inside a name: C++, F#, A*.
+2. **Small grammar undone.** A leading "a" or "an", a possessive "'s", a plural on the last word.
+3. **Optional words removed.** The prompt's `strip` words go from the start and end, fewest first. Several can go in a row ("Co., Ltd.").
+4. **Typos.** The player is asked "Did you mean…?" and nothing scores until they confirm.
+
+Rules that keep a wrong answer from scoring:
+
+- What is left after removing words must still name something. "Bank bond" makes "bank" match nothing, because "bank" is a common word. The same goes for a country that only an alias mentions ("Japan bond"). An alias that says exactly "bank" does count, so do not write one unless the bare word is a real answer.
+- When two answers share a shortened form, it matches neither, and the check warns with `DERIVED_KEY_DROPPED`. Give the form to the best-known answer as an alias, or add an `ambiguous` entry.
+- Typos are suggested from 5 letters, with the same first letter and one edit, or two edits from 9 letters. At 8 letters two edits are allowed when only one answer fits and the first two letters agree. Everyday words, countries, cities and texts with digits are never read as typos.
+- A near miss of the jackpot only says "Close. Check the spelling".
+
+What this means for a list: leave out aliases that differ only in case, accents, punctuation, spacing or a simple plural. Do add tickers, acronyms, former names and short forms. Two names for one thing are one answer with an alias, never two answers. A name can belong to only one answer.
 
 ## Edit a prompt
 

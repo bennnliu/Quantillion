@@ -180,7 +180,11 @@ async function findSamples() {
         }
       }
     }
-    run = await call(`${base}/close`, {});
+    run = (await call('/session')).daily;
+    if (run.current) {
+      const text = answerFor(prompt.text, 'consensus');
+      ({ run } = await call(`${base}/answer`, { text, attemptId: attempt() }));
+    }
   }
   await context.close();
   for (const kind of ['suggest', 'close', 'ambiguous']) if (!samples[kind]) console.warn(`No "${kind}" on this sheet.`);
@@ -289,9 +293,12 @@ async function playRun(viewport, samples) {
     await shot('practice-round');
     const { practice } = await call('/session');
     for (let round = 0; round < 7; round++) {
-      if (round > 0) await call(`/runs/${practice.runId}/rounds/${round}/start`, {});
+      const base = `/runs/${practice.runId}/rounds/${round}`;
+      const run = await call(`${base}/start`, {});
       // Six from code and the last one by hand, or a reload would show the daily result.
-      if (round < 6) await call(`/runs/${practice.runId}/rounds/${round}/close`, {});
+      if (round === 6) break;
+      const text = answerFor(run.rounds[round].prompt.text, 'consensus');
+      await call(`${base}/answer`, { text, attemptId: attempt() });
     }
     await page.reload();
     await live(page).waitFor();

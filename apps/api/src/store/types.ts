@@ -1,6 +1,9 @@
 import type { Effect, PromptTallies, RunRecord, ScoreHistogram } from '@quantillion/shared';
 
-export interface GuestMeta { practiceRunId: string | null; lastPracticePromptIds: string[] }
+export interface GuestMeta {
+  practiceRunId: string | null;
+  lastPracticePromptIds: string[];
+}
 export interface Store {
   getRun(guestId: string, runId: string): Promise<RunRecord | null>;
   /** Stores a new run. false if a run with that id already exists for the guest (nothing is written). */

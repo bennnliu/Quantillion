@@ -1,5 +1,5 @@
 import { dayLabel, sheetNoFor } from '@quantillion/shared';
-import { type CSSProperties, type ReactNode, useEffect, useRef, useState } from 'react';
+import { type CSSProperties, type ReactNode, useEffect, useState } from 'react';
 import { fields } from './noise';
 import { clamp, mulberry32, seedNumber } from './rng';
 import { INK, INK2, MONO, PAPER } from './tokens';
@@ -44,13 +44,14 @@ function grain(): string {
  * Thin grey-blue washes dragged across the sheet, painted small and stretched. Long soft sweeps at one angle,
  * two tones, lifted holes, and here and there an edge that dried before it could blend.
  */
-function clouds(c: HTMLCanvasElement, seed: number) {
+function clouds(seed: number): string {
   const w = 640;
   const h = 420;
+  const c = document.createElement('canvas');
   c.width = w;
   c.height = h;
   const x = c.getContext('2d');
-  if (!x) return;
+  if (!x) return '';
   const { a, b, g } = fields();
   const r = mulberry32(seed);
   const tilt = (0.16 + 0.3 * r()) * (r() < 0.5 ? -1 : 1);
@@ -103,15 +104,16 @@ function clouds(c: HTMLCanvasElement, seed: number) {
     }
   }
   x.putImageData(im, 0, 0);
+  return `url(${c.toDataURL()})`;
 }
 
 const layer: CSSProperties = { position: 'absolute', inset: 0, pointerEvents: 'none' };
 
 export function PaperSheet({ children, dayId, sheetLabel, clear, frame = true }: PaperSheetProps) {
-  const canvas = useRef<HTMLCanvasElement>(null);
   const [tile, setTile] = useState('');
+  const [wash, setWash] = useState('');
   useEffect(() => {
-    if (canvas.current) clouds(canvas.current, seedNumber((dayId ?? 'sheet').replaceAll('-', '')));
+    setWash(clouds(seedNumber((dayId ?? 'sheet').replaceAll('-', ''))));
     setTile(grain());
   }, [dayId]);
   const { x = '50%', y = '232px', w = '520px', h = '170px' } = clear ?? {};
@@ -125,15 +127,22 @@ export function PaperSheet({ children, dayId, sheetLabel, clear, frame = true }:
       className="q-paper"
       style={{ position: 'relative', minHeight: '100%', background: PAPER, isolation: 'isolate' }}
     >
-      <style>{'.q-paper-frame{display:none}@media (min-width:768px){.q-paper-frame{display:block}}'}</style>
-      <div aria-hidden style={{ ...layer, zIndex: -1, overflow: 'hidden' }}>
-        <canvas
-          ref={canvas}
+      <style>
+        {
+          '.q-paper-frame{display:none}@media (min-width:768px){.q-paper-frame{display:block}}.q-title-block{display:grid}'
+        }
+      </style>
+      {/*
+       * One opaque layer of its own. The clouds are an image and not a canvas: a canvas inside would split the sheet
+       * into layers whose masks and blending the browser works out again for every frame of an animation above it.
+       */}
+      <div aria-hidden style={{ ...layer, zIndex: -1, overflow: 'hidden', background: PAPER, willChange: 'transform' }}>
+        <div
           style={{
             ...layer,
-            width: '100%',
+            bottom: 'auto',
             height: 'min(100%, 900px)',
-            objectFit: 'cover',
+            background: wash ? `${wash} center / cover no-repeat` : undefined,
             maskImage: sky,
             WebkitMaskImage: sky,
           }}
@@ -176,7 +185,6 @@ export function PaperSheet({ children, dayId, sheetLabel, clear, frame = true }:
                 color: INK2,
                 borderTop: `1px solid ${INK}`,
                 borderLeft: `1px solid ${INK}`,
-                display: 'grid',
                 gridTemplateRows: '1fr 1fr 1fr',
                 fontFamily: MONO,
                 fontSize: 11,

@@ -50,10 +50,14 @@ export function createLocalFetch(): (url: string, init: RequestInit) => Promise<
     }
   }
 
+  // A round must not end because the device's time was changed: between visits to the landing page or a new sheet,
+  // time is measured on the page's steady clock.
+  let anchor = Date.now() - performance.now();
+
   const app = createApp({
     store,
     content: createContentRepo(bundle),
-    now: Date.now,
+    now: () => anchor + performance.now(),
     random: Math.random,
     newId: randomId,
     config: {
@@ -70,6 +74,7 @@ export function createLocalFetch(): (url: string, init: RequestInit) => Promise<
   });
 
   return async (url, init) => {
+    if (/\/(session|runs)$/.test(url)) anchor = Date.now() - performance.now();
     load();
     const response = await app.request(url, init);
     save();

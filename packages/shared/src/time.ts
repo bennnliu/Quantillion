@@ -2,11 +2,24 @@ import { SHEET_EPOCH_DAY, TIME_ZONE } from './constants';
 
 const DAY_MS = 86_400_000;
 const partsFmt = new Intl.DateTimeFormat('en-US', {
-  timeZone: TIME_ZONE, hourCycle: 'h23',
-  year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit',
+  timeZone: TIME_ZONE,
+  hourCycle: 'h23',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+  hour: '2-digit',
+  minute: '2-digit',
+  second: '2-digit',
 });
 
-interface WallTime { y: number; m: number; d: number; hh: number; mm: number; ss: number }
+interface WallTime {
+  y: number;
+  m: number;
+  d: number;
+  hh: number;
+  mm: number;
+  ss: number;
+}
 
 function wallTime(epochMs: number): WallTime {
   const out: Record<string, number> = {};

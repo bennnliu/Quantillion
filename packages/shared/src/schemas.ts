@@ -10,12 +10,23 @@ export const CreateRunRequestSchema = z.object({ mode: z.enum(['daily', 'practic
 export const AnswerRequestSchema = z
   .object({
     text: z.string().max(MAX_ANSWER_CHARS * 2),
-    attemptId: z.string().min(8).max(64).regex(/^[A-Za-z0-9_-]+$/),
-    suggestionId: z.string().min(8).max(64).regex(/^[A-Za-z0-9_-]+$/).optional(),
+    attemptId: z
+      .string()
+      .min(8)
+      .max(64)
+      .regex(/^[A-Za-z0-9_-]+$/),
+    suggestionId: z
+      .string()
+      .min(8)
+      .max(64)
+      .regex(/^[A-Za-z0-9_-]+$/)
+      .optional(),
     final: z.boolean().optional(),
   })
   .strict()
-  .refine((v) => v.suggestionId !== undefined || v.final === true || v.text.trim().length > 0, { message: 'text is empty' })
+  .refine((v) => v.suggestionId !== undefined || v.final === true || v.text.trim().length > 0, {
+    message: 'text is empty',
+  })
   .refine((v) => v.text.trim().length <= MAX_ANSWER_CHARS, { message: 'text is too long' });
 
 export const RunIdSchema = z.string().regex(/^(d-\d{4}-\d{2}-\d{2}|p-[A-Za-z0-9_-]{16,32})$/);
@@ -44,7 +55,10 @@ export const PromptFileSchema = z
   .object({
     id: slug,
     slot: z.number().int().min(1).max(7),
-    text: z.string().regex(/^Name (a|an|one|something) .+\.$/).max(90),
+    text: z
+      .string()
+      .regex(/^Name (a|an|one|something) .+\.$/)
+      .max(90),
     label: z.string().min(2).max(28),
     category: z.string().min(2).max(24),
     scope: z.string().min(10).max(200),
@@ -52,7 +66,10 @@ export const PromptFileSchema = z
     difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]),
     /** Number of answers the plan asks for. The validator warns under 80% of it. */
     target: z.number().int().min(40),
-    strip: z.object({ prefix: z.array(z.string()).default([]), suffix: z.array(z.string()).default([]) }).strict().default({ prefix: [], suffix: [] }),
+    strip: z
+      .object({ prefix: z.array(z.string()).default([]), suffix: z.array(z.string()).default([]) })
+      .strict()
+      .default({ prefix: [], suffix: [] }),
     sources: z.array(z.string().url()).min(1),
     /** Ranked head and any answer that needs an explicit id, tier, fact or noFuzzy. */
     answers: z.array(AnswerFileSchema).min(12),

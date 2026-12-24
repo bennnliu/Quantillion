@@ -120,7 +120,8 @@ export class Game {
   }
 
   /**
-   * Plays rounds without the browser. An answer per round; null closes the round without one.
+   * Plays rounds without the browser. An answer per round; null lets the clock run out: the server closes no round
+   * early, so its clock is moved to the deadline.
    * The server takes answers during the countdown, so this needs no waiting.
    */
   async seed(answers: readonly (string | null)[]): Promise<RunView> {
@@ -128,9 +129,11 @@ export class Game {
     let run = await this.post<RunView>('/runs', { mode: 'daily' });
     for (const text of answers) {
       const round = `/runs/${run.runId}/rounds/${run.roundIndex}`;
-      await this.post(`${round}/start`, {});
-      if (text === null) run = await this.post(`${round}/close`, {});
-      else {
+      const opened = await this.post<RunView>(`${round}/start`, {});
+      if (text === null) {
+        await this.post('/__test/clock', { offsetMs: opened.current!.deadlineAt - Date.now() });
+        run = await this.post(`${round}/close`, {});
+      } else {
         const res = await this.post<{ status: string; run: RunView }>(`${round}/answer`, {
           text,
           attemptId: attemptId(),

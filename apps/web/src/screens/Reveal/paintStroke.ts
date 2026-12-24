@@ -4,6 +4,8 @@ import { ACCENT, at, clamp, fields, stream } from '../../art';
 type Ln = readonly [number, number, number];
 const ln = (hex: string): Ln =>
   [1, 3, 5].map((i) => Math.log(Math.max(6, Number.parseInt(hex.slice(i, i + 2), 16)) / 255)) as unknown as Ln;
+/** --paper */
+const PAPER_RGB = [246, 244, 238] as const;
 const BLOOM = [ln('#B8A1DE'), ln('#EE9DB0'), ln('#F2B38A')] as const;
 
 /** Blends along x, so long bristle streaks have soft ends instead of steps. */
@@ -89,10 +91,10 @@ export function paintStroke(canvas: HTMLCanvasElement, { def, seed, length, heig
       }
       v = Math.max(0, v);
       const o = (j * w + i) * 4;
-      // Multiplied onto the paper by the canvas' blend mode.
-      px[o] = 255 * Math.exp(cr * v);
-      px[o + 1] = 255 * Math.exp(cg * v);
-      px[o + 2] = 255 * Math.exp(cb * v);
+      // Mixed with the paper here: a blend mode would cost the whole window a pass on every frame of the reveal.
+      px[o] = PAPER_RGB[0] * Math.exp(cr * v);
+      px[o + 1] = PAPER_RGB[1] * Math.exp(cg * v);
+      px[o + 2] = PAPER_RGB[2] * Math.exp(cb * v);
       px[o + 3] = 255 * clamp(d * 0.9, 0, 1) * hold;
     }
   }

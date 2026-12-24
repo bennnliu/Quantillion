@@ -17,6 +17,8 @@ export interface SkylineLayout {
   groundY: number;
   axisX: number;
   lod: Lod;
+  /** Size of the lettering a player must read: 13 on every wide sheet, 11 on a phone. */
+  type: 11 | 13;
 }
 export const PLOTS = 7;
 /** Narrower charts leave the tier names to the roofs and give the axis' room to the towers. */
@@ -41,6 +43,7 @@ export function skylineLayout(size: SkylineSize, w: number, h: number): SkylineL
     cx: Array.from({ length: PLOTS }, (_, i) => left + P / 2 + i * P),
     groundY: h - below,
     axisX: left + PLOTS * P + (size === 'full' ? 4 : 2),
+    type: size === 'full' || w >= 560 ? 13 : 11,
     lod: size === 'mini' ? 1 : size === 'full' && u >= 2.6 ? 3 : 2,
   };
 }

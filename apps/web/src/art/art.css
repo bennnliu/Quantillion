@@ -4,8 +4,16 @@
     forced-color-adjust: none;
     background: #f6f4ee;
   }
+  /* In the Stage the sheet lies under the pencil envelopes as well, which stand behind the skyline. */
+  .stage-sky {
+    forced-color-adjust: none;
+    background: #f6f4ee;
+  }
+  .stage-sky .q-art {
+    background: none;
+  }
   /* It would lie half under that sheet, and only repeats the masthead. */
-  .q-title-block {
+  .q-paper .q-title-block {
     display: none;
   }
 }

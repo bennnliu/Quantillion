@@ -27,10 +27,17 @@ describe('ServerClock', () => {
     const clock = new ServerClock(() => local);
     clock.add(0, 400, 5_200); // offset 5000, slow
     clock.add(500, 520, 5_610); // offset 5100, fast
-    clock.add(600, 900, 9_000);
+    clock.add(600, 900, 6_000); // offset 5250, slow
     expect(clock.offset).toBe(5_100);
     local = 2_000;
     expect(clock.now()).toBe(7_100);
+  });
+
+  it('does not let a quick wrong reply outlive the honest ones after it', () => {
+    const clock = new ServerClock(() => 0);
+    clock.add(0, 2, 90_000_000);
+    clock.add(100, 180, 5_140);
+    expect(clock.offset).toBe(5_000);
   });
 
   it('forgets samples older than the last five and ignores broken ones', () => {

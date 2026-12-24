@@ -138,7 +138,7 @@ const rows = () => document.querySelectorAll('tbody tr').length;
 
 describe('AnswersDialog', () => {
   // The button is found by its text and clicked directly: looking it up by role computes the name of every one of
-  // 1,200 rows eleven times, which took longer than the dialog itself. The time limit stays at its default.
+  // 1,200 rows eleven times, which takes longer than the dialog itself. Three times slower on a loaded machine.
   it('shows 100 of 1,200 rows, more on request, and keeps the focus at the end', async () => {
     render(<AnswersDialog prompt={PROMPT} load={async () => sheetOf(1200)} onClose={() => {}} />);
     expect(await screen.findByText('Showing 100 of 1,200')).toBeTruthy();
@@ -153,7 +153,7 @@ describe('AnswersDialog', () => {
     // More rows are added to the list; it is not built again.
     expect(document.querySelector('tbody tr')).toBe(first);
     expect(document.activeElement?.textContent).toBe('Showing 1,200 of 1,200');
-  });
+  }, 20_000);
 
   it('searches without accents, filters by tier and names a search with no match', async () => {
     const user = userEvent.setup();

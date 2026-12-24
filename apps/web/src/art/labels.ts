@@ -19,8 +19,8 @@ export interface LabelPlace {
 export type LabelSize = 'full' | 'compact' | 'hero';
 
 const LINE = { full: 14, compact: 12, hero: 15 } as const;
-/** Size of the tier name above a roof. Close plots get a slightly smaller hand. */
-export const nameSize = (g: TowerGeometry, size: LabelSize) => (size === 'full' && g.pitch < 96 ? 12 : 13);
+/** Size of the tier name above a roof. */
+export const NAME_SIZE = 13;
 
 function place(
   g: TowerGeometry,
@@ -31,8 +31,8 @@ function place(
   y: number,
 ): LabelPlace {
   const big =
-    size === 'compact' ? 12 : size === 'hero' ? (g.u < 1.6 ? 22 : 30) : g.u >= 3.4 ? 28 : g.u >= 2.2 ? 23 : 20;
-  const ch = nameSize(g, size) * 0.6;
+    size === 'compact' ? 13 : size === 'hero' ? (g.u < 1.6 ? 22 : 30) : g.u >= 3.4 ? 28 : g.u >= 2.2 ? 23 : 20;
+  const ch = NAME_SIZE * 0.6;
   const digits = String(TIERS[g.tier].bps).length;
   const w = Math.max(digits * big * (size === 'compact' ? 0.6 : 0.5), ...words.map((s) => s.length * ch));
   const x0 = anchor === 'middle' ? x - w / 2 : anchor === 'end' ? x - w : x;

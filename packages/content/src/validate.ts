@@ -39,6 +39,8 @@ export interface ValidateOptions {
 
 export const MIN_ANSWERS = 40;
 const MAX_DISPLAY_CHARS = 80;
+/** Longer lines are cut off on a phone with the keyboard open. */
+export const MAX_SCOPE_CHARS = 95;
 const MAX_ALIASES = 30;
 const MAX_JACKPOT_WORDS = 3;
 
@@ -73,6 +75,14 @@ export function validatePrompt(id: string, raw: unknown, options: ValidateOption
   const total = prompt.answers.length;
 
   if (file.id !== id) add('error', 'ID_MISMATCH', `"id" is ${q(file.id)} but the file is ${id}.json.`);
+
+  if (file.scope.length > MAX_SCOPE_CHARS) {
+    add(
+      'error',
+      'SCOPE_TOO_LONG',
+      `"scope" has ${file.scope.length} characters; the limit is ${MAX_SCOPE_CHARS}, or a phone cuts it off.`,
+    );
+  }
 
   if (!options.fixture) {
     const plan = plannedPrompt(file.id);

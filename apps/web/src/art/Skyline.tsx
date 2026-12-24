@@ -4,7 +4,7 @@ import { AverageLine, Axis } from './Axis';
 import { type TowerGeometry, towerGeometry } from './geometry';
 import { placeLabels } from './labels';
 import { type SkylineLayout, skylineLayout, wrapCaption } from './layout';
-import { deviceRatio, paintRising, paintStatic, type Placed, sizeCanvas } from './paintCanvas';
+import { deviceRatio, paintRising, paintStatic, type Placed, sizeCanvas, towerArea } from './paintCanvas';
 import { Bubble, Dimension, Footprint, Ground, HALO, RoofLabel, TowerInk } from './parts';
 import { mulberry32, seedNumber } from './rng';
 import { rest, revealMs, T } from './timeline';
@@ -133,7 +133,10 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
   const { towers, size, average } = p;
   const root = useRef<HTMLDivElement>(null);
   const svg = useRef<SVGSVGElement>(null);
+  /** The finished towers: one bitmap that is not touched while another tower goes up. */
   const canvas = useRef<HTMLCanvasElement>(null);
+  /** The tower that goes up. */
+  const live = useRef<HTMLCanvasElement>(null);
   const box = useBox(root, `${size}|${p.revealIndex !== null}`);
   const l = useMemo(() => (box ? skylineLayout(size, box.w, box.h) : null), [box, size]);
 
@@ -199,7 +202,9 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
   );
   const job = useRef(0);
   useEffect(() => () => cancelAnimationFrame(job.current), []);
-  const still = useRef<{ sig: string; c: HTMLCanvasElement; whole: boolean } | null>(null);
+  const still = useRef<{ sig: string; whole: boolean } | null>(null);
+  const rising = revealing === null ? null : placed[revealing]!;
+  const area = l && rising ? towerArea(rising, l, BLEED) : null;
 
   const swept = useRef<unknown>(null);
   const paint = (t: number | null) => {
@@ -212,12 +217,15 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
       t = null;
     }
     const dpr = deviceRatio();
-    const ctx = sizeCanvas(c, l.w, l.h, dpr, BLEED);
-    if (!ctx) return;
     const all = placed.filter((q): q is Placed => q !== null);
     cancelAnimationFrame(job.current);
     const gs = all.map((q) => q.g);
     if (t === null) {
+      const ctx = sizeCanvas(c, l.w, l.h, dpr, BLEED);
+      if (!ctx) return;
+      still.current = null;
+      c.style.opacity = '';
+      if (live.current) live.current.width = 0;
       // Ink is on screen first; missing washes follow one per frame, so nothing blocks.
       const step = () => {
         const more = warmOne(gs, dpr);
@@ -236,6 +244,8 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
     const first = revealing === null ? null : geos[revealing];
     if (t > 0) warmOne(first ? [first, ...gs] : gs, dpr);
     if (specimen) {
+      const ctx = sizeCanvas(c, l.w, l.h, dpr, BLEED);
+      if (!ctx) return;
       placed.forEach((q, i) => {
         if (!q) return;
         const { delay, rate } = plan(i);
@@ -243,21 +253,22 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
       });
       return;
     }
-    // Finished towers are composited once and copied each frame.
     const id = `${sig}|${l.w}x${l.h}|${revealing}|${dpr}`;
     if (still.current?.sig !== id || !still.current.whole) {
-      const b = still.current?.sig === id ? still.current.c : document.createElement('canvas');
-      const bx = sizeCanvas(b, l.w, l.h, dpr, BLEED);
-      const rest = placed.filter((q, i): q is Placed => q !== null && i !== revealing);
+      const ctx = sizeCanvas(c, l.w, l.h, dpr, BLEED);
+      const done = placed.filter((q, i): q is Placed => q !== null && i !== revealing);
       // At a scale not seen before, their paint is mixed one bitmap a frame, never all at once.
-      const whole = rest.every((q) => washReady(q.g, dpr) && bloomReady(q.g, dpr));
-      if (bx) paintStatic(bx, rest, dpr, !whole);
-      still.current = { sig: id, c: b, whole };
+      const whole = done.every((q) => washReady(q.g, dpr) && bloomReady(q.g, dpr));
+      if (ctx) paintStatic(ctx, done, dpr, !whole);
+      still.current = { sig: id, whole };
     }
-    ctx.globalAlpha = rest(t, duration);
-    ctx.drawImage(still.current.c, 0, -BLEED, l.w, l.h + BLEED);
-    ctx.globalAlpha = 1;
-    if (revealing !== null && placed[revealing]) paintRising(ctx, placed[revealing]!, dpr, t);
+    c.style.opacity = String(rest(t, duration));
+    // Before the paint rises there is only ink.
+    if (!live.current || !area || !rising || t < T.washA) return;
+    const ctx = sizeCanvas(live.current, area.w, area.h, dpr);
+    if (!ctx) return;
+    ctx.translate(-area.x, -area.y);
+    paintRising(ctx, rising, dpr, t);
   };
 
   useBuild({
@@ -297,6 +308,20 @@ function Drawing(p: SkylineProps & { bare?: boolean }) {
           pointerEvents: 'none',
         }}
       />
+      {area && (
+        <canvas
+          ref={live}
+          aria-hidden
+          style={{
+            position: 'absolute',
+            left: area.x,
+            top: area.y,
+            width: area.w,
+            height: area.h,
+            pointerEvents: 'none',
+          }}
+        />
+      )}
       {l && (
         <svg
           ref={svg}
@@ -412,7 +437,6 @@ function Sheet({
   const right = mini ? l.w - 10 : l.axisX;
   const br = full ? 11.5 : 7.5;
   const by = l.groundY + (full ? 26 : 17);
-  const type = l.P < 104 ? 12 : 13;
   const built = towers
     .filter(isBuilt)
     .map((t) => (l.cx[t.index]! - l.P * 0.2).toFixed(0))
@@ -471,10 +495,10 @@ function Sheet({
               y={by + 26}
               textAnchor="middle"
               fontFamily={MONO}
-              fontSize={type}
+              fontSize={l.type}
               fill={INK2}
             >
-              {wrapCaption(t.caption, Math.floor((l.P + 3) / (type * 0.6))).map((line, k) => (
+              {wrapCaption(t.caption, Math.floor((l.P + 3) / (l.type * 0.6))).map((line, k) => (
                 // biome-ignore lint/suspicious/noArrayIndexKey: "Bora Bora" has two equal lines.
                 <tspan key={k} x={l.cx[t.index]} dy={k ? 14 : 0}>
                   {line}
@@ -491,6 +515,7 @@ function Crosshair({ l, x, g }: { l: SkylineLayout; x: number; g: TowerGeometry 
   if (g.tier === 'none') return null;
   const ft = g.tier === 'fattail';
   const y = l.groundY + g.roofY;
+  const full = l.size === 'full';
   const tm = ft ? [T.ftCrossA, T.ftCrossB, T.ftCrossC, T.ftCrossD] : [T.crossA, T.crossB, T.crossC, T.crossD];
   const tx = l.axisX + (l.size === 'full' ? 19 : 13);
   const w = l.size === 'full' ? 33 : l.w - tx;
@@ -505,7 +530,7 @@ function Crosshair({ l, x, g }: { l: SkylineLayout; x: number; g: TowerGeometry 
       />
       <circle cx={x} cy={y} r={4.5} fill="none" stroke={BLUE} strokeWidth={1.5} />
       <path d={`M${l.axisX} ${y}l${tx - l.axisX - 4} -9h${w}v18h-${w}z`} fill={BLUE} />
-      <text x={tx} y={y + 4} fontFamily={MONO} fontSize={12} fontWeight={600} fill="#FFFDF8">
+      <text x={tx} y={y + 4} fontFamily={MONO} fontSize={full ? 13 : 12} fontWeight={600} fill="#FFFDF8">
         {TIERS[g.tier].bps}
       </text>
     </g>
@@ -531,8 +556,9 @@ function Stamp({ l, geos }: { l: SkylineLayout; geos: Array<TowerGeometry | null
   const full = l.size === 'full';
   // Out of the coloured sky of a Fat Tail next door.
   const shy = geos[best - 1]?.tier === 'fattail' ? 0.36 : geos[best + 2]?.tier === 'fattail' ? -0.36 : 0;
-  const x = (l.cx[best]! + l.cx[best + 1]!) / 2 + shy * l.P;
   const s = full ? Math.min(1, l.P / 140) : 0.5;
+  // And clear of the figures on the axis.
+  const x = Math.min((l.cx[best]! + l.cx[best + 1]!) / 2 + shy * l.P, l.axisX - 108 * s);
   const red = '#B8401F';
   if (mini) {
     const y = l.groundY - Math.min(l.groundY - 9, Math.max(top(best), top(best + 1)) + 14);

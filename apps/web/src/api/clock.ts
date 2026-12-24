@@ -54,7 +54,11 @@ export class ServerClock {
       this.staleSince = null;
       this.samples = [];
     }
-    this.samples.push({ rtt: receivedAt - sentAt, offset: serverNow - (sentAt + receivedAt) / 2 });
+    const sample = { rtt: receivedAt - sentAt, offset: serverNow - (sentAt + receivedAt) / 2 };
+    // Two honest samples of one clock differ by half of both round trips at most. More means that the server's time
+    // was set, or that an earlier reply was wrong: a quick wrong reply must not outlive the ones after it.
+    this.samples = this.samples.filter((s) => Math.abs(s.offset - sample.offset) <= (s.rtt + sample.rtt) / 2 + JUMP_MS);
+    this.samples.push(sample);
     if (this.samples.length > KEEP) this.samples.shift();
   }
 

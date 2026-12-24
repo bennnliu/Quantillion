@@ -4,7 +4,7 @@
   "text": "Name a listed company based outside the United States.",
   "label": "Non-US company",
   "category": "Equities",
-  "scope": "About 1,300 large or well-known listed companies with headquarters outside the US.",
+  "scope": "About 1,400 large listed companies legally based, or run from, outside the US.",
   "asOf": "2026-11-30",
   "difficulty": 1,
   "target": 350,
@@ -24,7 +24,24 @@
       "co",
       "corp",
       "corporation",
-      "company"
+      "company",
+      "holding",
+      "llc",
+      "spa",
+      "ab",
+      "asa",
+      "a s",
+      "as",
+      "oyj",
+      "kk",
+      "sab",
+      "s a b de c v",
+      "sab de cv",
+      "bhd",
+      "tbk",
+      "pjsc",
+      "kgaa",
+      "ltda"
     ]
   },
   "sources": [
@@ -1826,6 +1843,51 @@
       "tier": "edge"
     },
     {
+      "display": "Seagate",
+      "aliases": ["stx", "seagate technology"],
+      "tier": "edge"
+    },
+    {
+      "display": "SLB",
+      "aliases": ["schlumberger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carnival",
+      "aliases": ["ccl", "carnival cruise line", "carnival cruises", "carnival corporation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Royal Caribbean",
+      "aliases": ["rcl", "royal caribbean cruises", "royal caribbean group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Norwegian Cruise Line",
+      "aliases": ["nclh", "ncl", "norwegian cruise line holdings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flutter Entertainment",
+      "aliases": ["flutter", "fanduel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Herbalife",
+      "aliases": ["hlf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dole",
+      "aliases": ["dole plc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Capri Holdings",
+      "aliases": ["michael kors", "capri"],
+      "tier": "edge"
+    },
+    {
       "display": "Medtronic",
       "tier": "edge"
     },
@@ -3004,7 +3066,38 @@
     "XP Inc.|xp investimentos|xp",
     "CSN|companhia siderurgica nacional",
     "Swire Pacific|swire",
-    "Mizrahi Tefahot"
+    "Mizrahi Tefahot",
+    "Pentair|pnr",
+    "Bunge|bg|bunge global",
+    "Invesco|ivz",
+    "Perrigo|prgo",
+    "Alkermes|alks",
+    "nVent|nvt|nvent electric",
+    "Transocean|rig",
+    "Noble Corporation|noble|noble drilling",
+    "Nabors|nabors industries|nbr",
+    "Viking Holdings|viking|viking cruises",
+    "AerCap|aer",
+    "Signet Jewelers|signet|sig",
+    "Clarivate|clvt",
+    "Sensata|sensata technologies",
+    "Cimpress|cmpr|vistaprint",
+    "Genpact",
+    "Amdocs|dox",
+    "Liberty Global|lbtya",
+    "Elastic|estc|elastic nv",
+    "Tronox",
+    "Adient",
+    "Assured Guaranty",
+    "RenaissanceRe|rnr",
+    "Axis Capital|axs",
+    "White Mountains|white mountains insurance",
+    "Fabrinet",
+    "Credo|credo technology",
+    "Amer Sports",
+    "Royalty Pharma|rprx",
+    "Nomad Foods",
+    "Prothena"
   ],
   "ambiguous": [
     {
@@ -3020,5 +3113,5 @@
       "answers": ["dassault-systemes", "dassault-aviation"]
     }
   ],
-  "notes": "Snapshot merged from the listed index constituent pages and market-value lists. Head ranked by market value and household recognition. 'Outside the US' follows headquarters; Linde and Accenture are Irish-domiciled. Common group suffixes are stripped. Unlisted firms (Huawei, Trafigura, State Grid) left out. The list is far longer than the planned 350, so more real answers are accepted. Takeovers up to 30 Nov 2026 checked against the FTSE history, JPX delisting list and news: Schroders is out (delisted October 2026); Iveco, Intertek, Teck, Mediobanca and easyJet were still listed. Companies whose head office is in the US are out even with a foreign listing (Newmont, News Corp, ResMed, Block). Fat Tail sources: https://www.bloomberg.com/news/articles/2024-12-04/warhammer-maker-ascends-to-ftse-100-index-as-retailers-drop-out https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2024/ftse-uk-index-series-review-december-2024"
+  "notes": "Snapshot merged from the listed index constituent pages and market-value lists. Head ranked by market value and household recognition. A company counts when its legal seat or its head office is outside the US, so Irish, Bermudian, Swiss, Dutch and other foreign-domiciled firms run from the US are all in (Medtronic, Eaton, Seagate, SLB, Carnival), and so are firms like Lululemon that are run from abroad. Weatherford is out: it moved its seat to the US in 2026. Common group suffixes are stripped. Unlisted firms (Huawei, Trafigura, State Grid) left out. The list is far longer than the planned 350, so more real answers are accepted. Takeovers up to 30 Nov 2026 checked against the FTSE history, JPX delisting list and news: Schroders is out (delisted October 2026); Iveco, Intertek, Teck, Mediobanca and easyJet were still listed. Companies with both seat and head office in the US are out even with a foreign listing (Newmont, News Corp, ResMed, Block). Fat Tail sources: https://www.bloomberg.com/news/articles/2024-12-04/warhammer-maker-ascends-to-ftse-100-index-as-retailers-drop-out https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2024/ftse-uk-index-series-review-december-2024"
 }

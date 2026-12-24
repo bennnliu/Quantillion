@@ -32,24 +32,52 @@ export function Reading({ tier, seed, playing }: { tier: TierId; seed: string; p
     paintStroke(canvas.current, { def, seed, length, height: HEIGHT, dpr: deviceRatio() });
   }, [def, seed, length]);
 
+  // The tip runs along the finished stroke, and is painted. A CSS mask would make the browser compose the whole
+  // window again for every frame.
   useEffect(() => {
     const el = canvas.current;
-    if (!playing || !el || length === 0) return;
+    const ctx = el?.getContext('2d');
+    if (!playing || !el || !ctx || length === 0) return;
+    const whole = document.createElement('canvas');
+    whole.width = el.width;
+    whole.height = el.height;
+    whole.getContext('2d')?.drawImage(el, 0, 0);
+    const show = (share: number) => {
+      ctx.save();
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.globalCompositeOperation = 'copy';
+      if (share >= 1) ctx.drawImage(whole, 0, 0);
+      else {
+        const px = el.width / length;
+        const x = share * el.width;
+        const tip = ctx.createLinearGradient(x - 18 * px, 0, x + 4 * px, 0);
+        tip.addColorStop(0, '#000');
+        tip.addColorStop(1, 'transparent');
+        ctx.fillStyle = tip;
+        ctx.fillRect(0, 0, el.width, el.height);
+        ctx.globalCompositeOperation = 'source-in';
+        ctx.drawImage(whole, 0, 0);
+      }
+      ctx.restore();
+    };
     const { countA, countB } = beatsOf(tier);
     let start = -1;
     let frame = 0;
     const step = (now: number) => {
       if (start < 0) start = now;
       const t = now - start;
-      const q = climb(span(t, countA, countB)) * length;
-      el.style.maskImage = `linear-gradient(to right, #000 ${q - 18}px, transparent ${q + 4}px)`;
+      // Nothing to paint before the figure starts to climb.
+      if (t >= countA) show(t < countB ? climb(span(t, countA, countB)) : 1);
       if (t < countB) frame = requestAnimationFrame(step);
     };
-    el.style.maskImage = 'linear-gradient(transparent, transparent)';
+    ctx.save();
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, el.width, el.height);
+    ctx.restore();
     frame = requestAnimationFrame(step);
     return () => {
       cancelAnimationFrame(frame);
-      el.style.maskImage = '';
+      show(1);
     };
   }, [playing, tier, length]);
 

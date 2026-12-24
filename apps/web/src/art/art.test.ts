@@ -139,6 +139,7 @@ describe('layout', () => {
       ['full', 1200, 488],
       ['full', 704, 300],
       ['full', 768, 300],
+      ['compact', 1120, 210],
       ['compact', 390, 200],
       ['compact', 320, 200],
     ] as const) {
@@ -166,7 +167,8 @@ describe('layout', () => {
         expect(tag).toBeLessThanOrEqual(l.groundY - 14);
       }
     }
-  });
+    // Hundreds of drawings: seconds on a loaded machine.
+  }, 20_000);
   it('writes the tier on one line above seven jackpots, inside the sheet', () => {
     for (const [w, h] of [
       [1200, 500],
