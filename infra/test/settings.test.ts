@@ -13,7 +13,7 @@ describe('parseSettings', () => {
     expect(parseSettings('\uFEFF{"alertEmail":"a@example.com"}').alertEmail).toBe('a@example.com');
   });
   it('lets command line context win and converts its text', () => {
-    const context = (key: string) => ({ enableWaf: 'true', reservedConcurrency: '50' })[key];
+    const context = (key: string) => ({ region: 'us-east-1', enableWaf: 'true', reservedConcurrency: '50' })[key];
     const settings = parseSettings('{"enableWaf":false,"reservedConcurrency":5}', context);
     expect(settings).toMatchObject({ enableWaf: true, reservedConcurrency: 50 });
   });
@@ -25,13 +25,26 @@ describe('parseSettings', () => {
     ['{"reservedConcurrency":-1}', /whole number/],
     ['{"alertEmail":"me"}', /email/],
     ['{"domainName":"https://example.com"}', /plain lower-case host name/],
-    ['{"domainName":"play.example.com"}', /needs either/],
+    ['{"domainName":"play.example.com"}', /needs "certificateArn"/],
     ['{"domainName":"play.example.com","hostedZoneId":"Z1"}', /Set both/],
     ['{"domainName":"play.other.com","hostedZoneId":"Z1","hostedZoneName":"example.com"}', /not inside/],
     ['{"domainName":"a.example.com","certificateArn":"arn:aws:acm:eu-west-1:1:certificate/x"}', /us-east-1/],
+    ['{"region":"Ohio"}', /AWS Region/],
+    ['{"enableWaf":true}', /need "region" us-east-1/],
+    ['{"freePlan":true}', /need "region" us-east-1/],
+    ['{"domainName":"play.example.com","hostedZoneId":"Z1","hostedZoneName":"example.com"}', /Only in us-east-1/],
     ['{"certificateArn":"arn:aws:acm:us-east-1:1:certificate/x"}', /need "domainName"/],
   ])('rejects %s', (json, message) => {
     expect(() => parseSettings(json)).toThrow(message);
+  });
+});
+
+describe('domains', () => {
+  const zone = { domainName: 'play.example.com', hostedZoneId: 'Z1', hostedZoneName: 'example.com' };
+  it('lets us-east-1 create the certificate, and other Regions use an issued one', () => {
+    expect(() => parseSettings(JSON.stringify({ ...zone, region: 'us-east-1' }))).not.toThrow();
+    const certificateArn = 'arn:aws:acm:us-east-1:1:certificate/x';
+    expect(() => parseSettings(JSON.stringify({ ...zone, certificateArn }))).not.toThrow();
   });
 });
 

@@ -54,7 +54,7 @@ jobs:
       - uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/QuantillionDeploy
-          aws-region: us-east-1
+          aws-region: us-east-2 # the same as "region" in the settings
           mask-aws-account-id: true
       - name: Deploy
         working-directory: infra

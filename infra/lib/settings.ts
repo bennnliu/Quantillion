@@ -1,25 +1,28 @@
 /** Deployment settings. All optional; see docs/AWS.md for what each one does and costs. */
 export interface Settings {
+  /** Where everything except CloudFront runs. AWS projects (the new AWS experience) allow only their selected Region. */
+  region: string;
   /** Receives alarms and budget warnings. Empty: no emails and no budget. */
   alertEmail: string;
   /** Budget for the whole AWS account, in US dollars. */
   monthlyBudgetUsd: number;
   /** Subscribe the distribution to the CloudFront Free flat-rate plan ($0, includes WAF). Needs an AWS account on the paid plan. */
   freePlan: boolean;
-  /** Pay-as-you-go WAF. Implied by freePlan. */
+  /** Pay-as-you-go WAF. Implied by freePlan. Both need region us-east-1, the only place CloudFront's web ACL can be created. */
   enableWaf: boolean;
   /** Upper limit of parallel Lambda executions. 0 = no reservation (new accounts cannot reserve any). */
   reservedConcurrency: number;
   /** For example play.example.com. */
   domainName: string;
-  /** Route 53 hosted zone. Leave both empty when DNS is hosted elsewhere, and set certificateArn instead. */
+  /** Route 53 hosted zone. Leave both empty when DNS is hosted elsewhere. */
   hostedZoneName: string;
   hostedZoneId: string;
-  /** An issued ACM certificate in us-east-1. Only when DNS is hosted outside Route 53. */
+  /** An issued ACM certificate in us-east-1. Optional only when region is us-east-1 and the zone is in Route 53. */
   certificateArn: string;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
+  region: 'us-east-2',
   alertEmail: '',
   monthlyBudgetUsd: 20,
   freePlan: false,
@@ -79,6 +82,15 @@ function coerce(key: keyof Settings, value: unknown): string | number | boolean 
 }
 
 function check(s: Settings): void {
+  if (!/^[a-z]{2}(-[a-z]+)+-\d$/.test(s.region)) {
+    throw new Error('Setting "region" must be an AWS Region such as us-east-2.');
+  }
+  const global = s.region === 'us-east-1';
+  if (!global && (s.enableWaf || s.freePlan)) {
+    throw new Error(
+      '"enableWaf" and "freePlan" need "region" us-east-1: CloudFront\'s firewall cannot be created elsewhere.',
+    );
+  }
   if (s.alertEmail && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s.alertEmail)) {
     throw new Error('Setting "alertEmail" is not an email address.');
   }
@@ -93,8 +105,10 @@ function check(s: Settings): void {
   if (!/^([a-z0-9]([a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}$/.test(s.domainName)) {
     throw new Error('Setting "domainName" must be a plain lower-case host name such as play.example.com.');
   }
-  if (Boolean(s.hostedZoneId) === Boolean(s.certificateArn)) {
-    throw new Error('"domainName" needs either the hosted zone (name and id) or "certificateArn", not both.');
+  if (!s.certificateArn && !(global && s.hostedZoneId)) {
+    throw new Error(
+      '"domainName" needs "certificateArn". Only in us-east-1 can the hosted zone (name and id) replace it.',
+    );
   }
   if (s.hostedZoneName && s.domainName !== s.hostedZoneName && !s.domainName.endsWith(`.${s.hostedZoneName}`)) {
     throw new Error(`"${s.domainName}" is not inside the hosted zone "${s.hostedZoneName}".`);

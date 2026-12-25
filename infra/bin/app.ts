@@ -21,8 +21,8 @@ const settings = parseSettings(
 // Only "npm run synth" may use stand-ins for missing builds. "npx cdk deploy" stops with an error instead.
 const allowPlaceholder = process.env.npm_lifecycle_event === 'synth' || process.env.Q_ALLOW_PLACEHOLDER === '1';
 
-// CloudFront, its certificate and its web ACL must be in us-east-1, so everything is.
-const env = { account: process.env.CDK_DEFAULT_ACCOUNT, region: 'us-east-1' };
+// CloudFront is global. Its certificate must be in us-east-1 and is passed in by ARN when this is another Region.
+const env = { account: process.env.CDK_DEFAULT_ACCOUNT, region: settings.region };
 
 const stack = new QuantillionStack(app, 'Quantillion', {
   env,
