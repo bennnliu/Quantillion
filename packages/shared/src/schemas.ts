@@ -59,7 +59,7 @@ export const PromptFileSchema = z
       .string()
       .regex(/^Name (a|an|one|something|someone) .+\.$/)
       .max(90),
-    label: z.string().min(2).max(28),
+    label: z.string().min(2).max(24),
     category: z.string().min(2).max(24),
     scope: z.string().min(10).max(200),
     asOf: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),

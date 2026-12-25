@@ -16,12 +16,12 @@ import { ROOT } from './server';
 type Tier = NonNullable<FakeOptions['done']>[number];
 /** The longest names of each tier and the longest fact in the question bank, and its longest prompt and rule. */
 const LONG: Record<Exclude<Tier, 'none'>, string> = {
-  consensus: 'Fundamental theorem of calculus',
-  crowded: 'Collateralized debt obligation',
+  consensus: 'Massachusetts Institute of Technology',
+  crowded: 'Navier-Stokes existence and smoothness',
   offindex: 'Extraordinary Popular Delusions and the Madness of Crowds',
   edge: 'Principles for Dealing with the Changing World Order',
   darkpool: 'Kwiatkowski-Phillips-Schmidt-Shin',
-  fattail: 'Texas Pacific Land Corporation',
+  fattail: 'Law of the unconscious statistician',
 };
 const FACT =
   "The World Bank's 2022 rhino bond ties investors' extra payout to how fast black rhino numbers grow in two South African reserves.";
@@ -30,17 +30,17 @@ const SCOPE = 'Named option structures. Long, short, call and put versions count
 const OPTIONS = ['Canadian Dollar', 'Singapore Dollar', 'Australian Dollar', 'United States Dollar'];
 /** Longer than any four that the question bank offers together. */
 export const LONG_OPTIONS = [
-  'Hyperinflation in Weimar Germany',
-  'Capital in the Twenty-First Century',
-  'American International Group',
-  'Euler characteristic theorem',
+  'Price elasticity of demand in the long run',
+  'North American Free Trade Agreement',
+  'Massachusetts Institute of Technology',
+  'Inter-American Development Bank',
 ];
 
 for (const prompt of FAKE_SHEET) {
   prompt.text = PROMPT;
   prompt.scope = SCOPE;
   prompt.label = 'Probability distribution';
-  prompt.category = 'DIGITAL ASSETS';
+  prompt.category = 'MARKET STRUCTURE';
   prompt.answers = prompt.answers.map((a) => (a.tier === 'fattail' ? { ...a, fact: FACT } : a));
   for (const [tier, display] of Object.entries(LONG))
     prompt.answers.unshift({
