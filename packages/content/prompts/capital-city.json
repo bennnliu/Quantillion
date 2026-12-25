@@ -1,0 +1,839 @@
+{
+  "id": "capital-city",
+  "slot": 1,
+  "text": "Name a capital city.",
+  "label": "Capital city",
+  "category": "World",
+  "scope": "Capitals of countries, territories and UK nations. US and other state capitals don't count.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 195,
+  "strip": {
+    "prefix": [],
+    "suffix": []
+  },
+  "sources": ["https://en.wikipedia.org/wiki/List_of_national_capitals"],
+  "answers": [
+    {
+      "display": "London",
+      "tier": "consensus"
+    },
+    {
+      "display": "Paris",
+      "tier": "consensus"
+    },
+    {
+      "display": "Tokyo",
+      "tier": "consensus"
+    },
+    {
+      "display": "Washington, D.C.",
+      "aliases": ["washington", "dc", "washington dc", "district of columbia"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Rome",
+      "aliases": ["roma"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Berlin",
+      "tier": "consensus"
+    },
+    {
+      "display": "Madrid",
+      "tier": "consensus"
+    },
+    {
+      "display": "Beijing",
+      "aliases": ["peking"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Moscow",
+      "aliases": ["moskva"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Canberra",
+      "tier": "crowded"
+    },
+    {
+      "display": "Ottawa",
+      "tier": "crowded"
+    },
+    {
+      "display": "Reykjavík",
+      "tier": "crowded"
+    },
+    {
+      "display": "Ouagadougou",
+      "tier": "crowded"
+    },
+    {
+      "display": "Ulaanbaatar",
+      "aliases": ["ulan bator", "ulaan baatar", "ulan baator"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Kathmandu",
+      "aliases": ["katmandu"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Wellington",
+      "tier": "crowded"
+    },
+    {
+      "display": "Brasília",
+      "tier": "crowded"
+    },
+    {
+      "display": "Lisbon",
+      "aliases": ["lisboa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dublin",
+      "tier": "offindex"
+    },
+    {
+      "display": "Athens",
+      "aliases": ["athina", "athinai"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vienna",
+      "aliases": ["wien"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Brussels",
+      "aliases": ["bruxelles", "brussel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amsterdam",
+      "tier": "offindex"
+    },
+    {
+      "display": "Cairo",
+      "aliases": ["al qahira"],
+      "tier": "offindex"
+    },
+    {
+      "display": "New Delhi",
+      "aliases": ["delhi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bangkok",
+      "tier": "offindex"
+    },
+    {
+      "display": "Seoul",
+      "tier": "offindex"
+    },
+    {
+      "display": "Buenos Aires",
+      "tier": "offindex"
+    },
+    {
+      "display": "Edinburgh",
+      "tier": "offindex"
+    },
+    {
+      "display": "Cardiff",
+      "tier": "offindex"
+    },
+    {
+      "display": "Belfast",
+      "tier": "offindex"
+    },
+    {
+      "display": "Stockholm",
+      "tier": "offindex"
+    },
+    {
+      "display": "Oslo",
+      "tier": "offindex"
+    },
+    {
+      "display": "Copenhagen",
+      "aliases": ["kobenhavn", "kopenhagen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Helsinki",
+      "tier": "offindex"
+    },
+    {
+      "display": "Warsaw",
+      "aliases": ["warszawa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Prague",
+      "aliases": ["praha"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Budapest",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bern",
+      "aliases": ["berne"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ankara",
+      "tier": "offindex"
+    },
+    {
+      "display": "Kyiv",
+      "aliases": ["kiev"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mexico City",
+      "aliases": ["cdmx", "ciudad de mexico", "mexico df"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lima",
+      "tier": "offindex"
+    },
+    {
+      "display": "Santiago",
+      "aliases": ["santiago de chile"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bogotá",
+      "tier": "offindex"
+    },
+    {
+      "display": "Havana",
+      "aliases": ["la habana"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nairobi",
+      "tier": "offindex"
+    },
+    {
+      "display": "Riyadh",
+      "tier": "offindex"
+    },
+    {
+      "display": "Tehran",
+      "aliases": ["teheran"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Baghdad",
+      "tier": "offindex"
+    },
+    {
+      "display": "Jerusalem",
+      "aliases": ["al quds", "east jerusalem"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hanoi",
+      "aliases": ["ha noi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jakarta",
+      "tier": "offindex"
+    },
+    {
+      "display": "Manila",
+      "tier": "offindex"
+    },
+    {
+      "display": "Kuala Lumpur",
+      "aliases": ["kl"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Singapore",
+      "aliases": ["singapore city"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Abu Dhabi",
+      "tier": "offindex"
+    },
+    {
+      "display": "Kabul",
+      "tier": "offindex"
+    },
+    {
+      "display": "Islamabad",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bucharest",
+      "aliases": ["bucuresti", "bukarest"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sofia",
+      "tier": "offindex"
+    },
+    {
+      "display": "Belgrade",
+      "aliases": ["beograd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zagreb",
+      "tier": "offindex"
+    },
+    {
+      "display": "Luxembourg",
+      "aliases": ["luxembourg city"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Monaco",
+      "tier": "offindex"
+    },
+    {
+      "display": "Vatican City",
+      "aliases": ["vatican"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Damascus",
+      "aliases": ["dimashq"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Beirut",
+      "tier": "offindex"
+    },
+    {
+      "display": "Doha",
+      "tier": "offindex"
+    },
+    {
+      "display": "Addis Ababa",
+      "aliases": ["addis"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tripoli",
+      "tier": "offindex"
+    },
+    {
+      "display": "Cape Town",
+      "tier": "offindex"
+    },
+    {
+      "display": "Caracas",
+      "tier": "offindex"
+    },
+    {
+      "display": "Panama City",
+      "tier": "offindex"
+    },
+    {
+      "display": "Kingston",
+      "tier": "offindex"
+    },
+    {
+      "display": "Dhaka",
+      "aliases": ["dacca"],
+      "tier": "edge"
+    },
+    {
+      "display": "Colombo",
+      "tier": "edge"
+    },
+    {
+      "display": "Naypyidaw",
+      "aliases": ["nay pyi taw", "naypyitaw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Phnom Penh",
+      "tier": "edge"
+    },
+    {
+      "display": "Vientiane",
+      "tier": "edge"
+    },
+    {
+      "display": "Pyongyang",
+      "tier": "edge"
+    },
+    {
+      "display": "Taipei",
+      "tier": "edge"
+    },
+    {
+      "display": "Thimphu",
+      "tier": "edge"
+    },
+    {
+      "display": "Malé",
+      "tier": "edge"
+    },
+    {
+      "display": "Astana",
+      "aliases": ["nur sultan", "nursultan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tashkent",
+      "tier": "edge"
+    },
+    {
+      "display": "Bishkek",
+      "tier": "edge"
+    },
+    {
+      "display": "Dushanbe",
+      "tier": "edge"
+    },
+    {
+      "display": "Ashgabat",
+      "aliases": ["ashkhabad"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tbilisi",
+      "aliases": ["tiflis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yerevan",
+      "tier": "edge"
+    },
+    {
+      "display": "Baku",
+      "tier": "edge"
+    },
+    {
+      "display": "Minsk",
+      "tier": "edge"
+    },
+    {
+      "display": "Chișinău",
+      "aliases": ["kishinev"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ljubljana",
+      "aliases": ["lubljana"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sarajevo",
+      "tier": "edge"
+    },
+    {
+      "display": "Podgorica",
+      "tier": "edge"
+    },
+    {
+      "display": "Skopje",
+      "tier": "edge"
+    },
+    {
+      "display": "Tirana",
+      "tier": "edge"
+    },
+    {
+      "display": "Pristina",
+      "aliases": ["prishtina"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bratislava",
+      "tier": "edge"
+    },
+    {
+      "display": "Vilnius",
+      "aliases": ["vilna"],
+      "tier": "edge"
+    },
+    {
+      "display": "Riga",
+      "tier": "edge"
+    },
+    {
+      "display": "Tallinn",
+      "tier": "edge"
+    },
+    {
+      "display": "Valletta",
+      "aliases": ["valetta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nicosia",
+      "aliases": ["north nicosia", "lefkosia", "lefkosa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Andorra la Vella",
+      "tier": "edge"
+    },
+    {
+      "display": "San Marino",
+      "tier": "edge"
+    },
+    {
+      "display": "Vaduz",
+      "tier": "edge"
+    },
+    {
+      "display": "Amman",
+      "tier": "edge"
+    },
+    {
+      "display": "Muscat",
+      "tier": "edge"
+    },
+    {
+      "display": "Sanaa",
+      "aliases": ["sana", "sana a"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kuwait City",
+      "aliases": ["al kuwait"],
+      "tier": "edge"
+    },
+    {
+      "display": "Manama",
+      "tier": "edge"
+    },
+    {
+      "display": "Accra",
+      "tier": "edge"
+    },
+    {
+      "display": "Abuja",
+      "tier": "edge"
+    },
+    {
+      "display": "Dakar",
+      "tier": "edge"
+    },
+    {
+      "display": "Rabat",
+      "tier": "edge"
+    },
+    {
+      "display": "Algiers",
+      "aliases": ["alger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tunis",
+      "tier": "edge"
+    },
+    {
+      "display": "Khartoum",
+      "tier": "edge"
+    },
+    {
+      "display": "Kampala",
+      "tier": "edge"
+    },
+    {
+      "display": "Kigali",
+      "tier": "edge"
+    },
+    {
+      "display": "Dodoma",
+      "tier": "edge"
+    },
+    {
+      "display": "Lusaka",
+      "tier": "edge"
+    },
+    {
+      "display": "Harare",
+      "tier": "edge"
+    },
+    {
+      "display": "Pretoria",
+      "aliases": ["tshwane"],
+      "tier": "edge"
+    },
+    {
+      "display": "Luanda",
+      "tier": "edge"
+    },
+    {
+      "display": "Kinshasa",
+      "tier": "edge"
+    },
+    {
+      "display": "Montevideo",
+      "tier": "edge"
+    },
+    {
+      "display": "Quito",
+      "tier": "edge"
+    },
+    {
+      "display": "Asunción",
+      "tier": "edge"
+    },
+    {
+      "display": "La Paz",
+      "tier": "edge"
+    },
+    {
+      "display": "San José",
+      "tier": "edge"
+    },
+    {
+      "display": "Port-au-Prince",
+      "aliases": ["pap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Santo Domingo",
+      "aliases": ["santo domingo de guzman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Guatemala City",
+      "tier": "edge"
+    },
+    {
+      "display": "Port Moresby",
+      "tier": "edge"
+    },
+    {
+      "display": "Suva",
+      "tier": "edge"
+    },
+    {
+      "display": "Apia",
+      "tier": "edge"
+    },
+    {
+      "display": "The Hague",
+      "aliases": ["den haag", "s gravenhage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sucre",
+      "tier": "edge"
+    },
+    {
+      "display": "Georgetown",
+      "aliases": ["george town"],
+      "tier": "edge"
+    },
+    {
+      "display": "San Salvador",
+      "tier": "edge"
+    },
+    {
+      "display": "Managua",
+      "tier": "edge"
+    },
+    {
+      "display": "Nassau",
+      "tier": "edge"
+    },
+    {
+      "display": "Bridgetown",
+      "tier": "edge"
+    },
+    {
+      "display": "Port of Spain",
+      "tier": "edge"
+    },
+    {
+      "display": "San Juan",
+      "tier": "edge"
+    },
+    {
+      "display": "Hamilton",
+      "tier": "edge"
+    },
+    {
+      "display": "Nuuk",
+      "aliases": ["godthab"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gibraltar",
+      "tier": "edge"
+    },
+    {
+      "display": "Freetown",
+      "tier": "edge"
+    },
+    {
+      "display": "Monrovia",
+      "tier": "edge"
+    },
+    {
+      "display": "Brazzaville",
+      "tier": "edge"
+    },
+    {
+      "display": "Juba",
+      "tier": "edge"
+    },
+    {
+      "display": "Djibouti",
+      "aliases": ["djibouti city"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mogadishu",
+      "tier": "edge"
+    },
+    {
+      "display": "Maputo",
+      "tier": "edge"
+    },
+    {
+      "display": "Windhoek",
+      "tier": "edge"
+    },
+    {
+      "display": "Gaborone",
+      "tier": "edge"
+    },
+    {
+      "display": "Antananarivo",
+      "aliases": ["tana", "tananarive"],
+      "tier": "edge"
+    },
+    {
+      "display": "Port Louis",
+      "tier": "edge"
+    },
+    {
+      "display": "Victoria",
+      "tier": "edge"
+    },
+    {
+      "display": "Ngerulmud",
+      "aliases": ["melekeok"],
+      "tier": "fattail",
+      "fact": "Palau's capital has a White House-style Capitol and almost nobody living around it."
+    }
+  ],
+  "tail": [
+    "Paramaribo",
+    "Cayenne",
+    "Tegucigalpa|tegus",
+    "Comayagüela",
+    "Belmopan",
+    "Castries",
+    "Roseau",
+    "Kingstown",
+    "St. George's|saint georges|st georges town",
+    "St. John's|saint johns",
+    "Basseterre|basse terre",
+    "Fort-de-France",
+    "Charlotte Amalie",
+    "Road Town",
+    "The Valley|valley",
+    "Brades",
+    "Plymouth",
+    "Cockburn Town",
+    "Gustavia",
+    "Marigot",
+    "Philipsburg",
+    "Willemstad",
+    "Oranjestad",
+    "Kralendijk",
+    "The Bottom|bottom",
+    "Stanley|port stanley",
+    "Jamestown",
+    "Edinburgh of the Seven Seas",
+    "King Edward Point",
+    "Diego Garcia",
+    "Saint-Pierre|st pierre",
+    "Tórshavn|thorshavn",
+    "Longyearbyen",
+    "Mariehamn",
+    "Douglas",
+    "St. Helier|saint helier",
+    "St. Peter Port|saint peter port",
+    "Episkopi|episkopi cantonment",
+    "Nouakchott",
+    "Bamako",
+    "Niamey",
+    "N'Djamena|ndjamena",
+    "Conakry",
+    "Bissau",
+    "Praia",
+    "Banjul",
+    "Yamoussoukro",
+    "Abidjan",
+    "Lomé",
+    "Porto-Novo",
+    "Cotonou",
+    "Yaoundé",
+    "Bangui",
+    "Libreville",
+    "Malabo",
+    "Ciudad de la Paz|oyala|djibloho",
+    "São Tomé",
+    "Asmara|asmera",
+    "Hargeisa",
+    "Gitega",
+    "Bujumbura",
+    "Lilongwe",
+    "Bloemfontein",
+    "Maseru",
+    "Mbabane|embabane",
+    "Lobamba",
+    "Moroni",
+    "Mamoudzou",
+    "Saint-Denis|st denis",
+    "Aden",
+    "Ramallah",
+    "Putrajaya",
+    "Nusantara",
+    "Sejong|sejong city",
+    "Sri Jayawardenepura Kotte|kotte|sri jayawardenepura|sri jayewardenepura kotte",
+    "Bandar Seri Begawan|bsb|bandar",
+    "Dili",
+    "Honiara",
+    "Port Vila",
+    "Nouméa",
+    "Papeete",
+    "Pago Pago",
+    "Mata Utu",
+    "Funafuti|vaiaku",
+    "Tarawa|south tarawa|bairiki",
+    "Majuro|delap uliga djarrit",
+    "Palikir",
+    "Yaren",
+    "Nukuʻalofa",
+    "Avarua",
+    "Alofi",
+    "Adamstown",
+    "Flying Fish Cove",
+    "West Island",
+    "Saipan|capitol hill",
+    "Hagåtña|agana",
+    "Laayoune|el aaiun|al ayun",
+    "Tifariti",
+    "Sukhumi|sukhum",
+    "Tskhinvali",
+    "Tiraspol",
+    "Port-aux-Français|port aux francais"
+  ],
+  "ambiguous": [],
+  "notes": "Built from https://en.wikipedia.org/wiki/List_of_national_capitals (read December 2026), plus Edinburgh, Cardiff and Belfast. Tokelau's atolls are left out as it has no capital city. Former capitals such as Lagos, Almaty and Yangon are left out; Abidjan, Malabo and Bujumbura stay as they still serve as seats. Basseterre and Basse-Terre are one entry because they read the same. Near neighbours (Kingston and Kingstown, Praha and Praia) are exact names of real capitals, so each scores as typed. Jackpot checked: https://en.wikipedia.org/wiki/Ngerulmud and https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/white-house-style-039ghost-capital039-in-the-pacific-gains-online-fame Rothera is left out: it is a research station, not a capital."
+}

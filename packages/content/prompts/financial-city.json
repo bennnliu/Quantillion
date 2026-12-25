@@ -1,0 +1,867 @@
+{
+  "id": "financial-city",
+  "slot": 1,
+  "text": "Name a city that is a financial centre.",
+  "label": "Financial centre",
+  "category": "World",
+  "scope": "Any city known for banking, markets, funds or offshore finance. Countries don't count.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": []
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Global_Financial_Centres_Index"],
+  "answers": [
+    {
+      "display": "London",
+      "aliases": ["city of london", "canary wharf", "the city", "square mile", "the square mile"],
+      "tier": "consensus"
+    },
+    {
+      "display": "New York",
+      "aliases": [
+        "nyc",
+        "new york city",
+        "ny",
+        "manhattan",
+        "wall street",
+        "big apple",
+        "new york new york",
+        "lower manhattan"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Hong Kong",
+      "aliases": ["hk", "hongkong", "central hong kong"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tokyo",
+      "tier": "consensus"
+    },
+    {
+      "display": "Singapore",
+      "aliases": ["singapore city"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Frankfurt",
+      "aliases": ["frankfurt am main", "ffm", "frankfort"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Zurich",
+      "aliases": ["zürich"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Shanghai",
+      "tier": "consensus"
+    },
+    {
+      "display": "Dubai",
+      "aliases": ["difc"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Geneva",
+      "aliases": ["geneve", "genf"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Luxembourg",
+      "aliases": ["luxembourg city"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Chicago",
+      "tier": "crowded"
+    },
+    {
+      "display": "Paris",
+      "aliases": ["la defense"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Toronto",
+      "aliases": ["bay street"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sydney",
+      "tier": "offindex"
+    },
+    {
+      "display": "San Francisco",
+      "aliases": ["sf", "san fran", "bay area", "san fransisco"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Boston",
+      "tier": "offindex"
+    },
+    {
+      "display": "Mumbai",
+      "aliases": ["bombay", "dalal street", "bkc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shenzhen",
+      "tier": "offindex"
+    },
+    {
+      "display": "Beijing",
+      "aliases": ["peking"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Seoul",
+      "tier": "offindex"
+    },
+    {
+      "display": "Amsterdam",
+      "tier": "offindex"
+    },
+    {
+      "display": "Dublin",
+      "tier": "offindex"
+    },
+    {
+      "display": "Milan",
+      "aliases": ["milano"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Madrid",
+      "tier": "offindex"
+    },
+    {
+      "display": "Los Angeles",
+      "aliases": ["la"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Washington, D.C.",
+      "aliases": ["washington", "dc", "washington dc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Charlotte",
+      "tier": "offindex"
+    },
+    {
+      "display": "Edinburgh",
+      "tier": "offindex"
+    },
+    {
+      "display": "Abu Dhabi",
+      "aliases": ["adgm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Monaco",
+      "aliases": ["monte carlo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "São Paulo",
+      "aliases": ["sampa", "sao paolo", "faria lima"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Moscow",
+      "tier": "offindex"
+    },
+    {
+      "display": "Johannesburg",
+      "aliases": ["joburg", "jozi", "sandton"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Doha",
+      "tier": "offindex"
+    },
+    {
+      "display": "Brussels",
+      "tier": "offindex"
+    },
+    {
+      "display": "Stockholm",
+      "tier": "offindex"
+    },
+    {
+      "display": "Vienna",
+      "tier": "offindex"
+    },
+    {
+      "display": "Melbourne",
+      "tier": "offindex"
+    },
+    {
+      "display": "Montreal",
+      "tier": "offindex"
+    },
+    {
+      "display": "Taipei",
+      "tier": "offindex"
+    },
+    {
+      "display": "Osaka",
+      "tier": "offindex"
+    },
+    {
+      "display": "Hamilton",
+      "aliases": ["hamilton bermuda"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Riyadh",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bangkok",
+      "tier": "offindex"
+    },
+    {
+      "display": "Delhi",
+      "aliases": ["new delhi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tel Aviv",
+      "tier": "offindex"
+    },
+    {
+      "display": "Istanbul",
+      "tier": "offindex"
+    },
+    {
+      "display": "Munich",
+      "aliases": ["münchen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Berlin",
+      "tier": "offindex"
+    },
+    {
+      "display": "Rome",
+      "tier": "offindex"
+    },
+    {
+      "display": "Barcelona",
+      "tier": "offindex"
+    },
+    {
+      "display": "Miami",
+      "tier": "offindex"
+    },
+    {
+      "display": "Manchester",
+      "tier": "offindex"
+    },
+    {
+      "display": "Kuala Lumpur",
+      "aliases": ["kl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jakarta",
+      "tier": "edge"
+    },
+    {
+      "display": "Manila",
+      "aliases": ["makati"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bangalore",
+      "aliases": ["bengaluru"],
+      "tier": "edge"
+    },
+    {
+      "display": "GIFT City",
+      "aliases": ["gift", "gujarat international finance tec city", "gandhinagar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Guangzhou",
+      "aliases": ["canton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hangzhou",
+      "tier": "edge"
+    },
+    {
+      "display": "Chengdu",
+      "tier": "edge"
+    },
+    {
+      "display": "Busan",
+      "aliases": ["pusan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hamburg",
+      "tier": "edge"
+    },
+    {
+      "display": "Copenhagen",
+      "tier": "edge"
+    },
+    {
+      "display": "Oslo",
+      "tier": "edge"
+    },
+    {
+      "display": "Helsinki",
+      "tier": "edge"
+    },
+    {
+      "display": "Warsaw",
+      "tier": "edge"
+    },
+    {
+      "display": "Prague",
+      "tier": "edge"
+    },
+    {
+      "display": "Budapest",
+      "tier": "edge"
+    },
+    {
+      "display": "Athens",
+      "tier": "edge"
+    },
+    {
+      "display": "Lisbon",
+      "tier": "edge"
+    },
+    {
+      "display": "Vancouver",
+      "tier": "edge"
+    },
+    {
+      "display": "Calgary",
+      "tier": "edge"
+    },
+    {
+      "display": "Atlanta",
+      "tier": "edge"
+    },
+    {
+      "display": "Dallas",
+      "tier": "edge"
+    },
+    {
+      "display": "Houston",
+      "tier": "edge"
+    },
+    {
+      "display": "Philadelphia",
+      "aliases": ["philly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Greenwich",
+      "aliases": ["greenwich connecticut", "greenwich ct"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stamford",
+      "aliases": ["stamford connecticut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jersey City",
+      "tier": "edge"
+    },
+    {
+      "display": "Omaha",
+      "aliases": ["omaha nebraska"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wilmington",
+      "aliases": ["wilmington delaware"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minneapolis",
+      "aliases": ["minneapolis st paul", "twin cities"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mexico City",
+      "aliases": ["cdmx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buenos Aires",
+      "tier": "edge"
+    },
+    {
+      "display": "Santiago",
+      "tier": "edge"
+    },
+    {
+      "display": "Bogotá",
+      "tier": "edge"
+    },
+    {
+      "display": "Rio de Janeiro",
+      "aliases": ["rio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Panama City",
+      "tier": "edge"
+    },
+    {
+      "display": "Nassau",
+      "tier": "edge"
+    },
+    {
+      "display": "St Helier",
+      "aliases": ["saint helier"],
+      "tier": "edge"
+    },
+    {
+      "display": "St Peter Port",
+      "aliases": ["saint peter port"],
+      "tier": "edge"
+    },
+    {
+      "display": "Douglas",
+      "tier": "edge"
+    },
+    {
+      "display": "Vaduz",
+      "tier": "edge"
+    },
+    {
+      "display": "Gibraltar",
+      "tier": "edge"
+    },
+    {
+      "display": "Nicosia",
+      "tier": "edge"
+    },
+    {
+      "display": "Limassol",
+      "tier": "edge"
+    },
+    {
+      "display": "Valletta",
+      "tier": "edge"
+    },
+    {
+      "display": "Casablanca",
+      "tier": "edge"
+    },
+    {
+      "display": "Cairo",
+      "tier": "edge"
+    },
+    {
+      "display": "Nairobi",
+      "tier": "edge"
+    },
+    {
+      "display": "Lagos",
+      "tier": "edge"
+    },
+    {
+      "display": "Cape Town",
+      "tier": "edge"
+    },
+    {
+      "display": "Port Louis",
+      "aliases": ["ebene"],
+      "tier": "edge"
+    },
+    {
+      "display": "Manama",
+      "tier": "edge"
+    },
+    {
+      "display": "Kuwait City",
+      "tier": "edge"
+    },
+    {
+      "display": "Tehran",
+      "tier": "edge"
+    },
+    {
+      "display": "Karachi",
+      "tier": "edge"
+    },
+    {
+      "display": "Almaty",
+      "tier": "edge"
+    },
+    {
+      "display": "Astana",
+      "aliases": ["nur sultan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kigali",
+      "tier": "edge"
+    },
+    {
+      "display": "Tallinn",
+      "tier": "edge"
+    },
+    {
+      "display": "Reykjavík",
+      "tier": "edge"
+    },
+    {
+      "display": "Belfast",
+      "tier": "edge"
+    },
+    {
+      "display": "Leeds",
+      "tier": "edge"
+    },
+    {
+      "display": "Glasgow",
+      "tier": "edge"
+    },
+    {
+      "display": "Birmingham",
+      "tier": "edge"
+    },
+    {
+      "display": "Bristol",
+      "tier": "edge"
+    },
+    {
+      "display": "Cardiff",
+      "tier": "edge"
+    },
+    {
+      "display": "Antwerp",
+      "tier": "edge"
+    },
+    {
+      "display": "Venice",
+      "tier": "edge"
+    },
+    {
+      "display": "Florence",
+      "aliases": ["firenze"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turin",
+      "aliases": ["torino"],
+      "tier": "edge"
+    },
+    {
+      "display": "Basel",
+      "aliases": ["basle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zug",
+      "tier": "edge"
+    },
+    {
+      "display": "Bern",
+      "aliases": ["berne"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rotterdam",
+      "tier": "edge"
+    },
+    {
+      "display": "Kyiv",
+      "aliases": ["kiev"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ho Chi Minh City",
+      "aliases": ["saigon", "hcmc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Macau",
+      "aliases": ["macao"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chennai",
+      "aliases": ["madras"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kolkata",
+      "aliases": ["calcutta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Perth",
+      "tier": "edge"
+    },
+    {
+      "display": "Brisbane",
+      "tier": "edge"
+    },
+    {
+      "display": "Auckland",
+      "tier": "edge"
+    },
+    {
+      "display": "Wellington",
+      "tier": "edge"
+    },
+    {
+      "display": "San Diego",
+      "tier": "edge"
+    },
+    {
+      "display": "Seattle",
+      "tier": "edge"
+    },
+    {
+      "display": "Denver",
+      "tier": "edge"
+    },
+    {
+      "display": "Phoenix",
+      "tier": "edge"
+    },
+    {
+      "display": "Columbus",
+      "tier": "edge"
+    },
+    {
+      "display": "Pittsburgh",
+      "tier": "edge"
+    },
+    {
+      "display": "Detroit",
+      "tier": "edge"
+    },
+    {
+      "display": "Baltimore",
+      "tier": "edge"
+    },
+    {
+      "display": "Austin",
+      "tier": "edge"
+    },
+    {
+      "display": "Lima",
+      "tier": "edge"
+    },
+    {
+      "display": "George Town",
+      "aliases": ["georgetown", "george town cayman", "george town grand cayman", "george town cayman islands"],
+      "tier": "fattail",
+      "fact": "Ugland House, one modest office block here, is the registered home of thousands of companies."
+    }
+  ],
+  "tail": [
+    "Bruges|brugge",
+    "Genoa|genova",
+    "Siena",
+    "Lyon",
+    "Lugano",
+    "St. Gallen|saint gallen",
+    "Stuttgart",
+    "Düsseldorf|dusseldorf",
+    "Cologne|köln",
+    "The Hague",
+    "Gothenburg",
+    "Bergen",
+    "Vilnius",
+    "Riga",
+    "Bratislava",
+    "Ljubljana",
+    "Zagreb",
+    "Belgrade",
+    "Sofia",
+    "Bucharest",
+    "Saint Petersburg|st petersburg",
+    "Baku",
+    "Tbilisi",
+    "Yerevan",
+    "Tashkent",
+    "Cyberjaya",
+    "Labuan",
+    "Hanoi",
+    "Tianjin",
+    "Nanjing",
+    "Wuhan",
+    "Xi'an|xian",
+    "Dalian",
+    "Qingdao",
+    "Chongqing",
+    "Suzhou",
+    "Kaohsiung",
+    "Fukuoka",
+    "Nagoya",
+    "Hyderabad",
+    "Pune",
+    "Ahmedabad",
+    "Colombo",
+    "Dhaka",
+    "Lahore",
+    "Muscat",
+    "Amman",
+    "Beirut",
+    "Tunis",
+    "Algiers",
+    "Accra",
+    "Abidjan",
+    "Dakar",
+    "Victoria",
+    "Quebec City|quebec",
+    "Ottawa",
+    "Winnipeg",
+    "Salt Lake City",
+    "Des Moines",
+    "Hartford",
+    "Sioux Falls",
+    "Cincinnati",
+    "Cleveland",
+    "Richmond",
+    "Kansas City",
+    "St. Louis|saint louis",
+    "Milwaukee",
+    "Nashville",
+    "Tampa",
+    "Jacksonville",
+    "Raleigh",
+    "Menlo Park",
+    "Palo Alto|sand hill road|silicon valley",
+    "San Juan",
+    "Road Town",
+    "Bridgetown",
+    "Port of Spain",
+    "Willemstad",
+    "Belize City",
+    "Kingston",
+    "Montevideo",
+    "Caracas",
+    "Guayaquil",
+    "Monterrey",
+    "Medellín",
+    "Lausanne",
+    "Winterthur",
+    "Trieste",
+    "Naples|napoli",
+    "Bologna",
+    "Porto",
+    "Bilbao",
+    "Valencia",
+    "Marseille",
+    "Lille",
+    "Strasbourg",
+    "Aarhus",
+    "Malmö|malmo",
+    "Kraków|krakow|cracow",
+    "Wrocław|wroclaw",
+    "Augsburg",
+    "Lübeck|lubeck",
+    "Tartu",
+    "Hannover|hanover",
+    "Leipzig",
+    "Dortmund",
+    "Liverpool",
+    "Newcastle|newcastle upon tyne",
+    "Sheffield",
+    "Aberdeen",
+    "Halifax",
+    "Norwich",
+    "Bournemouth",
+    "Nottingham",
+    "Cork",
+    "San Jose",
+    "Sacramento",
+    "Portland",
+    "New Haven",
+    "Princeton",
+    "Westport",
+    "Newport Beach",
+    "Boca Raton",
+    "Palm Beach|west palm beach",
+    "Fort Worth",
+    "San Antonio",
+    "Indianapolis",
+    "Louisville",
+    "Memphis",
+    "New Orleans",
+    "Providence",
+    "Buffalo",
+    "Albany",
+    "Newark",
+    "Valley Forge|malvern",
+    "Edmonton",
+    "Plano",
+    "Kyoto",
+    "Kobe",
+    "Yokohama",
+    "Sapporo",
+    "Xiamen",
+    "Ningbo",
+    "Changsha",
+    "Zhengzhou",
+    "Shenyang",
+    "Phnom Penh",
+    "Yangon|rangoon",
+    "Ulaanbaatar|ulan bator",
+    "Kathmandu",
+    "Islamabad",
+    "Adelaide",
+    "Jeddah",
+    "Sharjah",
+    "Jerusalem",
+    "Haifa",
+    "Baghdad",
+    "Izmir",
+    "Alexandria",
+    "Abuja",
+    "Durban",
+    "Pretoria",
+    "Dar es Salaam",
+    "Kampala",
+    "Harare",
+    "Lusaka",
+    "Gaborone",
+    "Windhoek",
+    "Addis Ababa",
+    "Douala",
+    "Luanda",
+    "Rabat",
+    "Brasília|brasilia",
+    "Porto Alegre",
+    "Belo Horizonte",
+    "Córdoba|cordoba",
+    "Rosario",
+    "Quito",
+    "Santo Domingo",
+    "Guadalajara",
+    "Castries",
+    "Basseterre",
+    "Kingstown",
+    "St. John's|saint johns",
+    "Oranjestad",
+    "Philipsburg",
+    "Port Vila",
+    "Apia",
+    "Avarua",
+    "Andorra la Vella",
+    "San Marino"
+  ],
+  "ambiguous": [],
+  "notes": "Based on the Global Financial Centres Index (GFCI 36 and 40 lists) plus historic and regional finance cities. Countries and territories are not accepted in place of their cities. Near neighbours (Geneva and Genova, Wilmington and Wellington) are exact names of real centres, so each scores as typed. Jackpot checked: https://en.wikipedia.org/wiki/Ugland_House and https://www.ctvnews.ca//federal-election-2025/article/brookfield-registered-entities-to-grand-cayman-address-obama-called-largest-tax-scam-in-the-world/"
+}

@@ -1,0 +1,2533 @@
+{
+  "id": "restaurant-chain",
+  "slot": 1,
+  "text": "Name a restaurant, coffee or fast food chain.",
+  "label": "Restaurant chain",
+  "category": "Food",
+  "scope": "Any chain of restaurants, cafes, bakeries, pizza, ice cream or takeaways. Any country.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 150,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "pizza",
+      "burgers",
+      "chicken",
+      "restaurant",
+      "restaurants",
+      "coffee company",
+      "coffee co",
+      "coffee",
+      "group",
+      "{legal}"
+    ]
+  },
+  "sources": ["https://www.tastingtable.com/1989976/why-no-wienerschnitzel-menu/"],
+  "answers": [
+    {
+      "display": "McDonald's",
+      "aliases": [
+        "mcdonalds",
+        "maccies",
+        "maccas",
+        "mickey d's",
+        "mcd",
+        "mcdonald",
+        "maccy d's",
+        "macdonalds",
+        "McCafé"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Starbucks",
+      "aliases": ["sbux", "starbies"],
+      "tier": "consensus"
+    },
+    {
+      "display": "KFC",
+      "aliases": ["kentucky fried chicken", "kentucky"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Burger King",
+      "aliases": ["bk"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Subway",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pizza Hut",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Domino's",
+      "aliases": ["dominos pizza", "dpz", "domino"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Taco Bell",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Wendy's",
+      "aliases": ["wendys"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Chick-fil-A",
+      "aliases": ["chick fil a", "chickfila"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Nando's",
+      "aliases": ["nandos"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Chipotle",
+      "aliases": ["chipotle mexican grill", "cmg", "chipolte"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Five Guys",
+      "aliases": ["5 guys"],
+      "tier": "crowded"
+    },
+    {
+      "display": "In-N-Out",
+      "aliases": ["in n out burger", "in and out"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Dunkin'",
+      "aliases": ["dunkin donuts", "dunkin doughnuts"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Greggs",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Popeyes",
+      "aliases": ["popeyes louisiana kitchen"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Costa",
+      "aliases": ["costa coffee"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Pret",
+      "aliases": ["pret a manger"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tim Hortons",
+      "aliases": ["tims", "timmies", "tim horton"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Krispy Kreme",
+      "aliases": ["krispy kreme doughnuts", "krispy kremes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Papa John's",
+      "aliases": ["papa johns pizza"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Little Caesars",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dairy Queen",
+      "aliases": ["dq"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sonic",
+      "aliases": ["sonic drive in"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Arby's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jack in the Box",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Panda Express",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Panera",
+      "aliases": ["panera bread"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shake Shack",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Whataburger",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Culver's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Carl's Jr",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hardee's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Raising Cane's",
+      "aliases": ["canes", "raising canes chicken fingers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wingstop",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Olive Garden",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Applebee's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chili's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "TGI Fridays",
+      "aliases": ["tgif", "tgi friday's", "fridays"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Outback Steakhouse",
+      "aliases": ["outback"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IHOP",
+      "aliases": ["international house of pancakes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Denny's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Waffle House",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cracker Barrel",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Red Lobster",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buffalo Wild Wings",
+      "aliases": ["bww", "bdubs", "wild wings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "The Cheesecake Factory",
+      "aliases": ["cheesecake factory"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hooters",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wagamama",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "PizzaExpress",
+      "aliases": ["pizza express"],
+      "tier": "offindex"
+    },
+    {
+      "display": "YO! Sushi",
+      "aliases": ["yo sushi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wetherspoons",
+      "aliases": ["j d wetherspoon", "jd wetherspoon", "wetherspoon", "spoons"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Toby Carvery",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Harvester",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Frankie & Benny's",
+      "aliases": ["frankie and bennys"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zizzi",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Prezzo",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wimpy",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jollibee",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Caffè Nero",
+      "aliases": ["cafe nero", "nero"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jimmy John's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jersey Mike's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Firehouse Subs",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quiznos",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Baskin-Robbins",
+      "aliases": ["baskin robbins", "31 ice cream"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ben & Jerry's",
+      "aliases": ["ben and jerrys"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cinnabon",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Auntie Anne's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Qdoba",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bojangles",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "White Castle",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "A&W",
+      "aliases": ["a and w"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dutch Bros",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Peet's",
+      "aliases": ["peets"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Luckin",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crumbl",
+      "aliases": ["crumbl cookies"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cold Stone Creamery",
+      "aliases": ["cold stone"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Häagen-Dazs",
+      "aliases": ["haagen dazs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sbarro",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chuck E. Cheese",
+      "aliases": ["chuck e cheese", "chuckie cheese"],
+      "tier": "offindex"
+    },
+    {
+      "display": "California Pizza Kitchen",
+      "aliases": ["cpk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bella Italia",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Las Iguanas",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dishoom",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Itsu",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wasabi",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Leon",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Beefeater",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Little Chef",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Benihana",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nobu",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hard Rock Cafe",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Planet Hollywood",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rainforest Cafe",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Texas Roadhouse",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "LongHorn Steakhouse",
+      "aliases": ["longhorn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Red Robin",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ruby Tuesday",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "P.F. Chang's",
+      "aliases": ["pf changs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Boston Market",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hungry Jack's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Café Rouge",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kenny Rogers Roasters",
+      "aliases": ["kenny rogers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Supermac's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "The Ivy",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Moe's Southwest Grill",
+      "aliases": ["moes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Del Taco",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "El Pollo Loco",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Church's Chicken",
+      "aliases": ["churchs", "texas chicken"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zaxby's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Steak 'n Shake",
+      "aliases": ["steak and shake"],
+      "tier": "edge"
+    },
+    {
+      "display": "Krystal",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Checkers & Rally's",
+      "aliases": ["checkers", "rallys"],
+      "tier": "edge"
+    },
+    {
+      "display": "Freddy's",
+      "aliases": ["freddys frozen custard"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smashburger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dave's Hot Chicken",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sweetgreen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cava",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Portillo's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nathan's Famous",
+      "aliases": ["nathans"],
+      "tier": "edge"
+    },
+    {
+      "display": "Potbelly",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jason's Deli",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "McAlister's Deli",
+      "aliases": ["mcalisters"],
+      "tier": "edge"
+    },
+    {
+      "display": "Einstein Bros",
+      "aliases": ["einstein bros bagels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blue Bottle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Coffee Bean & Tea Leaf",
+      "aliases": ["coffee bean", "coffee bean and tea leaf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gloria Jean's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Second Cup",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cotti",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tim Ho Wan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mixue",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "CoCo",
+      "aliases": ["coco tea"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gong Cha",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chatime",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jamba",
+      "aliases": ["jamba juice"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smoothie King",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tropical Smoothie Cafe",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Insomnia Cookies",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Amorino",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pinkberry",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Menchie's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Marco's Pizza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Papa Murphy's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Round Table Pizza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Godfather's Pizza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "CiCi's",
+      "aliases": ["cicis pizza"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blaze Pizza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MOD Pizza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Telepizza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Franco Manca",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pizza Pilgrims",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ask Italian",
+      "aliases": ["ask"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carluccio's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Côte",
+      "aliases": ["cote brasserie"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bill's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Turtle Bay",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "EAT",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tortilla",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wahaca",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gourmet Burger Kitchen",
+      "aliases": ["gbk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Byron",
+      "aliases": ["byron burger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Honest Burgers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brewers Fayre",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hungry Horse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Miller & Carter",
+      "aliases": ["miller and carter"],
+      "tier": "edge"
+    },
+    {
+      "display": "Upper Crust",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Millie's Cookies",
+      "aliases": ["millies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Morley's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dixy Chicken",
+      "aliases": ["dixy"],
+      "tier": "edge"
+    },
+    {
+      "display": "German Doner Kebab",
+      "aliases": ["gdk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chopstix",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Quick",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Flunch",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Buffalo Grill",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nordsee",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vapiano",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "L'Osteria",
+      "aliases": ["losteria"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hans im Glück",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Le Pain Quotidien",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Paul",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Brioche Dorée",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pans & Company",
+      "aliases": ["pans and company"],
+      "tier": "edge"
+    },
+    {
+      "display": "100 Montaditos",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Goiko",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Max",
+      "aliases": ["max burgers"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Hesburger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Harry Ramsden's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yard House",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BJ's Restaurant",
+      "aliases": ["bjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carrabba's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bonefish Grill",
+      "aliases": ["bonefish"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ruth's Chris",
+      "aliases": ["ruths chris steak house"],
+      "tier": "edge"
+    },
+    {
+      "display": "Morton's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Capital Grille",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Maggiano's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Romano's Macaroni Grill",
+      "aliases": ["macaroni grill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bob Evans",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Perkins",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Friendly's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sizzler",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Golden Corral",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ponderosa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Boston Pizza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Swiss Chalet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Harvey's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "St-Hubert",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mary Brown's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Boost Juice",
+      "aliases": ["boost"],
+      "tier": "edge"
+    },
+    {
+      "display": "Red Rooster",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Guzman y Gomez",
+      "aliases": ["gyg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oporto",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Grill'd",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BurgerFuel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sukiya",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yoshinoya",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Matsuya",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "CoCo Ichibanya",
+      "aliases": ["cocoichi", "coco curry"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mos Burger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lotteria",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Saizeriya",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sushiro",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kura Sushi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ichiran",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ippudo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Marugame Udon",
+      "aliases": ["marugame"],
+      "tier": "edge"
+    },
+    {
+      "display": "Din Tai Fung",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Haidilao",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bonchon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kyochon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BBQ Chicken",
+      "aliases": ["bb.q chicken", "bbq olive chicken"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paris Baguette",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tous les Jours",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "85C Bakery",
+      "aliases": ["85c"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dicos",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Café de Coral",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Maxim's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ajisen Ramen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Café Coffee Day",
+      "aliases": ["ccd", "coffee day"],
+      "tier": "edge"
+    },
+    {
+      "display": "Haldiram's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Barbeque Nation",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wow! Momo",
+      "aliases": ["wow momo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Al Baik",
+      "aliases": ["albaik"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kudu",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Herfy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Steers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Debonairs",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chicken Licken",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Spur",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Mugg & Bean",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mr Bigg's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chicken Republic",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pollo Campero",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Habib's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bob's",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Giraffas",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vips",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Sanborns",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Giraffe",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chiquito",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "All Bar One",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Heavenly Desserts",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Creams",
+      "aliases": ["creams cafe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Black Sheep",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gail's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Joe & the Juice",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Caribou",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stumptown",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "% Arabica",
+      "aliases": ["arabica"],
+      "tier": "edge"
+    },
+    {
+      "display": "Orange Julius",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wetzel's Pretzels",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mrs. Fields",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Carvel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "TCBY",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mister Donut",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Long John Silver's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Captain D's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Skyline Chili",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Slim Chickens",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fatburger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Johnny Rockets",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Roy Rogers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Habit Burger",
+      "aliases": ["the habit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Schlotzsky's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Blimpie",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Au Bon Pain",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "First Watch",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bob's Big Boy",
+      "aliases": ["big boy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Logan's Roadhouse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Twin Peaks",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dave & Buster's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Famous Dave's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dickey's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bubba Gump",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fogo de Chão",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Noodles & Company",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lou Malnati's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Shakey's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pizza Pizza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pita Pit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Marrybrown",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vkusno i Tochka",
+      "aliases": ["vkusno"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seattle's Best",
+      "aliases": ["seattles best coffee"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Halal Guys",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Patisserie Valerie",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chicken Cottage",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Giggling Squid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rosa's Thai",
+      "aliases": ["rosas thai cafe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pho",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Busaba",
+      "aliases": ["busaba eathai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Strada",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hawksmoor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Flat Iron",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gaucho",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Burger & Lobster",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Real Greek",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Comptoir Libanais",
+      "aliases": ["comptoir"],
+      "tier": "edge"
+    },
+    {
+      "display": "BrewDog",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wildwood",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rossopomodoro",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pepe's Piri Piri",
+      "aliases": ["pepes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sam's Chicken",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Southern Fried Chicken",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Favorite Chicken",
+      "aliases": ["favourite chicken", "favorite fried chicken"],
+      "tier": "edge"
+    },
+    {
+      "display": "West Cornwall Pasty",
+      "aliases": ["west cornwall pasty company"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cooplands",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wenzel's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Spudulike",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Loch Fyne",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stonehouse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bennigan's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fuddruckers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bahama Breeze",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Buca di Beppo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chuy's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "On the Border",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wahlburgers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Souplantation",
+      "aliases": ["sweet tomatoes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Luby's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Old Country Buffet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Howard Johnson's",
+      "aliases": ["howard johnson", "hojo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chi-Chi's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Steak and Ale",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Burger Chef",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Swensen's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jeni's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Salt & Straw",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bruster's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "7 Brew",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Black Rifle Coffee",
+      "aliases": ["black rifle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tully's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Swig",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Playa Bowls",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nothing Bundt Cakes",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bruegger's",
+      "aliases": ["brueggers bagels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mellow Mushroom",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "&pizza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Peter Piper Pizza",
+      "aliases": ["peter piper"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smith & Wollensky",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "STK",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mastro's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Legal Sea Foods",
+      "aliases": ["legal seafood"],
+      "tier": "edge"
+    },
+    {
+      "display": "Landry's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Claim Jumper",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tilted Kilt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "McCormick & Schmick's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pepper Lunch",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gyu-Kaku",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Coffee Club",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Alley",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tealive",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ZUS Coffee",
+      "aliases": ["zus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eddie Rocket's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Apache Pizza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Four Star Pizza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Insomnia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "O'Briens",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Butlers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bewley's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "FEBO",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Del Arte",
+      "aliases": ["pizza del arte"],
+      "tier": "edge"
+    },
+    {
+      "display": "Block House",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BackWerk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kotipizza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chopt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Just Salad",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Zoës Kitchen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "L&L Hawaiian Barbecue",
+      "aliases": ["l&l"],
+      "tier": "edge"
+    },
+    {
+      "display": "Teriyaki Madness",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Genghis Grill",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bluestone Lane",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jamie's Italian",
+      "aliases": ["jamies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Medieval Times",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Magnolia Bakery",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sprinkles",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Milk Bar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Blank Street",
+      "aliases": ["blank street coffee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zuma",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "La Madeleine",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Luke's Lobster",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sushi Samba",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wienerschnitzel",
+      "aliases": ["der wienerschnitzel"],
+      "tier": "fattail",
+      "fact": "Despite its name, this American chain is all about hot dogs rather than Austrian veal cutlets."
+    }
+  ],
+  "tail": [
+    "Ed's Easy Diner",
+    "Browns",
+    "O'Neill's",
+    "Slug and Lettuce",
+    "Yates",
+    "Vintage Inns",
+    "Table Table",
+    "Bar + Block|bar and block",
+    "Sizzling Pubs",
+    "Flaming Grill",
+    "Kaspa's",
+    "Esquires",
+    "Coffee#1|coffee number one",
+    "AMT",
+    "Muffin Break",
+    "Coffee Republic",
+    "Soho Coffee",
+    "Ole & Steen",
+    "Espresso House",
+    "Wayne's Coffee",
+    "Joe's Coffee",
+    "Coffee Beanery",
+    "Scooter's",
+    "Biggby",
+    "PJ's",
+    "Intelligentsia",
+    "Philz",
+    "La Colombe",
+    "Doutor",
+    "Komeda",
+    "Ediya",
+    "A Twosome Place|twosome",
+    "Hollys",
+    "Mega Coffee",
+    "Heytea",
+    "Chagee",
+    "Tiger Sugar",
+    "Kung Fu Tea",
+    "Sharetea",
+    "Happy Lemon",
+    "Pretzelmaker",
+    "Great American Cookies",
+    "Rita's",
+    "Kilwins",
+    "Marble Slab",
+    "Yogen Fruz",
+    "Duck Donuts",
+    "Randy's",
+    "Shipley",
+    "Winchell's",
+    "Honey Dew",
+    "Country Style",
+    "Robin's",
+    "Arthur Treacher's",
+    "Gold Star",
+    "Runza",
+    "Maid-Rite",
+    "Taco John's",
+    "Taco Time",
+    "Taco Cabana",
+    "Taco Bueno",
+    "Rubio's",
+    "Baja Fresh",
+    "Chronic Tacos",
+    "Torchy's",
+    "Fuzzy's",
+    "Tijuana Flats",
+    "Salsarita's",
+    "Freebirds",
+    "Pancheros",
+    "PDQ",
+    "Chester's",
+    "Pollo Tropical",
+    "Golden Chick",
+    "Lee's Famous Recipe",
+    "Guthrie's",
+    "Huey Magoo's",
+    "Starbird",
+    "Hattie B's",
+    "Gus's",
+    "Jack's",
+    "Farmer Boys",
+    "Back Yard Burgers",
+    "Burgerville",
+    "Dick's Drive-In",
+    "Cook Out",
+    "Milo's",
+    "Braum's",
+    "Andy's Frozen Custard",
+    "BurgerFi",
+    "Wayback Burgers",
+    "Elevation Burger",
+    "Umami Burger",
+    "Super Duper",
+    "Which Wich",
+    "Penn Station",
+    "Charleys",
+    "Togo's",
+    "Port of Subs",
+    "Erbert & Gerbert's",
+    "Lenny's",
+    "Capriotti's",
+    "Newk's",
+    "Corner Bakery",
+    "Cosi",
+    "Another Broken Egg",
+    "Snooze",
+    "Village Inn",
+    "Huddle House",
+    "Eat'n Park",
+    "Marie Callender's",
+    "Black Bear Diner",
+    "Shoney's",
+    "O'Charley's",
+    "Smokey Bones",
+    "Mission BBQ",
+    "City Barbeque",
+    "Sonny's",
+    "Joe's Crab Shack",
+    "Cheddar's",
+    "Seasons 52",
+    "Eddie V's",
+    "Fleming's",
+    "Del Frisco's",
+    "Texas de Brazil",
+    "Melting Pot",
+    "Pei Wei",
+    "Fazoli's",
+    "Old Spaghetti Factory",
+    "Uno|uno pizzeria",
+    "Giordano's",
+    "Gino's East",
+    "Jet's Pizza",
+    "Hungry Howie's",
+    "Toppers",
+    "Donatos",
+    "LaRosa's",
+    "Imo's",
+    "Happy Joe's",
+    "Mazzio's",
+    "Pizza Ranch",
+    "Rocky Rococo",
+    "Pizza 73",
+    "Greco",
+    "2 for 1 Pizza|241 pizza",
+    "Smoke's Poutinerie",
+    "New York Fries",
+    "Manchu Wok",
+    "Edo Japan",
+    "Freshii",
+    "Cora",
+    "East Side Mario's",
+    "Kelseys",
+    "Montana's",
+    "The Keg",
+    "Moxies",
+    "Earls",
+    "Cactus Club",
+    "White Spot",
+    "Mr. Sub",
+    "Extreme Pita",
+    "Booster Juice",
+    "Schnitz",
+    "Zambrero",
+    "Mad Mex",
+    "Salsa's",
+    "Chicken Treat",
+    "Nene Chicken",
+    "Gami",
+    "Pizza Capers",
+    "Eagle Boys",
+    "Crust",
+    "Sushi Hub",
+    "Muzz Buzz",
+    "Zarraffa's",
+    "Michel's Patisserie",
+    "Donut King",
+    "Pie Face",
+    "Hell Pizza",
+    "Nakau",
+    "Tenya",
+    "Hotto Motto",
+    "Ootoya",
+    "Yayoiken",
+    "Gusto",
+    "Jonathan's",
+    "Royal Host",
+    "Coco's",
+    "Hamazushi",
+    "Kappa Sushi",
+    "Genki Sushi",
+    "Freshness Burger",
+    "First Kitchen",
+    "Hanamaru Udon|hanamaru",
+    "Kimbap Cheonguk",
+    "Mom's Touch",
+    "Goobne",
+    "Pelicana",
+    "Cheogajip",
+    "Real Kungfu|kungfu",
+    "Yonghe King",
+    "Country Style Cooking",
+    "Little Sheep",
+    "Xibei",
+    "Chowking",
+    "Mang Inasal",
+    "Greenwich",
+    "Red Ribbon",
+    "Goldilocks",
+    "Max's",
+    "The Chicken Rice Shop",
+    "Secret Recipe",
+    "OldTown White Coffee|old town",
+    "Toast Box",
+    "Ya Kun|ya kun kaya toast",
+    "BreadTalk",
+    "J.CO",
+    "Es Teler 77",
+    "Hoka Hoka Bento|hokben",
+    "Highlands",
+    "Phuc Long",
+    "Pizza Company",
+    "MK Restaurants|mk",
+    "Nirula's",
+    "Saravana Bhavan",
+    "Bikanervala",
+    "Sagar Ratna",
+    "Faasos",
+    "Behrouz",
+    "Chaayos",
+    "Chai Point",
+    "Blue Tokai",
+    "Third Wave",
+    "Shawarmer",
+    "Burger Boutique",
+    "Operation Falafel",
+    "Just Falafel",
+    "Roman's Pizza",
+    "Fishaways",
+    "Ocean Basket",
+    "Galito's",
+    "Pedros",
+    "Chicken Inn",
+    "Java House",
+    "El Corral",
+    "Frisby",
+    "Kokoriko",
+    "Crepes & Waffles",
+    "Bembos",
+    "China Wok",
+    "Juan Valdez",
+    "Havanna",
+    "Mostaza",
+    "Doggis",
+    "China in Box",
+    "Spoleto",
+    "Toks",
+    "El Portón",
+    "Burger Ranch",
+    "Aroma Espresso Bar|aroma",
+    "Mado",
+    "Simit Sarayı",
+    "Kahve Dünyası",
+    "Teremok",
+    "Kroshka Kartoshka",
+    "Dodo Pizza",
+    "Shokoladnitsa",
+    "Sphinx",
+    "Da Grasso",
+    "O'Tacos",
+    "Big Fernand",
+    "Courtepaille",
+    "Hippopotamus",
+    "Léon de Bruxelles|leon de bruxelles",
+    "La Pataterie",
+    "Columbus Café",
+    "Balzac Café",
+    "Autogrill",
+    "Old Wild West",
+    "La Piadineria",
+    "Spizzico",
+    "Roadhouse",
+    "Rodilla",
+    "Foster's Hollywood",
+    "Ginos",
+    "La Tagliatella",
+    "H3",
+    "Ember Inns",
+    "Crown Carveries",
+    "Nicholson's",
+    "Pizza Union",
+    "Pizza GoGo",
+    "Perfect Fried Chicken|pfc",
+    "Rooster's Piri Piri",
+    "Birds Bakery",
+    "Warrens Bakery|warrens",
+    "Cornish Bakery",
+    "Pieminister",
+    "Tossed",
+    "Pod",
+    "Abokado",
+    "Crussh",
+    "Benugo",
+    "Caffè Ritazza|ritazza",
+    "Puccino's",
+    "Harris + Hoole|harris and hoole",
+    "BB's Coffee & Muffins|bbs",
+    "Abuelo's",
+    "Uncle Julio's",
+    "Bubba's 33",
+    "Miller's Ale House",
+    "HuHot|huhot mongolian grill",
+    "BD's Mongolian Grill",
+    "Hometown Buffet",
+    "Ryan's",
+    "Furr's",
+    "Piccadilly|piccadilly cafeteria",
+    "Houlihan's",
+    "Max & Erma's",
+    "Sambo's",
+    "Rax",
+    "El Torito",
+    "Handel's",
+    "Van Leeuwen",
+    "Bahama Buck's",
+    "Gregorys Coffee|gregorys",
+    "DIG|dig inn",
+    "Sarku Japan",
+    "Waba Grill",
+    "Flame Broiler",
+    "Ono Hawaiian BBQ",
+    "Nékter|nekter juice bar",
+    "Clean Juice",
+    "Vitality Bowls",
+    "Great Harvest|great harvest bread",
+    "Noah's Bagels|noahs",
+    "Manhattan Bagel",
+    "Pizza Inn",
+    "Ledo Pizza|ledo",
+    "Buddy's Pizza|buddys",
+    "Monical's",
+    "Straw Hat Pizza",
+    "Ocean Prime",
+    "Truluck's",
+    "Chart House",
+    "Quaker Steak & Lube",
+    "Sweet Frog",
+    "Yogurtland",
+    "16 Handles",
+    "Red Mango",
+    "Mucho Burrito",
+    "BarBurrito",
+    "Mr Mikes",
+    "Jack Astor's",
+    "Milestones",
+    "Thai Express",
+    "Osmow's",
+    "Triple O's",
+    "La Belle Province",
+    "Valentine",
+    "Mövenpick",
+    "Maredo",
+    "Kochlöffel",
+    "EXKi",
+    "New York Pizza",
+    "La Place",
+    "Bagels & Beans",
+    "Smullers",
+    "Sibylla",
+    "Frasses",
+    "Bastard Burgers",
+    "Goody's",
+    "Everest",
+    "Coffee Island",
+    "Mikel",
+    "Abrakebabra",
+    "Boojum",
+    "Camile Thai|camile",
+    "Milano",
+    "Pomme de Pain",
+    "La Mie Câline",
+    "Big Mamma",
+    "Crystal Jade",
+    "Putien",
+    "Paradise Dynasty",
+    "Bo's Coffee",
+    "Army Navy",
+    "Yellow Cab|yellow cab pizza",
+    "Angel's Pizza",
+    "Potato Corner",
+    "Old Chang Kee",
+    "Bee Cheng Hiang",
+    "Kopi Kenangan",
+    "Richeese Factory",
+    "Solaria",
+    "Pizza 4P's",
+    "Trung Nguyen",
+    "Café Amazon",
+    "Yifang",
+    "Xing Fu Tang",
+    "KOI|koi the",
+    "LiHO",
+    "Presotea",
+    "Manner",
+    "Nayuki",
+    "Torikizoku",
+    "Watami",
+    "Bikkuri Donkey",
+    "Ringer Hut",
+    "Kourakuen",
+    "Tenkaippin",
+    "Saint Marc Cafe",
+    "Pronto",
+    "Burger Singh",
+    "Theobroma",
+    "Mainland China",
+    "Biryani By Kilo",
+    "Paradise Biryani",
+    "Zaatar w Zeit",
+    "Cook Door",
+    "Mo'men",
+    "Barcelos",
+    "Hungry Lion",
+    "Kauai",
+    "Vida e Caffè",
+    "RocoMamas",
+    "Panarottis",
+    "John Dory's",
+    "Tantalizers",
+    "Sweet Sensation",
+    "Madero",
+    "Ragazzo",
+    "Italianni's",
+    "Café Martínez",
+    "Sushi Train",
+    "Betty's Burgers",
+    "Ribs & Burgers",
+    "Rashays",
+    "Hog's Breath Cafe|hogs breath",
+    "San Churro",
+    "Gelatissimo",
+    "Max Brenner",
+    "Roll'd",
+    "Soul Origin",
+    "Sumo Salad",
+    "Lone Star",
+    "The Pancake Parlour",
+    "Bakers Delight",
+    "Brumby's",
+    "Burgermeister",
+    "The Counter",
+    "Bareburger",
+    "Coco di Mama",
+    "Tonkotsu",
+    "Bone Daddies",
+    "Kanada-Ya",
+    "Shoryu",
+    "Bao",
+    "MEATliquor",
+    "Patty & Bun",
+    "Banana Tree",
+    "Thaikhun",
+    "Cosmo",
+    "Taybarns",
+    "Saltgrass|saltgrass steak house",
+    "Bagel Factory",
+    "Ezell's|ezells famous chicken",
+    "Hot Head Burritos",
+    "Wok to Walk"
+  ],
+  "ambiguous": [],
+  "notes": "Open list of chains. Ice cream, bakery, juice and coffee chains count. Holding companies such as Darden or Yum are not chains and stay out. NEAR_NEIGHBOURS warnings are distinct real brands. Jackpot fact: https://www.nrn.com/food-trends/wienerschnitzel-finally-lives-up-to-its-name and https://www.tastingtable.com/1989976/why-no-wienerschnitzel-menu/. The chain added schnitzel sandwiches only as a limited offer."
+}

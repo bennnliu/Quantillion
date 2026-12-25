@@ -1,0 +1,816 @@
+{
+  "id": "defi-project",
+  "slot": 3,
+  "text": "Name a blockchain, DeFi protocol or stablecoin.",
+  "label": "Chain, DeFi or stablecoin",
+  "category": "Digital assets",
+  "scope": "Any blockchain or layer 2, DeFi app or stablecoin, living or dead. Name or ticker.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 120,
+  "strip": {
+    "prefix": [],
+    "suffix": ["protocol", "network", "finance", "blockchain", "chain", "stablecoin", "dao"]
+  },
+  "sources": ["https://defillama.com/protocols"],
+  "answers": [
+    {
+      "display": "Bitcoin",
+      "aliases": ["btc"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Ethereum",
+      "aliases": ["eth", "ether", "etherium"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Solana",
+      "aliases": ["sol"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tether",
+      "aliases": ["usdt", "usd tether", "tether usdt", "tether usd"],
+      "tier": "consensus"
+    },
+    {
+      "display": "USDC",
+      "aliases": ["usd coin", "circle"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Uniswap",
+      "aliases": ["uni"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Aave",
+      "tier": "consensus",
+      "aliases": ["aave v3"]
+    },
+    {
+      "display": "Cardano",
+      "aliases": ["ada"],
+      "tier": "consensus"
+    },
+    {
+      "display": "BNB Chain",
+      "aliases": ["bnb", "bsc", "binance smart chain", "binance chain", "binance coin"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Dai",
+      "tier": "crowded",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Polygon",
+      "aliases": ["matic", "pol", "polygon zkevm", "polygon pos"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Avalanche",
+      "aliases": ["avax", "avalanche c chain"],
+      "tier": "crowded"
+    },
+    {
+      "display": "XRP Ledger",
+      "aliases": ["xrp", "ripple", "xrpl"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Lido",
+      "aliases": ["lido dao", "ldo", "steth"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polkadot",
+      "aliases": ["dot"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TRON",
+      "aliases": ["trx"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Curve",
+      "aliases": ["curve finance", "crv"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arbitrum",
+      "aliases": ["arb", "arbitrum one"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Optimism",
+      "aliases": ["op", "op mainnet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Base",
+      "tier": "offindex",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "PancakeSwap",
+      "aliases": ["cake"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Compound",
+      "aliases": ["comp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MakerDAO",
+      "aliases": ["maker", "mkr", "Sky", "sky protocol"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TerraUSD",
+      "aliases": ["ust", "ustc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Terra",
+      "aliases": ["luna", "terra luna"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Binance USD",
+      "aliases": ["busd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chainlink",
+      "aliases": ["link"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Litecoin",
+      "aliases": ["ltc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cosmos",
+      "aliases": ["atom", "cosmos hub", "cosmos network"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Toncoin",
+      "aliases": ["ton", "the open network"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stellar",
+      "aliases": ["xlm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SushiSwap",
+      "aliases": ["sushi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ethena",
+      "aliases": ["usde", "ena", "ethena usde", "susde"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hyperliquid",
+      "aliases": ["hype"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sui",
+      "tier": "offindex",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Dogecoin",
+      "aliases": ["doge", "dogechain"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NEAR",
+      "aliases": ["near protocol"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Monero",
+      "aliases": ["xmr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bitcoin Cash",
+      "aliases": ["bch"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ethereum Classic",
+      "aliases": ["etc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lightning Network",
+      "aliases": ["lightning", "bitcoin lightning"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PayPal USD",
+      "aliases": ["pyusd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aptos",
+      "aliases": ["apt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zcash",
+      "aliases": ["zec"],
+      "tier": "offindex"
+    },
+    {
+      "display": "dYdX",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polymarket",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Dash",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "TrueUSD",
+      "aliases": ["tusd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pax Dollar",
+      "aliases": ["usdp", "paxos standard", "pax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ripple USD",
+      "aliases": ["rlusd"],
+      "tier": "edge"
+    },
+    {
+      "display": "World Liberty Financial USD",
+      "aliases": ["usd1"],
+      "tier": "edge"
+    },
+    {
+      "display": "First Digital USD",
+      "aliases": ["fdusd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frax",
+      "aliases": ["frax finance"],
+      "tier": "edge"
+    },
+    {
+      "display": "EURC",
+      "aliases": ["euro coin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Algorand",
+      "aliases": ["algo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tezos",
+      "aliases": ["xtz"],
+      "tier": "edge"
+    },
+    {
+      "display": "EOS",
+      "aliases": ["vaulta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hedera",
+      "aliases": ["hbar", "hedera hashgraph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Internet Computer",
+      "aliases": ["icp", "dfinity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fantom",
+      "aliases": ["ftm", "sonic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cronos",
+      "aliases": ["cro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Starknet",
+      "aliases": ["strk", "starkware"],
+      "tier": "edge"
+    },
+    {
+      "display": "zkSync",
+      "aliases": ["zksync era"],
+      "tier": "edge"
+    },
+    {
+      "display": "Linea",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Scroll",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Blast",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mantle",
+      "aliases": ["mnt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Celestia",
+      "aliases": ["tia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sei",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Injective",
+      "aliases": ["inj"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kaspa",
+      "aliases": ["kas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stacks",
+      "aliases": ["stx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tornado Cash",
+      "tier": "edge",
+      "aliases": ["tornado", "torn"]
+    },
+    {
+      "display": "1inch",
+      "aliases": ["one inch"],
+      "tier": "edge"
+    },
+    {
+      "display": "GMX",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Balancer",
+      "aliases": ["bal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yearn",
+      "aliases": ["yearn finance", "yfi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Synthetix",
+      "aliases": ["snx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Raydium",
+      "aliases": ["ray"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jupiter",
+      "aliases": ["jup"],
+      "tier": "edge"
+    },
+    {
+      "display": "Orca",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Morpho",
+      "tier": "edge",
+      "aliases": ["morpho blue"]
+    },
+    {
+      "display": "Pendle",
+      "tier": "edge",
+      "aliases": ["pendle finance"]
+    },
+    {
+      "display": "EigenLayer",
+      "aliases": ["eigencloud", "eigen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rocket Pool",
+      "aliases": ["rpl", "reth"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ether.fi",
+      "aliases": ["ethfi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jito",
+      "tier": "edge",
+      "aliases": ["jitosol"]
+    },
+    {
+      "display": "THORChain",
+      "aliases": ["rune"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ronin",
+      "tier": "edge",
+      "aliases": ["axie infinity", "axs", "axie"]
+    },
+    {
+      "display": "Filecoin",
+      "aliases": ["fil"],
+      "tier": "edge"
+    },
+    {
+      "display": "VeChain",
+      "aliases": ["vet"],
+      "tier": "edge"
+    },
+    {
+      "display": "IOTA",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Neo",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Shibarium",
+      "aliases": ["shiba inu", "shib", "shiba", "shibaswap", "shiba inu coin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bittensor",
+      "aliases": ["tao"],
+      "tier": "edge"
+    },
+    {
+      "display": "Terra Classic",
+      "aliases": ["lunc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bitcoin SV",
+      "aliases": ["bsv"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Graph",
+      "aliases": ["grt"],
+      "tier": "edge"
+    },
+    {
+      "display": "ENS",
+      "aliases": ["ethereum name service"],
+      "tier": "edge"
+    },
+    {
+      "display": "OpenSea",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pi Network",
+      "aliases": ["pi"],
+      "tier": "edge"
+    },
+    {
+      "display": "USDS",
+      "aliases": ["sky dollar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wrapped Bitcoin",
+      "aliases": ["wbtc", "cbbtc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chia",
+      "aliases": ["xch", "chia coin"],
+      "tier": "fattail",
+      "fact": "Chia is farmed with spare hard drive space instead of power-hungry mining chips."
+    }
+  ],
+  "tail": [
+    "MultiversX|elrond|egld",
+    "Kusama|ksm",
+    "Kava",
+    "Celo|cusd",
+    "Harmony",
+    "Zilliqa|zil",
+    "Waves",
+    "Qtum",
+    "ICON|icx",
+    "NEM|xem",
+    "Ontology|ont",
+    "Theta|theta network",
+    "Flow",
+    "Mina",
+    "Moonbeam",
+    "Moonriver",
+    "Osmosis|osmo",
+    "Secret Network|scrt",
+    "Oasis",
+    "Nervos|ckb",
+    "Conflux|cfx",
+    "Flare|flr",
+    "Kaia|klaytn|klay",
+    "XDC Network|xdc|xinfin",
+    "Core|core dao",
+    "Berachain|bera",
+    "Monad",
+    "MegaETH",
+    "Unichain",
+    "World Chain|worldcoin|wld",
+    "Ink",
+    "Soneium",
+    "Abstract",
+    "Plasma|xpl",
+    "Arc",
+    "Tempo",
+    "Canton|canton network",
+    "Movement",
+    "Manta|manta network|manta pacific",
+    "Taiko",
+    "Mode",
+    "Metis",
+    "Boba",
+    "Loopring|lrc",
+    "Immutable|immutable x|imx",
+    "Gnosis|gnosis chain|xdai",
+    "Rootstock|rsk",
+    "PulseChain|pulse",
+    "HECO|huobi eco chain",
+    "Liquid Network|liquid",
+    "Merlin Chain|merlin",
+    "opBNB",
+    "Astar",
+    "Acala",
+    "Aurora",
+    "Evmos",
+    "Kujira",
+    "Juno",
+    "Akash",
+    "WAX",
+    "Decred|dcr",
+    "Nano",
+    "Siacoin|sia",
+    "Arweave",
+    "Helium|hnt",
+    "Chromia",
+    "Oraichain",
+    "Lisk",
+    "Ardor",
+    "Stratis",
+    "Steem",
+    "Hive",
+    "Bancor|bnt",
+    "Kyber|kyberswap|kyber network",
+    "0x|zrx",
+    "Convex|convex finance|cvx",
+    "Aura",
+    "Liquity|lusd|lqty",
+    "crvUSD",
+    "GHO",
+    "USDD",
+    "Gemini Dollar|gusd",
+    "sUSD",
+    "MIM|magic internet money",
+    "Ampleforth|ampl",
+    "Basis",
+    "Iron Finance|iron|titan",
+    "Neutrino USD|usdn",
+    "Fei|fei usd",
+    "USD0|usual",
+    "Global Dollar|usdg",
+    "AUSD|agora dollar",
+    "USDtb",
+    "Falcon USD|usdf|falcon finance",
+    "EURS|stasis euro",
+    "EURT|euro tether",
+    "Tether Gold|xaut",
+    "PAX Gold|paxg",
+    "Digix",
+    "Reserve|rsr",
+    "JustLend",
+    "Venus|xvs",
+    "Spark|spark protocol",
+    "Maple|maple finance|syrup",
+    "Euler|euler finance",
+    "Fluid|instadapp",
+    "Kamino",
+    "Marinade|marinade finance",
+    "Sanctum",
+    "Drift|drift protocol",
+    "Marginfi",
+    "Solend|save",
+    "Aerodrome|aero",
+    "Velodrome",
+    "Trader Joe|lfj",
+    "QuickSwap",
+    "SpookySwap",
+    "Camelot",
+    "Hashflow",
+    "CoW Swap|cow protocol",
+    "ParaSwap|velora",
+    "Matcha",
+    "Anchor|anchor protocol",
+    "Mirror|mirror protocol",
+    "Olympus|olympusdao|ohm",
+    "Wonderland",
+    "Abracadabra",
+    "Cream|cream finance",
+    "Alpaca Finance",
+    "Beefy|beefy finance",
+    "Harvest Finance",
+    "Alchemix",
+    "Ribbon|aevo",
+    "Opyn",
+    "Lyra|derive",
+    "Hegic",
+    "Perpetual Protocol",
+    "Gains Network|gtrade",
+    "Aster|apollox",
+    "Lighter",
+    "Vertex",
+    "Pump.fun|pump",
+    "Stargate|stg",
+    "Across",
+    "Wormhole|portal bridge",
+    "LayerZero|zro",
+    "Multichain|anyswap",
+    "Poly Network",
+    "Nomad",
+    "Augur",
+    "Nexus Mutual",
+    "InsurAce",
+    "Ondo|ondo finance|usdy",
+    "Centrifuge",
+    "Goldfinch",
+    "TrueFi",
+    "Friend.tech",
+    "USAT|usa tether",
+    "Quant|qnt|overledger",
+    "Render|rndr",
+    "Fetch.ai|fet|artificial superintelligence alliance",
+    "Bitcoin Gold|btg",
+    "Namecoin|nmc",
+    "Peercoin|ppc",
+    "Ravencoin|rvn",
+    "DigiByte|dgb",
+    "Verge|xvg",
+    "Horizen|zen",
+    "Komodo|kmd",
+    "Beam",
+    "Grin",
+    "Firo|zcoin",
+    "Vertcoin|vtc",
+    "Bytecoin",
+    "BitTorrent Chain|btt|bittorrent",
+    "X Layer|okb|okx chain",
+    "Viction|tomochain",
+    "SKALE|skl",
+    "Oasys",
+    "Zora",
+    "Fraxtal",
+    "Swell|swellchain",
+    "Renzo",
+    "Kelp|kelp dao",
+    "Puffer",
+    "Symbiotic",
+    "Babylon",
+    "Stader",
+    "Lens",
+    "ApeChain|apecoin|ape",
+    "Sophon",
+    "Story|story protocol",
+    "Somnia",
+    "Hemi",
+    "Katana",
+    "Fuel",
+    "Eclipse",
+    "Initia",
+    "Dymension",
+    "Saga",
+    "Neutron",
+    "Noble",
+    "Axelar|axl",
+    "Band Protocol|band",
+    "Stargaze",
+    "Provenance",
+    "Hyperledger|hyperledger fabric",
+    "Corda|r3 corda",
+    "Quorum",
+    "EthereumPoW|ethw",
+    "Sepolia",
+    "Goerli",
+    "Serum",
+    "Mango Markets|mango",
+    "Saber",
+    "Meteora",
+    "Pyth|pyth network",
+    "Badger|badgerdao",
+    "Rari Capital|rari|fuse",
+    "Reflexer|rai",
+    "Angle|ageur|eura",
+    "Monerium|eure",
+    "HUSD",
+    "BitUSD",
+    "NuBits",
+    "Libra|diem|facebook libra",
+    "Beanstalk|bean",
+    "Empty Set Dollar|esd",
+    "Silo",
+    "Gearbox",
+    "Radiant|radiant capital",
+    "Benqi",
+    "Moonwell",
+    "Notional",
+    "Thala",
+    "Cetus",
+    "NAVI",
+    "Suilend",
+    "Minswap",
+    "SundaeSwap",
+    "Astroport",
+    "VVS Finance|vvs",
+    "Biswap",
+    "ApeSwap",
+    "DODO",
+    "Wombat",
+    "Platypus",
+    "AirSwap",
+    "IDEX",
+    "EtherDelta",
+    "Bisq",
+    "Premia",
+    "Dopex|stryke",
+    "Kwenta",
+    "edgeX",
+    "Paradex",
+    "Azuro",
+    "Safe|gnosis safe",
+    "Superfluid",
+    "Sablier",
+    "JPM Coin|jpmd|kinexys",
+    "XSGD",
+    "GYEN",
+    "BRZ",
+    "A7A5",
+    "DOLA|inverse finance",
+    "Mountain Protocol USD|usdm",
+    "EURI"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by market value, value locked and public fame on the sources. Dead projects count. Exchanges that are companies (Binance, Coinbase) are left out. Fat Tail fact: https://decrypt.co/resources/what-is-chia-how-to-farm-with-a-hard-drive and https://www.tomshardware.com/uk/how-to/how-to-farm-chia-coin-the-new-storage-based-cryptocurrency Astar and Aster are two different real projects."
+}

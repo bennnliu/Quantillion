@@ -952,3 +952,37 @@ describe('abbreviations that no name lists', () => {
     expect(at('Z')).toBe('unknown');
   });
 });
+
+describe('numbers and signs', () => {
+  const at = judge(
+    prompt([
+      answer('Euler number', { aliases: ['2.7'] }),
+      answer('Half', { aliases: ['1/2', '0.5'] }),
+      answer('Twelve', { aliases: ['12'] }),
+      answer('Pi', { aliases: ['3.14'] }),
+      answer('Square root of 2', { aliases: ['root 2'] }),
+      answer('Minus one', { aliases: ['-1'] }),
+      answer('One', { aliases: ['1'] }),
+      answer('Avogadro', { aliases: ['6 x 10^23'] }),
+      answer('Chi-squared', { aliases: ['chi2'] }),
+      answer('Micrometre', { aliases: ['μm'] }),
+      answer('Metre', { aliases: ['m'] }),
+    ]),
+  );
+  it.each([
+    ['2.7', 'exact:euler-number'],
+    ['27', 'unknown'],
+    ['1/2', 'exact:half'],
+    ['½', 'exact:half'],
+    ['12', 'exact:twelve'],
+    ['π', 'exact:pi'],
+    ['√2', 'exact:square-root-of-2'],
+    ['-1', 'exact:minus-one'],
+    ['1', 'exact:one'],
+    ['1%', 'unknown'],
+    ['6 × 10^23', 'exact:avogadro'],
+    ['χ²', 'exact:chi-squared'],
+    ['µm', 'exact:micrometre'],
+    ['m', 'exact:metre'],
+  ])('reads %s', (text, expected) => expect(at(text, false)).toBe(expected));
+});

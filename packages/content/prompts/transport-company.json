@@ -1,0 +1,1746 @@
+{
+  "id": "transport-company",
+  "slot": 2,
+  "text": "Name a shipping, rail or delivery company.",
+  "label": "Shipping or rail firm",
+  "category": "Transport",
+  "scope": "Shipping lines, railways, post, couriers, freight, trucking and delivery apps, past or present.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 120,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "lines",
+      "line",
+      "railway",
+      "railways",
+      "railroad",
+      "rail",
+      "logistics",
+      "express",
+      "shipping",
+      "transport",
+      "transportation",
+      "freight",
+      "courier",
+      "group",
+      "holdings",
+      "{legal}"
+    ]
+  },
+  "sources": [
+    "https://www.ttnews.com/globalfreight/rankings/2026",
+    "https://en.wikipedia.org/wiki/London_Pneumatic_Despatch_Company",
+    "https://columbia.edu/%7Ebrennan/atmo/25_PNEUM.html"
+  ],
+  "answers": [
+    {
+      "display": "FedEx",
+      "aliases": ["federal express", "fdx", "fedex ground", "fedex freight"],
+      "tier": "consensus"
+    },
+    {
+      "display": "UPS",
+      "aliases": ["united parcel service"],
+      "tier": "consensus"
+    },
+    {
+      "display": "DHL",
+      "aliases": ["dhl express", "dhl supply chain"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Maersk",
+      "aliases": ["ap moller maersk", "a p moller maersk", "moller maersk"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Amazon",
+      "aliases": ["amzn", "amazon logistics", "amazon prime"],
+      "tier": "consensus"
+    },
+    {
+      "display": "USPS",
+      "aliases": [
+        "united states postal service",
+        "us postal service",
+        "usps mail",
+        "postal service",
+        "us mail",
+        "us post office",
+        "united states post office"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Union Pacific",
+      "aliases": ["unp", "up"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Royal Mail",
+      "aliases": ["international distribution services"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Amtrak",
+      "aliases": ["acela"],
+      "tier": "crowded"
+    },
+    {
+      "display": "BNSF",
+      "aliases": ["burlington northern santa fe", "bnsf railway", "burlington northern"],
+      "tier": "crowded"
+    },
+    {
+      "display": "MSC",
+      "aliases": ["mediterranean shipping company", "mediterranean shipping co"],
+      "tier": "crowded"
+    },
+    {
+      "display": "CSX",
+      "tier": "crowded"
+    },
+    {
+      "display": "Evergreen",
+      "aliases": ["evergreen marine"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Norfolk Southern",
+      "aliases": ["nsc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Canadian Pacific Kansas City",
+      "aliases": ["canadian pacific", "cpkc", "cp", "cp rail"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Canadian National",
+      "aliases": ["cn", "cni", "cn rail"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CMA CGM",
+      "aliases": ["cma"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hapag-Lloyd",
+      "aliases": ["hapag"],
+      "tier": "offindex"
+    },
+    {
+      "display": "COSCO",
+      "aliases": ["cosco shipping", "china ocean shipping"],
+      "tier": "offindex"
+    },
+    {
+      "display": "DoorDash",
+      "tier": "offindex"
+    },
+    {
+      "display": "Uber Eats",
+      "aliases": ["ubereats", "uber"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TNT",
+      "aliases": ["tnt express"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deutsche Bahn",
+      "aliases": ["db", "bahn", "german railways", "db cargo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SNCF",
+      "aliases": ["tgv"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Eurostar",
+      "tier": "offindex"
+    },
+    {
+      "display": "J.B. Hunt",
+      "aliases": ["jb hunt", "jbht"],
+      "tier": "offindex"
+    },
+    {
+      "display": "XPO",
+      "tier": "offindex"
+    },
+    {
+      "display": "Old Dominion",
+      "aliases": ["odfl", "old dominion freight line"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pony Express",
+      "tier": "offindex"
+    },
+    {
+      "display": "Canada Post",
+      "tier": "offindex"
+    },
+    {
+      "display": "Australia Post",
+      "aliases": ["auspost"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Instacart",
+      "tier": "offindex"
+    },
+    {
+      "display": "Deliveroo",
+      "tier": "offindex"
+    },
+    {
+      "display": "Evri",
+      "aliases": ["hermes", "myhermes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "DPD",
+      "aliases": ["dpdgroup", "interlink", "interlink express", "dpd local"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yellow",
+      "aliases": ["yellow freight", "yrc", "roadway"],
+      "tier": "offindex"
+    },
+    {
+      "display": "DSV",
+      "tier": "edge"
+    },
+    {
+      "display": "Kuehne + Nagel",
+      "aliases": ["kuehne and nagel", "kuehne nagel", "kn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "DB Schenker",
+      "aliases": ["schenker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nippon Express",
+      "aliases": ["nx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yamato",
+      "aliases": ["kuroneko", "yamato transport"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sagawa",
+      "aliases": ["sagawa express", "sg holdings"],
+      "tier": "edge"
+    },
+    {
+      "display": "SF Express",
+      "aliases": ["sf", "shun feng"],
+      "tier": "edge"
+    },
+    {
+      "display": "ONE",
+      "aliases": ["ocean network express"],
+      "tier": "edge"
+    },
+    {
+      "display": "HMM",
+      "aliases": ["hyundai merchant marine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yang Ming",
+      "tier": "edge"
+    },
+    {
+      "display": "ZIM",
+      "tier": "offindex"
+    },
+    {
+      "display": "Hanjin",
+      "aliases": ["hanjin shipping"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NYK",
+      "aliases": ["nippon yusen", "nyk line"],
+      "tier": "edge"
+    },
+    {
+      "display": "MOL",
+      "aliases": ["mitsui osk"],
+      "tier": "edge"
+    },
+    {
+      "display": "K Line",
+      "aliases": ["kawasaki kisen"],
+      "tier": "edge"
+    },
+    {
+      "display": "OOCL",
+      "aliases": ["orient overseas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matson",
+      "tier": "edge"
+    },
+    {
+      "display": "Wallenius Wilhelmsen",
+      "tier": "edge"
+    },
+    {
+      "display": "Frontline",
+      "tier": "edge"
+    },
+    {
+      "display": "Cunard",
+      "tier": "offindex"
+    },
+    {
+      "display": "P&O",
+      "aliases": ["p and o", "p and o ferries", "peninsular and oriental", "p and o cruises", "p and o nedlloyd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stena",
+      "aliases": ["stena line"],
+      "tier": "edge"
+    },
+    {
+      "display": "DFDS",
+      "tier": "edge"
+    },
+    {
+      "display": "Geodis",
+      "tier": "edge"
+    },
+    {
+      "display": "Geopost",
+      "tier": "edge"
+    },
+    {
+      "display": "GLS",
+      "tier": "edge"
+    },
+    {
+      "display": "La Poste",
+      "tier": "offindex"
+    },
+    {
+      "display": "Colissimo",
+      "tier": "edge"
+    },
+    {
+      "display": "Deutsche Post",
+      "tier": "edge"
+    },
+    {
+      "display": "PostNL",
+      "tier": "edge"
+    },
+    {
+      "display": "Japan Post",
+      "tier": "offindex"
+    },
+    {
+      "display": "India Post",
+      "tier": "edge"
+    },
+    {
+      "display": "China Post",
+      "tier": "edge"
+    },
+    {
+      "display": "An Post",
+      "tier": "edge"
+    },
+    {
+      "display": "Indian Railways",
+      "tier": "offindex"
+    },
+    {
+      "display": "China Railway",
+      "aliases": ["china state railway"],
+      "tier": "edge"
+    },
+    {
+      "display": "Russian Railways",
+      "aliases": ["rzd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Japan Railways",
+      "aliases": ["jr", "jr east", "jr central", "jr west", "shinkansen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Network Rail",
+      "tier": "offindex"
+    },
+    {
+      "display": "LNER",
+      "aliases": ["london and north eastern", "london north eastern railway"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GWR",
+      "aliases": ["great western", "great western railway", "first great western"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Avanti West Coast",
+      "aliases": ["avanti"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trenitalia",
+      "tier": "edge"
+    },
+    {
+      "display": "Italo",
+      "aliases": ["ntv"],
+      "tier": "edge"
+    },
+    {
+      "display": "Renfe",
+      "tier": "edge"
+    },
+    {
+      "display": "Brightline",
+      "tier": "edge"
+    },
+    {
+      "display": "Conrail",
+      "tier": "offindex"
+    },
+    {
+      "display": "Penn Central",
+      "tier": "edge"
+    },
+    {
+      "display": "Kansas City Southern",
+      "aliases": ["kcs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ryder",
+      "tier": "offindex"
+    },
+    {
+      "display": "Schneider",
+      "aliases": ["schneider national"],
+      "tier": "edge"
+    },
+    {
+      "display": "Werner",
+      "tier": "edge"
+    },
+    {
+      "display": "Knight-Swift",
+      "aliases": ["swift", "knight", "swift transportation"],
+      "tier": "edge"
+    },
+    {
+      "display": "C.H. Robinson",
+      "aliases": ["ch robinson", "chrw"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Expeditors",
+      "aliases": ["expd"],
+      "tier": "edge"
+    },
+    {
+      "display": "GXO",
+      "tier": "edge"
+    },
+    {
+      "display": "Estes",
+      "tier": "edge"
+    },
+    {
+      "display": "Saia",
+      "tier": "edge"
+    },
+    {
+      "display": "ArcBest",
+      "aliases": ["abf"],
+      "tier": "edge"
+    },
+    {
+      "display": "TFI",
+      "aliases": ["tforce"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grubhub",
+      "tier": "offindex"
+    },
+    {
+      "display": "Just Eat",
+      "aliases": ["just eat takeaway"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Glovo",
+      "tier": "edge"
+    },
+    {
+      "display": "Gopuff",
+      "tier": "edge"
+    },
+    {
+      "display": "Postmates",
+      "tier": "offindex"
+    },
+    {
+      "display": "Zomato",
+      "tier": "edge"
+    },
+    {
+      "display": "Swiggy",
+      "tier": "edge"
+    },
+    {
+      "display": "Meituan",
+      "tier": "edge"
+    },
+    {
+      "display": "Lalamove",
+      "tier": "edge"
+    },
+    {
+      "display": "Uber Freight",
+      "tier": "edge"
+    },
+    {
+      "display": "Flexport",
+      "tier": "edge"
+    },
+    {
+      "display": "U-Haul",
+      "tier": "offindex"
+    },
+    {
+      "display": "Penske",
+      "tier": "offindex"
+    },
+    {
+      "display": "Pneumatic Despatch",
+      "aliases": [
+        "london pneumatic despatch",
+        "pneumatic dispatch",
+        "london pneumatic dispatch",
+        "pneumatic despatch company"
+      ],
+      "tier": "fattail",
+      "fact": "It blew London mail through underground tubes, and a few daring people rode along inside."
+    },
+    {
+      "display": "Purolator",
+      "tier": "edge"
+    },
+    {
+      "display": "Aramex",
+      "tier": "edge"
+    },
+    {
+      "display": "Blue Dart",
+      "tier": "edge"
+    },
+    {
+      "display": "Delhivery",
+      "tier": "edge"
+    },
+    {
+      "display": "J&T Express",
+      "aliases": ["j and t", "j&t", "jandt"],
+      "tier": "edge"
+    },
+    {
+      "display": "JD Logistics",
+      "aliases": ["jd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cainiao",
+      "tier": "edge"
+    },
+    {
+      "display": "CEVA",
+      "tier": "edge"
+    },
+    {
+      "display": "Panalpina",
+      "tier": "edge"
+    },
+    {
+      "display": "Toll",
+      "tier": "edge"
+    },
+    {
+      "display": "Via Rail",
+      "aliases": ["via"],
+      "tier": "edge"
+    },
+    {
+      "display": "Caltrain",
+      "tier": "edge"
+    },
+    {
+      "display": "Metrolink",
+      "tier": "edge"
+    },
+    {
+      "display": "LIRR",
+      "aliases": ["long island"],
+      "tier": "edge"
+    },
+    {
+      "display": "Santa Fe",
+      "aliases": ["atchison topeka and santa fe", "atsf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Southern Pacific",
+      "tier": "edge"
+    },
+    {
+      "display": "Great Northern",
+      "tier": "edge"
+    },
+    {
+      "display": "Rock Island",
+      "tier": "edge"
+    },
+    {
+      "display": "Pennsylvania Railroad",
+      "aliases": ["prr"],
+      "tier": "edge"
+    },
+    {
+      "display": "New York Central",
+      "tier": "edge"
+    },
+    {
+      "display": "Baltimore and Ohio",
+      "aliases": ["b&o", "b and o"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reading",
+      "tier": "edge"
+    },
+    {
+      "display": "Southern",
+      "tier": "edge"
+    },
+    {
+      "display": "British Rail",
+      "tier": "offindex"
+    },
+    {
+      "display": "Southeastern",
+      "tier": "edge"
+    },
+    {
+      "display": "Northern",
+      "aliases": ["northern trains"],
+      "tier": "edge"
+    },
+    {
+      "display": "ScotRail",
+      "tier": "edge"
+    },
+    {
+      "display": "TransPennine",
+      "aliases": ["transpennine express"],
+      "tier": "edge"
+    },
+    {
+      "display": "CrossCountry",
+      "tier": "edge"
+    },
+    {
+      "display": "c2c",
+      "tier": "edge"
+    },
+    {
+      "display": "Thameslink",
+      "aliases": ["govia thameslink"],
+      "tier": "edge"
+    },
+    {
+      "display": "South Western",
+      "tier": "edge"
+    },
+    {
+      "display": "Irish Rail",
+      "aliases": ["iarnrod eireann"],
+      "tier": "edge"
+    },
+    {
+      "display": "MTR",
+      "tier": "edge"
+    },
+    {
+      "display": "SBB",
+      "aliases": ["swiss federal railways"],
+      "tier": "edge"
+    },
+    {
+      "display": "ÖBB",
+      "aliases": ["obb", "austrian federal railways"],
+      "tier": "edge"
+    },
+    {
+      "display": "NS",
+      "aliases": ["nederlandse spoorwegen", "dutch railways"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eurotunnel",
+      "aliases": ["getlink", "le shuttle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thalys",
+      "tier": "edge"
+    },
+    {
+      "display": "Sea-Land",
+      "aliases": ["sealand"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hamburg Süd",
+      "aliases": ["hamburg sud"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brittany Ferries",
+      "tier": "edge"
+    },
+    {
+      "display": "CalMac",
+      "aliases": ["caledonian macbrayne"],
+      "tier": "edge"
+    },
+    {
+      "display": "White Star",
+      "tier": "offindex"
+    },
+    {
+      "display": "East India Company",
+      "aliases": ["british east india company", "english east india company"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hamburg America",
+      "aliases": ["hapag amerika"],
+      "tier": "edge"
+    },
+    {
+      "display": "Holland America",
+      "tier": "edge"
+    },
+    {
+      "display": "Wells Fargo",
+      "tier": "offindex"
+    },
+    {
+      "display": "Cargolux",
+      "tier": "edge"
+    },
+    {
+      "display": "Atlas Air",
+      "tier": "edge"
+    },
+    {
+      "display": "Parcelforce",
+      "tier": "offindex"
+    },
+    {
+      "display": "Yodel",
+      "tier": "edge"
+    },
+    {
+      "display": "InPost",
+      "tier": "edge"
+    },
+    {
+      "display": "Eddie Stobart",
+      "aliases": ["stobart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wincanton",
+      "tier": "edge"
+    },
+    {
+      "display": "New Zealand Post",
+      "aliases": ["nz post"],
+      "tier": "edge"
+    },
+    {
+      "display": "SingPost",
+      "aliases": ["singapore post"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hongkong Post",
+      "tier": "edge"
+    },
+    {
+      "display": "Correos",
+      "tier": "edge"
+    },
+    {
+      "display": "Poste Italiane",
+      "tier": "edge"
+    },
+    {
+      "display": "Swiss Post",
+      "aliases": ["die post"],
+      "tier": "edge"
+    },
+    {
+      "display": "PostNord",
+      "tier": "edge"
+    },
+    {
+      "display": "Correios",
+      "tier": "edge"
+    },
+    {
+      "display": "Shipt",
+      "tier": "edge"
+    },
+    {
+      "display": "Getir",
+      "tier": "edge"
+    },
+    {
+      "display": "Foodpanda",
+      "tier": "edge"
+    },
+    {
+      "display": "Wolt",
+      "tier": "edge"
+    },
+    {
+      "display": "Rappi",
+      "tier": "edge"
+    },
+    {
+      "display": "Delivery Hero",
+      "tier": "edge"
+    },
+    {
+      "display": "Menulog",
+      "tier": "edge"
+    },
+    {
+      "display": "SkipTheDishes",
+      "aliases": ["skip the dishes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seamless",
+      "tier": "edge"
+    },
+    {
+      "display": "PODS",
+      "tier": "edge"
+    },
+    {
+      "display": "Pickfords",
+      "tier": "edge"
+    },
+    {
+      "display": "Greyhound Package Express",
+      "aliases": ["greyhound", "greyhound lines"],
+      "tier": "edge"
+    },
+    {
+      "display": "Landstar",
+      "tier": "edge"
+    },
+    {
+      "display": "Post Office",
+      "tier": "offindex"
+    },
+    {
+      "display": "London Underground",
+      "aliases": ["tfl", "transport for london", "tube", "the tube", "underground"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Orient Express",
+      "aliases": ["venice simplon orient express"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Virgin Trains",
+      "aliases": ["virgin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Carnival",
+      "aliases": ["carnival cruise line", "carnival cruises"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Royal Caribbean",
+      "tier": "offindex"
+    },
+    {
+      "display": "Dutch East India Company",
+      "aliases": ["dutch east india", "voc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Great British Railways",
+      "aliases": ["gbr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Railtrack",
+      "tier": "edge"
+    },
+    {
+      "display": "Freightliner",
+      "tier": "edge"
+    },
+    {
+      "display": "Merseyrail",
+      "tier": "edge"
+    },
+    {
+      "display": "Transport for Wales",
+      "aliases": ["tfw", "tfw rail"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hull Trains",
+      "tier": "edge"
+    },
+    {
+      "display": "Grand Central",
+      "tier": "edge"
+    },
+    {
+      "display": "Lumo",
+      "tier": "edge"
+    },
+    {
+      "display": "London Overground",
+      "aliases": ["overground"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heathrow Express",
+      "tier": "edge"
+    },
+    {
+      "display": "Gatwick Express",
+      "tier": "edge"
+    },
+    {
+      "display": "Caledonian Sleeper",
+      "tier": "edge"
+    },
+    {
+      "display": "FirstGroup",
+      "aliases": ["first group", "first"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stagecoach",
+      "tier": "edge"
+    },
+    {
+      "display": "Arriva",
+      "tier": "edge"
+    },
+    {
+      "display": "National Express",
+      "tier": "edge"
+    },
+    {
+      "display": "Go-Ahead",
+      "tier": "edge"
+    },
+    {
+      "display": "West Midlands Railway",
+      "aliases": ["london northwestern", "west midlands trains", "west midlands"],
+      "tier": "edge"
+    },
+    {
+      "display": "BART",
+      "aliases": ["bay area rapid transit"],
+      "tier": "edge"
+    },
+    {
+      "display": "MTA",
+      "aliases": ["new york subway", "metropolitan transportation authority"],
+      "tier": "edge"
+    },
+    {
+      "display": "SEPTA",
+      "tier": "edge"
+    },
+    {
+      "display": "MBTA",
+      "tier": "edge"
+    },
+    {
+      "display": "Metra",
+      "tier": "edge"
+    },
+    {
+      "display": "WMATA",
+      "aliases": ["dc metro", "washington metro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central Pacific",
+      "tier": "edge"
+    },
+    {
+      "display": "New Haven",
+      "aliases": ["new york new haven and hartford"],
+      "tier": "edge"
+    },
+    {
+      "display": "Norfolk & Western",
+      "tier": "edge"
+    },
+    {
+      "display": "Missouri Pacific",
+      "aliases": ["mopac"],
+      "tier": "edge"
+    },
+    {
+      "display": "Burlington Route",
+      "aliases": ["cb and q", "chicago burlington and quincy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Soo Line",
+      "aliases": ["soo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Denver & Rio Grande",
+      "aliases": ["rio grande", "denver and rio grande western"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rocky Mountaineer",
+      "tier": "edge"
+    },
+    {
+      "display": "RATP",
+      "tier": "edge"
+    },
+    {
+      "display": "SMRT",
+      "tier": "edge"
+    },
+    {
+      "display": "Queensland Rail",
+      "tier": "edge"
+    },
+    {
+      "display": "Sydney Trains",
+      "tier": "edge"
+    },
+    {
+      "display": "V/Line",
+      "tier": "edge"
+    },
+    {
+      "display": "NSW TrainLink",
+      "tier": "edge"
+    },
+    {
+      "display": "The Ghan",
+      "aliases": ["journey beyond", "ghan", "indian pacific"],
+      "tier": "edge"
+    },
+    {
+      "display": "Norwegian Cruise Line",
+      "aliases": ["ncl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Princess Cruises",
+      "aliases": ["princess"],
+      "tier": "edge"
+    },
+    {
+      "display": "Celebrity Cruises",
+      "aliases": ["celebrity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Disney Cruise Line",
+      "aliases": ["disney", "disney cruises"],
+      "tier": "edge"
+    },
+    {
+      "display": "Viking",
+      "aliases": ["viking cruises"],
+      "tier": "edge"
+    },
+    {
+      "display": "Viking Line",
+      "tier": "edge"
+    },
+    {
+      "display": "Hurtigruten",
+      "tier": "edge"
+    },
+    {
+      "display": "Costa",
+      "aliases": ["costa cruises", "costa crociere"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fred. Olsen",
+      "aliases": ["fred olsen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Red Star Line",
+      "aliases": ["red star"],
+      "tier": "edge"
+    },
+    {
+      "display": "Color Line",
+      "tier": "edge"
+    },
+    {
+      "display": "Tallink",
+      "aliases": ["tallink silja", "silja"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sealink",
+      "tier": "edge"
+    },
+    {
+      "display": "Hoverspeed",
+      "tier": "edge"
+    },
+    {
+      "display": "Townsend Thoresen",
+      "tier": "edge"
+    },
+    {
+      "display": "Staten Island Ferry",
+      "tier": "edge"
+    },
+    {
+      "display": "Torm",
+      "tier": "edge"
+    },
+    {
+      "display": "Stolt-Nielsen",
+      "aliases": ["stolt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swire",
+      "aliases": ["china navigation"],
+      "tier": "edge"
+    },
+    {
+      "display": "RXO",
+      "tier": "edge"
+    },
+    {
+      "display": "Coyote",
+      "aliases": ["coyote logistics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Convoy",
+      "tier": "edge"
+    },
+    {
+      "display": "TQL",
+      "aliases": ["total quality logistics"],
+      "tier": "edge"
+    },
+    {
+      "display": "North American Van Lines",
+      "aliases": ["north american"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bekins",
+      "tier": "edge"
+    },
+    {
+      "display": "Consolidated Freightways",
+      "tier": "edge"
+    },
+    {
+      "display": "Overnite",
+      "tier": "edge"
+    },
+    {
+      "display": "Pitney Bowes",
+      "tier": "edge"
+    },
+    {
+      "display": "CitySprint",
+      "aliases": ["city sprint"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stuart",
+      "tier": "edge"
+    },
+    {
+      "display": "Chronopost",
+      "tier": "edge"
+    },
+    {
+      "display": "Mondial Relay",
+      "tier": "edge"
+    },
+    {
+      "display": "SEUR",
+      "tier": "edge"
+    },
+    {
+      "display": "Nova Poshta",
+      "aliases": ["nova post"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grab",
+      "aliases": ["grabfood"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gojek",
+      "aliases": ["gofood", "go jek"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zepto",
+      "tier": "edge"
+    },
+    {
+      "display": "Blinkit",
+      "aliases": ["grofers"],
+      "tier": "edge"
+    },
+    {
+      "display": "BigBasket",
+      "aliases": ["big basket"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ele.me",
+      "aliases": ["eleme"],
+      "tier": "edge"
+    },
+    {
+      "display": "FreshDirect",
+      "aliases": ["fresh direct"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kozmo",
+      "tier": "edge"
+    },
+    {
+      "display": "Drizly",
+      "tier": "edge"
+    },
+    {
+      "display": "Favor",
+      "tier": "edge"
+    },
+    {
+      "display": "Waitr",
+      "tier": "edge"
+    },
+    {
+      "display": "Hungryhouse",
+      "aliases": ["hungry house"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foodora",
+      "tier": "edge"
+    },
+    {
+      "display": "Zapp",
+      "tier": "edge"
+    },
+    {
+      "display": "Ocado",
+      "tier": "edge"
+    },
+    {
+      "display": "PedidosYa",
+      "tier": "edge"
+    },
+    {
+      "display": "Peapod",
+      "tier": "edge"
+    },
+    {
+      "display": "Zipline",
+      "tier": "edge"
+    },
+    {
+      "display": "Wing",
+      "tier": "edge"
+    },
+    {
+      "display": "American Express",
+      "aliases": ["amex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Red Star Parcels",
+      "tier": "edge"
+    },
+    {
+      "display": "XpressBees",
+      "tier": "edge"
+    },
+    {
+      "display": "JNE",
+      "tier": "edge"
+    },
+    {
+      "display": "LBC",
+      "tier": "edge"
+    },
+    {
+      "display": "Shopee Xpress",
+      "aliases": ["spx", "shopee", "shopeefood"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Courier Guy",
+      "aliases": ["courier guy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sendle",
+      "tier": "edge"
+    },
+    {
+      "display": "Mercado Envios",
+      "aliases": ["mercado libre"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jahez",
+      "tier": "edge"
+    },
+    {
+      "display": "Westbahn",
+      "tier": "edge"
+    },
+    {
+      "display": "RegioJet",
+      "tier": "edge"
+    },
+    {
+      "display": "Ouigo",
+      "tier": "edge"
+    },
+    {
+      "display": "Polar Air Cargo",
+      "aliases": ["polar air"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "OnTrac",
+    "LaserShip",
+    "Spee-Dee|spee dee delivery",
+    "DTDC",
+    "Ekart",
+    "Ecom Express",
+    "ZTO|zto express",
+    "YTO",
+    "STO Express|sto",
+    "Yunda",
+    "Kerry Logistics|kln|kerry",
+    "CJ Logistics|cj",
+    "Lotte Global Logistics",
+    "Ninja Van",
+    "Flash Express",
+    "Kintetsu World Express|kwe",
+    "Sinotrans",
+    "Dachser",
+    "Rhenus",
+    "Hellmann",
+    "Agility",
+    "Bolloré|bollore logistics",
+    "Damco",
+    "Linfox",
+    "StarTrack",
+    "Aurizon",
+    "Pacific National",
+    "KiwiRail",
+    "Ontario Northland",
+    "GO Transit|go",
+    "Metro-North",
+    "NJ Transit",
+    "Alaska Railroad",
+    "Florida East Coast|fec",
+    "Genesee & Wyoming|genesee and wyoming",
+    "Watco",
+    "Illinois Central",
+    "Northern Pacific",
+    "Chicago and North Western",
+    "Milwaukee Road",
+    "Erie",
+    "Lehigh Valley",
+    "Lackawanna",
+    "Seaboard",
+    "Chessie|chessie system",
+    "Grand Trunk",
+    "London and North Western|lnwr",
+    "London Midland and Scottish|lms",
+    "Stockton and Darlington",
+    "Liverpool and Manchester",
+    "Chiltern",
+    "Greater Anglia",
+    "East Midlands",
+    "Northern Ireland Railways|nir",
+    "Translink",
+    "SNCB|nmbs",
+    "DSB",
+    "SJ",
+    "Vy|nsb",
+    "VR",
+    "PKP",
+    "Czech Railways|ceske drahy",
+    "MÁV|mav",
+    "CFR",
+    "Adif",
+    "CP Comboios|comboios de portugal",
+    "Hellenic Train|trainose",
+    "TCDD",
+    "Israel Railways",
+    "Korail",
+    "Taiwan Railway",
+    "MRS",
+    "Rumo",
+    "Ferromex",
+    "Transnet",
+    "PRASA",
+    "Kenya Railways",
+    "Pakistan Railways",
+    "Bangladesh Railway",
+    "Flixtrain|flix",
+    "Wan Hai",
+    "SITC",
+    "PIL|pacific international lines",
+    "X-Press Feeders",
+    "APL|american president lines",
+    "NOL|neptune orient",
+    "Safmarine",
+    "UASC",
+    "CSAV",
+    "China Shipping",
+    "Seaspan",
+    "Danaos",
+    "Costamare",
+    "Teekay",
+    "Euronav",
+    "Scorpio Tankers|scorpio",
+    "Star Bulk",
+    "Golden Ocean",
+    "Pacific Basin",
+    "BW Group|bw",
+    "Bahri",
+    "MISC",
+    "Sovcomflot",
+    "Grimaldi",
+    "Höegh Autoliners|hoegh",
+    "Crowley",
+    "Tote",
+    "Seacor",
+    "Irish Ferries",
+    "Wightlink",
+    "Red Funnel",
+    "Washington State Ferries",
+    "BC Ferries",
+    "Black Ball",
+    "Collins Line|collins",
+    "Inman",
+    "North German Lloyd|norddeutscher lloyd",
+    "Blue Star",
+    "Union-Castle",
+    "Ellerman",
+    "Onassis|olympic maritime",
+    "Butterfield Overland|butterfield",
+    "Adams Express",
+    "Railway Express Agency|rea",
+    "Emery|emery worldwide",
+    "Airborne Express|airborne",
+    "Flying Tiger|flying tiger line",
+    "Kalitta",
+    "City Link",
+    "UK Mail",
+    "APC|apc overnight",
+    "DX",
+    "Tuffnells",
+    "Norbert Dentressangle",
+    "Palletline",
+    "Whistl",
+    "Collect+|collect plus",
+    "CourierPost",
+    "Pos Malaysia",
+    "Thailand Post",
+    "Posti",
+    "Poczta Polska",
+    "CTT",
+    "Austrian Post",
+    "bpost",
+    "South African Post Office|sapo",
+    "Correos de Mexico",
+    "Russian Post|pochta",
+    "Emirates Post",
+    "Saudi Post|spl",
+    "Korea Post",
+    "Roadie",
+    "Gorillas",
+    "Flink",
+    "Talabat",
+    "iFood",
+    "Caviar",
+    "Gophr",
+    "Budbee",
+    "Hived",
+    "Veho",
+    "Shippo",
+    "Allied Van Lines|allied",
+    "Atlas Van Lines",
+    "Mayflower",
+    "United Van Lines",
+    "Two Men and a Truck",
+    "R+L Carriers|r and l",
+    "Southeastern Freight Lines",
+    "Averitt",
+    "Forward Air",
+    "Hub Group",
+    "Heartland Express",
+    "Covenant",
+    "US Xpress",
+    "Roehl",
+    "CRST",
+    "Prime Inc|prime",
+    "Marten",
+    "Daseke",
+    "Celadon",
+    "Central Transport",
+    "New Penn",
+    "Con-way",
+    "Central Freight",
+    "Silverlink",
+    "Connex",
+    "Abellio",
+    "Keolis",
+    "Govia",
+    "GB Railfreight|gbrf",
+    "EWS|english welsh and scottish",
+    "Colas Rail|colas",
+    "Leo Express",
+    "Nightjet",
+    "PATH",
+    "CTA",
+    "Docklands Light Railway|dlr",
+    "Tokyo Metro",
+    "Metro Trains Melbourne",
+    "Nickel Plate|nickel plate road",
+    "Wabash",
+    "Western Pacific",
+    "Delaware & Hudson",
+    "Boston and Maine",
+    "Maine Central",
+    "Louisville & Nashville|l and n",
+    "Atlantic Coast Line",
+    "Chicago Great Western",
+    "Cotton Belt",
+    "French Line|compagnie generale transatlantique|cgt",
+    "Orient Line",
+    "Swedish American Line",
+    "Norwegian America Line",
+    "Blue Funnel",
+    "Ben Line",
+    "Condor Ferries|condor",
+    "Hovertravel",
+    "Finnlines",
+    "Fjord Line",
+    "Scandlines",
+    "Corsica Ferries",
+    "Baleària",
+    "Minoan Lines|minoan",
+    "ANEK",
+    "Superfast Ferries|superfast",
+    "Jadrolinija",
+    "Moby",
+    "Tirrenia",
+    "Interislander",
+    "NorthLink",
+    "AIDA|aida cruises",
+    "Silversea",
+    "Seabourn",
+    "Arkas",
+    "Sinokor",
+    "KMTC",
+    "TS Lines",
+    "Oldendorff",
+    "Klaveness",
+    "Hafnia",
+    "Odfjell",
+    "BW LPG",
+    "Dorian LPG|dorian",
+    "International Seaways",
+    "DHT",
+    "Ardmore",
+    "Nordic American Tankers|nordic american",
+    "Tsakos",
+    "Navios",
+    "Diana Shipping|diana",
+    "Genco",
+    "Eagle Bulk|eagle",
+    "Safe Bulkers",
+    "Dynagas",
+    "GasLog",
+    "Flex LNG|flex",
+    "Golar",
+    "Global Ship Lease",
+    "Zodiac Maritime|zodiac",
+    "Eastern Pacific",
+    "Shipping Corporation of India|sci",
+    "Great Eastern Shipping",
+    "Pan Ocean",
+    "CP Ships",
+    "Ruan",
+    "USA Truck",
+    "Universal Logistics",
+    "PAM Transport|pam",
+    "Echo Global Logistics|echo",
+    "Arrive Logistics|arrive",
+    "Worldwide Express",
+    "GlobalTranz",
+    "ShipBob",
+    "Stord",
+    "Dohrn",
+    "Pitt Ohio",
+    "Dayton Freight",
+    "AAA Cooper",
+    "Reddaway",
+    "Day & Ross",
+    "Bison Transport|bison",
+    "Challenger",
+    "Manitoulin",
+    "Girteka",
+    "Waberer's",
+    "Raben",
+    "LKW Walter",
+    "Willi Betz",
+    "Maritime Transport",
+    "Turners",
+    "Culina",
+    "Gist",
+    "Bibby",
+    "UniGroup",
+    "JK Moving",
+    "College Hunks",
+    "Zedify",
+    "Dunzo",
+    "Shadowfax",
+    "Porter",
+    "Gati",
+    "Safexpress",
+    "Borzo",
+    "GoGoX",
+    "SiCepat",
+    "2GO",
+    "Pos Indonesia",
+    "Best Express|best",
+    "Deppon",
+    "CouriersPlease",
+    "Fastway",
+    "CDEK",
+    "Ukrposhta",
+    "Meest",
+    "Packeta",
+    "Colis Privé",
+    "Bring",
+    "Posten",
+    "Matkahuolto",
+    "Poșta Română",
+    "ELTA",
+    "ACS Courier|acs",
+    "PTT",
+    "MNG Kargo|mng",
+    "Yurtiçi Kargo|yurtici",
+    "Magyar Posta",
+    "Česká pošta",
+    "Omniva",
+    "BRT|bartolini",
+    "SDA",
+    "MRW",
+    "Tipsa",
+    "Naqel",
+    "SMSA",
+    "Fetchr",
+    "Quiqup",
+    "HungerStation",
+    "Careem",
+    "Noon",
+    "PostNet",
+    "Loggi",
+    "Estafeta",
+    "Servientrega",
+    "ChowNow",
+    "EatStreet",
+    "Delivery.com",
+    "Bite Squad",
+    "Slice",
+    "Jinn",
+    "Weezy",
+    "Dija",
+    "Saucey",
+    "Starship",
+    "Nuro",
+    "Manna",
+    "ABX Air|abx",
+    "AirBridgeCargo",
+    "Southern Air",
+    "Overland Mail",
+    "Parcel2Go|parcel 2 go"
+  ],
+  "ambiguous": [],
+  "notes": "Open list, ranked by name recognition. Postal services, freight railways, shipping lines, truckers, couriers, forwarders and delivery apps count; airlines do not, except cargo specialists. Fact sources: https://en.wikipedia.org/wiki/London_Pneumatic_Despatch_Company and https://columbia.edu/%7Ebrennan/atmo/25_PNEUM.html Remaining near-neighbour and dropped-short-form warnings are between real, separately listed names; each exact name scores."
+}

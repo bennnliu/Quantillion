@@ -1,0 +1,1252 @@
+{
+  "id": "ml-term",
+  "slot": 6,
+  "text": "Name a term from machine learning or AI.",
+  "label": "ML or AI term",
+  "category": "AI",
+  "scope": "Words and ideas from machine learning and AI, including methods. Product names do not count.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 200,
+  "strip": {
+    "prefix": [],
+    "suffix": ["model", "effect", "problem"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Clever_Hans",
+    "https://mindfulmodeler.substack.com/p/what-a-horse-can-tell-us-about-machine"
+  ],
+  "answers": [
+    {
+      "display": "Neural network",
+      "tier": "consensus",
+      "aliases": ["neural net", "neural nets", "ann", "artificial neural network", "nn", "neural networks"]
+    },
+    {
+      "display": "Machine learning",
+      "tier": "consensus",
+      "aliases": ["ml", "ml model", "machine learning model"]
+    },
+    {
+      "display": "Deep learning",
+      "tier": "consensus",
+      "aliases": ["deep neural network", "dnn"]
+    },
+    {
+      "display": "Overfitting",
+      "tier": "consensus",
+      "aliases": ["overfit", "over fitting"]
+    },
+    {
+      "display": "LLM",
+      "tier": "consensus",
+      "aliases": ["large language model", "language model"]
+    },
+    {
+      "display": "Training",
+      "tier": "consensus",
+      "aliases": ["train", "model training"]
+    },
+    {
+      "display": "Reinforcement learning",
+      "tier": "consensus",
+      "aliases": ["rl"]
+    },
+    {
+      "display": "Gradient descent",
+      "tier": "crowded",
+      "aliases": ["gradient decent"]
+    },
+    {
+      "display": "Transformer",
+      "tier": "crowded",
+      "aliases": ["transformers"]
+    },
+    {
+      "display": "Backpropagation",
+      "tier": "crowded",
+      "aliases": ["backprop", "back propagation"]
+    },
+    {
+      "display": "Hallucination",
+      "tier": "crowded",
+      "aliases": ["hallucinations", "hallucinate", "confabulation"]
+    },
+    {
+      "display": "Artificial intelligence",
+      "tier": "offindex",
+      "aliases": ["ai"]
+    },
+    {
+      "display": "AGI",
+      "tier": "offindex",
+      "aliases": ["artificial general intelligence", "general intelligence", "strong ai"]
+    },
+    {
+      "display": "Supervised learning",
+      "tier": "offindex",
+      "aliases": ["supervised", "supervised machine learning"]
+    },
+    {
+      "display": "Unsupervised learning",
+      "tier": "offindex",
+      "aliases": ["unsupervised"]
+    },
+    {
+      "display": "Underfitting",
+      "tier": "offindex",
+      "aliases": ["underfit"]
+    },
+    {
+      "display": "Training data",
+      "tier": "offindex",
+      "aliases": ["training set", "data set", "dataset", "data", "datasets"]
+    },
+    {
+      "display": "Test set",
+      "tier": "offindex",
+      "aliases": ["test data", "testing", "test"]
+    },
+    {
+      "display": "Validation set",
+      "tier": "offindex",
+      "aliases": ["validation data", "validation"]
+    },
+    {
+      "display": "Prompt",
+      "tier": "offindex",
+      "aliases": ["prompting", "prompts"]
+    },
+    {
+      "display": "Prompt engineering",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Token",
+      "tier": "offindex",
+      "aliases": ["tokens"]
+    },
+    {
+      "display": "Tokenization",
+      "tier": "offindex",
+      "aliases": ["tokenizer", "tokenisation"]
+    },
+    {
+      "display": "Inference",
+      "tier": "offindex",
+      "aliases": ["inferencing"]
+    },
+    {
+      "display": "Fine-tuning",
+      "tier": "offindex",
+      "aliases": ["finetuning", "fine tune", "tuning"]
+    },
+    {
+      "display": "Parameters",
+      "tier": "offindex",
+      "aliases": ["parameter"]
+    },
+    {
+      "display": "Weights",
+      "tier": "offindex",
+      "aliases": ["weight", "model weights"]
+    },
+    {
+      "display": "Bias",
+      "tier": "offindex",
+      "aliases": ["ai bias", "algorithmic bias", "biased data"]
+    },
+    {
+      "display": "Variance",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Loss function",
+      "tier": "offindex",
+      "aliases": ["loss", "cost function", "objective function"]
+    },
+    {
+      "display": "Activation function",
+      "tier": "offindex",
+      "aliases": ["activation"]
+    },
+    {
+      "display": "Epoch",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Batch",
+      "tier": "offindex",
+      "aliases": ["batch size", "mini batch", "batching"]
+    },
+    {
+      "display": "Learning rate",
+      "tier": "offindex",
+      "aliases": ["step size"]
+    },
+    {
+      "display": "Regression",
+      "tier": "offindex",
+      "aliases": ["linear regression", "linear model"]
+    },
+    {
+      "display": "Classification",
+      "tier": "offindex",
+      "aliases": ["classifier"]
+    },
+    {
+      "display": "Clustering",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Embedding",
+      "tier": "offindex",
+      "aliases": ["embeddings"]
+    },
+    {
+      "display": "Attention",
+      "tier": "offindex",
+      "aliases": ["self attention", "attention mechanism"]
+    },
+    {
+      "display": "RAG",
+      "tier": "offindex",
+      "aliases": ["retrieval augmented generation"]
+    },
+    {
+      "display": "Generative AI",
+      "tier": "offindex",
+      "aliases": ["genai", "gen ai"]
+    },
+    {
+      "display": "Chatbot",
+      "tier": "offindex",
+      "aliases": ["chat bot"]
+    },
+    {
+      "display": "Natural language processing",
+      "tier": "offindex",
+      "aliases": ["nlp", "natural language", "natural language understanding", "nlu"]
+    },
+    {
+      "display": "Computer vision",
+      "tier": "offindex",
+      "aliases": ["cv", "machine vision"]
+    },
+    {
+      "display": "Regularization",
+      "tier": "offindex",
+      "aliases": ["regularisation"]
+    },
+    {
+      "display": "Dropout",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Feature",
+      "tier": "offindex",
+      "aliases": ["features"]
+    },
+    {
+      "display": "Label",
+      "tier": "offindex",
+      "aliases": ["labels"]
+    },
+    {
+      "display": "Algorithm",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Layer",
+      "tier": "offindex",
+      "aliases": ["layers", "hidden layer"]
+    },
+    {
+      "display": "Neuron",
+      "tier": "offindex",
+      "aliases": ["neurons", "node"]
+    },
+    {
+      "display": "CNN",
+      "tier": "offindex",
+      "aliases": ["convolutional neural network", "convolution", "convolutional network", "convnet", "convolutional"]
+    },
+    {
+      "display": "RNN",
+      "tier": "offindex",
+      "aliases": ["recurrent neural network", "recurrent network"]
+    },
+    {
+      "display": "LSTM",
+      "tier": "offindex",
+      "aliases": ["long short term memory"]
+    },
+    {
+      "display": "GAN",
+      "tier": "offindex",
+      "aliases": ["generative adversarial network"]
+    },
+    {
+      "display": "Diffusion",
+      "tier": "offindex",
+      "aliases": ["diffusion models"]
+    },
+    {
+      "display": "Agent",
+      "tier": "offindex",
+      "aliases": ["agents", "ai agent", "agentic", "agentic ai", "ai agents", "autonomous agent"]
+    },
+    {
+      "display": "RLHF",
+      "tier": "offindex",
+      "aliases": ["reinforcement learning from human feedback"]
+    },
+    {
+      "display": "Turing test",
+      "tier": "offindex",
+      "aliases": ["turing"]
+    },
+    {
+      "display": "Decision tree",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Random forest",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Model",
+      "tier": "offindex",
+      "aliases": ["ai model", "models"]
+    },
+    {
+      "display": "Big data",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Robot",
+      "tier": "offindex",
+      "aliases": ["robotics", "robots"]
+    },
+    {
+      "display": "Prediction",
+      "tier": "offindex",
+      "aliases": ["predict", "predictive model", "predictions"]
+    },
+    {
+      "display": "Automation",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Facial recognition",
+      "tier": "offindex",
+      "aliases": ["face recognition"]
+    },
+    {
+      "display": "Pattern recognition",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Self-driving car",
+      "tier": "offindex",
+      "aliases": ["autonomous vehicle", "autonomous vehicles", "self driving"]
+    },
+    {
+      "display": "Data mining",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Data science",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Perceptron",
+      "tier": "offindex",
+      "aliases": ["multilayer perceptron", "mlp"]
+    },
+    {
+      "display": "Cross-validation",
+      "tier": "edge",
+      "aliases": ["cross validation", "k-fold", "k fold"]
+    },
+    {
+      "display": "Hyperparameter",
+      "tier": "edge",
+      "aliases": ["hyperparameters", "hyperparameter tuning"]
+    },
+    {
+      "display": "Feature engineering",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Dimensionality reduction",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "PCA",
+      "tier": "edge",
+      "aliases": ["principal component analysis"]
+    },
+    {
+      "display": "Softmax",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "ReLU",
+      "tier": "edge",
+      "aliases": ["rectified linear unit"]
+    },
+    {
+      "display": "Vanishing gradient",
+      "tier": "edge",
+      "aliases": ["vanishing gradients"]
+    },
+    {
+      "display": "Stochastic gradient descent",
+      "tier": "edge",
+      "aliases": ["sgd"]
+    },
+    {
+      "display": "Adam",
+      "tier": "edge",
+      "aliases": ["adam optimizer"]
+    },
+    {
+      "display": "Optimizer",
+      "tier": "edge",
+      "aliases": ["optimiser", "optimization", "optimisation"]
+    },
+    {
+      "display": "Batch normalization",
+      "tier": "edge",
+      "aliases": ["batch norm", "normalization", "normalisation"]
+    },
+    {
+      "display": "Precision",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Recall",
+      "tier": "edge",
+      "aliases": ["sensitivity"]
+    },
+    {
+      "display": "F1 score",
+      "tier": "edge",
+      "aliases": ["f1", "f score"]
+    },
+    {
+      "display": "Accuracy",
+      "tier": "edge",
+      "aliases": ["accurate"]
+    },
+    {
+      "display": "Confusion matrix",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bias-variance tradeoff",
+      "tier": "edge",
+      "aliases": ["bias variance"]
+    },
+    {
+      "display": "Ensemble",
+      "tier": "edge",
+      "aliases": ["ensemble learning"]
+    },
+    {
+      "display": "Boosting",
+      "tier": "edge",
+      "aliases": ["gradient boosting"]
+    },
+    {
+      "display": "XGBoost",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "K-means",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Logistic regression",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Transfer learning",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pretraining",
+      "tier": "edge",
+      "aliases": ["pre-training", "pretrained model"]
+    },
+    {
+      "display": "Foundation model",
+      "tier": "edge",
+      "aliases": ["frontier model"]
+    },
+    {
+      "display": "Base model",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Context window",
+      "tier": "edge",
+      "aliases": ["context length", "context", "token limit"]
+    },
+    {
+      "display": "Temperature",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Chain of thought",
+      "tier": "edge",
+      "aliases": ["cot"]
+    },
+    {
+      "display": "Reasoning",
+      "tier": "edge",
+      "aliases": ["reasoning model"]
+    },
+    {
+      "display": "Few-shot learning",
+      "tier": "edge",
+      "aliases": ["few shot", "one shot", "zero shot", "zero-shot learning"]
+    },
+    {
+      "display": "Alignment",
+      "tier": "edge",
+      "aliases": ["ai alignment"]
+    },
+    {
+      "display": "AI safety",
+      "tier": "edge",
+      "aliases": ["safety"]
+    },
+    {
+      "display": "Superintelligence",
+      "tier": "edge",
+      "aliases": ["asi"]
+    },
+    {
+      "display": "Singularity",
+      "tier": "edge",
+      "aliases": ["technological singularity"]
+    },
+    {
+      "display": "Black box",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Explainability",
+      "tier": "edge",
+      "aliases": ["explainable ai", "xai", "interpretability"]
+    },
+    {
+      "display": "Data augmentation",
+      "tier": "edge",
+      "aliases": ["augmentation"]
+    },
+    {
+      "display": "Synthetic data",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Data labeling",
+      "tier": "edge",
+      "aliases": ["annotation", "data labelling", "labelling", "data annotation"]
+    },
+    {
+      "display": "Outlier",
+      "tier": "edge",
+      "aliases": ["outliers", "anomaly detection", "outlier detection"]
+    },
+    {
+      "display": "Latent space",
+      "tier": "edge",
+      "aliases": ["latent"]
+    },
+    {
+      "display": "Multimodal",
+      "tier": "edge",
+      "aliases": ["multimodality"]
+    },
+    {
+      "display": "Quantization",
+      "tier": "edge",
+      "aliases": ["quantisation"]
+    },
+    {
+      "display": "Distillation",
+      "tier": "edge",
+      "aliases": ["knowledge distillation"]
+    },
+    {
+      "display": "GPU",
+      "tier": "edge",
+      "aliases": ["gpus", "graphics card"]
+    },
+    {
+      "display": "TPU",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Compute",
+      "tier": "edge",
+      "aliases": ["gpu compute", "computing power"]
+    },
+    {
+      "display": "Jailbreak",
+      "tier": "edge",
+      "aliases": ["jailbreaking"]
+    },
+    {
+      "display": "Prompt injection",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "System prompt",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Guardrails",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Deepfake",
+      "tier": "edge",
+      "aliases": ["deepfakes"]
+    },
+    {
+      "display": "Reward",
+      "tier": "edge",
+      "aliases": ["reward function"]
+    },
+    {
+      "display": "Vector",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Heuristic",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Red teaming",
+      "tier": "edge",
+      "aliases": ["red team"]
+    },
+    {
+      "display": "Fuzzy logic",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "AI winter",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Human in the loop",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Federated learning",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Vector database",
+      "tier": "edge",
+      "aliases": ["vector db"]
+    },
+    {
+      "display": "Generalization",
+      "tier": "edge",
+      "aliases": ["generalisation"]
+    },
+    {
+      "display": "Benchmark",
+      "tier": "edge",
+      "aliases": ["evals", "evaluation"]
+    },
+    {
+      "display": "Sentiment analysis",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Object detection",
+      "tier": "edge",
+      "aliases": ["object recognition"]
+    },
+    {
+      "display": "Image recognition",
+      "tier": "edge",
+      "aliases": ["image classification", "image classifier"]
+    },
+    {
+      "display": "Speech recognition",
+      "tier": "edge",
+      "aliases": ["voice recognition", "speech to text", "automatic speech recognition", "asr"]
+    },
+    {
+      "display": "Recommendation system",
+      "tier": "edge",
+      "aliases": ["recommender system", "recommendation engine", "recommendation algorithm"]
+    },
+    {
+      "display": "Open weights",
+      "tier": "edge",
+      "aliases": ["open source"]
+    },
+    {
+      "display": "MCP",
+      "tier": "edge",
+      "aliases": ["model context protocol"]
+    },
+    {
+      "display": "Tool use",
+      "tier": "edge",
+      "aliases": ["tool calling", "function calling"]
+    },
+    {
+      "display": "Vibe coding",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Knowledge graph",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Slop",
+      "tier": "edge",
+      "aliases": ["ai slop"]
+    },
+    {
+      "display": "Gradient",
+      "tier": "edge",
+      "aliases": ["gradients"]
+    },
+    {
+      "display": "Input layer",
+      "tier": "edge",
+      "aliases": ["input"]
+    },
+    {
+      "display": "Output layer",
+      "tier": "edge",
+      "aliases": ["output"]
+    },
+    {
+      "display": "Narrow AI",
+      "tier": "edge",
+      "aliases": ["weak ai", "artificial narrow intelligence", "ani"]
+    },
+    {
+      "display": "Virtual assistant",
+      "tier": "edge",
+      "aliases": ["ai assistant", "voice assistant"]
+    },
+    {
+      "display": "AI ethics",
+      "tier": "edge",
+      "aliases": ["ethics"]
+    },
+    {
+      "display": "Image generation",
+      "tier": "edge",
+      "aliases": ["text to image", "ai image", "ai art"]
+    },
+    {
+      "display": "Video generation",
+      "tier": "edge",
+      "aliases": ["text to video"]
+    },
+    {
+      "display": "Text to speech",
+      "tier": "edge",
+      "aliases": ["speech synthesis", "tts", "voice cloning"]
+    },
+    {
+      "display": "Translation",
+      "tier": "edge",
+      "aliases": ["machine translation"]
+    },
+    {
+      "display": "Probability",
+      "tier": "edge",
+      "aliases": ["probabilistic"]
+    },
+    {
+      "display": "Bayesian inference",
+      "tier": "edge",
+      "aliases": ["bayesian", "bayes theorem", "bayes"]
+    },
+    {
+      "display": "Data cleaning",
+      "tier": "edge",
+      "aliases": ["preprocessing", "data preprocessing", "data cleansing"]
+    },
+    {
+      "display": "False positive",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "True positive",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "False negative",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Small language model",
+      "tier": "edge",
+      "aliases": ["slm"]
+    },
+    {
+      "display": "Coding agent",
+      "tier": "edge",
+      "aliases": ["ai coding"]
+    },
+    {
+      "display": "Multi-agent system",
+      "tier": "edge",
+      "aliases": ["multi agent", "agent swarm"]
+    },
+    {
+      "display": "Emergence",
+      "tier": "edge",
+      "aliases": ["emergent behavior", "emergent behaviour", "emergent abilities"]
+    },
+    {
+      "display": "Local minimum",
+      "tier": "edge",
+      "aliases": ["local minima", "global minimum", "local optimum"]
+    },
+    {
+      "display": "Noise",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Matrix",
+      "tier": "edge",
+      "aliases": ["matrices"]
+    },
+    {
+      "display": "Time series",
+      "tier": "edge",
+      "aliases": ["forecasting", "time series forecasting"]
+    },
+    {
+      "display": "Collaborative filtering",
+      "tier": "edge",
+      "aliases": ["matrix factorization"]
+    },
+    {
+      "display": "Memory",
+      "tier": "edge",
+      "aliases": ["agent memory"]
+    },
+    {
+      "display": "Statistics",
+      "tier": "edge",
+      "aliases": ["statistical model"]
+    },
+    {
+      "display": "Knowledge cutoff",
+      "tier": "edge",
+      "aliases": ["cutoff date"]
+    },
+    {
+      "display": "Sampling",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Clever Hans effect",
+      "tier": "fattail",
+      "aliases": ["clever hans"],
+      "fact": "Named after a horse that seemed to do sums but was really reading the face of whoever asked."
+    }
+  ],
+  "tail": [
+    "Feature selection",
+    "Feature extraction",
+    "Sigmoid|logistic function",
+    "Exploding gradient|exploding gradients",
+    "Momentum",
+    "Weight initialization",
+    "Layer normalization|layer norm",
+    "ROC curve|roc|auc|roc auc",
+    "Bagging|bootstrap aggregating",
+    "SVM|support vector machine",
+    "KNN|k nearest neighbors|k nearest neighbours|nearest neighbor",
+    "Naive Bayes",
+    "In-context learning",
+    "Data leakage|leakage",
+    "Autoencoder",
+    "Variational autoencoder|vae",
+    "Encoder",
+    "Decoder",
+    "Mixture of experts|moe",
+    "Pruning",
+    "LoRA|low rank adaptation",
+    "Scaling laws|scaling",
+    "Grokking",
+    "Policy",
+    "Q-learning",
+    "Exploration vs exploitation|explore exploit|exploration",
+    "Markov decision process|mdp",
+    "Self-supervised learning",
+    "Semi-supervised learning",
+    "Active learning",
+    "Tensor",
+    "Positional encoding",
+    "Multi-head attention",
+    "Cross-attention",
+    "Residual connection|skip connection",
+    "Beam search",
+    "Top-k sampling|top k",
+    "Top-p sampling|top p|nucleus sampling",
+    "Greedy decoding",
+    "Perplexity",
+    "BLEU score|bleu",
+    "Cross-entropy|cross entropy loss|log loss",
+    "KL divergence",
+    "Mean squared error|mse",
+    "MAE|mean absolute error",
+    "RMSE",
+    "R-squared|r2",
+    "Gradient clipping",
+    "Weight decay",
+    "L1 regularization|lasso",
+    "L2 regularization|ridge regression",
+    "Warmup",
+    "Learning rate schedule",
+    "Checkpoint",
+    "Gradient checkpointing",
+    "Speculative decoding",
+    "KV cache",
+    "Flash attention",
+    "Sparse autoencoder|sae",
+    "Mechanistic interpretability",
+    "Superposition",
+    "Polysemanticity",
+    "Induction head",
+    "Constitutional AI",
+    "DPO|direct preference optimization",
+    "PPO|proximal policy optimization",
+    "Data poisoning",
+    "Adversarial example|adversarial attack",
+    "Shortcut learning",
+    "Double descent",
+    "Lottery ticket hypothesis",
+    "No free lunch theorem|no free lunch",
+    "Universal approximation theorem",
+    "Manifold hypothesis",
+    "Inductive bias",
+    "Covariate shift",
+    "Concept drift|data drift|model drift",
+    "Class imbalance|imbalanced data",
+    "SMOTE|oversampling",
+    "One-hot encoding",
+    "Bag of words",
+    "TF-IDF",
+    "Word2vec",
+    "Stemming",
+    "Lemmatization",
+    "Named entity recognition|ner",
+    "Kernel trick|kernel",
+    "Hidden Markov model|hmm",
+    "Bayesian network",
+    "Markov chain",
+    "Monte Carlo tree search|mcts",
+    "Minimax",
+    "A* search|a star",
+    "Genetic algorithm|evolutionary algorithm|genetic programming",
+    "Swarm intelligence|particle swarm|particle swarm optimization",
+    "Symbolic AI|gofai",
+    "Connectionism",
+    "Neuromorphic computing|neuromorphic",
+    "Spiking neural network",
+    "Capsule network",
+    "Graph neural network|gnn",
+    "Vision transformer|vit",
+    "ResNet|residual network",
+    "State space model",
+    "Hopfield network",
+    "Boltzmann machine|restricted boltzmann machine|rbm",
+    "Self-organizing map",
+    "P(doom)|pdoom|p doom",
+    "Paperclip maximizer|paperclip problem",
+    "Roko's basilisk|basilisk",
+    "Chinese room",
+    "Shoggoth",
+    "Bitter lesson",
+    "Orthogonality thesis",
+    "Instrumental convergence",
+    "Deceptive alignment",
+    "Scalable oversight",
+    "Model card",
+    "MLOps",
+    "Context engineering",
+    "Chunking",
+    "Reranking|reranker",
+    "Semantic search",
+    "Cosine similarity",
+    "Transduction",
+    "Online learning",
+    "Meta-learning",
+    "Contrastive learning",
+    "Imitation learning",
+    "Matrix multiplication",
+    "Ground truth|gold standard",
+    "Stochastic parrot",
+    "Sycophancy",
+    "Reward hacking|specification gaming",
+    "Mode collapse",
+    "Model collapse",
+    "Catastrophic forgetting",
+    "Curse of dimensionality",
+    "Early stopping",
+    "Expert system",
+    "Generative model",
+    "Discriminative model",
+    "Chat completion",
+    "World model",
+    "Encoder-decoder|seq2seq|sequence to sequence",
+    "Convergence|converge",
+    "Forward pass|forward propagation|feedforward",
+    "Chain rule",
+    "Automatic differentiation|autograd|autodiff|auto differentiation",
+    "Hidden state",
+    "Saddle point",
+    "Learning curve",
+    "Correlation",
+    "Bayesian optimization|bayesian optimisation",
+    "Grid search",
+    "Random search",
+    "AutoML|automated machine learning",
+    "Neural architecture search|nas",
+    "Dot product",
+    "Tanh|hyperbolic tangent",
+    "GELU",
+    "Leaky ReLU",
+    "Swish",
+    "Pooling|max pooling",
+    "Stride",
+    "Padding",
+    "Feature map",
+    "Receptive field",
+    "U-Net",
+    "Attention head",
+    "GRU|gated recurrent unit",
+    "Masking|masked language modeling|masked language model|mask",
+    "Rotary embeddings|rope|rotary positional embedding",
+    "RMSNorm",
+    "Adagrad",
+    "RMSProp",
+    "AdamW",
+    "DBSCAN",
+    "Hierarchical clustering",
+    "Gaussian mixture model|gmm",
+    "Expectation maximization|expectation maximisation",
+    "t-SNE",
+    "UMAP",
+    "Linear discriminant analysis",
+    "Latent Dirichlet allocation|topic modeling|topic modelling|topic model",
+    "Singular value decomposition|svd",
+    "Gini impurity|gini",
+    "Information gain|entropy",
+    "Isolation forest",
+    "AdaBoost",
+    "Stacking",
+    "SHAP|shapley value|shap values",
+    "LIME",
+    "Saliency map",
+    "Feature importance",
+    "Holdout set|hold out",
+    "Bootstrap|bootstrapping",
+    "Stratified sampling",
+    "Imputation|missing data",
+    "Feature scaling|standardization|standardisation|min-max scaling",
+    "True negative",
+    "Type I error|type 1 error",
+    "Type II error|type 2 error",
+    "Specificity",
+    "Silhouette score",
+    "Elbow method",
+    "Causal inference",
+    "A/B testing|ab test",
+    "Multi-armed bandit|bandit",
+    "Thompson sampling",
+    "Temporal difference learning|td learning",
+    "SARSA",
+    "Deep Q-network|dqn",
+    "Actor-critic",
+    "Policy gradient",
+    "Value function",
+    "Bellman equation",
+    "Reward shaping",
+    "Environment",
+    "Experience replay|replay buffer",
+    "Self-play",
+    "Inverse reinforcement learning|irl",
+    "GRPO",
+    "RLAIF",
+    "Instruction tuning",
+    "Supervised fine-tuning|sft",
+    "PEFT|parameter efficient fine tuning",
+    "Adapter",
+    "Prompt tuning|soft prompt",
+    "Prompt template",
+    "Prompt caching",
+    "Tree of thoughts|tree of thought",
+    "ReAct",
+    "Computer use",
+    "Logits|logit",
+    "Log probability|logprobs|log prob",
+    "Repetition penalty",
+    "Test-time compute|inference time compute|test time training",
+    "Intelligence explosion|fast takeoff|hard takeoff|recursive self-improvement",
+    "Existential risk|x-risk",
+    "Fairness",
+    "Watermarking",
+    "Image segmentation|segmentation|semantic segmentation",
+    "Bounding box",
+    "Pose estimation",
+    "Edge AI|on-device ai",
+    "Iteration",
+    "Gradient accumulation",
+    "Mixed precision|half precision|fp16",
+    "Data parallelism",
+    "Distributed training",
+    "Sparse attention",
+    "Moravec's paradox",
+    "Goodhart's law",
+    "ELIZA effect|eliza",
+    "Uncanny valley",
+    "AI effect",
+    "Frame problem",
+    "Symbol grounding|symbol grounding problem",
+    "Web scraping|data scraping|scraping",
+    "Corpus",
+    "Data pipeline|pipeline",
+    "N-gram|bigram|trigram",
+    "Byte pair encoding|bpe",
+    "Stop words",
+    "Part-of-speech tagging|pos tagging",
+    "Summarization|summarisation",
+    "Question answering",
+    "OCR|optical character recognition",
+    "Siamese network",
+    "Triplet loss",
+    "Hinge loss",
+    "Huber loss",
+    "Focal loss",
+    "Normalizing flow",
+    "Energy-based model",
+    "Score matching",
+    "Denoising",
+    "Classifier-free guidance|cfg",
+    "Latent diffusion",
+    "Style transfer|neural style transfer",
+    "Inpainting",
+    "Reservoir computing|echo state network",
+    "Liquid neural network",
+    "Neural ODE",
+    "Kolmogorov-Arnold network|kan",
+    "Hypernetwork",
+    "Neural Turing machine",
+    "Radial basis function|rbf",
+    "Deep belief network|dbn",
+    "VC dimension",
+    "PAC learning",
+    "Occam's razor",
+    "Maximum likelihood|mle|maximum likelihood estimation",
+    "Gaussian process",
+    "Simulated annealing",
+    "Alpha-beta pruning",
+    "Neurosymbolic AI|neuro-symbolic",
+    "Waluigi effect",
+    "Corrigibility",
+    "Mesa-optimization|mesa-optimizer|inner alignment",
+    "Wireheading",
+    "Context rot",
+    "Agent harness|harness",
+    "Grounding",
+    "Dead internet theory",
+    "Embodied AI|physical ai",
+    "Linear algebra",
+    "Hyperplane|decision boundary",
+    "Label smoothing",
+    "Curriculum learning",
+    "Data center|data centre",
+    "Orchestration",
+    "Weak supervision",
+    "Multi-task learning",
+    "Lifelong learning|continual learning|continuous learning",
+    "Membership inference attack|membership inference",
+    "Model extraction|model stealing",
+    "Differential privacy",
+    "Backdoor attack",
+    "Test-time augmentation",
+    "Mean pooling",
+    "Spectral clustering",
+    "Hebbian learning|hebbian",
+    "Backward pass",
+    "Dying ReLU",
+    "Teacher forcing",
+    "Teacher-student|teacher model|student model",
+    "Attention sink",
+    "Residual stream",
+    "Logit lens",
+    "Circuit|circuits",
+    "Steering vector",
+    "Abliteration",
+    "Needle in a haystack",
+    "Lost in the middle"
+  ],
+  "ambiguous": [],
+  "notes": "Open list. Concepts, methods and jargon. Named products (ChatGPT and so on) belong to ai-model. Overlaps ml-model, probability-term and statistical-method. Fat Tail sources: https://en.wikipedia.org/wiki/Clever_Hans and https://mindfulmodeler.substack.com/p/what-a-horse-can-tell-us-about-machine Near-neighbour warnings are distinct terms."
+}

@@ -1,0 +1,955 @@
+{
+  "id": "database",
+  "slot": 6,
+  "text": "Name a database.",
+  "label": "Database",
+  "category": "Code",
+  "scope": "Database systems and hosted database services of any kind, past or present. Not data archives.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 140,
+  "strip": {
+    "prefix": ["apache", "amazon", "aws", "google", "microsoft"],
+    "suffix": ["database", "db", "server"]
+  },
+  "sources": [
+    "https://www.dolthub.com/docs/other/faq/",
+    "https://www.dolthub.com/blog/2023-04-24-alternate-product-names/"
+  ],
+  "notes": "Built from general knowledge of database products; the DB-Engines ranking could not be opened here, so tiers are editorial. SQL, NoSQL and table types are not products and do not count. Jackpot: Dolt, https://www.dolthub.com/docs/other/faq/ and https://www.dolthub.com/blog/2023-04-24-alternate-product-names/ Near-neighbour warnings are pairs of real, different names and are kept. Hadoop, stream processors and open table formats are not databases and do not count; Delta Lake reads as Databricks.",
+  "answers": [
+    {
+      "display": "MySQL",
+      "tier": "consensus",
+      "aliases": ["mysql cluster", "ndb cluster", "heatwave", "mysql heatwave"]
+    },
+    {
+      "display": "PostgreSQL",
+      "aliases": ["postgres", "postgre", "postgresql db", "psql"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Oracle",
+      "aliases": ["oracle database", "oracle db", "oracle xe"],
+      "tier": "consensus"
+    },
+    {
+      "display": "MongoDB",
+      "aliases": ["mongo", "atlas", "mongodb atlas"],
+      "tier": "consensus"
+    },
+    {
+      "display": "SQLite",
+      "aliases": ["sqlite3", "sql lite"],
+      "tier": "consensus"
+    },
+    {
+      "display": "SQL Server",
+      "aliases": [
+        "microsoft sql server",
+        "mssql",
+        "ms sql server",
+        "sql express",
+        "sql server express",
+        "localdb",
+        "msde"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Redis",
+      "tier": "consensus"
+    },
+    {
+      "display": "Snowflake",
+      "tier": "crowded"
+    },
+    {
+      "display": "Cassandra",
+      "aliases": ["apache cassandra"],
+      "tier": "crowded"
+    },
+    {
+      "display": "MariaDB",
+      "aliases": ["maria"],
+      "tier": "crowded"
+    },
+    {
+      "display": "DynamoDB",
+      "aliases": ["dynamo", "amazon dynamodb"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Neo4j",
+      "tier": "crowded"
+    },
+    {
+      "display": "kdb+",
+      "aliases": ["kdb", "kx", "kdb-x"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Microsoft Access",
+      "aliases": ["access", "ms access"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BigQuery",
+      "aliases": ["google bigquery"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Redshift",
+      "aliases": ["amazon redshift"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Elasticsearch",
+      "aliases": ["elastic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IBM Db2",
+      "aliases": ["db2"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Firebase",
+      "aliases": ["firestore", "cloud firestore", "firebase realtime database"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Supabase",
+      "tier": "offindex"
+    },
+    {
+      "display": "ClickHouse",
+      "tier": "offindex"
+    },
+    {
+      "display": "DuckDB",
+      "aliases": ["duck"],
+      "tier": "offindex"
+    },
+    {
+      "display": "InfluxDB",
+      "aliases": ["influx"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CouchDB",
+      "aliases": ["couch", "apache couchdb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Teradata",
+      "tier": "offindex"
+    },
+    {
+      "display": "Sybase",
+      "aliases": ["sap ase", "adaptive server enterprise"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon Aurora",
+      "aliases": ["aurora", "aurora postgres"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Databricks",
+      "tier": "offindex",
+      "aliases": ["delta lake", "lakebase"]
+    },
+    {
+      "display": "Apache Hive",
+      "aliases": ["hive"],
+      "tier": "offindex"
+    },
+    {
+      "display": "HBase",
+      "aliases": ["apache hbase"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Couchbase",
+      "tier": "offindex",
+      "aliases": ["couchbase lite"]
+    },
+    {
+      "display": "Azure Cosmos DB",
+      "aliases": ["cosmos", "cosmosdb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CockroachDB",
+      "aliases": ["cockroach"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SAP HANA",
+      "aliases": ["hana"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TimescaleDB",
+      "aliases": ["timescale", "tigerdata", "tiger data"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pinecone",
+      "tier": "offindex"
+    },
+    {
+      "display": "Memcached",
+      "aliases": ["memcache"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Azure SQL Database",
+      "aliases": ["azure sql", "sql azure"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon RDS",
+      "aliases": ["rds"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spanner",
+      "aliases": ["cloud spanner", "google spanner"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PlanetScale",
+      "tier": "offindex"
+    },
+    {
+      "display": "Neon",
+      "tier": "offindex"
+    },
+    {
+      "display": "FileMaker",
+      "aliases": ["filemaker pro"],
+      "tier": "offindex"
+    },
+    {
+      "display": "dBase",
+      "tier": "offindex"
+    },
+    {
+      "display": "H2",
+      "tier": "offindex"
+    },
+    {
+      "display": "RocksDB",
+      "tier": "offindex"
+    },
+    {
+      "display": "etcd",
+      "tier": "offindex"
+    },
+    {
+      "display": "IndexedDB",
+      "tier": "offindex"
+    },
+    {
+      "display": "Prometheus",
+      "tier": "offindex"
+    },
+    {
+      "display": "Presto",
+      "tier": "offindex"
+    },
+    {
+      "display": "OpenSearch",
+      "tier": "offindex"
+    },
+    {
+      "display": "Splunk",
+      "tier": "offindex"
+    },
+    {
+      "display": "Airtable",
+      "tier": "offindex"
+    },
+    {
+      "display": "Cloud SQL",
+      "aliases": ["google cloud sql"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bigtable",
+      "tier": "edge"
+    },
+    {
+      "display": "TiDB",
+      "tier": "edge"
+    },
+    {
+      "display": "Vertica",
+      "tier": "edge"
+    },
+    {
+      "display": "Netezza",
+      "tier": "edge"
+    },
+    {
+      "display": "Greenplum",
+      "tier": "edge"
+    },
+    {
+      "display": "Informix",
+      "tier": "edge"
+    },
+    {
+      "display": "FoxPro",
+      "aliases": ["visual foxpro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interbase",
+      "tier": "edge"
+    },
+    {
+      "display": "Firebird",
+      "tier": "edge",
+      "aliases": ["firebird sql"]
+    },
+    {
+      "display": "Apache Derby",
+      "aliases": ["derby", "java db"],
+      "tier": "edge"
+    },
+    {
+      "display": "HSQLDB",
+      "aliases": ["hypersql"],
+      "tier": "edge"
+    },
+    {
+      "display": "LevelDB",
+      "tier": "edge"
+    },
+    {
+      "display": "Berkeley DB",
+      "aliases": ["bdb", "sleepycat"],
+      "tier": "edge"
+    },
+    {
+      "display": "LMDB",
+      "tier": "edge"
+    },
+    {
+      "display": "Riak",
+      "tier": "edge"
+    },
+    {
+      "display": "ScyllaDB",
+      "aliases": ["scylla"],
+      "tier": "edge"
+    },
+    {
+      "display": "ArangoDB",
+      "aliases": ["arango"],
+      "tier": "edge"
+    },
+    {
+      "display": "OrientDB",
+      "tier": "edge"
+    },
+    {
+      "display": "RavenDB",
+      "tier": "edge"
+    },
+    {
+      "display": "RethinkDB",
+      "tier": "edge"
+    },
+    {
+      "display": "Realm",
+      "tier": "edge"
+    },
+    {
+      "display": "PouchDB",
+      "tier": "edge"
+    },
+    {
+      "display": "Fauna",
+      "aliases": ["faunadb"],
+      "tier": "edge"
+    },
+    {
+      "display": "SurrealDB",
+      "aliases": ["surreal"],
+      "tier": "edge"
+    },
+    {
+      "display": "QuestDB",
+      "tier": "edge"
+    },
+    {
+      "display": "Druid",
+      "aliases": ["apache druid"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pinot",
+      "aliases": ["apache pinot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trino",
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Athena",
+      "aliases": ["athena"],
+      "tier": "edge"
+    },
+    {
+      "display": "Synapse",
+      "aliases": ["azure synapse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Solr",
+      "aliases": ["apache solr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Milvus",
+      "tier": "edge"
+    },
+    {
+      "display": "Weaviate",
+      "tier": "edge"
+    },
+    {
+      "display": "Qdrant",
+      "tier": "edge"
+    },
+    {
+      "display": "Chroma",
+      "aliases": ["chromadb"],
+      "tier": "edge"
+    },
+    {
+      "display": "pgvector",
+      "tier": "edge"
+    },
+    {
+      "display": "Dgraph",
+      "tier": "edge"
+    },
+    {
+      "display": "JanusGraph",
+      "tier": "edge"
+    },
+    {
+      "display": "TigerGraph",
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Neptune",
+      "aliases": ["neptune"],
+      "tier": "edge"
+    },
+    {
+      "display": "DocumentDB",
+      "aliases": ["amazon documentdb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Valkey",
+      "tier": "edge"
+    },
+    {
+      "display": "Turso",
+      "aliases": ["libsql"],
+      "tier": "edge"
+    },
+    {
+      "display": "Convex",
+      "tier": "edge"
+    },
+    {
+      "display": "YugabyteDB",
+      "aliases": ["yugabyte"],
+      "tier": "edge"
+    },
+    {
+      "display": "SingleStore",
+      "aliases": ["memsql"],
+      "tier": "edge"
+    },
+    {
+      "display": "VoltDB",
+      "tier": "edge"
+    },
+    {
+      "display": "Exasol",
+      "tier": "edge"
+    },
+    {
+      "display": "ArcticDB",
+      "aliases": ["arctic"],
+      "tier": "edge"
+    },
+    {
+      "display": "OneTick",
+      "tier": "edge"
+    },
+    {
+      "display": "Microsoft Fabric",
+      "aliases": ["fabric"],
+      "tier": "edge"
+    },
+    {
+      "display": "MotherDuck",
+      "tier": "edge"
+    },
+    {
+      "display": "Spark SQL",
+      "aliases": ["spark"],
+      "tier": "edge"
+    },
+    {
+      "display": "Algolia",
+      "tier": "edge"
+    },
+    {
+      "display": "Lotus Notes",
+      "aliases": ["domino"],
+      "tier": "edge"
+    },
+    {
+      "display": "GraphDB",
+      "tier": "edge"
+    },
+    {
+      "display": "Citus",
+      "tier": "edge"
+    },
+    {
+      "display": "Vitess",
+      "tier": "edge"
+    },
+    {
+      "display": "FoundationDB",
+      "tier": "edge"
+    },
+    {
+      "display": "Datomic",
+      "tier": "edge"
+    },
+    {
+      "display": "Meilisearch",
+      "tier": "edge"
+    },
+    {
+      "display": "StarRocks",
+      "tier": "edge"
+    },
+    {
+      "display": "Hazelcast",
+      "tier": "edge"
+    },
+    {
+      "display": "Aerospike",
+      "tier": "edge"
+    },
+    {
+      "display": "MarkLogic",
+      "tier": "edge"
+    },
+    {
+      "display": "IMS",
+      "aliases": ["ibm ims"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ingres",
+      "tier": "edge"
+    },
+    {
+      "display": "Paradox",
+      "tier": "edge"
+    },
+    {
+      "display": "Datastore",
+      "aliases": ["google datastore", "cloud datastore"],
+      "tier": "edge"
+    },
+    {
+      "display": "ElastiCache",
+      "tier": "edge"
+    },
+    {
+      "display": "InterSystems IRIS",
+      "aliases": ["iris", "intersystems cache", "intersystems"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adabas",
+      "tier": "edge"
+    },
+    {
+      "display": "Percona",
+      "tier": "edge"
+    },
+    {
+      "display": "PostGIS",
+      "tier": "edge"
+    },
+    {
+      "display": "MonetDB",
+      "tier": "edge"
+    },
+    {
+      "display": "Dragonfly",
+      "tier": "edge"
+    },
+    {
+      "display": "KeyDB",
+      "tier": "edge"
+    },
+    {
+      "display": "VictoriaMetrics",
+      "tier": "edge"
+    },
+    {
+      "display": "Essbase",
+      "tier": "edge"
+    },
+    {
+      "display": "Impala",
+      "aliases": ["apache impala"],
+      "tier": "edge"
+    },
+    {
+      "display": "EnterpriseDB",
+      "aliases": ["edb"],
+      "tier": "edge"
+    },
+    {
+      "display": "AlloyDB",
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon SimpleDB",
+      "aliases": ["simpledb"],
+      "tier": "edge"
+    },
+    {
+      "display": "LanceDB",
+      "aliases": ["lance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Typesense",
+      "tier": "edge"
+    },
+    {
+      "display": "Graphite",
+      "tier": "edge"
+    },
+    {
+      "display": "Cloudflare D1",
+      "aliases": ["d1"],
+      "tier": "edge"
+    },
+    {
+      "display": "InnoDB",
+      "tier": "edge"
+    },
+    {
+      "display": "PocketBase",
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Database for PostgreSQL",
+      "aliases": ["azure postgres", "azure postgresql"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rockset",
+      "tier": "edge"
+    },
+    {
+      "display": "Dremio",
+      "tier": "edge"
+    },
+    {
+      "display": "Dolt",
+      "tier": "fattail",
+      "fact": "Dolt chose its name as a nod to Git: both are words for a fool."
+    }
+  ],
+  "tail": [
+    "MUMPS|m database",
+    "GT.M",
+    "YottaDB",
+    "IDMS",
+    "Datacom",
+    "Model 204",
+    "Pick|pick database",
+    "UniVerse",
+    "UniData",
+    "jBASE",
+    "NonStop SQL",
+    "Rdb|oracle rdb",
+    "MaxDB",
+    "SQL Anywhere",
+    "Sybase IQ|sap iq",
+    "Advantage Database",
+    "Clipper",
+    "Btrieve",
+    "Pervasive|psql pervasive|zen",
+    "NexusDB",
+    "ElevateDB",
+    "Raima",
+    "solidDB",
+    "TimesTen|oracle timesten",
+    "Altibase",
+    "Tibero",
+    "CUBRID",
+    "NuoDB",
+    "Clustrix",
+    "Actian Vector|vectorwise|actian|vectorh",
+    "Infobright",
+    "ParAccel",
+    "Kinetica",
+    "OmniSci|heavydb|mapd",
+    "Sqream",
+    "Brytlyt",
+    "Ocient",
+    "Yellowbrick",
+    "Firebolt",
+    "Apache Doris|doris",
+    "Kudu|apache kudu",
+    "Drill|apache drill",
+    "Kylin|apache kylin",
+    "Phoenix|apache phoenix",
+    "Accumulo|apache accumulo",
+    "Hypertable",
+    "Ignite|apache ignite",
+    "Geode|apache geode|gemfire",
+    "Infinispan",
+    "Ehcache",
+    "Oracle Coherence|coherence",
+    "Tarantool",
+    "GridGain",
+    "TiKV",
+    "BadgerDB|badger",
+    "BoltDB|bbolt",
+    "Pebble",
+    "WiredTiger",
+    "Tokyo Cabinet",
+    "Kyoto Cabinet",
+    "GDBM",
+    "DBM",
+    "LiteDB",
+    "ObjectBox",
+    "Nitrite",
+    "NeDB",
+    "LokiJS",
+    "Dexie",
+    "WatermelonDB",
+    "RxDB",
+    "UnQLite",
+    "EJDB",
+    "ToroDB",
+    "FerretDB",
+    "Cloudant",
+    "Terrastore",
+    "Amazon Timestream|timestream",
+    "Amazon Keyspaces|keyspaces",
+    "Amazon QLDB|qldb",
+    "Amazon MemoryDB|memorydb",
+    "Azure Table Storage|table storage",
+    "Azure Data Explorer|kusto",
+    "Xata",
+    "Nile",
+    "Tembo",
+    "Crunchy Data",
+    "OceanBase",
+    "PolarDB",
+    "GaussDB|opengauss",
+    "TDSQL",
+    "Kingbase",
+    "Dameng",
+    "GBase",
+    "TDengine",
+    "IoTDB|apache iotdb",
+    "RRDtool",
+    "OpenTSDB",
+    "M3DB",
+    "CrateDB|crate",
+    "GreptimeDB",
+    "Loki|grafana loki",
+    "Sphinx",
+    "Manticore",
+    "Vespa",
+    "Vald",
+    "Zilliz",
+    "Marqo",
+    "Redis Stack",
+    "Memgraph",
+    "NebulaGraph|nebula",
+    "AllegroGraph",
+    "Blazegraph",
+    "Virtuoso",
+    "Stardog",
+    "RDF4J",
+    "Apache Jena|jena",
+    "FlockDB",
+    "Sparksee",
+    "InfiniteGraph",
+    "Kuzu",
+    "TerminusDB",
+    "XTDB|crux",
+    "Datalevin",
+    "EventStoreDB|eventstore|kurrent",
+    "Materialize",
+    "RisingWave",
+    "ksqlDB",
+    "Versant",
+    "ObjectDB",
+    "db4o",
+    "GemStone",
+    "ZODB",
+    "Objectivity",
+    "eXist-db",
+    "BaseX",
+    "Sedna",
+    "Tamino",
+    "Apache AGE",
+    "Oracle NoSQL",
+    "Oracle Autonomous Database|autonomous database",
+    "TM1",
+    "Mondrian",
+    "Analysis Services|ssas",
+    "Power Pivot",
+    "LibreOffice Base|openoffice base|base",
+    "Kexi",
+    "4D|4th dimension",
+    "Alpha Five",
+    "Omnis",
+    "DataEase",
+    "Rbase",
+    "NocoDB",
+    "Baserow",
+    "OrbitDB",
+    "GunDB|gun",
+    "BigchainDB",
+    "immudb",
+    "Gel|edgedb",
+    "ReadySet",
+    "Upstash",
+    "DataStax|astra db",
+    "Apache ShardingSphere|shardingsphere",
+    "Amazon Aurora DSQL|dsql",
+    "TinyDB",
+    "MyISAM",
+    "Mnesia",
+    "Cayley",
+    "System R",
+    "Integrated Data Store|ids",
+    "HugeGraph",
+    "TypeDB|grakn",
+    "Fluree",
+    "SpacetimeDB",
+    "Apache Lucene|lucene",
+    "Quickbase",
+    "Knack",
+    "Ninox",
+    "Superbase",
+    "HiRDB",
+    "Turbopuffer",
+    "Vectara",
+    "MarketStore",
+    "Deephaven",
+    "Shakti",
+    "Cloudflare Workers KV|workers kv",
+    "Vercel Postgres",
+    "Heroku Postgres",
+    "Nhost",
+    "InstantDB",
+    "SQL Server Compact|sql ce",
+    "Microsoft Jet|jet|jet red",
+    "FalkorDB",
+    "RedisGraph",
+    "RediSearch",
+    "Garnet|microsoft garnet",
+    "Apache Kvrocks|kvrocks",
+    "SSDB",
+    "Voldemort|project voldemort",
+    "Dynomite",
+    "Scalaris",
+    "Galera Cluster|galera",
+    "Drizzle",
+    "WebScaleSQL",
+    "Aster|teradata aster|aster data",
+    "DATAllegro",
+    "HAWQ|apache hawq",
+    "Starburst",
+    "Denodo",
+    "Umbra",
+    "HyPer",
+    "NoisePage",
+    "Peloton",
+    "C-Store",
+    "H-Store",
+    "Postgres-XL",
+    "PGlite",
+    "Starcounter",
+    "Perst",
+    "OpenQM",
+    "Reality",
+    "D3",
+    "OpenInsight|revelation",
+    "FOCUS",
+    "RAMIS",
+    "NOMAD",
+    "System 2000",
+    "Unify",
+    "Progress OpenEdge|openedge|progress",
+    "DataFlex",
+    "SAP BW|sap business warehouse",
+    "Coda",
+    "Grist",
+    "SeaTable",
+    "Parse",
+    "Appwrite",
+    "Back4App",
+    "Azure Cache for Redis",
+    "Amazon CloudSearch|cloudsearch",
+    "Machbase",
+    "SpatiaLite",
+    "SQLCipher",
+    "rqlite",
+    "dqlite",
+    "Web SQL",
+    "Core Data",
+    "Room",
+    "greenDAO",
+    "SwiftData",
+    "Isar",
+    "Sembast",
+    "Drift",
+    "sled",
+    "redb",
+    "Speedb",
+    "TerarkDB",
+    "ForestDB",
+    "Apache DataFusion|datafusion",
+    "PostgresML",
+    "ParadeDB",
+    "Helix",
+    "Panorama",
+    "PipelineDB",
+    "BlinkDB",
+    "Feldera",
+    "Azure Database for MySQL|azure mysql"
+  ],
+  "ambiguous": []
+}

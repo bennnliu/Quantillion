@@ -1,0 +1,1489 @@
+{
+  "id": "japanese-company",
+  "slot": 2,
+  "text": "Name a Japanese company.",
+  "label": "Japanese company",
+  "category": "World",
+  "scope": "Any company founded or based in Japan, listed or not. Well known brand names count too.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 180,
+  "strip": {
+    "prefix": [],
+    "suffix": ["group", "holdings", "holding", "{legal}", "motors", "motor", "corporation", "electronics"]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Nikkei_225", "https://en.wikipedia.org/wiki/Kong%C5%8D_Gumi"],
+  "answers": [
+    {
+      "display": "Toyota",
+      "aliases": ["toyota motor", "7203", "lexus"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sony",
+      "aliases": ["sony group", "playstation", "sony playstation", "6758"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Nintendo",
+      "aliases": ["7974"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Honda",
+      "aliases": ["honda motor", "acura"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Nissan",
+      "aliases": ["nissan motor", "infiniti", "datsun"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Panasonic",
+      "aliases": ["matsushita", "national panasonic", "6752", "technics"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Canon",
+      "aliases": ["7751"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Mitsubishi",
+      "aliases": ["mitsubishi corporation", "mitsubishi motors", "mitsubishi shoji"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Toshiba",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Suzuki",
+      "aliases": ["suzuki motor"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Mazda",
+      "aliases": ["mazda motor"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Subaru",
+      "aliases": ["fuji heavy industries"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Yamaha",
+      "aliases": ["yamaha corporation"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Uniqlo",
+      "aliases": ["fast retailing", "gu"],
+      "tier": "crowded"
+    },
+    {
+      "display": "SoftBank",
+      "aliases": ["softbank group", "softbank corp", "9984"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Hitachi",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Sharp",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Kawasaki",
+      "aliases": ["kawasaki heavy industries", "kawasaki motorcycles"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Fujitsu",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Nikon",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Casio",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Seiko",
+      "aliases": ["seiko group", "grand seiko"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sega",
+      "aliases": ["sega sammy", "sega corporation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bandai Namco",
+      "aliases": ["bandai", "namco", "banpresto"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Capcom",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Konami",
+      "tier": "offindex",
+      "aliases": ["hudson soft"]
+    },
+    {
+      "display": "Square Enix",
+      "aliases": ["squaresoft", "square", "enix"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bridgestone",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Asics",
+      "aliases": ["onitsuka tiger"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Muji",
+      "aliases": ["ryohin keikaku", "mujirushi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fujifilm",
+      "aliases": ["fuji film", "fuji"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Olympus",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Kyocera",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Ricoh",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Epson",
+      "aliases": ["seiko epson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "JVC",
+      "aliases": ["jvc kenwood", "victor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pioneer",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Sanyo",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Citizen",
+      "aliases": ["citizen watch"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Komatsu",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Denso",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Isuzu",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Daihatsu",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Shiseido",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Rakuten",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "NEC",
+      "aliases": ["nippon electric"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NTT",
+      "aliases": ["nippon telegraph and telephone", "ntt docomo", "docomo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kirin",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Asahi",
+      "aliases": ["asahi group", "asahi breweries", "asahi beer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Suntory",
+      "tier": "offindex",
+      "aliases": ["hibiki"]
+    },
+    {
+      "display": "Sapporo",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Yakult",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Nissin",
+      "aliases": ["nissin foods", "cup noodles"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Kikkoman",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Daiso",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Japan Airlines",
+      "aliases": ["jal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ANA",
+      "aliases": ["all nippon airways"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mizuho",
+      "aliases": ["mizuho financial"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Nomura",
+      "aliases": ["nomura holdings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MUFG",
+      "aliases": ["mitsubishi ufj", "mitsubishi ufj financial", "8306"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Takeda",
+      "aliases": ["takeda pharmaceutical"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sanrio",
+      "aliases": ["hello kitty"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Seven-Eleven Japan",
+      "aliases": ["7-11", "seven & i", "seven and i", "7-eleven", "seven eleven", "7eleven"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lawson",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "FamilyMart",
+      "aliases": ["family mart"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mitsui",
+      "aliases": ["mitsui & co", "mitsui and co"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sumitomo",
+      "aliases": ["sumitomo corporation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yamaha Motor",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Keyence",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "FANUC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tokyo Electron",
+      "aliases": ["tel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nidec",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Daikin",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kubota",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Murata",
+      "aliases": ["murata manufacturing"],
+      "tier": "edge"
+    },
+    {
+      "display": "TDK",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Omron",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Shimano",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mizuno",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Yonex",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Toto",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lixil",
+      "aliases": ["inax", "lixil group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Makita",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Hino",
+      "aliases": ["hino motors"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yanmar",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kenwood",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Onkyo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Denon",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "TEAC",
+      "aliases": ["tascam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Roland",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Korg",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Brother",
+      "aliases": ["brother industries"],
+      "tier": "edge"
+    },
+    {
+      "display": "Konica Minolta",
+      "aliases": ["minolta", "konica"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pentax",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tamron",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sigma",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Dentsu",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Recruit",
+      "aliases": ["recruit holdings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mercari",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "LINE",
+      "aliases": ["ly corporation", "line yahoo", "yahoo japan", "z holdings"],
+      "tier": "edge"
+    },
+    {
+      "display": "KDDI",
+      "aliases": ["au"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oriental Land",
+      "tier": "edge",
+      "aliases": ["tokyo disney", "tokyo disneyland", "tokyo disney resort"]
+    },
+    {
+      "display": "Studio Ghibli",
+      "aliases": ["ghibli"],
+      "tier": "edge"
+    },
+    {
+      "display": "Toei",
+      "aliases": ["toei animation"],
+      "tier": "edge"
+    },
+    {
+      "display": "FromSoftware",
+      "aliases": ["from software"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aeon",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Don Quijote",
+      "aliases": ["pan pacific international", "donki"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nitori",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kao",
+      "tier": "edge",
+      "aliases": ["biore"]
+    },
+    {
+      "display": "Kose",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Unicharm",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ajinomoto",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Meiji",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Morinaga",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Glico",
+      "aliases": ["ezaki glico", "pocky"],
+      "tier": "edge"
+    },
+    {
+      "display": "Calbee",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ito En",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Otsuka",
+      "aliases": ["pocari sweat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Japan Tobacco",
+      "aliases": ["jt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Japan Post",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Itochu",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Marubeni",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "SMBC",
+      "aliases": ["sumitomo mitsui", "sumitomo mitsui financial", "smfg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Daiwa",
+      "aliases": ["daiwa securities"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tokio Marine",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Orix",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Advantest",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Renesas",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kioxia",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Rohm",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Nippon Steel",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Toray",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "YKK",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "AGC",
+      "aliases": ["asahi glass"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sumitomo Electric",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mitsubishi Electric",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mitsubishi Heavy Industries",
+      "aliases": ["mitsubishi heavy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Daiichi Sankyo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Astellas",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Eisai",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Shionogi",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Terumo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sysmex",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Trend Micro",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pokémon Company",
+      "aliases": ["the pokemon company", "pokemon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Koei Tecmo",
+      "aliases": ["tecmo", "koei"],
+      "tier": "edge"
+    },
+    {
+      "display": "Taito",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "SNK",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Atlus",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kadokawa",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Shueisha",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Takara Tomy",
+      "aliases": ["tomy", "takara", "beyblade", "tomica", "tomica plarail"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tamiya",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pilot",
+      "aliases": ["pilot corporation", "pilot pen", "pilot pens"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zebra",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pentel",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kokuyo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Zojirushi",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tiger Corporation",
+      "aliases": ["tiger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hoya",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Disco",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lasertec",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "SMC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Yaskawa",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Yokogawa",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sompo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Dai-ichi Life",
+      "aliases": ["daiichi life"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nippon Life",
+      "aliases": ["nissay"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Central Japan Railway",
+      "aliases": ["jr central"],
+      "tier": "edge"
+    },
+    {
+      "display": "East Japan Railway",
+      "aliases": ["jr east", "japan railways", "jr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yoshinoya",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ichiran",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sushiro",
+      "aliases": ["food and life"],
+      "tier": "edge"
+    },
+    {
+      "display": "MOS Burger",
+      "aliases": ["mos"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cyberdyne",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kawai",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hoshino Gakki",
+      "aliases": ["ibanez"],
+      "tier": "edge"
+    },
+    {
+      "display": "Akai",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aiwa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aisin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Shin-Etsu Chemical",
+      "aliases": ["shin etsu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wacom",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Maxell",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Oki",
+      "aliases": ["oki electric"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kewpie",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Toyo Suisan",
+      "aliases": ["maruchan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lotte",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Takashimaya",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Game Freak",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MAPPA",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Toho",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "NHK",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kodansha",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yokohama Rubber",
+      "aliases": ["yokohama"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eneos",
+      "aliases": ["jx nippon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tokyo Electric Power",
+      "aliases": ["tepco", "tokyo electric"],
+      "tier": "edge"
+    },
+    {
+      "display": "SBI",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "JCB",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Japan Exchange Group",
+      "aliases": ["jpx"],
+      "tier": "edge"
+    },
+    {
+      "display": "NTT Data",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Audio-Technica",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Marantz",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kumon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Seiyu",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vaio",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Issey Miyake",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Comme des Garçons",
+      "aliases": ["cdg"],
+      "tier": "edge"
+    },
+    {
+      "display": "A Bathing Ape",
+      "aliases": ["bape"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nippon Paint",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rinnai",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "SK-II",
+      "aliases": ["sk2"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bushiroad",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Niterra",
+      "aliases": ["ngk spark plug", "ngk spark plugs", "ngk spark plug co"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kongo Gumi",
+      "aliases": ["kongo"],
+      "tier": "fattail",
+      "fact": "This temple builder traces its start to the year 578 and is often called the world's oldest firm."
+    }
+  ],
+  "tail": [
+    "Orient Watch|orient",
+    "Tombow",
+    "Mitsubishi Pencil|uni-ball|uniball",
+    "Hakuhodo",
+    "Dai Nippon Printing|dnp",
+    "Toppan",
+    "Anritsu",
+    "Sumitomo Forestry",
+    "Hoshino Resorts",
+    "Pasona",
+    "Nishiyama Onsen Keiunkan|keiunkan",
+    "Toyota Industries",
+    "Toyota Tsusho",
+    "Mitsubishi Fuso|fuso",
+    "UD Trucks",
+    "Kawasaki Kisen|k line",
+    "Mitsui OSK Lines|mol",
+    "Nippon Yusen|nyk",
+    "Yamato Transport|yamato|kuroneko",
+    "Sagawa Express|sagawa",
+    "Nippon Express",
+    "Keikyu",
+    "Keio",
+    "Keisei",
+    "Odakyu",
+    "Tobu",
+    "Tokyu",
+    "Hankyu",
+    "Hanshin",
+    "Kintetsu",
+    "Seibu",
+    "JR West|west japan railway",
+    "Peach Aviation",
+    "Skymark Airlines|skymark",
+    "Mitsubishi Estate",
+    "Mitsui Fudosan",
+    "Sumitomo Realty",
+    "Tokyo Tatemono",
+    "Daiwa House",
+    "Sekisui House",
+    "Obayashi",
+    "Kajima",
+    "Taisei",
+    "Shimizu",
+    "Takenaka",
+    "Haseko",
+    "JGC",
+    "Chiyoda Corporation",
+    "IHI",
+    "JFE",
+    "Kobe Steel|kobelco",
+    "Sumitomo Metal Mining",
+    "Sumitomo Chemical",
+    "Mitsubishi Chemical",
+    "Mitsui Chemicals",
+    "Asahi Kasei",
+    "Teijin",
+    "Kuraray",
+    "Nitto Denko",
+    "Tosoh",
+    "Resonac|showa denko",
+    "Fuji Electric",
+    "Furukawa Electric",
+    "Fujikura",
+    "NSK",
+    "NTN",
+    "JTEKT",
+    "Ebara",
+    "Amada",
+    "Okuma",
+    "DMG Mori|mori seiki",
+    "Mazak|yamazaki mazak",
+    "Hitachi Construction Machinery",
+    "Tadano",
+    "Kanadevia|hitachi zosen",
+    "Japan Steel Works",
+    "Ibiden",
+    "SUMCO",
+    "SCREEN Holdings",
+    "Alps Alpine|alps|alpine",
+    "Clarion",
+    "Taiyo Yuden",
+    "Nichicon",
+    "MinebeaMitsumi|minebea|mitsumi",
+    "Mabuchi Motor|mabuchi",
+    "Hirose Electric",
+    "Japan Display",
+    "Funai",
+    "Iris Ohyama",
+    "Buffalo",
+    "I-O Data",
+    "Elecom",
+    "Sanwa Supply",
+    "Tanita",
+    "Iwatsu",
+    "Ushio",
+    "Horiba",
+    "Shimadzu",
+    "Topcon",
+    "Nihon Kohden",
+    "Chugai",
+    "Kyowa Kirin",
+    "Sumitomo Pharma",
+    "Santen",
+    "Rohto",
+    "Kobayashi Pharmaceutical|kobayashi",
+    "Lion Corporation|lion",
+    "Pola Orbis|pola",
+    "DHC",
+    "Fancl",
+    "Mizkan",
+    "House Foods",
+    "S&B Foods",
+    "Yamazaki Baking",
+    "Kagome",
+    "Megmilk Snow Brand|snow brand",
+    "Maruha Nichiro",
+    "Nippon Ham|nh foods",
+    "Nichirei",
+    "Nisshin Seifun",
+    "Bourbon",
+    "Fujiya",
+    "Ito Ham",
+    "UCC Ueshima Coffee|ucc",
+    "Doutor",
+    "Zensho|sukiya",
+    "Matsuya",
+    "CoCo Ichibanya|cocoichi",
+    "Toridoll|marugame udon|marugame seimen",
+    "Kura Sushi",
+    "Skylark",
+    "Saizeriya",
+    "Isetan Mitsukoshi|mitsukoshi|isetan",
+    "Daimaru|j front retailing|matsuzakaya",
+    "Shimamura",
+    "Workman",
+    "ZOZO",
+    "Yodobashi Camera|yodobashi",
+    "Bic Camera",
+    "Yamada Denki|yamada",
+    "Tsutaya|culture convenience club",
+    "Book Off",
+    "Animate",
+    "Mandarake",
+    "CyberAgent",
+    "DeNA",
+    "GREE",
+    "Cygames",
+    "Mixi",
+    "Level-5",
+    "PlatinumGames|platinum games",
+    "Arc System Works",
+    "Nippon Ichi",
+    "Marvelous",
+    "Spike Chunsoft",
+    "HAL Laboratory",
+    "Intelligent Systems",
+    "Monolith Soft",
+    "Kojima Productions|kojima",
+    "Grasshopper Manufacture",
+    "Falcom",
+    "Aniplex",
+    "Kyoto Animation|kyoani",
+    "Madhouse",
+    "Sunrise",
+    "Production IG",
+    "Ufotable",
+    "Studio Pierrot|pierrot",
+    "Shochiku",
+    "Nippon TV",
+    "Fuji Television|fuji tv",
+    "TV Asahi",
+    "Shogakukan",
+    "Good Smile Company|good smile",
+    "Kotobukiya",
+    "Snow Peak",
+    "Montbell",
+    "Descente",
+    "Goldwin",
+    "Globeride|daiwa fishing",
+    "Toyo Tires|toyo",
+    "Sumitomo Rubber|falken",
+    "NGK Insulators",
+    "Taiheiyo Cement",
+    "Idemitsu",
+    "Inpex",
+    "Kansai Electric",
+    "Chubu Electric",
+    "Tokyo Gas",
+    "Resona",
+    "Monex",
+    "Credit Saison",
+    "MS&AD|mitsui sumitomo insurance",
+    "Meiji Yasuda",
+    "Sojitz",
+    "Nomura Research Institute|nri",
+    "Secom",
+    "Benesse",
+    "Persol",
+    "Baycurrent",
+    "M3",
+    "Preferred Networks",
+    "Rapidus",
+    "ispace",
+    "Cover Corporation|cover|hololive",
+    "Anycolor|nijisanji",
+    "Sansui",
+    "Luxman",
+    "Mikimoto",
+    "Hario",
+    "Kinto",
+    "Global knives|yoshikin",
+    "Kai Corporation|kai",
+    "Okamoto",
+    "Beams",
+    "Human Made",
+    "Tabio",
+    "Komehyo",
+    "Sakura Color|sakura|sakura pens",
+    "Copic|too corporation",
+    "Sailor Pen|sailor",
+    "Platinum Pen|platinum pen company",
+    "Kyosho",
+    "Irem",
+    "Hoshizaki",
+    "Noritz",
+    "Fujitsu General",
+    "THK",
+    "MISUMI",
+    "MonotaRO",
+    "Cookpad",
+    "Nichia",
+    "Kansai Paint",
+    "Sekisui Chemical",
+    "Komeri",
+    "Sumitomo Life",
+    "Zipair",
+    "Jetstar Japan",
+    "Solaseed Air|solaseed",
+    "Air Do",
+    "StarFlyer",
+    "Nippon Paper",
+    "Oji Holdings|oji|oji paper",
+    "Daio Paper",
+    "Calpis",
+    "Taisho Pharmaceutical|taisho",
+    "Tsumura",
+    "Hisamitsu|salonpas",
+    "Menicon",
+    "Shu Uemura",
+    "Mandom|gatsby",
+    "Noevir",
+    "Kanebo",
+    "Hada Labo",
+    "Nihon M&A Center|nihon m&a",
+    "Tokyo Metro",
+    "Tokyu Hands",
+    "Uniden",
+    "Ryobi",
+    "Hikoki|hitachi koki",
+    "Tokuyama",
+    "Nissan Chemical",
+    "DIC",
+    "Lintec",
+    "Nippon Sheet Glass",
+    "Nippon Electric Glass",
+    "Mitsubishi Materials",
+    "Dowa",
+    "Mitsui Mining and Smelting|mitsui kinzoku",
+    "Mitsui E&S",
+    "Mitsubishi Logistics",
+    "Sumitomo Heavy Industries",
+    "Kurita Water|kurita",
+    "Matsumoto Kiyoshi|matsukiyo",
+    "Welcia",
+    "Sugi Pharmacy",
+    "Tsuruha",
+    "Sundrug",
+    "Hotto Motto|plenus",
+    "Royal Host",
+    "Komeda Coffee|komeda",
+    "Ootoya",
+    "Gyu-Kaku|reins international",
+    "Torikizoku",
+    "Meidi-ya",
+    "Seijo Ishii",
+    "Ito-Yokado",
+    "Marui",
+    "Parco",
+    "Edion",
+    "Joshin",
+    "Nojima",
+    "APA Hotels|apa",
+    "Toyoko Inn",
+    "Prince Hotels",
+    "Round One",
+    "Avex",
+    "King Records",
+    "Kyoto Financial Group",
+    "Chiba Bank",
+    "Shizuoka Bank",
+    "Aozora Bank",
+    "Norinchukin|norinchukin bank",
+    "Matsui Securities",
+    "Bitflyer",
+    "Coincheck",
+    "Acom",
+    "Aiful",
+    "Promise",
+    "Freee",
+    "Money Forward",
+    "Sansan",
+    "SmartHR",
+    "SmartNews",
+    "Spiber",
+    "Tier IV",
+    "Astroscale",
+    "Sakana AI|sakana",
+    "Synspective",
+    "PayPay",
+    "Trigger|studio trigger",
+    "Bones|studio bones",
+    "A-1 Pictures",
+    "Wit Studio",
+    "CloverWorks",
+    "Gainax",
+    "Khara|studio khara",
+    "TMS Entertainment|tms",
+    "OLM",
+    "Nippon Animation",
+    "CoMix Wave Films|comix wave",
+    "Vanillaware",
+    "Tri-Ace",
+    "Treasure",
+    "Team Ninja",
+    "Hamster|hamster corporation",
+    "Natsume",
+    "Compile Heart",
+    "Cave",
+    "Yostar",
+    "Colopl",
+    "GungHo|gungho online",
+    "Zoff",
+    "Jins",
+    "Samantha Thavasa",
+    "Onward",
+    "Adastria",
+    "Porter|yoshida and co|yoshida kaban",
+    "Mitsubishi Tanabe Pharma|tanabe",
+    "Ono Pharmaceutical|ono",
+    "Kissei",
+    "Nippon Shinyaku",
+    "Maruho",
+    "Nipro",
+    "Hogy Medical",
+    "Fukuda Denshi",
+    "Asahi Intecc",
+    "JEOL",
+    "Hamamatsu Photonics|hamamatsu",
+    "Ulvac",
+    "Bando Chemical",
+    "Tsubaki|tsubakimoto chain",
+    "Nabtesco",
+    "Harmonic Drive Systems|harmonic drive",
+    "Sodick",
+    "Koyo Seiko|koyo",
+    "KYB",
+    "Koito",
+    "Stanley Electric",
+    "Ichikoh",
+    "Toyota Boshoku",
+    "Toyoda Gosei",
+    "Tokai Rika",
+    "Akebono Brake|akebono",
+    "Nissin Kogyo",
+    "Enkei",
+    "HKS",
+    "Tein",
+    "GReddy",
+    "Spoon Sports|spoon",
+    "Mugen|mugen motorsports",
+    "Arai|arai helmet",
+    "Shoei"
+  ],
+  "ambiguous": [
+    {
+      "text": "ngk",
+      "answers": ["niterra", "ngk-insulators"]
+    },
+    {
+      "text": "yamazaki",
+      "answers": ["suntory", "yamazaki-baking", "mazak"]
+    }
+  ],
+  "notes": "Open list: large listed firms (Nikkei 225 sectors), household brands and well known private firms. Brands that are a model range or a shop name sit as aliases of the owner. Former names and merged or private firms still count. A bare Mitsubishi, Mitsui or Sumitomo means the trading house or group. Near-neighbour warnings (Mitsui and Mitsumi, Skymark and Skylark, Mitsubishi and Mitsukoshi, Yamaha and Yamada, Resonac and Resona) are real separate firms; the rarer one has typo help off. Fat Tail sources: https://en.wikipedia.org/wiki/Kong%C5%8D_Gumi https://www.aljazeera.com/news/2003/5/25/japan-firm-is-worlds-oldest"
+}

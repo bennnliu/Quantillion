@@ -1,0 +1,449 @@
+{
+  "id": "stock-type",
+  "slot": 3,
+  "text": "Name a type of stock or share.",
+  "label": "Type of stock",
+  "category": "Markets",
+  "scope": "Any recognised kind, sector or nickname of stock. 'Stock' and 'share' are optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 80,
+  "strip": {
+    "prefix": [],
+    "suffix": ["stock", "stocks", "share", "shares"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Widow-and-orphan_stock",
+    "https://www.nasdaq.com/glossary/w/widow-and-orphan-stock"
+  ],
+  "answers": [
+    {
+      "display": "Common stock",
+      "aliases": ["common", "ordinary", "common shares", "ordinary shares", "equity share"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Preferred stock",
+      "aliases": ["preferred", "preference", "preference shares", "pref", "prefs", "preferreds"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Blue chip",
+      "aliases": ["blue chips"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Growth stock",
+      "aliases": ["growth"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Penny stock",
+      "aliases": ["penny", "penny shares"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Value stock",
+      "aliases": ["value"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Dividend stock",
+      "aliases": ["dividend", "dividend paying"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Meme stock",
+      "aliases": ["meme", "hype", "reddit stock"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Small cap",
+      "aliases": ["small", "small capitalisation", "small capitalization", "small company"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Large cap",
+      "aliases": ["large", "big cap", "large capitalisation", "large capitalization"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Mid cap",
+      "aliases": ["mid", "medium cap"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Micro cap",
+      "aliases": ["micro"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mega cap",
+      "aliases": ["mega"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Income stock",
+      "aliases": ["income", "yield stock", "high yield", "high dividend"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cyclical stock",
+      "aliases": ["cyclical"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Defensive stock",
+      "aliases": ["defensive", "non cyclical", "safe", "safe haven"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Class A shares",
+      "aliases": ["class a", "a shares", "a share"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Class B shares",
+      "aliases": ["class b", "b shares", "b share"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Voting shares",
+      "aliases": ["voting", "voting right"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Non-voting shares",
+      "aliases": ["non voting"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Treasury stock",
+      "aliases": ["treasury", "treasury shares"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Restricted stock",
+      "aliases": ["restricted", "restricted stock units", "rsu"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tech stock",
+      "aliases": ["tech", "technology"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Speculative stock",
+      "aliases": ["speculative", "lottery", "risky", "high risk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nano cap",
+      "aliases": ["nano"],
+      "tier": "edge"
+    },
+    {
+      "display": "Class C shares",
+      "aliases": ["class c", "c shares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dual-class shares",
+      "aliases": ["dual class", "super voting", "multiple voting", "high vote shares", "super voting shares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Convertible preferred",
+      "aliases": ["convertible preference", "convertible", "convertible shares", "convertible preferred shares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cumulative preferred",
+      "aliases": ["cumulative preference", "cumulative"],
+      "tier": "edge"
+    },
+    {
+      "display": "Non-cumulative preferred",
+      "aliases": ["non cumulative"],
+      "tier": "edge"
+    },
+    {
+      "display": "Redeemable shares",
+      "aliases": ["redeemable", "redeemable preferred", "callable", "callable preferred"],
+      "tier": "edge"
+    },
+    {
+      "display": "Participating preferred",
+      "aliases": ["participating", "participating preference"],
+      "tier": "edge"
+    },
+    {
+      "display": "Golden share",
+      "aliases": ["golden"],
+      "tier": "edge"
+    },
+    {
+      "display": "Founder shares",
+      "aliases": ["founders shares", "founder's stock"],
+      "tier": "edge"
+    },
+    {
+      "display": "Employee shares",
+      "aliases": ["employee stock", "sweat equity", "employee stock options", "esop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Outstanding shares",
+      "aliases": ["outstanding", "shares outstanding"],
+      "tier": "edge"
+    },
+    {
+      "display": "Authorised shares",
+      "aliases": ["authorized", "authorised", "authorized shares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Issued shares",
+      "aliases": ["issued", "issued capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Floating shares",
+      "aliases": ["float", "free float", "public float"],
+      "tier": "edge"
+    },
+    {
+      "display": "Value trap",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Listed stock",
+      "aliases": ["listed", "public stock", "publicly traded", "quoted", "public shares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unlisted stock",
+      "aliases": ["unlisted", "private shares", "private stock"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foreign stock",
+      "aliases": ["foreign", "international stock"],
+      "tier": "edge"
+    },
+    {
+      "display": "Domestic stock",
+      "aliases": ["domestic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Emerging market stock",
+      "aliases": ["emerging market"],
+      "tier": "edge"
+    },
+    {
+      "display": "ESG stock",
+      "aliases": ["esg", "green stock", "sustainable", "ethical", "socially responsible", "green"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sin stock",
+      "aliases": ["sin", "vice stock"],
+      "tier": "edge"
+    },
+    {
+      "display": "ADR",
+      "aliases": [
+        "american depositary receipt",
+        "american depository receipt",
+        "depositary receipt",
+        "gdr",
+        "global depositary receipt"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "IPO stock",
+      "aliases": ["ipo", "new issue", "newly listed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fractional shares",
+      "aliases": ["fractional", "fraction", "partial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Momentum stock",
+      "aliases": ["momentum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quality stock",
+      "aliases": ["quality", "quality compounder", "compounder"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turnaround stock",
+      "aliases": ["turnaround"],
+      "tier": "edge"
+    },
+    {
+      "display": "Distressed stock",
+      "aliases": ["distressed", "bankrupt"],
+      "tier": "edge"
+    },
+    {
+      "display": "FAANG",
+      "aliases": ["faang stocks", "fang", "mamaa", "manga"],
+      "tier": "edge"
+    },
+    {
+      "display": "Magnificent Seven",
+      "aliases": ["mag 7", "mag seven", "magnificent 7", "magnificent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Energy stock",
+      "aliases": ["energy", "oil", "oil and gas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank stock",
+      "aliases": ["bank", "banking", "financials", "financial stock"],
+      "tier": "edge"
+    },
+    {
+      "display": "Healthcare stock",
+      "aliases": ["healthcare", "health", "pharma", "pharmaceutical"],
+      "tier": "edge"
+    },
+    {
+      "display": "Biotech stock",
+      "aliases": ["biotech", "biotechnology"],
+      "tier": "edge"
+    },
+    {
+      "display": "AI stock",
+      "aliases": ["ai", "artificial intelligence"],
+      "tier": "edge"
+    },
+    {
+      "display": "Defence stock",
+      "aliases": ["defense", "defence", "aerospace", "military"],
+      "tier": "edge"
+    },
+    {
+      "display": "Undervalued stock",
+      "aliases": ["undervalued", "cheap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Overvalued stock",
+      "aliases": ["overvalued", "expensive", "overpriced"],
+      "tier": "edge"
+    },
+    {
+      "display": "Widow-and-orphan stock",
+      "aliases": ["widow and orphan", "widows and orphans", "widow and orphan stocks", "widow stock", "orphan widow"],
+      "tier": "fattail",
+      "fact": "Widow-and-orphan stocks are steady dividend payers once thought safe enough for those with no other income."
+    }
+  ],
+  "tail": [
+    "Tracking stock|tracking|letter stock|targeted stock",
+    "Bonus shares|bonus|bonus issue|scrip",
+    "Rights shares|rights|rights issue",
+    "Deferred shares|deferred",
+    "Management shares|management",
+    "Bearer shares|bearer",
+    "Registered shares|registered",
+    "Nominee shares|nominee|street name",
+    "Partly paid shares|partly paid",
+    "Fully paid shares|fully paid",
+    "No-par stock|no par|no par value",
+    "Par value stock|par|par value",
+    "Alphabet stock|alphabet shares",
+    "Phantom stock|phantom|shadow stock",
+    "Performance shares|performance",
+    "Control stock|control shares",
+    "Unregistered stock|144a|rule 144",
+    "Watered stock|watered",
+    "Over-the-counter stock|otc|over the counter|pink sheet|pink sheets",
+    "Zombie stock|zombie",
+    "Glamour stock|glamour|darling|story stock",
+    "Fallen angel",
+    "Contrarian stock|contrarian|out of favour|unloved",
+    "Recovery stock|recovery",
+    "Interest-rate sensitive stock|rate sensitive",
+    "A-shares of China|china a shares",
+    "H shares|h share",
+    "B shares of China|china b shares",
+    "Red chip|red chips",
+    "P chip",
+    "S chip",
+    "N shares",
+    "Gilt-edged stock|gilt|gilt edged",
+    "Barometer stock|bellwether",
+    "Capital stock|capital|share capital",
+    "Junior stock|junior",
+    "Senior stock|senior",
+    "Seasoned stock|seasoned",
+    "Secondary shares|secondary|secondary offering",
+    "Primary shares|primary",
+    "Sweet equity",
+    "Ratchet shares",
+    "Utility stock|utility|utilities",
+    "Semiconductor stock|semiconductor|chip|chips",
+    "Consumer stock|consumer|consumer staples|staples|consumer discretionary",
+    "Industrial stock|industrial|industrials",
+    "Retail stock|retail",
+    "Mining stock|mining|miner|gold miner|materials|gold mining|gold stock",
+    "Real estate stock|reit|real estate|property",
+    "Crypto stock|crypto|bitcoin|blockchain",
+    "EV stock|ev|electric vehicle|automotive|auto",
+    "Airline stock|airline|travel",
+    "Renewable energy stock|solar|renewable|clean energy",
+    "Cannabis stock|cannabis|pot|weed|marijuana",
+    "Telecom stock|telecom|communication",
+    "SPAC|blank cheque|blank check",
+    "GARP stock|garp|growth at a reasonable price",
+    "High beta stock|high beta|volatile",
+    "Low volatility stock|low volatility|low beta",
+    "Low float stock|low float",
+    "Heavily shorted stock|shorted|short squeeze|squeeze|highly shorted",
+    "Multibagger|ten bagger|10 bagger",
+    "Hot stock|hot",
+    "Cult stock|cult",
+    "Delisted stock|delisted",
+    "Suspended stock|suspended|halted",
+    "Index stock|index|s&p 500|ftse 100",
+    "Dividend aristocrat|dividend king|aristocrat",
+    "Dogs of the Dow|dog",
+    "Nifty Fifty",
+    "Special situation stock|special situation",
+    "Stub stock|stub",
+    "Orphan stock|orphan",
+    "Concept stock|concept",
+    "Thematic stock|thematic|theme",
+    "Counter-cyclical stock|counter cyclical",
+    "Perpetual preferred|perpetual",
+    "Adjustable-rate preferred|adjustable rate|floating rate preferred",
+    "Trust preferred|trups",
+    "Exchangeable shares|exchangeable",
+    "Class D shares|class d|d shares",
+    "Unissued shares|unissued",
+    "Forfeited shares|forfeited",
+    "Vested shares|vested|unvested",
+    "Loyalty shares|loyalty",
+    "Stapled security|stapled",
+    "Cross-listed stock|cross listed|dual listed|dually listed",
+    "Certificated shares|paper|physical",
+    "Tokenised stock|tokenized stock|tokenised|tokenized",
+    "Ex-dividend stock|ex dividend|ex div",
+    "Liquid stock|liquid",
+    "Illiquid stock|illiquid|thinly traded"
+  ],
+  "ambiguous": [],
+  "notes": "Kinds by rights, size, style, listing and market nickname. Sector kinds (energy, bank, AI) count. Single companies do not. Treasury, voting and class letters are separate real kinds. Near-neighbour warnings (class letters, A and B shares, scrip and S chip, sweat and sweet equity) are different real kinds and all match exactly. Fat Tail: https://en.wikipedia.org/wiki/Widow-and-orphan_stock and https://www.nasdaq.com/glossary/w/widow-and-orphan-stock"
+}

@@ -1,0 +1,759 @@
+{
+  "id": "numerical-method",
+  "slot": 7,
+  "text": "Name a numerical method.",
+  "label": "Numerical method",
+  "category": "Mathematics",
+  "scope": "Ways to compute an answer: roots, integrals, equations, simulation, optimisation, matrices.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 90,
+  "strip": {
+    "prefix": ["numerical"],
+    "suffix": [
+      "method",
+      "methods",
+      "algorithm",
+      "algorithms",
+      "scheme",
+      "rule",
+      "iteration",
+      "technique",
+      "approximation",
+      "solver",
+      "approach"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_numerical_analysis_topics",
+    "https://en.wikipedia.org/wiki/CORDIC"
+  ],
+  "answers": [
+    {
+      "display": "Newton's method",
+      "aliases": [
+        "newton",
+        "newton raphson",
+        "newtons",
+        "raphson",
+        "newton raphson iteration",
+        "tangent method",
+        "newton's iteration"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Euler's method",
+      "aliases": ["euler", "forward euler", "explicit euler", "euler forward"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Runge-Kutta method",
+      "aliases": [
+        "rk4",
+        "rk",
+        "runge kutta 4",
+        "fourth order runge kutta",
+        "runge",
+        "runge kuta",
+        "kutta",
+        "rk2",
+        "runge kutta fourth order",
+        "runge kutta 2",
+        "second order runge kutta",
+        "heun runge kutta"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Monte Carlo method",
+      "aliases": [
+        "monte carlo simulation",
+        "monte carlo",
+        "simulation",
+        "mc",
+        "monte carlo integration",
+        "mc simulation",
+        "stochastic simulation",
+        "monte carlo sampling"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bisection method",
+      "aliases": [
+        "bisection",
+        "interval halving",
+        "binary search",
+        "half interval method",
+        "binary chop",
+        "bracketing",
+        "bisect"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Simpson's rule",
+      "aliases": ["simpson", "simpsons 1/3 rule", "simpsons one third rule"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Trapezoidal rule",
+      "aliases": [
+        "trapezium rule",
+        "trapezoid rule",
+        "trapezoid",
+        "trapezium",
+        "trapezoidal",
+        "trapz",
+        "trapezoidal integration",
+        "composite trapezoidal rule"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Finite difference method",
+      "aliases": ["finite difference", "fdm", "finite differences", "finite differencing", "difference method"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Finite element method",
+      "aliases": ["finite element", "fem", "finite element analysis", "fea", "finite elements"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Gradient descent",
+      "aliases": [
+        "steepest descent",
+        "gradient descent method",
+        "gd",
+        "gradient ascent",
+        "batch gradient descent",
+        "optimisation",
+        "optimization"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Gaussian elimination",
+      "aliases": ["gauss elimination", "row reduction", "gauss jordan elimination", "gauss jordan", "partial pivoting"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Secant method",
+      "aliases": ["secant"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Fast Fourier transform",
+      "aliases": ["fft", "cooley tukey", "discrete fourier transform", "dft"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Numerical integration",
+      "aliases": ["quadrature", "numerical quadrature", "integration", "integral approximation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Numerical differentiation",
+      "aliases": ["differentiation", "numerical derivative"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Interpolation",
+      "aliases": ["polynomial interpolation", "interpolate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Linear interpolation",
+      "aliases": ["lerp", "linear approximation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Taylor series method",
+      "aliases": ["taylor series", "taylor", "taylor expansion", "taylor approximation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lagrange interpolation",
+      "aliases": ["lagrange", "lagrange polynomial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rectangle method",
+      "aliases": [
+        "riemann sum",
+        "riemann sums",
+        "midpoint rule",
+        "rectangle rule",
+        "rectangular rule",
+        "left riemann sum",
+        "right riemann sum",
+        "midpoint riemann sum"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fixed-point iteration",
+      "aliases": [
+        "iterative method",
+        "iteration",
+        "iterative",
+        "fixed point",
+        "picard iteration",
+        "successive substitution",
+        "successive approximation",
+        "cobweb diagram",
+        "x=g(x)"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crank-Nicolson method",
+      "aliases": ["crank nicolson", "crank nicholson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jacobi method",
+      "aliases": ["jacobi", "jacobi iteration"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gauss-Seidel method",
+      "aliases": ["gauss seidel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "LU decomposition",
+      "aliases": [
+        "lu",
+        "lu factorization",
+        "lu factorisation",
+        "doolittle",
+        "lup decomposition",
+        "matrix factorization",
+        "matrix factorisation"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Least squares",
+      "aliases": [
+        "method of least squares",
+        "least squares fitting",
+        "curve fitting",
+        "linear least squares",
+        "ols",
+        "linear regression",
+        "regression",
+        "polynomial regression",
+        "line of best fit"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Regula falsi",
+      "aliases": ["false position method", "false position", "method of false position"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Backward Euler method",
+      "aliases": ["implicit euler", "backwards euler"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Finite volume method",
+      "aliases": ["finite volume", "fvm", "finite volumes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gaussian quadrature",
+      "aliases": ["gauss quadrature", "gauss legendre quadrature", "gauss legendre"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Simulated annealing",
+      "aliases": ["annealing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spline interpolation",
+      "aliases": ["cubic spline", "splines", "spline", "cubic spline interpolation", "natural spline"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Simplex method",
+      "aliases": ["simplex", "dantzig simplex"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cholesky decomposition",
+      "aliases": ["cholesky", "cholesky factorization", "cholesky factorisation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Conjugate gradient method",
+      "aliases": ["conjugate gradient", "cg", "conjugate gradients"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trial and error",
+      "aliases": ["trial and improvement", "guess and check"],
+      "tier": "edge"
+    },
+    {
+      "display": "QR decomposition",
+      "aliases": ["qr", "qr factorization", "qr factorisation"],
+      "tier": "edge"
+    },
+    {
+      "display": "QR algorithm",
+      "aliases": ["francis algorithm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Singular value decomposition",
+      "aliases": ["svd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Power iteration",
+      "aliases": ["power method"],
+      "tier": "edge"
+    },
+    {
+      "display": "Newton-Cotes formulas",
+      "aliases": ["newton cotes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Romberg's method",
+      "aliases": ["romberg", "romberg integration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Richardson extrapolation",
+      "aliases": ["richardson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heun's method",
+      "aliases": ["heun", "improved euler", "modified euler"],
+      "tier": "edge"
+    },
+    {
+      "display": "Midpoint method",
+      "aliases": ["modified midpoint"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brent's method",
+      "aliases": ["brent", "brent dekker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Euler-Maruyama method",
+      "aliases": ["euler maruyama"],
+      "tier": "edge"
+    },
+    {
+      "display": "Milstein method",
+      "aliases": ["milstein"],
+      "tier": "edge"
+    },
+    {
+      "display": "Newton's divided differences",
+      "aliases": ["divided differences", "newton interpolation", "newton polynomial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hermite interpolation",
+      "aliases": ["hermite", "cubic hermite"],
+      "tier": "edge"
+    },
+    {
+      "display": "Verlet integration",
+      "aliases": ["verlet", "velocity verlet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leapfrog integration",
+      "aliases": ["leapfrog", "leap frog"],
+      "tier": "edge"
+    },
+    {
+      "display": "Galerkin method",
+      "aliases": ["galerkin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multigrid method",
+      "aliases": ["multigrid"],
+      "tier": "edge"
+    },
+    {
+      "display": "Broyden's method",
+      "aliases": ["broyden"],
+      "tier": "edge"
+    },
+    {
+      "display": "BFGS",
+      "aliases": ["broyden fletcher goldfarb shanno", "l bfgs", "lbfgs", "quasi newton", "quasi newton method"],
+      "tier": "edge"
+    },
+    {
+      "display": "Levenberg-Marquardt algorithm",
+      "aliases": ["levenberg marquardt", "levenberg", "damped least squares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gauss-Newton algorithm",
+      "aliases": ["gauss newton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nelder-Mead method",
+      "aliases": ["nelder mead", "downhill simplex", "amoeba method"],
+      "tier": "edge"
+    },
+    {
+      "display": "Golden-section search",
+      "aliases": ["golden section", "golden ratio search", "golden search"],
+      "tier": "edge"
+    },
+    {
+      "display": "Successive over-relaxation",
+      "aliases": ["sor", "over relaxation", "relaxation method", "relaxation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Horner's method",
+      "aliases": ["horner", "synthetic division", "nested multiplication"],
+      "tier": "edge"
+    },
+    {
+      "display": "Babylonian method",
+      "aliases": ["heron's method", "square root algorithm", "babylonian square root", "heron"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adams-Bashforth method",
+      "aliases": ["adams bashforth", "adams", "adams method", "linear multistep method", "multistep method"],
+      "tier": "edge"
+    },
+    {
+      "display": "Binomial tree",
+      "aliases": ["binomial options pricing", "binomial lattice", "cox ross rubinstein", "crr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quasi-Monte Carlo method",
+      "aliases": ["quasi monte carlo", "qmc", "sobol sequence", "low discrepancy sequence", "halton sequence", "sobol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Markov chain Monte Carlo",
+      "aliases": ["mcmc", "metropolis hastings", "metropolis", "gibbs sampling", "hamiltonian monte carlo", "hmc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stochastic gradient descent",
+      "aliases": ["sgd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boundary element method",
+      "aliases": ["boundary element", "bem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shooting method",
+      "aliases": ["shooting", "single shooting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Predictor-corrector method",
+      "aliases": ["predictor corrector"],
+      "tier": "edge"
+    },
+    {
+      "display": "Genetic algorithm",
+      "aliases": ["evolutionary algorithm", "ga"],
+      "tier": "edge"
+    },
+    {
+      "display": "Long division",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Automatic differentiation",
+      "aliases": ["autodiff", "algorithmic differentiation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bootstrapping",
+      "aliases": ["bootstrap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Extrapolation",
+      "aliases": ["linear extrapolation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central difference",
+      "aliases": ["central differencing", "centered difference"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nearest-neighbour interpolation",
+      "aliases": ["nearest neighbor interpolation", "nearest neighbour", "nearest neighbor"],
+      "tier": "edge"
+    },
+    {
+      "display": "B-spline",
+      "aliases": ["basis spline"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interior-point method",
+      "aliases": ["interior point", "barrier method", "karmarkar", "karmarkar's algorithm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Perturbation method",
+      "aliases": ["perturbation theory", "perturbation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Forward difference",
+      "aliases": ["forward differencing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Backward difference",
+      "aliases": ["backward differencing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gram-Schmidt process",
+      "aliases": ["gram schmidt", "gram schmidt orthogonalization"],
+      "tier": "edge"
+    },
+    {
+      "display": "Decimal search",
+      "aliases": ["change of sign", "sign change", "interval search", "search for sign change"],
+      "tier": "edge"
+    },
+    {
+      "display": "Linear programming",
+      "aliases": ["lp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dynamic programming",
+      "aliases": ["dp", "backward induction"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matrix inversion",
+      "aliases": ["inverse matrix", "matrix inverse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Explicit method",
+      "aliases": ["explicit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Implicit method",
+      "aliases": ["implicit", "fully implicit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eigenvalue decomposition",
+      "aliases": ["eigendecomposition", "eigenvalue", "eigenvalues", "spectral decomposition"],
+      "tier": "edge"
+    },
+    {
+      "display": "CORDIC",
+      "aliases": ["volder", "volder algorithm", "coordinate rotation digital computer"],
+      "tier": "fattail",
+      "fact": "It was invented for the navigation computer of a B-58 bomber and later worked out sines in pocket calculators."
+    }
+  ],
+  "tail": [
+    "Euler-Cromer method|symplectic euler|semi implicit euler|euler cromer",
+    "Adams-Moulton method|adams moulton",
+    "Runge-Kutta-Fehlberg method|rkf45|fehlberg",
+    "Dormand-Prince method|dormand prince|dopri|ode45",
+    "Bogacki-Shampine method|bogacki shampine|ode23",
+    "Cash-Karp method|cash karp",
+    "Backward differentiation formula|bdf|gear method|gear's method|gear",
+    "Bulirsch-Stoer algorithm|bulirsch stoer",
+    "Numerov's method|numerov",
+    "Beeman's algorithm|beeman",
+    "Newmark-beta method|newmark beta|newmark",
+    "Exponential integrator",
+    "Collocation method|collocation",
+    "Spectral method|spectral|chebyshev spectral method|pseudospectral method",
+    "Discontinuous Galerkin method|dg",
+    "Rayleigh-Ritz method|rayleigh ritz|ritz method",
+    "Method of lines",
+    "Alternating direction implicit method|adi|alternating direction implicit",
+    "Lax-Wendroff method|lax wendroff",
+    "Lax-Friedrichs method|lax friedrichs",
+    "Upwind scheme|upwind|upwind differencing",
+    "FTCS scheme|ftcs|forward time centered space|forward time centred space",
+    "MacCormack method|maccormack",
+    "Godunov's scheme|godunov",
+    "Lattice Boltzmann method|lattice boltzmann|lbm",
+    "Smoothed-particle hydrodynamics|sph|smoothed particle hydrodynamics",
+    "Particle-in-cell method|particle in cell|pic",
+    "Fast multipole method|fast multipole|fmm",
+    "Finite-difference time-domain method|fdtd|yee's method",
+    "Domain decomposition method|domain decomposition",
+    "Marching cubes|marching squares",
+    "Müller's method|muller",
+    "Steffensen's method|steffensen",
+    "Halley's method|halley",
+    "Householder's method|householder|householder transformation",
+    "Ridders' method|ridders",
+    "Laguerre's method|laguerre",
+    "Bairstow's method|bairstow",
+    "Durand-Kerner method|durand kerner|weierstrass method",
+    "Aberth method|aberth|ehrlich aberth",
+    "Jenkins-Traub algorithm|jenkins traub",
+    "Graeffe's method|graeffe|dandelin graeffe",
+    "Inverse quadratic interpolation|iqi",
+    "Boole's rule|boole",
+    "Simpson's 3/8 rule|simpson 3 8|three eighths rule|simpsons three eighths rule",
+    "Adaptive quadrature|adaptive simpson's method|adaptive simpson",
+    "Clenshaw-Curtis quadrature|clenshaw curtis",
+    "Clenshaw algorithm|clenshaw",
+    "Gauss-Kronrod quadrature|gauss kronrod",
+    "Gauss-Hermite quadrature|gauss hermite",
+    "Gauss-Laguerre quadrature|gauss laguerre",
+    "Tanh-sinh quadrature|tanh sinh|double exponential integration",
+    "Filon quadrature|filon",
+    "Neville's algorithm|neville",
+    "Chebyshev interpolation|chebyshev nodes|chebyshev approximation|chebyshev",
+    "Padé approximant|pade|pade approximation",
+    "Remez algorithm|remez|remes algorithm",
+    "Bilinear interpolation|bilinear",
+    "Bicubic interpolation|bicubic",
+    "Radial basis function interpolation|rbf interpolation",
+    "De Casteljau's algorithm|casteljau",
+    "De Boor's algorithm|de boor",
+    "Aitken's delta-squared process|aitken|aitken extrapolation|aitken's method",
+    "Shanks transformation|shanks",
+    "Kahan summation|kahan|compensated summation",
+    "Pairwise summation",
+    "Thomas algorithm|tridiagonal matrix algorithm|tdma",
+    "Crout's method|crout",
+    "Iterative refinement",
+    "GMRES|generalized minimal residual method|generalised minimal residual",
+    "BiCGSTAB|biconjugate gradient stabilized method",
+    "Biconjugate gradient method|biconjugate gradient|bicg",
+    "Kaczmarz method|kaczmarz|algebraic reconstruction technique",
+    "Lanczos algorithm|lanczos",
+    "Arnoldi iteration|arnoldi",
+    "Inverse iteration|inverse power method",
+    "Rayleigh quotient iteration|rayleigh quotient",
+    "Jacobi eigenvalue algorithm|jacobi rotation",
+    "LOBPCG",
+    "Strassen algorithm|strassen",
+    "Karatsuba algorithm|karatsuba",
+    "Goertzel algorithm|goertzel",
+    "Fast inverse square root|quake algorithm|0x5f3759df",
+    "Particle swarm optimization|particle swarm|pso|particle swarm optimisation",
+    "Differential evolution",
+    "Powell's method|powell",
+    "Line search|backtracking line search",
+    "Trust region method|trust region",
+    "Coordinate descent",
+    "Longstaff-Schwartz method|longstaff schwartz|least squares monte carlo|lsm",
+    "COS method|fourier cosine expansion",
+    "Trinomial tree|trinomial lattice",
+    "Multilevel Monte Carlo|mlmc",
+    "Importance sampling",
+    "Latin hypercube sampling|latin hypercube|lhs",
+    "Homotopy continuation|numerical continuation|continuation method",
+    "Interval arithmetic",
+    "Cramer's rule|cramer",
+    "Krylov subspace method|krylov",
+    "Hill climbing",
+    "Adam|adam optimizer|adaptive moment estimation",
+    "Ternary search",
+    "Grid search",
+    "Random search",
+    "Bayesian optimization|bayesian optimisation",
+    "Ant colony optimization|ant colony|ant colony optimisation",
+    "Tabu search|tabu",
+    "Branch and bound",
+    "Frank-Wolfe algorithm|frank wolfe",
+    "ADMM|alternating direction method of multipliers",
+    "Proximal gradient method|proximal gradient|ista|fista",
+    "Augmented Lagrangian method|augmented lagrangian",
+    "Penalty method|penalty",
+    "Sequential quadratic programming|sqp",
+    "Quadratic programming|qp",
+    "Givens rotation|givens",
+    "MINRES|minimal residual method",
+    "Preconditioning|preconditioner|preconditioned conjugate gradient",
+    "Rosenbrock method|rosenbrock",
+    "Radau method|radau",
+    "Weddle's rule|weddle",
+    "Gauss-Lobatto quadrature|gauss lobatto|lobatto",
+    "Rejection sampling|accept reject|acceptance rejection",
+    "Antithetic variates|antithetic",
+    "Control variates|control variate",
+    "Stratified sampling",
+    "Variance reduction",
+    "Barycentric interpolation",
+    "Trigonometric interpolation",
+    "Akima spline|akima",
+    "Kriging|gaussian process regression",
+    "Operator splitting|strang splitting|lie trotter splitting",
+    "Level-set method|level set",
+    "WENO scheme|weno|eno|weighted essentially non oscillatory",
+    "Riemann solver|roe solver|roe",
+    "Discrete element method|dem|discrete element",
+    "Particle filter|sequential monte carlo|smc",
+    "Expectation-maximization algorithm|em algorithm|expectation maximization|expectation maximisation",
+    "Adomian decomposition method|adomian",
+    "Meshfree method|meshless method|meshfree",
+    "Molecular dynamics",
+    "Wavelet transform|wavelet|fast wavelet transform",
+    "Carr-Madan method|carr madan",
+    "Mid-ordinate rule|mid ordinate"
+  ],
+  "ambiguous": [
+    {
+      "text": "gauss",
+      "answers": ["gaussian-elimination", "gauss-seidel-method", "gaussian-quadrature", "gauss-newton-algorithm"]
+    },
+    {
+      "text": "root finding",
+      "answers": ["newton-s-method", "bisection-method", "secant-method", "regula-falsi"]
+    },
+    {
+      "text": "gaussian",
+      "answers": ["gaussian-elimination", "gaussian-quadrature"]
+    },
+    {
+      "text": "midpoint",
+      "answers": ["rectangle-method", "midpoint-method"]
+    },
+    {
+      "text": "rk45",
+      "answers": ["runge-kutta-fehlberg-method", "dormand-prince-method"]
+    },
+    {
+      "text": "matrix decomposition",
+      "answers": ["lu-decomposition", "qr-decomposition", "singular-value-decomposition", "cholesky-decomposition"]
+    }
+  ],
+  "notes": "Head ranked by what school and first-year university courses teach. RK4 counts as Runge-Kutta. Broad names such as interpolation count because many players will type them. Fat Tail fact: https://en.wikipedia.org/wiki/CORDIC and https://link.springer.com/article/10.1023/A:1008110704586 (Volder, The Birth of CORDIC). Remaining warnings are real pairs of similar names or short forms that name nothing alone; an exact spelling always wins."
+}

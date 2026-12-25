@@ -1,0 +1,1436 @@
+{
+  "id": "statement-line",
+  "slot": 4,
+  "text": "Name a line on a financial statement.",
+  "label": "Statement line",
+  "category": "Accounting",
+  "scope": "Lines from an income statement, balance sheet or cash flow statement of any business or bank.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 130,
+  "strip": {
+    "prefix": ["total", "net", "change in", "changes in", "consolidated"],
+    "suffix": ["net", "total", "account", "line", "item", "balance"]
+  },
+  "sources": [
+    "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
+    "https://ifrs.org/content/dam/ifrs/publications/html-standards/english/2024/issued/ias41.html"
+  ],
+  "answers": [
+    {
+      "display": "Revenue",
+      "aliases": [
+        "sales",
+        "revenues",
+        "net sales",
+        "turnover",
+        "top line",
+        "net revenue",
+        "total revenue",
+        "sales revenue",
+        "total sales",
+        "rev",
+        "gross sales",
+        "gross revenue",
+        "income from sales",
+        "operating revenue"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Net income",
+      "aliases": [
+        "net profit",
+        "net earnings",
+        "profit",
+        "bottom line",
+        "earnings",
+        "profits",
+        "ni",
+        "profit for the year",
+        "profit after tax",
+        "pat",
+        "net loss",
+        "loss",
+        "net profit or loss",
+        "profit and loss",
+        "income",
+        "profit or loss",
+        "profit for the period",
+        "losses",
+        "net losses",
+        "undistributed profit"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cost of goods sold",
+      "aliases": [
+        "cogs",
+        "cost of sales",
+        "cost of revenue",
+        "cost of revenues",
+        "cos",
+        "cost of products sold",
+        "cost of goods",
+        "direct costs"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Gross profit",
+      "aliases": ["gross margin", "gross income", "gross"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cash",
+      "aliases": [
+        "cash and cash equivalents",
+        "cash equivalents",
+        "cash & cash equivalents",
+        "cce",
+        "cash and equivalents",
+        "cash in bank",
+        "cash at bank",
+        "cash on hand",
+        "petty cash"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Total assets",
+      "aliases": ["assets", "sum of assets", "asset"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Total liabilities",
+      "aliases": ["liabilities", "sum of liabilities", "liability"],
+      "tier": "consensus"
+    },
+    {
+      "display": "EBITDA",
+      "aliases": [
+        "earnings before interest taxes depreciation and amortization",
+        "adjusted ebitda",
+        "ebitda adjusted",
+        "pbitda",
+        "ebitda margin"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Goodwill",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Retained earnings",
+      "aliases": [
+        "accumulated earnings",
+        "accumulated profit",
+        "retained profit",
+        "retained profits",
+        "reserves",
+        "accumulated deficit",
+        "accumulated losses",
+        "revenue reserve"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Accounts receivable",
+      "aliases": [
+        "receivables",
+        "trade receivables",
+        "debtors",
+        "ar",
+        "a/r",
+        "receivable",
+        "trade debtors",
+        "trade and other receivables",
+        "customer receivables",
+        "accounts receivables"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Accounts payable",
+      "aliases": [
+        "payables",
+        "trade payables",
+        "creditors",
+        "ap",
+        "a/p",
+        "payable",
+        "trade creditors",
+        "trade and other payables",
+        "accounts payables",
+        "suppliers"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Inventory",
+      "aliases": ["inventories", "finished goods", "stock in trade"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Operating income",
+      "aliases": [
+        "ebit",
+        "operating profit",
+        "operating earnings",
+        "income from operations",
+        "earnings before interest and taxes",
+        "earnings before interest and tax",
+        "profit from operations",
+        "operating loss",
+        "pbit",
+        "profit before interest and tax",
+        "profit before interest and taxes"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Operating expenses",
+      "aliases": [
+        "opex",
+        "operating costs",
+        "total operating expenses",
+        "expenses",
+        "expense",
+        "costs",
+        "overhead",
+        "overheads",
+        "operating expense",
+        "total expenses",
+        "total costs",
+        "cost",
+        "total cost"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Depreciation",
+      "aliases": [
+        "depreciation expense",
+        "depreciation and amortization",
+        "d&a",
+        "depreciation & amortization",
+        "da",
+        "depreciation and amortisation",
+        "depreciation of property"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amortization",
+      "aliases": [
+        "amortisation",
+        "amortization of intangibles",
+        "amortization expense",
+        "amortisation of intangible assets"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Interest expense",
+      "aliases": [
+        "interest paid",
+        "interest cost",
+        "finance costs",
+        "finance cost",
+        "finance expense",
+        "financing costs",
+        "interest costs",
+        "interest expenses",
+        "net finance costs",
+        "interest payments",
+        "interest payment"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Interest income",
+      "aliases": [
+        "interest received",
+        "interest earned",
+        "interest revenue",
+        "finance income",
+        "interest and dividend income"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Income tax expense",
+      "aliases": [
+        "taxes",
+        "income tax",
+        "income taxes",
+        "provision for income taxes",
+        "tax expense",
+        "corporation tax",
+        "tax provision",
+        "corporate tax",
+        "taxation",
+        "tax charge",
+        "provision for taxes",
+        "taxes on income"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Selling, general and administrative",
+      "aliases": [
+        "sg&a",
+        "sga",
+        "selling general and administrative expenses",
+        "selling general administrative",
+        "sales general and administrative",
+        "sales general administrative",
+        "s g and a"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Research and development",
+      "aliases": [
+        "r&d",
+        "rd",
+        "research & development",
+        "r and d",
+        "research and development expense",
+        "r&d expense",
+        "research"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Current assets",
+      "aliases": ["short term assets"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Current liabilities",
+      "aliases": ["short term liabilities"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shareholders' equity",
+      "aliases": [
+        "equity",
+        "stockholders equity",
+        "shareholder equity",
+        "owners equity",
+        "total equity",
+        "stockholder equity",
+        "book value",
+        "shareholders funds",
+        "owner's equity",
+        "shareholders' funds",
+        "owners capital",
+        "capital",
+        "partners capital",
+        "members equity",
+        "member equity",
+        "partnership equity",
+        "partners equity"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Net assets",
+      "aliases": ["net worth"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Long-term debt",
+      "aliases": [
+        "long term debt",
+        "debt",
+        "total debt",
+        "long term borrowings",
+        "borrowings",
+        "loans payable",
+        "non current borrowings",
+        "loans",
+        "ltd",
+        "bank loan",
+        "bank loans",
+        "long term loans",
+        "loan"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Short-term debt",
+      "aliases": [
+        "short term debt",
+        "short term borrowings",
+        "current debt",
+        "current borrowings",
+        "bank overdraft",
+        "overdraft",
+        "short term loans",
+        "commercial paper",
+        "revolver",
+        "credit line"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Property, plant and equipment",
+      "aliases": [
+        "pp&e",
+        "ppe",
+        "fixed assets",
+        "property plant equipment",
+        "property and equipment",
+        "fixed asset",
+        "tangible assets",
+        "tangible fixed assets",
+        "property plant & equipment",
+        "plant and equipment",
+        "tangible assets net",
+        "property",
+        "plant"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Earnings per share",
+      "aliases": ["eps", "basic eps", "basic earnings per share", "net income per share", "earnings per share basic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Capital expenditure",
+      "aliases": [
+        "capex",
+        "capital expenditures",
+        "capital spending",
+        "purchase of property plant and equipment",
+        "purchases of property and equipment",
+        "purchase of ppe",
+        "purchase of fixed assets",
+        "payments for property plant and equipment",
+        "purchase of equipment"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Intangible assets",
+      "aliases": ["intangibles", "other intangible assets", "intangible asset", "intangible"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dividends paid",
+      "aliases": [
+        "dividend payment",
+        "dividend payments",
+        "payment of dividends",
+        "cash dividends",
+        "cash dividends paid",
+        "distributions to shareholders",
+        "dividends to shareholders"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Operating cash flow",
+      "aliases": [
+        "cash flow from operations",
+        "cash from operations",
+        "cfo",
+        "net cash provided by operating activities",
+        "cash flow from operating activities",
+        "cash from operating activities",
+        "ocf",
+        "operating activities",
+        "net cash from operating activities",
+        "cash generated from operations",
+        "cash flow from operating",
+        "cash flows from operations"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Investing cash flow",
+      "aliases": [
+        "cash flow from investing",
+        "cash from investing",
+        "cfi",
+        "cash flow from investing activities",
+        "investing activities",
+        "net cash used in investing activities",
+        "cash from investing activities",
+        "cash used in investing"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Financing cash flow",
+      "aliases": [
+        "cash flow from financing",
+        "cash from financing",
+        "cff",
+        "cash flow from financing activities",
+        "financing activities",
+        "net cash used in financing activities",
+        "cash from financing activities"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pre-tax income",
+      "aliases": [
+        "income before tax",
+        "profit before tax",
+        "pbt",
+        "ebt",
+        "earnings before tax",
+        "income before taxes",
+        "pretax profit",
+        "pretax income",
+        "income before income taxes",
+        "pre tax profit",
+        "earnings before taxes",
+        "pretax earnings",
+        "loss before tax"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Free cash flow",
+      "aliases": ["fcf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Non-current assets",
+      "aliases": ["noncurrent assets", "long term assets", "long lived assets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Non-current liabilities",
+      "aliases": ["noncurrent liabilities", "long term liabilities"],
+      "tier": "edge"
+    },
+    {
+      "display": "Common stock",
+      "aliases": [
+        "share capital",
+        "ordinary shares",
+        "common shares",
+        "issued capital",
+        "capital stock",
+        "issued share capital",
+        "ordinary share capital",
+        "called up share capital",
+        "paid in capital",
+        "common equity",
+        "contributed capital",
+        "contributed equity",
+        "paid up capital",
+        "shares"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Preferred stock",
+      "aliases": ["preference shares", "preferred shares", "preferred equity", "preference share capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Treasury stock",
+      "aliases": ["treasury shares", "own shares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Share buybacks",
+      "aliases": [
+        "stock buyback",
+        "share repurchases",
+        "repurchase of common stock",
+        "stock repurchases",
+        "buybacks",
+        "repurchases of common stock",
+        "share buyback",
+        "repurchase of shares",
+        "purchase of treasury stock",
+        "stock buybacks",
+        "buyback"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Additional paid-in capital",
+      "aliases": [
+        "apic",
+        "share premium",
+        "capital surplus",
+        "paid in capital in excess of par",
+        "share premium account",
+        "capital in excess of par value"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Deferred revenue",
+      "aliases": [
+        "unearned revenue",
+        "contract liabilities",
+        "deferred income",
+        "customer advances",
+        "unearned income",
+        "advances from customers",
+        "contract liability",
+        "revenue received in advance"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Accrued expenses",
+      "aliases": ["accrued liabilities", "accruals", "accrued expense", "accrued costs", "accrued charges"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prepaid expenses",
+      "aliases": [
+        "prepayments",
+        "prepaid",
+        "prepaids",
+        "prepaid expense",
+        "prepaid expenses and other current assets",
+        "prepaid assets",
+        "prepaid insurance",
+        "prepaid rent"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Marketable securities",
+      "aliases": [
+        "short term investments",
+        "trading securities",
+        "current investments",
+        "securities",
+        "short term investment",
+        "current financial assets",
+        "treasury bills",
+        "government bonds",
+        "treasuries",
+        "us treasuries"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Long-term investments",
+      "aliases": [
+        "investments",
+        "long term marketable securities",
+        "long term investment",
+        "non current investments",
+        "financial assets"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Deferred tax asset",
+      "aliases": ["dta", "deferred tax assets", "deferred income tax assets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Deferred tax liability",
+      "aliases": ["dtl", "deferred tax liabilities", "deferred income tax liabilities"],
+      "tier": "edge"
+    },
+    {
+      "display": "Notes payable",
+      "aliases": ["note payable", "bills payable", "notes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Notes receivable",
+      "aliases": ["note receivable", "bills receivable", "loans receivable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Taxes payable",
+      "aliases": [
+        "income tax payable",
+        "income taxes payable",
+        "tax payable",
+        "current tax liabilities",
+        "current tax payable",
+        "tax liabilities",
+        "vat payable",
+        "tax liability"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Diluted earnings per share",
+      "aliases": ["diluted eps", "earnings per share diluted"],
+      "tier": "edge"
+    },
+    {
+      "display": "Weighted average shares outstanding",
+      "aliases": [
+        "shares outstanding",
+        "diluted shares",
+        "weighted average shares",
+        "share count",
+        "diluted shares outstanding",
+        "number of shares",
+        "basic shares outstanding",
+        "weighted average number of shares"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Stock-based compensation",
+      "aliases": [
+        "share based compensation",
+        "sbc",
+        "stock compensation",
+        "share based payments",
+        "stock based comp",
+        "stock comp",
+        "equity compensation",
+        "share based payment expense",
+        "share based payment"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Impairment",
+      "aliases": [
+        "impairment charge",
+        "write-down",
+        "asset impairment",
+        "write down",
+        "writedown",
+        "impairment loss",
+        "impairment losses",
+        "impairment charges",
+        "write-downs",
+        "goodwill impairment",
+        "impairment of goodwill"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Restructuring",
+      "aliases": [
+        "restructuring charges",
+        "restructuring costs",
+        "restructuring charge",
+        "restructuring expense",
+        "reorganization costs"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Selling and marketing",
+      "aliases": [
+        "sales and marketing",
+        "marketing",
+        "marketing expense",
+        "advertising",
+        "advertising expense",
+        "selling expenses",
+        "marketing expenses",
+        "distribution costs",
+        "s&m",
+        "sales and marketing expenses",
+        "selling expense",
+        "advertising costs",
+        "marketing costs"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "General and administrative",
+      "aliases": [
+        "g&a",
+        "administrative expenses",
+        "admin expenses",
+        "ga",
+        "general and administrative expenses",
+        "administration",
+        "admin",
+        "administrative costs",
+        "administrative expense",
+        "administration costs",
+        "admin costs"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Salaries and wages",
+      "aliases": [
+        "wages",
+        "salaries",
+        "staff costs",
+        "payroll",
+        "employee benefits expense",
+        "personnel expenses",
+        "compensation",
+        "compensation and benefits",
+        "labor",
+        "salary",
+        "wage expense",
+        "labour",
+        "labour costs",
+        "labor costs",
+        "salaries expense",
+        "wages expense",
+        "personnel costs",
+        "employee costs",
+        "staff expenses",
+        "employee compensation",
+        "bonus",
+        "bonuses",
+        "staff bonuses",
+        "pay"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Rent",
+      "aliases": [
+        "rent expense",
+        "rental expense",
+        "lease expense",
+        "occupancy",
+        "occupancy expense",
+        "rent and rates",
+        "operating lease expense",
+        "occupancy costs"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Lease liabilities",
+      "aliases": [
+        "operating lease liabilities",
+        "lease liability",
+        "finance lease liabilities",
+        "capital lease obligations",
+        "lease obligations",
+        "finance lease obligations",
+        "operating lease liability"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Right-of-use assets",
+      "aliases": [
+        "rou assets",
+        "right of use asset",
+        "rou",
+        "operating lease assets",
+        "operating lease right of use assets",
+        "lease assets",
+        "rou asset"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Minority interest",
+      "aliases": [
+        "noncontrolling interest",
+        "non controlling interest",
+        "non controlling interests",
+        "noncontrolling interests",
+        "nci",
+        "minority interests"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Accumulated other comprehensive income",
+      "aliases": ["aoci"],
+      "tier": "edge"
+    },
+    {
+      "display": "Other comprehensive income",
+      "aliases": ["oci", "other comprehensive loss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Comprehensive income",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Working capital",
+      "aliases": [
+        "change in working capital",
+        "changes in working capital",
+        "net working capital",
+        "working capital changes",
+        "nwc",
+        "movements in working capital",
+        "net current assets",
+        "net current liabilities"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Accumulated depreciation",
+      "aliases": ["allowance for depreciation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bad debt expense",
+      "aliases": [
+        "provision for doubtful accounts",
+        "bad debts",
+        "allowance for doubtful accounts",
+        "doubtful debts",
+        "allowance for credit losses",
+        "bad debt",
+        "provision for bad debts",
+        "provision for doubtful debts",
+        "allowance for bad debts",
+        "allowance for bad debt"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Current portion of long-term debt",
+      "aliases": ["cpltd", "current maturities of long term debt", "current portion of debt", "current portion of ltd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Net interest income",
+      "aliases": ["nii"],
+      "tier": "edge"
+    },
+    {
+      "display": "Total liabilities and equity",
+      "aliases": [
+        "total liabilities and shareholders equity",
+        "liabilities and equity",
+        "total equity and liabilities",
+        "total liabilities and stockholders equity"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Other income",
+      "aliases": [
+        "miscellaneous income",
+        "other operating income",
+        "non operating income",
+        "other income net",
+        "other revenue",
+        "sundry income",
+        "nonoperating income",
+        "miscellaneous",
+        "other"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Other expenses",
+      "aliases": [
+        "other expense",
+        "other operating expenses",
+        "non operating expenses",
+        "miscellaneous expenses",
+        "other income and expense",
+        "other income expense",
+        "other costs",
+        "non operating expense"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Land",
+      "aliases": ["land and buildings", "freehold land"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buildings",
+      "aliases": ["building", "buildings and improvements"],
+      "tier": "edge"
+    },
+    {
+      "display": "Equipment",
+      "aliases": [
+        "machinery",
+        "machinery and equipment",
+        "plant and machinery",
+        "machines",
+        "computers",
+        "computer equipment",
+        "tools",
+        "it equipment"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Pension liability",
+      "aliases": [
+        "pension obligations",
+        "retirement benefit obligations",
+        "pension liabilities",
+        "defined benefit obligation",
+        "pension deficit",
+        "accrued pension",
+        "employee benefit obligations",
+        "net pension liability",
+        "pensions",
+        "retirement benefits"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Bonds payable",
+      "aliases": ["bonds", "debentures", "senior notes", "notes and bonds", "convertible notes", "bonds issued"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loan loss provision",
+      "aliases": [
+        "provision for credit losses",
+        "provision for loan losses",
+        "allowance for loan losses",
+        "loan loss reserve",
+        "loan losses",
+        "credit losses",
+        "loan loss reserves",
+        "pcl",
+        "expected credit losses"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Insurance expense",
+      "aliases": ["insurance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Utilities",
+      "aliases": ["electricity", "utilities expense", "heat and light", "utility expense"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commissions",
+      "aliases": [
+        "commission income",
+        "fees and commissions",
+        "fee income",
+        "net fee income",
+        "commission expense",
+        "commission",
+        "fee and commission income",
+        "noninterest income",
+        "non interest income",
+        "sales commissions",
+        "investment banking fees"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Dividend income",
+      "aliases": ["dividends received"],
+      "tier": "edge"
+    },
+    {
+      "display": "Travel and entertainment",
+      "aliases": [
+        "travel expense",
+        "travel",
+        "travel expenses",
+        "t&e",
+        "entertainment",
+        "meals",
+        "meals and entertainment",
+        "hotels"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Raw materials",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Work in progress",
+      "aliases": ["wip", "work in process"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dividends payable",
+      "aliases": ["dividend payable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interest payable",
+      "aliases": ["accrued interest", "accrued interest payable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Provisions",
+      "aliases": [
+        "provision",
+        "provisions for liabilities",
+        "provisions for liabilities and charges",
+        "long term provisions"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Other current assets",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Other current liabilities",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Other non-current assets",
+      "aliases": ["other assets", "other long term assets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interest-bearing deposits",
+      "aliases": ["deposits", "customer deposits", "total deposits", "deposits from customers", "bank deposits"],
+      "tier": "edge"
+    },
+    {
+      "display": "Acquisitions",
+      "aliases": [
+        "acquisition of businesses",
+        "acquisitions net of cash acquired",
+        "acquisition of subsidiaries",
+        "purchase of businesses",
+        "business acquisitions",
+        "acquisition of subsidiary"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Patents",
+      "aliases": ["patent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trademarks",
+      "aliases": ["brands", "trademark", "trade names", "brand names"],
+      "tier": "edge"
+    },
+    {
+      "display": "Furniture and fixtures",
+      "aliases": ["fixtures and fittings", "furniture", "office furniture"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vehicles",
+      "aliases": [
+        "motor vehicles",
+        "car",
+        "cars",
+        "company cars",
+        "ships",
+        "trucks",
+        "aircraft",
+        "flight equipment",
+        "vessels"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Biological assets",
+      "aliases": ["livestock", "biological asset", "crops", "growing crops"],
+      "tier": "fattail",
+      "fact": "Under international rules, a farmer's living sheep and dairy cows sit on the balance sheet as these."
+    },
+    {
+      "display": "Net change in cash",
+      "aliases": [
+        "change in cash",
+        "increase in cash",
+        "net increase in cash",
+        "decrease in cash",
+        "net increase decrease in cash",
+        "net increase in cash and cash equivalents"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Dividends per share",
+      "aliases": ["dps", "dividend per share", "dividends declared per share"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unrealized gains and losses",
+      "aliases": [
+        "unrealized gain",
+        "unrealized losses",
+        "unrealised gain",
+        "unrealised losses",
+        "unrealised gains and losses",
+        "unrealized gains on securities",
+        "unrealized gain on securities",
+        "unrealized gain on investments"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Gain or loss on sale of assets",
+      "aliases": [
+        "gain on disposal",
+        "gain on sale",
+        "loss on disposal",
+        "loss on sale of assets",
+        "profit on disposal",
+        "gain on asset sale",
+        "gain on sale of assets",
+        "gain",
+        "loss on disposal of assets",
+        "gain on disposal of assets",
+        "gain on sale of property",
+        "gain or loss on disposal",
+        "profit on sale of assets"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Net debt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Donations",
+      "aliases": ["contributions", "charitable contributions", "donation", "charitable donations"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mortgage payable",
+      "aliases": ["mortgage", "mortgages", "mortgages payable", "mortgage debt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank charges",
+      "aliases": ["bank fees", "bank charge", "banking fees"],
+      "tier": "edge"
+    },
+    {
+      "display": "Telephone and internet",
+      "aliases": ["telephone", "phone", "internet", "phone bill", "communications"],
+      "tier": "edge"
+    },
+    {
+      "display": "Training",
+      "aliases": ["training costs", "staff training", "recruitment", "recruitment costs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Copyrights",
+      "aliases": ["copyright"],
+      "tier": "edge"
+    },
+    {
+      "display": "Licences and permits",
+      "aliases": ["licenses", "licences", "license fees", "software licenses"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Cash at beginning of period|opening cash|beginning cash|cash at beginning of year|opening cash balance|beginning cash balance",
+    "Cash at end of period|closing cash|ending cash|cash at end of year|closing cash balance|ending cash balance",
+    "Restricted cash",
+    "Leasehold improvements",
+    "Construction in progress|cip|assets under construction|capital work in progress|cwip|construction in process",
+    "Software|capitalized software|software development costs|computer software|capitalised software",
+    "Customer relationships|customer lists",
+    "Capitalized development costs|development costs",
+    "Investment property|investment properties",
+    "Assets held for sale|held for sale|non current assets held for sale|disposal group",
+    "Liabilities held for sale",
+    "Discontinued operations|income from discontinued operations|loss from discontinued operations|profit from discontinued operations",
+    "Income from continuing operations|continuing operations|profit from continuing operations",
+    "Equity method investments|investments in associates|associates|investment in associates|investments in joint ventures|joint ventures|investments accounted for using the equity method|investments in unconsolidated affiliates",
+    "Share of profit of associates|equity in earnings of affiliates|income from associates|share of results of associates|equity income|equity in net income of affiliates|share of profit of joint ventures",
+    "Interest receivable|accrued interest receivable",
+    "Wages payable|accrued payroll|accrued compensation|salaries payable|accrued salaries|accrued wages",
+    "Contract assets|unbilled receivables|accrued income|contract asset|accrued revenue|unbilled revenue",
+    "Derivative assets and liabilities|derivatives|derivative financial instruments|derivative liabilities|derivative instruments|derivative assets",
+    "Foreign exchange gains and losses|foreign exchange gain|fx gain|currency translation|exchange differences|foreign currency gain|foreign exchange|foreign exchange losses|effect of exchange rate changes on cash|effect of exchange rates|exchange gain|fx losses|fx gains and losses|exchange losses|foreign currency losses",
+    "Cumulative translation adjustment|cta|foreign currency translation adjustment|translation reserve|foreign currency translation reserve",
+    "Gain or loss on extinguishment of debt|loss on extinguishment of debt|loss on debt extinguishment|gain on extinguishment of debt",
+    "Proceeds from sale of assets|asset sales|proceeds from disposal|sale of equipment|proceeds from sale of property|proceeds from sale of ppe|sale of property plant and equipment|sale of assets|disposals",
+    "Proceeds from issuance of debt|debt issued|issuance of debt|proceeds from borrowings|proceeds from long term debt|debt issuance|proceeds from loans",
+    "Repayment of debt|debt repayment|repayments of borrowings|repayment of borrowings|debt repayments|repayment of long term debt|repayments of debt|repayment of loans|principal payments",
+    "Issuance of stock|proceeds from issuance of shares|issue of shares|stock issued|proceeds from issue of shares|share issuance|issuance of common stock|issuance of shares|proceeds from stock issuance|stock issuance|share issue|proceeds from ipo|issue of share capital|proceeds from share issue",
+    "Purchase of investments|purchases of marketable securities|purchase of securities|purchases of investments",
+    "Sale of investments|sales of marketable securities|proceeds from sale of investments|maturities of marketable securities|sales and maturities of investments",
+    "Litigation settlement|legal settlement|litigation|legal expenses|legal fees|legal costs|litigation reserve|litigation expense|legal",
+    "Professional fees|consulting fees|accounting fees|audit fees|auditor's remuneration",
+    "Freight|shipping|shipping costs|fulfillment|fulfilment|freight in|shipping and handling|freight out",
+    "Repairs and maintenance|maintenance|repairs|maintenance expense",
+    "Purchased in-process research and development|in process research and development|ipr&d|acquired in process r&d|acquired ipr&d",
+    "Sales returns and allowances|returns|sales returns|returns and allowances|refunds",
+    "Sales discounts|discounts|discounts allowed",
+    "Product revenue|product sales",
+    "Service revenue|services revenue|revenue from services",
+    "Subscription revenue|subscriptions",
+    "Licensing revenue|royalties|royalty income|license revenue|licence revenue|royalty revenue",
+    "Rental income|rental revenue|rent received|rent income",
+    "Trading income|trading revenue|net trading income|principal transactions",
+    "Loans and advances to customers|loans and leases|net loans|loans held for investment|customer loans|loans net|loans and advances|loans to customers|customer lending",
+    "Loans held for sale|mortgages held for sale",
+    "Available-for-sale securities|available for sale|afs|afs securities",
+    "Held-to-maturity securities|held to maturity|htm|htm securities",
+    "Reverse repurchase agreements|securities purchased under agreements to resell|reverse repo|reverse repos|federal funds sold",
+    "Repurchase agreements|securities sold under agreements to repurchase|repo|repos|federal funds purchased",
+    "Net charge-offs|charge offs|write-offs|chargeoffs|charge-offs|write offs",
+    "Premiums earned|insurance premiums|premium income|net premiums earned|earned premiums|premiums|insurance revenue",
+    "Unearned premiums|unearned premium reserve",
+    "Claims and benefits|claims|losses and loss adjustment expenses|policyholder benefits|insurance claims|claims paid|losses incurred|benefits paid",
+    "Insurance reserves|loss reserves|policy liabilities|insurance contract liabilities|claims reserves|future policy benefits|technical provisions|unpaid claims",
+    "Deferred acquisition costs|dac|deferred policy acquisition costs",
+    "Investment income|net investment income|income from investments",
+    "Regulatory assets|regulatory asset",
+    "Regulatory liabilities",
+    "Asset retirement obligation|asset retirement obligations|aro|decommissioning provision|decommissioning liability",
+    "Exploration expense|exploration costs|exploration expenses|exploration and evaluation assets|exploration",
+    "Depletion|depletion expense|dd&a",
+    "Fuel|aircraft fuel|fuel expense|fuel costs",
+    "Landing fees|landing fees and other rentals",
+    "Content assets|film costs|programming costs|content library|content costs|licensed content",
+    "Air traffic liability|advance ticket sales",
+    "Digital assets|crypto assets|bitcoin|cryptocurrency|bitcoin holdings",
+    "Gold certificates|gold|gold bullion",
+    "Environmental liabilities|environmental remediation|environmental reserve",
+    "Warranty liability|product warranty|warranty provision|accrued warranty|warranty expense|warranties|warranty reserve",
+    "Gift card liability|gift cards|stored value card liability|stored value cards",
+    "Contingent consideration|earnout liability|earn-out liability",
+    "Contingent liabilities|commitments and contingencies|contingencies|contingent liability",
+    "Warrants|warrant liability|warrant liabilities",
+    "Mezzanine equity|temporary equity|redeemable noncontrolling interest|redeemable preferred stock",
+    "Convertible debt|convertible notes payable|convertible bonds|convertible senior notes",
+    "Subordinated debt|subordinated liabilities|junior subordinated debt",
+    "Revaluation surplus|revaluation reserve",
+    "Hedging reserve|cash flow hedge reserve|cash flow hedges",
+    "Capital redemption reserve",
+    "Legal reserve|statutory reserve|statutory reserves",
+    "Due to related parties|related party payables|due to affiliates|amounts owed to group undertakings|loan from director|due to related party",
+    "Due from related parties|related party receivables|due from affiliates|amounts owed by group undertakings",
+    "Investment in subsidiaries|investments in subsidiaries",
+    "Security deposits|deposits paid|security deposit",
+    "Assets under capital lease|finance lease assets|capital leases",
+    "Payroll tax|payroll taxes|social security costs|employer taxes|payroll tax expense|social security",
+    "Current tax|current tax expense|current income tax",
+    "Deferred tax expense|deferred income taxes|deferred income tax|deferred tax benefit|deferred income tax expense|tax benefit",
+    "Income taxes paid|taxes paid|cash paid for taxes|cash taxes|income tax paid|tax paid",
+    "Tax credits|tax credit|investment tax credit",
+    "Preferred dividends|dividends on preferred stock|preferred stock dividends",
+    "Net income attributable to common shareholders|net income available to common|earnings available to common shareholders|net income to common|profit attributable to shareholders|profit attributable to owners of the parent",
+    "Extraordinary items|extraordinary item|exceptional items|one-off items|unusual items|exceptional item|non recurring items|special items|one time charges|one time charge|one off costs",
+    "Cumulative effect of accounting changes|cumulative effect of accounting change",
+    "Merger costs|acquisition related costs|merger related costs|integration costs|transaction costs|acquisition costs",
+    "Debt issuance costs|debt issue costs|amortization of debt discount|debt discount|unamortized debt issuance costs",
+    "Capitalized interest|interest capitalized",
+    "Bearer plants|bearer plant",
+    "Timber|timberlands|timber and timberlands",
+    "Oil and gas properties|oil and gas assets|mineral properties|mining properties|mineral rights",
+    "Railway track|roadway and track",
+    "Other non-current liabilities|other liabilities|other long term liabilities",
+    "Capital employed|total assets less current liabilities",
+    "Tangible book value|tangible equity|tangible common equity",
+    "Employee stock option proceeds|proceeds from exercise of stock options|stock options|stock options exercised|exercise of stock options",
+    "Government grants|grants|grant income|government grant|deferred grants",
+    "Net assets without donor restrictions|unrestricted net assets",
+    "Net assets with donor restrictions|restricted net assets",
+    "Endowment|endowments",
+    "Drawings|owner's drawings|owner drawings|owners draw|drawing",
+    "Subscriptions receivable|subscription receivable|called up share capital not paid",
+    "Customer incentives|rebates|provision for refunds",
+    "Cost of services|cost of service|cost of services sold",
+    "Traffic acquisition costs|tac",
+    "Technology and content|technology and infrastructure|technology and development|product development|technology|it expenses",
+    "Pre-opening costs|store opening costs|preopening expenses",
+    "Purchases|purchase|cost of materials|raw materials consumed|materials",
+    "Trading account assets|trading assets|trading portfolio assets",
+    "Funds held for customers|customer funds|client funds|settlement assets",
+    "Reinsurance recoverables|reinsurance recoverable|reinsurance receivables|reinsurance",
+    "Separate account assets|separate accounts",
+    "Tax receivable|income tax receivable|tax refund receivable|income taxes receivable|current tax assets|vat receivable|tax refund",
+    "Gain on bargain purchase|negative goodwill|bargain purchase gain",
+    "Office supplies|supplies|supplies expense|office expenses|stationery|printing|office expense",
+    "Sales tax payable|sales tax|gst payable|vat",
+    "EBITA|earnings before interest taxes and amortization",
+    "NOPAT|net operating profit after tax",
+    "Fines and penalties|fines|penalties",
+    "Franchise fees|franchise rights|franchise revenue",
+    "Capital reserve|capital reserves",
+    "General reserve|general reserves",
+    "Deferred compensation",
+    "Deferred rent",
+    "Cash and due from banks|due from banks|cash due from banks|federal reserve deposits|deposits with banks|balances with central banks|cash and balances at central banks",
+    "Trading liabilities|trading account liabilities",
+    "Securities borrowed",
+    "Securities loaned|securities lent",
+    "Underwriting income|underwriting fees|underwriting profit",
+    "Inventory write-down|obsolete inventory",
+    "Stock dividend|stock dividends|scrip dividend",
+    "Mortgage servicing rights|servicing rights|msr",
+    "Credit card receivables|credit card loans",
+    "Credit card debt|credit cards payable",
+    "Purchase of intangible assets|purchases of intangible assets|purchase of software",
+    "Non-cash adjustments|non cash items|adjustments to reconcile net income"
+  ],
+  "ambiguous": [
+    {
+      "text": "cash flow",
+      "answers": ["operating-cash-flow", "free-cash-flow", "investing-cash-flow", "financing-cash-flow"]
+    },
+    {
+      "text": "cash flows",
+      "answers": ["operating-cash-flow", "free-cash-flow", "investing-cash-flow", "financing-cash-flow"]
+    },
+    {
+      "text": "dividends",
+      "answers": ["dividends-paid", "dividend-income", "dividends-payable"]
+    },
+    {
+      "text": "dividend",
+      "answers": ["dividends-paid", "dividend-income", "dividends-payable"]
+    },
+    {
+      "text": "interest",
+      "answers": ["interest-expense", "interest-income"]
+    },
+    {
+      "text": "deferred tax",
+      "answers": ["deferred-tax-asset", "deferred-tax-liability"]
+    },
+    {
+      "text": "deferred taxes",
+      "answers": ["deferred-tax-asset", "deferred-tax-liability"]
+    },
+    {
+      "text": "leases",
+      "answers": ["lease-liabilities", "right-of-use-assets"]
+    },
+    {
+      "text": "tax",
+      "answers": ["income-tax-expense", "taxes-payable", "deferred-tax-asset", "payroll-tax"]
+    },
+    {
+      "text": "stock",
+      "answers": ["inventory", "common-stock"]
+    },
+    {
+      "text": "stocks",
+      "answers": ["inventory", "marketable-securities"]
+    }
+  ],
+  "notes": "Head ranked by order of teaching in beginner guides. EBIT and operating income, and sales and revenue, are one answer. Near neighbours are different real lines, and exact names win. EBITDA counts although it is not a GAAP line, because many companies print it under the income statement. Ratios are not lines and are left out. Fat tail: https://ifrs.org/content/dam/ifrs/publications/html-standards/english/2024/issued/ias41.html and https://www.accaglobal.com/an/en/student/exam-support-resources/dipifr-study-resources/technical-articles/ias-41.html A loss is the same line as the profit, so both forms count once. The list was compared with the glossaries in sources; much of the tail rests on editors' own knowledge of the field."
+}

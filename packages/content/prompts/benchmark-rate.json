@@ -1,0 +1,543 @@
+{
+  "id": "benchmark-rate",
+  "slot": 3,
+  "text": "Name an interest rate or benchmark rate.",
+  "label": "Benchmark rate",
+  "category": "Rates",
+  "scope": "Policy, market, benchmark and everyday interest rates, past or present. \"Rate\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 70,
+  "strip": {
+    "prefix": ["{country}"],
+    "suffix": ["interest rate", "rate", "rates"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Reference_rate",
+    "https://en.wikipedia.org/wiki/SOFR",
+    "https://www.bot.or.th/en/our-roles/financial-markets/Financial-Market-Development-and-Standards/Reference-Rates/THOR.html"
+  ],
+  "answers": [
+    {
+      "display": "LIBOR",
+      "aliases": ["london interbank offered", "london interbank", "sterling libor", "dollar libor", "usd libor"],
+      "tier": "consensus"
+    },
+    {
+      "display": "SOFR",
+      "aliases": ["secured overnight financing", "term sofr", "term secured overnight financing"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Federal funds rate",
+      "aliases": [
+        "federal reserve rate",
+        "fed funds",
+        "federal funds",
+        "fed",
+        "fed fund",
+        "fed funds target",
+        "ffr",
+        "effective federal funds",
+        "effr",
+        "effective fed funds",
+        "target federal funds",
+        "fomc"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Prime rate",
+      "aliases": ["prime", "prime lending", "wsj prime", "us prime", "bank prime loan"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Base rate",
+      "aliases": [
+        "base",
+        "bank base",
+        "bank rate",
+        "bank of england",
+        "boe",
+        "boe bank",
+        "bank of england base",
+        "bank of england bank rate",
+        "boe base"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "EURIBOR",
+      "aliases": ["euro interbank offered", "euribor 3 month"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Mortgage rate",
+      "aliases": ["mortgage", "home loan", "30 year mortgage", "30 year fixed", "15 year mortgage"],
+      "tier": "consensus"
+    },
+    {
+      "display": "SONIA",
+      "aliases": ["sterling overnight index average"],
+      "tier": "crowded",
+      "noFuzzy": true
+    },
+    {
+      "display": "€STR",
+      "aliases": ["estr", "ester", "euro short term", "€ster"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Repo rate",
+      "aliases": ["repo", "repurchase", "repurchase agreement", "repurchase agreement rate", "rbi", "rbi repo"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Discount rate",
+      "aliases": ["discount", "discount window", "primary credit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Overnight rate",
+      "aliases": ["overnight", "overnight lending", "call", "call money", "bank of canada", "boc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Policy rate",
+      "aliases": ["policy", "key", "key policy", "official", "central bank"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Interbank rate",
+      "aliases": ["interbank", "interbank offered", "ibor", "interbank lending"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Treasury yield",
+      "aliases": [
+        "10 year treasury yield",
+        "treasury bond yield",
+        "treasury",
+        "10 year",
+        "10 year treasury",
+        "10 year yield",
+        "us treasury",
+        "treasuries",
+        "ten year",
+        "2 year treasury",
+        "30 year treasury",
+        "treasury note"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Annual percentage rate",
+      "aliases": ["apr", "annual percentage", "aprc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Annual percentage yield",
+      "aliases": ["apy", "annual equivalent", "aer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cash rate",
+      "aliases": ["cash", "rba cash", "rba", "official cash rate", "ocr", "rbnz", "reserve bank of australia"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deposit facility rate",
+      "aliases": ["deposit facility", "dfr", "ecb deposit", "ecb", "ecb rate", "european central bank"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Main refinancing rate",
+      "aliases": ["main refinancing", "mro", "refi", "refinancing", "main refinancing operations", "mrr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Real interest rate",
+      "aliases": ["real", "inflation adjusted"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nominal interest rate",
+      "aliases": ["nominal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Risk-free rate",
+      "aliases": ["risk free", "rfr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fixed rate",
+      "aliases": ["fixed"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Variable rate",
+      "aliases": ["variable", "floating", "floating rate", "adjustable"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Savings rate",
+      "aliases": ["savings", "deposit", "deposit rate", "isa", "saver", "deposits"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TONA",
+      "aliases": ["tonar", "tokyo overnight average", "tonia", "bank of japan", "boj"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SARON",
+      "aliases": ["swiss average rate overnight", "swiss overnight"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reverse repo rate",
+      "aliases": ["reverse repo", "rrp", "on rrp", "7 day reverse repo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Loan prime rate",
+      "aliases": ["lpr", "loan prime", "china loan prime", "pboc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Compound interest rate",
+      "aliases": ["compound", "compound interest"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lending rate",
+      "aliases": ["lending", "loan", "borrowing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit card rate",
+      "aliases": ["credit card", "credit card apr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Student loan rate",
+      "aliases": ["student loan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Long-term interest rate",
+      "aliases": ["long term", "long"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Short-term interest rate",
+      "aliases": ["short term", "short", "short rate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Money market rate",
+      "aliases": ["money market"],
+      "tier": "offindex"
+    },
+    {
+      "display": "EONIA",
+      "aliases": ["euro overnight index average"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Interest on reserve balances",
+      "aliases": ["iorb", "ioer", "interest on reserves", "interest on excess reserves"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marginal lending rate",
+      "aliases": ["marginal lending", "marginal lending facility", "mlf ecb"],
+      "tier": "edge"
+    },
+    {
+      "display": "SHIBOR",
+      "aliases": ["shanghai interbank offered"],
+      "tier": "edge"
+    },
+    {
+      "display": "HIBOR",
+      "aliases": ["hong kong interbank offered"],
+      "tier": "edge"
+    },
+    {
+      "display": "TIBOR",
+      "aliases": ["tokyo interbank offered"],
+      "tier": "edge"
+    },
+    {
+      "display": "MIBOR",
+      "aliases": ["mumbai interbank offered"],
+      "tier": "edge"
+    },
+    {
+      "display": "AONIA",
+      "aliases": ["australian overnight index average"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "CORRA",
+      "aliases": ["canadian overnight repo rate average"],
+      "tier": "edge"
+    },
+    {
+      "display": "SORA",
+      "aliases": ["singapore overnight rate average"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "BBSW",
+      "aliases": ["bank bill swap", "bbsy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swap rate",
+      "aliases": ["swap", "sofr swap", "interest rate swap", "swaps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coupon rate",
+      "aliases": ["coupon"],
+      "tier": "edge"
+    },
+    {
+      "display": "T-bill rate",
+      "aliases": ["t bill", "treasury bill", "tbill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Terminal rate",
+      "aliases": ["terminal", "peak"],
+      "tier": "edge"
+    },
+    {
+      "display": "Neutral rate",
+      "aliases": ["neutral", "r star", "r*", "natural rate", "natural", "equilibrium", "natural rate of interest"],
+      "tier": "edge"
+    },
+    {
+      "display": "Selic",
+      "aliases": ["selic rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "SIBOR",
+      "aliases": ["singapore interbank offered"],
+      "tier": "edge"
+    },
+    {
+      "display": "Simple interest rate",
+      "aliases": ["simple", "simple interest"],
+      "tier": "edge"
+    },
+    {
+      "display": "CD rate",
+      "aliases": ["cd", "certificate of deposit", "certificates of deposit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Negative interest rate",
+      "aliases": ["negative", "nirp"],
+      "tier": "edge"
+    },
+    {
+      "display": "STIBOR",
+      "aliases": ["stockholm interbank offered"],
+      "tier": "edge"
+    },
+    {
+      "display": "TIIE",
+      "aliases": ["interbank equilibrium"],
+      "tier": "edge"
+    },
+    {
+      "display": "JIBAR",
+      "aliases": ["johannesburg interbank average"],
+      "tier": "edge"
+    },
+    {
+      "display": "OIS rate",
+      "aliases": ["ois", "overnight index swap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Forward rate",
+      "aliases": ["forward"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spot rate",
+      "aliases": ["spot", "zero coupon rate", "zero rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yield to maturity",
+      "aliases": ["ytm", "bond yield", "yield"],
+      "tier": "edge"
+    },
+    {
+      "display": "Call money rate",
+      "aliases": ["broker call", "broker loan", "call money market"],
+      "tier": "edge"
+    },
+    {
+      "display": "Standard variable rate",
+      "aliases": ["svr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tracker rate",
+      "aliases": ["tracker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gilt yield",
+      "aliases": ["gilt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bund yield",
+      "aliases": ["bund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Auto loan rate",
+      "aliases": ["auto loan", "car loan", "car finance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Effective interest rate",
+      "aliases": ["effective", "effective annual", "ear"],
+      "tier": "edge"
+    },
+    {
+      "display": "JGB yield",
+      "aliases": ["jgb", "japanese government bond yield"],
+      "tier": "edge"
+    },
+    {
+      "display": "Personal loan rate",
+      "aliases": ["personal loan"],
+      "tier": "edge"
+    },
+    {
+      "display": "THOR",
+      "aliases": ["thai overnight repurchase", "thor rate", "thai overnight"],
+      "tier": "fattail",
+      "fact": "Thailand's overnight benchmark is called THOR, short for Thai Overnight Repurchase Rate.",
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Ameribor|american interbank offered",
+    "BSBY|bloomberg short term bank yield",
+    "Overnight bank funding rate|obfr",
+    "Broad general collateral rate|bgcr|general collateral|gc repo",
+    "Tri-party general collateral rate|tgcr",
+    "Medium-term lending facility rate|mlf|medium term lending facility",
+    "Standing repo rate|srf|standing repo facility",
+    "NIBOR|norwegian interbank offered",
+    "CIBOR|copenhagen interbank offered",
+    "SWESTR|swedish krona short term",
+    "NOWA|norwegian overnight weighted average",
+    "DESTR|denmark short term",
+    "WIBOR|warsaw interbank offered",
+    "WIRON",
+    "POLSTR|polish short term",
+    "PRIBOR|prague interbank offered",
+    "BUBOR|budapest interbank offered",
+    "ROBOR|romanian interbank offered",
+    "MosPrime",
+    "RUONIA",
+    "TLREF",
+    "TRLIBOR",
+    "F-TIIE|tiie de fondeo|overnight tiie",
+    "ZARONIA|south african rand overnight index average",
+    "SAIBOR|saudi interbank offered",
+    "EIBOR|emirates interbank offered",
+    "KIBOR|karachi interbank offered",
+    "KLIBOR|kuala lumpur interbank offered",
+    "MYOR|malaysia overnight rate",
+    "JIBOR|jakarta interbank offered",
+    "INDONIA",
+    "PHIREF",
+    "BKBM|bank bill benchmark",
+    "HONIA|hong kong dollar overnight index average",
+    "KOFR|korea overnight financing repo",
+    "SHIR|shekel overnight",
+    "TELBOR",
+    "CDOR|canadian dollar offered",
+    "THBFIX",
+    "MIFOR",
+    "CDI|cdi rate|di rate",
+    "IBR|indicador bancario de referencia",
+    "BADLAR",
+    "NIBID",
+    "LIBID|london interbank bid",
+    "LIMEAN",
+    "TAIBOR|taipei interbank offered",
+    "VNIBOR",
+    "SLIBOR",
+    "DIBOR",
+    "CMT|constant maturity treasury",
+    "CMS|constant maturity swap",
+    "COFI|cost of funds index|11th district cost of funds",
+    "MTA|monthly treasury average",
+    "SIFMA municipal swap index|sifma|bma",
+    "Par rate|par",
+    "Teaser rate|teaser|introductory",
+    "Penalty rate|penalty|default rate",
+    "Usury rate|usury",
+    "Margin rate|margin",
+    "Funding rate|funding",
+    "Marginal standing facility rate|marginal standing facility|msf",
+    "BI Rate|bank indonesia",
+    "Bankers' acceptance rate|bankers acceptance|ba rate",
+    "Commercial paper rate|commercial paper",
+    "Flat rate|flat",
+    "Lombard rate|lombard",
+    "Applicable federal rate|afr|applicable federal",
+    "Statutory interest rate|statutory|legal rate",
+    "Shadow rate|shadow",
+    "Taylor rule rate|taylor rule|taylor",
+    "BTP yield|btp|italian bond yield",
+    "OAT yield|oat|french bond yield",
+    "Corporate bond rate|corporate bond|corporate bond yield",
+    "Business loan rate|business loan",
+    "Overdraft rate|overdraft",
+    "HELOC rate|heloc|home equity",
+    "Payday loan rate|payday loan|payday",
+    "Implied rate|implied",
+    "Refinance rate|refinance|remortgage",
+    "Periodic rate|periodic|daily periodic|monthly",
+    "Annual rate|annual|yearly|per annum",
+    "Continuously compounded rate|continuous|continuous compounding|continuously compounded",
+    "Hurdle rate|hurdle",
+    "Buy-to-let rate|buy to let",
+    "Promotional rate|promotional|promo|bonus rate",
+    "Subsidised rate|subsidised|subsidized",
+    "Stock borrow rate|borrow fee|stock loan rate",
+    "Bond equivalent yield|bond equivalent",
+    "FIBOR|frankfurt interbank offered",
+    "PIBOR|paris interbank offered",
+    "RIBOR|rome interbank offered",
+    "HELIBOR|helsinki interbank offered",
+    "VIBOR|vienna interbank offered",
+    "BIBOR|bangkok interbank offered",
+    "KORIBOR|korea interbank offered",
+    "CHIBOR|china interbank offered",
+    "Eurepo",
+    "Eurodollar rate|eurodollar",
+    "NZIONIA"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by news and textbook frequency. Retired benchmarks count. Bond yields are accepted as rates players will type; inflation, exchange and tax rates are not. Fat Tail sources: https://www.bot.or.th/en/our-roles/financial-markets/Financial-Market-Development-and-Standards/Reference-Rates/THOR.html https://www.bangkokpost.com/business/1978111/thai-banks-debut-new-overnight-repo-rate-thor Near-neighbour warnings are distinct real names, so they stay."
+}

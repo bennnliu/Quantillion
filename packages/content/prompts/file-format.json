@@ -1,0 +1,1470 @@
+{
+  "id": "file-format",
+  "slot": 6,
+  "text": "Name a file format or extension.",
+  "label": "File format",
+  "category": "Code",
+  "scope": "Any file type or extension, with or without the dot; codecs and source code endings count.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 200,
+  "strip": {
+    "prefix": ["dot"],
+    "suffix": ["file", "files", "format", "formats", "extension", "image"]
+  },
+  "sources": [
+    "https://www.esa.int/articles/star-images-helping-to-save-vatican-books",
+    "https://science.data.nasa.gov/features-events/fits-format-vatican-library"
+  ],
+  "answers": [
+    {
+      "display": "PDF",
+      "aliases": ["portable document format", "acrobat", "pdf/a"],
+      "tier": "consensus"
+    },
+    {
+      "display": "JPEG",
+      "aliases": ["jpg", "jpe", "jfif"],
+      "tier": "consensus"
+    },
+    {
+      "display": "PNG",
+      "aliases": ["portable network graphics"],
+      "tier": "consensus"
+    },
+    {
+      "display": "MP3",
+      "aliases": ["mpga"],
+      "tier": "consensus"
+    },
+    {
+      "display": "MP4",
+      "aliases": ["m4v", "mpeg-4"],
+      "tier": "consensus"
+    },
+    {
+      "display": "DOCX",
+      "aliases": ["doc", "word", "word document"],
+      "tier": "consensus"
+    },
+    {
+      "display": "TXT",
+      "aliases": ["text", "plain text"],
+      "tier": "consensus"
+    },
+    {
+      "display": "GIF",
+      "aliases": ["gif image", "graphics interchange format"],
+      "tier": "consensus"
+    },
+    {
+      "display": "EXE",
+      "aliases": ["executable"],
+      "tier": "consensus"
+    },
+    {
+      "display": "ZIP",
+      "aliases": ["zipped"],
+      "tier": "consensus"
+    },
+    {
+      "display": "CSV",
+      "aliases": ["comma separated values"],
+      "tier": "crowded"
+    },
+    {
+      "display": "HTML",
+      "aliases": ["htm"],
+      "tier": "crowded"
+    },
+    {
+      "display": "XLSX",
+      "aliases": ["xls", "excel", "excel spreadsheet"],
+      "tier": "crowded"
+    },
+    {
+      "display": "SVG",
+      "aliases": ["scalable vector graphics"],
+      "tier": "crowded"
+    },
+    {
+      "display": "JSON",
+      "tier": "crowded"
+    },
+    {
+      "display": "WAV",
+      "aliases": ["wave"],
+      "tier": "crowded"
+    },
+    {
+      "display": "RAR",
+      "tier": "crowded"
+    },
+    {
+      "display": "WebP",
+      "tier": "crowded"
+    },
+    {
+      "display": "PPTX",
+      "aliases": ["ppt", "powerpoint"],
+      "tier": "offindex"
+    },
+    {
+      "display": "XML",
+      "tier": "offindex"
+    },
+    {
+      "display": "MOV",
+      "aliases": ["quicktime"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AVI",
+      "tier": "offindex"
+    },
+    {
+      "display": "MKV",
+      "aliases": ["matroska"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TIFF",
+      "aliases": ["tif"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BMP",
+      "aliases": ["bitmap"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ISO",
+      "aliases": ["disk image", "iso image"],
+      "tier": "offindex"
+    },
+    {
+      "display": "APK",
+      "aliases": ["android package"],
+      "tier": "offindex"
+    },
+    {
+      "display": "DMG",
+      "aliases": ["apple disk image"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PSD",
+      "aliases": ["photoshop"],
+      "tier": "offindex"
+    },
+    {
+      "display": "RTF",
+      "aliases": ["rich text format", "rich text"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CSS",
+      "tier": "offindex"
+    },
+    {
+      "display": "JavaScript",
+      "aliases": ["js"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Python",
+      "aliases": ["py"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FLAC",
+      "tier": "offindex"
+    },
+    {
+      "display": "7z",
+      "aliases": ["7zip", "7 zip"],
+      "tier": "offindex"
+    },
+    {
+      "display": "DLL",
+      "aliases": ["dynamic link library"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Markdown",
+      "aliases": ["md"],
+      "tier": "offindex"
+    },
+    {
+      "display": "HEIC",
+      "aliases": ["heif"],
+      "tier": "offindex"
+    },
+    {
+      "display": "EPUB",
+      "tier": "offindex"
+    },
+    {
+      "display": "WebM",
+      "tier": "offindex"
+    },
+    {
+      "display": "MIDI",
+      "aliases": ["mid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AAC",
+      "tier": "offindex"
+    },
+    {
+      "display": "M4A",
+      "tier": "offindex"
+    },
+    {
+      "display": "ODT",
+      "aliases": ["open document text", "opendocument"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BAT",
+      "aliases": ["batch"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MSI",
+      "aliases": ["windows installer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TAR",
+      "tier": "offindex"
+    },
+    {
+      "display": "JAR",
+      "aliases": ["java archive"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Java",
+      "tier": "offindex"
+    },
+    {
+      "display": "C",
+      "tier": "offindex"
+    },
+    {
+      "display": "CPP",
+      "aliases": ["c++", "cxx"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SQL",
+      "tier": "offindex"
+    },
+    {
+      "display": "PHP",
+      "tier": "offindex"
+    },
+    {
+      "display": "TTF",
+      "aliases": ["truetype", "truetype font"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FLV",
+      "aliases": ["flash video"],
+      "tier": "offindex"
+    },
+    {
+      "display": "WMA",
+      "aliases": ["windows media audio"],
+      "tier": "offindex"
+    },
+    {
+      "display": "OGG",
+      "aliases": ["ogg vorbis", "vorbis", "oga"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AIFF",
+      "aliases": ["aif"],
+      "tier": "edge"
+    },
+    {
+      "display": "OPUS",
+      "tier": "edge"
+    },
+    {
+      "display": "WMV",
+      "aliases": ["windows media video"],
+      "tier": "edge"
+    },
+    {
+      "display": "MPEG",
+      "aliases": ["mpg", "mpeg2", "mpeg-2"],
+      "tier": "edge"
+    },
+    {
+      "display": "3GP",
+      "aliases": ["3gpp", "3g2"],
+      "tier": "edge"
+    },
+    {
+      "display": "ICO",
+      "aliases": ["icon", "favicon"],
+      "tier": "edge"
+    },
+    {
+      "display": "RAW",
+      "aliases": ["camera raw"],
+      "tier": "edge"
+    },
+    {
+      "display": "AI",
+      "aliases": ["adobe illustrator", "illustrator"],
+      "tier": "edge"
+    },
+    {
+      "display": "EPS",
+      "aliases": ["encapsulated postscript"],
+      "tier": "edge"
+    },
+    {
+      "display": "INDD",
+      "aliases": ["indesign"],
+      "tier": "edge"
+    },
+    {
+      "display": "ODS",
+      "tier": "edge"
+    },
+    {
+      "display": "ODP",
+      "tier": "edge"
+    },
+    {
+      "display": "YAML",
+      "aliases": ["yml"],
+      "tier": "edge"
+    },
+    {
+      "display": "TOML",
+      "tier": "edge"
+    },
+    {
+      "display": "INI",
+      "tier": "edge"
+    },
+    {
+      "display": "CFG",
+      "aliases": ["config", "conf"],
+      "tier": "edge"
+    },
+    {
+      "display": "LOG",
+      "tier": "edge"
+    },
+    {
+      "display": "SH",
+      "aliases": ["shell script"],
+      "tier": "edge"
+    },
+    {
+      "display": "DEB",
+      "aliases": ["debian package"],
+      "tier": "edge"
+    },
+    {
+      "display": "RPM",
+      "tier": "edge"
+    },
+    {
+      "display": "IPA",
+      "tier": "edge"
+    },
+    {
+      "display": "APP",
+      "aliases": ["application"],
+      "tier": "edge"
+    },
+    {
+      "display": "GZ",
+      "aliases": ["gzip", "gunzip"],
+      "tier": "edge"
+    },
+    {
+      "display": "TAR.GZ",
+      "aliases": ["tgz", "tarball"],
+      "tier": "edge"
+    },
+    {
+      "display": "DB",
+      "aliases": ["database file", "database"],
+      "tier": "edge"
+    },
+    {
+      "display": "DAT",
+      "aliases": ["data"],
+      "tier": "edge"
+    },
+    {
+      "display": "BIN",
+      "aliases": ["binary"],
+      "tier": "edge"
+    },
+    {
+      "display": "TORRENT",
+      "tier": "edge"
+    },
+    {
+      "display": "SYS",
+      "aliases": ["system file"],
+      "tier": "edge"
+    },
+    {
+      "display": "TMP",
+      "aliases": ["temp", "temporary"],
+      "tier": "edge"
+    },
+    {
+      "display": "LNK",
+      "aliases": ["shortcut"],
+      "tier": "edge"
+    },
+    {
+      "display": "OBJ",
+      "tier": "edge"
+    },
+    {
+      "display": "STL",
+      "tier": "edge"
+    },
+    {
+      "display": "MOBI",
+      "tier": "edge"
+    },
+    {
+      "display": "AZW",
+      "aliases": ["azw3", "kindle"],
+      "tier": "edge"
+    },
+    {
+      "display": "TEX",
+      "aliases": ["latex"],
+      "tier": "edge"
+    },
+    {
+      "display": "SRT",
+      "aliases": ["subrip", "subtitles"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parquet",
+      "aliases": ["apache parquet"],
+      "tier": "edge"
+    },
+    {
+      "display": "AVIF",
+      "tier": "edge"
+    },
+    {
+      "display": "JPEG XL",
+      "aliases": ["jxl"],
+      "tier": "edge"
+    },
+    {
+      "display": "CUR",
+      "aliases": ["cursor"],
+      "tier": "edge"
+    },
+    {
+      "display": "OTF",
+      "aliases": ["opentype", "opentype font"],
+      "tier": "edge"
+    },
+    {
+      "display": "WOFF",
+      "aliases": ["web open font format", "woff2"],
+      "tier": "edge"
+    },
+    {
+      "display": "VCF",
+      "aliases": ["vcard"],
+      "tier": "edge"
+    },
+    {
+      "display": "ICS",
+      "aliases": ["icalendar", "calendar file", "ical"],
+      "tier": "edge"
+    },
+    {
+      "display": "EML",
+      "aliases": ["email file"],
+      "tier": "edge"
+    },
+    {
+      "display": "SWF",
+      "aliases": ["shockwave flash", "flash"],
+      "tier": "edge"
+    },
+    {
+      "display": "BAK",
+      "aliases": ["backup file"],
+      "tier": "edge"
+    },
+    {
+      "display": "ASPX",
+      "aliases": ["asp"],
+      "tier": "edge"
+    },
+    {
+      "display": "IPYNB",
+      "aliases": ["jupyter notebook", "notebook"],
+      "tier": "edge"
+    },
+    {
+      "display": "HDF5",
+      "aliases": ["h5"],
+      "tier": "edge"
+    },
+    {
+      "display": "DWG",
+      "tier": "edge"
+    },
+    {
+      "display": "DXF",
+      "tier": "edge"
+    },
+    {
+      "display": "CBZ",
+      "tier": "edge"
+    },
+    {
+      "display": "CBR",
+      "tier": "edge"
+    },
+    {
+      "display": "TS",
+      "aliases": ["typescript"],
+      "tier": "edge"
+    },
+    {
+      "display": "CS",
+      "aliases": ["c#", "csharp"],
+      "tier": "edge"
+    },
+    {
+      "display": "GO",
+      "aliases": ["golang"],
+      "tier": "edge"
+    },
+    {
+      "display": "RB",
+      "aliases": ["ruby"],
+      "tier": "edge"
+    },
+    {
+      "display": "RS",
+      "aliases": ["rust"],
+      "tier": "edge"
+    },
+    {
+      "display": "SWIFT",
+      "tier": "edge"
+    },
+    {
+      "display": "KT",
+      "aliases": ["kotlin"],
+      "tier": "edge"
+    },
+    {
+      "display": "R",
+      "tier": "edge"
+    },
+    {
+      "display": "PAGES",
+      "tier": "edge"
+    },
+    {
+      "display": "KEY",
+      "aliases": ["keynote"],
+      "tier": "edge"
+    },
+    {
+      "display": "NUMBERS",
+      "tier": "edge"
+    },
+    {
+      "display": "PUB",
+      "aliases": ["publisher"],
+      "tier": "edge"
+    },
+    {
+      "display": "XLSM",
+      "tier": "edge"
+    },
+    {
+      "display": "CMD",
+      "tier": "edge"
+    },
+    {
+      "display": "REG",
+      "aliases": ["registry file"],
+      "tier": "edge"
+    },
+    {
+      "display": "IMG",
+      "tier": "edge"
+    },
+    {
+      "display": "CLASS",
+      "tier": "edge"
+    },
+    {
+      "display": "H",
+      "aliases": ["header"],
+      "tier": "edge"
+    },
+    {
+      "display": "SCSS",
+      "tier": "edge"
+    },
+    {
+      "display": "JSX",
+      "tier": "edge"
+    },
+    {
+      "display": "TSX",
+      "tier": "edge"
+    },
+    {
+      "display": "SQLite",
+      "aliases": ["sqlite3"],
+      "tier": "edge"
+    },
+    {
+      "display": "TSV",
+      "aliases": ["tab separated values"],
+      "tier": "edge"
+    },
+    {
+      "display": "PKL",
+      "aliases": ["pickle"],
+      "tier": "edge"
+    },
+    {
+      "display": "PS1",
+      "aliases": ["powershell"],
+      "tier": "edge"
+    },
+    {
+      "display": "HEX",
+      "tier": "edge"
+    },
+    {
+      "display": "ROM",
+      "tier": "edge"
+    },
+    {
+      "display": "BLEND",
+      "aliases": ["blender"],
+      "tier": "edge"
+    },
+    {
+      "display": "FBX",
+      "tier": "edge"
+    },
+    {
+      "display": "GLTF",
+      "aliases": ["glb"],
+      "tier": "edge"
+    },
+    {
+      "display": "STEP",
+      "aliases": ["stp"],
+      "tier": "edge"
+    },
+    {
+      "display": "VOB",
+      "tier": "edge"
+    },
+    {
+      "display": "H264",
+      "aliases": ["h.264", "avc"],
+      "tier": "edge"
+    },
+    {
+      "display": "H265",
+      "aliases": ["h.265", "hevc"],
+      "tier": "edge"
+    },
+    {
+      "display": "AV1",
+      "tier": "edge"
+    },
+    {
+      "display": "M3U",
+      "aliases": ["m3u8", "playlist"],
+      "tier": "edge"
+    },
+    {
+      "display": "GITIGNORE",
+      "aliases": ["git ignore"],
+      "tier": "edge"
+    },
+    {
+      "display": "LOCK",
+      "tier": "edge"
+    },
+    {
+      "display": "TGA",
+      "aliases": ["targa"],
+      "tier": "edge"
+    },
+    {
+      "display": "DDS",
+      "tier": "edge"
+    },
+    {
+      "display": "XCF",
+      "tier": "edge"
+    },
+    {
+      "display": "PS",
+      "aliases": ["postscript"],
+      "tier": "edge"
+    },
+    {
+      "display": "MDB",
+      "aliases": ["access"],
+      "tier": "edge"
+    },
+    {
+      "display": "VSD",
+      "aliases": ["vsdx", "visio"],
+      "tier": "edge"
+    },
+    {
+      "display": "RSS",
+      "tier": "edge"
+    },
+    {
+      "display": "KML",
+      "tier": "edge"
+    },
+    {
+      "display": "WASM",
+      "aliases": ["webassembly"],
+      "tier": "edge"
+    },
+    {
+      "display": "SASS",
+      "tier": "edge"
+    },
+    {
+      "display": "PL",
+      "aliases": ["perl"],
+      "tier": "edge"
+    },
+    {
+      "display": "LUA",
+      "tier": "edge"
+    },
+    {
+      "display": "VBS",
+      "aliases": ["vbscript"],
+      "tier": "edge"
+    },
+    {
+      "display": "COM",
+      "tier": "edge"
+    },
+    {
+      "display": "README",
+      "tier": "edge"
+    },
+    {
+      "display": "ENV",
+      "aliases": ["dotenv"],
+      "tier": "edge"
+    },
+    {
+      "display": "URL",
+      "tier": "edge"
+    },
+    {
+      "display": "PLIST",
+      "tier": "edge"
+    },
+    {
+      "display": "DS_Store",
+      "aliases": ["ds store"],
+      "tier": "edge"
+    },
+    {
+      "display": "AMR",
+      "tier": "edge"
+    },
+    {
+      "display": "VTT",
+      "aliases": ["webvtt"],
+      "tier": "edge"
+    },
+    {
+      "display": "PEM",
+      "tier": "edge"
+    },
+    {
+      "display": "XPS",
+      "aliases": ["oxps"],
+      "tier": "edge"
+    },
+    {
+      "display": "PST",
+      "aliases": ["outlook data file"],
+      "tier": "edge"
+    },
+    {
+      "display": "MSG",
+      "tier": "edge"
+    },
+    {
+      "display": "XPI",
+      "tier": "edge"
+    },
+    {
+      "display": "CAB",
+      "aliases": ["cabinet"],
+      "tier": "edge"
+    },
+    {
+      "display": "JP2",
+      "aliases": ["jpeg 2000", "jpeg2000", "j2k"],
+      "tier": "edge"
+    },
+    {
+      "display": "EXR",
+      "aliases": ["openexr"],
+      "tier": "edge"
+    },
+    {
+      "display": "DNG",
+      "aliases": ["digital negative"],
+      "tier": "edge"
+    },
+    {
+      "display": "AC3",
+      "tier": "edge"
+    },
+    {
+      "display": "PT",
+      "aliases": ["pth", "pytorch"],
+      "tier": "edge"
+    },
+    {
+      "display": "ONNX",
+      "tier": "edge"
+    },
+    {
+      "display": "ASM",
+      "aliases": ["assembly"],
+      "tier": "edge"
+    },
+    {
+      "display": "DIVX",
+      "tier": "edge"
+    },
+    {
+      "display": "Protobuf",
+      "aliases": ["proto", "protocol buffers", "proto3"],
+      "tier": "edge"
+    },
+    {
+      "display": "PCAP",
+      "tier": "edge"
+    },
+    {
+      "display": "XBRL",
+      "aliases": ["ixbrl"],
+      "tier": "edge"
+    },
+    {
+      "display": "M4B",
+      "tier": "edge"
+    },
+    {
+      "display": "VB",
+      "aliases": ["visual basic", "bas"],
+      "tier": "edge"
+    },
+    {
+      "display": "JSP",
+      "tier": "edge"
+    },
+    {
+      "display": "CGI",
+      "tier": "edge"
+    },
+    {
+      "display": "FLA",
+      "tier": "edge"
+    },
+    {
+      "display": "VP9",
+      "tier": "edge"
+    },
+    {
+      "display": "NSP",
+      "tier": "edge"
+    },
+    {
+      "display": "HTACCESS",
+      "tier": "edge"
+    },
+    {
+      "display": "TF",
+      "aliases": ["terraform", "hcl"],
+      "tier": "edge"
+    },
+    {
+      "display": "DMP",
+      "aliases": ["dump"],
+      "tier": "edge"
+    },
+    {
+      "display": "SAS",
+      "tier": "edge"
+    },
+    {
+      "display": "OFX",
+      "tier": "edge"
+    },
+    {
+      "display": "QIF",
+      "tier": "edge"
+    },
+    {
+      "display": "WIM",
+      "tier": "edge"
+    },
+    {
+      "display": "PSB",
+      "tier": "edge"
+    },
+    {
+      "display": "GROOVY",
+      "tier": "edge"
+    },
+    {
+      "display": "COFFEE",
+      "aliases": ["coffeescript"],
+      "tier": "edge"
+    },
+    {
+      "display": "GRAPHQL",
+      "tier": "edge"
+    },
+    {
+      "display": "FITS",
+      "aliases": ["flexible image transport system"],
+      "tier": "fattail",
+      "fact": "Astronomers made FITS for telescope data, and the Vatican Library picked it to preserve its manuscripts."
+    }
+  ],
+  "tail": [
+    "APNG|animated png",
+    "CDR|coreldraw",
+    "SKETCH",
+    "FIG|figma",
+    "AFPHOTO",
+    "KRA|krita",
+    "ASE|aseprite",
+    "PCX",
+    "PPM",
+    "PGM",
+    "PBM",
+    "XBM",
+    "XPM",
+    "HDR|radiance hdr",
+    "ICNS",
+    "WBMP",
+    "BPG",
+    "QOI",
+    "DjVu|djv",
+    "CR2|canon raw",
+    "CR3",
+    "NEF|nikon raw",
+    "ARW|sony raw",
+    "ORF",
+    "RW2",
+    "DICOM|dcm",
+    "NIfTI|nii",
+    "PICT",
+    "WMF|windows metafile",
+    "EMF",
+    "CGM",
+    "ONE|onenote",
+    "ACCDB",
+    "OST",
+    "MBOX",
+    "WPS",
+    "WPD|wordperfect",
+    "ODG",
+    "ODF",
+    "DOT|word template",
+    "DOTX",
+    "DOCM",
+    "XLSB",
+    "XLTX",
+    "PPTM",
+    "PPSX|pps",
+    "DIF",
+    "SLK|sylk",
+    "DBF|dbase",
+    "MDF",
+    "FRM",
+    "Avro",
+    "ORC",
+    "Feather",
+    "Arrow",
+    "NPY",
+    "NPZ",
+    "RDS",
+    "RData|rda",
+    "SAV|spss",
+    "DTA|stata",
+    "SAS7BDAT",
+    "MAT|matlab",
+    "GGUF",
+    "SafeTensors",
+    "CKPT|checkpoint",
+    "JSONL|json lines|ndjson|jsonlines",
+    "GeoJSON",
+    "KMZ",
+    "GPX",
+    "SHP|shapefile",
+    "TopoJSON",
+    "ATOM",
+    "WSDL",
+    "XSD",
+    "XSL|xslt",
+    "DTD",
+    "XHTML",
+    "MHTML|mht",
+    "WARC",
+    "LESS",
+    "VUE",
+    "SVELTE",
+    "HPP",
+    "SCALA",
+    "M|objective-c",
+    "F90|fortran",
+    "PAS|pascal",
+    "COB|cbl|cobol",
+    "DART",
+    "HS|haskell",
+    "ERL|erlang",
+    "EX|elixir",
+    "CLJ|clojure",
+    "JL|julia",
+    "SCR|screensaver",
+    "PIF",
+    "CPL",
+    "DRV",
+    "MSC",
+    "INF",
+    "MSIX|appx",
+    "PKG",
+    "APPIMAGE",
+    "SNAP",
+    "FLATPAK",
+    "CRX",
+    "WAR",
+    "EAR",
+    "DEX",
+    "SO|shared object",
+    "DYLIB",
+    "LIB",
+    "O|object file",
+    "A",
+    "PYC",
+    "WHL|wheel",
+    "EGG",
+    "GEM",
+    "NUPKG",
+    "CRATE",
+    "ELF",
+    "NES",
+    "SFC|smc",
+    "GBA",
+    "GB",
+    "NDS",
+    "N64|z64",
+    "WAD",
+    "PAK",
+    "UNITYPACKAGE",
+    "DAE|collada",
+    "3DS",
+    "3MF",
+    "PLY",
+    "IGES|igs",
+    "SKP|sketchup",
+    "MAX",
+    "MA|mb|maya",
+    "C4D",
+    "USDZ|usd|usdc",
+    "GCODE|g-code",
+    "BZ2|bzip2|tar.bz2|tbz2",
+    "XZ|tar.xz",
+    "ZST|zstd|zstandard",
+    "LZ|lzip",
+    "LZMA",
+    "LZ4",
+    "ARJ",
+    "ACE",
+    "SIT|stuffit",
+    "SITX",
+    "CPIO",
+    "LZH|lha",
+    "VHD|vhdx",
+    "VMDK",
+    "VDI",
+    "QCOW2|qcow",
+    "OVA|ovf",
+    "NRG",
+    "MDS",
+    "CUE",
+    "CRDOWNLOAD",
+    "PART|partial download",
+    "SWP",
+    "WEBLOC",
+    "DESKTOP",
+    "DOCKERFILE",
+    "MAKEFILE",
+    "PROPERTIES",
+    "MANIFEST",
+    "CRT|cer|certificate",
+    "DER",
+    "PFX|p12",
+    "CSR",
+    "GPG|pgp",
+    "ASC",
+    "SIG",
+    "MD5",
+    "SHA256",
+    "NFO",
+    "DIZ",
+    "RST|restructuredtext",
+    "ADOC|asciidoc",
+    "ORG",
+    "BIB|bibtex",
+    "NB",
+    "MKA",
+    "PLS",
+    "APE|monkeys audio",
+    "ALAC",
+    "WV|wavpack",
+    "DSD|dsf",
+    "DTS",
+    "MP2",
+    "MP1",
+    "RA|ram|real audio",
+    "RM|rmvb|real media",
+    "AU|snd",
+    "CDA",
+    "CAF",
+    "MOD",
+    "XM",
+    "S3M",
+    "AUP|aup3|audacity",
+    "ALS|ableton|ableton live",
+    "FLP|fl studio",
+    "SF2|soundfont",
+    "MusicXML|mxl",
+    "MTS|m2ts|avchd",
+    "ASF",
+    "F4V",
+    "OGV",
+    "XVID",
+    "MXF",
+    "PRPROJ|premiere|premiere pro",
+    "AEP",
+    "ASS|ssa",
+    "SUB",
+    "SMIL",
+    "IBOOKS",
+    "FB2",
+    "LIT",
+    "CHM",
+    "HLP",
+    "ACSM",
+    "PDB",
+    "CIF",
+    "FASTA|fa",
+    "FASTQ",
+    "BAM",
+    "SAM",
+    "NetCDF|nc",
+    "GRIB",
+    "ProRes",
+    "M4R",
+    "F4A",
+    "AAX",
+    "MPC|musepack",
+    "SHN|shorten",
+    "SPX|speex",
+    "GSM",
+    "VOC",
+    "SID",
+    "NSF",
+    "SPC",
+    "VGM",
+    "LOGICX|logic pro",
+    "PTX|pro tools",
+    "CPR|cubase",
+    "BAND|garageband",
+    "DWF",
+    "RVT|revit",
+    "RFA",
+    "IPT|inventor",
+    "SLDPRT|solidworks",
+    "SAT",
+    "SCAD|openscad",
+    "F3D|fusion 360",
+    "3DM|rhino",
+    "ABC|alembic",
+    "VRML|wrl",
+    "X3D",
+    "LWO",
+    "MDL",
+    "BSP",
+    "VMF",
+    "PK3",
+    "Z",
+    "AAR",
+    "AAB|android app bundle",
+    "JKS|keystore",
+    "XCODEPROJ",
+    "SLN|visual studio solution",
+    "CSPROJ",
+    "VCXPROJ",
+    "GRADLE",
+    "MK",
+    "CMAKE",
+    "THRIFT",
+    "MSGPACK|messagepack",
+    "BSON",
+    "CBOR",
+    "ION",
+    "NIB",
+    "XIB",
+    "STORYBOARD",
+    "AHK|autohotkey",
+    "AU3|autoit",
+    "SCPT|applescript",
+    "AWK",
+    "TCL",
+    "SCM|scheme",
+    "LISP|lsp",
+    "EL|emacs lisp",
+    "RKT|racket",
+    "ML|ocaml",
+    "FS|f#|fsharp",
+    "V|verilog",
+    "VHDL|vhd file",
+    "SV|systemverilog",
+    "ZIG",
+    "NIM",
+    "CR|crystal",
+    "D",
+    "SOL|solidity",
+    "VY|vyper",
+    "MJS",
+    "CJS",
+    "MAP|source map",
+    "EJS",
+    "PUG",
+    "HBS|handlebars",
+    "LIQUID",
+    "CFM|coldfusion",
+    "ERB",
+    "HAML",
+    "STYL|stylus",
+    "HAR",
+    "WEBMANIFEST",
+    "CLIP|clip studio",
+    "PROCREATE",
+    "XD|adobe xd",
+    "AFDESIGN",
+    "IDML",
+    "INDT",
+    "QXD|quarkxpress",
+    "RAF",
+    "PEF",
+    "SRW",
+    "XMP",
+    "ICC|color profile|colour profile",
+    "CUBE|lut",
+    "TIB",
+    "GHO|norton ghost",
+    "ESD",
+    "TOAST",
+    "DAA",
+    "CCD",
+    "CSO",
+    "XCI",
+    "CIA",
+    "GBC",
+    "WBFS",
+    "D64",
+    "ADF",
+    "MCWORLD",
+    "SCHEMATIC|litematic",
+    "MCA",
+    "NBT",
+    "VPK",
+    "PCK",
+    "UASSET",
+    "UNITY",
+    "PREFAB",
+    "TSCN",
+    "GD|gdscript",
+    "RBXL|roblox",
+    "TTC",
+    "FON",
+    "EOT|embedded opentype",
+    "PFB",
+    "AFM",
+    "BDF",
+    "LRF",
+    "PRC",
+    "KFX",
+    "OPF",
+    "WRI",
+    "SXW",
+    "HWP",
+    "GDOC",
+    "GSHEET",
+    "XLA|xlam",
+    "WK1|wks|lotus 1-2-3",
+    "QPW|quattro pro",
+    "FODS",
+    "GDB|geodatabase",
+    "GPKG|geopackage",
+    "GEOTIFF",
+    "MBTILES",
+    "LAS|laz",
+    "OSM",
+    "CDF",
+    "FCS",
+    "MZML",
+    "MOL",
+    "SDF",
+    "XYZ",
+    "GFF|gtf",
+    "BED",
+    "CRAM",
+    "EDF",
+    "NRRD",
+    "CZI",
+    "PKPASS|apple wallet pass",
+    "METALINK",
+    "OVPN",
+    "RDP",
+    "HOSTS",
+    "BASHRC",
+    "ZSHRC",
+    "VIMRC",
+    "EDITORCONFIG",
+    "NPMRC",
+    "NIX",
+    "TFSTATE",
+    "JSONC",
+    "JSON5",
+    "JSONNET",
+    "CSL",
+    "RIS",
+    "RMD|r markdown",
+    "QMD|quarto",
+    "DO",
+    "POR",
+    "JMP",
+    "WF1|eviews",
+    "ZARR",
+    "TFRECORD",
+    "PB",
+    "TFLITE",
+    "MLMODEL|core ml",
+    "KERAS",
+    "JOBLIB",
+    "GGML",
+    "VP8",
+    "THEORA",
+    "MJPEG|motion jpeg",
+    "DNxHD",
+    "CINEFORM",
+    "R3D|redcode",
+    "BRAW|blackmagic raw",
+    "IVF",
+    "BIK|bink",
+    "SMK",
+    "SBV",
+    "TTML",
+    "IDX",
+    "M2V",
+    "DV",
+    "YUV",
+    "Y4M",
+    "VEG|sony vegas",
+    "MOGRT",
+    "FCPXML",
+    "EDL",
+    "AAF",
+    "OMF",
+    "XAML",
+    "RESX",
+    "OCX",
+    "VXD",
+    "AX",
+    "MUI",
+    "PF|prefetch",
+    "EVTX|event log",
+    "ETL",
+    "CAT",
+    "THEME",
+    "ANI|animated cursor",
+    "MSP",
+    "MST",
+    "MSU",
+    "XAP",
+    "IPSW",
+    "XAPK",
+    "IPK",
+    "VSIX",
+    "JNLP",
+    "P7B",
+    "KDBX|keepass",
+    "EDIFACT",
+    "X12",
+    "FIX",
+    "QFX",
+    "QBO",
+    "NACHA|ach",
+    "FIXML",
+    "FPML",
+    "QOA",
+    "JBIG2",
+    "MNG",
+    "FLC|fli",
+    "GLSL",
+    "HLSL",
+    "CU|cuda",
+    "CL",
+    "ADA",
+    "VALA",
+    "FORTH"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by editors' judgement, built from knowledge. Variants of one format share an answer. Jackpot sources: https://www.esa.int/articles/star-images-helping-to-save-vatican-books and https://science.data.nasa.gov/features-events/fits-format-vatican-library"
+}

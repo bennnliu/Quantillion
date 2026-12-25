@@ -1,0 +1,833 @@
+{
+  "id": "collectible",
+  "slot": 1,
+  "text": "Name something people collect as an investment.",
+  "label": "Collectible",
+  "category": "Investing",
+  "scope": "Things people buy and keep hoping they gain value: objects mostly, from art to trainers.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 80,
+  "strip": {
+    "prefix": ["rare", "vintage", "antique", "old", "classic", "collectible", "fine", "signed", "limited edition"],
+    "suffix": ["collection", "collections", "collecting", "collectibles", "collectables"]
+  },
+  "sources": [
+    "https://www.knightfrank.com/research/article/2026/4/knight-frank-luxury-investment-index-luxury-holds-steady",
+    "https://www.cbsnews.com/chicago/news/apollo-11-moon-dust-sells-million"
+  ],
+  "answers": [
+    {
+      "display": "Art",
+      "aliases": [
+        "artwork",
+        "arts",
+        "paintings",
+        "painting",
+        "fine art",
+        "picture",
+        "pictures",
+        "picasso",
+        "banksy",
+        "artworks",
+        "modern art",
+        "contemporary art",
+        "oil paintings"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Coins",
+      "aliases": [
+        "coin",
+        "numismatics",
+        "ancient coins",
+        "gold sovereigns",
+        "commemorative coins",
+        "old coins",
+        "pennies",
+        "penny"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Stamps",
+      "aliases": ["stamp", "philately"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Gold",
+      "aliases": ["gold bars", "gold coins", "bullion", "gold jewellery", "gold coin", "gold bar", "krugerrands"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Watches",
+      "aliases": [
+        "watch",
+        "rolex",
+        "rolexes",
+        "patek philippe",
+        "patek",
+        "wristwatches",
+        "omega",
+        "luxury watches",
+        "timepieces",
+        "audemars piguet"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Wine",
+      "aliases": ["wines", "wine bottles", "bordeaux", "port", "burgundy"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pokémon cards",
+      "aliases": ["pokemon", "pokemon card", "pokémon", "charizard", "pokemon trading cards"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Classic cars",
+      "aliases": [
+        "cars",
+        "car",
+        "classic car",
+        "supercars",
+        "ferraris",
+        "ferrari",
+        "vintage cars",
+        "sports cars",
+        "porsche",
+        "old cars",
+        "automobiles",
+        "hypercars"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Trading cards",
+      "aliases": ["cards", "tcg", "collectible cards", "trading card games", "card"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Sneakers",
+      "aliases": [
+        "sneaker",
+        "trainers",
+        "shoes",
+        "jordans",
+        "air jordans",
+        "nike",
+        "nikes",
+        "yeezys",
+        "nike shoes",
+        "kicks"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Sports cards",
+      "aliases": [
+        "baseball cards",
+        "football cards",
+        "basketball cards",
+        "sport cards",
+        "panini cards",
+        "football trading cards",
+        "hockey cards",
+        "nba cards",
+        "soccer cards",
+        "topps",
+        "baseball card"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Antiques",
+      "aliases": ["antique"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Comic books",
+      "aliases": ["comics", "comic", "comic book", "marvel comics", "manga", "graphic novels"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Whisky",
+      "aliases": ["whiskey", "whisky casks", "scotch", "bourbon", "scotch whisky", "single malt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Handbags",
+      "aliases": [
+        "handbag",
+        "bags",
+        "birkin",
+        "birkin bags",
+        "hermes bags",
+        "purses",
+        "purse",
+        "designer bags",
+        "designer handbags",
+        "hermes",
+        "chanel bags",
+        "birkins",
+        "louis vuitton"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jewellery",
+      "aliases": ["jewelry", "jewels", "rings", "necklaces", "jewel", "engagement rings", "cartier"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Diamonds",
+      "aliases": ["diamond"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Silver",
+      "aliases": ["silver bars", "silver coins", "silver coin", "silver bar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lego",
+      "aliases": ["lego sets", "legos", "lego minifigures", "minifigures"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Toys",
+      "aliases": ["toy", "happy meal toys", "transformers", "toy soldiers", "beyblades"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sports memorabilia",
+      "aliases": [
+        "memorabilia",
+        "sports collectibles",
+        "autographed jerseys",
+        "football memorabilia",
+        "baseballs",
+        "signed baseballs",
+        "trophies",
+        "golf clubs",
+        "signed football shirts"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Books",
+      "aliases": ["book", "first editions", "first edition", "rare books", "novels", "bibles"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vinyl records",
+      "aliases": ["records", "record", "vinyl", "vinyls", "lps", "lp", "albums"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gemstones",
+      "aliases": [
+        "gemstone",
+        "gems",
+        "gem",
+        "precious stones",
+        "stones",
+        "rubies",
+        "ruby",
+        "emeralds",
+        "emerald",
+        "sapphires",
+        "sapphire",
+        "opals",
+        "opal"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Beanie Babies",
+      "aliases": ["beanie baby", "beanie"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NFTs",
+      "aliases": ["nft"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cryptocurrency",
+      "aliases": ["crypto", "bitcoin", "cryptocurrencies", "ethereum", "bitcoins", "meme coins"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Furniture",
+      "aliases": ["tables", "chairs", "table", "chair"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sculptures",
+      "aliases": ["sculpture", "statues", "statue", "bronzes", "bronze statues"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Magic: The Gathering cards",
+      "aliases": ["magic cards", "mtg", "magic the gathering"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Banknotes",
+      "aliases": ["banknote", "paper money", "currency", "notes", "paper currency", "cash", "bills", "old money"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Autographs",
+      "aliases": ["autograph", "signatures", "signed memorabilia", "celebrity autographs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Video games",
+      "aliases": ["video game", "games", "retro games", "nintendo games", "pokemon games"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Property",
+      "aliases": ["real estate", "houses", "land", "farmland", "house", "homes", "apartments", "buildings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Precious metals",
+      "aliases": ["metals", "metal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Action figures",
+      "aliases": [
+        "action figure",
+        "figurines",
+        "figures",
+        "figurine",
+        "star wars figures",
+        "star wars toys",
+        "star wars",
+        "anime figures",
+        "gi joe",
+        "warhammer",
+        "model figures"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Posters",
+      "aliases": ["poster", "prints", "print"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Photographs",
+      "aliases": ["photography", "photos", "photograph"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dolls",
+      "aliases": ["doll", "barbie", "barbies", "american girl dolls", "porcelain dolls"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Plushies",
+      "aliases": [
+        "stuffed animals",
+        "stuffed animal",
+        "plush toys",
+        "plushie",
+        "squishmallows",
+        "squishmallow",
+        "jellycats",
+        "jellycat",
+        "soft toys"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Guitars",
+      "aliases": ["guitar", "instruments", "musical instruments"],
+      "tier": "edge"
+    },
+    {
+      "display": "Violins",
+      "aliases": ["violin", "stradivarius"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sports jerseys",
+      "aliases": ["jerseys", "shirts", "football shirts", "sports shirts", "football jerseys"],
+      "tier": "edge"
+    },
+    {
+      "display": "Movie memorabilia",
+      "aliases": [
+        "film memorabilia",
+        "props",
+        "movie props",
+        "film props",
+        "film posters",
+        "movie posters",
+        "hollywood memorabilia"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Funko Pops",
+      "aliases": ["funko", "funko pop", "pops", "pop vinyls"],
+      "tier": "edge"
+    },
+    {
+      "display": "Model trains",
+      "aliases": ["model train", "train sets", "hornby"],
+      "tier": "edge"
+    },
+    {
+      "display": "Model cars",
+      "aliases": [
+        "diecast cars",
+        "hot wheels",
+        "matchbox cars",
+        "diecast",
+        "toy cars",
+        "corgi cars",
+        "model car",
+        "dinky toys",
+        "dinky"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Fossils",
+      "aliases": ["fossil", "dinosaur bones", "dinosaur fossils", "dinosaurs", "dinosaur", "trilobites", "ammonites"],
+      "tier": "edge"
+    },
+    {
+      "display": "Meteorites",
+      "aliases": ["meteorite", "space rocks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Porcelain",
+      "aliases": [
+        "fine china",
+        "ceramics",
+        "pottery",
+        "vases",
+        "ming vases",
+        "vase",
+        "plates",
+        "pots",
+        "meissen",
+        "china plates",
+        "chinaware",
+        "china sets",
+        "chinese porcelain",
+        "teapots",
+        "tea sets",
+        "teacups"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Rugs",
+      "aliases": ["rug", "carpets", "persian rugs", "tapestries"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clocks",
+      "aliases": ["clock", "grandfather clocks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cigars",
+      "aliases": ["cigar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Firearms",
+      "aliases": ["guns", "gun"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swords",
+      "aliases": ["sword", "knives", "knife", "katanas", "samurai swords", "daggers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Military memorabilia",
+      "aliases": ["medals", "medal", "militaria", "war memorabilia", "war medals", "uniforms", "helmets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Manuscripts",
+      "aliases": ["manuscript", "letters", "historical documents", "documents", "historic documents"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maps",
+      "aliases": ["map"],
+      "tier": "edge"
+    },
+    {
+      "display": "Platinum",
+      "tier": "edge"
+    },
+    {
+      "display": "Cameras",
+      "aliases": ["camera", "leica", "leicas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pens",
+      "aliases": ["fountain pens", "pen", "montblanc", "montblanc pens"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sunglasses",
+      "tier": "edge"
+    },
+    {
+      "display": "Clothing",
+      "aliases": [
+        "clothes",
+        "fashion",
+        "designer clothes",
+        "streetwear",
+        "supreme",
+        "vintage clothing",
+        "designer clothing",
+        "hats",
+        "caps",
+        "scarves",
+        "t shirts"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Rum",
+      "tier": "edge"
+    },
+    {
+      "display": "Cognac",
+      "aliases": ["brandy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Champagne",
+      "tier": "edge"
+    },
+    {
+      "display": "Yu-Gi-Oh cards",
+      "aliases": ["yugioh", "yu gi oh", "yugioh cards"],
+      "tier": "edge"
+    },
+    {
+      "display": "Labubu",
+      "aliases": ["labubus", "blind boxes", "pop mart", "blind box", "blind box toys"],
+      "tier": "edge"
+    },
+    {
+      "display": "Motorcycles",
+      "aliases": ["motorcycle", "motorbikes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Teddy bears",
+      "aliases": ["teddy bear", "steiff bears"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tamagotchi",
+      "aliases": ["tamagotchis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spoons",
+      "aliases": ["souvenir spoons"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bottle caps",
+      "aliases": ["bottle tops"],
+      "tier": "edge"
+    },
+    {
+      "display": "Postcards",
+      "aliases": ["postcard"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lunchboxes",
+      "aliases": ["lunch boxes", "lunchbox"],
+      "tier": "edge"
+    },
+    {
+      "display": "Perfume bottles",
+      "aliases": ["perfume"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marbles",
+      "aliases": ["marble"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jade",
+      "tier": "edge"
+    },
+    {
+      "display": "Ivory",
+      "tier": "edge"
+    },
+    {
+      "display": "Pearls",
+      "aliases": ["pearl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minerals",
+      "aliases": ["mineral specimens", "crystals", "rocks", "rock", "geodes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Computers",
+      "aliases": ["apple computers", "apple 1", "computer", "old computers"],
+      "tier": "edge"
+    },
+    {
+      "display": "iPhones",
+      "aliases": ["iphone", "sealed iphones", "phones"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cassettes",
+      "aliases": ["cassette tapes", "vhs", "vhs tapes", "dvds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tickets",
+      "aliases": ["ticket stubs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Magazines",
+      "aliases": ["magazine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Glassware",
+      "aliases": ["glass", "crystal", "lalique", "murano glass"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boats",
+      "aliases": ["yachts", "yacht", "boat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Horses",
+      "aliases": ["racehorses", "horse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Domain names",
+      "aliases": ["domains"],
+      "tier": "edge"
+    },
+    {
+      "display": "Skins",
+      "aliases": ["cs skins", "counter strike skins", "csgo skins"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pins",
+      "aliases": ["enamel pins", "badges", "pin badges"],
+      "tier": "edge"
+    },
+    {
+      "display": "Football stickers",
+      "aliases": ["stickers", "panini stickers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Playing cards",
+      "aliases": ["playing card", "decks of cards"],
+      "tier": "edge"
+    },
+    {
+      "display": "Game consoles",
+      "aliases": ["retro consoles", "game console", "consoles", "gameboy", "game boy", "nintendo", "playstation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Antiquities",
+      "aliases": [
+        "artefacts",
+        "artifacts",
+        "egyptian artifacts",
+        "roman artifacts",
+        "ancient artifacts",
+        "historical artifacts",
+        "relics"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Music memorabilia",
+      "aliases": ["concert posters", "band memorabilia", "rock memorabilia", "band t shirts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Number plates",
+      "aliases": ["number plate", "license plates", "licence plates", "private number plates"],
+      "tier": "edge"
+    },
+    {
+      "display": "CDs",
+      "aliases": ["cd", "compact discs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bicycles",
+      "aliases": ["bikes", "bike", "bicycle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vodka",
+      "aliases": ["gin", "tequila", "spirits", "liquor", "alcohol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Board games",
+      "aliases": ["board game"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mugs",
+      "aliases": ["cups", "stanley cups", "tumblers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moon dust",
+      "aliases": ["lunar dust", "moon rocks", "moon rock", "moondust"],
+      "tier": "fattail",
+      "fact": "A bag holding traces of Apollo 11 moon dust, bought for $995, later sold for $1.8 million."
+    }
+  ],
+  "tail": [
+    "Pez dispensers|pez",
+    "Cabbage Patch Kids|cabbage patch dolls",
+    "Snow globes|snow globe",
+    "Thimbles|thimble",
+    "Beer cans|cans|beer",
+    "Beer mats|coasters",
+    "Matchboxes|matchbooks|matchbox",
+    "Scripophily|share certificates|old stock certificates|bond certificates",
+    "Lighters|lighter|zippo|zippos",
+    "Fabergé eggs|faberge egg|faberge",
+    "Netsuke",
+    "Amber",
+    "Seashells|shells|seashell|shell",
+    "Butterflies|butterfly|insects|bugs",
+    "Taxidermy",
+    "Globes",
+    "Scientific instruments",
+    "Typewriters|typewriter",
+    "Radios",
+    "Pinball machines|pinball",
+    "Arcade machines|arcade cabinets",
+    "Slot machines",
+    "Jukeboxes|jukebox",
+    "Programmes|match programmes|programs",
+    "Newspapers",
+    "Comic art|original comic art|animation cels|cels",
+    "Silverware|cutlery|antique silver|sterling silver|silver spoons",
+    "Enamel signs|signs|advertising signs",
+    "Aeroplanes|planes|private jets|airplanes|aircraft|warbirds",
+    "Bonsai|bonsai trees",
+    "Koi|koi carp",
+    "Orchids",
+    "Forestry|timber|trees",
+    "Cheese",
+    "Tea|pu erh tea|puerh|pu er tea",
+    "Keychains",
+    "Magnets|fridge magnets",
+    "Nutcrackers",
+    "Music boxes|music box",
+    "Barometers",
+    "Telephones|old phones",
+    "Telescopes",
+    "Skateboards|skateboard decks|skateboard",
+    "Masks|tribal art|african masks",
+    "Quilts",
+    "Cufflinks",
+    "Walking sticks|canes",
+    "Buttons",
+    "Paperweights",
+    "Duck decoys|decoys",
+    "Snuff boxes|snuff bottles",
+    "Biscuit tins|tins",
+    "Money boxes|piggy banks",
+    "Model ships|ships in bottles",
+    "Model aircraft|model planes|airfix",
+    "Keys",
+    "Virtual land|metaverse land",
+    "Rare plants|houseplants|plants",
+    "Tarot cards",
+    "Furbies|furby",
+    "Polly Pocket",
+    "My Little Pony",
+    "Care Bears",
+    "Smurfs",
+    "Tupperware",
+    "Pyrex",
+    "Religious icons|icons",
+    "Armour|suits of armour|armor",
+    "Space memorabilia|nasa memorabilia",
+    "Titanic memorabilia|titanic artifacts",
+    "Royal memorabilia|coronation mugs",
+    "Political memorabilia|campaign buttons|campaign badges",
+    "Tractors|vintage tractors",
+    "Copper",
+    "Palladium",
+    "Chess sets|chess set",
+    "Garbage Pail Kids",
+    "Disney pins",
+    "Disney memorabilia|disneyana|disney",
+    "Pogs",
+    "Bakugan",
+    "Absinthe",
+    "Porcelain figurines|hummel figurines|lladro",
+    "Garden gnomes|gnomes",
+    "Bells",
+    "Lamps|tiffany lamps",
+    "Mirrors",
+    "Pianos|piano",
+    "Synthesizers|synths",
+    "Sewing machines",
+    "Calculators",
+    "Slide rules",
+    "Microscopes",
+    "Sextants",
+    "Casino chips|poker chips",
+    "Corkscrews",
+    "Pipes|smoking pipes",
+    "Ashtrays",
+    "Coca-Cola memorabilia|coca cola|coke bottles|coke memorabilia|coke cans",
+    "Antique bottles|bottles|glass bottles",
+    "Rubber ducks|rubber duck",
+    "Erasers|rubbers",
+    "Trains|steam trains|locomotives"
+  ],
+  "ambiguous": [
+    {
+      "text": "china",
+      "answers": ["porcelain", "glassware"]
+    }
+  ],
+  "notes": "Collectable objects and materials; shares and funds do not count. Jackpot fact: https://www.cbsnews.com/chicago/news/apollo-11-moon-dust-sells-million and https://fortune.com/2017/07/20/neil-armstrong-moon-dust-bag/ . Near neighbours (metals/medals, crystals/crystal, houses/horses) are distinct real things."
+}

@@ -1,0 +1,1284 @@
+{
+  "id": "unit",
+  "slot": 6,
+  "text": "Name a unit of measurement.",
+  "label": "Unit",
+  "category": "Science",
+  "scope": "Any unit: metric, imperial, scientific, data, historical or joke. Not currencies.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 180,
+  "strip": {
+    "prefix": [],
+    "suffix": []
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Smoot",
+    "https://alum.mit.edu/slice/mit-recalibrate-smoot",
+    "https://en.wikipedia.org/wiki/Imperial_units"
+  ],
+  "answers": [
+    {
+      "display": "Metre",
+      "tier": "consensus",
+      "aliases": ["meter", "m", "metres long"]
+    },
+    {
+      "display": "Kilogram",
+      "tier": "consensus",
+      "aliases": ["kg", "kilo", "kilogramme"]
+    },
+    {
+      "display": "Inch",
+      "tier": "consensus",
+      "aliases": ["in", "inches"]
+    },
+    {
+      "display": "Foot",
+      "tier": "consensus",
+      "aliases": ["ft", "feet"]
+    },
+    {
+      "display": "Litre",
+      "tier": "consensus",
+      "aliases": ["liter", "l"]
+    },
+    {
+      "display": "Gram",
+      "tier": "consensus",
+      "aliases": ["g", "gramme"]
+    },
+    {
+      "display": "Mile",
+      "tier": "consensus",
+      "aliases": ["mi", "statute mile"]
+    },
+    {
+      "display": "Second",
+      "tier": "consensus",
+      "aliases": ["sec", "s", "secs"]
+    },
+    {
+      "display": "Centimetre",
+      "tier": "consensus",
+      "aliases": ["centimeter", "cm"]
+    },
+    {
+      "display": "Kilometre",
+      "tier": "consensus",
+      "aliases": ["kilometer", "km"]
+    },
+    {
+      "display": "Pound",
+      "tier": "crowded",
+      "aliases": ["lb", "lbs", "pound mass", "avoirdupois pound"]
+    },
+    {
+      "display": "Yard",
+      "tier": "crowded",
+      "aliases": ["yd"]
+    },
+    {
+      "display": "Millimetre",
+      "tier": "crowded",
+      "aliases": ["millimeter", "mm"]
+    },
+    {
+      "display": "Ounce",
+      "tier": "crowded",
+      "aliases": ["oz"]
+    },
+    {
+      "display": "Minute",
+      "tier": "crowded",
+      "aliases": ["min", "mins"]
+    },
+    {
+      "display": "Hour",
+      "tier": "crowded",
+      "aliases": ["hr", "h", "hrs"]
+    },
+    {
+      "display": "Ton",
+      "tier": "crowded",
+      "aliases": [
+        "tonne",
+        "metric ton",
+        "short ton",
+        "long ton",
+        "Megagram",
+        "T",
+        "US ton",
+        "imperial ton",
+        "metric tonne"
+      ]
+    },
+    {
+      "display": "Celsius",
+      "tier": "crowded",
+      "aliases": ["degree Celsius", "centigrade", "°C", "degrees celsius", "deg C"]
+    },
+    {
+      "display": "Gallon",
+      "tier": "offindex",
+      "aliases": ["gal", "US gallon", "imperial gallon"]
+    },
+    {
+      "display": "Pint",
+      "tier": "offindex",
+      "aliases": ["pt", "half pint", "US pint", "imperial pint"]
+    },
+    {
+      "display": "Quart",
+      "tier": "offindex",
+      "aliases": ["qt"]
+    },
+    {
+      "display": "Cup",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Tablespoon",
+      "tier": "offindex",
+      "aliases": ["tbsp"]
+    },
+    {
+      "display": "Teaspoon",
+      "tier": "offindex",
+      "aliases": ["tsp"]
+    },
+    {
+      "display": "Fahrenheit",
+      "tier": "offindex",
+      "aliases": ["degree Fahrenheit", "°F", "degrees fahrenheit", "deg F"]
+    },
+    {
+      "display": "Kelvin",
+      "tier": "offindex",
+      "aliases": ["K", "degrees kelvin"]
+    },
+    {
+      "display": "Watt",
+      "tier": "offindex",
+      "aliases": ["W"]
+    },
+    {
+      "display": "Volt",
+      "tier": "offindex",
+      "aliases": ["V"]
+    },
+    {
+      "display": "Ampere",
+      "tier": "offindex",
+      "aliases": ["amp", "amps", "A"]
+    },
+    {
+      "display": "Joule",
+      "tier": "offindex",
+      "aliases": ["J"]
+    },
+    {
+      "display": "Newton",
+      "tier": "offindex",
+      "aliases": ["N"]
+    },
+    {
+      "display": "Pascal",
+      "tier": "offindex",
+      "aliases": ["Pa"]
+    },
+    {
+      "display": "Hertz",
+      "tier": "offindex",
+      "aliases": ["Hz"]
+    },
+    {
+      "display": "Ohm",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Calorie",
+      "tier": "offindex",
+      "aliases": ["cal", "kilocalorie", "kcal", "food calorie"]
+    },
+    {
+      "display": "Millilitre",
+      "tier": "offindex",
+      "aliases": ["milliliter", "ml"]
+    },
+    {
+      "display": "Milligram",
+      "tier": "offindex",
+      "aliases": ["mg"]
+    },
+    {
+      "display": "Acre",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Hectare",
+      "tier": "offindex",
+      "aliases": ["ha"]
+    },
+    {
+      "display": "Day",
+      "tier": "offindex",
+      "aliases": ["D"]
+    },
+    {
+      "display": "Week",
+      "tier": "offindex",
+      "aliases": ["wk"]
+    },
+    {
+      "display": "Month",
+      "tier": "offindex",
+      "aliases": ["mo"]
+    },
+    {
+      "display": "Year",
+      "tier": "offindex",
+      "aliases": ["yr"]
+    },
+    {
+      "display": "Millisecond",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Byte",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Bit",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Kilobyte",
+      "tier": "offindex",
+      "aliases": ["KB"]
+    },
+    {
+      "display": "Megabyte",
+      "tier": "offindex",
+      "aliases": ["MB"]
+    },
+    {
+      "display": "Gigabyte",
+      "tier": "offindex",
+      "aliases": ["GB"]
+    },
+    {
+      "display": "Terabyte",
+      "tier": "offindex",
+      "aliases": ["TB"]
+    },
+    {
+      "display": "Light year",
+      "tier": "offindex",
+      "aliases": ["ly", "lightyear"]
+    },
+    {
+      "display": "Nanometre",
+      "tier": "offindex",
+      "aliases": ["nanometer"]
+    },
+    {
+      "display": "Degree",
+      "tier": "offindex",
+      "aliases": ["deg", "degrees of angle", "arc degree"]
+    },
+    {
+      "display": "Miles per hour",
+      "tier": "offindex",
+      "aliases": ["mph", "miles an hour"]
+    },
+    {
+      "display": "Kilometres per hour",
+      "tier": "offindex",
+      "aliases": ["kilometers per hour", "kph", "kmh", "km/h", "kilometres an hour", "kilometers an hour", "kmph"]
+    },
+    {
+      "display": "Knot",
+      "tier": "offindex",
+      "aliases": ["kn"]
+    },
+    {
+      "display": "Stone",
+      "tier": "offindex",
+      "aliases": ["st"]
+    },
+    {
+      "display": "Horsepower",
+      "tier": "offindex",
+      "aliases": ["hp", "brake horsepower", "bhp", "metric horsepower"]
+    },
+    {
+      "display": "Decibel",
+      "tier": "offindex",
+      "aliases": ["dB", "decibels"]
+    },
+    {
+      "display": "Kilowatt",
+      "tier": "offindex",
+      "aliases": ["kW"]
+    },
+    {
+      "display": "Carat",
+      "tier": "offindex",
+      "aliases": ["karat", "ct"]
+    },
+    {
+      "display": "Nautical mile",
+      "tier": "offindex",
+      "aliases": ["nmi", "sea mile"]
+    },
+    {
+      "display": "Fluid ounce",
+      "tier": "offindex",
+      "aliases": ["fl oz"]
+    },
+    {
+      "display": "Nanosecond",
+      "tier": "offindex",
+      "aliases": ["ns"]
+    },
+    {
+      "display": "Decade",
+      "tier": "offindex",
+      "aliases": ["ten years"]
+    },
+    {
+      "display": "Century",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Millennium",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Atmosphere",
+      "tier": "offindex",
+      "aliases": ["atm", "standard atmosphere"]
+    },
+    {
+      "display": "Square metre",
+      "tier": "offindex",
+      "aliases": ["square meter", "m2", "sq m", "metre squared", "metres squared", "meter squared", "meters squared"]
+    },
+    {
+      "display": "Pixel",
+      "tier": "offindex",
+      "aliases": ["px"]
+    },
+    {
+      "display": "Percent",
+      "tier": "offindex",
+      "aliases": ["percentage", "pct"]
+    },
+    {
+      "display": "Candela",
+      "tier": "edge",
+      "aliases": ["cd"]
+    },
+    {
+      "display": "Mole",
+      "tier": "edge",
+      "aliases": ["mol"]
+    },
+    {
+      "display": "Coulomb",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Farad",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tesla",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lux",
+      "tier": "edge",
+      "aliases": ["lx"]
+    },
+    {
+      "display": "Lumen",
+      "tier": "edge",
+      "aliases": ["lm"]
+    },
+    {
+      "display": "Becquerel",
+      "tier": "edge",
+      "aliases": ["Bq"]
+    },
+    {
+      "display": "Gray",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sievert",
+      "tier": "edge",
+      "aliases": ["Sv"]
+    },
+    {
+      "display": "Radian",
+      "tier": "edge",
+      "aliases": ["rad", "rads"]
+    },
+    {
+      "display": "Astronomical unit",
+      "tier": "edge",
+      "aliases": ["AU", "astronomical units"]
+    },
+    {
+      "display": "Parsec",
+      "tier": "edge",
+      "aliases": ["pc"]
+    },
+    {
+      "display": "Angstrom",
+      "tier": "edge",
+      "aliases": ["ångström"]
+    },
+    {
+      "display": "Micrometre",
+      "tier": "edge",
+      "aliases": ["micrometer", "micron", "um"]
+    },
+    {
+      "display": "Picometre",
+      "tier": "edge",
+      "aliases": ["picometer", "pm"]
+    },
+    {
+      "display": "Microsecond",
+      "tier": "edge",
+      "aliases": ["usec"]
+    },
+    {
+      "display": "Fortnight",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Fathom",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Furlong",
+      "tier": "edge",
+      "aliases": ["furlongs"]
+    },
+    {
+      "display": "League",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cubit",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Hand",
+      "tier": "edge",
+      "aliases": ["hands high"]
+    },
+    {
+      "display": "Barrel",
+      "tier": "edge",
+      "aliases": ["bbl", "oil barrel"]
+    },
+    {
+      "display": "Bushel",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Grain",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Hundredweight",
+      "tier": "edge",
+      "aliases": ["cwt"]
+    },
+    {
+      "display": "Kilowatt-hour",
+      "tier": "edge",
+      "aliases": ["kWh"]
+    },
+    {
+      "display": "British thermal unit",
+      "tier": "edge",
+      "aliases": ["BTU"]
+    },
+    {
+      "display": "Electronvolt",
+      "tier": "edge",
+      "aliases": ["electron volt", "eV"]
+    },
+    {
+      "display": "Bar",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "PSI",
+      "tier": "edge",
+      "aliases": ["pounds per square inch", "pound per square inch"]
+    },
+    {
+      "display": "Torr",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Millimetre of mercury",
+      "tier": "edge",
+      "aliases": ["mmHg", "millimeter of mercury", "mm of mercury"]
+    },
+    {
+      "display": "Revolutions per minute",
+      "tier": "edge",
+      "aliases": ["RPM"]
+    },
+    {
+      "display": "Square foot",
+      "tier": "edge",
+      "aliases": ["sq ft", "square feet", "sq feet", "foot squared", "feet squared"]
+    },
+    {
+      "display": "Cubic metre",
+      "tier": "edge",
+      "aliases": ["cubic meter", "m3", "metre cubed", "metres cubed", "meters cubed", "cbm"]
+    },
+    {
+      "display": "Megawatt",
+      "tier": "edge",
+      "aliases": ["MW"]
+    },
+    {
+      "display": "Gigawatt",
+      "tier": "edge",
+      "aliases": ["GW"]
+    },
+    {
+      "display": "Petabyte",
+      "tier": "edge",
+      "aliases": ["PB"]
+    },
+    {
+      "display": "Megahertz",
+      "tier": "edge",
+      "aliases": ["MHz"]
+    },
+    {
+      "display": "Gigahertz",
+      "tier": "edge",
+      "aliases": ["GHz"]
+    },
+    {
+      "display": "Dozen",
+      "tier": "edge",
+      "aliases": ["a dozen"]
+    },
+    {
+      "display": "Pair",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Football field",
+      "tier": "edge",
+      "aliases": ["football pitch", "soccer pitch", "soccer field"]
+    },
+    {
+      "display": "Megabit",
+      "tier": "edge",
+      "aliases": ["Mbit"]
+    },
+    {
+      "display": "Megapixel",
+      "tier": "edge",
+      "aliases": ["MP"]
+    },
+    {
+      "display": "Square mile",
+      "tier": "edge",
+      "aliases": ["sq mi", "mile squared"]
+    },
+    {
+      "display": "Square kilometre",
+      "tier": "edge",
+      "aliases": ["square kilometer", "km2", "kilometre squared", "kilometres squared", "sq km"]
+    },
+    {
+      "display": "Richter",
+      "tier": "edge",
+      "aliases": ["Richter magnitude", "Richter scale"]
+    },
+    {
+      "display": "Exabyte",
+      "tier": "edge",
+      "aliases": ["EB"]
+    },
+    {
+      "display": "Gigabit",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Dots per inch",
+      "tier": "edge",
+      "aliases": ["DPI"]
+    },
+    {
+      "display": "Pixels per inch",
+      "tier": "edge",
+      "aliases": ["PPI"]
+    },
+    {
+      "display": "Microgram",
+      "tier": "edge",
+      "aliases": ["mcg", "ug"]
+    },
+    {
+      "display": "Decimetre",
+      "tier": "edge",
+      "aliases": ["decimeter", "dm"]
+    },
+    {
+      "display": "Centilitre",
+      "tier": "edge",
+      "aliases": ["centiliter", "cl"]
+    },
+    {
+      "display": "Square inch",
+      "tier": "edge",
+      "aliases": ["sq in"]
+    },
+    {
+      "display": "Square yard",
+      "tier": "edge",
+      "aliases": ["sq yd"]
+    },
+    {
+      "display": "Cubic centimetre",
+      "tier": "edge",
+      "aliases": ["cubic centimeter", "cc", "cm3", "centimetres cubed", "centimeters cubed"]
+    },
+    {
+      "display": "Cubic foot",
+      "tier": "edge",
+      "aliases": ["cubic feet", "cu ft", "ft3"]
+    },
+    {
+      "display": "Point",
+      "tier": "edge",
+      "aliases": ["typographic point"]
+    },
+    {
+      "display": "Quarter",
+      "tier": "edge",
+      "aliases": ["quarter year", "quarter of a year"]
+    },
+    {
+      "display": "Light second",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Shot",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Dash",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pinch",
+      "tier": "edge",
+      "aliases": ["pinch of salt"]
+    },
+    {
+      "display": "Drop",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Score",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Parts per million",
+      "tier": "edge",
+      "aliases": ["ppm"]
+    },
+    {
+      "display": "Basis point",
+      "tier": "edge",
+      "aliases": ["bp"]
+    },
+    {
+      "display": "Kilopascal",
+      "tier": "edge",
+      "aliases": ["kPa", "kilopascals"]
+    },
+    {
+      "display": "Kilojoule",
+      "tier": "edge",
+      "aliases": ["kJ"]
+    },
+    {
+      "display": "Milliamp",
+      "tier": "edge",
+      "aliases": ["milliampere", "mA"]
+    },
+    {
+      "display": "Kilovolt",
+      "tier": "edge",
+      "aliases": ["kV"]
+    },
+    {
+      "display": "Metres per second",
+      "tier": "edge",
+      "aliases": ["meters per second", "mps", "metres a second", "meters a second"]
+    },
+    {
+      "display": "Mach",
+      "tier": "edge",
+      "aliases": ["mach number", "Mach 1"]
+    },
+    {
+      "display": "Speed of light",
+      "tier": "edge",
+      "aliases": ["lightspeed"]
+    },
+    {
+      "display": "Miles per gallon",
+      "tier": "edge",
+      "aliases": ["mpg"]
+    },
+    {
+      "display": "Beats per minute",
+      "tier": "edge",
+      "aliases": ["BPM"]
+    },
+    {
+      "display": "Frames per second",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Megawatt-hour",
+      "tier": "edge",
+      "aliases": ["MWh"]
+    },
+    {
+      "display": "Watt-hour",
+      "tier": "edge",
+      "aliases": ["Wh"]
+    },
+    {
+      "display": "Megabits per second",
+      "tier": "edge",
+      "aliases": ["Mbps", "megabits a second"]
+    },
+    {
+      "display": "Words per minute",
+      "tier": "edge",
+      "aliases": ["WPM"]
+    },
+    {
+      "display": "pH",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Light hour",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bottle",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Handful",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Milliwatt",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Smoot",
+      "tier": "fattail",
+      "aliases": [],
+      "fact": "MIT students measured Harvard Bridge in pledge Oliver Smoot, finding 364.4 of them plus one ear."
+    }
+  ],
+  "tail": [
+    "Henry",
+    "Weber",
+    "Siemens|mho",
+    "Katal",
+    "Steradian|sr",
+    "Chain",
+    "Span",
+    "Peck",
+    "Gill",
+    "Troy ounce|oz t",
+    "Therm",
+    "Zettabyte|ZB",
+    "Yottabyte|YB",
+    "Nibble|nybble",
+    "Kibibyte|KiB",
+    "Mebibyte|MiB",
+    "Gibibyte|GiB",
+    "Tebibyte|TiB",
+    "Kilobit|kbit",
+    "Baud",
+    "FLOPS|floating point operations per second",
+    "Nanogram|ng",
+    "Picosecond|ps",
+    "Femtosecond|fs",
+    "Femtometre|femtometer|fermi",
+    "Decametre|decameter|dekameter",
+    "Hectometre|hectometer",
+    "Megametre|megameter",
+    "Decilitre|deciliter",
+    "Hectolitre|hectoliter",
+    "Kilolitre|kiloliter",
+    "Microlitre|microliter",
+    "Centigram",
+    "Decigram",
+    "Hectogram",
+    "Quintal",
+    "Are",
+    "Square centimetre|square centimeter|cm2|sq cm",
+    "Cubic inch|cu in",
+    "Cubic yard|cu yd",
+    "Rood",
+    "Rod|pole|Perch",
+    "Link",
+    "Township",
+    "Dunam",
+    "Tsubo",
+    "Tatami|jo|tatami mat",
+    "Pyeong",
+    "Bigha",
+    "Guntha",
+    "Marla",
+    "Kanal",
+    "Morgen",
+    "Hide",
+    "Ell",
+    "Pace",
+    "Fingerbreadth|finger|digit",
+    "Palm",
+    "Nail",
+    "Barleycorn",
+    "Thou|mil",
+    "Line",
+    "Pica",
+    "Twip",
+    "Em",
+    "En",
+    "Versta|verst",
+    "Arshin",
+    "Sazhen",
+    "Li",
+    "Chi",
+    "Cun",
+    "Shaku",
+    "Sun",
+    "Ri",
+    "Arpent",
+    "Toise",
+    "Stadion|stadium|stade",
+    "Passus",
+    "Cable|cable length",
+    "Dram|drachm|fluid dram",
+    "Pennyweight|dwt",
+    "Scruple",
+    "Slug",
+    "Dalton|atomic mass unit|amu|u|unified atomic mass unit",
+    "Solar mass",
+    "Earth mass",
+    "Jupiter mass",
+    "Planck length",
+    "Planck time",
+    "Light minute",
+    "Light day",
+    "Lunar distance",
+    "Solar radius",
+    "Tola|tolas",
+    "Catty|jin",
+    "Tael",
+    "Picul",
+    "Maund",
+    "Seer",
+    "Talent",
+    "Mina",
+    "Shekel",
+    "Arroba",
+    "Hogshead",
+    "Firkin",
+    "Kilderkin",
+    "Tun",
+    "Butt",
+    "Puncheon",
+    "Rundlet",
+    "Jigger",
+    "Smidgen",
+    "Minim",
+    "Jeroboam",
+    "Magnum",
+    "Cord",
+    "Board foot",
+    "Stere",
+    "Acre-foot",
+    "TEU|twenty foot equivalent unit|shipping container",
+    "Register ton|gross ton",
+    "Load",
+    "Bale",
+    "Ream",
+    "Quire",
+    "Gross",
+    "Baker's dozen",
+    "Great gross",
+    "Parts per billion|ppb",
+    "Per mille|permille",
+    "Arcminute|minute of arc",
+    "Arcsecond|second of arc",
+    "Gradian|grad|gon",
+    "Turn|revolution",
+    "Octave",
+    "Cent",
+    "Semitone",
+    "Phon",
+    "Sone",
+    "Neper",
+    "Dyne",
+    "Erg",
+    "Poise",
+    "Stokes",
+    "Gauss",
+    "Maxwell",
+    "Oersted",
+    "Curie",
+    "Rutherford",
+    "Roentgen|röntgen",
+    "Rem",
+    "Galileo|galileo unit",
+    "Kayser",
+    "Barye",
+    "Poncelet",
+    "Kilogram-force|kilopond|kgf",
+    "Pound-force|lbf",
+    "Newton metre|newton meter",
+    "Foot-pound|ft lb",
+    "Kilonewton|kilonewtons",
+    "Hectopascal|hPa",
+    "Megapascal|MPa",
+    "Millibar|mbar",
+    "Centipoise",
+    "Megajoule|MJ",
+    "Ton of TNT|kiloton|tons of TNT|megaton of TNT|kiloton of TNT",
+    "Tonne of oil equivalent|toe",
+    "Barrel of oil equivalent|boe",
+    "Ampere-hour|amp hour|Ah|mAh|milliampere hour",
+    "Millivolt|mV",
+    "Kilohertz|kHz",
+    "Terahertz|THz",
+    "Volt-ampere|VA",
+    "Kilohm|kiloohm",
+    "Microfarad",
+    "Nanofarad",
+    "Picofarad",
+    "Diopter|dioptre",
+    "Darcy",
+    "Nit",
+    "Foot-candle",
+    "Lambert",
+    "Jansky",
+    "Dobson unit",
+    "Feet per second",
+    "Litres per 100 kilometres|liters per 100 km|L/100km",
+    "Bits per second",
+    "Kilograms per cubic metre",
+    "G-force|g force",
+    "Beaufort|beaufort number|Beaufort scale",
+    "Mohs|Mohs scale",
+    "Scoville|Scoville heat unit|SHU|scovilles|Scoville scale",
+    "Denier",
+    "Tex",
+    "Gauge|wire gauge",
+    "French gauge",
+    "Rankine",
+    "Reaumur|réaumur",
+    "Beard-second",
+    "Mickey",
+    "Sheppey",
+    "Warhol",
+    "Helen|millihelen",
+    "Banana equivalent dose|banana|bananas",
+    "Jiffy",
+    "Shake",
+    "Moment",
+    "Lustrum",
+    "Aeon|eon",
+    "Galactic year",
+    "Sol",
+    "Sidereal day",
+    "Olympiad",
+    "Sennight",
+    "Gigayear",
+    "Milliradian|milliradian",
+    "Barn",
+    "Svedberg",
+    "Einstein|einsteins",
+    "Enzyme unit",
+    "International unit|IU",
+    "Bel",
+    "Erlang",
+    "Shannon",
+    "Hartley",
+    "Gigawatt-hour|GWh",
+    "Terawatt-hour|TWh",
+    "Terawatt|TW",
+    "Microwatt",
+    "Microampere|microamp",
+    "Kiloampere|kiloamp",
+    "Megavolt",
+    "Megaohm|megohm",
+    "Milliohm",
+    "Millihenry",
+    "Millitesla",
+    "Millisievert|mSv",
+    "Microsievert",
+    "Millimole|mmol",
+    "Millirem",
+    "Attosecond",
+    "Zeptosecond",
+    "Centisecond",
+    "Decisecond",
+    "Kilosecond",
+    "Attometre|attometer",
+    "Gigametre|gigameter",
+    "Terametre|terameter",
+    "Myriametre|myriameter",
+    "Kiloparsec|kpc",
+    "Megaparsec|Mpc",
+    "Gigaparsec",
+    "Milliarcsecond",
+    "Decagram|dekagram",
+    "Exbibyte|EiB",
+    "Pebibyte|PiB",
+    "Zebibyte",
+    "Yobibyte",
+    "Ronnabyte",
+    "Quettabyte",
+    "Terabit",
+    "Petabit",
+    "Kibibit",
+    "Kilobits per second|kbps",
+    "Gigabits per second|Gbps",
+    "Megabytes per second|MB/s",
+    "Teraflops|teraflop",
+    "Petaflops|petaflop",
+    "Exaflops|exaflop",
+    "Gigaflops|gigaflop",
+    "Qubit",
+    "Nat",
+    "Trit",
+    "Word",
+    "Gigapixel",
+    "Lines per inch|LPI",
+    "Kiloelectronvolt|keV",
+    "Megaelectronvolt|MeV",
+    "Gigaelectronvolt|GeV",
+    "Teraelectronvolt|TeV",
+    "Hartree",
+    "Rydberg",
+    "Debye",
+    "Bohr radius",
+    "Planck mass",
+    "Planck temperature",
+    "Electron mass",
+    "Foe",
+    "Langley",
+    "Sverdrup",
+    "Crab",
+    "Kip|kilopound",
+    "Poundal",
+    "Tonne-force|ton-force",
+    "Inch of mercury|inHg|inches of mercury",
+    "Inch of water",
+    "Technical atmosphere",
+    "Reyn",
+    "Volt per metre|V/m",
+    "Watts per square metre|W/m2",
+    "Candela per square metre|cd/m2",
+    "Candlepower",
+    "Stilb",
+    "Phot",
+    "Gilbert",
+    "Abampere",
+    "Statcoulomb",
+    "Volt-ampere reactive|var",
+    "Mired",
+    "Kilotonne|kt",
+    "Megatonne|Mt",
+    "Gigatonne|gigaton",
+    "Square millimetre|square millimeter|mm2",
+    "Cubic millimetre|cubic millimeter|mm3",
+    "Cubic decimetre|cubic decimeter",
+    "Cubic kilometre|cubic kilometer|km3",
+    "Cubic mile",
+    "Kilometres per second|kilometers per second|km/s",
+    "Miles per second",
+    "Feet per minute",
+    "Centimetres per second|centimeters per second",
+    "Metres per second squared|meters per second squared|m/s2",
+    "Kilometres per litre|kilometers per liter|km/l",
+    "Cubic feet per minute|CFM",
+    "Cubic metres per second|cumec|cusec",
+    "Gallons per minute|GPM",
+    "Litres per minute|liters per minute",
+    "Barrels per day|bpd",
+    "Grams per litre|grams per liter|g/L",
+    "Milligrams per decilitre|mg/dL",
+    "Pound per cubic foot",
+    "Grams per cubic centimetre|grams per cubic centimeter|g/cm3",
+    "MMBtu|million BTU",
+    "Decatherm|dekatherm",
+    "Quad",
+    "Tonne of coal equivalent|tce",
+    "Inch-pound",
+    "Kilogram metre",
+    "Tonne-kilometre",
+    "Passenger mile",
+    "Man-hour|person hour",
+    "Man-day|person day",
+    "Man-month|person month",
+    "Clo",
+    "Tog",
+    "Mel",
+    "Bark",
+    "Brix|degree Brix",
+    "Proof",
+    "Plato|degree Plato",
+    "Baumé",
+    "Pood",
+    "Funt",
+    "Vershok",
+    "Desyatina",
+    "Koku",
+    "Momme",
+    "Ken",
+    "Mu",
+    "Rai",
+    "Feddan",
+    "Stremma",
+    "Manzana",
+    "Vara",
+    "Oka",
+    "Libra",
+    "Uncia",
+    "Amphora",
+    "Ephah",
+    "Omer",
+    "Homer",
+    "Coomb",
+    "Clove",
+    "Cental",
+    "Ligne",
+    "Didot",
+    "Cicero",
+    "Dessertspoon",
+    "Stick of butter|stick",
+    "Demijohn",
+    "Methuselah",
+    "Nebuchadnezzar",
+    "Rehoboam",
+    "Salmanazar",
+    "Balthazar",
+    "Keg",
+    "Pipe",
+    "Six-pack",
+    "Lunar month",
+    "Leap year",
+    "Sidereal year",
+    "Generation",
+    "Biennium",
+    "Dog year",
+    "Furlongs per fortnight|furlong per fortnight",
+    "Microfortnight",
+    "Attoparsec",
+    "Nanocentury",
+    "Donkeypower",
+    "Hair's breadth|hairbreadth",
+    "Stride",
+    "City block",
+    "Double-decker bus|London bus",
+    "Olympic swimming pool|swimming pool",
+    "Size of Wales",
+    "Foot-lambert",
+    "Astronomical magnitude|magnitude",
+    "Lea",
+    "Hank",
+    "Skein",
+    "Bolt"
+  ],
+  "notes": "Jackpot: https://en.wikipedia.org/wiki/Smoot and https://alum.mit.edu/slice/mit-recalibrate-smoot . US and metric spellings are aliases. Prefixed metric units (kilometre, centimetre and so on) are separate answers because players treat them so. Currencies are left out. NEAR_NEIGHBOURS warnings are expected between metric prefixes: both are real answers. Review: a Rod is also a pole or a perch, one unit. A megagram is a tonne. Letters shared by two units ask which.",
+  "ambiguous": [
+    {
+      "text": "nm",
+      "answers": ["nanometre", "nautical-mile", "newton-metre"]
+    },
+    {
+      "text": "bps",
+      "answers": ["basis-point", "bits-per-second"]
+    },
+    {
+      "text": "fps",
+      "answers": ["frames-per-second", "feet-per-second"]
+    },
+    {
+      "text": "b",
+      "answers": ["byte", "bit"]
+    },
+    {
+      "text": "ms",
+      "answers": ["millisecond", "metres-per-second"]
+    },
+    {
+      "text": "megaton",
+      "answers": ["megatonne", "ton-of-tnt"]
+    }
+  ]
+}

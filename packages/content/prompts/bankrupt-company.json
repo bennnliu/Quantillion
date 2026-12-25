@@ -1,0 +1,2008 @@
+{
+  "id": "bankrupt-company",
+  "slot": 2,
+  "text": "Name a company that went bankrupt.",
+  "label": "Bankrupt company",
+  "category": "Business",
+  "scope": "Filed for bankruptcy, administration or similar, or was wound up insolvent, at least once.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 170,
+  "strip": {
+    "prefix": [],
+    "suffix": ["brothers", "airlines", "airways", "stores", "group", "holdings", "corporation", "company", "{legal}"]
+  },
+  "sources": [
+    "https://www.retaildive.com/news/running-list-major-retail-bankruptcies/624502/",
+    "https://finance.yahoo.com/small-business/articles/u-companies-filed-bankruptcy-2026-042722579.html",
+    "https://www.axios.com/2026/05/01/spirit-airlines-shut-down-trump",
+    "https://en.wikipedia.org/wiki/Charles_L._Webster_and_Company",
+    "https://time.com/4297572/mark-twain-bad-business/"
+  ],
+  "answers": [
+    {
+      "display": "Enron",
+      "tier": "consensus"
+    },
+    {
+      "display": "Lehman Brothers",
+      "aliases": ["lehman", "leman brothers"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Blockbuster",
+      "aliases": ["blockbuster video"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Toys R Us",
+      "aliases": ["toys r us", "toysrus", "toys are us"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sears",
+      "aliases": ["sears roebuck"],
+      "tier": "consensus"
+    },
+    {
+      "display": "FTX",
+      "aliases": ["alameda research", "alameda", "ftx trading"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Kodak",
+      "aliases": ["eastman kodak"],
+      "tier": "consensus"
+    },
+    {
+      "display": "RadioShack",
+      "aliases": ["radio shack"],
+      "tier": "consensus"
+    },
+    {
+      "display": "WorldCom",
+      "aliases": ["mci worldcom"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Pan Am",
+      "aliases": ["pan american", "pan american world airways", "pan american airways"],
+      "tier": "crowded"
+    },
+    {
+      "display": "General Motors",
+      "aliases": ["gm"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Borders",
+      "aliases": ["borders books"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Bed Bath & Beyond",
+      "aliases": ["bed bath and beyond", "bbby", "bed bath"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Theranos",
+      "tier": "crowded"
+    },
+    {
+      "display": "Woolworths",
+      "aliases": ["woolworth", "woolies"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Chrysler",
+      "tier": "offindex"
+    },
+    {
+      "display": "Circuit City",
+      "tier": "offindex"
+    },
+    {
+      "display": "Kmart",
+      "tier": "offindex"
+    },
+    {
+      "display": "J.C. Penney",
+      "aliases": ["jcpenney", "jc penney", "penneys"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hertz",
+      "tier": "offindex"
+    },
+    {
+      "display": "WeWork",
+      "tier": "offindex"
+    },
+    {
+      "display": "Washington Mutual",
+      "aliases": ["wamu"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Silicon Valley Bank",
+      "aliases": ["svb", "svb financial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Thomas Cook",
+      "tier": "offindex"
+    },
+    {
+      "display": "Wirecard",
+      "tier": "offindex"
+    },
+    {
+      "display": "Delta Air Lines",
+      "aliases": ["delta"],
+      "tier": "offindex"
+    },
+    {
+      "display": "United Airlines",
+      "aliases": ["united", "ual"],
+      "tier": "offindex"
+    },
+    {
+      "display": "American Airlines",
+      "aliases": ["amr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spirit Airlines",
+      "aliases": ["spirit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polaroid",
+      "tier": "offindex"
+    },
+    {
+      "display": "Marvel",
+      "aliases": ["marvel comics", "marvel entertainment"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Forever 21",
+      "tier": "offindex"
+    },
+    {
+      "display": "Hostess",
+      "aliases": ["twinkies", "hostess brands", "Interstate Bakeries"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Barings",
+      "aliases": ["barings bank", "baring brothers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Carillion",
+      "tier": "offindex"
+    },
+    {
+      "display": "Evergrande",
+      "aliases": ["china evergrande"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Red Lobster",
+      "tier": "offindex"
+    },
+    {
+      "display": "Tupperware",
+      "tier": "offindex"
+    },
+    {
+      "display": "23andMe",
+      "aliases": ["23 and me"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MF Global",
+      "tier": "offindex"
+    },
+    {
+      "display": "Celsius",
+      "aliases": ["celsius network"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Debenhams",
+      "tier": "offindex"
+    },
+    {
+      "display": "BHS",
+      "aliases": ["british home stores"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Northvolt",
+      "tier": "offindex"
+    },
+    {
+      "display": "Virgin Orbit",
+      "tier": "edge"
+    },
+    {
+      "display": "Atari",
+      "tier": "offindex"
+    },
+    {
+      "display": "Six Flags",
+      "tier": "offindex"
+    },
+    {
+      "display": "J.Crew",
+      "aliases": ["j crew"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Neiman Marcus",
+      "tier": "offindex"
+    },
+    {
+      "display": "Brooks Brothers",
+      "tier": "edge"
+    },
+    {
+      "display": "GNC",
+      "tier": "edge"
+    },
+    {
+      "display": "Chuck E. Cheese",
+      "aliases": ["chuck e cheese", "cec entertainment"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TGI Fridays",
+      "aliases": ["tgi friday's", "fridays"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Claire's",
+      "tier": "offindex"
+    },
+    {
+      "display": "Rite Aid",
+      "tier": "offindex"
+    },
+    {
+      "display": "Party City",
+      "tier": "offindex"
+    },
+    {
+      "display": "Big Lots",
+      "tier": "offindex"
+    },
+    {
+      "display": "Joann",
+      "aliases": ["joann fabrics", "jo ann"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Payless",
+      "aliases": ["payless shoesource"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sports Authority",
+      "tier": "edge"
+    },
+    {
+      "display": "Linens 'n Things",
+      "aliases": ["linens and things"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sharper Image",
+      "tier": "edge"
+    },
+    {
+      "display": "Montgomery Ward",
+      "tier": "edge"
+    },
+    {
+      "display": "Revlon",
+      "tier": "edge"
+    },
+    {
+      "display": "Delphi",
+      "tier": "edge"
+    },
+    {
+      "display": "Adelphia",
+      "tier": "offindex"
+    },
+    {
+      "display": "Global Crossing",
+      "tier": "edge"
+    },
+    {
+      "display": "Nortel",
+      "aliases": ["northern telecom", "nortel networks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BlockFi",
+      "tier": "offindex"
+    },
+    {
+      "display": "Voyager",
+      "aliases": ["voyager digital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Three Arrows Capital",
+      "aliases": ["3ac", "three arrows"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mt. Gox",
+      "aliases": ["mt gox", "mtgox"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Terraform Labs",
+      "aliases": ["terraform", "terra", "luna"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Genesis",
+      "aliases": ["genesis global", "genesis trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Signature Bank",
+      "tier": "offindex"
+    },
+    {
+      "display": "First Republic",
+      "aliases": ["first republic bank"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IndyMac",
+      "tier": "edge"
+    },
+    {
+      "display": "Refco",
+      "tier": "edge"
+    },
+    {
+      "display": "Drexel Burnham Lambert",
+      "aliases": ["drexel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Solyndra",
+      "tier": "edge"
+    },
+    {
+      "display": "Nikola",
+      "tier": "offindex"
+    },
+    {
+      "display": "Fisker",
+      "tier": "offindex"
+    },
+    {
+      "display": "Saab",
+      "aliases": ["saab automobile"],
+      "tier": "edge"
+    },
+    {
+      "display": "MG Rover",
+      "aliases": ["rover"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Daewoo",
+      "tier": "edge"
+    },
+    {
+      "display": "Delorean",
+      "aliases": ["delorean motor", "dmc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Takata",
+      "tier": "edge"
+    },
+    {
+      "display": "Japan Airlines",
+      "aliases": ["jal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Swissair",
+      "tier": "offindex"
+    },
+    {
+      "display": "Sabena",
+      "tier": "edge"
+    },
+    {
+      "display": "TWA",
+      "aliases": ["trans world airlines"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Eastern Air Lines",
+      "aliases": ["eastern airlines", "eastern"],
+      "tier": "edge"
+    },
+    {
+      "display": "Braniff",
+      "tier": "edge"
+    },
+    {
+      "display": "Monarch",
+      "aliases": ["monarch airlines"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Flybe",
+      "tier": "offindex"
+    },
+    {
+      "display": "Air Berlin",
+      "tier": "edge"
+    },
+    {
+      "display": "US Airways",
+      "tier": "edge"
+    },
+    {
+      "display": "Northwest Airlines",
+      "aliases": ["northwest"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frontier Airlines",
+      "aliases": ["frontier"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wilko",
+      "aliases": ["wilkinsons"],
+      "tier": "offindex"
+    },
+    {
+      "display": "HMV",
+      "tier": "offindex"
+    },
+    {
+      "display": "Comet",
+      "tier": "offindex"
+    },
+    {
+      "display": "Maplin",
+      "tier": "edge"
+    },
+    {
+      "display": "Topshop",
+      "aliases": ["arcadia", "arcadia group", "topman", "dorothy perkins", "miss selfridge"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Parmalat",
+      "tier": "edge"
+    },
+    {
+      "display": "Hanjin",
+      "aliases": ["hanjin shipping"],
+      "tier": "edge"
+    },
+    {
+      "display": "iRobot",
+      "aliases": ["roomba"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yellow",
+      "aliases": ["yellow corp", "yellow freight", "yrc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Purdue Pharma",
+      "aliases": ["purdue"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PG&E",
+      "aliases": ["pg and e", "pacific gas and electric", "pge"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Texaco",
+      "tier": "offindex"
+    },
+    {
+      "display": "Saks",
+      "aliases": ["saks fifth avenue", "saks global"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vice Media",
+      "aliases": ["vice"],
+      "tier": "edge"
+    },
+    {
+      "display": "MoviePass",
+      "aliases": ["helios and matheson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gawker",
+      "tier": "edge"
+    },
+    {
+      "display": "Webvan",
+      "tier": "edge"
+    },
+    {
+      "display": "Weinstein Company",
+      "aliases": ["weinstein", "the weinstein company"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Penn Central",
+      "tier": "edge"
+    },
+    {
+      "display": "Charles L. Webster",
+      "aliases": [
+        "charles webster",
+        "charles l webster and company",
+        "charles webster and company",
+        "webster and company",
+        "webster and co"
+      ],
+      "tier": "fattail",
+      "fact": "Mark Twain owned this publisher, and after it failed he lectured around the world to pay its debts."
+    },
+    {
+      "display": "R.H. Macy",
+      "aliases": ["macy's", "macys", "rh macy"],
+      "tier": "edge"
+    },
+    {
+      "display": "QVC",
+      "aliases": ["qvc group", "qurate", "hsn", "home shopping network"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eddie Bauer",
+      "tier": "edge"
+    },
+    {
+      "display": "The Children's Place",
+      "aliases": ["childrens place"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sleep Number",
+      "tier": "edge"
+    },
+    {
+      "display": "The Container Store",
+      "aliases": ["container store"],
+      "tier": "edge"
+    },
+    {
+      "display": "At Home",
+      "tier": "edge"
+    },
+    {
+      "display": "Hudson's Bay",
+      "aliases": ["hudson's bay company", "hbc", "the bay"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Body Shop",
+      "aliases": ["body shop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lord & Taylor",
+      "aliases": ["lord and taylor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barneys",
+      "aliases": ["barneys new york"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pier 1",
+      "aliases": ["pier 1 imports", "pier one"],
+      "tier": "edge"
+    },
+    {
+      "display": "KB Toys",
+      "aliases": ["kay bee", "kb toys"],
+      "tier": "edge"
+    },
+    {
+      "display": "FAO Schwarz",
+      "tier": "edge"
+    },
+    {
+      "display": "Crazy Eddie",
+      "tier": "edge"
+    },
+    {
+      "display": "Aéropostale",
+      "tier": "edge"
+    },
+    {
+      "display": "American Apparel",
+      "tier": "edge"
+    },
+    {
+      "display": "Winn-Dixie",
+      "aliases": ["winn dixie"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boston Market",
+      "tier": "edge"
+    },
+    {
+      "display": "Hooters",
+      "tier": "edge"
+    },
+    {
+      "display": "Gold's Gym",
+      "aliases": ["golds gym"],
+      "tier": "edge"
+    },
+    {
+      "display": "24 Hour Fitness",
+      "tier": "edge"
+    },
+    {
+      "display": "Regal",
+      "aliases": ["cineworld", "regal cinemas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Guitar Center",
+      "tier": "edge"
+    },
+    {
+      "display": "Cirque du Soleil",
+      "tier": "edge"
+    },
+    {
+      "display": "Converse",
+      "tier": "edge"
+    },
+    {
+      "display": "Commodore",
+      "aliases": ["commodore international"],
+      "tier": "edge"
+    },
+    {
+      "display": "Napster",
+      "tier": "edge"
+    },
+    {
+      "display": "eToys",
+      "tier": "edge"
+    },
+    {
+      "display": "Boo.com",
+      "aliases": ["boo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tribune",
+      "aliases": ["tribune company"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reader's Digest",
+      "tier": "edge"
+    },
+    {
+      "display": "Charter Communications",
+      "aliases": ["charter"],
+      "tier": "edge"
+    },
+    {
+      "display": "iHeartMedia",
+      "aliases": ["iheart", "clear channel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Caesars",
+      "aliases": ["caesars entertainment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trump Taj Mahal",
+      "aliases": [
+        "taj mahal",
+        "trump entertainment",
+        "trump plaza",
+        "trump casinos",
+        "trump casino",
+        "trump entertainment resorts"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Peabody",
+      "aliases": ["peabody energy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chesapeake Energy",
+      "aliases": ["chesapeake"],
+      "tier": "edge"
+    },
+    {
+      "display": "SunEdison",
+      "tier": "edge"
+    },
+    {
+      "display": "Proterra",
+      "tier": "edge"
+    },
+    {
+      "display": "Lordstown Motors",
+      "aliases": ["lordstown"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canoo",
+      "tier": "edge"
+    },
+    {
+      "display": "Lilium",
+      "tier": "edge"
+    },
+    {
+      "display": "Bird",
+      "tier": "edge"
+    },
+    {
+      "display": "Wolfspeed",
+      "tier": "edge"
+    },
+    {
+      "display": "First Brands",
+      "tier": "edge"
+    },
+    {
+      "display": "Tricolor",
+      "tier": "edge"
+    },
+    {
+      "display": "Del Monte",
+      "aliases": ["del monte foods"],
+      "tier": "edge"
+    },
+    {
+      "display": "Johns Manville",
+      "aliases": ["manville"],
+      "tier": "edge"
+    },
+    {
+      "display": "Owens Corning",
+      "tier": "edge"
+    },
+    {
+      "display": "Bethlehem Steel",
+      "tier": "edge"
+    },
+    {
+      "display": "Studebaker",
+      "tier": "edge"
+    },
+    {
+      "display": "CIT",
+      "aliases": ["cit group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Conseco",
+      "tier": "edge"
+    },
+    {
+      "display": "Silvergate",
+      "tier": "edge"
+    },
+    {
+      "display": "BCCI",
+      "aliases": ["bank of credit and commerce international"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bernard L. Madoff",
+      "aliases": ["madoff", "madoff securities", "bernie madoff"],
+      "tier": "edge"
+    },
+    {
+      "display": "Greensill",
+      "tier": "edge"
+    },
+    {
+      "display": "Signa",
+      "tier": "edge"
+    },
+    {
+      "display": "Karstadt",
+      "aliases": ["arcandor", "quelle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alitalia",
+      "tier": "edge"
+    },
+    {
+      "display": "Ansett",
+      "aliases": ["ansett australia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Virgin Australia",
+      "tier": "edge"
+    },
+    {
+      "display": "Jet Airways",
+      "tier": "edge"
+    },
+    {
+      "display": "Laura Ashley",
+      "tier": "edge"
+    },
+    {
+      "display": "Mothercare",
+      "tier": "edge"
+    },
+    {
+      "display": "Jessops",
+      "tier": "edge"
+    },
+    {
+      "display": "Paperchase",
+      "tier": "edge"
+    },
+    {
+      "display": "Ted Baker",
+      "tier": "edge"
+    },
+    {
+      "display": "Made.com",
+      "aliases": ["made"],
+      "tier": "edge"
+    },
+    {
+      "display": "Phones 4u",
+      "aliases": ["phones4u"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bulb",
+      "aliases": ["bulb energy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wonga",
+      "tier": "edge"
+    },
+    {
+      "display": "Patisserie Valerie",
+      "tier": "edge"
+    },
+    {
+      "display": "Jamie's Italian",
+      "aliases": ["jamie oliver"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carpetright",
+      "tier": "edge"
+    },
+    {
+      "display": "Tower Records",
+      "tier": "edge"
+    },
+    {
+      "display": "MFI",
+      "tier": "edge"
+    },
+    {
+      "display": "Harland and Wolff",
+      "aliases": ["harland wolff"],
+      "tier": "edge"
+    },
+    {
+      "display": "British Steel",
+      "tier": "edge"
+    },
+    {
+      "display": "Rolls-Royce",
+      "aliases": ["rolls royce"],
+      "tier": "edge"
+    },
+    {
+      "display": "Laker Airways",
+      "aliases": ["laker", "laker air"],
+      "tier": "edge"
+    },
+    {
+      "display": "WOW Air",
+      "aliases": ["wow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fyre Festival",
+      "aliases": ["fyre media"],
+      "tier": "edge"
+    },
+    {
+      "display": "Avon",
+      "aliases": ["avon products"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gibson",
+      "aliases": ["gibson guitars", "gibson brands"],
+      "tier": "edge"
+    },
+    {
+      "display": "Remington",
+      "tier": "edge"
+    },
+    {
+      "display": "Colt",
+      "tier": "edge"
+    },
+    {
+      "display": "SAS",
+      "aliases": ["scandinavian airlines"],
+      "tier": "edge"
+    },
+    {
+      "display": "Avianca",
+      "tier": "edge"
+    },
+    {
+      "display": "LATAM",
+      "aliases": ["latam airlines"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aeroméxico",
+      "tier": "edge"
+    },
+    {
+      "display": "Thai Airways",
+      "tier": "edge"
+    },
+    {
+      "display": "Continental Airlines",
+      "aliases": ["continental"],
+      "tier": "offindex"
+    },
+    {
+      "display": "WeightWatchers",
+      "aliases": ["weight watchers", "ww", "ww international"],
+      "tier": "offindex"
+    },
+    {
+      "display": "House of Fraser",
+      "tier": "offindex"
+    },
+    {
+      "display": "BrewDog",
+      "tier": "offindex"
+    },
+    {
+      "display": "Westinghouse",
+      "aliases": ["westinghouse electric"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MGM",
+      "aliases": ["metro goldwyn mayer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Greyhound",
+      "aliases": ["greyhound lines"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Air Canada",
+      "tier": "offindex"
+    },
+    {
+      "display": "Poundland",
+      "tier": "edge"
+    },
+    {
+      "display": "Farepak",
+      "tier": "edge"
+    },
+    {
+      "display": "Homebase",
+      "tier": "edge"
+    },
+    {
+      "display": "Peacocks",
+      "tier": "edge"
+    },
+    {
+      "display": "JJB Sports",
+      "aliases": ["jjb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Game",
+      "aliases": ["game group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Habitat",
+      "tier": "edge"
+    },
+    {
+      "display": "Pizza Hut UK",
+      "tier": "edge"
+    },
+    {
+      "display": "LloydsPharmacy",
+      "aliases": ["lloyds pharmacy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leon",
+      "tier": "edge"
+    },
+    {
+      "display": "Britishvolt",
+      "tier": "edge"
+    },
+    {
+      "display": "Flybmi",
+      "aliases": ["bmi regional"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oddbins",
+      "tier": "edge"
+    },
+    {
+      "display": "Focus DIY",
+      "aliases": ["focus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Poundworld",
+      "tier": "edge"
+    },
+    {
+      "display": "Matches",
+      "aliases": ["matchesfashion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Missguided",
+      "tier": "edge"
+    },
+    {
+      "display": "M&Co",
+      "tier": "edge"
+    },
+    {
+      "display": "Quiz",
+      "tier": "edge"
+    },
+    {
+      "display": "The Original Factory Shop",
+      "aliases": ["original factory shop", "tofs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Russell & Bromley",
+      "tier": "edge"
+    },
+    {
+      "display": "Bonmarché",
+      "tier": "edge"
+    },
+    {
+      "display": "Edinburgh Woollen Mill",
+      "tier": "edge"
+    },
+    {
+      "display": "Karen Millen",
+      "tier": "edge"
+    },
+    {
+      "display": "Evans Cycles",
+      "tier": "edge"
+    },
+    {
+      "display": "Cazoo",
+      "tier": "edge"
+    },
+    {
+      "display": "Waterford Wedgwood",
+      "aliases": ["wedgwood", "waterford"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aston Martin",
+      "tier": "edge"
+    },
+    {
+      "display": "KTM",
+      "tier": "edge"
+    },
+    {
+      "display": "TVR",
+      "tier": "edge"
+    },
+    {
+      "display": "Norton",
+      "aliases": ["norton motorcycles"],
+      "tier": "edge"
+    },
+    {
+      "display": "SsangYong",
+      "aliases": ["ssang yong"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indian Motorcycle",
+      "tier": "edge"
+    },
+    {
+      "display": "Hawaiian Airlines",
+      "aliases": ["hawaiian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Philippine Airlines",
+      "tier": "edge"
+    },
+    {
+      "display": "South African Airways",
+      "aliases": ["saa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gol",
+      "tier": "edge"
+    },
+    {
+      "display": "Azul",
+      "tier": "edge"
+    },
+    {
+      "display": "Mexicana",
+      "tier": "edge"
+    },
+    {
+      "display": "Varig",
+      "tier": "edge"
+    },
+    {
+      "display": "Spanair",
+      "tier": "edge"
+    },
+    {
+      "display": "Malév",
+      "aliases": ["malev"],
+      "tier": "edge"
+    },
+    {
+      "display": "Primera Air",
+      "aliases": ["primera"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rex Airlines",
+      "aliases": ["rex", "regional express"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bonza",
+      "tier": "edge"
+    },
+    {
+      "display": "Jenny Craig",
+      "tier": "edge"
+    },
+    {
+      "display": "Bally Total Fitness",
+      "aliases": ["bally"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diamond Sports",
+      "aliases": ["bally sports"],
+      "tier": "edge"
+    },
+    {
+      "display": "Redbox",
+      "aliases": ["chicken soup for the soul", "chicken soup for the soul entertainment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hollywood Video",
+      "aliases": ["movie gallery"],
+      "tier": "edge"
+    },
+    {
+      "display": "Musicland",
+      "aliases": ["sam goody"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alamo Drafthouse",
+      "aliases": ["alamo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Service Merchandise",
+      "tier": "edge"
+    },
+    {
+      "display": "Federated Department Stores",
+      "aliases": ["federated", "bloomingdales"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bon-Ton",
+      "aliases": ["bon ton"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Limited",
+      "aliases": ["limited"],
+      "tier": "edge"
+    },
+    {
+      "display": "Serta Simmons",
+      "aliases": ["serta", "simmons"],
+      "tier": "edge"
+    },
+    {
+      "display": "Singer",
+      "tier": "edge"
+    },
+    {
+      "display": "Samsonite",
+      "tier": "edge"
+    },
+    {
+      "display": "Lionel",
+      "aliases": ["lionel trains"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coleco",
+      "tier": "edge"
+    },
+    {
+      "display": "Planet Hollywood",
+      "tier": "edge"
+    },
+    {
+      "display": "Bennigan's",
+      "aliases": ["bennigans"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quiznos",
+      "tier": "edge"
+    },
+    {
+      "display": "On the Border",
+      "tier": "edge"
+    },
+    {
+      "display": "Krystal",
+      "tier": "edge"
+    },
+    {
+      "display": "Dean Foods",
+      "tier": "edge"
+    },
+    {
+      "display": "Borden",
+      "tier": "edge"
+    },
+    {
+      "display": "Pilgrim's Pride",
+      "aliases": ["pilgrims pride"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chiquita",
+      "tier": "edge"
+    },
+    {
+      "display": "Steward Health Care",
+      "aliases": ["steward"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vitamin Shoppe",
+      "aliases": ["franchise group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Luminar",
+      "tier": "edge"
+    },
+    {
+      "display": "Rad Power Bikes",
+      "aliases": ["rad power"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leslie's",
+      "aliases": ["leslies"],
+      "tier": "edge"
+    },
+    {
+      "display": "West Marine",
+      "tier": "edge"
+    },
+    {
+      "display": "OneWeb",
+      "aliases": ["one web"],
+      "tier": "edge"
+    },
+    {
+      "display": "Globalstar",
+      "tier": "edge"
+    },
+    {
+      "display": "Core Scientific",
+      "tier": "edge"
+    },
+    {
+      "display": "QuadrigaCX",
+      "aliases": ["quadriga"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cryptopia",
+      "tier": "edge"
+    },
+    {
+      "display": "Bittrex",
+      "tier": "edge"
+    },
+    {
+      "display": "Prime Trust",
+      "tier": "edge"
+    },
+    {
+      "display": "Stanford Financial",
+      "aliases": ["stanford international bank", "stanford"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kaupthing",
+      "tier": "edge"
+    },
+    {
+      "display": "Landsbanki",
+      "aliases": ["icesave"],
+      "tier": "edge"
+    },
+    {
+      "display": "Glitnir",
+      "tier": "edge"
+    },
+    {
+      "display": "Anglo Irish Bank",
+      "aliases": ["anglo irish"],
+      "tier": "edge"
+    },
+    {
+      "display": "Banco Ambrosiano",
+      "aliases": ["ambrosiano"],
+      "tier": "edge"
+    },
+    {
+      "display": "Banco Espírito Santo",
+      "aliases": ["bes", "espirito santo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of United States",
+      "tier": "edge"
+    },
+    {
+      "display": "City of Glasgow Bank",
+      "tier": "edge"
+    },
+    {
+      "display": "Americanas",
+      "aliases": ["lojas americanas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Odebrecht",
+      "aliases": ["novonor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Byju's",
+      "aliases": ["byjus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reliance Communications",
+      "tier": "edge"
+    },
+    {
+      "display": "Luckin Coffee",
+      "aliases": ["luckin"],
+      "tier": "edge"
+    },
+    {
+      "display": "HNA",
+      "aliases": ["hna group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suntech",
+      "tier": "edge"
+    },
+    {
+      "display": "Eaton's",
+      "aliases": ["eatons"],
+      "tier": "edge"
+    },
+    {
+      "display": "Olympia & York",
+      "aliases": ["olympia and york"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dick Smith",
+      "tier": "edge"
+    },
+    {
+      "display": "ABC Learning",
+      "tier": "edge"
+    },
+    {
+      "display": "Network Ten",
+      "aliases": ["ten network", "channel ten"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fokker",
+      "tier": "edge"
+    },
+    {
+      "display": "V&D",
+      "aliases": ["vroom and dreesmann"],
+      "tier": "edge"
+    },
+    {
+      "display": "VanMoof",
+      "tier": "edge"
+    },
+    {
+      "display": "Lernout & Hauspie",
+      "aliases": ["lernout"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kreuger & Toll",
+      "aliases": ["kreuger", "ivar kreuger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Märklin",
+      "aliases": ["marklin"],
+      "tier": "edge"
+    },
+    {
+      "display": "FTI Touristik",
+      "tier": "edge"
+    },
+    {
+      "display": "Esprit",
+      "tier": "edge"
+    },
+    {
+      "display": "Energy Future Holdings",
+      "aliases": ["efh", "txu"],
+      "tier": "edge"
+    },
+    {
+      "display": "InfoWars",
+      "aliases": ["free speech systems"],
+      "tier": "edge"
+    },
+    {
+      "display": "Laugh-O-Gram",
+      "aliases": ["laugh o gram studio", "laugh o gram"],
+      "tier": "edge"
+    },
+    {
+      "display": "SCO Group",
+      "aliases": ["sco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Relativity Media",
+      "aliases": ["relativity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hawker Beechcraft",
+      "tier": "edge"
+    },
+    {
+      "display": "Volocopter",
+      "tier": "edge"
+    },
+    {
+      "display": "Residential Capital",
+      "aliases": ["rescap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Phar-Mor",
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Francesca's",
+    "Sam Ash",
+    "Express",
+    "Rue21",
+    "99 Cents Only|99 cent store|99c only",
+    "LL Flooring|lumber liquidators",
+    "True Value",
+    "Conn's",
+    "Bob's Stores",
+    "Eastern Mountain Sports|ems",
+    "Foxtrot",
+    "Liberated Brands|liberated",
+    "David's Bridal",
+    "Christmas Tree Shops",
+    "Tuesday Morning",
+    "Instant Brands|instant pot",
+    "Amyris",
+    "Z Gallerie",
+    "Modell's",
+    "Stein Mart",
+    "Century 21",
+    "Loehmann's",
+    "Filene's Basement|filenes",
+    "Ames",
+    "Caldor",
+    "Bradlees",
+    "Hechinger",
+    "Mervyn's|mervyns",
+    "Gottschalks",
+    "Zany Brainy",
+    "Tweeter",
+    "hhgregg|hh gregg",
+    "Gymboree",
+    "Quiksilver",
+    "Wet Seal",
+    "PacSun|pacific sunwear",
+    "Delia's",
+    "Charlotte Russe",
+    "Things Remembered",
+    "Brookstone",
+    "Tops|tops markets",
+    "A&P|a and p|great atlantic and pacific",
+    "Fairway",
+    "Sbarro",
+    "Friendly's",
+    "Perkins",
+    "Marie Callender's",
+    "California Pizza Kitchen|cpk",
+    "Souplantation|sweet tomatoes",
+    "Buca di Beppo",
+    "Fatburger|fat brands|johnny rockets",
+    "Crunch",
+    "Town Sports|new york sports club",
+    "Mattress Firm",
+    "Sunbeam",
+    "Schwinn",
+    "Fruit of the Loom",
+    "Wang Laboratories|wang",
+    "Acclaim|acclaim entertainment",
+    "THQ",
+    "Midway|midway games",
+    "Telltale|telltale games",
+    "Excite@Home|excite",
+    "Silicon Graphics|sgi",
+    "RCN",
+    "Frontier Communications",
+    "Windstream",
+    "Intelsat",
+    "Iridium",
+    "Avaya",
+    "Cumulus Media|cumulus",
+    "Calpine",
+    "Dynegy",
+    "Mirant",
+    "Alpha Natural Resources",
+    "Whiting Petroleum|whiting",
+    "A123 Systems|a123",
+    "Arrival",
+    "Sunnova",
+    "SunPower",
+    "Stoli|stoli group|stolichnaya",
+    "Smile Direct Club|smiledirectclub",
+    "Rockport|rockport group",
+    "Endo",
+    "Mallinckrodt",
+    "Dow Corning",
+    "W.R. Grace|wr grace",
+    "Federal-Mogul",
+    "LTV",
+    "Collins & Aikman",
+    "Visteon",
+    "Ambac",
+    "Thornburg Mortgage|thornburg",
+    "New Century|new century financial",
+    "American Home Mortgage",
+    "Colonial BancGroup|colonial bank",
+    "Herstatt|herstatt bank",
+    "Overend Gurney|overend and gurney|overend",
+    "Jay Cooke|jay cooke and company",
+    "Knickerbocker Trust|knickerbocker",
+    "Franklin National|franklin national bank",
+    "Galeria|galeria karstadt kaufhof|kaufhof",
+    "Schlecker",
+    "Holzmann|philipp holzmann",
+    "Kirch|kirch media",
+    "Grundig",
+    "AEG",
+    "Borgward",
+    "Germania",
+    "HIH|hih insurance",
+    "One.Tel|one tel",
+    "Kingfisher Airlines|kingfisher",
+    "Go First|go air",
+    "DHFL",
+    "Yamaichi|yamaichi securities",
+    "Sogo",
+    "Mycal",
+    "Hyflux",
+    "Clinton Cards",
+    "Blacks Leisure|blacks",
+    "Austin Reed",
+    "Jaeger",
+    "Cath Kidston",
+    "Joules",
+    "BrightHouse",
+    "Interserve",
+    "ISG",
+    "Zavvi|virgin megastores",
+    "Allied Carpets",
+    "Land of Leather",
+    "Target Canada",
+    "Nine West",
+    "Sears Canada",
+    "Roberto Cavalli",
+    "XL Airways|xl",
+    "Aloha Airlines|aloha",
+    "ATA Airlines|ata",
+    "Independence Air",
+    "Penn Traffic",
+    "Harry & David|harry and david",
+    "Nasty Gal",
+    "Ruby Tuesday",
+    "Sizzler",
+    "Le Pain Quotidien",
+    "Lucky Brand",
+    "Ascena|ann taylor|ascena retail",
+    "Tailored Brands|men's wearhouse",
+    "Aldo",
+    "Sur La Table",
+    "Mitchell Gold + Bob Williams|mitchell gold|mitchell gold and bob williams",
+    "Compass Coffee",
+    "Salad and Go",
+    "True Food Kitchen",
+    "Yardbird",
+    "Pat McGrath Labs|pat mcgrath",
+    "LYCRA|the lycra company",
+    "Rebel Creamery",
+    "General Pants",
+    "SSENSE",
+    "Lugano Diamonds",
+    "CaaStle",
+    "Seraphine",
+    "New Guards Group",
+    "Belk",
+    "Alex and Ani",
+    "Sequential Brands",
+    "John Varvatos",
+    "True Religion",
+    "G-Star",
+    "New York & Company|rtw retailwinds",
+    "Ralph & Russo",
+    "Charming Charlie",
+    "Aerosoles",
+    "Perfumania",
+    "Alfred Angelo",
+    "BCBG Max Azria|bcbg",
+    "Diesel USA",
+    "Sonia Rykiel",
+    "Scotch & Soda",
+    "Escada",
+    "Christian Lacroix",
+    "Frederick's of Hollywood",
+    "Destination Maternity",
+    "Papyrus",
+    "Hancock Fabrics",
+    "Ritz Camera",
+    "Egghead",
+    "Levitz",
+    "Zales|zale",
+    "Stage Stores",
+    "Gordmans",
+    "Shopko",
+    "Fred's|freds",
+    "Heilig-Meyers",
+    "Oriental Trading",
+    "Spiegel",
+    "Loews Cineplex|loews",
+    "Orion Pictures|orion",
+    "Carolco",
+    "Digital Domain",
+    "Rhythm & Hues",
+    "Penthouse|friendfinder networks|general media",
+    "McClatchy",
+    "Sun-Times Media|sun times",
+    "Crown Books",
+    "Houghton Mifflin Harcourt|houghton mifflin",
+    "Cengage",
+    "Golden Books",
+    "Fleer",
+    "Worlds of Wonder",
+    "3DO",
+    "SNK",
+    "38 Studios",
+    "Osborne Computer|osborne",
+    "Jawbone",
+    "Spansion",
+    "Qimonda",
+    "Elpida",
+    "Evergreen Solar",
+    "SolarWorld",
+    "Q-Cells",
+    "Meyer Burger",
+    "Coda",
+    "Better Place",
+    "Volta Trucks",
+    "Sono Motors",
+    "Electric Last Mile|elms",
+    "Katerra",
+    "Knotel",
+    "Vroom",
+    "Shift Technologies",
+    "Babylon Health|babylon",
+    "Pear Therapeutics",
+    "Cue Health",
+    "Lucira",
+    "Akorn",
+    "Invitae",
+    "Envision Healthcare|envision",
+    "Prospect Medical",
+    "Genesis Healthcare",
+    "Cano Health",
+    "Zymergen",
+    "Clovis",
+    "Sorrento",
+    "Insys",
+    "Imperial Sugar",
+    "AppHarvest",
+    "AeroFarms",
+    "Tattooed Chef",
+    "Boxed",
+    "Winc",
+    "Vintage Wine Estates",
+    "NPC International",
+    "CiCi's Pizza|cicis",
+    "BurgerFi",
+    "Rubio's|rubios",
+    "Logan's Roadhouse",
+    "Bertucci's",
+    "Così|cosi",
+    "Bar Louie",
+    "Compute North",
+    "Hodlnaut",
+    "Capmark",
+    "FGIC",
+    "Peregrine Financial|pfgbest",
+    "Bayou Group",
+    "Lincoln Savings|american continental",
+    "London Capital & Finance|lcf",
+    "Oasis|warehouse",
+    "Monsoon",
+    "Jane Norman",
+    "Dreams",
+    "Barratts",
+    "Dolcis",
+    "Allders",
+    "Beales",
+    "Past Times",
+    "First Quench|threshers|thresher",
+    "Unwins",
+    "Hawkin's Bazaar",
+    "Modelzone",
+    "Fopp",
+    "Eve Sleep",
+    "Carluccio's|carluccios",
+    "Cafe Rouge|casual dining group|bella italia",
+    "Gourmet Burger Kitchen|gbk",
+    "Chiquito",
+    "Bodycare",
+    "LK Bennett",
+    "Zoom Airlines|zoom",
+    "Silverjet",
+    "Eos Airlines|eos",
+    "MAXjet",
+    "Court Line",
+    "British Eagle",
+    "Niki",
+    "Aigle Azur",
+    "Skybus",
+    "America West",
+    "Mesa Air|mesa",
+    "Republic Airways",
+    "ExpressJet",
+    "Ravn Alaska|ravn",
+    "Canada 3000",
+    "Lynx Air",
+    "Skymark",
+    "Nok Air",
+    "Garuda|garuda indonesia",
+    "Aerolíneas Argentinas",
+    "Comair",
+    "Air Namibia",
+    "Norwegian Air Shuttle|norwegian air",
+    "Play Airlines|play",
+    "Silver Airways",
+    "Pierce-Arrow",
+    "Checker Motors|checker",
+    "Spyker",
+    "Jensen|jensen motors",
+    "Reliant|reliant motors",
+    "LDV",
+    "Lear",
+    "Dana",
+    "Marelli",
+    "Exide",
+    "Hayes Lemmerz",
+    "Weatherford",
+    "McDermott",
+    "Seadrill",
+    "Valaris",
+    "Diamond Offshore",
+    "Gulfport Energy|gulfport",
+    "Murray Energy",
+    "Arch Coal",
+    "Patriot Coal",
+    "Walter Energy",
+    "Westmoreland",
+    "Talen Energy|talen",
+    "GenOn",
+    "Abengoa",
+    "Petroplus",
+    "OGX",
+    "Oi",
+    "Samarco",
+    "Videocon",
+    "Bhushan Steel",
+    "Essar Steel",
+    "Reliance Capital",
+    "Future Retail",
+    "Renown",
+    "Hanbo",
+    "Kia",
+    "STX",
+    "Homeplus",
+    "Tsinghua Unigroup",
+    "Founder Group|peking university founder",
+    "Zhongzhi",
+    "WM Motor",
+    "Brilliance Auto|brilliance",
+    "Harris Scarfe",
+    "Arrium",
+    "Mosaic Brands",
+    "Babcock & Brown",
+    "Allco",
+    "Storm Financial",
+    "Pumpkin Patch",
+    "Darrell Lea",
+    "Jeanswest",
+    "Godfreys",
+    "Probuild",
+    "Porter Davis",
+    "Bre-X",
+    "Laidlaw",
+    "Algoma",
+    "Stelco",
+    "Canwest",
+    "Hollinger",
+    "Danier Leather|danier",
+    "Mountain Equipment Co-op|mec",
+    "Just Energy",
+    "Peavey Mart",
+    "Gerry Weber",
+    "Praktiker",
+    "Hertie",
+    "Loewe",
+    "Kettler",
+    "Weltbild",
+    "Vapiano",
+    "Walter Bau",
+    "Bremer Vulkan",
+    "Cirio",
+    "Martinsa-Fadesa",
+    "Pescanova",
+    "Fagor",
+    "Moulinex",
+    "Camaïeu",
+    "Go Sport",
+    "Brandt",
+    "Ynsect",
+    "Blokker",
+    "DSB Bank",
+    "OW Bunker",
+    "FirstEnergy Solutions",
+    "Smith Corona",
+    "Huffy",
+    "Pillowtex",
+    "Burlington Industries",
+    "Florsheim",
+    "LA Gear",
+    "Libbey",
+    "World Kitchen|corningware",
+    "Oneida",
+    "Lenox",
+    "XO Communications|xo",
+    "360networks",
+    "PSINet",
+    "Exodus Communications|exodus",
+    "Genuity",
+    "TerreStar",
+    "LightSquared|ligado",
+    "Aereo",
+    "Rdio",
+    "Quirky",
+    "Value America",
+    "Flooz",
+    "Eclipse Aviation",
+    "GT Advanced Technologies|gt advanced",
+    "Powin",
+    "Penn Square Bank",
+    "Rock Island Railroad|rock island",
+    "Reading Railroad|reading",
+    "Northern Pacific",
+    "Milwaukee Road",
+    "Erie Lackawanna|erie",
+    "Overseas Shipholding|osg",
+    "Genco Shipping|genco"
+  ],
+  "ambiguous": [],
+  "notes": "Open list, ranked by name recognition. Theranos counts because it was wound up insolvent through an assignment for creditors; failed banks count because receivership is their equivalent. Includes Chapter 11 reorganisations, UK administrations and liquidations. Left out: firms rescued before any filing (Bear Stearns, Northern Rock, Long-Term Capital Management) and firms that only closed down (Quibi, Juicero, Pets.com, Arthur Andersen). Fact sources: https://time.com/4297572/mark-twain-bad-business/ and https://en.wikipedia.org/wiki/Charles_L._Webster_and_Company Remaining near-neighbour and dropped-short-form warnings are between real, separately listed names; each exact name scores."
+}

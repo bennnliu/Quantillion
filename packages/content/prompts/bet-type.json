@@ -1,0 +1,931 @@
+{
+  "id": "bet-type",
+  "slot": 4,
+  "text": "Name a type of bet.",
+  "label": "Type of bet",
+  "category": "Games",
+  "scope": "Any kind of bet or wager: sports, racing, casino or poker table.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 100,
+  "strip": {
+    "prefix": [],
+    "suffix": ["bet", "bets", "wager", "betting"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Heinz_(bet)",
+    "https://www.racingpost.com/guide-to-racing/types-of-bets/",
+    "https://www.sportinglife.com/free-bets/guides/basics/what-is-a-heinz"
+  ],
+  "answers": [
+    {
+      "display": "Accumulator",
+      "aliases": [
+        "acca",
+        "accas",
+        "accumulators",
+        "parlay",
+        "parley",
+        "parlays",
+        "multi",
+        "multiple",
+        "multibet",
+        "combo",
+        "combination",
+        "sixfold",
+        "sevenfold",
+        "eightfold",
+        "10 fold"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Each way",
+      "aliases": [
+        "ew",
+        "e/w",
+        "eachway",
+        "each way double",
+        "each way treble",
+        "each way accumulator",
+        "each way acca"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Single",
+      "aliases": ["singles", "straight bet", "straight"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Double",
+      "aliases": ["doubles"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Win",
+      "aliases": ["to win", "win only", "moneyline", "money line", "winner", "race winner"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Over/under",
+      "aliases": [
+        "over under",
+        "over",
+        "under",
+        "totals",
+        "total",
+        "over and under",
+        "over 2.5",
+        "over 2.5 goals",
+        "under 2.5"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Yankee",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Treble",
+      "aliases": ["trebles"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Spread betting",
+      "aliases": ["spread", "spreads", "spread bet on finance", "financial spread betting"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Lucky 15",
+      "aliases": ["lucky fifteen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Place",
+      "aliases": ["to place"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Show",
+      "aliases": ["to show"],
+      "tier": "edge"
+    },
+    {
+      "display": "Forecast",
+      "aliases": [
+        "straight forecast",
+        "reverse forecast",
+        "reversed forecast",
+        "combination forecast",
+        "exacta",
+        "perfecta",
+        "exactor"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trifecta",
+      "aliases": ["tricast", "combination tricast"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Quinella",
+      "aliases": ["quiniela"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Superfecta",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Teaser",
+      "aliases": ["Totals teaser"],
+      "tier": "edge"
+    },
+    {
+      "display": "Round robin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Prop bet",
+      "aliases": ["proposition", "prop", "props", "proposition bet", "player prop", "player props"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Futures",
+      "aliases": [
+        "future",
+        "ante post",
+        "antepost",
+        "outright",
+        "outrights",
+        "outright winner",
+        "tournament winner",
+        "to win the league",
+        "title winner",
+        "season bet",
+        "group winner"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "In-play",
+      "aliases": ["live", "live betting", "in running", "in game"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Handicap",
+      "aliases": [
+        "line",
+        "handicap betting",
+        "point spread",
+        "european handicap",
+        "alternative spread",
+        "alternate spread",
+        "set handicap",
+        "game handicap"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Asian handicap",
+      "aliases": ["zero handicap"],
+      "tier": "offindex"
+    },
+    {
+      "display": "First goalscorer",
+      "aliases": [
+        "first scorer",
+        "first goal scorer",
+        "first touchdown scorer",
+        "first try scorer",
+        "goalscorer",
+        "scorer"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Anytime goalscorer",
+      "aliases": ["anytime scorer", "anytime goal scorer", "anytime touchdown"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Correct score",
+      "aliases": ["exact score", "correct set score", "set betting"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Both teams to score",
+      "aliases": ["btts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trixie",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Patent",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lucky 31",
+      "aliases": ["lucky thirty one"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lucky 63",
+      "aliases": ["lucky sixty three"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canadian",
+      "aliases": ["super yankee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Goliath",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Super Heinz",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fourfold",
+      "aliases": ["four fold", "4 fold"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fivefold",
+      "aliases": ["five fold", "5 fold"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bet builder",
+      "aliases": ["same game parlay", "sgp", "same game multi", "same race multi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Side bet",
+      "aliases": ["sidebet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pascal's wager",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Even money",
+      "aliases": ["evens", "50 50", "fifty fifty"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Draw no bet",
+      "aliases": ["dnb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Double chance",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Half time full time",
+      "aliases": ["halftime fulltime", "ht ft", "half time"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Clean sheet",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Free bet",
+      "aliases": ["free", "risk free bet", "risk free"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Matched bet",
+      "aliases": ["matched betting"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Lay",
+      "aliases": ["lay betting", "laying"],
+      "tier": "edge"
+    },
+    {
+      "display": "Back",
+      "aliases": ["back bet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pot",
+      "aliases": ["pot limit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ante",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Blind",
+      "aliases": ["big blind", "small blind", "blinds"],
+      "tier": "offindex"
+    },
+    {
+      "display": "All in",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Raise",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Call",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pass line",
+      "aliases": ["pass"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Don't pass",
+      "aliases": ["don't pass line", "dont pass bar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Red or black",
+      "aliases": ["red", "black", "red black"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Odd or even",
+      "aliases": ["odds or evens", "odd even"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Straight up",
+      "aliases": ["single number", "number bet", "en plein", "zero", "green"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Split",
+      "aliases": ["cheval"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Street",
+      "aliases": ["street bet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Corner",
+      "aliases": ["corners", "square bet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Insurance",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Six line",
+      "aliases": ["line bet", "double street"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dozen",
+      "aliases": ["dozens", "dozen bet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Column",
+      "aliases": ["columns", "column bet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Basket",
+      "aliases": ["top line"],
+      "tier": "edge"
+    },
+    {
+      "display": "Come",
+      "aliases": ["come bet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Don't come",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Field",
+      "aliases": ["field bet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hardway",
+      "aliases": ["hard ways", "hard way"],
+      "tier": "edge"
+    },
+    {
+      "display": "Banker",
+      "aliases": ["banker bet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Player",
+      "aliases": ["player bet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tie",
+      "aliases": ["draw", "the draw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pair",
+      "aliases": ["pairs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Double down",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Surrender",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Continuation bet",
+      "aliases": ["c bet", "cbet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Value bet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bluff",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Martingale",
+      "aliases": ["progressive bet", "progressive betting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parimutuel",
+      "aliases": ["pari mutuel", "tote", "pool", "pool betting", "pools", "pool bet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jackpot",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pick 6",
+      "aliases": ["pick six"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arbitrage",
+      "aliases": ["arb", "surebet", "sure bet", "arbing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hedge",
+      "aliases": ["hedging", "hedge bet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash out",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Acca insurance",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Win to nil",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Total goals",
+      "aliases": ["goals", "number of goals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cards",
+      "aliases": ["total cards", "booking points", "bookings", "yellow card", "red card", "yellow cards", "red cards"],
+      "tier": "edge"
+    },
+    {
+      "display": "Winning margin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "To qualify",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Relegation",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Top goalscorer",
+      "aliases": ["golden boot", "top scorer", "top batsman", "top batter"],
+      "tier": "edge"
+    },
+    {
+      "display": "Head to head",
+      "aliases": ["h2h", "matchup", "match bet", "match betting"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Method of victory",
+      "aliases": ["method of win", "win by ko", "by decision", "knockout", "win by knockout"],
+      "tier": "edge"
+    },
+    {
+      "display": "Round betting",
+      "aliases": ["round"],
+      "tier": "edge"
+    },
+    {
+      "display": "Next goal",
+      "aliases": ["next goalscorer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coin toss",
+      "aliases": ["coin flip", "toss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Binary option",
+      "aliases": ["binary bet", "binary"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fixed odds",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Match result",
+      "aliases": ["match odds", "full time result", "1x2", "result", "home win", "away win"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Long shot",
+      "aliases": ["longshot", "outsider"],
+      "tier": "edge"
+    },
+    {
+      "display": "Friendly wager",
+      "aliases": ["friendly bet", "gentleman's bet", "friend bet", "handshake bet", "drinks bet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dare",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Office sweepstake",
+      "aliases": ["sweepstake", "sweep"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lottery",
+      "aliases": ["lotto"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scratch card",
+      "aliases": ["scratchcard"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nap",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Heinz",
+      "aliases": ["heinz 57", "heinz bet"],
+      "tier": "fattail",
+      "fact": "A Heinz is 57 bets on six picks, named after the old Heinz 57 varieties slogan."
+    },
+    {
+      "display": "Flag",
+      "aliases": ["flag bet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Middle",
+      "aliases": ["middling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Novelty",
+      "aliases": ["special", "specials"],
+      "tier": "edge"
+    },
+    {
+      "display": "Political bet",
+      "aliases": ["politics", "political", "election bet", "election"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prediction market",
+      "aliases": ["event contract", "kalshi", "polymarket", "kalshi contract"],
+      "tier": "edge"
+    },
+    {
+      "display": "Check raise",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sports bet",
+      "aliases": ["sports", "sports wager", "football bet", "football", "online bet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Horse racing bet",
+      "aliases": ["horse racing", "horse race", "horse"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Roulette",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Blackjack",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Poker",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Slots",
+      "aliases": ["slot machine", "fruit machine"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Double or nothing",
+      "aliases": ["double or quits"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Daily double",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bingo",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Craps",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Baccarat",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Keno",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Raffle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "High roller bet",
+      "aliases": ["high roller", "high stakes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minimum bet",
+      "aliases": ["min bet", "table minimum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maximum bet",
+      "aliases": ["max bet", "table maximum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Odds boost",
+      "aliases": ["price boost", "enhanced odds", "boost", "boosted odds"],
+      "tier": "edge"
+    },
+    {
+      "display": "First four",
+      "aliases": ["first 4"],
+      "tier": "edge"
+    },
+    {
+      "display": "Box bet",
+      "aliases": ["box", "boxed", "boxed trifecta", "exacta box", "trifecta box", "boxed exacta", "combination box"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exotic bet",
+      "aliases": ["exotic", "exotics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inside bet",
+      "aliases": ["inside bets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Outside bet",
+      "aliases": ["outside bets"],
+      "tier": "edge"
+    },
+    {
+      "display": "High or low",
+      "aliases": ["high low", "low high", "high", "low", "1 to 18", "19 to 36"],
+      "tier": "edge"
+    },
+    {
+      "display": "Safe bet",
+      "aliases": ["lock"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fantasy bet",
+      "aliases": ["fantasy football", "fantasy", "daily fantasy", "dfs", "fantasy sports"],
+      "tier": "edge"
+    },
+    {
+      "display": "Win and place",
+      "aliases": ["win place"],
+      "tier": "edge"
+    },
+    {
+      "display": "First team to score",
+      "aliases": ["team to score first"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Total corners",
+    "Bonus bet|bonus",
+    "Three bet|3 bet|3bet",
+    "Wincast|scorecast",
+    "Across the board|win place show",
+    "Exchange bet|betting exchange|betfair",
+    "First half bet|half time result|first half|first half result",
+    "Quarter bet|period bet",
+    "Last goalscorer",
+    "Man of the match|mvp|mvp bet|player of the match",
+    "Alphabet",
+    "Union Jack",
+    "Up and down|up and down bet",
+    "Single stakes about|ssa",
+    "Double stakes about|dsa",
+    "Sucker bet|sucker",
+    "Without the favourite|betting without",
+    "Dutching|dutch bet",
+    "Placepot|place pot",
+    "Quaddie|quadrella|early quaddie",
+    "Swinger|duet|Omni|quinella omni",
+    "Hi-5|hi five|pentafecta|super high five",
+    "Grand Salami|grand salami",
+    "Run line|runline",
+    "Puck line|puckline",
+    "Pleaser",
+    "Lucky dip|quick pick|mystery bet",
+    "Point betting|points betting",
+    "Perfect pairs",
+    "21+3|twenty one plus three",
+    "Last man standing|survivor pool|survivor",
+    "Pick em|pickem|pick them",
+    "Treble chance",
+    "Neighbours|neighbors|neighbour bet",
+    "Voisins du zero|voisins|neighbours of zero",
+    "Tiers du cylindre|tiers",
+    "Orphelins|orphans",
+    "Place 6 and 8|place bet on 6",
+    "Big 6|big 8|big six",
+    "Any seven|any 7",
+    "Yo|yo eleven",
+    "Horn|horn bet",
+    "C and E|craps and eleven",
+    "Overbet",
+    "Straddle",
+    "Scoop6|scoop 6",
+    "Pick 3|pick three|pick 4|pick four|pick 5",
+    "Buy points|alternate line|alternative line|alt line|alternate lines",
+    "If bet|if cash|any to come|atc",
+    "Reverse|reverse bet|action reverse",
+    "Quadpot",
+    "Pick 2",
+    "Super Flag",
+    "Rounder",
+    "Roundabout",
+    "Flexi bet|flexi",
+    "Wheel bet|wheel|key bet|part wheel",
+    "Trio",
+    "Running double|running up",
+    "Cross double",
+    "Shots on target",
+    "Player assist|assist|assists",
+    "Hat-trick|hat trick bet",
+    "Go the distance|fight to go the distance",
+    "Podium finish|podium",
+    "Pole position",
+    "Fastest lap",
+    "Top 10 finish|top 4 finish|top 5 finish|top finish|top four finish",
+    "Toss winner|win the toss",
+    "To reach the final|reach the final",
+    "Flat bet|flat betting|flat stake|unit bet",
+    "Fibonacci|fibonacci system",
+    "Labouchere",
+    "D'Alembert|dalembert system",
+    "Kelly bet|kelly|kelly criterion",
+    "Paroli|anti martingale|reverse martingale",
+    "Big Wheel|wheel of fortune|big six wheel",
+    "Sic bo|big small",
+    "Dragon Tiger",
+    "Snake eyes|aces",
+    "Boxcars|midnight",
+    "Any craps|craps bet",
+    "Buy bet|buy",
+    "Odds bet|free odds|pass line odds",
+    "Hop bet|hop",
+    "World bet|whirl bet|whirl",
+    "Imprisonment|en prison|la partage",
+    "First five|five number bet|basket five",
+    "Snake bet|snake",
+    "Called bet|call bet|racetrack bet|racetrack",
+    "Finale|final bet",
+    "Jeu zero|zero spiel",
+    "Lucky Ladies",
+    "Super Sevens",
+    "Royal match",
+    "Dragon bonus",
+    "Panda 8",
+    "Lucky 7|under 7 over 7",
+    "Bore draw|bore draw money back",
+    "Win both halves",
+    "Win either half",
+    "Race to points|race to 10 points|race to",
+    "Time of first goal|first goal time",
+    "Own goal",
+    "Penalty awarded|penalty|penalty bet",
+    "Weather bet|white christmas|white christmas bet|snow at christmas",
+    "Crypto bet|crypto betting",
+    "Donk bet",
+    "Probe bet",
+    "Blocking bet|block bet",
+    "Bring-in",
+    "Squeeze"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by editors. The words bet and wager are optional. Casino and poker table bets count. Jackpot Heinz: https://www.sportinglife.com/free-bets/guides/basics/what-is-a-heinz and https://en.wikipedia.org/wiki/Heinz_(bet) . EDGE_BAND warning accepted: the open list is long and many practitioner terms are too familiar for Dark Pool."
+}

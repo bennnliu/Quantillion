@@ -1,0 +1,664 @@
+{
+  "id": "insurance-type",
+  "slot": 3,
+  "text": "Name a type of insurance.",
+  "label": "Insurance type",
+  "category": "Insurance",
+  "scope": "Any kind of insurance or cover, common or odd. \"Insurance\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 100,
+  "strip": {
+    "prefix": [],
+    "suffix": ["insurance", "cover", "coverage", "assurance", "policy"]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Insurance", "https://content.naic.org/glossary-insurance-terms"],
+  "answers": [
+    {
+      "display": "Life insurance",
+      "aliases": ["life", "life assurance", "death"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Health insurance",
+      "aliases": [
+        "health",
+        "medical",
+        "private medical",
+        "healthcare",
+        "private health",
+        "medical aid",
+        "obamacare",
+        "aca",
+        "affordable care act"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Car insurance",
+      "aliases": ["car", "auto", "vehicle", "motor", "automobile", "cars", "auto liability", "motor vehicle"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Home insurance",
+      "aliases": [
+        "home",
+        "house",
+        "homeowners",
+        "homeowner",
+        "household",
+        "home owners",
+        "home and contents",
+        "buildings and contents",
+        "homes",
+        "property and contents",
+        "buildings and content"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Travel insurance",
+      "aliases": [
+        "travel",
+        "holiday",
+        "trip",
+        "vacation",
+        "trip cancellation",
+        "backpacker",
+        "gap year",
+        "cruise",
+        "luggage",
+        "baggage"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pet insurance",
+      "aliases": ["pet", "dog", "cat", "vet", "animal", "cats", "dogs", "vets"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Dental insurance",
+      "aliases": ["dental", "dentist", "teeth"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Contents insurance",
+      "aliases": ["contents", "home contents"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Disability insurance",
+      "aliases": ["disability", "long term disability", "short term disability"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Renters insurance",
+      "aliases": ["renters", "renter", "tenant", "tenants"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Liability insurance",
+      "aliases": ["liability", "third party", "third party liability"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fire insurance",
+      "aliases": ["fire"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Flood insurance",
+      "aliases": ["flood"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Earthquake insurance",
+      "aliases": ["earthquake", "quake"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Building insurance",
+      "aliases": ["building", "buildings", "property", "structure"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Term life insurance",
+      "aliases": ["term life", "term"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Whole life insurance",
+      "aliases": ["whole life", "whole of life", "permanent life"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Income protection",
+      "aliases": ["income", "income replacement", "salary protection", "salary", "income protection insurance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Critical illness cover",
+      "aliases": ["critical illness", "serious illness", "dread disease"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Unemployment insurance",
+      "aliases": ["unemployment", "redundancy", "job loss", "job"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Business insurance",
+      "aliases": [
+        "business",
+        "commercial",
+        "small business",
+        "bop",
+        "business owners",
+        "tradesman",
+        "contractor",
+        "self employed"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Motorcycle insurance",
+      "aliases": ["motorcycle", "motorbike", "bike"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Boat insurance",
+      "aliases": ["boat", "marine", "yacht", "marine insurance", "jet ski"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vision insurance",
+      "aliases": ["vision", "eye", "optical"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mortgage insurance",
+      "aliases": [
+        "mortgage",
+        "mortgage protection",
+        "pmi",
+        "lenders mortgage",
+        "private mortgage",
+        "lmi",
+        "mortgage life"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Professional indemnity",
+      "aliases": ["indemnity", "professional liability", "errors and omissions", "e&o", "pi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Public liability",
+      "aliases": ["public", "general liability"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Umbrella insurance",
+      "aliases": ["umbrella"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gap insurance",
+      "aliases": ["gap"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Funeral insurance",
+      "aliases": ["funeral", "burial", "final expense"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gadget insurance",
+      "aliases": [
+        "gadget",
+        "phone",
+        "mobile phone",
+        "mobile",
+        "device",
+        "cell phone",
+        "laptop",
+        "iphone",
+        "electronics",
+        "computer"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cyber insurance",
+      "aliases": ["cyber", "cyber liability"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deposit insurance",
+      "aliases": ["deposit", "fdic", "fscs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Comprehensive insurance",
+      "aliases": ["comprehensive", "fully comprehensive", "fully comp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Accident insurance",
+      "aliases": ["accident", "personal accident", "accidental death", "ad&d", "accidental death and dismemberment"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Breakdown cover",
+      "aliases": ["breakdown", "roadside", "roadside assistance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aviation insurance",
+      "aliases": ["aviation", "aircraft", "plane", "flight"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Workers' compensation",
+      "aliases": ["workers comp", "workers compensation", "workmens compensation", "workman's comp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Landlord insurance",
+      "aliases": ["landlord", "rental property", "rent guarantee", "landlords", "buy to let"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Social insurance",
+      "aliases": ["social", "social security", "national insurance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Theft insurance",
+      "aliases": ["theft", "burglary", "contents theft", "robbery"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Medicare",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Long-term care insurance",
+      "aliases": ["long term care", "ltc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cargo insurance",
+      "aliases": ["cargo", "freight", "shipping", "goods in transit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crop insurance",
+      "aliases": ["crop", "agricultural", "agriculture", "farm", "hail"],
+      "tier": "edge"
+    },
+    {
+      "display": "Title insurance",
+      "aliases": ["title"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit insurance",
+      "aliases": ["credit", "trade credit", "loan", "credit life"],
+      "tier": "edge"
+    },
+    {
+      "display": "Payment protection insurance",
+      "aliases": ["ppi", "payment protection"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reinsurance",
+      "aliases": ["re insurance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Employer's liability",
+      "aliases": ["employers liability"],
+      "tier": "edge"
+    },
+    {
+      "display": "Product liability",
+      "aliases": ["product"],
+      "tier": "edge"
+    },
+    {
+      "display": "Directors and officers insurance",
+      "aliases": ["d&o", "directors and officers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Medical malpractice insurance",
+      "aliases": ["malpractice", "medical malpractice", "medical indemnity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Key person insurance",
+      "aliases": ["key person", "key man", "keyman", "key woman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Business interruption insurance",
+      "aliases": ["business interruption", "loss of income", "loss of profits"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kidnap and ransom insurance",
+      "aliases": ["kidnap", "kidnapping", "ransom", "kidnap and ransom", "k&r"],
+      "tier": "edge"
+    },
+    {
+      "display": "Terrorism insurance",
+      "aliases": ["terrorism", "terror"],
+      "tier": "edge"
+    },
+    {
+      "display": "War risk insurance",
+      "aliases": ["war", "war risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Catastrophe insurance",
+      "aliases": ["catastrophe", "disaster", "natural disaster"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hurricane insurance",
+      "aliases": ["hurricane", "windstorm", "wind", "storm", "tornado", "typhoon", "cyclone"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wedding insurance",
+      "aliases": ["wedding"],
+      "tier": "edge"
+    },
+    {
+      "display": "Event insurance",
+      "aliases": ["event", "cancellation", "event cancellation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Universal life insurance",
+      "aliases": ["universal life", "universal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Endowment policy",
+      "aliases": ["endowment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Annuity",
+      "aliases": ["annuities"],
+      "tier": "edge"
+    },
+    {
+      "display": "Body part insurance",
+      "aliases": ["body part", "legs", "voice", "hands", "celebrity body part", "leg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wildfire insurance",
+      "aliases": ["wildfire", "bushfire"],
+      "tier": "edge"
+    },
+    {
+      "display": "Third party, fire and theft",
+      "aliases": ["tpft", "fire and theft", "third party fire theft"],
+      "tier": "edge"
+    },
+    {
+      "display": "Collision insurance",
+      "aliases": ["collision"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hole-in-one insurance",
+      "aliases": ["hole in one"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prize indemnity insurance",
+      "aliases": ["prize indemnity", "prize"],
+      "tier": "edge"
+    },
+    {
+      "display": "Weather insurance",
+      "aliases": ["weather", "rain"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parametric insurance",
+      "aliases": ["parametric"],
+      "tier": "edge"
+    },
+    {
+      "display": "General insurance",
+      "aliases": ["general", "non life", "p&c", "property and casualty", "casualty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Group insurance",
+      "aliases": ["group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Child insurance",
+      "aliases": ["child", "juvenile"],
+      "tier": "edge"
+    },
+    {
+      "display": "Family insurance",
+      "aliases": ["family", "family income benefit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maternity insurance",
+      "aliases": ["maternity", "pregnancy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cancer insurance",
+      "aliases": ["cancer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Glass insurance",
+      "aliases": ["glass", "windscreen", "windshield", "window"],
+      "tier": "edge"
+    },
+    {
+      "display": "Uninsured motorist insurance",
+      "aliases": ["uninsured motorist", "uninsured"],
+      "tier": "edge"
+    },
+    {
+      "display": "Caravan insurance",
+      "aliases": ["caravan", "rv", "motorhome", "campervan", "camper", "static caravan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Van insurance",
+      "aliases": ["van"],
+      "tier": "edge"
+    },
+    {
+      "display": "Truck insurance",
+      "aliases": ["truck", "lorry", "fleet", "commercial auto", "hgv", "haulage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bicycle insurance",
+      "aliases": ["bicycle", "cycle", "cycling", "e bike", "cycle insurance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fine art insurance",
+      "aliases": ["fine art", "art"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jewellery insurance",
+      "aliases": ["jewellery", "jewelry", "ring", "watch", "engagement ring"],
+      "tier": "edge"
+    },
+    {
+      "display": "Warranty insurance",
+      "aliases": ["warranty", "extended warranty", "home warranty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Legal expenses insurance",
+      "aliases": ["legal", "legal expenses", "legal protection"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sports insurance",
+      "aliases": ["sports", "sport"],
+      "tier": "edge"
+    },
+    {
+      "display": "Student insurance",
+      "aliases": ["student"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commercial property insurance",
+      "aliases": ["commercial property", "commercial building"],
+      "tier": "edge"
+    },
+    {
+      "display": "Home emergency cover",
+      "aliases": ["boiler", "boiler cover", "home emergency", "heating", "plumbing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Medicaid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Alien abduction insurance",
+      "aliases": [
+        "alien abduction",
+        "alien",
+        "aliens",
+        "ufo",
+        "ufo abduction",
+        "abduction",
+        "extraterrestrial",
+        "alien insurance"
+      ],
+      "tier": "fattail",
+      "fact": "A Florida agency has sold thousands of alien abduction policies offering a $10 million payout."
+    }
+  ],
+  "tail": [
+    "Variable life insurance|variable life",
+    "Group life insurance|group life|death in service",
+    "Decreasing term insurance|decreasing term",
+    "Joint life insurance|joint life",
+    "Over 50s life insurance|over 50s|over 50",
+    "Hospital cash plan|hospital|cash plan|hospital indemnity|hospital cash",
+    "Medigap|medicare supplement",
+    "Excess insurance|excess",
+    "Surety bond|surety",
+    "Fidelity insurance|fidelity|employee dishonesty|crime",
+    "Performance bond|performance",
+    "Personal injury protection|pip|personal injury|no fault|injury",
+    "Learner driver insurance|learner driver|learner|temporary|short term|day",
+    "Black box insurance|black box|telematics|pay as you drive|usage based",
+    "Classic car insurance|classic car|classic|vintage car",
+    "Taxi insurance|taxi|rideshare",
+    "Drone insurance|drone",
+    "Space insurance|space|satellite|rocket|launch",
+    "Nuclear insurance|nuclear",
+    "Pollution insurance|pollution|environmental",
+    "Engineering insurance|engineering|construction|contractors all risks|builders risk",
+    "Machinery breakdown insurance|machinery|equipment",
+    "Tool insurance|tool|tools|van tools",
+    "Livestock insurance|livestock|cattle",
+    "Horse insurance|horse|equine",
+    "Bloodstock insurance|bloodstock",
+    "Musical instrument insurance|musical instrument|instrument",
+    "Camera insurance|camera",
+    "Identity theft insurance|identity theft|identity",
+    "Fraud insurance|fraud",
+    "Ski insurance|ski|winter sports",
+    "Expat insurance|expat|expatriate|international health",
+    "Political risk insurance|political risk|political",
+    "Export credit insurance|export|export credit",
+    "Bond insurance|financial guarantee|monoline",
+    "Credit default swap|cds",
+    "Portfolio insurance|portfolio",
+    "Representations and warranties insurance|warranty and indemnity|w&i|reps and warranties|r&w",
+    "Employment practices liability|epli|employment practices",
+    "Management liability insurance|management liability",
+    "Office insurance|office",
+    "Shop insurance|shop|retail",
+    "Block of flats insurance|block of flats|condo|condominium|strata",
+    "Sinkhole insurance|sinkhole",
+    "Volcano insurance|volcano",
+    "Subsidence insurance|subsidence",
+    "Food spoilage insurance|food spoilage|freezer",
+    "Contingency insurance|contingency",
+    "Film completion insurance|completion|film|completion bond",
+    "Contract frustration insurance|contract frustration",
+    "Multiple birth insurance|multiple birth|twins",
+    "Lottery insurance|lottery",
+    "Self-insurance|self",
+    "Mutual insurance|mutual",
+    "Takaful|islamic",
+    "Microinsurance|micro",
+    "Index-linked insurance|index based|index",
+    "Investment-linked insurance|unit linked|ulip|investment linked",
+    "Protection and indemnity|p&i|p and i",
+    "Hull insurance|hull|ship",
+    "Inland marine insurance|inland marine",
+    "Ransomware insurance|ransomware",
+    "Pandemic insurance|pandemic|covid",
+    "Sickness insurance|sickness|illness",
+    "Tax liability insurance|tax",
+    "Appliance insurance|appliance|white goods|washing machine",
+    "Holiday home insurance|holiday home|second home|vacation home",
+    "Mobile home insurance|mobile home|manufactured home|park home",
+    "Empty home insurance|unoccupied|unoccupied property|vacant property",
+    "Listed building insurance|listed building|thatched roof",
+    "Church insurance|church",
+    "School insurance|school",
+    "Charity insurance|charity",
+    "Restaurant insurance|restaurant|pub|liquor liability",
+    "Hotel insurance|hotel",
+    "Golf insurance|golf",
+    "Fishing insurance|fishing",
+    "Gun insurance|gun|firearm|self defense",
+    "Tyre insurance|tyre|tire",
+    "Key cover|key|keys|lost key",
+    "Flight delay insurance|flight delay|delay",
+    "Motor trade insurance|motor trade",
+    "Business travel insurance|business travel",
+    "Stop-loss insurance|stop loss",
+    "Captive insurance|captive",
+    "Retrocession",
+    "Crypto insurance|crypto|bitcoin",
+    "Garden insurance|garden|shed",
+    "Golf cart insurance|golf cart",
+    "Motorsport insurance|motorsport|track day",
+    "Divorce insurance|divorce",
+    "Patent insurance|patent|intellectual property|ip",
+    "Product recall insurance|product recall|recall",
+    "Media liability insurance|media liability|media",
+    "Supply chain insurance|supply chain",
+    "Credit card insurance|card protection"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by how often households meet the type. Products and pooling forms players would type (annuity, surety, reinsurance, self-insurance, CDS) are accepted. Fat Tail sources: https://www.businessinsurance.com/alien-abduction-insurance-still-sells-in-low-risk-florida/ https://www.fox35orlando.com/news/florida-company-has-sold-thousands-of-alien-abduction-insurance-policies-and-paid-out-on-1 Near-neighbour warnings are distinct real names, so they stay."
+}

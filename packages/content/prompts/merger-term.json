@@ -1,0 +1,938 @@
+{
+  "id": "merger-term",
+  "slot": 4,
+  "text": "Name a term from mergers and takeovers.",
+  "label": "Merger or takeover term",
+  "category": "Deals",
+  "scope": "Deal types, tactics, defences, people, documents and rules of mergers and takeovers count.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 90,
+  "strip": {
+    "prefix": [],
+    "suffix": []
+  },
+  "sources": [
+    "https://pages.stern.nyu.edu/~igiddy/articles/merger_glossary.htm",
+    "https://corporatefinanceinstitute.com/resources/valuation/mergers-acquisitions-ma-glossary",
+    "https://www.nasdaq.com/glossary/m/macaroni-defense"
+  ],
+  "answers": [
+    {
+      "display": "Hostile takeover",
+      "aliases": ["hostile", "hostile bid", "hostile acquisition", "hostile offer", "hostile takeover bid"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Acquisition",
+      "aliases": ["acquire", "acquisitions", "acquiring", "purchase", "buy", "buying", "purchasing"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Merger",
+      "aliases": ["merge", "mergers", "merging", "merger agreement"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Takeover",
+      "aliases": ["takeover bid"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Due diligence",
+      "aliases": ["dd", "diligence"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Buyout",
+      "aliases": ["buyouts"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Synergy",
+      "aliases": [
+        "synergies",
+        "cost synergies",
+        "cost synergy",
+        "revenue synergies",
+        "revenue synergy",
+        "cost savings"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Leveraged buyout",
+      "aliases": ["lbo"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Poison pill",
+      "aliases": ["shareholder rights plan", "poison pill defense", "poison pill defence", "rights plan"],
+      "tier": "crowded"
+    },
+    {
+      "display": "White knight",
+      "aliases": ["white knight defense", "white night"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Golden parachute",
+      "aliases": ["golden parachutes", "parachute"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Valuation",
+      "aliases": ["company valuation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Monopoly",
+      "aliases": ["monopolies"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Friendly takeover",
+      "aliases": ["friendly merger", "friendly", "friendly acquisition", "friendly bid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tender offer",
+      "aliases": ["tender", "public tender offer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Horizontal merger",
+      "aliases": ["horizontal integration", "horizontal", "horizontal acquisition"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vertical merger",
+      "aliases": [
+        "vertical integration",
+        "vertical",
+        "vertical acquisition",
+        "backward integration",
+        "forward integration"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Conglomerate merger",
+      "aliases": ["conglomerate", "conglomeration"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Antitrust",
+      "aliases": ["competition law", "antitrust law", "antitrust review", "competition review"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Management buyout",
+      "aliases": ["mbo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Target company",
+      "aliases": ["target", "acquisition target", "takeover target"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Acquirer",
+      "aliases": ["acquiror", "bidder", "buyer", "acquiring company", "purchaser", "predator", "suitor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shareholder vote",
+      "aliases": ["shareholder approval", "stockholder vote", "merger vote"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Offer price",
+      "aliases": ["purchase price", "takeover price", "bid price", "deal price", "acquisition price"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Takeover premium",
+      "aliases": ["premium", "control premium", "acquisition premium", "bid premium"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bid",
+      "aliases": ["offer", "takeover offer", "buyout offer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Proxy fight",
+      "aliases": ["proxy battle", "proxy contest", "proxy war", "proxy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Corporate raider",
+      "aliases": ["raider", "raiders", "corporate raid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spin-off",
+      "aliases": ["demerger"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Divestiture",
+      "aliases": ["divestment", "divest", "disposal", "asset disposal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Private equity",
+      "aliases": ["pe", "private equity firm", "financial sponsor", "financial buyer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Joint venture",
+      "aliases": ["jv"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Letter of intent",
+      "aliases": ["loi", "heads of terms", "term sheet", "heads of agreement", "memorandum of understanding", "mou"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Break-up fee",
+      "aliases": ["termination fee", "break fee"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Golden handshake",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Golden handcuffs",
+      "aliases": ["retention bonus", "golden handcuff"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Consolidation",
+      "aliases": ["industry consolidation", "roll-up", "consolidate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Integration",
+      "aliases": ["post-merger integration", "pmi", "merger integration"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Merger of equals",
+      "aliases": ["merger of equal", "moe"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cash offer",
+      "aliases": ["cash deal", "all-cash deal", "all-cash offer", "all cash", "cash bid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stock swap",
+      "aliases": [
+        "share swap",
+        "all-stock deal",
+        "stock deal",
+        "share-for-share exchange",
+        "all-share deal",
+        "stock-for-stock",
+        "share exchange",
+        "stock for stock merger",
+        "exchange ratio"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shareholders",
+      "aliases": ["shareholder", "stockholder", "stockholders"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Subsidiary",
+      "aliases": ["parent company", "holding company", "subsidiaries"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Going private",
+      "aliases": ["take private", "go private", "public to private"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Closing",
+      "aliases": ["deal closing", "completion", "close", "closing the deal", "closing date"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Negotiation",
+      "aliases": ["deal", "deal making", "negotiations"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Investment bank",
+      "aliases": ["investment banker", "m&a adviser", "m&a advisor", "advisor", "adviser", "bankers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Restructuring",
+      "aliases": ["corporate restructuring", "reorganization", "reorganisation", "restructure"],
+      "tier": "offindex"
+    },
+    {
+      "display": "M&A",
+      "aliases": ["mergers and acquisitions", "m and a"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Economies of scale",
+      "aliases": ["economy of scale"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Competitor",
+      "aliases": ["competition", "rival", "competitors"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Market share",
+      "aliases": ["market power"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Layoffs",
+      "aliases": ["redundancies", "job cuts", "downsizing", "firing", "firings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Board of directors",
+      "aliases": ["board", "board approval", "board recommendation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Debt",
+      "aliases": ["acquisition debt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Enterprise value",
+      "aliases": ["ev"],
+      "tier": "edge"
+    },
+    {
+      "display": "Takeover defense",
+      "aliases": ["takeover defence", "takeover defences", "anti-takeover", "defense tactics", "takeover defenses"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fiduciary duty",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Greenmail",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pac-Man defense",
+      "aliases": ["pac-man defence", "pac man"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crown jewel defense",
+      "aliases": ["crown jewels", "crown jewel", "crown jewel defence", "crown jewels defense"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bear hug",
+      "aliases": ["bear hug letter"],
+      "tier": "edge"
+    },
+    {
+      "display": "White squire",
+      "aliases": ["white squire defense", "white squire defence"],
+      "tier": "edge"
+    },
+    {
+      "display": "Black knight",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Staggered board",
+      "aliases": ["classified board", "staggered board of directors"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dawn raid",
+      "aliases": ["dawn raids"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reverse merger",
+      "aliases": ["reverse takeover", "rto", "reverse takeover merger"],
+      "tier": "edge"
+    },
+    {
+      "display": "SPAC",
+      "aliases": [
+        "special purpose acquisition company",
+        "blank cheque company",
+        "blank check company",
+        "spac merger",
+        "de-spac"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Merger arbitrage",
+      "aliases": ["risk arbitrage", "merger arb", "arb", "arbitrageur", "risk arb", "arbitrage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Earn-out",
+      "aliases": ["contingent consideration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Non-disclosure agreement",
+      "aliases": ["nda", "confidentiality agreement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fairness opinion",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Goodwill",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Accretion",
+      "aliases": [
+        "accretive",
+        "accretion dilution analysis",
+        "accretion/dilution",
+        "accretive merger",
+        "accretive deal"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Dilution",
+      "aliases": ["dilutive", "dilutive deal", "dilutive merger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Asset purchase",
+      "aliases": ["asset sale", "asset deal", "asset acquisition"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stock purchase agreement",
+      "aliases": [
+        "share purchase agreement",
+        "spa",
+        "purchase agreement",
+        "sale and purchase agreement",
+        "stock purchase",
+        "share purchase",
+        "definitive agreement",
+        "definitive merger agreement"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Activist investor",
+      "aliases": ["shareholder activism", "activist", "activist shareholder", "shareholder activist"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bidding war",
+      "aliases": ["bid war", "auction", "auction process", "sale process", "sealed bid"],
+      "tier": "edge"
+    },
+    {
+      "display": "Counteroffer",
+      "aliases": ["counterbid"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unsolicited bid",
+      "aliases": ["unsolicited offer", "unsolicited"],
+      "tier": "edge"
+    },
+    {
+      "display": "Toehold",
+      "aliases": ["toehold position", "toehold stake", "stake building"],
+      "tier": "edge"
+    },
+    {
+      "display": "Controlling interest",
+      "aliases": [
+        "controlling stake",
+        "majority stake",
+        "control",
+        "majority shareholder",
+        "controlling shareholder",
+        "majority interest"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Minority interest",
+      "aliases": ["minority stake", "minority shareholder", "non-controlling interest"],
+      "tier": "edge"
+    },
+    {
+      "display": "Squeeze-out",
+      "aliases": ["minority squeeze-out", "freeze-out", "compulsory acquisition"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hart-Scott-Rodino Act",
+      "aliases": ["hsr", "hart-scott-rodino", "hsr act", "hsr filing"],
+      "tier": "edge"
+    },
+    {
+      "display": "FTC",
+      "aliases": ["federal trade commission"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regulatory approval",
+      "aliases": [
+        "merger control",
+        "regulatory clearance",
+        "antitrust approval",
+        "antitrust clearance",
+        "regulator",
+        "regulators"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Strategic buyer",
+      "aliases": ["trade buyer", "strategic acquirer", "trade sale"],
+      "tier": "edge"
+    },
+    {
+      "display": "Saturday night special",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Killer acquisition",
+      "aliases": ["killer acquisitions"],
+      "tier": "edge"
+    },
+    {
+      "display": "Acqui-hire",
+      "aliases": ["acquihiring"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bolt-on acquisition",
+      "aliases": ["bolt-on", "tuck-in", "tuck-in acquisition", "add-on acquisition", "add-on"],
+      "tier": "edge"
+    },
+    {
+      "display": "Data room",
+      "aliases": ["virtual data room", "vdr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pitch book",
+      "aliases": ["information memorandum", "cim", "confidential information memorandum", "teaser", "pitch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Material adverse change",
+      "aliases": ["mac clause", "material adverse effect", "mac", "mae", "material adverse change clause"],
+      "tier": "edge"
+    },
+    {
+      "display": "Warranties",
+      "aliases": ["representations and warranties", "reps and warranties", "warranty", "representations"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indemnity",
+      "aliases": ["indemnification"],
+      "tier": "edge"
+    },
+    {
+      "display": "Escrow",
+      "aliases": ["escrow account"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leverage",
+      "aliases": ["debt financing", "acquisition financing", "financing", "leveraged finance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Junk bonds",
+      "aliases": ["high-yield bonds", "junk bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exit strategy",
+      "aliases": ["exit", "liquidity event"],
+      "tier": "edge"
+    },
+    {
+      "display": "Management buy-in",
+      "aliases": ["mbi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Whitemail",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Shark repellent",
+      "aliases": ["shark repellant", "anti-takeover measure", "porcupine provision", "antitakeover measures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fair value",
+      "aliases": ["fair market value", "purchase price allocation", "ppa", "book value"],
+      "tier": "edge"
+    },
+    {
+      "display": "Discounted cash flow",
+      "aliases": ["dcf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Comparable companies",
+      "aliases": ["comps", "trading comps", "comparable company analysis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Precedent transactions",
+      "aliases": ["transaction comps", "precedent transaction analysis", "deal comps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Strategic alliance",
+      "aliases": ["alliance", "partnership"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shell company",
+      "aliases": ["shell", "shell corporation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Culture clash",
+      "aliases": ["cultural clash", "cultural fit", "culture", "cultural integration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Split-up",
+      "aliases": ["break-up", "corporate breakup"],
+      "tier": "edge"
+    },
+    {
+      "display": "Best and final offer",
+      "aliases": ["final offer", "best and final"],
+      "tier": "edge"
+    },
+    {
+      "display": "Change of control",
+      "aliases": ["change of control clause", "change in control"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bankruptcy",
+      "aliases": ["insolvency", "liquidation"],
+      "tier": "edge"
+    },
+    {
+      "display": "CEO",
+      "aliases": ["chief executive"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lawyer",
+      "aliases": ["lawyers", "legal adviser", "legal advisor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Contract",
+      "aliases": ["signing", "sign"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shares",
+      "aliases": ["stocks", "company shares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Share price",
+      "aliases": ["stock price"],
+      "tier": "edge"
+    },
+    {
+      "display": "Assets",
+      "aliases": ["asset"],
+      "tier": "edge"
+    },
+    {
+      "display": "Equity",
+      "tier": "edge"
+    },
+    {
+      "display": "Seller",
+      "aliases": ["vendor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sale",
+      "aliases": ["sell", "selling", "for sale"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stake",
+      "aliases": ["ownership", "owner", "equity stake"],
+      "tier": "edge"
+    },
+    {
+      "display": "EBITDA",
+      "aliases": ["multiple", "ebitda multiple"],
+      "tier": "edge"
+    },
+    {
+      "display": "IPO",
+      "aliases": ["initial public offering"],
+      "tier": "edge"
+    },
+    {
+      "display": "Insider trading",
+      "tier": "edge"
+    },
+    {
+      "display": "Rumour",
+      "aliases": ["rumor", "rumours", "rumors", "leak"],
+      "tier": "edge"
+    },
+    {
+      "display": "Announcement",
+      "aliases": ["press release", "deal announcement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diversification",
+      "tier": "edge"
+    },
+    {
+      "display": "Rebranding",
+      "aliases": ["rebrand"],
+      "tier": "edge"
+    },
+    {
+      "display": "Delisting",
+      "aliases": ["delist"],
+      "tier": "edge"
+    },
+    {
+      "display": "DOJ",
+      "aliases": ["department of justice", "justice department"],
+      "tier": "edge"
+    },
+    {
+      "display": "SEC",
+      "aliases": ["securities and exchange commission"],
+      "tier": "edge"
+    },
+    {
+      "display": "European Commission",
+      "aliases": ["ec"],
+      "tier": "edge"
+    },
+    {
+      "display": "CMA",
+      "aliases": ["competition and markets authority", "monopolies commission"],
+      "tier": "edge"
+    },
+    {
+      "display": "Asset stripping",
+      "aliases": ["asset stripper"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fire sale",
+      "tier": "edge"
+    },
+    {
+      "display": "Macaroni defense",
+      "aliases": ["macaroni defence", "macaroni strategy"],
+      "tier": "fattail",
+      "fact": "The target issues bonds that must be repaid at a high price after a takeover, so the bill swells like pasta in a pot."
+    }
+  ],
+  "tail": [
+    "Holdback",
+    "Clayton Act",
+    "Sherman Act|sherman antitrust act",
+    "Schedule 13G|13g",
+    "Killer bees|killer bee",
+    "Scorched earth defense|scorched earth|scorched earth defence|scorched earth policy",
+    "Jonestown defense|jonestown defence|suicide pill|jonestown",
+    "Just say no defense|just say no|nancy reagan defense|just say no defence",
+    "Flip-in|flip-in pill|flip in poison pill",
+    "Flip-over|flip-over pill|flip over poison pill",
+    "Dead hand provision|dead hand|dead hand pill|dead hand poison pill",
+    "Chewable poison pill|chewable pill|chewable",
+    "Poison put|poison puts|change of control put",
+    "People pill",
+    "Lobster trap|lobster trap defense",
+    "Lady Macbeth strategy|lady macbeth",
+    "Grey knight|gray knight",
+    "Yellow knight",
+    "Godfather offer|godfather",
+    "Safe harbor|safe harbour",
+    "Sandbag|sandbagging",
+    "Showstopper",
+    "Sleeping beauty",
+    "Shark watcher|shark watch",
+    "Creeping takeover|creeping acquisition|creeping tender offer|street sweep",
+    "Lock-up agreement|lock-up option|lockup|irrevocable undertaking|voting agreement|irrevocable|irrevocables",
+    "No-shop clause|no-shop|exclusivity|exclusivity agreement",
+    "Go-shop clause|go-shop|go-shop period",
+    "Window-shop provision|window shop",
+    "Fiduciary out|fiduciary out clause",
+    "Matching rights|match right|right to match|matching right",
+    "Reverse termination fee|reverse break fee|reverse breakup fee",
+    "Standstill agreement|standstill",
+    "Two-tier offer|two-tiered offer|two-tier tender offer|front-end loaded offer|front end loaded",
+    "Partial offer|partial bid|mini-tender|mini tender offer",
+    "Mandatory offer|mandatory bid|mandatory bid rule",
+    "Scheme of arrangement",
+    "Put up or shut up|pusu",
+    "Rule 2.7 announcement|rule 2.7|firm offer|firm intention to make an offer",
+    "Offer period",
+    "Takeover Panel|takeover code|city code|panel on takeovers and mergers",
+    "Williams Act",
+    "Schedule 13D|13d",
+    "Schedule TO",
+    "Proxy statement|merger proxy|def 14a|s-4|form s-4",
+    "Second request",
+    "CFIUS|foreign investment review|national security review",
+    "Hell or high water clause|hell or high water",
+    "Herfindahl-Hirschman index|hhi|herfindahl index|herfindahl",
+    "Remedies|antitrust remedies|structural remedy",
+    "Hold separate order|hold separate",
+    "Gun jumping",
+    "Revlon duties|revlon duty|revlon rule|revlon",
+    "Unocal standard|unocal test|unocal",
+    "Business judgment rule|business judgement rule",
+    "Entire fairness|entire fairness standard",
+    "Appraisal rights|dissenters' rights|dissenting shareholder|appraisal right",
+    "Drag-along rights|drag along",
+    "Tag-along rights|tag along|co-sale rights",
+    "Supermajority|supermajority provision|supermajority vote|supermajority amendment",
+    "Fair price provision|fair price amendment",
+    "Dual-class stock|dual class shares|dual-class recapitalization|dual class|voting rights",
+    "Leveraged recapitalisation|leveraged recapitalization|leveraged recap|recapitalization|recapitalisation|recap",
+    "Employee stock ownership plan|esop",
+    "Targeted repurchase|targeted share repurchase|premium buy-back",
+    "Silver parachute",
+    "Tin parachute|tin parachutes",
+    "Golden hello",
+    "Triangular merger|forward triangular merger|subsidiary merger",
+    "Reverse triangular merger",
+    "Short-form merger",
+    "Back-end merger|second-step merger|two-step merger",
+    "Statutory merger",
+    "Statutory consolidation",
+    "Concentric merger|congeneric merger|congeneric|concentric",
+    "Market extension merger|market-extension",
+    "Product extension merger|product-extension",
+    "De facto merger",
+    "Cash merger|cash-out merger",
+    "Merger Sub|merger subsidiary|acquisition vehicle|bidco|newco|special purpose vehicle|spv",
+    "Reverse Morris Trust|morris trust|rmt",
+    "338(h)(10) election|338 election|section 338|338(h)(10)",
+    "Tax-free reorganization|type a reorganization|tax-free reorganisation|tax free merger",
+    "Tax inversion|corporate inversion|inversion",
+    "Stub equity|stub",
+    "Collar|collar agreement|fixed exchange ratio",
+    "Contingent value right|cvr",
+    "Deal spread|merger spread|arbitrage spread|merger arbitrage spread|arb spread",
+    "Seller financing|vendor loan|seller note|vendor financing|vendor take-back",
+    "Bridge loan|bridge financing",
+    "Mezzanine financing|mezzanine|mezzanine debt",
+    "Rollover equity|equity rollover|rollover",
+    "Sources and uses|sources and uses of funds",
+    "Working capital adjustment|working capital peg|closing accounts|completion accounts|net working capital adjustment",
+    "Locked box|locked box mechanism",
+    "Disclosure schedules|disclosure letter|disclosure schedule",
+    "Conditions precedent|closing conditions|closing condition",
+    "R&W insurance|rwi|warranty and indemnity insurance|w&i insurance|representations and warranties insurance",
+    "Quality of earnings|qoe|quality of earnings report",
+    "Clean team",
+    "Day one readiness|day one|100-day plan",
+    "Transition services agreement|tsa",
+    "Integration management office|imo",
+    "Winner's curse|overpaying",
+    "Empire building|hubris hypothesis|hubris",
+    "Market for corporate control",
+    "Buy-side|buy side m&a|buy-side mandate",
+    "Sell-side|sell side m&a|vendor due diligence|sell-side mandate",
+    "Buy and build|platform company|platform acquisition",
+    "Dual-track process|dual track",
+    "League table|league tables|m&a league table",
+    "Success fee|lehman formula|advisory fee",
+    "Merger waves|merger wave",
+    "Megadeal|megamerger",
+    "Topping bid",
+    "Stalking horse|stalking horse bid|stalking horse bidder",
+    "Bumpitrage",
+    "Asset lock-up",
+    "Virtual bid|possible offer",
+    "Pre-emptive bid|knockout bid|blowout bid",
+    "Best efforts|efforts clause|reasonable best efforts",
+    "Ordinary course covenant|interim operating covenants|ordinary course",
+    "Bootstrapping effect|bootstrap acquisition|bootstrap effect",
+    "Barbarians at the gate|barbarians",
+    "Carve-out|equity carve-out",
+    "Split-off",
+    "Amalgamation|absorption",
+    "Pooling of interests|pooling",
+    "Purchase method|acquisition accounting|purchase accounting|acquisition method",
+    "Football field|football field chart",
+    "Unaffected price|undisturbed price|undisturbed share price",
+    "Long-stop date|outside date|drop dead date",
+    "Consent solicitation",
+    "Record date",
+    "Concert party|acting in concert",
+    "Bankmail",
+    "Fatman strategy|fat man",
+    "Golden share",
+    "Non-compete clause|non-compete|noncompete agreement|non-solicit",
+    "Exchange offer",
+    "Mixed offer|cash and stock|cash and stock offer|cash and shares",
+    "Consideration",
+    "Special committee|independent directors|independent committee",
+    "Phase 2 investigation|phase 2|phase ii|phase two",
+    "Stapled financing|staple financing|staple",
+    "Proxy adviser|proxy advisor|iss",
+    "Engagement letter",
+    "Indication of interest|ioi",
+    "Right of first refusal|rofr|first refusal",
+    "Merger model|pro forma|pro forma model",
+    "Contribution analysis",
+    "Majority of the minority"
+  ],
+  "ambiguous": [],
+  "notes": "Head ranked by how early a term appears in introductory material. Defence and defense are both listed. Fat tail sources: https://www.nasdaq.com/glossary/m/macaroni-defense and https://www.supermoney.com/encyclopedia/macaroni-defense Near-neighbour warnings are accepted: each pair is two real answers, and an exact name always wins over a typo."
+}

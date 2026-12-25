@@ -1,0 +1,620 @@
+{
+  "id": "account-type",
+  "slot": 3,
+  "text": "Name a type of bank or investment account.",
+  "label": "Account type",
+  "category": "Banking",
+  "scope": "Bank, savings, pension and trading accounts from any country. \"Account\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 70,
+  "strip": {
+    "prefix": ["{country}"],
+    "suffix": ["account", "accounts"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bank_account",
+    "https://www.gov.uk/individual-savings-accounts",
+    "https://www.irs.gov/retirement-plans/individual-retirement-arrangements-iras"
+  ],
+  "answers": [
+    {
+      "display": "Savings account",
+      "aliases": ["savings", "saving", "savings bank", "saver"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Checking account",
+      "aliases": ["checking", "chequing", "cheque", "check", "chequing account", "checkings"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Current account",
+      "aliases": ["current"],
+      "tier": "consensus"
+    },
+    {
+      "display": "ISA",
+      "aliases": ["individual savings", "isas", "individual savings account"],
+      "tier": "consensus"
+    },
+    {
+      "display": "401(k)",
+      "aliases": ["401k", "401 k"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Brokerage account",
+      "aliases": [
+        "brokerage",
+        "broker",
+        "stockbroking",
+        "share dealing",
+        "share trading",
+        "stock trading",
+        "dealing",
+        "stocks",
+        "investment brokerage"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Joint account",
+      "aliases": ["joint", "joint savings", "joint bank"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Roth IRA",
+      "aliases": ["roth", "roth individual retirement"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Individual retirement account",
+      "aliases": ["ira", "traditional ira", "iras"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Money market account",
+      "aliases": ["money market", "mma", "money market deposit"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Certificate of deposit",
+      "aliases": ["cd", "certificate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fixed deposit",
+      "aliases": [
+        "fd",
+        "term deposit",
+        "time deposit",
+        "fixed term",
+        "fixed term deposit",
+        "fixed rate bond",
+        "fixed rate savings",
+        "fixed saver",
+        "fixed rate",
+        "fixed rate isa",
+        "gic",
+        "guaranteed investment certificate"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Margin account",
+      "aliases": ["margin", "margin trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cash account",
+      "aliases": ["cash"],
+      "tier": "offindex"
+    },
+    {
+      "display": "High-yield savings account",
+      "aliases": ["high yield savings", "high yield", "hysa", "high interest savings", "high interest"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stocks and shares ISA",
+      "aliases": ["stocks and shares", "s&s isa", "stocks isa", "investment isa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cash ISA",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Lifetime ISA",
+      "aliases": ["lisa", "lifetime"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pension account",
+      "aliases": ["pension", "retirement", "retirement savings", "personal pension", "private pension"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SIPP",
+      "aliases": ["self invested personal pension"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Business account",
+      "aliases": ["business", "commercial", "business checking", "business savings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Student account",
+      "aliases": ["student", "student current", "graduate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trading account",
+      "aliases": ["trading", "day trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Demat account",
+      "aliases": ["demat", "dematerialised", "dematerialized"],
+      "tier": "offindex"
+    },
+    {
+      "display": "529 plan",
+      "aliases": ["529", "college savings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Health savings account",
+      "aliases": ["hsa", "health savings", "medical savings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Custodial account",
+      "aliases": ["custodial", "custody", "custodian", "utma", "ugma"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Offshore account",
+      "aliases": ["offshore"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trust account",
+      "aliases": ["trust", "in trust", "trust fund"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Numbered account",
+      "aliases": ["numbered", "swiss bank"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deposit account",
+      "aliases": ["deposit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Escrow account",
+      "aliases": ["escrow"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Investment account",
+      "aliases": ["investment", "investing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TFSA",
+      "aliases": ["tax free savings", "tax free savings account"],
+      "tier": "offindex"
+    },
+    {
+      "display": "RRSP",
+      "aliases": ["registered retirement savings plan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Junior ISA",
+      "aliases": ["jisa", "junior"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Child account",
+      "aliases": [
+        "child",
+        "childrens",
+        "kids",
+        "youth",
+        "minor",
+        "teen",
+        "childrens savings",
+        "childs savings",
+        "children"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Easy access account",
+      "aliases": ["easy access", "instant access", "instant saver"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Private bank account",
+      "aliases": ["private", "private banking", "wealth"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Digital account",
+      "aliases": ["online", "digital", "online savings", "online banking", "internet", "mobile banking", "app"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Premium Bonds",
+      "aliases": ["premium bond", "ns&i", "national savings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Demo account",
+      "aliases": ["demo", "paper trading", "paper", "practice", "virtual"],
+      "tier": "edge"
+    },
+    {
+      "display": "Current account savings account",
+      "aliases": ["casa", "current account savings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Recurring deposit",
+      "aliases": ["rd", "recurring"],
+      "tier": "edge"
+    },
+    {
+      "display": "Public Provident Fund",
+      "aliases": ["ppf"],
+      "tier": "edge"
+    },
+    {
+      "display": "SEP IRA",
+      "aliases": ["sep"],
+      "tier": "edge"
+    },
+    {
+      "display": "SIMPLE IRA",
+      "aliases": ["simple"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rollover IRA",
+      "aliases": ["rollover", "ira rollover"],
+      "tier": "edge"
+    },
+    {
+      "display": "403(b)",
+      "aliases": ["403b", "403 b"],
+      "tier": "edge"
+    },
+    {
+      "display": "457 plan",
+      "aliases": ["457", "457b"],
+      "tier": "edge"
+    },
+    {
+      "display": "Solo 401(k)",
+      "aliases": ["solo 401k", "individual 401k"],
+      "tier": "edge"
+    },
+    {
+      "display": "Roth 401(k)",
+      "aliases": ["roth 401k"],
+      "tier": "edge"
+    },
+    {
+      "display": "Notice account",
+      "aliases": ["notice", "notice savings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regular saver",
+      "aliases": ["regular savings", "monthly saver"],
+      "tier": "edge"
+    },
+    {
+      "display": "Basic bank account",
+      "aliases": ["basic", "basic bank", "no frills"],
+      "tier": "edge"
+    },
+    {
+      "display": "Premium account",
+      "aliases": ["premium", "premier", "packaged"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nominee account",
+      "aliases": ["nominee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Segregated account",
+      "aliases": ["segregated"],
+      "tier": "edge"
+    },
+    {
+      "display": "Omnibus account",
+      "aliases": ["omnibus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Discretionary account",
+      "aliases": ["discretionary", "managed", "managed account", "discretionary managed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Separately managed account",
+      "aliases": ["sma", "separately managed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Advisory account",
+      "aliases": ["advisory"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foreign currency account",
+      "aliases": [
+        "foreign currency",
+        "multi currency",
+        "currency",
+        "fx account",
+        "forex",
+        "multicurrency",
+        "dollar account",
+        "euro account"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Non-resident account",
+      "aliases": ["non resident", "nre", "nro", "fcnr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Merchant account",
+      "aliases": ["merchant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Payroll account",
+      "aliases": ["payroll", "salary"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nostro account",
+      "aliases": ["nostro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vostro account",
+      "aliases": ["vostro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suspense account",
+      "aliases": ["suspense"],
+      "tier": "edge"
+    },
+    {
+      "display": "General investment account",
+      "aliases": ["gia", "general investment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Overdraft account",
+      "aliases": ["overdraft", "overdrawn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit card account",
+      "aliases": ["credit card", "credit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loan account",
+      "aliases": ["loan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sole account",
+      "aliases": ["sole", "individual", "single", "personal", "single name"],
+      "tier": "edge"
+    },
+    {
+      "display": "Corporate account",
+      "aliases": ["corporate", "company account", "limited company"],
+      "tier": "edge"
+    },
+    {
+      "display": "Client account",
+      "aliases": ["client", "client money"],
+      "tier": "edge"
+    },
+    {
+      "display": "Islamic account",
+      "aliases": ["islamic", "swap free", "sharia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Help to Buy ISA",
+      "aliases": ["help to buy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Workplace pension",
+      "aliases": [
+        "workplace",
+        "occupational",
+        "company pension",
+        "final salary",
+        "defined benefit",
+        "defined contribution"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Flexible spending account",
+      "aliases": ["fsa", "flexible spending"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thrift Savings Plan",
+      "aliases": ["tsp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Superannuation account",
+      "aliases": ["super", "superannuation"],
+      "tier": "edge"
+    },
+    {
+      "display": "CFD account",
+      "aliases": ["cfd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Futures account",
+      "aliases": ["futures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Options account",
+      "aliases": ["options"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spread betting account",
+      "aliases": ["spread betting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crypto account",
+      "aliases": ["crypto", "wallet", "crypto wallet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Post office savings account",
+      "aliases": ["post office"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prepaid account",
+      "aliases": ["prepaid"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trump account",
+      "aliases": ["530a"],
+      "tier": "edge"
+    },
+    {
+      "display": "Forex account",
+      "aliases": ["fx trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Christmas club account",
+      "aliases": ["christmas club", "christmas savings", "christmas", "xmas club", "holiday club"],
+      "tier": "fattail",
+      "fact": "The first Christmas Club account is credited to a Pennsylvania trust company in 1909."
+    }
+  ],
+  "tail": [
+    "Loro account|loro",
+    "Sweep account|sweep",
+    "Zero balance account|zero balance|zba",
+    "Mortgage account|mortgage|offset",
+    "Partnership account|partnership",
+    "Estate account|estate",
+    "Clearing account|clearing",
+    "Settlement account|settlement",
+    "Reserve account|reserve|reserves",
+    "Sinking fund account|sinking fund",
+    "Wadiah account|wadiah",
+    "Mudarabah account|mudarabah",
+    "Call deposit account|call|call deposit",
+    "Passbook savings account|passbook",
+    "Senior account|senior|senior citizen",
+    "Senior Citizens Savings Scheme|scss",
+    "Help to Save|help to save account",
+    "Innovative Finance ISA|innovative finance|ifisa",
+    "Junior SIPP|child pension",
+    "SSAS|small self administered scheme",
+    "Stakeholder pension|stakeholder",
+    "Coverdell account|coverdell|esa|education savings",
+    "ABLE account|able|529a",
+    "Keogh plan|keogh",
+    "Inherited IRA|inherited|beneficiary ira",
+    "Spousal IRA|spousal",
+    "Self-directed IRA|self directed|sdira",
+    "Gold IRA|gold",
+    "RESP|registered education savings plan",
+    "FHSA|first home savings|first home",
+    "RRIF|registered retirement income fund",
+    "RDSP|registered disability savings plan",
+    "KiwiSaver",
+    "Central Provident Fund|cpf",
+    "EPF|employees provident fund|provident fund|provident",
+    "Sukanya Samriddhi|sukanya|ssy",
+    "National Pension System|nps",
+    "NISA|nippon isa",
+    "PEA|plan d epargne en actions",
+    "Livret A",
+    "Riester pension|riester",
+    "Prop firm funded account|funded|funded account|prop|prop firm|evaluation",
+    "Portfolio margin account|portfolio margin",
+    "Unit trust account|unit trust",
+    "Dormant account|dormant|inactive",
+    "Frozen account|frozen|blocked",
+    "Payable-on-death account|pod|payable on death|totten trust",
+    "Transaction account|transaction|transactional|demand deposit|dda",
+    "Cash management account|cash management|cma",
+    "Lockbox account|lockbox",
+    "Collateral account|collateral",
+    "Health reimbursement arrangement|hra",
+    "NOW account|now|negotiable order of withdrawal|interest checking|interest bearing",
+    "Share draft account|share draft|credit union account|credit union",
+    "Rewards account|rewards|cashback|rewards checking",
+    "Second chance account|second chance",
+    "IOLTA|lawyers trust account|solicitors client account",
+    "Imprest account|imprest|petty cash",
+    "Correspondent account|correspondent",
+    "Concentration account|concentration",
+    "Disbursement account|disbursement",
+    "Charity account|charity|nonprofit|non profit|club|society",
+    "Giro account|giro|girokonto",
+    "Tagesgeld account|tagesgeld|tagesgeldkonto",
+    "CTO|compte titres|compte titres ordinaire",
+    "Livret d'épargne populaire|lep",
+    "LDDS|livret developpement durable",
+    "PEL|plan epargne logement",
+    "Assurance vie",
+    "LIRA|locked in retirement",
+    "PAMM account|pamm|mam",
+    "Copy trading account|copy trading|social trading",
+    "Micro account|micro|cent",
+    "Mini account|mini",
+    "Standard account|standard",
+    "ECN account|ecn|raw spread",
+    "Vault account|vault|savings pot|pot",
+    "Cash balance plan|cash balance",
+    "Money purchase plan|money purchase|profit sharing",
+    "Employee stock purchase plan|espp",
+    "Emergency fund account|emergency|emergency savings|rainy day",
+    "Travel account|travel|holiday savings|vacation",
+    "House deposit account|house deposit|down payment|home savings",
+    "Bare trust|bare"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by consumer-banking frequency. Checking and current are kept apart because US and UK players each type their own. Fat Tail sources: https://blogs.loc.gov/inside_adams/2019/12/saving-for-the-holidays-the-old-fashioned-way/ https://www.mentalfloss.com/history/why-banks-invent-christmas-club Near-neighbour warnings are distinct real names, so they stay."
+}

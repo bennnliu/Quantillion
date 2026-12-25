@@ -1,0 +1,1024 @@
+{
+  "id": "graph-theory",
+  "slot": 7,
+  "text": "Name a term from graph theory.",
+  "label": "Graph theory",
+  "category": "Mathematics",
+  "scope": "Concepts, kinds of graph, named graphs, theorems, problems and algorithms all count.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 120,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "graph",
+      "graphs",
+      "theorem",
+      "problem",
+      "algorithm",
+      "of a graph",
+      "in a graph",
+      "of a vertex",
+      "conjecture"
+    ]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Glossary_of_graph_theory", "https://mathworld.wolfram.com/Snark.html"],
+  "answers": [
+    {
+      "display": "Vertex",
+      "aliases": ["node", "vertices", "nodes", "point", "points", "vertexes"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Edge",
+      "aliases": ["edges", "link", "line", "links", "undirected edge", "undirected edges"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tree",
+      "aliases": ["trees", "tree graph"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Path",
+      "aliases": ["paths", "path graph", "simple path", "route", "open path"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cycle",
+      "aliases": ["cycles", "cycle graph", "circuit", "closed path", "simple cycle"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Directed graph",
+      "aliases": ["digraph", "directed", "di graph"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Graph",
+      "aliases": ["network", "graphs", "networks"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Weight",
+      "aliases": ["weighted graph", "weighted", "edge weight", "weights", "weighted edge"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Degree",
+      "aliases": ["vertex degree", "valency", "degree of a vertex", "valence"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Shortest path",
+      "aliases": ["shortest path problem", "shortest paths", "single source shortest path", "shortest route"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Dijkstra's algorithm",
+      "aliases": ["dijkstra", "djikstra", "dijkstras"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Eulerian path",
+      "aliases": [
+        "euler path",
+        "eulerian circuit",
+        "euler circuit",
+        "eulerian cycle",
+        "euler tour",
+        "eulerian",
+        "eulerian trail",
+        "eulerian graph",
+        "euler cycle",
+        "euler graph",
+        "closed trail",
+        "eulerian tour",
+        "traversable"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Hamiltonian path",
+      "aliases": [
+        "hamiltonian cycle",
+        "hamilton cycle",
+        "hamiltonian",
+        "hamiltonian circuit",
+        "hamilton path",
+        "hamiltonian graph",
+        "hamiltonian tour",
+        "hamilton"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Undirected graph",
+      "aliases": ["undirected"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Complete graph",
+      "aliases": ["complete", "fully connected graph", "k5", "kn", "k4", "complete graph k5", "k6"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bipartite graph",
+      "aliases": ["bipartite", "bigraph", "two colorable", "2 colorable", "bipartition", "bipartite set"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Planar graph",
+      "aliases": ["planar", "plane graph", "planarity"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Clique",
+      "aliases": ["cliques", "maximal clique"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Connected graph",
+      "aliases": ["connected", "connectivity", "connectedness"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Subgraph",
+      "aliases": ["sub graph", "subgraphs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Leaf",
+      "aliases": ["leaves", "leaf node", "pendant vertex"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Adjacency matrix",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Travelling salesman problem",
+      "aliases": [
+        "tsp",
+        "traveling salesman",
+        "travelling salesperson problem",
+        "traveling salesperson",
+        "travelling salesman",
+        "traveling salesman problem",
+        "salesman problem"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Seven Bridges of Königsberg",
+      "aliases": [
+        "konigsberg bridge problem",
+        "bridges of konigsberg",
+        "konigsberg",
+        "seven bridges",
+        "7 bridges",
+        "7 bridges of konigsberg",
+        "konigsberg bridges",
+        "konigsberg bridge"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Breadth-first search",
+      "aliases": ["bfs", "breadth first"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Depth-first search",
+      "aliases": ["dfs", "depth first"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spanning tree",
+      "aliases": [
+        "minimum spanning tree",
+        "mst",
+        "minimal spanning tree",
+        "minimum spanning trees",
+        "minimum cost spanning tree",
+        "minimum connector"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Directed acyclic graph",
+      "aliases": ["dag", "acyclic digraph"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Graph colouring",
+      "aliases": [
+        "graph coloring",
+        "coloring",
+        "colouring",
+        "vertex coloring",
+        "vertex colouring",
+        "colour",
+        "color",
+        "k coloring",
+        "graph colour"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Four colour theorem",
+      "aliases": [
+        "four color theorem",
+        "4 color theorem",
+        "four colour",
+        "map coloring",
+        "four colour map theorem",
+        "4 colour theorem"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Loop",
+      "aliases": ["self loop", "loops"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Neighbour",
+      "aliases": [
+        "neighbor",
+        "neighbours",
+        "adjacent vertex",
+        "adjacent",
+        "adjacency",
+        "neighbors",
+        "neighbourhood",
+        "neighborhood"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Connected component",
+      "aliases": ["component", "components", "connected components", "connected subgraph"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Root",
+      "aliases": ["root node", "rooted tree", "root vertex"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Forest",
+      "aliases": ["forests"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Binary tree",
+      "aliases": ["binary search tree", "bst"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Matching",
+      "aliases": ["matchings", "perfect matching", "maximum matching", "bipartite matching", "maximal matching"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chromatic number",
+      "aliases": ["chi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Isomorphism",
+      "aliases": ["graph isomorphism", "isomorphic", "isomorphic graphs", "isomorphisms"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Star graph",
+      "aliases": ["star"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Disconnected graph",
+      "aliases": ["disconnected", "unconnected graph"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Face",
+      "aliases": ["faces", "region"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Distance",
+      "aliases": ["graph distance", "geodesic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Triangle",
+      "aliases": ["triangle graph", "k3"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Parent",
+      "aliases": ["parent node", "ancestor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Child",
+      "aliases": ["child node", "children", "descendant"],
+      "tier": "offindex"
+    },
+    {
+      "display": "A* search",
+      "aliases": ["a*", "a star search", "astar", "a star algorithm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Walk",
+      "aliases": ["walks", "closed walk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trail",
+      "aliases": ["trails"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bridge",
+      "aliases": ["cut edge", "isthmus", "bridges"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cut vertex",
+      "aliases": ["articulation point", "cutvertex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cut",
+      "aliases": ["minimum cut", "min cut", "cut set", "edge cut", "max cut", "maximum cut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maximum flow",
+      "aliases": ["max flow", "network flow", "flow network", "flow", "max flow problem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Max-flow min-cut theorem",
+      "aliases": ["max flow min cut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adjacency list",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Incidence matrix",
+      "aliases": ["incidence"],
+      "tier": "edge"
+    },
+    {
+      "display": "Independent set",
+      "aliases": ["stable set", "independence number", "maximum independent set", "independent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vertex cover",
+      "aliases": ["minimum vertex cover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diameter",
+      "aliases": ["graph diameter", "longest shortest path"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multigraph",
+      "aliases": ["multi graph", "multiple edges", "parallel edges", "multi edge", "parallel edge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hypergraph",
+      "aliases": ["hyperedge", "hyper graph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regular graph",
+      "aliases": ["regular", "k-regular graph", "3 regular graph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Simple graph",
+      "aliases": ["simple"],
+      "tier": "edge"
+    },
+    {
+      "display": "Acyclic graph",
+      "aliases": ["acyclic"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Cyclic graph",
+      "aliases": ["cyclic"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "In-degree",
+      "aliases": ["indegree", "in degree"],
+      "tier": "edge"
+    },
+    {
+      "display": "Out-degree",
+      "aliases": ["outdegree", "out degree"],
+      "tier": "edge"
+    },
+    {
+      "display": "Petersen graph",
+      "aliases": ["petersen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kruskal's algorithm",
+      "aliases": ["kruskal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prim's algorithm",
+      "aliases": ["prim", "prims", "jarnik's algorithm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bellman-Ford algorithm",
+      "aliases": ["bellman ford"],
+      "tier": "edge"
+    },
+    {
+      "display": "Floyd-Warshall algorithm",
+      "aliases": ["floyd warshall", "floyd", "roy warshall", "warshall"],
+      "tier": "edge"
+    },
+    {
+      "display": "Topological sort",
+      "aliases": ["topological ordering", "topological sorting", "toposort", "topological order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ford-Fulkerson algorithm",
+      "aliases": ["ford fulkerson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kuratowski's theorem",
+      "aliases": ["kuratowski"],
+      "tier": "edge"
+    },
+    {
+      "display": "Euler's formula",
+      "aliases": ["v-e+f=2", "euler characteristic", "euler's formula for planar graphs", "v+f-e=2", "v + f-e=2"],
+      "tier": "edge"
+    },
+    {
+      "display": "Handshaking lemma",
+      "aliases": ["handshake lemma", "handshaking", "handshake theorem", "handshake"],
+      "tier": "edge"
+    },
+    {
+      "display": "Degree sequence",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Laplacian matrix",
+      "aliases": ["graph laplacian", "laplacian", "kirchhoff matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Centrality",
+      "aliases": [
+        "betweenness centrality",
+        "degree centrality",
+        "closeness centrality",
+        "betweenness",
+        "eigenvector centrality"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "PageRank",
+      "aliases": ["page rank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arc",
+      "aliases": ["directed edge", "arrow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Order",
+      "aliases": ["number of vertices"],
+      "tier": "edge"
+    },
+    {
+      "display": "Size",
+      "aliases": ["number of edges"],
+      "tier": "edge"
+    },
+    {
+      "display": "Strongly connected component",
+      "aliases": ["strongly connected", "scc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Complete bipartite graph",
+      "aliases": ["complete bipartite", "biclique", "k3,3", "utility graph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Random graph",
+      "aliases": ["erdos renyi", "erdos renyi model", "erdos renyi graph", "random graphs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Social network",
+      "aliases": ["friendship network", "social graph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Odd vertex",
+      "aliases": ["odd degree", "odd node"],
+      "tier": "edge"
+    },
+    {
+      "display": "Null graph",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Empty graph",
+      "aliases": ["edgeless graph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grid graph",
+      "aliases": ["lattice graph", "grid", "lattice"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dual graph",
+      "aliases": ["dual"],
+      "tier": "edge"
+    },
+    {
+      "display": "Radius",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Centre",
+      "aliases": ["center", "graph center"],
+      "tier": "edge"
+    },
+    {
+      "display": "Density",
+      "aliases": ["dense graph", "dense"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sparse graph",
+      "aliases": ["sparse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Graph labelling",
+      "aliases": ["graph labeling", "labelled graph", "labeled graph", "label"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infinite graph",
+      "aliases": ["infinite"],
+      "tier": "edge"
+    },
+    {
+      "display": "Knowledge graph",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Source",
+      "aliases": ["source vertex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sink",
+      "aliases": ["sink vertex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Isolated vertex",
+      "aliases": ["isolated"],
+      "tier": "edge"
+    },
+    {
+      "display": "Height",
+      "aliases": ["tree height", "depth"],
+      "tier": "edge"
+    },
+    {
+      "display": "Decision tree",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Traversal",
+      "aliases": ["graph traversal", "graph search"],
+      "tier": "edge"
+    },
+    {
+      "display": "Critical path",
+      "aliases": ["critical path method", "critical path analysis", "activity network"],
+      "tier": "edge"
+    },
+    {
+      "display": "Edge list",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tree traversal",
+      "aliases": ["preorder", "inorder", "postorder"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wheel graph",
+      "aliases": ["wheel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hypercube graph",
+      "aliases": ["hypercube", "q3"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cubic graph",
+      "aliases": ["cubic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Complement graph",
+      "aliases": ["complement", "graph complement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Edge colouring",
+      "aliases": ["edge coloring", "chromatic index", "vizing's theorem", "vizing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clustering coefficient",
+      "aliases": ["clustering"],
+      "tier": "edge"
+    },
+    {
+      "display": "Community structure",
+      "aliases": ["community detection", "modularity", "louvain", "cluster", "clusters", "community"],
+      "tier": "edge"
+    },
+    {
+      "display": "Finite graph",
+      "aliases": ["finite"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matroid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sibling",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chinese postman problem",
+      "aliases": ["chinese postman", "route inspection problem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Knight's tour",
+      "aliases": ["knights tour"],
+      "tier": "edge"
+    },
+    {
+      "display": "Capacity",
+      "aliases": ["edge capacity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Longest path problem",
+      "aliases": ["longest path"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hungarian algorithm",
+      "aliases": ["kuhn munkres", "assignment problem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Graph neural network",
+      "aliases": ["gnn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Erdős number",
+      "aliases": ["erdos number", "erdos"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hub",
+      "aliases": ["hub node"],
+      "tier": "edge"
+    },
+    {
+      "display": "Length",
+      "aliases": ["path length"],
+      "tier": "edge"
+    },
+    {
+      "display": "Subtree",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Network theory",
+      "aliases": ["network analysis", "network science"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adjacent edges",
+      "aliases": ["incident edge", "incident"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nearest neighbour algorithm",
+      "aliases": ["nearest neighbor", "nearest neighbour", "nearest neighbor algorithm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heap",
+      "aliases": ["binary heap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Snark",
+      "aliases": [],
+      "tier": "fattail",
+      "fact": "Martin Gardner named these rare, hard-to-find graphs after the elusive creature in a Lewis Carroll poem."
+    },
+    {
+      "display": "Cage",
+      "aliases": ["cage graph"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Bull graph",
+      "aliases": ["bull"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Claw",
+      "aliases": ["claw-free graph"],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Multipartite graph|k-partite graph|tripartite graph|multipartite",
+    "Semi-Eulerian graph|semi eulerian|traversable graph",
+    "Even vertex|even degree|even node",
+    "Signed graph",
+    "Triangle-free graph|triangle free",
+    "Planar separator theorem|separator theorem",
+    "Spider graph|spider",
+    "Weakly connected graph|weakly connected",
+    "Trivial graph|trivial",
+    "Ladder graph|ladder",
+    "Tournament|tournament graph",
+    "Oriented graph|orientation",
+    "Mixed graph",
+    "Perfect graph|perfect|strong perfect graph theorem",
+    "Chordal graph|chordal|triangulated graph",
+    "Chord",
+    "Interval graph",
+    "Line graph",
+    "Induced subgraph|induced",
+    "Spanning subgraph",
+    "Graph minor|minor|minors",
+    "Robertson-Seymour theorem|graph minor theorem|robertson seymour",
+    "Wagner's theorem|wagner",
+    "Graph homomorphism|homomorphism",
+    "Automorphism|graph automorphism",
+    "Homeomorphism|subdivision|homeomorphic graphs",
+    "Edge contraction|contraction",
+    "Embedding|graph embedding",
+    "Genus|graph genus",
+    "Crossing number|crossing",
+    "Thickness",
+    "Girth",
+    "Circumference",
+    "Eccentricity",
+    "Degeneracy|k-core|k core|coreness",
+    "Treewidth|tree width",
+    "Tree decomposition",
+    "Pathwidth",
+    "Bandwidth",
+    "Arboricity",
+    "Total colouring|total coloring",
+    "List colouring|list coloring|choosability",
+    "Chromatic polynomial",
+    "Tutte polynomial|tutte",
+    "Tutte's theorem|tutte theorem",
+    "Five colour theorem|five color theorem|5 color theorem",
+    "Clique number|omega",
+    "Maximum clique|clique problem|bron kerbosch",
+    "Turán's theorem|turan|turan graph",
+    "Ramsey's theorem|ramsey|ramsey theory|ramsey number|ramsey numbers",
+    "Hall's marriage theorem|hall|marriage theorem|hall's theorem",
+    "König's theorem|konig",
+    "Menger's theorem|menger",
+    "Dilworth's theorem|dilworth",
+    "Dirac's theorem|dirac",
+    "Ore's theorem|ore",
+    "Brooks' theorem|brooks",
+    "Cayley's formula|cayley",
+    "Kirchhoff's theorem|kirchhoff|matrix tree theorem",
+    "Prüfer sequence|prufer|prufer code",
+    "Szemerédi regularity lemma|szemeredi|regularity lemma",
+    "Friendship theorem|friendship graph",
+    "Hadwiger conjecture|hadwiger",
+    "Reconstruction conjecture",
+    "Graceful labelling|graceful labeling|graceful tree conjecture|ringel kotzig|graceful",
+    "Edge cover",
+    "Dominating set|domination number|domination",
+    "Feedback vertex set",
+    "Feedback arc set",
+    "Vertex connectivity|k-connected graph|k-vertex-connected graph",
+    "Edge connectivity|k-edge-connected graph",
+    "Biconnected graph|biconnected component|biconnected|2-connected graph",
+    "Block",
+    "Ear decomposition|ear",
+    "Expander graph|expander",
+    "Ramanujan graph|ramanujan",
+    "Spectral graph theory|spectrum|graph spectrum",
+    "Algebraic connectivity|fiedler value|fiedler vector",
+    "Cheeger constant|cheeger",
+    "Small-world network|small world|watts strogatz|six degrees of separation|six degrees of kevin bacon|degrees of separation",
+    "Scale-free network|scale free|barabasi albert|preferential attachment",
+    "Giant component",
+    "Strongly regular graph|strongly regular|srg",
+    "Vertex-transitive graph|vertex transitive",
+    "Edge-transitive graph|edge transitive",
+    "Cayley graph|cayley diagram",
+    "De Bruijn graph|de bruijn",
+    "Heawood graph|heawood",
+    "Grötzsch graph|grotzsch",
+    "Clebsch graph|clebsch",
+    "Frucht graph|frucht",
+    "Herschel graph|herschel",
+    "Desargues graph|desargues",
+    "Tutte graph",
+    "Hoffman-Singleton graph|hoffman singleton",
+    "Moore graph",
+    "Kneser graph|kneser",
+    "Cactus graph|cactus",
+    "Butterfly graph|butterfly",
+    "Diamond graph|diamond",
+    "Book graph",
+    "Caterpillar tree|caterpillar",
+    "Lobster tree|lobster",
+    "Barbell graph|barbell",
+    "Lollipop graph|lollipop",
+    "Theta graph",
+    "Threshold graph",
+    "Split graph",
+    "Outerplanar graph|outerplanar",
+    "Unit distance graph|hadwiger nelson problem|hadwiger nelson",
+    "Unit disk graph|unit disc graph",
+    "Circulant graph|circulant",
+    "Platonic graph",
+    "Call graph",
+    "Dependency graph",
+    "Bipartite double cover",
+    "Quiver",
+    "Universal vertex",
+    "Internal node|inner node|internal vertex|branch node",
+    "Arborescence|branching|edmonds algorithm",
+    "Polytree",
+    "Steiner tree|steiner tree problem|steiner",
+    "Three utilities problem|three utilities|utilities problem|water gas and electricity",
+    "Graph partition|graph partitioning|partition",
+    "Transitive closure",
+    "Transitive reduction",
+    "Reachability|reachable",
+    "Transpose graph|reverse graph|transpose",
+    "Augmenting path",
+    "Residual graph|residual network",
+    "Edmonds-Karp algorithm|edmonds karp",
+    "Dinic's algorithm|dinic",
+    "Push-relabel algorithm|push relabel",
+    "Hopcroft-Karp algorithm|hopcroft karp",
+    "Blossom algorithm|blossom",
+    "Stable matching|stable marriage problem|gale shapley|stable marriage",
+    "Borůvka's algorithm|boruvka",
+    "Tarjan's algorithm|tarjan",
+    "Kosaraju's algorithm|kosaraju",
+    "Johnson's algorithm|johnson",
+    "Karger's algorithm|karger",
+    "Hierholzer's algorithm|hierholzer",
+    "Fleury's algorithm|fleury",
+    "Christofides algorithm|christofides",
+    "Kahn's algorithm|kahn",
+    "Greedy colouring|greedy coloring|welsh powell",
+    "Force-directed graph drawing|graph drawing|force directed layout",
+    "Negative cycle|negative weight cycle",
+    "Extremal graph theory|extremal graph",
+    "Shannon capacity",
+    "Lovász number|lovasz theta|lovasz",
+    "Seidel adjacency matrix",
+    "Distance matrix",
+    "Weisfeiler-Leman test|weisfeiler lehman|weisfeiler leman",
+    "Havel-Hakimi algorithm|havel hakimi",
+    "Erdős-Gallai theorem|erdos gallai",
+    "Fáry's theorem|fary",
+    "Perfect elimination ordering",
+    "Rainbow colouring|rainbow coloring",
+    "Semi-Hamiltonian graph|semi hamiltonian",
+    "Reverse-delete algorithm|reverse delete",
+    "Red-black tree|red black",
+    "AVL tree|avl|balanced tree|balanced binary tree",
+    "B-tree",
+    "Trie|prefix tree",
+    "Hasse diagram|hasse",
+    "Bidirectional search",
+    "Yen's algorithm|yen|k shortest paths",
+    "Power graph|graph power",
+    "Cograph",
+    "Comparability graph",
+    "Intersection graph",
+    "Circle graph",
+    "Median graph",
+    "Gear graph|gear",
+    "Helm graph|helm",
+    "Prism graph|prism",
+    "Antiprism graph|antiprism",
+    "Möbius ladder",
+    "Crown graph|crown",
+    "Windmill graph|windmill",
+    "Paley graph|paley",
+    "Johnson graph",
+    "Pappus graph|pappus",
+    "Möbius-Kantor graph|mobius kantor",
+    "Coxeter graph|coxeter",
+    "Rado graph|rado",
+    "Chvátal graph|chvatal",
+    "Folkman graph|folkman",
+    "Franklin graph|franklin",
+    "Nauru graph",
+    "McGee graph|mcgee",
+    "Kempe chain|kempe",
+    "Wiener index|wiener",
+    "Mantel's theorem|mantel",
+    "Kőnig's lemma|infinity lemma",
+    "Sperner's lemma|sperner",
+    "Bridgeless graph|bridgeless",
+    "Percolation|percolation theory",
+    "Forbidden subgraph",
+    "Vertex-critical graph|critical graph",
+    "Unicyclic graph|unicyclic|pseudotree",
+    "Pseudograph",
+    "Eulerization|eulerize",
+    "Toroidal graph|toroidal",
+    "Halin graph|halin",
+    "Apex graph",
+    "Kite graph|kite",
+    "Double cover conjecture|cycle double cover|cycle double cover conjecture",
+    "Bramble",
+    "Cops and robbers|cop number|pursuit evasion",
+    "Bipartite dimension",
+    "Bayesian network|belief network|bayes net",
+    "Markov chain|state diagram|state transition diagram",
+    "Circuit rank|cyclomatic number",
+    "Vertex set",
+    "Edge set",
+    "Random walk"
+  ],
+  "ambiguous": [
+    {
+      "text": "euler",
+      "answers": ["eulerian-path", "euler-s-formula"]
+    }
+  ],
+  "notes": "Vertex, node and point are one answer, and so are edge, link and line. Digraph is directed graph. Fat Tail fact: https://en.wikipedia.org/wiki/Snark_(graph_theory) and https://mathworld.wolfram.com/Snark.html (Gardner's naming, 1976). Remaining warnings are real pairs of similar names or short forms that name nothing alone; an exact spelling always wins."
+}

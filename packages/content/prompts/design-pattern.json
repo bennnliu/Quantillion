@@ -1,0 +1,662 @@
+{
+  "id": "design-pattern",
+  "slot": 6,
+  "text": "Name a software design pattern or architecture.",
+  "label": "Design pattern",
+  "category": "Code",
+  "scope": "Code patterns, system architectures and well-known anti-patterns.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 90,
+  "strip": {
+    "prefix": [],
+    "suffix": ["pattern", "design pattern", "architecture", "anti-pattern", "antipattern", "method"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Software_design_pattern",
+    "https://martinfowler.com/bliki/OriginalStranglerFigApplication.html",
+    "https://learn.microsoft.com/azure/architecture/patterns/strangler-fig"
+  ],
+  "answers": [
+    {
+      "display": "Singleton",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Factory",
+      "tier": "consensus",
+      "aliases": ["simple factory", "factory design", "factories"]
+    },
+    {
+      "display": "Observer",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Model-View-Controller",
+      "tier": "consensus",
+      "aliases": ["MVC", "model view controller"]
+    },
+    {
+      "display": "Microservices",
+      "tier": "consensus",
+      "aliases": ["microservice", "micro services"]
+    },
+    {
+      "display": "Decorator",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Strategy",
+      "tier": "consensus",
+      "aliases": ["policy pattern"]
+    },
+    {
+      "display": "Client-server",
+      "tier": "consensus",
+      "aliases": ["client server model"]
+    },
+    {
+      "display": "Adapter",
+      "tier": "crowded",
+      "aliases": ["adaptor", "class adapter"]
+    },
+    {
+      "display": "Facade",
+      "tier": "crowded",
+      "aliases": ["façade"]
+    },
+    {
+      "display": "Builder",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Dependency injection",
+      "tier": "crowded",
+      "aliases": ["DI"]
+    },
+    {
+      "display": "Factory method",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Abstract factory",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Prototype",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Proxy",
+      "tier": "offindex",
+      "aliases": ["virtual proxy"]
+    },
+    {
+      "display": "Command",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Iterator",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "State",
+      "tier": "offindex",
+      "aliases": ["state machine", "finite state machine"]
+    },
+    {
+      "display": "Template method",
+      "tier": "offindex",
+      "aliases": ["template"]
+    },
+    {
+      "display": "Composite",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Bridge",
+      "tier": "offindex",
+      "aliases": ["pimpl", "handle body"]
+    },
+    {
+      "display": "Flyweight",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Mediator",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Visitor",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Memento",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Monolith",
+      "tier": "offindex",
+      "aliases": ["monolithic", "monolithic application"]
+    },
+    {
+      "display": "Model-View-ViewModel",
+      "tier": "offindex",
+      "aliases": ["MVVM"]
+    },
+    {
+      "display": "Publish-subscribe",
+      "tier": "offindex",
+      "aliases": ["pub sub", "pubsub", "publisher subscriber", "publish and subscribe"]
+    },
+    {
+      "display": "Repository",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Event-driven",
+      "tier": "offindex",
+      "aliases": ["event driven architecture", "EDA", "event based", "events"]
+    },
+    {
+      "display": "Layered",
+      "tier": "offindex",
+      "aliases": [
+        "n-tier",
+        "multitier",
+        "multi tier",
+        "layered pattern",
+        "three tier",
+        "3 tier",
+        "3-tier",
+        "two tier",
+        "2 tier",
+        "layers",
+        "multilayered"
+      ]
+    },
+    {
+      "display": "Serverless",
+      "tier": "offindex",
+      "aliases": ["function as a service", "FaaS"]
+    },
+    {
+      "display": "Service-oriented architecture",
+      "tier": "offindex",
+      "aliases": ["SOA", "service oriented"]
+    },
+    {
+      "display": "Chain of responsibility",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Interpreter",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Model-View-Presenter",
+      "tier": "edge",
+      "aliases": ["MVP"]
+    },
+    {
+      "display": "Module",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Dependency inversion",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Inversion of control",
+      "tier": "edge",
+      "aliases": ["IoC"]
+    },
+    {
+      "display": "Lazy initialization",
+      "tier": "edge",
+      "aliases": ["lazy loading", "lazy initialisation", "Lazy load"]
+    },
+    {
+      "display": "Object pool",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Multiton",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CQRS",
+      "tier": "edge",
+      "aliases": ["command query responsibility segregation"]
+    },
+    {
+      "display": "Event sourcing",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Hexagonal",
+      "tier": "edge",
+      "aliases": ["ports and adapters", "hexagonal architecture"]
+    },
+    {
+      "display": "Clean architecture",
+      "tier": "edge",
+      "aliases": ["clean"]
+    },
+    {
+      "display": "Peer-to-peer",
+      "tier": "edge",
+      "aliases": ["P2P", "peer to peer"]
+    },
+    {
+      "display": "Circuit breaker",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Saga",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Active record",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Data access object",
+      "tier": "edge",
+      "aliases": ["DAO"]
+    },
+    {
+      "display": "Unit of work",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Front controller",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pipe and filter",
+      "tier": "edge",
+      "aliases": ["pipes and filters", "pipeline", "pipes and filter"]
+    },
+    {
+      "display": "Master-slave",
+      "tier": "edge",
+      "aliases": ["primary replica", "leader follower", "master worker"]
+    },
+    {
+      "display": "Broker",
+      "tier": "edge",
+      "aliases": ["message broker"]
+    },
+    {
+      "display": "Middleware",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "MapReduce",
+      "tier": "edge",
+      "aliases": ["map reduce"]
+    },
+    {
+      "display": "REST",
+      "tier": "edge",
+      "aliases": ["restful", "representational state transfer", "REST API"]
+    },
+    {
+      "display": "Domain-driven design",
+      "tier": "edge",
+      "aliases": ["DDD"]
+    },
+    {
+      "display": "Service locator",
+      "tier": "edge",
+      "aliases": ["service registry"]
+    },
+    {
+      "display": "God object",
+      "tier": "edge",
+      "aliases": ["god class", "the blob", "god classes"]
+    },
+    {
+      "display": "Spaghetti code",
+      "tier": "edge",
+      "aliases": ["spaghetti"]
+    },
+    {
+      "display": "Null object",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Actor model",
+      "tier": "edge",
+      "aliases": ["actor"]
+    },
+    {
+      "display": "Plugin",
+      "tier": "edge",
+      "aliases": ["plug-in", "microkernel"]
+    },
+    {
+      "display": "API gateway",
+      "tier": "edge",
+      "aliases": ["gateway"]
+    },
+    {
+      "display": "Load balancing",
+      "tier": "edge",
+      "aliases": ["load balancer"]
+    },
+    {
+      "display": "Message queue",
+      "tier": "edge",
+      "aliases": ["messaging"]
+    },
+    {
+      "display": "Producer-consumer",
+      "tier": "edge",
+      "aliases": ["producer consumer problem"]
+    },
+    {
+      "display": "Feature toggle",
+      "tier": "edge",
+      "aliases": ["feature flag"]
+    },
+    {
+      "display": "Callback",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Hard coding",
+      "tier": "edge",
+      "aliases": ["hard coded", "hard code"]
+    },
+    {
+      "display": "Cloud native",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "SOLID",
+      "tier": "edge",
+      "aliases": ["SOLID principles"]
+    },
+    {
+      "display": "CRUD",
+      "tier": "edge",
+      "aliases": ["create read update delete"]
+    },
+    {
+      "display": "Single-page application",
+      "tier": "edge",
+      "aliases": ["SPA", "single page app"]
+    },
+    {
+      "display": "Cargo cult programming",
+      "tier": "edge",
+      "aliases": ["cargo cult"]
+    },
+    {
+      "display": "Reinventing the wheel",
+      "tier": "edge",
+      "aliases": ["reinvent the wheel"]
+    },
+    {
+      "display": "Vendor lock-in",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Service mesh",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Data warehouse",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Data lake",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Strangler fig",
+      "tier": "fattail",
+      "aliases": ["strangler", "strangler fig application", "strangler application"],
+      "fact": "Martin Fowler named it after vines he saw in Australia that slowly take over their host tree."
+    }
+  ],
+  "tail": [
+    "Specification",
+    "Servant",
+    "Blackboard",
+    "Delegation|delegate",
+    "Marker interface|marker",
+    "Fluent interface|fluent builder",
+    "Extension object",
+    "Twin",
+    "RAII|resource acquisition is initialization",
+    "Active object",
+    "Balking",
+    "Double-checked locking",
+    "Guarded suspension",
+    "Monitor object|monitor",
+    "Reactor",
+    "Proactor",
+    "Read-write lock|readers writer lock",
+    "Thread pool",
+    "Thread-local storage|thread specific storage",
+    "Scheduler",
+    "Data mapper",
+    "Data transfer object|DTO",
+    "Identity map",
+    "Table data gateway",
+    "Row data gateway",
+    "Domain model",
+    "Transaction script",
+    "Service layer",
+    "Value object",
+    "Registry",
+    "Model-View-Update|MVU|Elm architecture",
+    "Presentation-abstraction-control|PAC",
+    "Model-View-Adapter",
+    "Flux",
+    "Redux",
+    "Component-based|component based architecture|component",
+    "Entity component system|ECS",
+    "Space-based|tuple space",
+    "Onion architecture|onion",
+    "Lambda architecture|lambda",
+    "Kappa architecture|kappa",
+    "Data mesh",
+    "Data lakehouse|lakehouse",
+    "Micro frontends|micro frontend",
+    "Backend for frontend|BFF",
+    "Sidecar",
+    "Ambassador",
+    "Anti-corruption layer|ACL",
+    "Bulkhead",
+    "Retry",
+    "Throttling|rate limiting",
+    "Sharding",
+    "Cache-aside|cache aside",
+    "Leader election",
+    "Outbox|transactional outbox",
+    "Two-phase commit|2PC",
+    "Scatter-gather",
+    "Competing consumers",
+    "Claim check",
+    "Message bus|event bus|enterprise service bus|ESB",
+    "Request-response|request reply",
+    "Fork-join",
+    "Future|promise",
+    "Half-sync/half-async",
+    "Modular monolith",
+    "Cell-based",
+    "Shared-nothing",
+    "Big ball of mud",
+    "Lava flow",
+    "Golden hammer",
+    "Boat anchor",
+    "Magic number|magic string",
+    "Anemic domain model",
+    "Poltergeist",
+    "Yo-yo problem",
+    "Copy and paste programming|copy paste|copy pasta",
+    "Functional core imperative shell",
+    "Vertical slice",
+    "Event aggregator",
+    "Intercepting filter",
+    "Page controller",
+    "Memoization|memoisation",
+    "Dependency lookup",
+    "Composition over inheritance",
+    "Game loop",
+    "Type object",
+    "Double dispatch",
+    "Curiously recurring template|CRTP",
+    "Page object|page object model|POM",
+    "Disruptor|LMAX disruptor",
+    "Copy-on-write",
+    "Private class data",
+    "Interceptor",
+    "Dirty flag",
+    "Double buffer|double buffering",
+    "Spatial partition",
+    "Subclass sandbox",
+    "Event queue",
+    "Update method",
+    "Data locality",
+    "Choreography",
+    "Orchestration",
+    "Health check|health endpoint monitoring",
+    "Materialized view",
+    "Valet key",
+    "Gatekeeper",
+    "Priority queue",
+    "Queue-based load leveling|queue based load levelling",
+    "Index table",
+    "Deployment stamps",
+    "Geode",
+    "Blue-green deployment|blue green",
+    "Canary release|canary deployment",
+    "Idempotent consumer|idempotent receiver",
+    "Dead letter queue|dead letter channel|DLQ",
+    "Service discovery",
+    "Database per service",
+    "Shared database",
+    "API composition",
+    "Content-based router",
+    "Splitter",
+    "Aggregator",
+    "Message translator",
+    "Wire tap",
+    "Canonical data model",
+    "Correlation identifier|correlation ID",
+    "Mixin",
+    "Revealing module",
+    "Provider",
+    "Container-presentational|presentational and container",
+    "Higher-order component|HOC",
+    "Render props",
+    "Compound component",
+    "Coordinator|MVVM-C",
+    "VIPER",
+    "BLoC",
+    "Model-View-Intent|MVI",
+    "Event loop",
+    "Headless",
+    "JAMstack",
+    "Server-side rendering|SSR",
+    "Islands architecture|islands",
+    "Twelve-factor app|12 factor app|twelve factor",
+    "Medallion architecture|medallion",
+    "Hub and spoke",
+    "Multi-tenant|multitenancy",
+    "Write-through cache|write through",
+    "Write-behind cache|write behind|write back cache",
+    "Read replica",
+    "Gossip",
+    "Heartbeat",
+    "Dead code",
+    "Shotgun surgery",
+    "Analysis paralysis",
+    "Premature optimization|premature optimisation",
+    "Not invented here",
+    "Death march",
+    "Feature creep|scope creep",
+    "Stovepipe system|stovepipe",
+    "Distributed monolith",
+    "Circular dependency",
+    "Inner-platform effect",
+    "Softcoding",
+    "Busy waiting|busy wait|spin wait",
+    "Race condition|race hazard",
+    "Callback hell|pyramid of doom",
+    "Gold plating",
+    "Object orgy",
+    "Call super",
+    "Constant interface",
+    "Sequential coupling",
+    "Reactive|reactive programming",
+    "Batch processing",
+    "Stream processing",
+    "Distributed",
+    "Rules engine|rule engine",
+    "Aggregate root|aggregate",
+    "Bounded context",
+    "Composition root",
+    "Options pattern",
+    "Result pattern",
+    "Parameter object",
+    "Collecting parameter",
+    "Humble object",
+    "Test double|mock object",
+    "Barrier",
+    "Immutable object|immutable",
+    "Poison pill",
+    "Lease",
+    "Sentinel",
+    "Write-ahead log|write ahead logging|WAL",
+    "Three-phase commit|3PC",
+    "Rolling deployment|rolling update"
+  ],
+  "notes": "Gang of Four, enterprise, cloud, architecture styles and anti-patterns. Jackpot: https://martinfowler.com/bliki/OriginalStranglerFigApplication.html and https://en.wikipedia.org/wiki/Strangler_fig_pattern . Factory, abstract factory and factory method are separate patterns; bare \"factory\" is given to Factory.",
+  "ambiguous": [
+    {
+      "text": "wrapper",
+      "answers": ["adapter", "decorator"]
+    }
+  ]
+}

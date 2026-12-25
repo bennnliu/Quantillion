@@ -1,0 +1,945 @@
+{
+  "id": "math-curve",
+  "slot": 7,
+  "text": "Name a curve or surface from mathematics.",
+  "label": "Curve or surface",
+  "category": "Geometry",
+  "scope": "Named curves, graphs, spirals, fractal curves and curved surfaces. Polyhedra do not count.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 110,
+  "strip": {
+    "prefix": ["graph of"],
+    "suffix": ["curve", "curves", "surface", "surfaces", "line", "graph", "function"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_curves",
+    "https://en.wikipedia.org/wiki/List_of_surfaces",
+    "https://mathworld.wolfram.com/MonkeySaddle.html"
+  ],
+  "answers": [
+    {
+      "display": "Parabola",
+      "aliases": [
+        "quadratic",
+        "quadratic curve",
+        "quadratic function",
+        "parabolic curve",
+        "x^2",
+        "y=x^2",
+        "x squared",
+        "u shaped curve",
+        "u curve",
+        "upside down parabola"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Circle",
+      "aliases": ["circumference", "unit circle"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Ellipse",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Hyperbola",
+      "aliases": [
+        "rectangular hyperbola",
+        "reciprocal graph",
+        "hyperbolic curve",
+        "1/x",
+        "y=1/x",
+        "reciprocal",
+        "reciprocal curve",
+        "inverse function"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sine wave",
+      "aliases": [
+        "sine",
+        "sinusoid",
+        "sin",
+        "sine curve",
+        "sin wave",
+        "sinusoidal",
+        "sinusoidal wave",
+        "wave",
+        "wavy line",
+        "sin x",
+        "y=sin x"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sphere",
+      "aliases": ["spherical surface", "ball"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bell curve",
+      "aliases": [
+        "normal curve",
+        "gaussian",
+        "gaussian curve",
+        "normal distribution",
+        "normal",
+        "bell shaped curve",
+        "gauss",
+        "bell",
+        "gaussian function",
+        "gaussian distribution",
+        "normal distribution curve"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Exponential curve",
+      "aliases": [
+        "exponential",
+        "exponential growth",
+        "exponential function",
+        "e^x",
+        "exponential decay",
+        "exponential decay curve"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Spiral",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Möbius strip",
+      "aliases": ["möbius", "mobius", "moebius strip", "mobius band", "mobius loop"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Torus",
+      "aliases": ["donut", "doughnut", "ring torus", "doughnut shape", "bagel"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Klein bottle",
+      "aliases": ["klein"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Catenary",
+      "aliases": ["hanging chain", "chain curve"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Cosine curve",
+      "aliases": ["cos wave", "cosine", "cos", "cosine wave", "cosine function", "cos x"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Straight line",
+      "aliases": [
+        "line",
+        "linear",
+        "linear function",
+        "straight",
+        "line segment",
+        "y=mx+b",
+        "y=mx + b",
+        "y=mx+c",
+        "y=mx + c",
+        "y=x",
+        "linear graph"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Plane",
+      "aliases": ["flat plane", "euclidean plane"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cone",
+      "aliases": ["conical surface", "circular cone", "double cone", "elliptic cone"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cylinder",
+      "aliases": ["circular cylinder", "cylindrical surface", "tube"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Helix",
+      "aliases": ["double helix", "circular helix", "coil", "spring", "coil spring", "corkscrew"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cubic curve",
+      "aliases": ["cubic", "cubic function", "cubic parabola", "x^3", "y=x^3", "cubic graph"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Logarithmic curve",
+      "aliases": ["logarithm", "logarithmic", "log", "log curve", "natural log", "ln x", "ln", "natural logarithm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oval",
+      "aliases": ["egg curve", "egg shaped curve"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Semicircle",
+      "aliases": ["half circle"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arc",
+      "aliases": ["circular arc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bézier curve",
+      "aliases": ["bezier", "cubic bezier"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Koch snowflake",
+      "aliases": ["koch curve", "snowflake curve", "koch", "snowflake", "von koch curve", "koch fractal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fibonacci spiral",
+      "aliases": ["golden spiral", "fibonacci", "golden ratio spiral", "nautilus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tangent curve",
+      "aliases": ["tangent", "tan", "tangent function", "tan graph", "tan x"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Paraboloid",
+      "aliases": ["elliptic paraboloid", "circular paraboloid", "parabolic dish"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hyperboloid",
+      "aliases": [
+        "hyperboloid of one sheet",
+        "hyperboloid of two sheets",
+        "one sheeted hyperboloid",
+        "cooling tower",
+        "one sheet hyperboloid",
+        "two sheet hyperboloid"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ellipsoid",
+      "aliases": ["spheroid", "oblate spheroid", "prolate spheroid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cycloid",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cardioid",
+      "aliases": ["heart curve", "cardiod", "heart", "heart shaped curve"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Saddle surface",
+      "aliases": ["hyperbolic paraboloid", "saddle", "pringle", "saddle shape", "saddle point"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Elliptic curve",
+      "aliases": ["elliptical curve", "elliptic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spline",
+      "aliases": ["cubic spline", "b spline", "nurbs", "splines", "spline curve", "natural spline"],
+      "tier": "offindex"
+    },
+    {
+      "display": "S-curve",
+      "aliases": [
+        "sigmoid",
+        "logistic curve",
+        "logistic",
+        "sigmoid curve",
+        "logistic function",
+        "s curve",
+        "s shaped curve"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Conic section",
+      "aliases": ["conic", "conics"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lemniscate",
+      "aliases": [
+        "figure eight",
+        "figure of eight",
+        "infinity symbol",
+        "lemniscate of bernoulli",
+        "bernoulli lemniscate",
+        "figure 8",
+        "eight curve",
+        "infinity curve",
+        "infinity sign",
+        "infinity"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mandelbrot set",
+      "aliases": ["mandelbrot", "mandelbrot curve"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polynomial curve",
+      "aliases": ["polynomial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Surface of revolution",
+      "aliases": ["solid of revolution"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Step function",
+      "aliases": ["step curve", "staircase function", "heaviside", "step", "stair function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hemisphere",
+      "aliases": ["half sphere", "dome"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fractal curve",
+      "aliases": ["fractal", "fractals"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hilbert curve",
+      "aliases": ["hilbert"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peano curve",
+      "aliases": ["peano", "peano space filling curve"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Dragon curve",
+      "aliases": ["heighway dragon", "dragon", "jurassic park fractal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sierpiński curve",
+      "aliases": [
+        "sierpinski triangle",
+        "sierpinski gasket",
+        "sierpinski arrowhead",
+        "sierpinski",
+        "sierpinski carpet"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Julia set",
+      "aliases": ["julia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Archimedean spiral",
+      "aliases": ["archimedes spiral", "arithmetic spiral", "spiral of archimedes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Logarithmic spiral",
+      "aliases": ["equiangular spiral", "growth spiral", "spira mirabilis", "log spiral"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brachistochrone",
+      "aliases": ["brachistochrone curve", "curve of fastest descent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tautochrone",
+      "aliases": ["isochrone", "isochrone curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Witch of Agnesi",
+      "aliases": ["agnesi", "witch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gabriel's horn",
+      "aliases": ["torricelli's trumpet", "torricellis trumpet", "gabriel horn", "torricelli trumpet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Epicycloid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hypocycloid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Astroid",
+      "aliases": ["tetracuspid"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nephroid",
+      "aliases": ["kidney curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Deltoid",
+      "aliases": ["deltoid curve", "steiner curve", "tricuspoid"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rose curve",
+      "aliases": ["rose", "rhodonea", "rhodonea curve", "polar rose", "flower curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lissajous curve",
+      "aliases": ["lissajous figure", "lissajous", "bowditch curve", "lissajous curves"],
+      "tier": "edge"
+    },
+    {
+      "display": "Limaçon",
+      "aliases": ["limacon of pascal", "pascals limacon", "snail curve", "pascal limacon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tractrix",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trochoid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hypotrochoid",
+      "aliases": ["spirograph", "spirograph curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Epitrochoid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Involute",
+      "aliases": ["involute of a circle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Evolute",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Quartic curve",
+      "aliases": ["quartic"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Quintic curve",
+      "aliases": ["quintic"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Butterfly curve",
+      "aliases": ["butterfly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Euler spiral",
+      "aliases": ["clothoid", "cornu spiral", "cornu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quadric surface",
+      "aliases": ["quadric", "quadrics", "quadratic surface"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minimal surface",
+      "aliases": ["soap film", "minimal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Helicoid",
+      "aliases": ["spiral staircase", "spiral ramp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Catenoid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pseudosphere",
+      "aliases": ["tractricoid", "tractroid", "beltrami surface"],
+      "tier": "edge"
+    },
+    {
+      "display": "Riemann surface",
+      "aliases": ["riemann"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boy's surface",
+      "aliases": ["boys", "boy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Developable surface",
+      "aliases": ["developable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ruled surface",
+      "aliases": ["ruled"],
+      "tier": "edge"
+    },
+    {
+      "display": "Geodesic",
+      "aliases": ["great circle", "geodesic line", "great circles"],
+      "tier": "edge"
+    },
+    {
+      "display": "Superellipse",
+      "aliases": ["lame curve", "lame", "squircle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Square wave",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sawtooth wave",
+      "aliases": ["sawtooth", "saw tooth"],
+      "tier": "edge"
+    },
+    {
+      "display": "Triangle wave",
+      "aliases": ["triangular wave"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperbolic cosine",
+      "aliases": ["cosh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperbolic sine",
+      "aliases": ["sinh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperbolic tangent",
+      "aliases": ["tanh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Absolute value graph",
+      "aliases": ["absolute value", "modulus graph", "modulus", "v shaped graph", "mod graph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Square root curve",
+      "aliases": ["square root", "root curve", "root x"],
+      "tier": "edge"
+    },
+    {
+      "display": "Power curve",
+      "aliases": ["power function", "power law", "power"],
+      "tier": "edge"
+    },
+    {
+      "display": "Knot",
+      "aliases": ["knots"],
+      "tier": "edge"
+    },
+    {
+      "display": "Projective plane",
+      "aliases": ["real projective plane"],
+      "tier": "edge"
+    },
+    {
+      "display": "Space-filling curve",
+      "aliases": ["space-filling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Weierstrass function",
+      "aliases": ["weierstrass", "weierstrass curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lorenz attractor",
+      "aliases": ["lorenz butterfly", "lorenz", "butterfly attractor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jordan curve",
+      "aliases": ["simple closed curve", "closed curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Level curve",
+      "aliases": ["contour line", "contour", "isoline", "level set", "level"],
+      "tier": "edge"
+    },
+    {
+      "display": "Superegg",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Parametric curve",
+      "aliases": ["parametric"],
+      "tier": "edge"
+    },
+    {
+      "display": "Algebraic curve",
+      "aliases": ["algebraic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Roulette",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trefoil knot",
+      "aliases": ["trefoil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Toroid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperbolic plane",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Secant curve",
+      "aliases": ["secant", "sec"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cosecant curve",
+      "aliases": ["cosecant", "csc", "cosec"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cotangent curve",
+      "aliases": ["cotangent", "cot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arctangent curve",
+      "aliases": ["arctan", "inverse tangent", "inverse tan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Annulus",
+      "aliases": ["ring"],
+      "tier": "edge"
+    },
+    {
+      "display": "Disc",
+      "aliases": ["disk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Floor function",
+      "aliases": ["floor", "greatest integer function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crescent",
+      "aliases": ["lune"],
+      "tier": "edge"
+    },
+    {
+      "display": "Concave curve",
+      "aliases": ["concave"],
+      "tier": "edge"
+    },
+    {
+      "display": "Convex curve",
+      "aliases": ["convex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monkey saddle",
+      "aliases": [],
+      "tier": "fattail",
+      "fact": "A monkey saddle has three dips: two for the monkey's legs and one for its tail."
+    },
+    {
+      "display": "Bean curve",
+      "aliases": ["bean"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Quadratrix of Hippias",
+      "aliases": ["quadratrix"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Seiffert's spiral",
+      "aliases": ["seiffert"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Seifert surface",
+      "aliases": ["seifert"],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Folium of Descartes|descartes folium|folium",
+    "Cissoid of Diocles|cissoid|diocles",
+    "Conchoid of Nicomedes|conchoid|nicomedes",
+    "Strophoid|right strophoid",
+    "Trisectrix of Maclaurin|maclaurin trisectrix|trisectrix",
+    "Cassini oval|cassini|ovals of cassini",
+    "Cartesian oval",
+    "Lemniscate of Gerono|gerono",
+    "Lemniscate of Booth|hippopede|booth lemniscate",
+    "Kampyle of Eudoxus|kampyle",
+    "Kappa curve|gutschoven curve|kappa",
+    "Devil's curve|devils|devil on two sticks|devil",
+    "Bicorn|cocked hat curve|cocked hat",
+    "Bullet-nose curve|bullet nose",
+    "Cruciform curve|cruciform",
+    "Ampersand curve|ampersand",
+    "Bow curve|bow",
+    "Fish curve|fish",
+    "Serpentine curve|serpentine",
+    "Cochleoid",
+    "Hyperbolic spiral|reciprocal spiral",
+    "Fermat's spiral|parabolic spiral|fermat spiral",
+    "Lituus",
+    "Spiral of Theodorus|theodorus spiral|square root spiral|pythagorean spiral|theodorus",
+    "Ulam spiral|prime spiral",
+    "Conical spiral|conical helix|conchospiral|conic helix",
+    "Spherical spiral|loxodrome|rhumb line|rhumb",
+    "Clelia curve|clelie|clelies|clelia",
+    "Slinky spiral|toroidal helix|toroidal spiral|coiled coil",
+    "Viviani's curve|viviani|viviani window",
+    "Twisted cubic",
+    "Semicubical parabola|neile parabola|cuspidal cubic|neiles parabola|semi cubical parabola",
+    "Tschirnhausen cubic|tschirnhaus|catalan trisectrix|l'hopital cubic",
+    "Trident curve|trident of newton|newton trident|parabola of descartes|trident",
+    "Watt's curve|watts curve|watt",
+    "Quadrifolium|four leaf clover|four leaved clover|four leaf rose",
+    "Trifolium|three leaved clover|three leaf clover|trefoil curve",
+    "Bifolium",
+    "Cayley's sextic|cayley sextic",
+    "Sextic curve|sextic",
+    "Atriphtaloid|atriphtothlassic curve",
+    "Syntractrix",
+    "Glissette",
+    "Caustic|catacaustic|diacaustic|caustic curve",
+    "Envelope",
+    "Orthoptic|isoptic",
+    "Pedal curve|pedal",
+    "Negative pedal curve|negative pedal",
+    "Orthotomic",
+    "Radial curve|radial",
+    "Inverse curve|inverse",
+    "Parallel curve|offset curve|parallel",
+    "Pursuit curve|curve of pursuit|dog curve|radiodrome|chase curve|pursuit",
+    "Horopter",
+    "Lévy C curve|levy c|levy|levy dragon|c curve",
+    "Blancmange curve|takagi|takagi curve|blancmange",
+    "De Rham curve|de rham",
+    "Gosper curve|flowsnake|peano gosper|gosper",
+    "Moore curve|moore",
+    "Z-order curve|morton curve|morton|lebesgue curve|z order",
+    "Minkowski sausage|quadratic koch curve",
+    "Osgood curve|osgood",
+    "Cantor function|devils staircase|cantor|cantor staircase",
+    "Minkowski question mark function|question mark|minkowski",
+    "Topologist's sine curve|topologists sine|warsaw circle",
+    "Curve of constant width|reuleaux triangle|reuleaux|constant width",
+    "Klein quartic",
+    "Fermat curve",
+    "Bring's curve|bring|brings",
+    "Edwards curve|edwards|twisted edwards curve",
+    "Montgomery curve|montgomery|curve25519",
+    "Koblitz curve|koblitz|secp256k1",
+    "Hyperelliptic curve|hyperelliptic",
+    "Modular curve|modular",
+    "Hermite curve|hermite spline|cubic hermite spline|hermite",
+    "Catmull-Rom spline|catmull rom",
+    "Hemihelix",
+    "Tendril perversion",
+    "Strange attractor",
+    "Hodograph",
+    "Rational curve|rational",
+    "Isochrone of Leibniz|leibniz isochrone",
+    "Isochrone of Varignon|varignon isochrone",
+    "Elastica|elastic curve",
+    "Gompertz curve|gompertz|gompertz function",
+    "Cauchy curve|lorentzian|cauchy|lorentzian curve",
+    "Sinc function|sinc|sinus cardinalis",
+    "Bessel function curve|bessel",
+    "Gudermannian curve|gudermannian",
+    "Planar curve|plane curve|planar",
+    "Space curve|skew curve|twisted curve|space",
+    "Torus knot",
+    "Figure-eight knot|listing knot",
+    "Roman surface|steiner surface|steiner roman|roman",
+    "Cross-cap|crosscap",
+    "Whitney umbrella|whitney|cayley umbrella",
+    "Dini's surface|dinis|dini",
+    "Enneper surface|enneper",
+    "Costa's surface|costa|costas",
+    "Scherk surface|scherk",
+    "Gyroid",
+    "Schwarz minimal surface|schwarz p surface|schwarz d surface|schwarz",
+    "Henneberg surface|henneberg",
+    "Bour's minimal surface|bour|bours",
+    "Catalan's minimal surface",
+    "Riemann's minimal surface|riemann minimal",
+    "Richmond surface|richmond",
+    "Chen-Gackstatter surface|chen gackstatter",
+    "Right conoid|conoid",
+    "Plücker's conoid|plucker|pluckers conoid",
+    "Wallis's conical edge|wallis conical edge|conical wedge",
+    "Regulus",
+    "Sphericon",
+    "Oloid",
+    "Dupin cyclide|cyclide|dupin|dupins cyclide",
+    "Breather surface|breather",
+    "Kuen surface|kuen|kuens",
+    "Seashell surface|seashell|conch|sea shell",
+    "Canal surface|channel surface|canal|pipe surface|channel",
+    "Clebsch surface|clebsch cubic|clebsch diagonal cubic|clebsch",
+    "Cayley's nodal cubic|cayley cubic|cayley surface",
+    "Cayley's ruled cubic|cayley ruled surface",
+    "Barth sextic",
+    "Barth decic",
+    "Kummer surface|kummer",
+    "K3 surface|k3",
+    "Enriques surface|enriques",
+    "Abelian surface|abelian",
+    "Del Pezzo surface|del pezzo",
+    "Veronese surface|veronese",
+    "Hirzebruch surface|hirzebruch",
+    "Fano surface|fano",
+    "Clifford torus|clifford|flat torus",
+    "Horn torus",
+    "Spindle torus",
+    "Supertoroid",
+    "Superquadric|superellipsoid",
+    "Morin surface|morin",
+    "Bolza surface|bolza",
+    "Macbeath surface|macbeath",
+    "Zoll surface|zoll",
+    "Tangent developable",
+    "Parabolic cylinder",
+    "Elliptic cylinder|elliptical cylinder",
+    "Hyperbolic cylinder",
+    "Alexander horned sphere|horned sphere|alexander",
+    "Loch Ness monster surface|loch ness monster|loch ness",
+    "Jacob's ladder surface|jacobs ladder|jacob ladder",
+    "Cantor tree surface|cantor tree",
+    "Togliatti surface|togliatti",
+    "Endrass surface|endrass octic|endrass",
+    "Bézier surface|bezier patch",
+    "Coons patch|coons",
+    "Tooth surface|tooth",
+    "Banchoff-Chmutov surface|chmutov surface|chmutov|banchoff-chmutov",
+    "Fermat cubic surface|fermat cubic",
+    "Homoeoid",
+    "Willmore surface|willmore",
+    "Tanglecube",
+    "Bohemian dome|bohemian",
+    "Handkerchief surface|handkerchief",
+    "Sine surface",
+    "Menn's surface|menn",
+    "Swallowtail surface|swallowtail|swallowtail catastrophe",
+    "Arcsine curve|arcsin|inverse sine",
+    "Arccosine curve|arccos|inverse cosine",
+    "Stadium",
+    "Conical frustum|frustum|truncated cone",
+    "Double torus|genus two surface|two holed torus|genus 2 surface",
+    "Lens",
+    "Vesica piscis|vesica",
+    "Quatrefoil",
+    "Talbot's curve|talbot",
+    "Dürer's curve|durer|durer's conchoid",
+    "Nodal cubic|nodal cubic curve",
+    "Mexican hat surface|sombrero|mexican hat|sombrero surface|ripple surface",
+    "Cotes's spiral|cotes",
+    "Poinsot's spirals|poinsot",
+    "Sinusoidal spiral",
+    "Galileo's spiral|galilean spiral",
+    "Astroidal ellipsoid",
+    "Hopf torus|hopf",
+    "Lawson surface|lawson",
+    "Equipotential surface|equipotential",
+    "Spherical cap|cap",
+    "Hyperbolic secant|sech",
+    "Rational normal curve",
+    "Isophote"
+  ],
+  "ambiguous": [
+    {
+      "text": "steiner",
+      "answers": ["roman-surface", "deltoid"]
+    },
+    {
+      "text": "fermat",
+      "answers": ["fermat-s-spiral", "fermat-curve", "fermat-cubic-surface"]
+    },
+    {
+      "text": "cayley",
+      "answers": ["cayley-s-sextic", "cayley-s-nodal-cubic", "cayley-s-ruled-cubic"]
+    },
+    {
+      "text": "arch",
+      "answers": ["catenary", "parabola"]
+    }
+  ],
+  "notes": "Ranked by school and popular use (judgement). Graphs of well-known functions count as curves. Fat Tail fact: https://en.wikipedia.org/wiki/Monkey_saddle and https://mathworld.wolfram.com/MonkeySaddle.html Near-neighbour warnings are fine: the pairs are short or look-alike names, both valid, and exact text always wins."
+}

@@ -1,0 +1,1814 @@
+{
+  "id": "business-school",
+  "slot": 5,
+  "text": "Name a university or business school.",
+  "label": "University",
+  "category": "Education",
+  "scope": "Any real university, college or business school; a school counts once with its parent.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 220,
+  "strip": {
+    "prefix": ["university of", "the university of"],
+    "suffix": ["university", "business school", "school of business", "school of management"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hamburger_University",
+    "https://thebestschools.org/magazine/mcdonalds-hamburger-university/"
+  ],
+  "answers": [
+    {
+      "display": "Harvard University",
+      "aliases": ["harvard business school", "hbs", "harvard", "harvard law school", "harvard law", "harvard college"],
+      "tier": "consensus"
+    },
+    {
+      "display": "University of Oxford",
+      "aliases": ["oxford", "oxford university", "oxon", "said business school", "said", "oxford said"],
+      "tier": "consensus"
+    },
+    {
+      "display": "University of Cambridge",
+      "aliases": ["cambridge", "cambridge university", "judge business school", "judge", "cambridge judge"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Stanford University",
+      "aliases": ["stanford gsb", "stanford graduate school of business", "gsb", "stanford"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Massachusetts Institute of Technology",
+      "aliases": ["mit", "mit sloan", "sloan", "sloan school of management"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Yale University",
+      "aliases": ["yale", "yale som", "yale school of management", "yale law school"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Wharton (University of Pennsylvania)",
+      "aliases": [
+        "wharton",
+        "the wharton school",
+        "wharton school",
+        "university of pennsylvania",
+        "upenn",
+        "penn",
+        "u penn",
+        "pennsylvania university"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "London School of Economics",
+      "aliases": ["lse", "london school of economics and political science"],
+      "tier": "crowded"
+    },
+    {
+      "display": "INSEAD",
+      "tier": "crowded"
+    },
+    {
+      "display": "Princeton University",
+      "aliases": ["princeton"],
+      "tier": "crowded"
+    },
+    {
+      "display": "London Business School",
+      "aliases": ["lbs"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Columbia University",
+      "aliases": ["columbia", "columbia business school", "cbs columbia"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of Chicago",
+      "aliases": ["chicago", "uchicago", "chicago booth", "booth", "booth school of business", "u of c"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Imperial College London",
+      "aliases": ["imperial", "imperial college", "icl", "imperial business school"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University College London",
+      "aliases": ["ucl"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of California, Berkeley",
+      "aliases": [
+        "berkeley",
+        "uc berkeley",
+        "cal",
+        "haas",
+        "haas school of business",
+        "university of california berkeley",
+        "california berkeley"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of California, Los Angeles",
+      "aliases": ["ucla", "anderson school of management", "ucla anderson", "california, los angeles"],
+      "tier": "offindex"
+    },
+    {
+      "display": "New York University",
+      "aliases": ["nyu", "nyu stern", "stern", "stern school of business", "new york"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cornell University",
+      "aliases": ["cornell", "johnson school"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dartmouth College",
+      "aliases": ["dartmouth", "tuck", "tuck school of business"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Brown University",
+      "aliases": ["brown"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Northwestern University",
+      "aliases": ["northwestern", "kellogg", "kellogg school of management"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Duke University",
+      "aliases": ["duke", "fuqua", "fuqua school of business"],
+      "tier": "offindex"
+    },
+    {
+      "display": "California Institute of Technology",
+      "aliases": ["caltech", "cal tech"],
+      "tier": "offindex"
+    },
+    {
+      "display": "HEC Paris",
+      "aliases": ["hec"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of Michigan",
+      "aliases": ["michigan", "umich", "ross", "ross school of business"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Carnegie Mellon University",
+      "aliases": ["carnegie mellon", "cmu", "tepper"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ETH Zurich",
+      "aliases": ["eth", "eth zürich", "swiss federal institute of technology"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of Toronto",
+      "aliases": ["toronto", "rotman", "uoft", "u of t"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of Edinburgh",
+      "aliases": ["edinburgh"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of Warwick",
+      "aliases": ["warwick", "warwick business school", "wbs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of Manchester",
+      "aliases": ["manchester", "manchester business school", "alliance manchester business school"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of St Andrews",
+      "aliases": ["st andrews", "saint andrews"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Johns Hopkins University",
+      "aliases": ["johns hopkins", "john hopkins", "jhu"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bocconi University",
+      "aliases": ["bocconi", "sda bocconi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of Virginia",
+      "aliases": ["virginia", "uva", "darden", "darden school of business"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Georgetown University",
+      "aliases": ["georgetown", "mcdonough"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of Notre Dame",
+      "aliases": ["notre dame"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of Texas at Austin",
+      "aliases": ["university of texas", "ut austin", "texas", "mccombs", "utexas", "texas at austin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of Southern California",
+      "aliases": ["usc", "southern california", "marshall school of business"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of North Carolina",
+      "aliases": ["unc", "north carolina", "unc chapel hill", "kenan flagler"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sorbonne University",
+      "aliases": ["sorbonne", "la sorbonne", "paris sorbonne"],
+      "tier": "offindex"
+    },
+    {
+      "display": "King's College London",
+      "aliases": ["kings college", "kings", "kcl", "king's college", "kings college london"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Durham University",
+      "aliases": ["durham"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of Bristol",
+      "aliases": ["bristol"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IMD",
+      "aliases": ["imd business school", "imd lausanne"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IESE Business School",
+      "aliases": ["iese"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tsinghua University",
+      "aliases": ["tsinghua"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Peking University",
+      "aliases": ["peking", "beijing university", "pku", "guanghua"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of Tokyo",
+      "aliases": ["tokyo", "todai"],
+      "tier": "offindex"
+    },
+    {
+      "display": "National University of Singapore",
+      "aliases": ["nus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Indian Institute of Management",
+      "aliases": ["iim", "iim ahmedabad", "iima", "iim bangalore", "iim calcutta"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Indian Institute of Technology",
+      "aliases": ["iit", "iit bombay", "iit delhi", "iit madras"],
+      "tier": "offindex"
+    },
+    {
+      "display": "University of Bath",
+      "aliases": ["bath"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Exeter",
+      "aliases": ["exeter"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of York",
+      "aliases": ["york"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Leeds",
+      "aliases": ["leeds"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Sheffield",
+      "aliases": ["sheffield"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Nottingham",
+      "aliases": ["nottingham", "uon"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Birmingham",
+      "aliases": ["birmingham"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Southampton",
+      "aliases": ["southampton", "soton"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Liverpool",
+      "aliases": ["liverpool"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Glasgow",
+      "aliases": ["glasgow"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Lancaster",
+      "aliases": ["lancaster", "lancaster university"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loughborough University",
+      "aliases": ["loughborough"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trinity College Dublin",
+      "aliases": ["trinity college", "tcd", "trinity dublin", "trinity"],
+      "tier": "edge"
+    },
+    {
+      "display": "University College Dublin",
+      "aliases": ["ucd", "smurfit", "smurfit business school"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cranfield University",
+      "aliases": ["cranfield"],
+      "tier": "edge"
+    },
+    {
+      "display": "City St George's, University of London",
+      "aliases": [
+        "city university",
+        "city university london",
+        "city st georges",
+        "bayes",
+        "bayes business school",
+        "cass",
+        "cass business school",
+        "city university of london"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "IE University",
+      "aliases": ["ie business school", "instituto de empresa"],
+      "tier": "edge"
+    },
+    {
+      "display": "ESADE",
+      "tier": "edge"
+    },
+    {
+      "display": "ESSEC",
+      "aliases": ["essec business school"],
+      "tier": "edge"
+    },
+    {
+      "display": "ESCP",
+      "aliases": ["escp business school", "escp europe"],
+      "tier": "edge"
+    },
+    {
+      "display": "INSA Lyon",
+      "aliases": ["insa"],
+      "tier": "edge"
+    },
+    {
+      "display": "École Polytechnique",
+      "aliases": ["polytechnique", "ecole polytechnique"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sciences Po",
+      "aliases": ["sciencespo", "science po"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of St. Gallen",
+      "aliases": ["st gallen", "hsg", "saint gallen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Copenhagen Business School",
+      "aliases": ["cbs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stockholm School of Economics",
+      "aliases": ["sse", "handels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rotterdam School of Management",
+      "aliases": ["rsm", "erasmus university", "erasmus", "erasmus rotterdam"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Amsterdam",
+      "aliases": ["amsterdam", "uva amsterdam"],
+      "tier": "edge"
+    },
+    {
+      "display": "WU Vienna",
+      "aliases": ["vienna university of economics and business", "wu wien"],
+      "tier": "edge"
+    },
+    {
+      "display": "Technical University of Munich",
+      "aliases": ["tum", "tu munich", "tu münchen"],
+      "tier": "edge"
+    },
+    {
+      "display": "LMU Munich",
+      "aliases": ["lmu", "ludwig maximilian university", "university of munich", "munich"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heidelberg University",
+      "aliases": ["heidelberg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Humboldt University of Berlin",
+      "aliases": ["humboldt", "humboldt university"],
+      "tier": "edge"
+    },
+    {
+      "display": "WHU",
+      "aliases": ["otto beisheim school of management", "whu otto beisheim"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frankfurt School of Finance & Management",
+      "aliases": ["frankfurt school"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Bologna",
+      "aliases": ["bologna"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sapienza University of Rome",
+      "aliases": ["sapienza", "la sapienza"],
+      "tier": "edge"
+    },
+    {
+      "display": "Delft University of Technology",
+      "aliases": ["tu delft", "delft"],
+      "tier": "edge"
+    },
+    {
+      "display": "KU Leuven",
+      "aliases": ["leuven", "university of leuven"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Copenhagen",
+      "aliases": ["copenhagen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Uppsala University",
+      "aliases": ["uppsala"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Zurich",
+      "aliases": ["zurich", "uzh"],
+      "tier": "edge"
+    },
+    {
+      "display": "EPFL",
+      "aliases": ["ecole polytechnique federale de lausanne"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Lausanne",
+      "aliases": ["lausanne", "hec lausanne"],
+      "tier": "edge"
+    },
+    {
+      "display": "Babson College",
+      "aliases": ["babson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boston University",
+      "aliases": ["bu", "questrom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boston College",
+      "aliases": ["bc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Purdue University",
+      "aliases": ["purdue", "krannert"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indiana University",
+      "aliases": ["indiana", "kelley", "kelley school of business"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ohio State University",
+      "aliases": ["ohio state", "osu", "the ohio state university"],
+      "tier": "edge"
+    },
+    {
+      "display": "Penn State University",
+      "aliases": ["penn state", "pennsylvania state university"],
+      "tier": "edge"
+    },
+    {
+      "display": "Michigan State University",
+      "aliases": ["michigan state", "msu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arizona State University",
+      "aliases": ["arizona state", "asu"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Washington",
+      "aliases": ["uw", "foster school of business"],
+      "tier": "edge"
+    },
+    {
+      "display": "Washington University in St. Louis",
+      "aliases": ["washington university", "wustl", "washu", "olin"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Wisconsin",
+      "aliases": ["wisconsin", "uw madison", "university of wisconsin madison"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Illinois",
+      "aliases": ["illinois", "uiuc"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Minnesota",
+      "aliases": ["minnesota", "carlson"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Florida",
+      "aliases": ["florida"],
+      "tier": "edge"
+    },
+    {
+      "display": "Florida State University",
+      "aliases": ["florida state", "fsu"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Miami",
+      "aliases": ["miami"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Arizona",
+      "aliases": ["arizona"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Colorado",
+      "aliases": ["colorado", "cu boulder"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Maryland",
+      "aliases": ["maryland"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Pittsburgh",
+      "aliases": ["pittsburgh", "pitt"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Iowa",
+      "aliases": ["iowa"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Georgia",
+      "aliases": ["uga"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Alabama",
+      "aliases": ["alabama"],
+      "tier": "edge"
+    },
+    {
+      "display": "Louisiana State University",
+      "aliases": ["lsu", "louisiana state"],
+      "tier": "edge"
+    },
+    {
+      "display": "Texas A&M University",
+      "aliases": ["texas a&m", "texas am", "tamu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vanderbilt University",
+      "aliases": ["vanderbilt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rice University",
+      "aliases": ["rice"],
+      "tier": "edge"
+    },
+    {
+      "display": "Emory University",
+      "aliases": ["emory", "goizueta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tufts University",
+      "aliases": ["tufts"],
+      "tier": "edge"
+    },
+    {
+      "display": "George Washington University",
+      "aliases": ["george washington", "gwu", "gw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Georgia Institute of Technology",
+      "aliases": ["georgia tech", "gatech"],
+      "tier": "edge"
+    },
+    {
+      "display": "Virginia Tech",
+      "tier": "edge"
+    },
+    {
+      "display": "Rutgers University",
+      "aliases": ["rutgers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Syracuse University",
+      "aliases": ["syracuse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fordham University",
+      "aliases": ["fordham", "gabelli"],
+      "tier": "edge"
+    },
+    {
+      "display": "Villanova University",
+      "aliases": ["villanova"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wake Forest University",
+      "aliases": ["wake forest"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brigham Young University",
+      "aliases": ["byu", "brigham young"],
+      "tier": "edge"
+    },
+    {
+      "display": "Baylor University",
+      "aliases": ["baylor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tulane University",
+      "aliases": ["tulane"],
+      "tier": "edge"
+    },
+    {
+      "display": "Howard University",
+      "aliases": ["howard"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bentley University",
+      "aliases": ["bentley"],
+      "tier": "edge"
+    },
+    {
+      "display": "Northeastern University",
+      "aliases": ["northeastern"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Phoenix",
+      "aliases": ["phoenix"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of British Columbia",
+      "aliases": ["ubc", "british columbia", "sauder"],
+      "tier": "edge"
+    },
+    {
+      "display": "McGill University",
+      "aliases": ["mcgill", "desautels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Queen's University",
+      "aliases": ["queens", "queens university", "smith school of business"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Waterloo",
+      "aliases": ["waterloo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Western University",
+      "aliases": ["ivey", "ivey business school", "university of western ontario", "western ontario", "western"],
+      "tier": "edge"
+    },
+    {
+      "display": "York University",
+      "aliases": ["schulich", "schulich school of business"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Melbourne",
+      "aliases": ["melbourne", "melbourne business school"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Sydney",
+      "aliases": ["sydney", "usyd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Australian National University",
+      "aliases": ["anu", "australian national"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of New South Wales",
+      "aliases": ["unsw", "new south wales", "agsm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monash University",
+      "aliases": ["monash"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Queensland",
+      "aliases": ["queensland", "uq"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Auckland",
+      "aliases": ["auckland"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Hong Kong",
+      "aliases": ["hku", "hong kong university", "hong kong"],
+      "tier": "edge"
+    },
+    {
+      "display": "CEIBS",
+      "aliases": ["china europe international business school"],
+      "tier": "edge"
+    },
+    {
+      "display": "HKUST",
+      "aliases": ["hong kong university of science and technology"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kyoto University",
+      "aliases": ["kyoto"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seoul National University",
+      "aliases": ["snu", "seoul national"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hebrew University of Jerusalem",
+      "aliases": ["hebrew university"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Cape Town",
+      "aliases": ["uct", "cape town"],
+      "tier": "edge"
+    },
+    {
+      "display": "Open University",
+      "tier": "edge"
+    },
+    {
+      "display": "Oxford Brookes University",
+      "aliases": ["brookes", "oxford brookes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Juilliard",
+      "aliases": ["juilliard school"],
+      "tier": "edge"
+    },
+    {
+      "display": "Queen Mary University of London",
+      "aliases": ["queen mary", "qmul"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Sussex",
+      "aliases": ["sussex"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Surrey",
+      "aliases": ["surrey"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Reading",
+      "aliases": ["reading", "henley business school", "henley"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Leicester",
+      "aliases": ["leicester"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Kent",
+      "aliases": ["kent"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Aberdeen",
+      "aliases": ["aberdeen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cardiff University",
+      "aliases": ["cardiff"],
+      "tier": "edge"
+    },
+    {
+      "display": "Newcastle University",
+      "aliases": ["newcastle"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Vienna",
+      "aliases": ["vienna"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Oslo",
+      "aliases": ["oslo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moscow State University",
+      "aliases": ["msu moscow", "lomonosov", "moscow state"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Delhi",
+      "aliases": ["delhi university", "delhi", "du"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Mumbai",
+      "aliases": ["mumbai", "bombay university"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fudan University",
+      "aliases": ["fudan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yonsei University",
+      "aliases": ["yonsei"],
+      "tier": "edge"
+    },
+    {
+      "display": "KAIST",
+      "tier": "edge"
+    },
+    {
+      "display": "University of Massachusetts",
+      "aliases": ["umass", "massachusetts"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Connecticut",
+      "aliases": ["uconn", "connecticut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Temple University",
+      "aliases": ["temple", "fox school of business"],
+      "tier": "edge"
+    },
+    {
+      "display": "Auburn University",
+      "aliases": ["auburn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clemson University",
+      "aliases": ["clemson"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of South Carolina",
+      "aliases": ["south carolina"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Tennessee",
+      "aliases": ["tennessee"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Oklahoma",
+      "aliases": ["oklahoma"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Kansas",
+      "aliases": ["kansas"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Oregon",
+      "aliases": ["oregon"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Utah",
+      "aliases": ["utah"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Hawaii",
+      "aliases": ["hawaii"],
+      "tier": "edge"
+    },
+    {
+      "display": "San Diego State University",
+      "aliases": ["san diego state", "sdsu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Williams College",
+      "aliases": ["williams"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amherst College",
+      "aliases": ["amherst"],
+      "tier": "edge"
+    },
+    {
+      "display": "US Military Academy",
+      "aliases": ["west point"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Derby",
+      "aliases": ["derby"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Lincoln",
+      "aliases": ["lincoln"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Salford",
+      "aliases": ["salford"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Huddersfield",
+      "aliases": ["huddersfield"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bournemouth University",
+      "aliases": ["bournemouth"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leeds Beckett University",
+      "aliases": ["leeds beckett"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liverpool John Moores University",
+      "aliases": ["john moores", "liverpool john moores", "ljmu"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Hertfordshire",
+      "aliases": ["hertfordshire", "herts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Royal College of Art",
+      "aliases": ["rca"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central Saint Martins",
+      "aliases": ["ual", "university of the arts london", "central st martins"],
+      "tier": "edge"
+    },
+    {
+      "display": "University of Bradford",
+      "aliases": ["bradford"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oberlin College",
+      "aliases": ["oberlin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gonzaga University",
+      "aliases": ["gonzaga"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marquette University",
+      "aliases": ["marquette"],
+      "tier": "edge"
+    },
+    {
+      "display": "DePaul University",
+      "aliases": ["depaul"],
+      "tier": "edge"
+    },
+    {
+      "display": "Iowa State University",
+      "aliases": ["iowa state"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kansas State University",
+      "aliases": ["kansas state", "k state"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oklahoma State University",
+      "aliases": ["oklahoma state"],
+      "tier": "edge"
+    },
+    {
+      "display": "Texas Tech University",
+      "aliases": ["texas tech"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rhode Island School of Design",
+      "aliases": ["risd"],
+      "tier": "edge"
+    },
+    {
+      "display": "The New School",
+      "aliases": ["new school", "parsons", "parsons school of design"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wesleyan University",
+      "aliases": ["wesleyan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Colorado State University",
+      "aliases": ["colorado state"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cal Poly",
+      "aliases": ["california polytechnic", "cal poly slo"],
+      "tier": "edge"
+    },
+    {
+      "display": "California State University",
+      "aliases": ["cal state", "csu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Washington State University",
+      "aliases": ["washington state", "wsu"],
+      "tier": "edge"
+    },
+    {
+      "display": "William & Mary",
+      "aliases": ["william and mary", "college of william and mary"],
+      "tier": "edge"
+    },
+    {
+      "display": "West Virginia University",
+      "aliases": ["west virginia", "wvu"],
+      "tier": "edge"
+    },
+    {
+      "display": "North Carolina State University",
+      "aliases": ["nc state", "north carolina state"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rochester Institute of Technology",
+      "aliases": ["rit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hamburger University",
+      "aliases": ["hamburger"],
+      "tier": "fattail",
+      "fact": "McDonald's opened this school for its managers, and its graduates earn a degree in Hamburgerology."
+    }
+  ],
+  "tail": [
+    "SOAS|school of oriental and african studies",
+    "Royal Holloway|royal holloway university of london|rhul",
+    "University of East Anglia|uea|east anglia",
+    "University of Essex|essex",
+    "University of Strathclyde|strathclyde",
+    "Heriot-Watt University|heriot watt",
+    "University of Dundee|dundee",
+    "University of Stirling|stirling",
+    "Swansea University|swansea",
+    "Aberystwyth University|aberystwyth",
+    "Bangor University|bangor",
+    "Queen's University Belfast|qub|queens belfast|queen's belfast",
+    "Ulster University|ulster",
+    "Northumbria University|northumbria",
+    "University of Hull|hull",
+    "Coventry University|coventry",
+    "Aston University|aston",
+    "Brunel University|brunel",
+    "Keele University|keele",
+    "University of Portsmouth|portsmouth",
+    "University of Plymouth|plymouth",
+    "University of Brighton|brighton",
+    "Kingston University|kingston",
+    "University of Greenwich|greenwich",
+    "University of Westminster|westminster",
+    "Middlesex University|middlesex",
+    "London Metropolitan University|london met|london metropolitan",
+    "Manchester Metropolitan University|man met|mmu|manchester metropolitan",
+    "Sheffield Hallam University|sheffield hallam|hallam",
+    "Nottingham Trent University|nottingham trent|ntu nottingham",
+    "De Montfort University|de montfort|dmu",
+    "Ashridge|ashridge business school|hult|hult international business school",
+    "University of Galway|galway",
+    "University College Cork|ucc",
+    "University of Limerick|limerick",
+    "Dublin City University|dcu|dublin city",
+    "Maynooth University|maynooth",
+    "University of Buckingham|buckingham",
+    "Birkbeck|birkbeck university of london",
+    "Goldsmiths",
+    "EDHEC|edhec business school",
+    "EMLYON|emlyon business school",
+    "Grenoble Ecole de Management|grenoble",
+    "SKEMA|skema business school",
+    "Audencia|audencia business school",
+    "Paris Dauphine University|dauphine|paris dauphine",
+    "École Normale Supérieure|ens|ecole normale",
+    "Panthéon-Assas University|assas|pantheon assas",
+    "Toulouse School of Economics|tse|toulouse",
+    "University of Strasbourg|strasbourg",
+    "University of Montpellier|montpellier",
+    "University of Mannheim|mannheim",
+    "Goethe University Frankfurt|goethe university|university of frankfurt|frankfurt",
+    "University of Cologne|cologne|koln",
+    "University of Hamburg|hamburg",
+    "University of Bonn|bonn",
+    "University of Göttingen|gottingen",
+    "University of Freiburg|freiburg",
+    "University of Tübingen|tubingen",
+    "University of Münster|munster",
+    "RWTH Aachen|aachen|rwth",
+    "Free University of Berlin|fu berlin|freie universitat",
+    "University of Innsbruck|innsbruck",
+    "University of Geneva|geneva",
+    "University of Basel|basel",
+    "University of Bern|bern",
+    "Vlerick Business School|vlerick",
+    "Solvay Brussels School|solvay",
+    "Ghent University|ghent",
+    "Maastricht University|maastricht",
+    "Utrecht University|utrecht",
+    "Leiden University|leiden",
+    "Tilburg University|tilburg",
+    "University of Groningen|groningen",
+    "Vrije Universiteit Amsterdam|vu amsterdam",
+    "Nyenrode|nyenrode business university",
+    "Aarhus University|aarhus",
+    "BI Norwegian Business School|bi|bi norwegian",
+    "Norwegian School of Economics|nhh",
+    "Lund University|lund",
+    "Stockholm University|stockholm",
+    "Gothenburg University|gothenburg",
+    "Hanken School of Economics|hanken",
+    "Aalto University|aalto|helsinki school of economics",
+    "University of Helsinki|helsinki",
+    "University of Iceland",
+    "University of Salamanca|salamanca",
+    "Complutense University of Madrid|complutense",
+    "University of Barcelona|barcelona",
+    "Pompeu Fabra University|pompeu fabra|upf",
+    "University of Navarra|navarra",
+    "Nova School of Business and Economics|nova|nova sbe",
+    "Católica Lisbon|catolica",
+    "University of Coimbra|coimbra",
+    "University of Lisbon|lisbon",
+    "University of Porto|porto",
+    "University of Padua|padua",
+    "University of Milan|milan",
+    "Politecnico di Milano|polimi",
+    "LUISS|luiss guido carli",
+    "University of Pisa|pisa",
+    "University of Florence|florence",
+    "University of Turin|turin",
+    "University of Naples Federico II|naples|federico ii|naples federico ii",
+    "Charles University|charles university prague|charles",
+    "Jagiellonian University|jagiellonian",
+    "University of Warsaw|warsaw",
+    "Warsaw School of Economics|sgh",
+    "Kozminski University|kozminski",
+    "Corvinus University|corvinus",
+    "Central European University|ceu|central european",
+    "University of Athens|athens",
+    "University of Bucharest|bucharest",
+    "Sofia University|sofia",
+    "Belgrade University|belgrade",
+    "University of Ljubljana|ljubljana",
+    "University of Zagreb|zagreb",
+    "University of Tartu|tartu",
+    "University of Latvia",
+    "Vilnius University|vilnius",
+    "Saint Petersburg State University|st petersburg state|saint petersburg state",
+    "New Economic School",
+    "Higher School of Economics|hse",
+    "Kyiv School of Economics|kse",
+    "Boğaziçi University|bogazici",
+    "Koç University|koc",
+    "Bilkent University|bilkent",
+    "Sabancı University|sabanci|sabancı",
+    "Tel Aviv University|tel aviv",
+    "Technion",
+    "American University of Beirut|aub",
+    "King Saud University|king saud",
+    "KAUST",
+    "INCAE|incae business school",
+    "Cairo University|cairo",
+    "American University in Cairo|auc",
+    "Al-Azhar University|al azhar",
+    "University of al-Qarawiyyin|qarawiyyin|al karaouine|al-qarawiyyin",
+    "University of Tehran|tehran",
+    "University of Lagos|unilag|lagos",
+    "University of Ibadan|ibadan",
+    "University of Ghana|legon",
+    "University of Nairobi|nairobi",
+    "Strathmore University|strathmore",
+    "Makerere University|makerere",
+    "University of the Witwatersrand|wits|witwatersrand",
+    "Stellenbosch University|stellenbosch",
+    "University of Pretoria|pretoria|gibs|gordon institute of business science",
+    "Lagos Business School",
+    "Indian School of Business|isb",
+    "Anna University|anna",
+    "Jawaharlal Nehru University|jnu|jawaharlal nehru",
+    "Indian Institute of Science|iisc",
+    "XLRI",
+    "BITS Pilani|bits",
+    "Amity University|amity",
+    "SP Jain|sp jain school of global management|spjimr",
+    "University of Karachi|karachi",
+    "Lahore University of Management Sciences|lums",
+    "University of Dhaka|dhaka",
+    "University of Colombo|colombo",
+    "Tribhuvan University|tribhuvan",
+    "Shanghai Jiao Tong University|shanghai jiao tong|sjtu|jiao tong|antai",
+    "Zhejiang University|zhejiang",
+    "Nanjing University|nanjing",
+    "Renmin University|renmin",
+    "Cheung Kong Graduate School of Business|ckgsb|cheung kong",
+    "Chinese University of Hong Kong|cuhk",
+    "City University of Hong Kong|cityu",
+    "Nanyang Technological University|ntu|nanyang|nanyang business school|nanyang technological",
+    "Singapore Management University|smu|singapore management",
+    "National Taiwan University|ntu taiwan|national taiwan",
+    "Waseda University|waseda",
+    "Keio University|keio",
+    "Hitotsubashi University|hitotsubashi",
+    "Osaka University|osaka",
+    "Korea University",
+    "University of Malaya|malaya",
+    "Chulalongkorn University|chulalongkorn|chula|sasin",
+    "University of Indonesia",
+    "University of the Philippines",
+    "Asian Institute of Management|aim",
+    "Macquarie University|macquarie",
+    "University of Adelaide|adelaide",
+    "University of Western Australia|uwa|western australia",
+    "RMIT University|rmit",
+    "Deakin University|deakin",
+    "La Trobe University|la trobe",
+    "Griffith University|griffith",
+    "Queensland University of Technology|qut",
+    "University of Technology Sydney|uts|technology sydney",
+    "University of Otago|otago",
+    "Victoria University of Wellington|victoria university|wellington",
+    "University of Canterbury|canterbury",
+    "University of Alberta|alberta",
+    "University of Calgary|calgary|haskayne",
+    "Simon Fraser University|simon fraser|sfu",
+    "Université de Montréal|montreal|university of montreal|hec montreal",
+    "Concordia University|concordia|john molson",
+    "Dalhousie University|dalhousie",
+    "McMaster University|mcmaster",
+    "University of Ottawa|ottawa",
+    "UNAM|national autonomous university of mexico",
+    "Tecnológico de Monterrey|tec de monterrey|monterrey tech|egade",
+    "ITAM",
+    "IPADE|ipade business school",
+    "University of São Paulo|usp|sao paulo",
+    "Fundação Getulio Vargas|fgv",
+    "Insper",
+    "University of Buenos Aires|uba|buenos aires",
+    "Torcuato di Tella University|di tella|torcuato di tella",
+    "University of Chile",
+    "Pontifical Catholic University of Chile",
+    "University of the Andes|los andes|uniandes|andes",
+    "University of the West Indies|uwi|west indies",
+    "University of Havana|havana",
+    "National University of San Marcos|san marcos",
+    "Universidad ESAN|esan",
+    "University of California, San Diego|ucsd|uc san diego|rady|california, san diego",
+    "University of California, Davis|uc davis|california, davis",
+    "University of California, Irvine|uc irvine|uci|california, irvine",
+    "University of California, Santa Barbara|ucsb|uc santa barbara|california, santa barbara",
+    "University of Rochester|rochester|simon business school",
+    "Case Western Reserve University|case western|weatherhead|case western reserve",
+    "Lehigh University|lehigh",
+    "Rensselaer Polytechnic Institute|rpi|rensselaer",
+    "Worcester Polytechnic Institute|wpi",
+    "Stevens Institute of Technology|stevens",
+    "Brandeis University|brandeis",
+    "Drexel University|drexel",
+    "Baruch College|baruch|zicklin",
+    "City University of New York|cuny",
+    "State University of New York|suny",
+    "Stony Brook University|stony brook",
+    "University at Buffalo|buffalo|suny buffalo",
+    "Pace University|pace",
+    "Hofstra University|hofstra",
+    "St. John's University|st johns",
+    "Seton Hall University|seton hall",
+    "American University",
+    "Georgia State University|georgia state",
+    "University of Kentucky|kentucky",
+    "University of Mississippi|ole miss|mississippi",
+    "University of Arkansas|arkansas|walton college",
+    "University of Missouri|missouri|mizzou",
+    "University of Nebraska|nebraska",
+    "Oregon State University|oregon state",
+    "University of Nevada|unlv|nevada",
+    "University of Houston|houston",
+    "Texas Christian University|tcu|texas christian",
+    "Southern Methodist University|cox school of business|southern methodist",
+    "University of Central Florida|ucf|central florida",
+    "University of South Florida|usf|south florida",
+    "University of Cincinnati|cincinnati",
+    "University of Delaware|delaware",
+    "University of Vermont|vermont",
+    "University of New Hampshire|unh|new hampshire",
+    "University of Alaska|alaska",
+    "San Jose State University|san jose state",
+    "Pepperdine University|pepperdine",
+    "Santa Clara University|santa clara",
+    "University of San Francisco|san francisco",
+    "Claremont McKenna College|claremont|claremont mckenna|drucker school",
+    "Thunderbird School of Global Management|thunderbird",
+    "Swarthmore College|swarthmore",
+    "Wellesley College|wellesley",
+    "Smith College",
+    "Barnard College|barnard",
+    "Vassar College|vassar",
+    "Middlebury College|middlebury",
+    "Bowdoin College|bowdoin",
+    "Colgate University|colgate",
+    "Bucknell University|bucknell",
+    "Liberty University|liberty",
+    "DeVry University|devry",
+    "US Naval Academy|annapolis|naval academy",
+    "Berklee College of Music|berklee",
+    "Spelman College|spelman",
+    "Morehouse College|morehouse",
+    "Deep Springs College|deep springs",
+    "Bath Spa University|bath spa",
+    "Anglia Ruskin University|anglia ruskin|aru",
+    "University of Bedfordshire|bedfordshire",
+    "Teesside University|teesside",
+    "University of Sunderland|sunderland",
+    "University of the West of England|uwe|west of england|uwe bristol",
+    "Birmingham City University|bcu|birmingham city",
+    "Edinburgh Napier University|napier|edinburgh napier",
+    "Glasgow Caledonian University|glasgow caledonian",
+    "Robert Gordon University|robert gordon|rgu",
+    "University of Roehampton|roehampton",
+    "London South Bank University|south bank|lsbu|london south bank",
+    "University of East London|uel|east london",
+    "University of West London|uwl|west london",
+    "Harper Adams University|harper adams",
+    "Royal Agricultural University|cirencester",
+    "Courtauld Institute of Art|courtauld",
+    "RADA|royal academy of dramatic art",
+    "University of Chester|chester",
+    "University of Gloucestershire|gloucestershire",
+    "University of Worcester|worcester",
+    "University of Winchester|winchester",
+    "University of Chichester|chichester",
+    "Canterbury Christ Church University|christ church canterbury",
+    "University of Staffordshire|staffordshire|staffordshire university",
+    "University of Wolverhampton|wolverhampton",
+    "University of Northampton|northampton",
+    "University of Suffolk|suffolk",
+    "University of Central Lancashire|central lancashire|uclan|lancashire|university of lancashire",
+    "University of Bolton|bolton",
+    "Royal Academy of Music",
+    "Royal College of Music",
+    "Regent's University London|regents|regents university",
+    "BPP University|bpp",
+    "University of Law",
+    "University of the West of Scotland|uws|west of scotland",
+    "University of the Highlands and Islands|uhi",
+    "Cardiff Metropolitan University|cardiff met|cardiff metropolitan",
+    "University of South Wales|south wales",
+    "Grinnell College|grinnell",
+    "Carleton College|carleton",
+    "Pomona College|pomona",
+    "Harvey Mudd College|harvey mudd",
+    "Haverford College|haverford",
+    "Bryn Mawr College|bryn mawr",
+    "Bates College|bates",
+    "Colby College|colby",
+    "Hamilton College|hamilton",
+    "Kenyon College|kenyon",
+    "Macalester College|macalester",
+    "Davidson College|davidson",
+    "Washington and Lee University|washington and lee|w&l",
+    "University of Richmond|richmond",
+    "Elon University|elon",
+    "University of Denver|denver",
+    "University of Dayton|dayton",
+    "Xavier University|xavier",
+    "Creighton University|creighton",
+    "Loyola University Chicago|loyola|loyola chicago",
+    "Loyola Marymount University|loyola marymount",
+    "Butler University|butler",
+    "Bradley University|bradley",
+    "Ball State University|ball state",
+    "Mississippi State University|mississippi state",
+    "University of North Texas|north texas|unt",
+    "University of Texas at Dallas|ut dallas|utd|texas at dallas",
+    "University of New Mexico|new mexico|unm",
+    "New Mexico State University|new mexico state",
+    "University of Idaho|idaho",
+    "University of Montana|montana",
+    "Montana State University|montana state",
+    "University of Wyoming|wyoming",
+    "University of North Dakota|north dakota",
+    "University of South Dakota|south dakota",
+    "University of Maine|maine",
+    "University of Rhode Island|rhode island|uri",
+    "Providence College|providence",
+    "Connecticut College",
+    "Cooper Union",
+    "Fashion Institute of Technology|fit",
+    "Pratt Institute|pratt",
+    "New York Institute of Technology|nyit",
+    "Sarah Lawrence College|sarah lawrence",
+    "Bard College|bard",
+    "Skidmore College|skidmore",
+    "Union College|union",
+    "Ithaca College|ithaca",
+    "Mount Holyoke College|mount holyoke",
+    "Trinity College Hartford|trinity hartford",
+    "College of the Holy Cross|holy cross",
+    "Colorado School of Mines|school of mines",
+    "Utah State University|utah state",
+    "Boise State University|boise state",
+    "Fresno State|california state university fresno",
+    "Long Beach State|cal state long beach|csulb",
+    "Cal State Fullerton|csuf|fullerton",
+    "Chapman University|chapman",
+    "Occidental College|occidental",
+    "Scripps College|scripps",
+    "Reed College|reed",
+    "Lewis & Clark College|lewis and clark",
+    "Portland State University|portland state",
+    "Western Washington University|western washington",
+    "Seattle University|seattle",
+    "Full Sail University|full sail",
+    "Embry-Riddle Aeronautical University|embry riddle",
+    "The Citadel|citadel",
+    "Virginia Military Institute|vmi",
+    "James Madison University|james madison|jmu",
+    "George Mason University|george mason|gmu",
+    "Old Dominion University|old dominion",
+    "Virginia Commonwealth University|vcu|virginia commonwealth",
+    "UNC Charlotte|charlotte|university of north carolina at charlotte",
+    "Appalachian State University|appalachian state|app state",
+    "East Carolina University|east carolina",
+    "Florida International University|fiu|florida international",
+    "Florida Atlantic University|fau|florida atlantic",
+    "Florida A&M University|florida a&m|famu",
+    "Hampton University|hampton",
+    "Tuskegee University|tuskegee",
+    "Fisk University|fisk",
+    "Grambling State University|grambling|grambling state",
+    "Wayne State University|wayne state",
+    "Western Michigan University|western michigan",
+    "Eastern Michigan University|eastern michigan",
+    "Central Michigan University|central michigan",
+    "Oakland University|oakland",
+    "Ohio University",
+    "Miami University|miami ohio|miami of ohio",
+    "Kent State University|kent state",
+    "Bowling Green State University|bowling green",
+    "University of Toledo|toledo",
+    "University of Akron|akron",
+    "US Air Force Academy|air force academy",
+    "Curtis Institute of Music|curtis",
+    "Gallaudet University|gallaudet",
+    "University of California, Merced|uc merced",
+    "University of California, Riverside|uc riverside|ucr",
+    "University of California, Santa Cruz|uc santa cruz|ucsc",
+    "Southern New Hampshire University|snhu|southern new hampshire",
+    "Western Governors University|wgu|western governors",
+    "Grand Canyon University|gcu|grand canyon",
+    "Illinois Institute of Technology|illinois tech|illinois institute of technology",
+    "University of Louisville|louisville",
+    "University of Memphis|memphis",
+    "University of San Diego|san diego",
+    "St. Olaf College|st olaf",
+    "Yeshiva University|yeshiva",
+    "Rockefeller University|rockefeller",
+    "Catholic University of America|catholic university",
+    "Adelphi University|adelphi",
+    "Bryant University|bryant",
+    "Fairfield University|fairfield",
+    "Quinnipiac University|quinnipiac",
+    "Saint Louis University|saint louis|st louis",
+    "Stetson University|stetson",
+    "Oral Roberts University|oral roberts",
+    "Bob Jones University|bob jones",
+    "Hillsdale College|hillsdale",
+    "Evergreen State College|evergreen",
+    "Emerson College|emerson",
+    "Suffolk University Boston",
+    "Culinary Institute of America",
+    "Université Laval|laval",
+    "UQAM",
+    "University of Manitoba|manitoba",
+    "University of Saskatchewan|saskatchewan|usask",
+    "University of Regina|regina",
+    "Memorial University of Newfoundland|memorial|memorial university",
+    "University of New Brunswick|new brunswick|unb",
+    "Carleton University",
+    "Toronto Metropolitan University|ryerson|tmu|toronto metropolitan|ryerson university",
+    "University of Guelph|guelph",
+    "Wilfrid Laurier University|laurier|wilfrid laurier",
+    "Brock University|brock",
+    "University of Victoria|victoria|uvic",
+    "Athabasca University|athabasca",
+    "Acadia University|acadia",
+    "Curtin University|curtin",
+    "University of Newcastle Australia|newcastle australia",
+    "University of Wollongong|wollongong",
+    "University of Tasmania|tasmania",
+    "Flinders University|flinders",
+    "Bond University|bond",
+    "James Cook University|james cook",
+    "Western Sydney University|western sydney",
+    "Swinburne University of Technology|swinburne",
+    "University of South Australia|unisa|south australia",
+    "Massey University|massey",
+    "University of Waikato|waikato",
+    "Lincoln University New Zealand|lincoln nz",
+    "Auckland University of Technology|aut",
+    "Tokyo Institute of Technology|tokyo tech|institute of science tokyo",
+    "Nagoya University|nagoya",
+    "Tohoku University|tohoku",
+    "Hokkaido University|hokkaido",
+    "Sophia University|sophia",
+    "Sungkyunkwan University|sungkyunkwan|skku",
+    "Hanyang University|hanyang",
+    "POSTECH",
+    "Ewha Womans University|ewha",
+    "Sun Yat-sen University|sun yat sen",
+    "Wuhan University|wuhan",
+    "Tongji University|tongji",
+    "Harbin Institute of Technology|harbin",
+    "University of Science and Technology of China|ustc",
+    "Xiamen University|xiamen",
+    "Hong Kong Polytechnic University|polyu|hong kong polytechnic",
+    "National Chengchi University|chengchi",
+    "Mahidol University|mahidol",
+    "Thammasat University|thammasat",
+    "Bandung Institute of Technology|itb|bandung",
+    "Gadjah Mada University|gadjah mada|ugm",
+    "Ateneo de Manila University|ateneo",
+    "De La Salle University|de la salle",
+    "Universiti Sains Malaysia|usm",
+    "Banaras Hindu University|bhu|banaras",
+    "Aligarh Muslim University|aligarh|amu",
+    "Jadavpur University|jadavpur",
+    "University of Calcutta|calcutta|kolkata",
+    "Symbiosis",
+    "Manipal",
+    "Ashoka University|ashoka",
+    "National Institute of Technology|nit",
+    "AIIMS",
+    "University of Pune|pune",
+    "Osmania University|osmania",
+    "Aga Khan University|aga khan",
+    "Quaid-i-Azam University|quaid i azam",
+    "University of the Punjab|punjab",
+    "BUET",
+    "Nalanda University|nalanda",
+    "Istanbul University|istanbul",
+    "Middle East Technical University|metu",
+    "Weizmann Institute|weizmann",
+    "Bar-Ilan University|bar ilan",
+    "Ben-Gurion University|ben gurion",
+    "Khalifa University|khalifa",
+    "Qatar University",
+    "Sharif University of Technology|sharif",
+    "Ain Shams University|ain shams",
+    "Addis Ababa University|addis ababa",
+    "University of Johannesburg|johannesburg|uj",
+    "University of KwaZulu-Natal|ukzn|kwazulu natal",
+    "Rhodes University|rhodes",
+    "UNISA South Africa|university of south africa",
+    "Obafemi Awolowo University|obafemi awolowo|oau",
+    "Ahmadu Bello University|ahmadu bello|abu",
+    "University of Nigeria Nsukka|unn",
+    "Covenant University|covenant",
+    "Kenyatta University|kenyatta",
+    "Ashesi University|ashesi",
+    "KTH Royal Institute of Technology|kth",
+    "Chalmers University of Technology|chalmers",
+    "Karolinska Institute|karolinska",
+    "Technical University of Denmark|dtu",
+    "University of Bergen|bergen",
+    "NTNU",
+    "Radboud University|radboud|nijmegen",
+    "Eindhoven University of Technology|eindhoven|tu eindhoven",
+    "University of Twente|twente",
+    "Wageningen University|wageningen",
+    "Vrije Universiteit Brussel|vub",
+    "Université libre de Bruxelles|ulb",
+    "University of Antwerp|antwerp",
+    "UCLouvain|louvain",
+    "University of Luxembourg",
+    "Karlsruhe Institute of Technology|kit|karlsruhe",
+    "TU Berlin|technical university of berlin",
+    "TU Dresden|dresden",
+    "University of Leipzig|leipzig",
+    "University of Stuttgart|stuttgart",
+    "TU Wien|vienna university of technology",
+    "University of Graz|graz",
+    "University of Salzburg|salzburg",
+    "CentraleSupélec|centrale",
+    "Mines Paris|mines",
+    "Sorbonne Nouvelle",
+    "NEOMA|neoma business school",
+    "KEDGE|kedge business school",
+    "Autonomous University of Madrid|autonoma de madrid|uam",
+    "University of Valencia|valencia",
+    "University of Seville|seville",
+    "University of Granada|granada",
+    "Ca' Foscari University of Venice|ca foscari|venice",
+    "University of Siena|siena",
+    "University of Malta",
+    "University of Cyprus",
+    "Aristotle University of Thessaloniki|aristotle university|thessaloniki",
+    "Babeș-Bolyai University|babes bolyai",
+    "Eötvös Loránd University|elte|budapest",
+    "Masaryk University|masaryk",
+    "University of Wrocław|wroclaw",
+    "Comenius University|comenius",
+    "MGIMO",
+    "Skolkovo",
+    "Bauman Moscow State Technical University|bauman",
+    "Novosibirsk State University|novosibirsk",
+    "Taras Shevchenko National University of Kyiv|taras shevchenko|kyiv university",
+    "University of Campinas|unicamp|campinas",
+    "PUC-Rio|puc rio",
+    "Federal University of Rio de Janeiro|ufrj",
+    "Universidad Javeriana|javeriana",
+    "National University of Colombia",
+    "University of Costa Rica",
+    "University of Puerto Rico",
+    "University of Córdoba|cordoba",
+    "Adolfo Ibáñez University|adolfo ibanez",
+    "Austral University|austral|iae business school",
+    "Pontifical Catholic University of Peru|pucp",
+    "University of Guadalajara|guadalajara",
+    "University of Guyana",
+    "Minerva University|minerva",
+    "University of the People",
+    "Singularity University|singularity"
+  ],
+  "ambiguous": [
+    {
+      "text": "washington",
+      "answers": ["university-of-washington", "washington-university-in-st-louis", "george-washington-university"]
+    },
+    {
+      "text": "london",
+      "answers": [
+        "london-school-of-economics",
+        "london-business-school",
+        "imperial-college-london",
+        "university-college-london"
+      ]
+    },
+    {
+      "text": "california",
+      "answers": [
+        "university-of-california-berkeley",
+        "university-of-california-los-angeles",
+        "university-of-southern-california",
+        "california-institute-of-technology"
+      ]
+    },
+    {
+      "text": "boston",
+      "answers": ["boston-university", "boston-college"]
+    }
+  ],
+  "notes": "Open list; a business school inside a university is an alias of the university. Near-neighbour warnings are pairs of different real schools, both listed, so each exact name wins. Jackpot checked: https://en.wikipedia.org/wiki/Hamburger_University and https://thebestschools.org/magazine/mcdonalds-hamburger-university/"
+}

@@ -1,0 +1,800 @@
+{
+  "id": "old-currency",
+  "slot": 3,
+  "text": "Name a currency that is no longer used.",
+  "label": "Old currency",
+  "category": "History",
+  "scope": "Any money no longer in use anywhere, ancient or modern. Replaced versions count.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 130,
+  "strip": {
+    "prefix": [],
+    "suffix": ["coin", "coins"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_historical_currencies",
+    "https://en.wikipedia.org/wiki/Kissi_penny"
+  ],
+  "answers": [
+    {
+      "display": "French franc",
+      "tier": "consensus",
+      "aliases": ["frf"]
+    },
+    {
+      "display": "Deutsche Mark",
+      "aliases": ["german mark", "deutschmark", "d mark", "dm", "dem", "mark"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Italian lira",
+      "aliases": ["lira", "itl", "italian lire", "lire"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Spanish peseta",
+      "aliases": ["peseta", "esp"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Greek drachma",
+      "aliases": ["drachma", "drachmae", "athenian drachma", "grd"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Dutch guilder",
+      "aliases": ["guilder", "gulden", "dutch florin", "nlg"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Austrian schilling",
+      "aliases": ["schilling", "ats"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Portuguese escudo",
+      "aliases": ["escudo", "pte"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Irish pound",
+      "aliases": ["punt", "irish punt", "iep"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Belgian franc",
+      "tier": "crowded",
+      "aliases": ["bef"]
+    },
+    {
+      "display": "Finnish markka",
+      "aliases": ["markka", "fim", "finnish mark"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shilling",
+      "aliases": ["british shilling", "bob", "english shilling", "old shilling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Farthing",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Halfpenny",
+      "aliases": ["ha'penny"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Guinea",
+      "aliases": ["gold guinea"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sixpence",
+      "aliases": ["tanner"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Denarius",
+      "aliases": ["roman denarius", "denarii"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sestertius",
+      "aliases": ["sesterce", "sestertii"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Doubloon",
+      "aliases": ["spanish doubloon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ducat",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Florin",
+      "tier": "offindex",
+      "aliases": ["two shilling", "british florin", "two bob"]
+    },
+    {
+      "display": "Crown coin",
+      "aliases": ["crown"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Estonian kroon",
+      "aliases": ["kroon", "eek"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Croatian kuna",
+      "aliases": ["kuna", "hrk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bulgarian lev",
+      "aliases": ["lev", "bgn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Latvian lats",
+      "aliases": ["lats", "lvl"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lithuanian litas",
+      "aliases": ["litas", "ltl"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Slovenian tolar",
+      "aliases": ["tolar", "sit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Slovak koruna",
+      "tier": "offindex",
+      "aliases": ["skk", "slovakian koruna", "slovak crown"]
+    },
+    {
+      "display": "Cypriot pound",
+      "aliases": ["cyprus pound", "cyp", "cypriot lira"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maltese lira",
+      "tier": "offindex",
+      "aliases": ["mtl", "maltese pound"]
+    },
+    {
+      "display": "Luxembourg franc",
+      "aliases": ["luxembourgish franc", "luf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "European Currency Unit",
+      "aliases": ["ecu", "xeu"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zimbabwean dollar",
+      "aliases": ["zim dollar", "zimbabwe dollar", "zwd", "zwl", "rtgs dollar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Soviet ruble",
+      "aliases": ["soviet rouble", "ussr ruble", "ussr rouble", "soviet union ruble"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Thaler",
+      "aliases": [
+        "taler",
+        "thalers",
+        "maria theresa thaler",
+        "reichsthaler",
+        "reichstaler",
+        "vereinsthaler",
+        "joachimsthaler"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shells",
+      "aliases": ["shell money", "cowrie", "cowry", "cowrie shell", "cowry shell", "seashell", "sea shells"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Salt",
+      "tier": "offindex",
+      "aliases": ["salt bars", "amole"]
+    },
+    {
+      "display": "Pieces of eight",
+      "aliases": ["piece of eight", "spanish dollar", "real de a ocho", "eight reales", "spanish silver dollar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Groat",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Aureus",
+      "aliases": ["roman aureus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Old penny",
+      "aliases": ["pre decimal penny", "predecimal", "pre decimal pence", "old pence"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sovereign",
+      "aliases": ["gold sovereign"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reichsmark",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Threepence",
+      "aliases": ["threepenny bit", "thruppence", "thrupenny bit", "thruppenny bit", "thrupenny"],
+      "tier": "edge"
+    },
+    {
+      "display": "East German mark",
+      "aliases": ["ostmark", "ddr mark"],
+      "tier": "edge"
+    },
+    {
+      "display": "Papiermark",
+      "aliases": ["weimar mark"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rentenmark",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Yugoslav dinar",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Czechoslovak koruna",
+      "aliases": ["czechoslovakian crown", "czechoslovakian koruna"],
+      "tier": "edge"
+    },
+    {
+      "display": "Austro-Hungarian krone",
+      "aliases": ["austro hungarian crown", "korona"],
+      "tier": "edge"
+    },
+    {
+      "display": "Austro-Hungarian gulden",
+      "aliases": ["austrian gulden", "austrian florin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Venezuelan bolivar fuerte",
+      "aliases": ["bolivar fuerte", "old bolivar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cuban convertible peso",
+      "aliases": ["cuc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Netherlands Antillean guilder",
+      "aliases": ["antillean guilder", "ang"],
+      "tier": "edge"
+    },
+    {
+      "display": "Old Turkish lira",
+      "aliases": ["turkish old lira"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brazilian cruzeiro",
+      "aliases": ["cruzeiro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brazilian cruzado",
+      "aliases": ["cruzado"],
+      "tier": "edge"
+    },
+    {
+      "display": "Argentine austral",
+      "aliases": ["austral"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peruvian inti",
+      "aliases": ["inti", "peru inti"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ecuadorian sucre",
+      "aliases": ["sucre"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mexican old peso",
+      "aliases": ["old mexican peso"],
+      "tier": "edge"
+    },
+    {
+      "display": "Polish old zloty",
+      "aliases": ["old zloty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Israeli lira",
+      "aliases": ["israeli pound", "lirah", "israeli lirah"],
+      "tier": "edge"
+    },
+    {
+      "display": "Old Israeli shekel",
+      "aliases": ["old shekel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zairean zaire",
+      "aliases": ["zaire"],
+      "tier": "edge"
+    },
+    {
+      "display": "Solidus",
+      "aliases": ["bezant", "byzant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stater",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Obol",
+      "aliases": ["obolus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shekel of Tyre",
+      "aliases": ["biblical shekel", "ancient shekel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Talent",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Daric",
+      "aliases": ["persian daric"],
+      "tier": "edge"
+    },
+    {
+      "display": "Livre tournois",
+      "aliases": ["livre", "french livre"],
+      "tier": "edge"
+    },
+    {
+      "display": "Louis d'or",
+      "aliases": ["louis", "gold louis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ecu d'or",
+      "aliases": ["french ecu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sou",
+      "aliases": ["sol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rai stones",
+      "aliases": ["rai stone", "yap stone", "stone money", "rai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wampum",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Knife money",
+      "aliases": ["knife coin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spade money",
+      "aliases": ["spade coin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash coin",
+      "aliases": ["chinese cash", "cash"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tael",
+      "aliases": ["silver tael", "sycee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Continental currency",
+      "aliases": ["continental", "continental dollar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Confederate dollar",
+      "aliases": ["confederate states dollar", "confederate money"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cocoa beans",
+      "aliases": ["cacao beans", "cocoa", "cacao"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mon",
+      "aliases": ["japanese mon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ryo",
+      "aliases": ["koban", "oban"],
+      "tier": "edge"
+    },
+    {
+      "display": "Angel coin",
+      "aliases": ["angel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Noble",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Iron bars",
+      "aliases": ["iron bar", "iron spits"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tobacco notes",
+      "aliases": ["tobacco money", "tobacco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Squirrel pelts",
+      "aliases": ["fur money", "squirrel skins", "pelt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Manillas",
+      "aliases": ["manilla"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scrip",
+      "aliases": ["company scrip"],
+      "tier": "edge"
+    },
+    {
+      "display": "Half crown",
+      "aliases": ["half a crown"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ancient Egyptian deben",
+      "aliases": ["deben"],
+      "tier": "edge"
+    },
+    {
+      "display": "Assignat",
+      "aliases": ["assignats"],
+      "tier": "edge"
+    },
+    {
+      "display": "Napoleon coin",
+      "aliases": ["napoleon", "napoleon d'or", "gold napoleon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pfennig",
+      "aliases": ["german pfennig"],
+      "tier": "edge"
+    },
+    {
+      "display": "Australian pound",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gold mark",
+      "aliases": ["german gold mark"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kissi penny",
+      "aliases": ["kissi pennies", "kissi money"],
+      "tier": "fattail",
+      "fact": "A broken Kissi penny, an iron rod used in West Africa, was worthless until a ritual expert restored its soul."
+    }
+  ],
+  "tail": [
+    "Belarusian old ruble|old belarusian ruble",
+    "Old leone|sierra leonean old leone",
+    "Old ouguiya|mauritanian old ouguiya",
+    "Sudanese dinar",
+    "Old Ghanaian cedi|old cedi|second cedi|first cedi|ghanaian old cedi",
+    "Romanian old leu|old leu|rol",
+    "Russian old ruble|imperial ruble|tsarist ruble",
+    "Azerbaijani old manat|old manat",
+    "Turkmen old manat",
+    "Afghan old afghani",
+    "Surinamese guilder|suriname guilder",
+    "Malagasy franc",
+    "Afghan rupee",
+    "Angolan kwanza reajustado|kwanza reajustado",
+    "Mozambican escudo",
+    "Angolan escudo",
+    "Portuguese real|real portugues",
+    "Spanish real|real|reales",
+    "East African shilling|east african",
+    "Rhodesian dollar|rhodesia dollar",
+    "Rhodesian pound",
+    "Biafran pound|biafra pound",
+    "Katanga franc",
+    "Katanga cross",
+    "Manchukuo yuan",
+    "Japanese military yen|military yen|occupation money",
+    "Indochinese piastre|french indochina piastre|piastre",
+    "South Vietnamese dong",
+    "French Indian rupee",
+    "Portuguese Indian rupia|rupia",
+    "Gulf rupee|external rupee|persian gulf rupee",
+    "Straits dollar|straits settlements dollar",
+    "Malayan dollar|malaya and british borneo dollar",
+    "British West Indies dollar|bwi dollar",
+    "Newfoundland dollar",
+    "Hawaiian dollar|kala",
+    "Salvadoran colon|colon|el salvador colon",
+    "Chilean escudo",
+    "Bolivian peso",
+    "Peruvian sol de oro|sol de oro",
+    "Chinese gold yuan|gold yuan",
+    "Texas dollar|republic of texas dollar",
+    "Danish rigsdaler|rigsdaler",
+    "Swedish riksdaler|riksdaler",
+    "Dutch rijksdaalder|rijksdaalder",
+    "Norwegian speciedaler|speciedaler",
+    "Scudo|papal scudo",
+    "Vatican lira",
+    "San Marino lira|sammarinese lira",
+    "Monegasque franc",
+    "Saar franc",
+    "Danzig gulden",
+    "Memel litas",
+    "Ostrubel",
+    "Fiume krone",
+    "Krajina dinar",
+    "Bosnian dinar",
+    "Greek phoenix|phoenix",
+    "Karbovanets|karbovanet|ukrainian karbovanets",
+    "Talonas",
+    "Latvian rublis",
+    "Grzywna",
+    "Perper",
+    "Pengo",
+    "Akce|asper",
+    "Genovino",
+    "Follis",
+    "Antoninianus",
+    "Dupondius",
+    "As coin|roman as|as",
+    "Tremissis",
+    "Sceat|sceatta",
+    "Tetradrachm",
+    "Mina|mna",
+    "Electrum stater|trite|hekte",
+    "Zuz",
+    "Prutah",
+    "Jiaozi|jiaozi notes",
+    "Ban liang",
+    "Ant nose coin|ant nose money",
+    "Playing card money|card money",
+    "Feather money|red feather money|feathers",
+    "Spesmilo",
+    "Stelo",
+    "Syli",
+    "Ekwele|ekuele",
+    "Half sovereign",
+    "Ottoman lira|turkish pound",
+    "Chinese fabi|fabi",
+    "Venezuelan bolivar soberano|bolivar soberano|sovereign bolivar",
+    "Brazilian cruzeiro novo|cruzeiro novo",
+    "Brazilian cruzeiro real|cruzeiro real",
+    "Brazilian cruzado novo|cruzado novo",
+    "Mil reis|brazilian mil reis",
+    "Argentine peso ley|peso ley",
+    "Argentine peso argentino|peso argentino",
+    "Argentine peso moneda nacional|peso moneda nacional|moneda nacional",
+    "Uruguayan nuevo peso|nuevo peso",
+    "Zimbabwean bond notes|bond notes|bond note|zimbabwe bond notes",
+    "New Zealand pound",
+    "South African pound",
+    "Canadian pound",
+    "Jamaican pound",
+    "Nigerian pound",
+    "Ghanaian pound|ghana pound",
+    "British West African pound|west african pound",
+    "Zambian pound",
+    "Zambian old kwacha|old zambian kwacha",
+    "Malawian pound",
+    "Fijian pound",
+    "Tongan pound",
+    "Bahamian pound",
+    "Bermudian pound",
+    "Libyan pound",
+    "Palestine pound|palestinian pound",
+    "Mali franc|malian franc",
+    "Moroccan franc",
+    "Algerian franc",
+    "Tunisian franc",
+    "Belgian Congo franc|congolese belgian franc",
+    "Guinea-Bissau peso",
+    "Old Mozambican metical|old metical",
+    "Old Sao Tome dobra|old dobra",
+    "Ugandan old shilling|old ugandan shilling",
+    "New zaire|nouveau zaire",
+    "South Yemeni dinar|south arabian dinar",
+    "Qatar and Dubai riyal|qatar dubai riyal",
+    "German East African rupie|rupie",
+    "East African rupee",
+    "Hyderabadi rupee",
+    "Burmese rupee",
+    "Old Korean won|korean empire won",
+    "Korean hwan|hwan",
+    "Korean yang",
+    "North Vietnamese dong",
+    "Croatian dinar",
+    "Estonian mark",
+    "Austrian krone|austrian crown",
+    "Moldovan cupon",
+    "Georgian kupon lari|kupon lari",
+    "Tajikistani ruble|tajik ruble|tajik rouble",
+    "Hungarian adopengo|adopengo",
+    "Paraguayan peso",
+    "Danish West Indian daler",
+    "Old Icelandic krona",
+    "Sardinian lira",
+    "Two Sicilies ducat",
+    "Kreuzer|kreutzer",
+    "Heller|haler",
+    "Groschen",
+    "Batzen",
+    "Pound Scots|scots pound",
+    "Merk|scottish merk",
+    "Bawbee",
+    "Denier",
+    "Moidore",
+    "Spanish escudo",
+    "Maravedi|maravedis",
+    "Zecchino|sequin|venetian ducat",
+    "Testoon|testone",
+    "Hyperpyron",
+    "Quinarius",
+    "Nummus",
+    "Siglos",
+    "Croeseid",
+    "Punch-marked coins|karshapana|punch marked",
+    "Gold dinar|islamic gold dinar",
+    "Mohur|gold mohur",
+    "Fanam",
+    "Pagoda coin|pagoda|star pagoda",
+    "Anna|indian anna",
+    "Stuiver",
+    "Duit|doit",
+    "Half cent|us half cent",
+    "Half dime",
+    "Three-cent nickel|three cent piece|three cent",
+    "Double eagle|gold double eagle|eagle",
+    "Trade dollar|us trade dollar",
+    "Greenback|demand note",
+    "Chervonets|soviet chervonets",
+    "Kerenki",
+    "Altyn",
+    "Denga",
+    "Tea bricks|tea brick|tea",
+    "Beaver pelts|beaver skins|beaver",
+    "Buckskins|deerskins|deerskin",
+    "Trade beads|beads|glass beads",
+    "Tabua|whale teeth|whale tooth",
+    "Koku|rice",
+    "Cigarettes|cigarette",
+    "Barley",
+    "Cattle|cows|cow|livestock|goats|camels",
+    "Old pound coin|round pound|round pound coin",
+    "Pound note|one pound note|1 pound note",
+    "Ten shilling note|ten bob note"
+  ],
+  "ambiguous": [
+    {
+      "text": "franc",
+      "answers": ["french-franc", "belgian-franc", "luxembourg-franc", "monegasque-franc"]
+    },
+    {
+      "text": "pound",
+      "answers": ["irish-pound", "cypriot-pound", "israeli-lira", "australian-pound"]
+    },
+    {
+      "text": "koruna",
+      "answers": ["slovak-koruna", "czechoslovak-koruna"]
+    },
+    {
+      "text": "dollar",
+      "answers": ["zimbabwean-dollar", "confederate-dollar", "rhodesian-dollar", "continental-currency"]
+    },
+    {
+      "text": "peso",
+      "answers": ["cuban-convertible-peso", "mexican-old-peso"]
+    },
+    {
+      "text": "ruble",
+      "answers": ["soviet-ruble", "russian-old-ruble", "belarusian-old-ruble"]
+    },
+    {
+      "text": "rouble",
+      "answers": ["soviet-ruble", "russian-old-ruble", "belarusian-old-ruble"]
+    },
+    {
+      "text": "dinar",
+      "answers": ["yugoslav-dinar", "bosnian-dinar", "krajina-dinar"]
+    },
+    {
+      "text": "shekel",
+      "answers": ["old-israeli-shekel", "shekel-of-tyre"]
+    },
+    {
+      "text": "gold",
+      "answers": ["doubloon", "guinea", "sovereign", "ducat"]
+    },
+    {
+      "text": "gold coin",
+      "answers": ["doubloon", "guinea", "sovereign", "ducat"]
+    },
+    {
+      "text": "silver",
+      "answers": ["pieces-of-eight", "thaler", "denarius", "shilling"]
+    },
+    {
+      "text": "silver coin",
+      "answers": ["pieces-of-eight", "thaler", "denarius", "shilling"]
+    },
+    {
+      "text": "roman",
+      "answers": ["denarius", "sestertius", "aureus"]
+    },
+    {
+      "text": "roman coin",
+      "answers": ["denarius", "sestertius", "aureus"]
+    }
+  ],
+  "notes": "Replaced currencies, obsolete coins and commodity money. 'Mark', 'lira', 'escudo', 'real' go to the best known. Bare franc, pound, peso, dollar ask which. Pre-decimal British coins count. Built from https://en.wikipedia.org/wiki/List_of_historical_currencies plus redenominations. Fat Tail: https://en.wikipedia.org/wiki/Kissi_penny and https://www.spurlock.illinois.edu/blog/p/featured-object-kissi/297"
+}

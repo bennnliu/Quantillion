@@ -1,0 +1,1556 @@
+{
+  "id": "sql-keyword",
+  "slot": 6,
+  "text": "Name an SQL keyword or function.",
+  "label": "SQL keyword or function",
+  "category": "Code",
+  "scope": "Keywords, clauses, data types and functions of any common SQL dialect.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 160,
+  "strip": {
+    "prefix": [],
+    "suffix": ["function", "keyword", "statement", "clause", "command", "operator"]
+  },
+  "sources": [
+    "https://www.postgresql.org/docs/19/sql-keywords-appendix.html",
+    "https://www.wikipedia.org/wiki/Soundex"
+  ],
+  "notes": "Keywords checked against the PostgreSQL key words appendix, with common functions from SQL Server, MySQL and Oracle. Multiword clauses share an answer with their lead word (GROUP BY, LEFT JOIN). Jackpot: SOUNDEX, the SQL function built on a sound code patented in 1918: https://www.wikipedia.org/wiki/Soundex and https://cis.temple.edu/~giorgio/old/cis67s02/code/soundex/soundex.html Near-neighbour warnings are pairs of real, different names and are kept.",
+  "answers": [
+    {
+      "display": "SELECT",
+      "tier": "consensus",
+      "aliases": ["select from"]
+    },
+    {
+      "display": "FROM",
+      "tier": "consensus"
+    },
+    {
+      "display": "WHERE",
+      "tier": "consensus"
+    },
+    {
+      "display": "JOIN",
+      "tier": "consensus"
+    },
+    {
+      "display": "INSERT",
+      "aliases": ["insert into", "insert all", "insert overwrite"],
+      "tier": "consensus"
+    },
+    {
+      "display": "UPDATE",
+      "tier": "consensus",
+      "aliases": ["update set"]
+    },
+    {
+      "display": "DELETE",
+      "aliases": ["delete from"],
+      "tier": "consensus"
+    },
+    {
+      "display": "GROUP BY",
+      "aliases": ["group"],
+      "tier": "consensus"
+    },
+    {
+      "display": "ORDER BY",
+      "aliases": ["order"],
+      "tier": "consensus"
+    },
+    {
+      "display": "COUNT",
+      "tier": "consensus"
+    },
+    {
+      "display": "HAVING",
+      "tier": "crowded"
+    },
+    {
+      "display": "COALESCE",
+      "tier": "crowded"
+    },
+    {
+      "display": "UNION",
+      "aliases": ["union all"],
+      "tier": "crowded"
+    },
+    {
+      "display": "RANK",
+      "tier": "crowded"
+    },
+    {
+      "display": "PARTITION BY",
+      "aliases": ["partition", "over partition by"],
+      "tier": "crowded"
+    },
+    {
+      "display": "CASE",
+      "aliases": ["case when"],
+      "tier": "crowded"
+    },
+    {
+      "display": "DISTINCT",
+      "aliases": ["select distinct"],
+      "tier": "crowded"
+    },
+    {
+      "display": "DROP",
+      "aliases": ["drop table", "drop column", "drop database", "drop view", "drop index"],
+      "tier": "crowded"
+    },
+    {
+      "display": "AND",
+      "tier": "offindex"
+    },
+    {
+      "display": "OR",
+      "tier": "offindex"
+    },
+    {
+      "display": "NOT",
+      "tier": "offindex",
+      "aliases": ["not in", "not exists", "not like"]
+    },
+    {
+      "display": "IN",
+      "tier": "offindex"
+    },
+    {
+      "display": "LIKE",
+      "tier": "offindex"
+    },
+    {
+      "display": "BETWEEN",
+      "tier": "offindex"
+    },
+    {
+      "display": "IS NULL",
+      "aliases": ["is", "is not null", "is not"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NULL",
+      "tier": "offindex"
+    },
+    {
+      "display": "AS",
+      "tier": "offindex"
+    },
+    {
+      "display": "ON",
+      "tier": "offindex"
+    },
+    {
+      "display": "LIMIT",
+      "tier": "offindex"
+    },
+    {
+      "display": "TOP",
+      "tier": "offindex"
+    },
+    {
+      "display": "INNER JOIN",
+      "aliases": ["inner"],
+      "tier": "offindex"
+    },
+    {
+      "display": "LEFT JOIN",
+      "aliases": ["left", "left outer join"],
+      "tier": "offindex"
+    },
+    {
+      "display": "RIGHT JOIN",
+      "aliases": ["right", "right outer join"],
+      "tier": "offindex"
+    },
+    {
+      "display": "OUTER JOIN",
+      "aliases": ["outer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FULL JOIN",
+      "aliases": ["full", "full outer join"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CROSS JOIN",
+      "aliases": ["cross"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CREATE",
+      "aliases": ["create table", "create or replace"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ALTER",
+      "aliases": ["alter table", "alter column", "alter database"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TRUNCATE",
+      "aliases": ["truncate table"],
+      "tier": "offindex"
+    },
+    {
+      "display": "INTO",
+      "tier": "offindex"
+    },
+    {
+      "display": "VALUES",
+      "tier": "offindex"
+    },
+    {
+      "display": "SET",
+      "tier": "offindex"
+    },
+    {
+      "display": "EXISTS",
+      "tier": "offindex"
+    },
+    {
+      "display": "ALL",
+      "tier": "offindex"
+    },
+    {
+      "display": "ANY",
+      "tier": "offindex"
+    },
+    {
+      "display": "ASC",
+      "aliases": ["ascending"],
+      "tier": "offindex"
+    },
+    {
+      "display": "DESC",
+      "aliases": ["descending"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BY",
+      "tier": "offindex"
+    },
+    {
+      "display": "SUM",
+      "tier": "offindex"
+    },
+    {
+      "display": "AVG",
+      "aliases": ["average"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MIN",
+      "tier": "offindex",
+      "aliases": ["minimum"]
+    },
+    {
+      "display": "MAX",
+      "tier": "offindex",
+      "aliases": ["maximum"]
+    },
+    {
+      "display": "CONCAT",
+      "aliases": ["concatenate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SUBSTRING",
+      "aliases": ["substr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "UPPER",
+      "aliases": ["ucase"],
+      "tier": "offindex"
+    },
+    {
+      "display": "LOWER",
+      "aliases": ["lcase"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TRIM",
+      "tier": "offindex"
+    },
+    {
+      "display": "LENGTH",
+      "aliases": ["len"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ROUND",
+      "tier": "offindex"
+    },
+    {
+      "display": "CAST",
+      "tier": "offindex"
+    },
+    {
+      "display": "CONVERT",
+      "tier": "offindex"
+    },
+    {
+      "display": "NOW",
+      "tier": "offindex"
+    },
+    {
+      "display": "OVER",
+      "tier": "offindex"
+    },
+    {
+      "display": "ROW_NUMBER",
+      "tier": "offindex"
+    },
+    {
+      "display": "DENSE_RANK",
+      "tier": "offindex"
+    },
+    {
+      "display": "LEAD",
+      "tier": "offindex"
+    },
+    {
+      "display": "LAG",
+      "tier": "offindex"
+    },
+    {
+      "display": "WITH",
+      "aliases": ["cte", "common table expression"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PRIMARY KEY",
+      "aliases": ["primary"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FOREIGN KEY",
+      "aliases": ["foreign"],
+      "tier": "offindex"
+    },
+    {
+      "display": "INDEX",
+      "aliases": ["create index"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VIEW",
+      "aliases": ["create view"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TABLE",
+      "tier": "offindex"
+    },
+    {
+      "display": "DATABASE",
+      "aliases": ["create database"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GRANT",
+      "tier": "offindex"
+    },
+    {
+      "display": "REVOKE",
+      "tier": "offindex"
+    },
+    {
+      "display": "COMMIT",
+      "tier": "offindex"
+    },
+    {
+      "display": "ROLLBACK",
+      "tier": "offindex"
+    },
+    {
+      "display": "NULLIF",
+      "tier": "offindex"
+    },
+    {
+      "display": "IFNULL",
+      "tier": "offindex"
+    },
+    {
+      "display": "NVL",
+      "tier": "offindex"
+    },
+    {
+      "display": "REPLACE",
+      "tier": "offindex"
+    },
+    {
+      "display": "UNIQUE",
+      "tier": "offindex"
+    },
+    {
+      "display": "DEFAULT",
+      "tier": "offindex"
+    },
+    {
+      "display": "SCHEMA",
+      "tier": "offindex"
+    },
+    {
+      "display": "PROCEDURE",
+      "aliases": ["stored procedure"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FUNCTION",
+      "tier": "offindex"
+    },
+    {
+      "display": "BEGIN",
+      "aliases": ["begin transaction"],
+      "tier": "offindex"
+    },
+    {
+      "display": "END",
+      "tier": "offindex"
+    },
+    {
+      "display": "WHEN",
+      "tier": "offindex"
+    },
+    {
+      "display": "THEN",
+      "tier": "offindex"
+    },
+    {
+      "display": "ELSE",
+      "tier": "offindex"
+    },
+    {
+      "display": "IF",
+      "tier": "offindex"
+    },
+    {
+      "display": "EXEC",
+      "aliases": ["execute"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ABS",
+      "tier": "offindex"
+    },
+    {
+      "display": "YEAR",
+      "tier": "offindex"
+    },
+    {
+      "display": "MONTH",
+      "tier": "offindex"
+    },
+    {
+      "display": "DAY",
+      "tier": "offindex"
+    },
+    {
+      "display": "VARCHAR",
+      "tier": "offindex",
+      "aliases": ["varchar2", "character varying"]
+    },
+    {
+      "display": "INT",
+      "aliases": ["integer", "mediumint"],
+      "tier": "offindex"
+    },
+    {
+      "display": "DATE",
+      "tier": "offindex"
+    },
+    {
+      "display": "INTERSECT",
+      "tier": "edge"
+    },
+    {
+      "display": "EXCEPT",
+      "tier": "edge",
+      "aliases": ["except all"]
+    },
+    {
+      "display": "MINUS",
+      "tier": "edge"
+    },
+    {
+      "display": "OFFSET",
+      "tier": "edge"
+    },
+    {
+      "display": "FETCH",
+      "tier": "edge"
+    },
+    {
+      "display": "MERGE",
+      "tier": "edge"
+    },
+    {
+      "display": "UPSERT",
+      "tier": "edge"
+    },
+    {
+      "display": "ADD",
+      "tier": "edge",
+      "aliases": ["add column"]
+    },
+    {
+      "display": "COLUMN",
+      "tier": "edge"
+    },
+    {
+      "display": "CONSTRAINT",
+      "tier": "edge"
+    },
+    {
+      "display": "CHECK",
+      "tier": "edge"
+    },
+    {
+      "display": "REFERENCES",
+      "tier": "edge"
+    },
+    {
+      "display": "CASCADE",
+      "tier": "edge"
+    },
+    {
+      "display": "NOT NULL",
+      "tier": "edge"
+    },
+    {
+      "display": "AUTO_INCREMENT",
+      "tier": "edge"
+    },
+    {
+      "display": "IDENTITY",
+      "tier": "edge"
+    },
+    {
+      "display": "TRIGGER",
+      "tier": "edge"
+    },
+    {
+      "display": "CURSOR",
+      "tier": "edge"
+    },
+    {
+      "display": "DECLARE",
+      "tier": "edge"
+    },
+    {
+      "display": "TRANSACTION",
+      "tier": "edge"
+    },
+    {
+      "display": "SAVEPOINT",
+      "tier": "edge"
+    },
+    {
+      "display": "WHILE",
+      "tier": "edge"
+    },
+    {
+      "display": "EXPLAIN",
+      "tier": "edge"
+    },
+    {
+      "display": "DESCRIBE",
+      "tier": "edge"
+    },
+    {
+      "display": "SHOW",
+      "tier": "edge"
+    },
+    {
+      "display": "USE",
+      "tier": "edge"
+    },
+    {
+      "display": "ANALYZE",
+      "aliases": ["analyse"],
+      "tier": "edge"
+    },
+    {
+      "display": "VACUUM",
+      "tier": "edge"
+    },
+    {
+      "display": "NATURAL JOIN",
+      "aliases": ["natural"],
+      "tier": "edge"
+    },
+    {
+      "display": "SELF JOIN",
+      "aliases": ["self"],
+      "tier": "edge"
+    },
+    {
+      "display": "LATERAL",
+      "tier": "edge",
+      "aliases": ["lateral view"]
+    },
+    {
+      "display": "USING",
+      "tier": "edge"
+    },
+    {
+      "display": "QUALIFY",
+      "tier": "edge"
+    },
+    {
+      "display": "PIVOT",
+      "tier": "edge"
+    },
+    {
+      "display": "UNPIVOT",
+      "tier": "edge"
+    },
+    {
+      "display": "RECURSIVE",
+      "aliases": ["with recursive"],
+      "tier": "edge"
+    },
+    {
+      "display": "WINDOW",
+      "tier": "edge"
+    },
+    {
+      "display": "ROWS",
+      "tier": "edge",
+      "aliases": ["rows between"]
+    },
+    {
+      "display": "RANGE",
+      "tier": "edge"
+    },
+    {
+      "display": "PRECEDING",
+      "tier": "edge"
+    },
+    {
+      "display": "FOLLOWING",
+      "tier": "edge"
+    },
+    {
+      "display": "UNBOUNDED",
+      "tier": "edge"
+    },
+    {
+      "display": "CURRENT ROW",
+      "tier": "edge"
+    },
+    {
+      "display": "ROLLUP",
+      "tier": "edge"
+    },
+    {
+      "display": "CUBE",
+      "tier": "edge"
+    },
+    {
+      "display": "GROUPING SETS",
+      "tier": "edge"
+    },
+    {
+      "display": "NTILE",
+      "tier": "edge"
+    },
+    {
+      "display": "FIRST_VALUE",
+      "tier": "edge"
+    },
+    {
+      "display": "LAST_VALUE",
+      "tier": "edge"
+    },
+    {
+      "display": "PERCENT_RANK",
+      "tier": "edge"
+    },
+    {
+      "display": "CUME_DIST",
+      "tier": "edge"
+    },
+    {
+      "display": "PERCENTILE_CONT",
+      "tier": "edge"
+    },
+    {
+      "display": "MEDIAN",
+      "tier": "edge"
+    },
+    {
+      "display": "STDDEV",
+      "aliases": ["stdev"],
+      "tier": "edge"
+    },
+    {
+      "display": "VARIANCE",
+      "aliases": ["var"],
+      "tier": "edge"
+    },
+    {
+      "display": "CEILING",
+      "aliases": ["ceil"],
+      "tier": "edge"
+    },
+    {
+      "display": "FLOOR",
+      "tier": "edge"
+    },
+    {
+      "display": "MOD",
+      "aliases": ["modulo"],
+      "tier": "edge"
+    },
+    {
+      "display": "POWER",
+      "aliases": ["pow"],
+      "tier": "edge"
+    },
+    {
+      "display": "SQRT",
+      "tier": "edge"
+    },
+    {
+      "display": "EXP",
+      "tier": "edge"
+    },
+    {
+      "display": "LOG",
+      "aliases": ["ln"],
+      "tier": "edge"
+    },
+    {
+      "display": "SIGN",
+      "tier": "edge"
+    },
+    {
+      "display": "RANDOM",
+      "aliases": ["rand"],
+      "tier": "edge"
+    },
+    {
+      "display": "GETDATE",
+      "tier": "edge"
+    },
+    {
+      "display": "DATEADD",
+      "tier": "edge"
+    },
+    {
+      "display": "DATEDIFF",
+      "tier": "edge"
+    },
+    {
+      "display": "DATEPART",
+      "tier": "edge"
+    },
+    {
+      "display": "DATE_TRUNC",
+      "tier": "edge"
+    },
+    {
+      "display": "EXTRACT",
+      "tier": "edge"
+    },
+    {
+      "display": "CURRENT_DATE",
+      "aliases": ["curdate"],
+      "tier": "edge"
+    },
+    {
+      "display": "CURRENT_TIMESTAMP",
+      "tier": "edge"
+    },
+    {
+      "display": "LTRIM",
+      "tier": "edge"
+    },
+    {
+      "display": "RTRIM",
+      "tier": "edge"
+    },
+    {
+      "display": "LPAD",
+      "tier": "edge",
+      "aliases": ["left pad"]
+    },
+    {
+      "display": "RPAD",
+      "tier": "edge",
+      "aliases": ["right pad"]
+    },
+    {
+      "display": "CHARINDEX",
+      "tier": "edge"
+    },
+    {
+      "display": "INSTR",
+      "tier": "edge"
+    },
+    {
+      "display": "POSITION",
+      "tier": "edge"
+    },
+    {
+      "display": "STRING_AGG",
+      "tier": "edge"
+    },
+    {
+      "display": "GROUP_CONCAT",
+      "tier": "edge"
+    },
+    {
+      "display": "LISTAGG",
+      "tier": "edge"
+    },
+    {
+      "display": "ARRAY_AGG",
+      "tier": "edge"
+    },
+    {
+      "display": "DECODE",
+      "tier": "edge"
+    },
+    {
+      "display": "IIF",
+      "tier": "edge"
+    },
+    {
+      "display": "GREATEST",
+      "tier": "edge"
+    },
+    {
+      "display": "LEAST",
+      "tier": "edge"
+    },
+    {
+      "display": "ILIKE",
+      "tier": "edge"
+    },
+    {
+      "display": "CHAR",
+      "tier": "edge",
+      "aliases": ["character"]
+    },
+    {
+      "display": "TIMESTAMP",
+      "tier": "edge"
+    },
+    {
+      "display": "DECIMAL",
+      "tier": "edge"
+    },
+    {
+      "display": "BOOLEAN",
+      "tier": "edge",
+      "aliases": ["bool"]
+    },
+    {
+      "display": "TEXT",
+      "tier": "edge",
+      "aliases": ["longtext", "mediumtext", "tinytext", "ntext"]
+    },
+    {
+      "display": "FLOAT",
+      "tier": "edge"
+    },
+    {
+      "display": "RETURNING",
+      "tier": "edge"
+    },
+    {
+      "display": "TEMPORARY TABLE",
+      "aliases": ["temp", "temporary", "temp table"],
+      "tier": "edge"
+    },
+    {
+      "display": "MATERIALIZED VIEW",
+      "aliases": ["materialized"],
+      "tier": "edge"
+    },
+    {
+      "display": "FIRST",
+      "tier": "edge"
+    },
+    {
+      "display": "LAST",
+      "tier": "edge"
+    },
+    {
+      "display": "FOR",
+      "tier": "edge"
+    },
+    {
+      "display": "TRUE",
+      "tier": "edge"
+    },
+    {
+      "display": "FALSE",
+      "tier": "edge"
+    },
+    {
+      "display": "TIME",
+      "tier": "edge"
+    },
+    {
+      "display": "DATETIME",
+      "aliases": ["datetime2", "smalldatetime"],
+      "tier": "edge"
+    },
+    {
+      "display": "NUMERIC",
+      "aliases": ["number"],
+      "tier": "edge"
+    },
+    {
+      "display": "JSON",
+      "aliases": ["jsonb"],
+      "tier": "edge"
+    },
+    {
+      "display": "BIGINT",
+      "tier": "edge"
+    },
+    {
+      "display": "NVARCHAR",
+      "tier": "edge"
+    },
+    {
+      "display": "ENUM",
+      "tier": "edge"
+    },
+    {
+      "display": "USER",
+      "tier": "edge"
+    },
+    {
+      "display": "CALL",
+      "tier": "edge"
+    },
+    {
+      "display": "OPEN",
+      "tier": "edge"
+    },
+    {
+      "display": "CLOSE",
+      "tier": "edge"
+    },
+    {
+      "display": "REGEXP",
+      "aliases": ["regexp_like", "rlike"],
+      "tier": "edge"
+    },
+    {
+      "display": "SPACE",
+      "tier": "edge"
+    },
+    {
+      "display": "FORMAT",
+      "tier": "edge"
+    },
+    {
+      "display": "PRINT",
+      "tier": "edge"
+    },
+    {
+      "display": "LOOP",
+      "tier": "edge"
+    },
+    {
+      "display": "RETURN",
+      "tier": "edge"
+    },
+    {
+      "display": "GO",
+      "tier": "edge"
+    },
+    {
+      "display": "REVERSE",
+      "tier": "edge"
+    },
+    {
+      "display": "HOUR",
+      "tier": "edge"
+    },
+    {
+      "display": "MINUTE",
+      "tier": "edge"
+    },
+    {
+      "display": "SECOND",
+      "tier": "edge"
+    },
+    {
+      "display": "WEEK",
+      "tier": "edge"
+    },
+    {
+      "display": "QUARTER",
+      "tier": "edge"
+    },
+    {
+      "display": "SIN",
+      "tier": "edge"
+    },
+    {
+      "display": "COS",
+      "tier": "edge"
+    },
+    {
+      "display": "TAN",
+      "tier": "edge"
+    },
+    {
+      "display": "PI",
+      "tier": "edge"
+    },
+    {
+      "display": "ESCAPE",
+      "tier": "edge"
+    },
+    {
+      "display": "COLLATE",
+      "tier": "edge"
+    },
+    {
+      "display": "FILTER",
+      "tier": "edge"
+    },
+    {
+      "display": "LOCK",
+      "aliases": ["lock table"],
+      "tier": "edge"
+    },
+    {
+      "display": "COMMENT",
+      "tier": "edge"
+    },
+    {
+      "display": "COPY",
+      "tier": "edge"
+    },
+    {
+      "display": "BACKUP",
+      "tier": "edge"
+    },
+    {
+      "display": "RESTORE",
+      "tier": "edge"
+    },
+    {
+      "display": "KILL",
+      "tier": "edge"
+    },
+    {
+      "display": "TYPE",
+      "tier": "edge"
+    },
+    {
+      "display": "ROLE",
+      "aliases": ["create role"],
+      "tier": "edge"
+    },
+    {
+      "display": "SEQUENCE",
+      "tier": "edge"
+    },
+    {
+      "display": "UNNEST",
+      "tier": "edge"
+    },
+    {
+      "display": "TO_CHAR",
+      "tier": "edge"
+    },
+    {
+      "display": "TO_DATE",
+      "tier": "edge"
+    },
+    {
+      "display": "SYSDATE",
+      "tier": "edge"
+    },
+    {
+      "display": "ROWNUM",
+      "tier": "edge"
+    },
+    {
+      "display": "BLOB",
+      "tier": "edge"
+    },
+    {
+      "display": "DOUBLE",
+      "aliases": ["double precision"],
+      "tier": "edge"
+    },
+    {
+      "display": "ARRAY",
+      "tier": "edge"
+    },
+    {
+      "display": "TRY",
+      "aliases": ["try catch"],
+      "tier": "edge"
+    },
+    {
+      "display": "CATCH",
+      "tier": "edge"
+    },
+    {
+      "display": "OUTPUT",
+      "tier": "edge"
+    },
+    {
+      "display": "TRUNC",
+      "tier": "edge"
+    },
+    {
+      "display": "ISNUMERIC",
+      "tier": "edge"
+    },
+    {
+      "display": "ELSEIF",
+      "aliases": ["elsif"],
+      "tier": "edge"
+    },
+    {
+      "display": "STRING",
+      "tier": "edge"
+    },
+    {
+      "display": "UNSIGNED",
+      "tier": "edge"
+    },
+    {
+      "display": "INCLUDE",
+      "tier": "edge"
+    },
+    {
+      "display": "XOR",
+      "tier": "edge"
+    },
+    {
+      "display": "EXCEPTION",
+      "tier": "edge"
+    },
+    {
+      "display": "TO_TIMESTAMP",
+      "tier": "edge"
+    },
+    {
+      "display": "CONTAINS",
+      "tier": "edge"
+    },
+    {
+      "display": "PERCENT",
+      "tier": "edge"
+    },
+    {
+      "display": "ROW",
+      "tier": "edge"
+    },
+    {
+      "display": "SOUNDEX",
+      "tier": "fattail",
+      "fact": "SOUNDEX files names by sound, using a method patented back in 1918."
+    }
+  ],
+  "tail": [
+    "DIFFERENCE",
+    "REPEAT",
+    "REPLICATE",
+    "STUFF",
+    "TO_NUMBER",
+    "TRY_CAST",
+    "TRY_CONVERT",
+    "PARSE",
+    "INITCAP",
+    "ASCII",
+    "CHR",
+    "CHAR_LENGTH|character_length",
+    "OCTET_LENGTH",
+    "BIT_LENGTH",
+    "OVERLAY",
+    "TRANSLATE",
+    "SPLIT_PART",
+    "STRING_SPLIT",
+    "CONCAT_WS",
+    "QUOTENAME",
+    "PATINDEX",
+    "LOCATE",
+    "REGEXP_REPLACE",
+    "REGEXP_SUBSTR",
+    "REGEXP_MATCHES",
+    "SIMILAR TO|similar",
+    "ASIN",
+    "ACOS",
+    "ATAN",
+    "ATAN2",
+    "COT",
+    "DEGREES",
+    "RADIANS",
+    "LOG10",
+    "DIV",
+    "WIDTH_BUCKET",
+    "CORR",
+    "COVAR_POP",
+    "COVAR_SAMP",
+    "STDDEV_POP",
+    "STDDEV_SAMP",
+    "VAR_POP",
+    "VAR_SAMP",
+    "REGR_SLOPE",
+    "REGR_INTERCEPT",
+    "REGR_R2",
+    "PERCENTILE_DISC",
+    "MODE",
+    "NTH_VALUE",
+    "APPROX_COUNT_DISTINCT",
+    "COUNT_BIG",
+    "CHECKSUM",
+    "BIT_AND",
+    "BIT_OR",
+    "BOOL_AND",
+    "BOOL_OR",
+    "EVERY",
+    "JSON_VALUE",
+    "JSON_QUERY",
+    "JSON_TABLE",
+    "JSON_OBJECT",
+    "JSON_ARRAY",
+    "JSON_AGG",
+    "XMLAGG",
+    "GENERATE_SERIES",
+    "OPENJSON",
+    "APPLY|cross apply|outer apply",
+    "OPTION",
+    "NOLOCK",
+    "FOR UPDATE",
+    "SKIP LOCKED",
+    "NOWAIT",
+    "CONNECT BY|connect",
+    "START WITH",
+    "PRIOR",
+    "ROWID",
+    "DUAL",
+    "NEXTVAL",
+    "CURRVAL",
+    "SCOPE_IDENTITY",
+    "LAST_INSERT_ID",
+    "NEWID",
+    "UUID|gen_random_uuid|uniqueidentifier",
+    "SESSION_USER",
+    "CURRENT_USER",
+    "SYSTIMESTAMP",
+    "LOCALTIME",
+    "LOCALTIMESTAMP",
+    "CURRENT_TIME|curtime",
+    "UNIX_TIMESTAMP",
+    "FROM_UNIXTIME",
+    "DATE_FORMAT",
+    "DATE_SUB",
+    "DATENAME",
+    "EOMONTH",
+    "ADD_MONTHS",
+    "MONTHS_BETWEEN",
+    "LAST_DAY",
+    "AGE",
+    "STRFTIME",
+    "INTERVAL",
+    "OVERLAPS",
+    "TIMEZONE|at time zone",
+    "RAISERROR",
+    "THROW",
+    "RAISE",
+    "REPEAT UNTIL|until",
+    "ITERATE",
+    "LEAVE",
+    "CONTINUE",
+    "BREAK",
+    "GOTO",
+    "WAITFOR",
+    "DEALLOCATE",
+    "PREPARE",
+    "DO",
+    "DELIMITER",
+    "RENAME|rename table",
+    "LOAD DATA|load",
+    "BULK INSERT|bulk",
+    "IMPORT",
+    "EXPORT",
+    "REINDEX",
+    "CLUSTER",
+    "CHECKPOINT",
+    "REFRESH",
+    "ATTACH",
+    "DETACH",
+    "PRAGMA",
+    "SHUTDOWN",
+    "DENY",
+    "ENABLE",
+    "DISABLE",
+    "RESET",
+    "LISTEN",
+    "NOTIFY",
+    "DISCARD",
+    "TABLESAMPLE",
+    "CONFLICT|on conflict",
+    "DUPLICATE KEY|on duplicate key update",
+    "IGNORE|insert ignore",
+    "EXCLUDE",
+    "WITHIN GROUP|within",
+    "MATCH",
+    "MATCH_RECOGNIZE",
+    "PERIOD",
+    "DOMAIN",
+    "EXTENSION",
+    "TABLESPACE",
+    "PARTITION TABLE|partitioning",
+    "ENGINE",
+    "CHARSET|character set",
+    "CLOB",
+    "BINARY",
+    "VARBINARY",
+    "SMALLINT",
+    "TINYINT",
+    "REAL",
+    "MONEY|smallmoney",
+    "NCHAR",
+    "XML|for xml|for xml path",
+    "SERIAL|bigserial",
+    "BIT",
+    "SOME",
+    "UNKNOWN",
+    "SYNONYM",
+    "ASSERTION",
+    "GENERATED",
+    "ALWAYS",
+    "COMPUTED",
+    "CLUSTERED",
+    "NONCLUSTERED",
+    "FORCE",
+    "STRAIGHT_JOIN",
+    "HIGH_PRIORITY",
+    "SQL_CALC_FOUND_ROWS",
+    "INSERTED",
+    "DELETED",
+    "SAVE TRANSACTION",
+    "ISOLATION LEVEL|isolation",
+    "READ COMMITTED",
+    "SERIALIZABLE",
+    "AUTOCOMMIT",
+    "VALUE",
+    "ASOF JOIN|asof",
+    "SEMI JOIN",
+    "ANTI JOIN",
+    "STRPOS",
+    "FIND_IN_SET",
+    "FIELD",
+    "ELT",
+    "IFF",
+    "SAFE_CAST",
+    "ZEROIFNULL",
+    "NVL2",
+    "CBRT",
+    "DAYOFWEEK",
+    "WEEKDAY",
+    "WEEKOFYEAR",
+    "MAKEDATE|make_date",
+    "TIMESTAMPDIFF",
+    "TIMESTAMPADD",
+    "ISDATE",
+    "MODIFY",
+    "CHANGE",
+    "EXPLODE",
+    "FLATTEN",
+    "ARG_MAX",
+    "ARG_MIN",
+    "MAX_BY",
+    "MIN_BY",
+    "GEOMETRY",
+    "GEOGRAPHY",
+    "LONG",
+    "HASHBYTES",
+    "MD5",
+    "SHA1|sha",
+    "SHA2",
+    "COUNTIF",
+    "WITH TIES|ties",
+    "FREETEXT",
+    "ROWCOUNT",
+    "RECOMPILE",
+    "BYTEA",
+    "INET",
+    "CIDR",
+    "TSVECTOR",
+    "HSTORE",
+    "BFILE",
+    "RAW",
+    "STRUCT",
+    "MAP",
+    "SIGNED",
+    "ZEROFILL",
+    "VARYING",
+    "PRECISION",
+    "INSTEAD OF",
+    "BEFORE",
+    "AFTER",
+    "FOR EACH ROW|each row",
+    "NEW",
+    "OLD",
+    "GROUPING",
+    "GROUPING_ID",
+    "RATIO_TO_REPORT",
+    "ANY_VALUE",
+    "PERFORM",
+    "LANGUAGE",
+    "SQLSTATE",
+    "SQLCODE",
+    "HANDLER",
+    "EXIT",
+    "FOREACH",
+    "FORALL",
+    "BULK COLLECT",
+    "NOCOUNT|set nocount on",
+    "XACT_ABORT",
+    "STATISTICS|update statistics",
+    "DBCC",
+    "OBJECT_ID",
+    "DB_NAME",
+    "USER_NAME",
+    "HOST_NAME",
+    "VERSION",
+    "SLEEP|pg_sleep",
+    "BENCHMARK",
+    "LOAD_FILE",
+    "OUTFILE|into outfile",
+    "SAMPLE",
+    "UNLOGGED",
+    "INHERITS",
+    "VIRTUAL",
+    "STORED",
+    "HASH",
+    "CONCURRENTLY",
+    "OPTIMIZE|optimise|optimize table",
+    "REPAIR",
+    "FLUSH",
+    "SHARE",
+    "ONLY",
+    "NEXT",
+    "ABSOLUTE",
+    "RELATIVE",
+    "SCROLL",
+    "HOLD",
+    "DEFERRABLE",
+    "INITIALLY",
+    "DEFERRED",
+    "RESTRICT",
+    "NO ACTION",
+    "SET NULL",
+    "OWNER",
+    "AUTHORIZATION",
+    "PASSWORD",
+    "PUBLIC",
+    "PRIVILEGES",
+    "LOGIN",
+    "SUBSTRING_INDEX",
+    "DISTRIBUTE BY",
+    "SORT BY",
+    "CLUSTER BY",
+    "TRY_TO_NUMBER",
+    "CONVERT_TZ",
+    "CONVERT_TIMEZONE",
+    "GETUTCDATE",
+    "SYSDATETIME",
+    "DATEFROMPARTS",
+    "DATEDIFF_BIG",
+    "TIMEDIFF",
+    "PERIOD_DIFF",
+    "MONTHNAME",
+    "DAYNAME",
+    "DAYOFMONTH",
+    "DAYOFYEAR",
+    "TO_DAYS",
+    "STR_TO_DATE",
+    "TIME_FORMAT",
+    "FACTORIAL",
+    "SQUARE",
+    "LOG2",
+    "SINH",
+    "COSH",
+    "TANH",
+    "GCD",
+    "LCM",
+    "HEX",
+    "UNHEX",
+    "CRC32",
+    "COMPRESS",
+    "STR",
+    "CHOOSE",
+    "TRANSFORM",
+    "TRIM_ARRAY",
+    "ARRAY_LENGTH",
+    "CARDINALITY",
+    "COLLECT",
+    "JSON_EXTRACT",
+    "JSON_EXISTS",
+    "JSON_MODIFY",
+    "ISJSON",
+    "JSON_ARRAYAGG",
+    "JSON_OBJECTAGG",
+    "ROW_TO_JSON",
+    "JSON_BUILD_OBJECT",
+    "TO_JSON",
+    "GLOB",
+    "EXTERNAL",
+    "EVENT",
+    "MODEL",
+    "FLASHBACK",
+    "PURGE",
+    "NOCYCLE",
+    "LEVEL",
+    "SYS_CONNECT_BY_PATH",
+    "VSIZE",
+    "DUMP",
+    "NANVL",
+    "LNNVL",
+    "KEEP",
+    "ORDINALITY|with ordinality",
+    "NULLS FIRST|nulls last",
+    "RESPECT NULLS",
+    "IGNORE NULLS",
+    "FULLTEXT",
+    "SPATIAL",
+    "SQL_VARIANT",
+    "ROWVERSION",
+    "HIERARCHYID",
+    "TO_TSVECTOR",
+    "TO_TSQUERY",
+    "NATIONAL",
+    "GLOBAL",
+    "LOCAL",
+    "RELEASE",
+    "WORK",
+    "WITHOUT",
+    "SYMMETRIC",
+    "ASENSITIVE",
+    "INOUT",
+    "OUT",
+    "PARAMETER",
+    "MEMBER",
+    "MULTISET",
+    "REGR_COUNT",
+    "SESSION",
+    "SYSTEM_USER",
+    "CURRENT_ROLE"
+  ],
+  "ambiguous": [{ "text": "key", "answers": ["primary-key", "foreign-key"] }]
+}

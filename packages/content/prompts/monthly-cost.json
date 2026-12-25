@@ -1,0 +1,1001 @@
+{
+  "id": "monthly-cost",
+  "slot": 1,
+  "text": "Name something a household spends money on.",
+  "label": "Household spending",
+  "category": "Money",
+  "scope": "Any everyday or occasional household expense: bills, goods, services or treats.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 120,
+  "strip": {
+    "prefix": ["monthly", "weekly", "annual", "yearly", "new", "the", "paying for", "buying", "my"],
+    "suffix": [
+      "bill",
+      "bills",
+      "payment",
+      "payments",
+      "fee",
+      "fees",
+      "cost",
+      "costs",
+      "expense",
+      "expenses",
+      "subscription",
+      "subscriptions"
+    ]
+  },
+  "sources": [
+    "https://www.bls.gov/opub/reports/consumer-expenditures/2024/home.htm",
+    "https://www.aol.com/articles/tooth-fairy-left-behind-could-164246694.html"
+  ],
+  "answers": [
+    {
+      "display": "Rent",
+      "aliases": ["renting", "rent money"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Mortgage",
+      "aliases": ["home loan", "house payment"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Food",
+      "aliases": ["meals", "dinner", "breakfast", "food and drink"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Groceries",
+      "aliases": [
+        "grocery",
+        "grocery shopping",
+        "supermarket shopping",
+        "food shopping",
+        "weekly shop",
+        "milk",
+        "bread",
+        "eggs",
+        "meat",
+        "fruit",
+        "vegetables",
+        "fruit and vegetables",
+        "veg",
+        "cheese",
+        "tea",
+        "shopping",
+        "fish",
+        "chicken",
+        "supermarket",
+        "butter",
+        "cereal"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Electricity",
+      "aliases": ["electric", "power", "light", "lights", "electrics", "electrical"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Water",
+      "tier": "consensus"
+    },
+    {
+      "display": "Gas",
+      "aliases": ["natural gas", "heating gas"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Internet",
+      "aliases": ["wifi", "wi fi", "broadband", "internet service", "router", "fibre broadband"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Phone",
+      "aliases": [
+        "mobile",
+        "mobile phone",
+        "cell phone",
+        "cellphone",
+        "phone plan",
+        "mobile plan",
+        "cell",
+        "landline",
+        "home phone",
+        "iphone",
+        "telephone",
+        "smartphone",
+        "sim",
+        "cell service",
+        "phone contract",
+        "mobile data",
+        "data"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Insurance",
+      "aliases": [
+        "home insurance",
+        "house insurance",
+        "homeowners insurance",
+        "homeowner insurance",
+        "buildings insurance"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Utilities",
+      "aliases": [
+        "utility",
+        "bills",
+        "household bills",
+        "energy",
+        "gas and electric",
+        "gas and electricity",
+        "energy bills"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Car",
+      "aliases": [
+        "cars",
+        "vehicle",
+        "car loan",
+        "auto loan",
+        "car lease",
+        "car finance",
+        "automobile",
+        "new car",
+        "car purchase"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Petrol",
+      "aliases": ["gasoline", "fuel", "diesel", "gas for the car"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Car insurance",
+      "aliases": ["auto insurance", "motor insurance", "vehicle insurance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Health insurance",
+      "aliases": ["medical insurance", "private health insurance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Taxes",
+      "aliases": ["tax", "income tax", "national insurance", "social security", "taxation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Clothes",
+      "aliases": [
+        "clothing",
+        "apparel",
+        "clothes shopping",
+        "kids clothes",
+        "underwear",
+        "socks",
+        "coat",
+        "work clothes"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Streaming",
+      "aliases": [
+        "netflix",
+        "spotify",
+        "disney plus",
+        "streaming services",
+        "tv streaming",
+        "music streaming",
+        "hulu",
+        "hbo",
+        "hbo max",
+        "prime video",
+        "apple music",
+        "youtube premium",
+        "music"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Television",
+      "aliases": ["tv", "cable", "cable tv", "satellite tv", "sky tv", "sky"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Heating",
+      "aliases": ["heat", "heating oil", "oil"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Childcare",
+      "aliases": [
+        "child care",
+        "daycare",
+        "day care",
+        "nursery",
+        "babysitter",
+        "babysitting",
+        "nanny",
+        "babysitters",
+        "after school club",
+        "summer camp",
+        "kindergarten",
+        "preschool",
+        "creche"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "School",
+      "aliases": [
+        "school fees",
+        "tuition",
+        "education",
+        "college",
+        "university",
+        "university fees",
+        "college fund",
+        "school trips",
+        "courses",
+        "school books"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Entertainment",
+      "aliases": [
+        "fun",
+        "days out",
+        "day trips",
+        "theme parks",
+        "museum",
+        "nights out",
+        "night out",
+        "leisure",
+        "theatre",
+        "going out"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dining out",
+      "aliases": [
+        "eating out",
+        "restaurants",
+        "restaurant",
+        "takeout",
+        "take out",
+        "takeaway",
+        "take away",
+        "delivery food",
+        "food delivery",
+        "fast food",
+        "pizza",
+        "mcdonalds",
+        "uber eats",
+        "doordash",
+        "deliveroo",
+        "pub",
+        "bars"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Healthcare",
+      "aliases": [
+        "health care",
+        "medical",
+        "doctor",
+        "medical bills",
+        "doctors",
+        "health",
+        "hospital",
+        "hospital bills",
+        "copay",
+        "surgery",
+        "ambulance",
+        "physio",
+        "physiotherapy"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Medicine",
+      "aliases": [
+        "medication",
+        "medications",
+        "prescriptions",
+        "drugs",
+        "pharmacy",
+        "painkillers",
+        "contraception",
+        "birth control",
+        "prescription",
+        "first aid"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Holidays",
+      "aliases": [
+        "holiday",
+        "vacation",
+        "vacations",
+        "travel",
+        "trips",
+        "flights",
+        "hotels",
+        "hotel",
+        "plane tickets",
+        "airbnb",
+        "airfare"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Transport",
+      "aliases": [
+        "transportation",
+        "commuting",
+        "bus fare",
+        "train fare",
+        "public transport",
+        "fares",
+        "train tickets",
+        "bus pass",
+        "train",
+        "bus",
+        "subway",
+        "metro",
+        "train season ticket",
+        "season ticket"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Toiletries",
+      "aliases": [
+        "toiletry",
+        "personal care",
+        "soap",
+        "shampoo",
+        "toothpaste",
+        "deodorant",
+        "razors",
+        "toothbrush",
+        "sanitary products",
+        "tampons",
+        "pads",
+        "period products",
+        "hygiene products",
+        "sanitary pads",
+        "hygiene",
+        "sun cream",
+        "sunscreen"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pets",
+      "aliases": [
+        "pet",
+        "pet food",
+        "dog",
+        "cat",
+        "dog food",
+        "cat food",
+        "pet care",
+        "fish food",
+        "cat litter",
+        "pet supplies"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Furniture",
+      "aliases": [
+        "furnishings",
+        "sofa",
+        "couch",
+        "bed",
+        "mattress",
+        "table",
+        "chairs",
+        "chair",
+        "curtains",
+        "carpet",
+        "carpets",
+        "tables"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Council tax",
+      "aliases": ["property tax", "property taxes", "rates", "land tax"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Debt",
+      "aliases": [
+        "loan",
+        "loans",
+        "loan repayments",
+        "debt repayment",
+        "personal loan",
+        "payday loan",
+        "interest payments"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Savings",
+      "aliases": ["saving"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Subscriptions",
+      "aliases": ["subscription", "memberships and subscriptions", "membership", "club memberships", "amazon prime"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gym",
+      "aliases": ["gym membership", "fitness", "health club"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Charity",
+      "aliases": [
+        "donations",
+        "donation",
+        "charitable giving",
+        "tithe",
+        "church",
+        "charity donations",
+        "offering",
+        "tithes"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gifts",
+      "aliases": [
+        "gift",
+        "presents",
+        "present",
+        "birthday presents",
+        "christmas",
+        "christmas presents",
+        "birthdays",
+        "birthday",
+        "birthday gifts",
+        "holiday gifts",
+        "christmas gifts"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alcohol",
+      "aliases": ["beer", "wine", "booze", "drinks", "spirits", "whisky", "vodka", "gin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coffee",
+      "aliases": ["coffees", "takeaway coffee", "starbucks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trash collection",
+      "aliases": [
+        "trash",
+        "garbage",
+        "rubbish",
+        "bin collection",
+        "refuse collection",
+        "waste collection",
+        "bins",
+        "garbage disposal",
+        "garbage collection",
+        "recycling"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Toys",
+      "aliases": ["toy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Games",
+      "aliases": ["video games", "video game", "gaming", "board games", "xbox", "playstation", "games console"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Repairs",
+      "aliases": [
+        "home repairs",
+        "maintenance",
+        "home maintenance",
+        "house repairs",
+        "home improvement",
+        "diy",
+        "renovation",
+        "renovations",
+        "plumber",
+        "plumbing",
+        "electrician",
+        "roof",
+        "painting",
+        "paint",
+        "boiler",
+        "boiler service",
+        "boiler cover",
+        "roof repair",
+        "decorating",
+        "house maintenance",
+        "handyman",
+        "remodeling"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dentist",
+      "aliases": ["dental", "dental care", "dental insurance", "braces", "orthodontist"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Books",
+      "aliases": ["book", "kindle books", "audiobooks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shoes",
+      "aliases": ["shoe", "footwear"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Children",
+      "aliases": ["kids", "child", "children's activities"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Parking",
+      "aliases": ["parking tickets"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Life insurance",
+      "tier": "edge"
+    },
+    {
+      "display": "Pension",
+      "aliases": ["retirement", "retirement savings", "401k", "pension contributions", "ira", "isa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Snacks",
+      "aliases": ["snack", "sweets", "candy", "ice cream", "chocolate", "crisps", "chips", "cakes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Electronics",
+      "aliases": [
+        "gadgets",
+        "computer",
+        "laptop",
+        "tv set",
+        "technology",
+        "printer ink",
+        "tablet",
+        "headphones",
+        "computers",
+        "camera",
+        "ink"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Hobbies",
+      "aliases": ["hobby", "crafts", "arts and crafts", "fishing", "craft supplies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit card",
+      "aliases": ["credit cards", "credit card debt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Haircuts",
+      "aliases": ["haircut", "hairdresser", "barber", "hair", "hair salon", "salon", "hair products"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cigarettes",
+      "aliases": ["tobacco", "smoking", "vapes", "vaping", "cigars", "weed", "nicotine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cleaning supplies",
+      "aliases": [
+        "cleaning products",
+        "detergent",
+        "cleaning",
+        "bleach",
+        "dish soap",
+        "washing powder",
+        "laundry detergent",
+        "washing up liquid",
+        "sponges",
+        "bin bags",
+        "trash bags"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Sewerage",
+      "aliases": ["sewer", "sewage"],
+      "tier": "edge"
+    },
+    {
+      "display": "TV licence",
+      "aliases": ["television licence", "tv license", "bbc licence", "bbc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pet insurance",
+      "tier": "edge"
+    },
+    {
+      "display": "Student loan",
+      "aliases": ["student loans"],
+      "tier": "edge"
+    },
+    {
+      "display": "Investments",
+      "aliases": ["investing", "investment", "stocks", "shares", "crypto", "bitcoin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cosmetics",
+      "aliases": [
+        "makeup",
+        "make up",
+        "beauty products",
+        "skincare",
+        "beauty",
+        "perfume",
+        "beauty treatments",
+        "moisturiser"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Cleaner",
+      "aliases": ["maid", "housekeeper", "house cleaning", "cleaning service"],
+      "tier": "edge"
+    },
+    {
+      "display": "Appliances",
+      "aliases": [
+        "appliance",
+        "white goods",
+        "fridge",
+        "refrigerator",
+        "washing machine",
+        "dishwasher",
+        "microwave",
+        "oven",
+        "vacuum",
+        "vacuum cleaner",
+        "air conditioner",
+        "hoover",
+        "kettle",
+        "freezer",
+        "washer",
+        "dryer",
+        "domestic appliances"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Car repairs",
+      "aliases": [
+        "car maintenance",
+        "car repair",
+        "mechanic",
+        "car service",
+        "servicing",
+        "mot",
+        "car servicing",
+        "tyres",
+        "tires",
+        "oil change",
+        "garage"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Gardening",
+      "aliases": [
+        "garden",
+        "lawn care",
+        "gardener",
+        "lawn",
+        "garden supplies",
+        "seeds",
+        "lawn mower",
+        "compost",
+        "landscaping"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Newspapers",
+      "aliases": ["newspaper", "magazines", "magazine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Toilet paper",
+      "aliases": ["toilet roll", "loo roll", "tissues", "kitchen roll", "paper towels", "toilet tissue"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nappies",
+      "aliases": ["nappy", "diapers", "diaper"],
+      "tier": "edge"
+    },
+    {
+      "display": "Baby supplies",
+      "aliases": ["baby", "baby food", "baby formula", "formula"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sports",
+      "aliases": [
+        "sport",
+        "sports clubs",
+        "kids activities",
+        "activities",
+        "clubs",
+        "football season ticket",
+        "golf",
+        "golf club",
+        "swimming",
+        "dance classes",
+        "football"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Software",
+      "aliases": ["apps", "app", "cloud storage", "icloud"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pocket money",
+      "aliases": ["allowance", "kids allowance", "kids pocket money"],
+      "tier": "edge"
+    },
+    {
+      "display": "Child support",
+      "aliases": ["alimony", "maintenance payments"],
+      "tier": "edge"
+    },
+    {
+      "display": "Funeral",
+      "aliases": ["funerals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wedding",
+      "aliases": ["weddings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dry cleaning",
+      "aliases": ["laundry", "laundrette", "laundromat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plants",
+      "aliases": ["flowers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Batteries",
+      "aliases": ["battery"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vet",
+      "aliases": ["vet bills", "veterinary", "veterinarian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Glasses",
+      "aliases": ["eyeglasses", "contact lenses", "contacts", "optician", "eye care", "eye test", "sunglasses"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jewellery",
+      "aliases": ["jewelry"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lottery",
+      "aliases": ["lottery tickets", "gambling", "betting", "lottery ticket"],
+      "tier": "edge"
+    },
+    {
+      "display": "Movies",
+      "aliases": ["cinema", "movie tickets", "movie", "film", "films"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bicycle",
+      "aliases": ["bike"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stationery",
+      "aliases": ["school supplies", "pens", "paper", "office supplies"],
+      "tier": "edge"
+    },
+    {
+      "display": "School uniform",
+      "aliases": ["uniform", "school uniforms"],
+      "tier": "edge"
+    },
+    {
+      "display": "School lunches",
+      "aliases": ["lunch money", "lunches", "lunch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bedding",
+      "aliases": ["linen", "towels", "bed sheets", "sheets", "pillows", "blankets", "duvet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tools",
+      "aliases": ["hardware"],
+      "tier": "edge"
+    },
+    {
+      "display": "Therapy",
+      "aliases": ["therapist", "counselling", "counseling", "counsellor", "mental health"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vitamins",
+      "aliases": ["supplements"],
+      "tier": "edge"
+    },
+    {
+      "display": "Concerts",
+      "aliases": ["concert tickets", "tickets", "events"],
+      "tier": "edge"
+    },
+    {
+      "display": "Postage",
+      "aliases": ["stamps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moving",
+      "aliases": ["removals", "moving costs", "moving house", "movers", "removal company"],
+      "tier": "edge"
+    },
+    {
+      "display": "Party",
+      "aliases": ["parties", "birthday party", "halloween", "celebrations"],
+      "tier": "edge"
+    },
+    {
+      "display": "Road tax",
+      "aliases": ["vehicle tax", "car tax", "vehicle excise duty", "car registration", "registration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Legal fees",
+      "aliases": ["lawyer", "solicitor", "legal", "attorney", "divorce"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank charges",
+      "aliases": ["bank", "banking", "overdraft", "interest", "bank account", "interest charges", "overdraft charges"],
+      "tier": "edge"
+    },
+    {
+      "display": "Taxis",
+      "aliases": ["taxi", "uber", "cab", "cabs", "lyft", "rideshare"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tooth fairy",
+      "aliases": ["the tooth fairy", "toothfairy"],
+      "tier": "fattail",
+      "fact": "US parents paid an average of $5.01 a tooth in 2025, according to a dental insurer's yearly poll."
+    }
+  ],
+  "tail": [
+    "Decor|home decor|decorations|decoration|candles|pictures|rugs|ornaments",
+    "Fines|fine|speeding tickets",
+    "Accountant|accountant's fees|tax preparation",
+    "Lessons|music lessons|piano lessons|swimming lessons|tutoring|tutor|language lessons|dance lessons|lesson",
+    "Kitchenware|cookware|utensils|crockery|knives|plates|cutlery|pots and pans",
+    "Lightbulbs|light bulbs|light bulb|bulbs",
+    "Union dues|union|trade union|labor union|labour union",
+    "Emergencies|emergency fund|emergency",
+    "Tolls|toll|road tolls",
+    "Home security|alarm|security system|alarm system|burglar alarm|cctv|security camera|security cameras",
+    "HOA fees|hoa|service charge|strata|condo fees|maintenance charge|ground rent",
+    "Contents insurance|renters insurance|tenants insurance|renter's insurance",
+    "Travel insurance",
+    "Breakdown cover|aa membership|roadside assistance|aaa|aa|aaa membership|car breakdown cover",
+    "Firewood|wood|logs",
+    "Propane|bottled gas|lpg",
+    "Coal",
+    "Solar panels|solar",
+    "Water softener salt|salt",
+    "Pest control|exterminator",
+    "Window cleaning|window cleaner",
+    "Driving lessons",
+    "Christmas tree|christmas decorations",
+    "Nails|manicure|manicures",
+    "Massage|spa",
+    "Tattoos|tattoo",
+    "Storage|storage unit",
+    "Security deposit|deposit|rent deposit|down payment",
+    "Elder care|care home|nursing home|home care|elderly care|carer|caregiver",
+    "Camping",
+    "Boat",
+    "Caravan|rv",
+    "Art",
+    "Collectibles|collecting",
+    "Bottled water",
+    "Swimming pool|pool|pool maintenance|hot tub",
+    "EV charging|electric car charging|car charging|charging",
+    "Congestion charge|ulez",
+    "Extended warranty|warranty",
+    "Passports|passport|visa|visas",
+    "Remittances|family support|money to family|sending money home",
+    "Musical instruments|instruments|guitar|piano",
+    "Luggage|suitcase|suitcases",
+    "Dating|dates|date night",
+    "Septic tank",
+    "Water filters|water filter",
+    "Smoke alarms|smoke alarm|smoke detector",
+    "Car wash|car cleaning",
+    "Car seat|baby gear|pram|stroller|pushchair",
+    "Disability insurance|income protection",
+    "Allotment",
+    "Chimney sweep",
+    "Motorcycle|motorbike|scooter",
+    "Air conditioning|cooling|ac|aircon"
+  ],
+  "ambiguous": [
+    {
+      "text": "housing",
+      "answers": ["rent", "mortgage"]
+    },
+    {
+      "text": "house",
+      "answers": ["rent", "mortgage"]
+    },
+    {
+      "text": "home",
+      "answers": ["rent", "mortgage"]
+    }
+  ],
+  "notes": "Categories follow consumer expenditure surveys plus what players would type. Jackpot fact (Delta Dental poll, $5.01 in 2025): https://www.aol.com/articles/tooth-fairy-left-behind-could-164246694.html and https://www.dentistrytoday.com/?p=122702 . Tools and Tolls are distinct real items."
+}

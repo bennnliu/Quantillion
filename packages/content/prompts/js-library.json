@@ -1,0 +1,1931 @@
+{
+  "id": "js-library",
+  "slot": 6,
+  "text": "Name a JavaScript library or framework.",
+  "label": "JavaScript library",
+  "category": "Code",
+  "scope": "JavaScript or TypeScript libraries, frameworks, runtimes and tools. The .js ending is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 170,
+  "strip": {
+    "prefix": [],
+    "suffix": ["js", "library", "framework", ".js"]
+  },
+  "sources": [
+    "https://www.sciencealert.com/how-a-programmer-almost-broke-the-internet-by-deleting-11-lines-of-code",
+    "https://www.theregister.com/2016/03/23/npm_left_pad_chaos"
+  ],
+  "notes": "Built from general knowledge of the npm world; tiers are editorial. Runtimes, build tools and TypeScript count because players will type them. Jackpot: left-pad, https://www.theregister.com/2016/03/23/npm_left_pad_chaos and https://www.sciencealert.com/how-a-programmer-almost-broke-the-internet-by-deleting-11-lines-of-code Near-neighbour warnings are pairs of real, different names and are kept.",
+  "answers": [
+    {
+      "display": "React",
+      "aliases": ["react.js"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Angular",
+      "aliases": ["angularjs"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Vue",
+      "aliases": ["vue.js"],
+      "tier": "consensus"
+    },
+    {
+      "display": "jQuery",
+      "aliases": ["jqueryjs"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Node.js",
+      "aliases": ["node"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Express",
+      "aliases": ["express.js"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Next.js",
+      "aliases": ["next"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Svelte",
+      "aliases": ["sveltekit", "sveltejs", "svelte kit"],
+      "tier": "consensus"
+    },
+    {
+      "display": "D3",
+      "aliases": ["d3.js", "data driven documents"],
+      "tier": "consensus"
+    },
+    {
+      "display": "three.js",
+      "aliases": ["three"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Solid",
+      "aliases": ["solidjs"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Alpine.js",
+      "aliases": ["alpine"],
+      "tier": "crowded"
+    },
+    {
+      "display": "htmx",
+      "aliases": ["htmxjs"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Ember",
+      "aliases": ["ember.js"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Backbone",
+      "aliases": ["backbone.js"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lodash",
+      "aliases": ["_.js", "lodashjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Redux",
+      "aliases": ["redux toolkit", "reduxjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Axios",
+      "aliases": ["axiosjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TypeScript",
+      "aliases": ["typescriptjs", "ts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bootstrap",
+      "aliases": ["bootstrapjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tailwind CSS",
+      "aliases": ["tailwind", "tailwind cssjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nuxt",
+      "aliases": ["nuxt.js"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nest",
+      "aliases": ["nestjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gatsby",
+      "aliases": ["gatsbyjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Remix",
+      "aliases": ["remixjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Astro",
+      "aliases": ["astrojs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Preact",
+      "aliases": ["preactjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Qwik",
+      "aliases": ["qwikjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Meteor",
+      "aliases": ["meteorjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Electron",
+      "aliases": ["electronjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "React Native",
+      "aliases": ["react nativejs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ionic",
+      "aliases": ["ionicjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jest",
+      "aliases": ["jestjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mocha",
+      "aliases": ["mochajs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cypress",
+      "aliases": ["cypressjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vite",
+      "aliases": ["vitejs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "webpack",
+      "aliases": ["webpackjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Babel",
+      "aliases": ["babeljs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Socket.IO",
+      "aliases": ["socket", "socket.iojs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Moment",
+      "aliases": ["moment.js"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chart.js",
+      "tier": "offindex"
+    },
+    {
+      "display": "RxJS",
+      "aliases": ["rx"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GSAP",
+      "aliases": ["greensock", "gsapjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Prisma",
+      "aliases": ["prismajs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mongoose",
+      "aliases": ["mongoosejs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Koa",
+      "aliases": ["koajs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deno",
+      "aliases": ["denojs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bun",
+      "aliases": ["bunjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Expo",
+      "aliases": ["expojs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TensorFlow.js",
+      "aliases": ["tensorflow", "tfjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Underscore",
+      "aliases": ["underscore.js"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MobX",
+      "aliases": ["mobxjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zustand",
+      "aliases": ["zustandjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vitest",
+      "aliases": ["vitestjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Playwright",
+      "aliases": ["playwrightjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Puppeteer",
+      "aliases": ["puppeteerjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ESLint",
+      "aliases": ["eslintjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Prettier",
+      "aliases": ["prettierjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Material UI",
+      "aliases": ["mui", "material uijs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Three Fiber",
+      "aliases": ["react three fiber", "r3f", "three fiberjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "jQuery UI",
+      "aliases": ["jquery uijs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Storybook",
+      "aliases": ["storybookjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fastify",
+      "aliases": ["fastifyjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Knockout",
+      "aliases": ["knockoutjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dojo",
+      "aliases": ["dojojs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MooTools",
+      "aliases": ["mootoolsjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Prototype",
+      "aliases": ["prototype.js"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ext JS",
+      "aliases": ["sencha"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mithril",
+      "aliases": ["mithriljs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aurelia",
+      "aliases": ["aureliajs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lit",
+      "aliases": ["lit element", "lit html", "litjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stimulus",
+      "aliases": ["stimulusjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Phaser",
+      "aliases": ["phaserjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Leaflet",
+      "aliases": ["leafletjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "p5.js",
+      "aliases": ["p5"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AOS",
+      "aliases": ["aosjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Framer Motion",
+      "aliases": ["motion", "framer", "framer motionjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "shadcn/ui",
+      "aliases": ["shadcn", "shadcn/uijs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "React Router",
+      "aliases": ["react routerjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Apollo",
+      "aliases": ["apollo client", "apollojs", "apollo server"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GraphQL",
+      "aliases": ["graphqljs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "tRPC",
+      "aliases": ["trpcjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TanStack Query",
+      "aliases": ["react query", "tanstack", "tanstack queryjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "npm",
+      "aliases": ["npmjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yarn",
+      "aliases": ["yarnjs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Firebase",
+      "aliases": ["firebasejs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polymer",
+      "aliases": ["polymerjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Riot",
+      "aliases": ["riotjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marionette",
+      "aliases": ["marionettejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inferno",
+      "aliases": ["infernojs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperapp",
+      "aliases": ["hyperappjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marko",
+      "aliases": ["markojs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sails",
+      "aliases": ["sails.js"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hapi",
+      "aliases": ["hapijs"],
+      "tier": "edge"
+    },
+    {
+      "display": "AdonisJS",
+      "aliases": ["adonis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Feathers",
+      "aliases": ["feathersjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "LoopBack",
+      "aliases": ["loopbackjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hono",
+      "aliases": ["honojs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elysia",
+      "aliases": ["elysiajs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ant Design",
+      "aliases": ["antd", "ant designjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chakra UI",
+      "aliases": ["chakra", "chakra uijs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Radix",
+      "aliases": ["radix ui", "radixjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Headless UI",
+      "aliases": ["headless uijs"],
+      "tier": "edge"
+    },
+    {
+      "display": "DaisyUI",
+      "aliases": ["daisyuijs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vuetify",
+      "aliases": ["vuetifyjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quasar",
+      "aliases": ["quasarjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "PrimeVue",
+      "aliases": ["primeng", "primereact", "primefaces", "primevuejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Semantic UI",
+      "aliases": ["semantic uijs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foundation",
+      "aliases": ["foundationjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bulma",
+      "aliases": ["bulmajs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Materialize",
+      "aliases": ["materializejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Styled Components",
+      "aliases": ["styled componentsjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Emotion",
+      "aliases": ["emotionjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sass",
+      "aliases": ["sassjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pinia",
+      "aliases": ["piniajs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vuex",
+      "aliases": ["vuexjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Recoil",
+      "aliases": ["recoiljs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jotai",
+      "aliases": ["jotaijs"],
+      "tier": "edge"
+    },
+    {
+      "display": "XState",
+      "aliases": ["xstatejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "NgRx",
+      "aliases": ["ngrxjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Immer",
+      "aliases": ["immerjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Immutable",
+      "aliases": ["immutable.js"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ramda",
+      "aliases": ["ramdajs"],
+      "tier": "edge"
+    },
+    {
+      "display": "date-fns",
+      "aliases": ["date-fnsjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Day.js",
+      "tier": "edge"
+    },
+    {
+      "display": "Luxon",
+      "aliases": ["luxonjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zod",
+      "aliases": ["zodjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yup",
+      "aliases": ["yupjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Joi",
+      "aliases": ["joijs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Formik",
+      "aliases": ["formikjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "React Hook Form",
+      "aliases": ["react hook formjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "SWR",
+      "aliases": ["swrjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sequelize",
+      "aliases": ["sequelizejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "TypeORM",
+      "aliases": ["typeormjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Drizzle",
+      "aliases": ["drizzle orm", "drizzlejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Knex",
+      "aliases": ["knexjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Passport",
+      "aliases": ["passportjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nodemailer",
+      "aliases": ["nodemailerjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multer",
+      "aliases": ["multerjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "dotenv",
+      "aliases": ["dotenvjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "nodemon",
+      "aliases": ["nodemonjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "PM2",
+      "aliases": ["pm2js"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commander",
+      "aliases": ["commanderjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chalk",
+      "aliases": ["chalkjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inquirer",
+      "aliases": ["inquirerjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "yargs",
+      "aliases": ["yargsjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jasmine",
+      "aliases": ["jasminejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Karma",
+      "aliases": ["karmajs"],
+      "tier": "edge"
+    },
+    {
+      "display": "AVA",
+      "aliases": ["avajs"],
+      "tier": "edge"
+    },
+    {
+      "display": "QUnit",
+      "aliases": ["qunitjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chai",
+      "aliases": ["chaijs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sinon",
+      "aliases": ["sinonjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Enzyme",
+      "aliases": ["enzymejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Testing Library",
+      "aliases": ["react testing library", "testing libraryjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Selenium",
+      "aliases": ["seleniumjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "WebdriverIO",
+      "aliases": ["webdriveriojs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nightwatch",
+      "aliases": ["nightwatchjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rollup",
+      "aliases": ["rollupjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parcel",
+      "aliases": ["parceljs"],
+      "tier": "edge"
+    },
+    {
+      "display": "esbuild",
+      "aliases": ["esbuildjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turbopack",
+      "aliases": ["turbopackjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gulp",
+      "aliases": ["gulpjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grunt",
+      "aliases": ["gruntjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Browserify",
+      "aliases": ["browserifyjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "SWC",
+      "aliases": ["swcjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turborepo",
+      "aliases": ["turborepojs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nx",
+      "aliases": ["nxjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lerna",
+      "aliases": ["lernajs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anime.js",
+      "aliases": ["anime"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pixi",
+      "aliases": ["pixi.js"],
+      "tier": "edge"
+    },
+    {
+      "display": "Babylon.js",
+      "aliases": ["babylon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matter.js",
+      "aliases": ["matter"],
+      "tier": "edge"
+    },
+    {
+      "display": "Howler",
+      "aliases": ["howler.js"],
+      "tier": "edge"
+    },
+    {
+      "display": "Highcharts",
+      "aliases": ["highchartsjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "ECharts",
+      "aliases": ["apache echarts", "echartsjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Recharts",
+      "aliases": ["rechartsjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Victory",
+      "aliases": ["victoryjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nivo",
+      "aliases": ["nivojs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plotly",
+      "aliases": ["plotlyjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cytoscape",
+      "aliases": ["cytoscapejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "vis.js",
+      "aliases": ["vis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mapbox GL",
+      "aliases": ["mapbox", "mapbox gljs"],
+      "tier": "edge"
+    },
+    {
+      "display": "OpenLayers",
+      "aliases": ["openlayersjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cesium",
+      "aliases": ["cesiumjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swiper",
+      "aliases": ["swiperjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Slick",
+      "aliases": ["slickjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lottie",
+      "aliases": ["lottiejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "ScrollReveal",
+      "aliases": ["scrollrevealjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Modernizr",
+      "aliases": ["modernizrjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zepto",
+      "aliases": ["zeptojs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hammer",
+      "aliases": ["hammer.js"],
+      "tier": "edge"
+    },
+    {
+      "display": "Handlebars",
+      "aliases": ["handlebarsjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mustache",
+      "aliases": ["mustachejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pug",
+      "aliases": ["jade", "pugjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "EJS",
+      "tier": "edge"
+    },
+    {
+      "display": "Nunjucks",
+      "aliases": ["nunjucksjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Docusaurus",
+      "aliases": ["docusaurusjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "VitePress",
+      "aliases": ["vitepressjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eleventy",
+      "aliases": ["11ty", "eleventyjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hexo",
+      "aliases": ["hexojs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gridsome",
+      "aliases": ["gridsomejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blitz",
+      "aliases": ["blitzjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "RedwoodJS",
+      "aliases": ["redwood"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tauri",
+      "aliases": ["taurijs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Capacitor",
+      "aliases": ["capacitorjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cordova",
+      "aliases": ["apache cordova", "phonegap", "cordovajs"],
+      "tier": "edge"
+    },
+    {
+      "display": "NativeScript",
+      "aliases": ["nativescriptjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "LangChain",
+      "aliases": ["langchain.js"],
+      "tier": "edge"
+    },
+    {
+      "display": "ONNX Runtime",
+      "aliases": ["onnx runtimejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brain.js",
+      "tier": "edge"
+    },
+    {
+      "display": "ml5.js",
+      "aliases": ["ml5"],
+      "tier": "edge"
+    },
+    {
+      "display": "Workbox",
+      "aliases": ["workboxjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "SolidStart",
+      "aliases": ["solidstartjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Analog",
+      "aliases": ["analogjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nitro",
+      "aliases": ["nitrojs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vercel AI SDK",
+      "aliases": ["ai sdk", "vercel ai sdkjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "pnpm",
+      "aliases": ["pnpmjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Supabase",
+      "aliases": ["supabasejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flow",
+      "aliases": ["flowjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "CoffeeScript",
+      "aliases": ["coffeescriptjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elm",
+      "aliases": ["elmjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turbo",
+      "aliases": ["turbolinks", "turbojs"],
+      "tier": "edge"
+    },
+    {
+      "display": "MathJax",
+      "aliases": ["mathjaxjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "KaTeX",
+      "aliases": ["katexjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monaco",
+      "aliases": ["monaco editor", "monacojs"],
+      "tier": "edge"
+    },
+    {
+      "display": "CodeMirror",
+      "aliases": ["codemirrorjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fabric",
+      "aliases": ["fabric.js"],
+      "tier": "edge"
+    },
+    {
+      "display": "DataTables",
+      "aliases": ["datatablesjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Select2",
+      "aliases": ["select2js"],
+      "tier": "edge"
+    },
+    {
+      "display": "Faker",
+      "aliases": ["faker.js"],
+      "tier": "edge"
+    },
+    {
+      "display": "Strapi",
+      "aliases": ["strapijs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cheerio",
+      "aliases": ["cheeriojs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Request",
+      "aliases": ["requestjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "async",
+      "aliases": ["asyncjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "uuid",
+      "aliases": ["uuidjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "bcrypt",
+      "aliases": ["bcryptjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "cors",
+      "aliases": ["corsjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Video.js",
+      "tier": "edge"
+    },
+    {
+      "display": "Mantine",
+      "aliases": ["mantinejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Angular Material",
+      "aliases": ["angular materialjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Popper",
+      "aliases": ["floating ui", "popperjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "SweetAlert",
+      "aliases": ["sweetalert2", "sweetalertjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Biome",
+      "aliases": ["biomejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bower",
+      "aliases": ["bowerjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yeoman",
+      "aliases": ["yeomanjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Helmet",
+      "aliases": ["helmetjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "math.js",
+      "tier": "edge"
+    },
+    {
+      "display": "A-Frame",
+      "aliases": ["a-framejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tone",
+      "aliases": ["tone.js"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mermaid",
+      "aliases": ["mermaidjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Relay",
+      "aliases": ["relayjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "React Bootstrap",
+      "aliases": ["react bootstrapjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Element UI",
+      "aliases": ["element plus", "element", "element uijs"],
+      "tier": "edge"
+    },
+    {
+      "display": "PDF.js",
+      "tier": "edge"
+    },
+    {
+      "display": "AG Grid",
+      "aliases": ["ag gridjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Redux Saga",
+      "aliases": ["redux sagajs"],
+      "tier": "edge"
+    },
+    {
+      "display": "MDX",
+      "aliases": ["mdxjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prism",
+      "aliases": ["prismjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "highlight.js",
+      "tier": "edge"
+    },
+    {
+      "display": "TinyMCE",
+      "aliases": ["tinymcejs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quill",
+      "aliases": ["quilljs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Husky",
+      "aliases": ["huskyjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bluebird",
+      "aliases": ["bluebirdjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "jsdom",
+      "aliases": ["jsdomjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Istanbul",
+      "aliases": ["nyc", "istanbuljs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vaadin",
+      "aliases": ["vaadinjs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Font Awesome",
+      "aliases": ["fontawesome"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lucide",
+      "aliases": ["lucide react", "lucide icons"],
+      "tier": "edge"
+    },
+    {
+      "display": "React Spring",
+      "tier": "edge"
+    },
+    {
+      "display": "TanStack Table",
+      "aliases": ["react table"],
+      "tier": "edge"
+    },
+    {
+      "display": "TanStack Router",
+      "tier": "edge"
+    },
+    {
+      "display": "Auth.js",
+      "aliases": ["nextauth", "next auth"],
+      "tier": "edge"
+    },
+    {
+      "display": "ts-node",
+      "tier": "edge"
+    },
+    {
+      "display": "Terser",
+      "tier": "edge"
+    },
+    {
+      "display": "UglifyJS",
+      "aliases": ["uglify"],
+      "tier": "edge"
+    },
+    {
+      "display": "PostCSS",
+      "aliases": ["post css"],
+      "tier": "edge"
+    },
+    {
+      "display": "Autoprefixer",
+      "tier": "edge"
+    },
+    {
+      "display": "Less",
+      "aliases": ["less css"],
+      "tier": "edge"
+    },
+    {
+      "display": "JSHint",
+      "tier": "edge"
+    },
+    {
+      "display": "JSLint",
+      "tier": "edge"
+    },
+    {
+      "display": "TSLint",
+      "tier": "edge"
+    },
+    {
+      "display": "RequireJS",
+      "aliases": ["require"],
+      "tier": "edge"
+    },
+    {
+      "display": "script.aculo.us",
+      "tier": "edge"
+    },
+    {
+      "display": "Vue Router",
+      "tier": "edge"
+    },
+    {
+      "display": "VueUse",
+      "tier": "edge"
+    },
+    {
+      "display": "Create React App",
+      "aliases": ["cra"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vue CLI",
+      "tier": "edge"
+    },
+    {
+      "display": "Angular CLI",
+      "tier": "edge"
+    },
+    {
+      "display": "PhantomJS",
+      "aliases": ["phantom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Protractor",
+      "tier": "edge"
+    },
+    {
+      "display": "Cucumber",
+      "tier": "edge"
+    },
+    {
+      "display": "Zone.js",
+      "tier": "edge"
+    },
+    {
+      "display": "discord.js",
+      "aliases": ["discord"],
+      "tier": "edge"
+    },
+    {
+      "display": "Web3.js",
+      "aliases": ["web3"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ethers",
+      "aliases": ["ethers.js"],
+      "tier": "edge"
+    },
+    {
+      "display": "ApexCharts",
+      "tier": "edge"
+    },
+    {
+      "display": "amCharts",
+      "tier": "edge"
+    },
+    {
+      "display": "Lightweight Charts",
+      "aliases": ["tradingview lightweight charts", "tradingview"],
+      "tier": "edge"
+    },
+    {
+      "display": "React Flow",
+      "aliases": ["xyflow"],
+      "tier": "edge"
+    },
+    {
+      "display": "deck.gl",
+      "tier": "edge"
+    },
+    {
+      "display": "Vega",
+      "aliases": ["vega lite"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperscript",
+      "tier": "edge"
+    },
+    {
+      "display": "Animate.css",
+      "aliases": ["animate"],
+      "tier": "edge"
+    },
+    {
+      "display": "React Three Drei",
+      "aliases": ["drei"],
+      "tier": "edge"
+    },
+    {
+      "display": "Core-js",
+      "aliases": ["core js"],
+      "tier": "edge"
+    },
+    {
+      "display": "React Icons",
+      "tier": "edge"
+    },
+    {
+      "display": "Transformers.js",
+      "aliases": ["hugging face transformers"],
+      "tier": "edge"
+    },
+    {
+      "display": "left-pad",
+      "aliases": ["left-padjs"],
+      "tier": "fattail",
+      "fact": "Pulling left-pad, just 11 lines long, broke builds across the web in 2016."
+    }
+  ],
+  "tail": [
+    "is-odd|is-oddjs",
+    "is-even|is-evenjs",
+    "Hotwire|hotwirejs",
+    "Unpoly|unpolyjs",
+    "Petite Vue|petite vuejs",
+    "Million|millionjs",
+    "Crank|crankjs",
+    "Van|vanjs",
+    "CanJS",
+    "SproutCore|sproutcorejs",
+    "YUI|yahoo ui|yuijs",
+    "Spine|spinejs",
+    "Ampersand|ampersandjs",
+    "Cycle.js|cycle",
+    "Choo|choojs",
+    "Om|omjs",
+    "Reagent|reagentjs",
+    "Imba|imbajs",
+    "Moon|moonjs",
+    "Stencil|stenciljs",
+    "FAST|fastjs",
+    "Shoelace|shoelacejs",
+    "Fluent UI|fluent uijs",
+    "Carbon|carbonjs",
+    "Blueprint|blueprintjs",
+    "Evergreen|evergreenjs",
+    "NextUI|heroui|nextuijs",
+    "Flowbite|flowbitejs",
+    "Vant|vantjs",
+    "iView|view ui|iviewjs",
+    "BootstrapVue|bootstrapvuejs",
+    "Reactstrap|reactstrapjs",
+    "ng-bootstrap|ngx bootstrap|ng-bootstrapjs",
+    "Clarity|clarityjs",
+    "Onsen UI|onsen uijs",
+    "Framework7|framework7js",
+    "Kendo UI|kendo uijs",
+    "DevExtreme|devextremejs",
+    "Syncfusion|syncfusionjs",
+    "Handsontable|handsontablejs",
+    "Tabulator|tabulatorjs",
+    "Chosen|chosenjs",
+    "Flatpickr|flatpickrjs",
+    "Pikaday|pikadayjs",
+    "Ace|acejs",
+    "CKEditor|ckeditorjs",
+    "ProseMirror|prosemirrorjs",
+    "Tiptap|tiptapjs",
+    "Lexical|lexicaljs",
+    "Slate|slatejs",
+    "Draft.js|draft",
+    "Editor.js",
+    "Marked|markedjs",
+    "markdown-it|markdown-itjs",
+    "Remark|remarkjs",
+    "Shiki|shikijs",
+    "Konva|konvajs",
+    "Paper|paper.js",
+    "Two|two.js",
+    "Raphael|raphaeljs",
+    "Snap.svg|snap.svgjs",
+    "Velocity|velocity.js",
+    "Popmotion|popmotionjs",
+    "Mo.js",
+    "Typed|typed.js",
+    "Particles|particles.js|tsparticles",
+    "Fullpage|fullpage.js",
+    "Locomotive Scroll|locomotive scrolljs",
+    "Lenis|lenisjs",
+    "Isotope|isotopejs",
+    "Masonry|masonryjs",
+    "Owl Carousel|owl carouseljs",
+    "Glide|glidejs",
+    "Splide|splidejs",
+    "Embla|emblajs",
+    "Fancybox|fancyboxjs",
+    "Lightbox|lightboxjs",
+    "PhotoSwipe|photoswipejs",
+    "Cropper|cropperjs",
+    "Dropzone|dropzonejs",
+    "FilePond|filepondjs",
+    "Uppy|uppyjs",
+    "SortableJS|sortable",
+    "Dragula|dragulajs",
+    "interact.js",
+    "Tippy|tippyjs",
+    "Toastr|toastrjs",
+    "Waypoints|waypointsjs",
+    "iScroll|iscrolljs",
+    "Plyr|plyrjs",
+    "hls.js",
+    "WaveSurfer|wavesurferjs",
+    "Excalibur|excaliburjs",
+    "Kaboom|kaplay|kaboomjs",
+    "Melon|melonjs",
+    "CreateJS|easeljs",
+    "Impact|impactjs",
+    "PlayCanvas|playcanvasjs",
+    "AR.js",
+    "MediaPipe|mediapipejs",
+    "face-api|face-apijs",
+    "Tesseract|tesseract.js",
+    "jsPDF|jspdfjs",
+    "SheetJS|xlsx",
+    "Papa Parse|papa parsejs",
+    "node-fetch|node-fetchjs",
+    "Got|gotjs",
+    "SuperAgent|superagentjs",
+    "ky|kyjs",
+    "Ofetch|ofetchjs",
+    "Q|qjs",
+    "co|cojs",
+    "nanoid|nanoidjs",
+    "jsonwebtoken|jwt|jsonwebtokenjs",
+    "Morgan|morganjs",
+    "body-parser|body-parserjs",
+    "Winston|winstonjs",
+    "Pino|pinojs",
+    "debug|debugjs",
+    "Bull|bullmq|bulljs",
+    "Agenda|agendajs",
+    "node-cron|node-cronjs",
+    "sharp|sharpjs",
+    "Jimp|jimpjs",
+    "ws|wsjs",
+    "SockJS",
+    "Primus|primusjs",
+    "Restify|restifyjs",
+    "Polka|polkajs",
+    "Micro|microjs",
+    "Koa Router|koa routerjs",
+    "KeystoneJS|keystone",
+    "Directus|directusjs",
+    "Payload|payloadjs",
+    "Ghost|ghostjs",
+    "Parse|parsejs",
+    "Appwrite|appwritejs",
+    "urql|urqljs",
+    "Effect|effectjs",
+    "fp-ts|fp-tsjs",
+    "RxDB|rxdbjs",
+    "Dexie|dexiejs",
+    "localForage|localforagejs",
+    "PouchDB|pouchdbjs",
+    "Lowdb|lowdbjs",
+    "Kysely|kyselyjs",
+    "MikroORM|mikroormjs",
+    "Bookshelf|bookshelfjs",
+    "Waterline|waterlinejs",
+    "Objection|objectionjs",
+    "Valtio|valtiojs",
+    "Effector|effectorjs",
+    "Redux Thunk|redux thunkjs",
+    "Reselect|reselectjs",
+    "i18next|i18nextjs",
+    "Numeral|numeraljs",
+    "accounting.js",
+    "decimal.js",
+    "Big.js",
+    "BigNumber|bignumberjs",
+    "Chance|chancejs",
+    "MSW|mock service worker|mswjs",
+    "Supertest|supertestjs",
+    "nock|nockjs",
+    "lint-staged|lint-stagedjs",
+    "Rspack|rspackjs",
+    "Rsbuild|rsbuildjs",
+    "Snowpack|snowpackjs",
+    "Metro|metrojs",
+    "Brunch|brunchjs",
+    "Ember CLI|ember clijs",
+    "Oxc|oxcjs",
+    "Fresh|freshjs",
+    "Lume|lumejs",
+    "Umi|umijs",
+    "Refine|refinejs",
+    "React Admin|react adminjs",
+    "Meteor Blaze|blaze|meteor blazejs",
+    "clsx",
+    "classnames",
+    "Tailwind Merge",
+    "Class Variance Authority|cva",
+    "Heroicons",
+    "React Native Web",
+    "NativeWind",
+    "JSON Server",
+    "Valibot",
+    "Ajv",
+    "ArkType",
+    "Superstruct",
+    "TanStack Start",
+    "React Select",
+    "React DnD",
+    "dnd kit",
+    "React Virtualized|react window",
+    "Wouter",
+    "Better Auth",
+    "Lucia",
+    "Clerk",
+    "Convex",
+    "mysql2",
+    "pg|node postgres",
+    "ioredis",
+    "tsx",
+    "ts-jest",
+    "tsup",
+    "SystemJS",
+    "Hogan",
+    "Dust",
+    "LiquidJS|liquid",
+    "Ractive",
+    "Nuxt UI",
+    "Reka UI|radix vue",
+    "Inertia",
+    "Starlight",
+    "Nextra",
+    "Wasp",
+    "NW.js|node webkit",
+    "Neutralino",
+    "React 360|react vr",
+    "React PDF",
+    "pdfmake",
+    "ExcelJS",
+    "Nightmare",
+    "CasperJS|casper",
+    "TestCafe",
+    "Tape",
+    "uvu",
+    "Detox",
+    "Appium",
+    "Benchmark.js",
+    "Bacon.js|bacon",
+    "xstream",
+    "Stanza",
+    "zx",
+    "execa",
+    "ShellJS",
+    "Ora",
+    "Ink",
+    "Blessed",
+    "meow",
+    "minimist",
+    "semver",
+    "glob",
+    "rimraf",
+    "fs-extra",
+    "mkdirp",
+    "chokidar",
+    "concurrently",
+    "cross-env",
+    "Browsersync|browser sync",
+    "http-server",
+    "Formidable",
+    "Busboy",
+    "cookie-parser",
+    "express-session",
+    "Swagger UI|swagger",
+    "GraphQL Yoga",
+    "PostGraphile",
+    "Mercurius",
+    "whatsapp-web.js",
+    "Telegraf",
+    "Baileys",
+    "Bolt|slack bolt",
+    "viem",
+    "wagmi",
+    "Hardhat",
+    "Truffle",
+    "C3",
+    "NVD3",
+    "Dygraphs",
+    "Frappe Charts",
+    "Chartist",
+    "uPlot",
+    "Flot",
+    "visx",
+    "Sigma",
+    "Dagre",
+    "jsPlumb",
+    "GoJS",
+    "JointJS|joint",
+    "Observable Plot",
+    "Crossfilter",
+    "dc.js",
+    "kepler.gl",
+    "MapLibre|maplibre gl",
+    "Turf",
+    "Proj4js|proj4",
+    "Cannon.js|cannon",
+    "Ammo.js|ammo",
+    "Rapier",
+    "Planck.js|planck",
+    "Theatre.js",
+    "Barba",
+    "Curtains.js",
+    "OGL",
+    "regl",
+    "TWGL",
+    "Rough.js|rough",
+    "SVG.js",
+    "Vivus",
+    "TypeIt",
+    "CountUp",
+    "Parallax.js|parallax",
+    "Rellax",
+    "Skrollr",
+    "ScrollMagic",
+    "VanillaTilt|vanilla tilt|tilt",
+    "canvas-confetti|confetti",
+    "WOW.js",
+    "Synaptic",
+    "Neataptic",
+    "ConvNetJS",
+    "Natural",
+    "Compromise",
+    "WebLLM",
+    "Mastra",
+    "LlamaIndex",
+    "LangGraph",
+    "CCXT",
+    "Danfo.js|danfo",
+    "simple-statistics",
+    "stdlib",
+    "Numeric.js|numeric",
+    "ML.js",
+    "GPU.js",
+    "Sugar",
+    "Radash",
+    "Remeda",
+    "es-toolkit",
+    "Regenerator",
+    "isomorphic-fetch|whatwg fetch",
+    "qs|query string",
+    "history",
+    "Page.js",
+    "Crossroads",
+    "Navigo",
+    "Rambda",
+    "Lazy.js",
+    "Highland",
+    "through2",
+    "EventEmitter3",
+    "mitt",
+    "Pusher",
+    "PubNub",
+    "PeerJS",
+    "simple-peer",
+    "mediasoup",
+    "WebTorrent",
+    "Gun",
+    "Automerge",
+    "Yjs",
+    "ShareDB",
+    "Liveblocks",
+    "PartyKit",
+    "TinyBase",
+    "NeDB",
+    "LokiJS|loki",
+    "AlaSQL",
+    "sql.js",
+    "better-sqlite3",
+    "Validator.js|validator",
+    "currency.js",
+    "Dinero",
+    "change-case",
+    "slugify",
+    "cuid",
+    "ulid",
+    "CryptoJS",
+    "TweetNaCl",
+    "Forge|node forge",
+    "SJCL",
+    "JSEncrypt",
+    "Globalize",
+    "Polyglot",
+    "FormatJS|react intl",
+    "MessageFormat",
+    "Lingui",
+    "Hydrogen|shopify hydrogen",
+    "Oruga",
+    "React Suite|rsuite",
+    "Grommet",
+    "Base Web",
+    "React Aria",
+    "Ark UI",
+    "Melt UI",
+    "Bits UI",
+    "Skeleton",
+    "Knip",
+    "Changesets",
+    "Plop",
+    "Rolldown",
+    "Farm",
+    "Akita"
+  ],
+  "ambiguous": []
+}

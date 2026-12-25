@@ -17,7 +17,8 @@ mkdirSync(shots, { recursive: true });
 const assert = (ok, message) => {
   if (!ok) throw new Error(message);
 };
-assert(statSync(file).size < 8 * 1024 * 1024, 'file is 8 MB or more');
+// An artifact may hold 16 MB.
+assert(statSync(file).size < 14 * 1024 * 1024, 'file is 14 MB or more');
 
 const browser = await chromium.launch();
 

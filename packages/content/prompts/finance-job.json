@@ -1,0 +1,715 @@
+{
+  "id": "finance-job",
+  "slot": 1,
+  "text": "Name a job in finance.",
+  "label": "Finance job",
+  "category": "Careers",
+  "scope": "Job titles and roles in banking, markets, insurance, accounting and money work.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 110,
+  "strip": {
+    "prefix": ["junior", "senior", "head", "assistant", "associate", "a", "chief"],
+    "suffix": ["job", "role", "jobs", "roles", "position", "person"]
+  },
+  "sources": [
+    "https://career.rady.ucsd.edu/blog/2022/08/11/20-popular-careers-in-finance/",
+    "https://frankecareer.nau.edu/resources/common-finance-job-titles/",
+    "https://www.encyclo.co.uk/meaning-of-Blue_Button"
+  ],
+  "answers": [
+    {
+      "display": "Accountant",
+      "aliases": [
+        "accounting",
+        "accountancy",
+        "cpa",
+        "chartered accountant",
+        "certified public accountant",
+        "aca",
+        "acca",
+        "bean counter",
+        "assistant accountant",
+        "staff accountant",
+        "cima"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Trader",
+      "aliases": [
+        "trading",
+        "day trader",
+        "floor trader",
+        "securities trader",
+        "stock trader",
+        "equity trader",
+        "bond trader",
+        "dealer",
+        "dealing",
+        "securities dealer",
+        "pit trader",
+        "shares trader",
+        "share trader",
+        "head of trading"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Investment banker",
+      "aliases": [
+        "ibanker",
+        "investment banking",
+        "ib",
+        "m&a banker",
+        "mergers and acquisitions banker",
+        "mergers and acquisitions",
+        "m&a",
+        "m and a",
+        "m&a analyst",
+        "m&a associate",
+        "merchant banker",
+        "investment banking analyst",
+        "ib analyst",
+        "ib associate"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Stockbroker",
+      "aliases": ["stock broker", "broker"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Financial analyst",
+      "aliases": ["finance analyst", "analyst"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Financial advisor",
+      "aliases": [
+        "financial adviser",
+        "finance advisor",
+        "advisor",
+        "adviser",
+        "investment advisor",
+        "investment adviser",
+        "ifa",
+        "wealth advisor",
+        "financial consultant",
+        "money advisor"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Banker",
+      "aliases": [
+        "bank worker",
+        "banking",
+        "retail banker",
+        "personal banker",
+        "commercial banker",
+        "bank employee",
+        "bank",
+        "universal banker"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bank teller",
+      "aliases": ["teller", "cashier", "bank clerk"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Portfolio manager",
+      "aliases": ["pm", "portfolio management", "portfolio analyst", "portfolio assistant"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Quantitative analyst",
+      "aliases": ["quant", "quant analyst", "quantitative researcher", "quant researcher", "quantitative finance"],
+      "tier": "crowded"
+    },
+    {
+      "display": "CFO",
+      "aliases": ["chief financial officer", "finance director", "financial director", "fd", "finance chief"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Actuary",
+      "aliases": ["actuarial", "actuarial analyst", "actuarial assistant", "actuarial consultant", "actuarial trainee"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hedge fund manager",
+      "aliases": ["hedge fund"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fund manager",
+      "aliases": [
+        "money manager",
+        "investment manager",
+        "asset manager",
+        "mutual fund manager",
+        "asset management",
+        "investment management",
+        "fund management",
+        "fundie"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wealth manager",
+      "aliases": ["wealth management"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Auditor",
+      "aliases": ["audit", "internal auditor", "external auditor", "auditing", "internal audit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Financial planner",
+      "aliases": [
+        "financial planning",
+        "cfp",
+        "pension advisor",
+        "pension adviser",
+        "retirement planner",
+        "retirement advisor"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Insurance broker",
+      "aliases": ["insurance agent", "insurance salesman", "insurance salesperson", "insurance sales", "insurance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Underwriter",
+      "aliases": ["underwriting", "insurance underwriter", "mortgage underwriter", "loan underwriter"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bookkeeper",
+      "aliases": ["book keeper", "bookkeeping"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Controller",
+      "aliases": ["financial controller", "comptroller"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Treasurer",
+      "aliases": ["treasury", "treasury analyst", "corporate treasurer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Risk manager",
+      "aliases": [
+        "risk management",
+        "risk analyst",
+        "chief risk officer",
+        "cro",
+        "risk officer",
+        "quantitative risk manager",
+        "quant risk",
+        "market risk analyst",
+        "risk"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Compliance officer",
+      "aliases": [
+        "compliance",
+        "compliance analyst",
+        "compliance manager",
+        "chief compliance officer",
+        "compliance associate"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Market maker",
+      "aliases": ["market making"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Venture capitalist",
+      "aliases": ["vc", "venture capital", "vc analyst", "venture capital associate", "venture capital analyst"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Private equity associate",
+      "aliases": ["private equity", "pe", "private equity analyst", "private equity partner"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Economist",
+      "aliases": ["chief economist"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mortgage broker",
+      "aliases": ["mortgage advisor", "mortgage adviser", "mortgage lender", "mortgage specialist", "mortgage banker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tax advisor",
+      "aliases": [
+        "tax adviser",
+        "tax accountant",
+        "tax consultant",
+        "tax preparer",
+        "tax analyst",
+        "tax specialist",
+        "tax",
+        "enrolled agent",
+        "tax manager"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quantitative developer",
+      "aliases": ["quant dev", "quant developer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quantitative trader",
+      "aliases": ["quant trader", "quantitative trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Investment analyst",
+      "aliases": ["buy side", "investment associate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sales trader",
+      "aliases": ["sales and trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chief executive",
+      "aliases": ["ceo", "chief executive officer", "bank ceo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Finance manager",
+      "aliases": ["financial manager"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank manager",
+      "aliases": ["branch manager", "bank branch manager"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit analyst",
+      "aliases": ["credit risk analyst", "credit officer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Investor",
+      "aliases": ["professional investor", "angel investor", "stock picker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Debt collector",
+      "aliases": ["collections agent", "bailiff", "collector", "repo man", "collections"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Loan officer",
+      "aliases": ["loan originator", "lending officer", "loan processor", "lender"],
+      "tier": "edge"
+    },
+    {
+      "display": "Equity research analyst",
+      "aliases": [
+        "equity research",
+        "research analyst",
+        "equity analyst",
+        "sell side analyst",
+        "buy side analyst",
+        "equity research associate"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Tax collector",
+      "aliases": ["tax inspector", "taxman", "irs agent", "revenue agent", "tax officer", "hmrc officer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Management consultant",
+      "aliases": ["consultant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Forensic accountant",
+      "aliases": ["forensic accounting", "forensic auditor"],
+      "tier": "edge"
+    },
+    {
+      "display": "FP&A analyst",
+      "aliases": ["fpa", "fp&a", "financial planning and analysis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Claims adjuster",
+      "aliases": ["claims handler", "loss adjuster", "claims assessor", "insurance adjuster"],
+      "tier": "edge"
+    },
+    {
+      "display": "Payroll clerk",
+      "aliases": ["payroll", "payroll manager", "payroll specialist"],
+      "tier": "edge"
+    },
+    {
+      "display": "Structurer",
+      "aliases": ["structuring"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prop trader",
+      "aliases": ["proprietary trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Derivatives trader",
+      "aliases": ["options trader", "futures trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "FX trader",
+      "aliases": ["forex trader", "currency trader", "foreign exchange trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commodity trader",
+      "aliases": ["commodities trader", "oil trader", "energy trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Algorithmic trader",
+      "aliases": ["algo trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Execution trader",
+      "tier": "edge"
+    },
+    {
+      "display": "Relationship manager",
+      "aliases": ["rm", "client relationship manager", "account manager", "account executive"],
+      "tier": "edge"
+    },
+    {
+      "display": "Private banker",
+      "aliases": ["private banking"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sales",
+      "aliases": [
+        "salesman",
+        "salesperson",
+        "institutional sales",
+        "equity sales",
+        "sales associate",
+        "sales executive",
+        "bond sales",
+        "bond salesman"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit controller",
+      "aliases": ["credit control"],
+      "tier": "edge"
+    },
+    {
+      "display": "Investor relations officer",
+      "aliases": ["investor relations", "ir"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fund accountant",
+      "aliases": ["fund accounting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Operations analyst",
+      "aliases": ["operations", "back office", "trade support", "settlements clerk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Middle office analyst",
+      "aliases": ["middle office", "product control", "product controller"],
+      "tier": "edge"
+    },
+    {
+      "display": "Valuation analyst",
+      "aliases": ["valuer", "appraiser"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ratings analyst",
+      "aliases": ["rating analyst", "credit rating analyst"],
+      "tier": "edge"
+    },
+    {
+      "display": "Data analyst",
+      "tier": "edge"
+    },
+    {
+      "display": "Data scientist",
+      "aliases": ["machine learning engineer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Developer",
+      "aliases": ["software engineer", "software developer", "programmer", "coder"],
+      "tier": "edge"
+    },
+    {
+      "display": "Strategist",
+      "aliases": [
+        "market strategist",
+        "investment strategist",
+        "currency strategist",
+        "fx strategist",
+        "macro strategist",
+        "equity strategist"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Fund administrator",
+      "aliases": ["fund administration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paraplanner",
+      "tier": "edge"
+    },
+    {
+      "display": "Regulator",
+      "aliases": [
+        "financial regulator",
+        "bank examiner",
+        "bank examiner",
+        "financial examiner",
+        "sec examiner",
+        "fca",
+        "sec"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Central banker",
+      "aliases": ["central bank governor", "fed chair", "governor of the bank of england", "bank governor", "governor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pawnbroker",
+      "tier": "edge"
+    },
+    {
+      "display": "Money changer",
+      "aliases": ["bureau de change clerk", "currency exchange clerk", "currency exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arbitrageur",
+      "aliases": ["arb", "arbitrage trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trustee",
+      "tier": "edge"
+    },
+    {
+      "display": "Ledger clerk",
+      "aliases": [
+        "accounts clerk",
+        "finance clerk",
+        "accounts assistant",
+        "accounting clerk",
+        "finance assistant",
+        "accounting assistant"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Accounts payable clerk",
+      "aliases": ["accounts payable", "ap clerk", "purchase ledger clerk", "purchase ledger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cost accountant",
+      "aliases": ["management accountant", "cost estimator"],
+      "tier": "edge"
+    },
+    {
+      "display": "AML analyst",
+      "aliases": ["anti money laundering analyst", "anti money laundering", "aml", "kyc analyst", "kyc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Corporate finance analyst",
+      "aliases": ["corporate finance", "corporate banker", "corporate banking"],
+      "tier": "edge"
+    },
+    {
+      "display": "Financial journalist",
+      "aliases": ["finance journalist"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pension fund manager",
+      "aliases": ["pension manager", "pensions administrator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clerk",
+      "tier": "edge"
+    },
+    {
+      "display": "Financial engineer",
+      "aliases": ["financial engineering", "financial modeller", "financial modeler", "modeller"],
+      "tier": "edge"
+    },
+    {
+      "display": "Intern",
+      "aliases": ["internship", "trainee", "graduate trainee", "summer analyst", "apprentice"],
+      "tier": "edge"
+    },
+    {
+      "display": "COO",
+      "aliases": ["chief operating officer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chief investment officer",
+      "aliases": ["cio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Finance minister",
+      "aliases": ["chancellor", "chancellor of the exchequer", "treasury secretary", "minister of finance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vice president",
+      "aliases": ["vp", "vice president of finance", "vp of finance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Managing director",
+      "aliases": ["md"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crypto trader",
+      "aliases": ["bitcoin trader", "cryptocurrency trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moneylender",
+      "aliases": ["money lender", "loan shark", "payday lender"],
+      "tier": "edge"
+    },
+    {
+      "display": "Business analyst",
+      "aliases": ["business intelligence analyst"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blue button",
+      "tier": "fattail",
+      "fact": "Trainees on the old London Stock Exchange floor were named after the blue badge they wore."
+    }
+  ],
+  "tail": [
+    "Scalper",
+    "Swing trader",
+    "Budget analyst",
+    "Recruiter|headhunter",
+    "Short seller|activist investor|activist short seller",
+    "Commodity broker|commodities broker|futures broker",
+    "Real estate analyst|real estate investor|real estate|property investor",
+    "Lawyer|finance lawyer|securities lawyer|tax lawyer|tax attorney|solicitor",
+    "Finance professor|finance teacher|professor of finance|finance lecturer|professor",
+    "Jobber|stockjobber|stock jobber",
+    "Floor broker|pit broker",
+    "Interdealer broker|idb|voice broker",
+    "Specialist",
+    "Liquidity provider",
+    "Custodian|custody analyst",
+    "Transfer agent",
+    "Registrar",
+    "Stockbroking clerk|broker's clerk",
+    "Accounts receivable clerk|accounts receivable|ar clerk|sales ledger clerk|sales ledger",
+    "Billing clerk|billing specialist",
+    "Insolvency practitioner|liquidator|receiver|restructuring advisor|restructuring analyst",
+    "Reinsurance broker|reinsurance underwriter",
+    "Catastrophe modeller|cat modeler|catastrophe modeler",
+    "Model validator|model validation|model risk analyst",
+    "Fraud analyst|fraud investigator",
+    "Securitisation analyst|securitization analyst",
+    "Project finance analyst|project finance",
+    "Capital markets analyst|capital markets|ecm|dcm",
+    "Leveraged finance analyst|leveraged finance|levfin",
+    "Sustainability analyst|esg analyst",
+    "Proxy advisor|proxy adviser",
+    "Company secretary",
+    "Escrow officer",
+    "Title agent",
+    "Fund of funds manager",
+    "Family office manager|family office|family office analyst",
+    "Endowment manager",
+    "Trading assistant",
+    "Runner",
+    "Fintech developer",
+    "Board director|chairman|non executive director|board member|director",
+    "Secretary|personal assistant|executive assistant|pa",
+    "Credit manager",
+    "Prime broker|prime brokerage",
+    "Securities lending trader|securities lending|stock lender",
+    "Repo trader",
+    "Fixed income analyst|fixed income|bond analyst",
+    "Fixed income trader|credit trader|rates trader",
+    "Macro trader",
+    "Forex broker|currency broker|fx broker",
+    "Performance analyst|performance attribution analyst",
+    "Reconciliation analyst|reconciliations",
+    "Trade surveillance analyst|surveillance analyst|trade surveillance",
+    "Syndicate manager|syndicate",
+    "Financial coach|money coach|debt counsellor|debt advisor|debt counselor",
+    "Estate planner|estate planning",
+    "Statistician",
+    "Mathematician",
+    "Project manager",
+    "Product manager",
+    "Chief accounting officer|chief accountant",
+    "Cash manager|cash management",
+    "Revenue accountant",
+    "Grants manager",
+    "Bursar",
+    "Money broker",
+    "Customer service representative|customer service|call centre agent",
+    "Chief technology officer|cto"
+  ],
+  "ambiguous": [
+    {
+      "text": "manager",
+      "answers": ["fund-manager", "bank-manager", "portfolio-manager", "finance-manager"]
+    }
+  ],
+  "notes": "Tiers are editors' judgement. Jackpot fact: https://www.encyclo.co.uk/meaning-of-Blue_Button and https://stockhead.com.au/the-secret-broker/the-secret-broker-life-in-the-very-british-upstairs-downstairs/ . Desk and seniority variants are aliases where they mean the same job. Off-Index is a little wide because many job titles are well known; the accounts payable and receivable clerks are two real jobs."
+}

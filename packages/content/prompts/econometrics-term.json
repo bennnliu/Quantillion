@@ -1,0 +1,1063 @@
+{
+  "id": "econometrics-term",
+  "slot": 7,
+  "text": "Name a model or term from econometrics.",
+  "label": "Econometrics",
+  "category": "Statistics",
+  "scope": "Models, estimators, tests, data types and problems met in econometrics. \"Model\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "model",
+      "models",
+      "regression",
+      "estimator",
+      "estimators",
+      "estimation",
+      "test",
+      "method",
+      "design",
+      "process",
+      "error",
+      "errors",
+      "analysis"
+    ]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Econometrics", "https://arxiv.org/pdf/2203.16405"],
+  "answers": [
+    {
+      "display": "Linear regression",
+      "aliases": [
+        "regression",
+        "simple linear regression",
+        "regression analysis",
+        "regression model",
+        "simple regression",
+        "regressions"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Ordinary least squares",
+      "aliases": ["ols", "least squares", "ols regression"],
+      "tier": "consensus"
+    },
+    {
+      "display": "R-squared",
+      "aliases": [
+        "r2",
+        "r^2",
+        "coefficient of determination",
+        "adjusted r squared",
+        "r square",
+        "adjusted r2",
+        "goodness of fit",
+        "r2 value"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Heteroskedasticity",
+      "aliases": [
+        "heteroscedasticity",
+        "hetero",
+        "heteroskedastic",
+        "heteroscedastic",
+        "conditional heteroskedasticity"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Instrumental variables",
+      "aliases": ["iv", "instrumental variable", "instrument", "instruments"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Time series",
+      "aliases": ["time series analysis", "time series data", "time series model"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Difference-in-differences",
+      "aliases": ["diff in diff", "did", "dd", "difference in difference", "diff in diffs"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Panel data",
+      "aliases": ["longitudinal data", "panel", "panel data model", "panel regression"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Multicollinearity",
+      "aliases": ["collinearity", "perfect multicollinearity", "multi collinearity", "multicollinear"],
+      "tier": "consensus"
+    },
+    {
+      "display": "P-value",
+      "aliases": [
+        "p value",
+        "statistical significance",
+        "significance",
+        "significance level",
+        "statistically significant",
+        "p-values",
+        "alpha"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Autocorrelation",
+      "aliases": ["serial correlation", "auto correlation", "autocorrelated errors"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Endogeneity",
+      "aliases": ["endogenous", "endogenous variable", "endogeneity bias", "endogeneity problem"],
+      "tier": "crowded",
+      "noFuzzy": true
+    },
+    {
+      "display": "ARIMA",
+      "aliases": ["autoregressive integrated moving average", "box jenkins", "arima model", "sarima"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Fixed effects",
+      "aliases": ["fixed effect", "fe", "fixed effects model", "within estimator"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Multiple regression",
+      "aliases": ["multiple linear regression", "multivariate regression", "multivariable regression"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Logit model",
+      "aliases": ["logit", "logistic regression", "logistic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Probit model",
+      "aliases": ["probit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GARCH",
+      "aliases": ["generalized autoregressive conditional heteroskedasticity", "garch model", "garch(1,1)"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Omitted variable bias",
+      "aliases": ["ovb", "omitted variables", "omitted variable", "omitted variable problem"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dummy variable",
+      "aliases": ["dummy", "dummies", "dummy variables", "indicator variable", "binary variable"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Random effects",
+      "aliases": ["random effect", "re", "random effects model"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Correlation",
+      "aliases": ["correlation coefficient", "correlated", "pearson correlation", "r value", "correlation matrix", "r"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Causality",
+      "aliases": ["causal inference", "causation", "cause and effect", "causal effect", "causal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Homoskedasticity",
+      "aliases": ["homoscedasticity", "homoskedastic", "homoscedastic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Regression discontinuity",
+      "aliases": [
+        "rdd",
+        "rd",
+        "discontinuity design",
+        "regression discontinuity design",
+        "fuzzy rdd",
+        "sharp rdd",
+        "running variable",
+        "fuzzy regression discontinuity"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stationarity",
+      "aliases": ["stationary", "stationary process", "stationary series", "nonstationarity", "non stationary"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Residual",
+      "aliases": ["residuals", "residual error"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Error term",
+      "aliases": [
+        "disturbance",
+        "disturbance term",
+        "epsilon",
+        "errors",
+        "error",
+        "stochastic error term",
+        "u",
+        "error variance"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Standard error",
+      "aliases": ["standard errors", "se"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Confidence interval",
+      "aliases": ["ci", "confidence intervals"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hypothesis testing",
+      "aliases": [
+        "hypothesis test",
+        "null hypothesis",
+        "hypothesis",
+        "alternative hypothesis",
+        "h0",
+        "one tailed test",
+        "two tailed test",
+        "null"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "T-test",
+      "aliases": [
+        "t statistic",
+        "t stat",
+        "t ratio",
+        "student's t",
+        "t",
+        "t value",
+        "student t test",
+        "t statistics",
+        "t distribution"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Independent variable",
+      "aliases": [
+        "explanatory variable",
+        "regressor",
+        "predictor",
+        "covariate",
+        "x variable",
+        "x",
+        "independent variables",
+        "explanatory variables",
+        "covariates",
+        "regressors",
+        "exogenous regressor"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dependent variable",
+      "aliases": ["outcome variable", "regressand", "response variable", "y variable", "y", "outcome"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coefficient",
+      "aliases": [
+        "beta",
+        "beta coefficient",
+        "regression coefficient",
+        "slope coefficient",
+        "beta hat",
+        "coefficients",
+        "slope"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Two-stage least squares",
+      "aliases": ["2sls", "tsls", "two stage least squares regression"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maximum likelihood",
+      "aliases": ["mle", "maximum likelihood estimation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cross-sectional data",
+      "aliases": ["cross section", "cross sectional", "cross section data"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Granger causality",
+      "aliases": ["granger", "granger causality test"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Standard deviation",
+      "aliases": ["sd", "std dev", "standard dev"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bias",
+      "aliases": ["biased", "biasedness", "estimator bias"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Control variable",
+      "aliases": ["control variables", "controls"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sample",
+      "aliases": ["sampling", "random sample", "random sampling", "sample size"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mean",
+      "aliases": ["average", "expected value", "expectation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Normal distribution",
+      "aliases": ["gaussian distribution", "bell curve"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Intercept",
+      "aliases": ["constant term", "constant", "beta zero"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Outlier",
+      "aliases": ["outliers", "influential observation", "leverage point", "leverage"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Forecasting",
+      "aliases": ["forecast", "prediction", "predict", "forecasts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Variance",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Parameter",
+      "aliases": ["parameters", "population parameter", "parameter estimate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Estimator",
+      "aliases": ["estimate", "estimates", "estimators", "point estimate", "estimation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Median",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Probability",
+      "aliases": ["probability distribution", "distribution"],
+      "tier": "offindex"
+    },
+    {
+      "display": "F-test",
+      "aliases": ["f statistic", "f stat", "f", "joint significance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cointegration",
+      "aliases": ["cointegrated", "co integration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vector autoregression",
+      "aliases": ["var", "vector autoregressive", "vector auto regression"],
+      "tier": "edge"
+    },
+    {
+      "display": "Autoregressive model",
+      "aliases": ["ar", "ar(1)", "autoregression", "autoregressive"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moving average model",
+      "aliases": ["ma", "moving average", "ma(1)"],
+      "tier": "edge"
+    },
+    {
+      "display": "ARMA",
+      "aliases": ["autoregressive moving average"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "ARCH",
+      "aliases": ["autoregressive conditional heteroskedasticity"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Generalized method of moments",
+      "aliases": ["gmm", "generalised method of moments"],
+      "tier": "edge"
+    },
+    {
+      "display": "Generalized least squares",
+      "aliases": ["gls", "generalised least squares", "feasible generalized least squares", "fgls", "feasible gls"],
+      "tier": "edge"
+    },
+    {
+      "display": "Weighted least squares",
+      "aliases": ["wls"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unit root",
+      "aliases": ["unit roots", "unit root test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dickey-Fuller test",
+      "aliases": ["adf", "augmented dickey fuller", "dickey fuller"],
+      "tier": "edge"
+    },
+    {
+      "display": "Durbin-Watson test",
+      "aliases": ["durbin watson", "durbin watson statistic", "dw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hausman test",
+      "aliases": ["hausman", "durbin wu hausman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Breusch-Pagan test",
+      "aliases": ["breusch pagan"],
+      "tier": "edge"
+    },
+    {
+      "display": "White test",
+      "aliases": ["white's test", "white"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robust standard errors",
+      "aliases": ["robust se", "white standard errors", "heteroskedasticity robust standard errors"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gauss-Markov theorem",
+      "aliases": ["gauss markov", "gauss markov assumptions"],
+      "tier": "edge"
+    },
+    {
+      "display": "BLUE",
+      "aliases": ["best linear unbiased estimator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tobit model",
+      "aliases": ["tobit", "censored regression"],
+      "tier": "edge"
+    },
+    {
+      "display": "Natural experiment",
+      "aliases": ["quasi experiment", "natural experiments"],
+      "tier": "edge"
+    },
+    {
+      "display": "Randomized controlled trial",
+      "aliases": [
+        "rct",
+        "randomised controlled trial",
+        "randomized control trial",
+        "randomized experiment",
+        "experiment"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Average treatment effect",
+      "aliases": ["ate", "treatment effect"],
+      "tier": "edge"
+    },
+    {
+      "display": "Local average treatment effect",
+      "aliases": ["late", "complier average causal effect", "compliers", "complier"],
+      "tier": "edge"
+    },
+    {
+      "display": "Selection bias",
+      "aliases": ["sample selection bias", "self selection", "sample selection", "selection"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unbiasedness",
+      "aliases": ["unbiased", "unbiased estimator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Consistency",
+      "aliases": ["consistent", "consistent estimator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Efficiency",
+      "aliases": ["efficient estimator", "efficient"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spurious regression",
+      "aliases": ["spurious correlation", "spurious relationship", "spurious"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quantile regression",
+      "aliases": ["quantile", "median regression"],
+      "tier": "edge"
+    },
+    {
+      "display": "Synthetic control",
+      "aliases": ["synthetic control method"],
+      "tier": "edge"
+    },
+    {
+      "display": "Propensity score matching",
+      "aliases": ["propensity score", "psm", "matching"],
+      "tier": "edge"
+    },
+    {
+      "display": "Error correction model",
+      "aliases": ["ecm", "vecm", "vector error correction model", "error correction", "vecm model"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seasonality",
+      "aliases": ["seasonal adjustment", "seasonal"],
+      "tier": "edge"
+    },
+    {
+      "display": "White noise",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Random walk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Exogeneity",
+      "aliases": ["exogenous", "exogenous variable", "strict exogeneity"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Degrees of freedom",
+      "aliases": ["df"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lag",
+      "aliases": ["lagged variable", "lags", "lagged dependent variable", "lag operator", "lagged variables"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bootstrap",
+      "aliases": ["bootstrapping", "wild bootstrap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Critical value",
+      "aliases": ["rejection region"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chi-squared test",
+      "aliases": ["chi square", "chi squared", "chi2"],
+      "tier": "edge"
+    },
+    {
+      "display": "Z-test",
+      "aliases": ["z score", "z stat"],
+      "tier": "edge"
+    },
+    {
+      "display": "ANOVA",
+      "aliases": ["analysis of variance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Machine learning",
+      "aliases": ["random forest", "neural network"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monte Carlo simulation",
+      "aliases": ["monte carlo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ceteris paribus",
+      "aliases": ["all else equal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scatter plot",
+      "aliases": ["scatterplot", "scatter diagram"],
+      "tier": "edge"
+    },
+    {
+      "display": "Measurement error",
+      "aliases": ["errors in variables", "attenuation bias"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interaction term",
+      "aliases": ["interaction", "interaction effect", "interactions"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elasticity",
+      "aliases": ["price elasticity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Polynomial regression",
+      "aliases": ["quadratic regression"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regression line",
+      "aliases": ["line of best fit", "fitted line"],
+      "tier": "edge"
+    },
+    {
+      "display": "Overfitting",
+      "aliases": ["over fitting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Counterfactual",
+      "aliases": ["counterfactuals", "counter factual"],
+      "tier": "edge"
+    },
+    {
+      "display": "Treatment group",
+      "aliases": ["treated group", "treatment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Control group",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Root mean squared error",
+      "aliases": ["rmse", "mean squared error", "mse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Covariance",
+      "aliases": ["covariance matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central limit theorem",
+      "aliases": ["clt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Law of large numbers",
+      "aliases": ["lln"],
+      "tier": "edge"
+    },
+    {
+      "display": "Type I error",
+      "aliases": ["false positive", "type 1 error"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Type II error",
+      "aliases": ["false negative", "type 2 error"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Statistical power",
+      "aliases": ["power of a test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nonlinear regression",
+      "aliases": ["non linear regression"],
+      "tier": "edge"
+    },
+    {
+      "display": "Observational data",
+      "aliases": ["observational study"],
+      "tier": "edge"
+    },
+    {
+      "display": "Statistical inference",
+      "aliases": ["inference"],
+      "tier": "edge"
+    },
+    {
+      "display": "Generalized linear model",
+      "aliases": ["glm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Akaike information criterion",
+      "aliases": ["aic", "akaike"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clustered standard errors",
+      "aliases": ["cluster robust standard errors", "clustered errors", "clustered se", "cluster se"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parallel trends assumption",
+      "aliases": ["parallel trends", "common trends"],
+      "tier": "edge"
+    },
+    {
+      "display": "Event study",
+      "aliases": ["event studies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Confounder",
+      "aliases": ["confounding variable", "confounding", "confounding factor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Linear probability model",
+      "aliases": ["lpm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lasso",
+      "aliases": ["lasso regression"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sum of squared residuals",
+      "aliases": ["ssr", "rss", "residual sum of squares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Normality",
+      "aliases": ["normality assumption"],
+      "tier": "edge"
+    },
+    {
+      "display": "Proxy variable",
+      "aliases": ["proxy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mode",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trend",
+      "aliases": ["time trend", "deterministic trend", "linear trend"],
+      "tier": "edge"
+    },
+    {
+      "display": "Population",
+      "aliases": ["population regression function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Skewness",
+      "aliases": ["skew"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kurtosis",
+      "aliases": ["excess kurtosis", "fat tails"],
+      "tier": "edge"
+    },
+    {
+      "display": "Histogram",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Test statistic",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Log transformation",
+      "aliases": ["logarithm", "logs", "natural log", "log"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bayes' theorem",
+      "aliases": ["bayes", "bayes rule"],
+      "tier": "edge"
+    },
+    {
+      "display": "Functional form",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Differencing",
+      "aliases": ["first difference transformation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Capital asset pricing model",
+      "aliases": ["capm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ashenfelter's dip",
+      "aliases": ["ashenfelter dip", "ashenfelter"],
+      "tier": "fattail",
+      "fact": "Pay tends to sag just before people join a training scheme, so the scheme can look better than it really is."
+    }
+  ],
+  "tail": [
+    "Exponential smoothing|holt winters",
+    "Stepwise regression|stepwise",
+    "Nowcasting",
+    "DSGE model|dsge|dynamic stochastic general equilibrium",
+    "GJR-GARCH",
+    "Copula",
+    "Linearity|linear in parameters",
+    "Ergodicity|ergodic",
+    "Attrition bias|attrition",
+    "Simultaneity bias|simultaneity|reverse causality|simultaneous causality",
+    "Simultaneous equations model|simultaneous equations",
+    "Heckman correction|heckman|heckit|heckman two step",
+    "Inverse Mills ratio|mills ratio",
+    "Structural break|structural breaks|structural change|breakpoint|sup wald test",
+    "Chow test|chow",
+    "Breusch-Godfrey test|breusch godfrey|lm test for serial correlation",
+    "Goldfeld-Quandt test|goldfeld quandt",
+    "Ramsey RESET test|ramsey reset|reset",
+    "Jarque-Bera test|jarque bera",
+    "Sargan test|sargan hansen|j test|hansen test|overidentification test|sargan",
+    "Phillips-Perron test|phillips perron",
+    "KPSS test|kpss",
+    "Johansen test|johansen",
+    "Engle-Granger test|engle granger",
+    "Ljung-Box test|ljung box|box pierce",
+    "Wald test|wald",
+    "Likelihood-ratio test|likelihood ratio|lr test",
+    "Lagrange multiplier test|score test|lm test",
+    "Bayesian information criterion|bic|schwarz criterion|sic",
+    "Variance inflation factor|vif",
+    "Newey-West estimator|newey west|hac|hac standard errors",
+    "Dummy variable trap|dummy trap",
+    "Log-log model|log log|double log",
+    "Log-linear model|log linear|semi log",
+    "Fitted value|predicted value|fitted values|y hat",
+    "Specification error|misspecification|model misspecification|functional form misspecification",
+    "Identification|identification problem|parameter identification",
+    "Exclusion restriction|instrument exogeneity",
+    "Weak instrument|weak instruments|weak instrument problem",
+    "Reduced form",
+    "Structural model|structural equation|structural equation model",
+    "First stage",
+    "First-difference estimator|first difference|first differences|first differencing",
+    "Between estimator|between effects",
+    "Pooled OLS|pooled regression|pooled data|pooled cross section",
+    "Two-way fixed effects|twfe",
+    "Time fixed effects|year fixed effects|time effects",
+    "Dynamic panel model|dynamic panel",
+    "Arellano-Bond estimator|arellano bond|difference gmm",
+    "Blundell-Bond estimator|blundell bond|system gmm",
+    "Balanced panel",
+    "Unbalanced panel",
+    "Staggered adoption|staggered difference in differences|staggered did",
+    "Bacon decomposition|goodman bacon|goodman bacon decomposition",
+    "Shift-share instrument|bartik instrument|bartik|shift share|shift share iv",
+    "Potential outcomes|rubin causal model|potential outcomes framework|rubin",
+    "Directed acyclic graph|dag|causal diagram|causal graph",
+    "Collider bias|collider|bad control|bad controls",
+    "Average treatment effect on the treated|att|atet",
+    "Intention to treat|itt|intent to treat",
+    "Multinomial logit|multinomial logistic regression|mlogit",
+    "Conditional logit|mcfadden|mcfadden's model",
+    "Nested logit",
+    "Mixed logit|random parameters logit",
+    "Ordered probit",
+    "Poisson regression|count data model|ppml|poisson",
+    "Negative binomial regression|negative binomial",
+    "Discrete choice model|discrete choice|binary choice model|limited dependent variable|random utility model",
+    "BLP model|berry levinsohn pakes|blp",
+    "Truncated regression|truncation",
+    "Censoring|censored data",
+    "Duration model|survival analysis|hazard model|proportional hazards model|cox model",
+    "Marginal effect|marginal effects|average marginal effect",
+    "Odds ratio",
+    "Ridge regression|ridge",
+    "Double machine learning|debiased machine learning|dml",
+    "Bayesian econometrics|bayesian estimation|bayesian",
+    "Nonparametric regression|kernel regression|non parametric regression|nonparametric",
+    "Nadaraya-Watson estimator|nadaraya watson",
+    "Regression kink design|regression kink|rkd",
+    "Bunching estimator|bunching",
+    "Hedonic regression|hedonic pricing|hedonic model|hedonic",
+    "Gravity model|gravity equation|gravity model of trade",
+    "Oaxaca-Blinder decomposition|oaxaca|oaxaca blinder|blinder oaxaca",
+    "Frisch-Waugh-Lovell theorem|frisch waugh|fwl|frisch waugh lovell",
+    "Forbidden regression",
+    "Lucas critique|lucas",
+    "ARDL|autoregressive distributed lag|distributed lag",
+    "Structural VAR|svar|structural vector autoregression",
+    "Impulse response function|impulse response|irf",
+    "Variance decomposition|forecast error variance decomposition",
+    "Local projections|local projection|jorda",
+    "Kalman filter|kalman",
+    "State-space model|state space",
+    "Markov switching model|regime switching|markov switching|hamilton model",
+    "Hodrick-Prescott filter|hp filter|hodrick prescott",
+    "EGARCH|exponential garch",
+    "Stochastic volatility",
+    "Volatility clustering",
+    "Partial autocorrelation function|pacf",
+    "Autocorrelation function|acf|correlogram",
+    "Trend stationary|trend stationarity",
+    "Difference stationary|integrated of order one|order of integration|i(1)|stochastic trend",
+    "Detrending",
+    "Asymptotic normality|asymptotics|asymptotic theory|asymptotic",
+    "External validity",
+    "Internal validity",
+    "Seemingly unrelated regressions|sur|seemingly unrelated regression",
+    "Three-stage least squares|3sls",
+    "Limited information maximum likelihood|liml",
+    "Nonlinear least squares|non linear least squares|nls",
+    "Method of moments|mom",
+    "Simulated method of moments|smm",
+    "Indirect inference",
+    "Stochastic frontier analysis|stochastic frontier",
+    "Spatial econometrics|spatial autoregressive model|spatial autocorrelation",
+    "Principal component analysis|pca",
+    "Factor model|factor analysis",
+    "Mincer equation|mincer earnings function|mincer",
+    "Phillips curve",
+    "Cobb-Douglas production function|cobb douglas",
+    "P-hacking|data mining|data dredging|specification searching",
+    "Placebo test|falsification test",
+    "Robustness check|robustness",
+    "Balance test|balance table",
+    "Regression to the mean",
+    "Hawthorne effect",
+    "Meta-analysis",
+    "Difference in means|difference of means",
+    "Triple difference|triple differences|ddd",
+    "Judge instrument|judge leniency|examiner design|judge fixed effects",
+    "Ordered logit|ordered logistic regression|proportional odds",
+    "HAR model|har|heterogeneous autoregressive|har rv",
+    "TGARCH|threshold garch",
+    "IGARCH|integrated garch",
+    "GARCH-in-mean|garch m",
+    "DCC-GARCH|dcc|dynamic conditional correlation|multivariate garch",
+    "Elastic net",
+    "Cross-validation|k fold cross validation",
+    "Instrument relevance|relevance condition|relevance",
+    "SUTVA|stable unit treatment value assumption",
+    "Unobserved heterogeneity|individual heterogeneity",
+    "Heterogeneous treatment effects|cate|conditional average treatment effect|treatment effect heterogeneity",
+    "Diebold-Mariano test|diebold mariano",
+    "Zivot-Andrews test|zivot andrews",
+    "Cochrane-Orcutt procedure|cochrane orcutt|cochrane orcutt estimation",
+    "Prais-Winsten estimation|prais winsten",
+    "Hannan-Quinn criterion|hannan quinn|hqic",
+    "Moran's I|moran",
+    "Cook's distance|cook's d",
+    "Shapiro-Wilk test|shapiro wilk",
+    "Kolmogorov-Smirnov test|kolmogorov smirnov|ks test",
+    "Anderson-Rubin test|anderson rubin",
+    "Hansen-Jagannathan bound|hansen jagannathan",
+    "Kernel density estimation|kernel density|kde",
+    "Quasi-maximum likelihood|qmle|pseudo maximum likelihood",
+    "Prior|prior distribution",
+    "Posterior|posterior distribution",
+    "Markov chain Monte Carlo|mcmc|gibbs sampling",
+    "Bayesian VAR|bvar",
+    "Threshold model|threshold autoregressive model|tar|setar|threshold regression",
+    "Zero conditional mean|zero conditional mean assumption|conditional independence assumption|unconfoundedness",
+    "Partial effect|partial effects",
+    "Classical linear regression model|clrm|classical assumptions|ols assumptions",
+    "Inverse probability weighting|ipw",
+    "Delta method",
+    "Slutsky's theorem|slutsky",
+    "Cramér-Rao bound|cramer rao|cramer rao lower bound",
+    "Panel unit root test|levin lin chu|im pesaran shin",
+    "Mundlak approach|mundlak|correlated random effects",
+    "Control function|control function approach",
+    "Vuong test|vuong",
+    "Mean group estimator|mean group|pooled mean group",
+    "Fama-French model|fama french|three factor model|fama french three factor"
+  ],
+  "ambiguous": [
+    {
+      "text": "effects",
+      "answers": ["fixed-effects", "random-effects", "two-way-fixed-effects"]
+    },
+    {
+      "text": "treatment effects",
+      "answers": ["average-treatment-effect", "local-average-treatment-effect"]
+    },
+    {
+      "text": "ml",
+      "answers": ["maximum-likelihood", "machine-learning"]
+    },
+    {
+      "text": "sem",
+      "answers": ["simultaneous-equations-model", "structural-model"]
+    },
+    {
+      "text": "clustering",
+      "answers": ["clustered-standard-errors", "volatility-clustering"]
+    },
+    {
+      "text": "variable",
+      "answers": ["independent-variable", "dependent-variable", "dummy-variable", "control-variable"]
+    },
+    {
+      "text": "variables",
+      "answers": ["independent-variable", "dependent-variable", "dummy-variable", "control-variable"]
+    },
+    {
+      "text": "data",
+      "answers": ["panel-data", "time-series", "cross-sectional-data"]
+    }
+  ],
+  "notes": "Head ranked by introductory courses. Regression in all its simple forms counts once as linear regression. Opposites such as fixed and random effects are separate answers. Fat Tail fact: https://arxiv.org/pdf/2203.16405 (section 2.2) and https://www.tse-fr.eu/sites/default/files/TSE/documents/doc/wp/2017/wp_tse_824.pdf (introduction). Remaining warnings are real pairs of similar names or short forms that name nothing alone; an exact spelling always wins."
+}

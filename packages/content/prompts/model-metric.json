@@ -1,0 +1,881 @@
+{
+  "id": "model-metric",
+  "slot": 7,
+  "text": "Name a loss function, activation or accuracy measure.",
+  "label": "Loss, activation or metric",
+  "category": "Machine learning",
+  "scope": "Losses, activation functions and measures of model quality, in machine learning or statistics.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 100,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "loss",
+      "function",
+      "functions",
+      "loss function",
+      "score",
+      "activation",
+      "activation function",
+      "metric",
+      "error",
+      "index",
+      "statistic",
+      "measure",
+      "unit",
+      "cost",
+      "coefficient"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Activation_function",
+    "https://en.wikipedia.org/wiki/Youden%27s_J_statistic",
+    "https://stormrisk.github.io/2000/wf2000.pdf"
+  ],
+  "answers": [
+    {
+      "display": "ReLU",
+      "aliases": ["rectified linear unit", "rectifier", "rectified linear"],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "Sigmoid",
+      "aliases": ["logistic function", "logistic", "sigmoid function", "logistic sigmoid"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Mean squared error",
+      "aliases": [
+        "mse",
+        "l2 loss",
+        "squared error",
+        "quadratic loss",
+        "l2",
+        "squared loss",
+        "mean square error",
+        "mean squared loss",
+        "squared error loss",
+        "mean squares error",
+        "mean square"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cross-entropy",
+      "aliases": [
+        "cross entropy loss",
+        "binary cross entropy",
+        "log loss",
+        "bce",
+        "categorical cross entropy",
+        "logarithmic loss",
+        "negative log likelihood",
+        "nll",
+        "sparse categorical cross entropy",
+        "crossentropy",
+        "logloss",
+        "softmax loss",
+        "ce loss",
+        "ce",
+        "weighted cross entropy",
+        "cross entropy cost",
+        "binary cross-entropy loss",
+        "softmax cross entropy",
+        "sigmoid cross entropy"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Softmax",
+      "aliases": ["softmax function", "soft max"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Accuracy",
+      "aliases": [
+        "classification accuracy",
+        "percent correct",
+        "accuracy score",
+        "acc",
+        "overall accuracy",
+        "test accuracy",
+        "validation accuracy",
+        "training accuracy"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tanh",
+      "aliases": ["hyperbolic tangent", "tan h"],
+      "tier": "consensus"
+    },
+    {
+      "display": "F1 score",
+      "aliases": [
+        "f1",
+        "f score",
+        "f measure",
+        "dice",
+        "dice coefficient",
+        "dice loss",
+        "dice score",
+        "sorensen dice",
+        "f-1",
+        "macro f1",
+        "micro f1",
+        "weighted f1",
+        "f1 measure"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Mean absolute error",
+      "aliases": [
+        "mae",
+        "l1 loss",
+        "absolute error",
+        "l1",
+        "absolute loss",
+        "mean absolute deviation",
+        "least absolute deviations",
+        "lad"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Precision",
+      "aliases": ["positive predictive value", "ppv"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Recall",
+      "aliases": ["sensitivity", "true positive rate", "tpr", "hit rate", "probability of detection", "hit ratio"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Root mean squared error",
+      "aliases": ["rmse", "root mean square error", "rms error", "rms"],
+      "tier": "crowded"
+    },
+    {
+      "display": "R-squared",
+      "aliases": ["r2", "r^2", "coefficient of determination", "r square", "r2 score", "goodness of fit"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Hinge loss",
+      "aliases": ["hinge", "svm loss", "max margin loss"],
+      "tier": "crowded"
+    },
+    {
+      "display": "AUC",
+      "aliases": [
+        "area under the curve",
+        "roc auc",
+        "auc roc",
+        "auroc",
+        "area under the roc curve",
+        "roc",
+        "roc curve",
+        "c statistic",
+        "receiver operating characteristic"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Leaky ReLU",
+      "aliases": ["lrelu", "leaky rectified linear unit", "leaky"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Confusion matrix",
+      "aliases": ["error matrix", "contingency table", "true positives", "true negatives", "tp", "tn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Huber loss",
+      "aliases": ["huber", "smooth l1 loss", "smooth l1", "smooth mae"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mean absolute percentage error",
+      "aliases": ["mape", "percentage error"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Specificity",
+      "aliases": ["true negative rate", "tnr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "KL divergence",
+      "aliases": ["kullback leibler divergence", "kl", "kullback leibler", "relative entropy", "kld", "kld loss"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GELU",
+      "aliases": ["gaussian error linear unit"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Adjusted R-squared",
+      "aliases": ["adjusted r2"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Error rate",
+      "aliases": [
+        "misclassification rate",
+        "classification error",
+        "zero-one loss",
+        "0-1 loss",
+        "0/1 loss",
+        "classification error rate",
+        "misclassification error"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Perplexity",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "BLEU score",
+      "aliases": ["bleu", "bilingual evaluation understudy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Softplus",
+      "aliases": ["soft plus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ELU",
+      "aliases": ["exponential linear unit"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Swish",
+      "aliases": ["silu", "sigmoid linear unit", "swish 1"],
+      "tier": "offindex"
+    },
+    {
+      "display": "False positive rate",
+      "aliases": ["fpr", "fall out", "false positives", "false alarm rate", "type 1 error", "type i error"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Intersection over union",
+      "aliases": [
+        "iou",
+        "jaccard",
+        "jaccard index",
+        "jaccard similarity",
+        "critical success index",
+        "threat score",
+        "jaccard loss",
+        "miou",
+        "mean iou",
+        "tanimoto"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Step function",
+      "aliases": [
+        "binary step",
+        "heaviside",
+        "heaviside step function",
+        "threshold function",
+        "unit step",
+        "threshold",
+        "step"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Linear activation",
+      "aliases": ["identity function", "identity", "linear"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Entropy",
+      "aliases": ["shannon entropy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pearson correlation",
+      "aliases": ["correlation", "pearson", "correlation coefficient"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cohen's kappa",
+      "aliases": ["kappa", "cohen kappa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Log-likelihood",
+      "aliases": ["likelihood", "maximum likelihood", "likelihood function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cosine similarity",
+      "aliases": ["cosine", "cosine distance", "cosine loss", "cosine embedding loss"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gini coefficient",
+      "aliases": ["gini"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Validation loss",
+      "aliases": ["test loss", "validation error", "test error", "training loss"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Brier score",
+      "aliases": ["brier"],
+      "tier": "edge"
+    },
+    {
+      "display": "SELU",
+      "aliases": ["scaled exponential linear unit"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "PReLU",
+      "aliases": ["parametric relu", "parametric rectified linear unit"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Mish",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Maxout",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Focal loss",
+      "aliases": ["focal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Triplet loss",
+      "aliases": ["triplet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Contrastive loss",
+      "aliases": ["contrastive"],
+      "tier": "edge"
+    },
+    {
+      "display": "InfoNCE",
+      "aliases": ["info nce loss", "nt-xent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adversarial loss",
+      "aliases": ["gan loss", "minimax loss", "discriminator loss", "generator loss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wasserstein loss",
+      "aliases": ["wasserstein", "wasserstein distance", "earth mover's distance", "wgan loss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matthews correlation coefficient",
+      "aliases": ["mcc", "matthews", "phi coefficient"],
+      "tier": "edge"
+    },
+    {
+      "display": "Balanced accuracy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Top-5 accuracy",
+      "aliases": ["top k accuracy", "top 5", "top k", "top 1 accuracy", "top 5 error", "top 1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean average precision",
+      "aliases": ["map", "average precision", "ap", "map@50", "mean ap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Precision-recall curve",
+      "aliases": ["auprc", "pr auc", "pr curve", "area under the precision recall curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Akaike information criterion",
+      "aliases": ["aic", "akaike"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bayesian information criterion",
+      "aliases": ["bic", "schwarz criterion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Silhouette score",
+      "aliases": ["silhouette", "silhouette coefficient"],
+      "tier": "edge"
+    },
+    {
+      "display": "ROUGE",
+      "aliases": ["rouge score", "rouge n", "rouge l"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fréchet inception distance",
+      "aliases": ["fid", "frechet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean squared logarithmic error",
+      "aliases": ["msle", "rmsle", "root mean squared logarithmic error", "squared log error"],
+      "tier": "edge"
+    },
+    {
+      "display": "Symmetric mean absolute percentage error",
+      "aliases": ["smape"],
+      "tier": "edge"
+    },
+    {
+      "display": "False negative rate",
+      "aliases": ["fnr", "miss rate", "false negatives", "type 2 error", "type ii error"],
+      "tier": "edge"
+    },
+    {
+      "display": "Negative predictive value",
+      "aliases": ["npv"],
+      "tier": "edge"
+    },
+    {
+      "display": "False discovery rate",
+      "aliases": ["fdr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quantile loss",
+      "aliases": ["pinball loss", "pinball", "quantile", "check loss", "tilted loss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exponential loss",
+      "aliases": ["adaboost loss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reconstruction loss",
+      "aliases": ["reconstruction error", "autoencoder loss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Word error rate",
+      "aliases": ["wer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean absolute scaled error",
+      "aliases": ["mase"],
+      "tier": "edge"
+    },
+    {
+      "display": "Normalized discounted cumulative gain",
+      "aliases": ["ndcg", "dcg", "discounted cumulative gain", "cumulative gain"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gini impurity",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sign function",
+      "aliases": ["signum", "sign"],
+      "tier": "edge"
+    },
+    {
+      "display": "Edit distance",
+      "aliases": ["levenshtein", "levenshtein distance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mutual information",
+      "aliases": ["mi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Information gain",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Residual sum of squares",
+      "aliases": ["rss", "sum of squared errors", "sse", "sum of squared residuals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spearman correlation",
+      "aliases": ["spearman", "spearman rank correlation", "spearman's rho"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cross-validation score",
+      "aliases": ["cross validation", "cv score"],
+      "tier": "edge"
+    },
+    {
+      "display": "ELBO",
+      "aliases": ["evidence lower bound", "variational lower bound", "vae loss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Signal-to-noise ratio",
+      "aliases": ["snr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean reciprocal rank",
+      "aliases": ["mrr", "reciprocal rank", "mean reciprocal ranking"],
+      "tier": "edge"
+    },
+    {
+      "display": "F-beta score",
+      "aliases": ["fbeta", "f2", "f2 score", "f beta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expected calibration error",
+      "aliases": ["ece", "calibration error", "calibration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hamming loss",
+      "aliases": ["hamming", "hamming distance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Standard error",
+      "aliases": ["residual standard error", "standard error of the regression", "standard error of the estimate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Standard deviation",
+      "aliases": ["std", "std dev"],
+      "tier": "edge"
+    },
+    {
+      "display": "Variance",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bias",
+      "aliases": ["model bias"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chi-squared statistic",
+      "aliases": ["chi squared", "chi square", "chi squared test"],
+      "tier": "edge"
+    },
+    {
+      "display": "F-statistic",
+      "aliases": ["f stat", "f test"],
+      "tier": "edge"
+    },
+    {
+      "display": "P-value",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Euclidean distance",
+      "aliases": ["euclidean"],
+      "tier": "edge"
+    },
+    {
+      "display": "Manhattan distance",
+      "aliases": ["manhattan"],
+      "tier": "edge"
+    },
+    {
+      "display": "T-statistic",
+      "aliases": ["t stat", "t test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean error",
+      "aliases": ["bias error", "mean bias error", "mbe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peirce skill score",
+      "aliases": [
+        "youden's j",
+        "youden index",
+        "youden",
+        "peirce",
+        "informedness",
+        "true skill statistic",
+        "hanssen kuipers"
+      ],
+      "tier": "fattail",
+      "fact": "It dates from an 1884 row over tornado forecasts that always saying 'no tornado' would have beaten on accuracy."
+    },
+    {
+      "display": "RReLU",
+      "aliases": ["randomized leaky relu", "randomised leaky relu"],
+      "noFuzzy": true
+    },
+    {
+      "display": "ReLU6",
+      "aliases": [],
+      "noFuzzy": true
+    },
+    {
+      "display": "CReLU",
+      "aliases": ["concatenated relu"],
+      "noFuzzy": true
+    },
+    {
+      "display": "CELU",
+      "aliases": [],
+      "noFuzzy": true
+    },
+    {
+      "display": "GLU",
+      "aliases": ["gated linear unit", "gated linear"],
+      "noFuzzy": true
+    },
+    {
+      "display": "SwiGLU",
+      "aliases": [],
+      "noFuzzy": true
+    },
+    {
+      "display": "GEGLU",
+      "aliases": [],
+      "noFuzzy": true
+    },
+    {
+      "display": "GIoU loss",
+      "aliases": ["giou", "generalized iou"],
+      "noFuzzy": true
+    },
+    {
+      "display": "DIoU loss",
+      "aliases": ["diou", "distance iou"],
+      "noFuzzy": true
+    },
+    {
+      "display": "CIoU loss",
+      "aliases": ["ciou", "complete iou"],
+      "noFuzzy": true
+    },
+    {
+      "display": "METEOR",
+      "aliases": [],
+      "noFuzzy": true
+    },
+    {
+      "display": "CIDEr",
+      "aliases": [],
+      "noFuzzy": true
+    },
+    {
+      "display": "SPICE",
+      "aliases": [],
+      "noFuzzy": true
+    },
+    {
+      "display": "COMET",
+      "aliases": [],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Noise contrastive estimation|nce",
+    "Hard sigmoid",
+    "Hard swish|hardswish",
+    "Hard tanh|hardtanh",
+    "Softsign|soft sign",
+    "Softmin",
+    "Sparsemax",
+    "Gumbel softmax|gumbel",
+    "Log softmax|logsoftmax",
+    "Hardshrink|hard shrink",
+    "Softshrink|soft shrink",
+    "Tanhshrink",
+    "LogSigmoid|log sigmoid",
+    "Squareplus",
+    "Snake activation|snake",
+    "ELiSH",
+    "Hierarchical softmax",
+    "Arctangent activation|arctan|atan|arctangent",
+    "Sine activation|sine|sinusoid|siren",
+    "Gaussian activation|gaussian|radial basis function|rbf",
+    "Bent identity",
+    "Absolute value activation|absolute value|abs",
+    "APTx",
+    "Log-cosh loss|log cosh",
+    "Tversky loss|tversky|tversky index",
+    "Lovász loss|lovasz|lovasz softmax",
+    "Center loss|centre loss",
+    "ArcFace loss|arcface|additive angular margin loss",
+    "CTC loss|ctc|connectionist temporal classification",
+    "Perceptual loss|vgg loss|content loss|feature loss|perceptual",
+    "Style loss|gram matrix loss",
+    "Cycle consistency loss|cycle consistency",
+    "Perceptron loss|perceptron criterion",
+    "Squared hinge loss|squared hinge",
+    "Margin ranking loss|ranking loss|margin loss|pairwise ranking loss",
+    "Bayesian personalized ranking|bpr",
+    "Poisson loss|poisson|poisson deviance",
+    "Gamma deviance|gamma loss",
+    "Tweedie loss|tweedie deviance|tweedie",
+    "Deviance",
+    "Total variation loss|total variation",
+    "Label smoothing|label smoothing cross entropy",
+    "Tukey's biweight loss|tukey biweight|bisquare",
+    "Cauchy loss|lorentzian loss",
+    "Barron loss|general robust loss",
+    "Charbonnier loss|charbonnier",
+    "Epsilon-insensitive loss|svr loss|epsilon insensitive",
+    "Wing loss",
+    "LPIPS|learned perceptual image patch similarity",
+    "SSIM|structural similarity|structural similarity index",
+    "PSNR|peak signal to noise ratio",
+    "Inception score",
+    "Jensen-Shannon divergence|jensen shannon|js divergence",
+    "Hellinger distance|hellinger",
+    "Maximum mean discrepancy|mmd",
+    "Bhattacharyya distance|bhattacharyya",
+    "Hausdorff distance|hausdorff",
+    "Chamfer distance|chamfer|chamfer loss",
+    "chrF",
+    "BERTScore|bert score",
+    "Character error rate|cer",
+    "Translation edit rate|ter|translation error rate",
+    "Exact match|em",
+    "Pass@k|pass at k",
+    "Elo rating|elo",
+    "Precision at k|p@k|precision@k",
+    "Recall at k|recall@k",
+    "Lift|lift chart|gain chart|lift curve|gain",
+    "Kolmogorov-Smirnov statistic|ks|ks statistic|kolmogorov smirnov|ks test",
+    "Fowlkes-Mallows index|fowlkes mallows|g measure",
+    "G-mean|geometric mean score",
+    "Rand index|rand",
+    "Adjusted Rand index|ari|adjusted rand",
+    "Normalized mutual information|nmi|normalised mutual information",
+    "V-measure|v measure",
+    "Homogeneity score|homogeneity",
+    "Completeness score|completeness",
+    "Davies-Bouldin index|davies bouldin",
+    "Calinski-Harabasz index|calinski harabasz|variance ratio criterion",
+    "Dunn index|dunn",
+    "Purity|cluster purity",
+    "Inertia|within cluster sum of squares|wcss",
+    "Continuous ranked probability score|crps",
+    "Ranked probability score|rps",
+    "Energy score",
+    "Winkler score|winkler|interval score|weighted interval score",
+    "Brier skill score",
+    "Heidke skill score|heidke",
+    "Gilbert skill score|equitable threat score|gilbert",
+    "Median absolute error|medae",
+    "Max error|maximum error|maximum residual error",
+    "Relative absolute error|rae",
+    "Relative squared error|rse",
+    "Root relative squared error|rrse",
+    "Normalized RMSE|nrmse",
+    "Weighted absolute percentage error|wape|wmape",
+    "Mean percentage error|mpe",
+    "Explained variance|explained variance score",
+    "Kendall's tau|kendall|kendall tau",
+    "Concordance index|c index|harrell's c index",
+    "Concordance correlation coefficient|lin's ccc",
+    "Nash-Sutcliffe efficiency|nash sutcliffe|nse",
+    "Mallows's Cp|mallows|mallows cp",
+    "McFadden's pseudo R-squared|pseudo r squared|mcfadden|pseudo r2",
+    "Out-of-bag error|oob|out of bag",
+    "Diagnostic odds ratio|dor|odds ratio",
+    "Positive likelihood ratio",
+    "Prevalence threshold",
+    "Markedness|delta p",
+    "False omission rate",
+    "Theil's U|theil|theil u",
+    "Tracking signal",
+    "Panoptic quality",
+    "MOTA|multiple object tracking accuracy",
+    "Average recall",
+    "Demographic parity|statistical parity",
+    "Equalized odds|equalised odds",
+    "Direct preference optimization loss|dpo|dpo loss",
+    "Policy gradient loss|policy loss",
+    "Temporal difference error|td error|bellman error",
+    "Sinkhorn loss|sinkhorn|sinkhorn distance",
+    "Barlow Twins loss|barlow twins",
+    "N-pair loss|n pair",
+    "Knowledge distillation loss|distillation loss",
+    "Fleiss' kappa|fleiss",
+    "Krippendorff's alpha|krippendorff",
+    "Hannan-Quinn criterion|hannan quinn|hqic",
+    "Deviance information criterion|dic",
+    "WAIC|watanabe akaike information criterion|widely applicable information criterion",
+    "Cumulative accuracy profile|cap curve|accuracy ratio",
+    "Population stability index|psi",
+    "Negative likelihood ratio",
+    "Regret",
+    "Pixel accuracy",
+    "Kernel inception distance|kid",
+    "CLIP score",
+    "Mean opinion score|mos",
+    "CosFace loss|cosface",
+    "SphereFace loss|sphereface|angular softmax",
+    "Circle loss",
+    "Supervised contrastive loss|supcon",
+    "VICReg loss|vicreg",
+    "LINEX loss|linex",
+    "Least squares GAN loss|lsgan",
+    "Root mean squared percentage error|rmspe",
+    "Information coefficient|ic",
+    "Squared ReLU|relu squared|primer activation",
+    "Median absolute percentage error|mdape",
+    "PPO loss|ppo|ppo clip loss|clipped surrogate objective",
+    "Itakura-Saito distance|itakura saito",
+    "Mahalanobis distance|mahalanobis",
+    "Total sum of squares|tss|sst",
+    "Predicted R-squared|predicted r2|press statistic|press",
+    "Bits per dimension|bits per byte|bits per character|bpc"
+  ],
+  "ambiguous": [
+    {
+      "text": "likelihood ratio",
+      "answers": ["positive-likelihood-ratio", "negative-likelihood-ratio"]
+    },
+    {
+      "text": "f",
+      "answers": ["f1-score", "f-statistic"]
+    }
+  ],
+  "notes": "The short form c alone is refused on purpose. MAE, MSE and similar errors count as loss or measure. Binary and categorical cross-entropy count once with cross-entropy, and log loss is the same thing. The Dice score equals F1, so it is an alias of F1. SiLU is Swish. Threat score equals Jaccard. Fat Tail fact: https://stormrisk.github.io/2000/wf2000.pdf (Finley and Peirce, 1884), https://en.wikipedia.org/wiki/Youden%27s_J_statistic (Peirce skill score is the same measure) and https://www.ecmwf.int/sites/default/files/elibrary/2007/15490-verification-categorical-forecasts.pdf (never forecasting a tornado gives 98.2%). Remaining warnings are real pairs of similar names or short forms that name nothing alone; an exact spelling always wins."
+}

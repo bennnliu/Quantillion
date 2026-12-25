@@ -1,0 +1,967 @@
+{
+  "id": "shape",
+  "slot": 7,
+  "text": "Name a geometric shape or solid.",
+  "label": "Geometric shape",
+  "category": "Geometry",
+  "scope": "Flat shapes, solids, curves and fractals. Any polygon or polyhedron with a name counts.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 150,
+  "strip": {
+    "prefix": ["regular"],
+    "suffix": ["shape"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_mathematical_shapes",
+    "https://mathworld.wolfram.com/JohnsonSolid.html",
+    "https://mathshistory.st-andrews.ac.uk/Extras/Archimedean_solids"
+  ],
+  "answers": [
+    {
+      "display": "Triangle",
+      "aliases": ["triangular", "3-gon", "trigon"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Square",
+      "aliases": ["squares"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Circle",
+      "aliases": ["circular", "disc", "disk", "round"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Rectangle",
+      "aliases": ["oblong", "rectangular"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pentagon",
+      "aliases": ["5-gon", "pentagonal"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Hexagon",
+      "aliases": ["6-gon", "hexagonal"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Octagon",
+      "aliases": ["8-gon", "octagonal"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cube",
+      "aliases": ["hexahedron", "cubic", "3d square", "dice", "die", "d6", "six sided die"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sphere",
+      "aliases": ["ball", "spherical", "globe", "orb", "3d circle"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Trapezoid",
+      "aliases": ["trapezium", "trapezoidal"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Rhombus",
+      "aliases": ["rhomb", "lozenge"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Dodecahedron",
+      "aliases": ["regular dodecahedron", "12 sided die", "d12"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Parallelogram",
+      "tier": "crowded"
+    },
+    {
+      "display": "Pyramid",
+      "aliases": ["square pyramid", "square based pyramid", "egyptian pyramid", "3d triangle"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cylinder",
+      "aliases": ["circular cylinder", "cylindrical", "tube", "right cylinder"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cone",
+      "aliases": ["circular cone", "conical", "right cone", "right circular cone"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oval",
+      "tier": "offindex"
+    },
+    {
+      "display": "Ellipse",
+      "aliases": ["elliptical"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Diamond",
+      "tier": "offindex"
+    },
+    {
+      "display": "Star",
+      "aliases": ["five pointed star", "5 pointed star"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Heptagon",
+      "aliases": ["septagon", "7-gon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nonagon",
+      "aliases": ["enneagon", "9-gon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Decagon",
+      "aliases": ["10-gon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dodecagon",
+      "aliases": ["12-gon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hendecagon",
+      "aliases": ["undecagon", "11-gon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tetrahedron",
+      "aliases": ["triangular pyramid", "triangle based pyramid", "triangle pyramid", "d4"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Icosahedron",
+      "aliases": ["d20", "20 sided die"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Octahedron",
+      "aliases": ["d8"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Prism",
+      "tier": "offindex"
+    },
+    {
+      "display": "Triangular prism",
+      "aliases": ["toblerone", "triangle prism"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rectangular prism",
+      "aliases": [
+        "cuboid",
+        "box",
+        "brick",
+        "rectangular cuboid",
+        "right rectangular prism",
+        "rectangle prism",
+        "rectangular box",
+        "3d rectangle"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kite",
+      "aliases": ["deltoid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quadrilateral",
+      "aliases": ["quadrangle", "tetragon", "4-gon", "quad"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polygon",
+      "tier": "offindex"
+    },
+    {
+      "display": "Semicircle",
+      "aliases": ["half circle", "semi circle", "half moon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Heart",
+      "aliases": ["love heart"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crescent",
+      "aliases": ["moon", "crescent moon", "lune"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Equilateral triangle",
+      "aliases": ["equilateral"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Isosceles triangle",
+      "aliases": ["isosceles"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Scalene triangle",
+      "aliases": ["scalene"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Right triangle",
+      "aliases": ["right angled triangle", "right angle triangle", "right-angle triangle"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Torus",
+      "aliases": ["donut", "doughnut", "toroid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hexagonal prism",
+      "aliases": ["hexagon prism"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hemisphere",
+      "aliases": ["half sphere", "semi sphere"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cross",
+      "aliases": ["plus", "plus sign", "greek cross"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arrow",
+      "aliases": ["arrowhead"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spiral",
+      "aliases": ["swirl"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sine wave",
+      "aliases": ["wave", "sine curve", "sinusoid", "wavy line"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ring",
+      "aliases": ["annulus", "washer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Line",
+      "aliases": ["line segment", "straight line", "segment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Polyhedron",
+      "tier": "edge"
+    },
+    {
+      "display": "Pentagram",
+      "aliases": ["pentacle", "five-point star"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hexagram",
+      "aliases": ["star of david", "six pointed star", "6 pointed star"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parabola",
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperbola",
+      "tier": "edge"
+    },
+    {
+      "display": "Helix",
+      "aliases": ["spring", "coil", "corkscrew"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parallelepiped",
+      "tier": "edge"
+    },
+    {
+      "display": "Egg",
+      "aliases": ["egg shape", "ovoid"],
+      "tier": "edge"
+    },
+    {
+      "display": "Teardrop",
+      "aliases": ["tear drop", "drop", "raindrop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ellipsoid",
+      "tier": "edge"
+    },
+    {
+      "display": "Spheroid",
+      "aliases": ["oblate spheroid", "prolate spheroid", "rugby ball"],
+      "tier": "edge"
+    },
+    {
+      "display": "Obtuse triangle",
+      "aliases": ["obtuse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Acute triangle",
+      "aliases": ["acute"],
+      "tier": "edge"
+    },
+    {
+      "display": "Isosceles trapezoid",
+      "aliases": ["isosceles trapezium"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sector",
+      "aliases": ["circular sector", "pizza slice", "pie slice", "wedge of a circle", "slice"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quarter circle",
+      "aliases": ["quadrant", "quarter"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arc",
+      "aliases": ["circular arc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frustum",
+      "aliases": ["truncated cone", "conical frustum", "truncated pyramid"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tesseract",
+      "aliases": ["hypercube", "4d cube", "8-cell", "four dimensional cube"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pentagonal prism",
+      "aliases": ["pentagon prism"],
+      "tier": "edge"
+    },
+    {
+      "display": "Octagonal prism",
+      "aliases": ["octagon prism"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pentagonal pyramid",
+      "tier": "edge"
+    },
+    {
+      "display": "Hexagonal pyramid",
+      "tier": "edge"
+    },
+    {
+      "display": "Square prism",
+      "tier": "edge"
+    },
+    {
+      "display": "Truncated icosahedron",
+      "aliases": ["soccer ball", "football", "buckyball", "buckminsterfullerene"],
+      "tier": "edge"
+    },
+    {
+      "display": "Icosagon",
+      "aliases": ["20-gon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Möbius strip",
+      "aliases": ["mobius strip", "moebius band", "mobius band", "mobius", "mobius loop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Klein bottle",
+      "aliases": ["klein"],
+      "tier": "edge"
+    },
+    {
+      "display": "L-shape",
+      "aliases": ["l shape", "gnomon", "letter l"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chevron",
+      "tier": "edge"
+    },
+    {
+      "display": "Capsule",
+      "aliases": ["spherocylinder", "pill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cardioid",
+      "tier": "edge"
+    },
+    {
+      "display": "Antiprism",
+      "aliases": ["square antiprism"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rhomboid",
+      "tier": "edge"
+    },
+    {
+      "display": "Concave polygon",
+      "tier": "edge"
+    },
+    {
+      "display": "Convex polygon",
+      "tier": "edge"
+    },
+    {
+      "display": "Tridecagon",
+      "aliases": ["13-gon", "triskaidecagon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tetradecagon",
+      "aliases": ["14-gon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pentadecagon",
+      "aliases": ["15-gon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hexadecagon",
+      "aliases": ["16-gon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Triacontagon",
+      "aliases": ["30-gon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chiliagon",
+      "aliases": ["1000-gon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hectogon",
+      "aliases": ["100-gon", "hecatontagon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rhombic dodecahedron",
+      "tier": "edge"
+    },
+    {
+      "display": "Cuboctahedron",
+      "tier": "edge"
+    },
+    {
+      "display": "Reuleaux triangle",
+      "aliases": ["reuleaux"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fractal",
+      "tier": "edge"
+    },
+    {
+      "display": "Koch snowflake",
+      "aliases": ["snowflake", "koch curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sierpinski triangle",
+      "aliases": ["sierpinski gasket", "sierpinski sieve", "sierpinski"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mandelbrot set",
+      "aliases": ["mandelbrot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wedge",
+      "tier": "edge"
+    },
+    {
+      "display": "Golden rectangle",
+      "tier": "edge"
+    },
+    {
+      "display": "Platonic solid",
+      "tier": "edge"
+    },
+    {
+      "display": "Point",
+      "aliases": ["dot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Angle",
+      "aliases": ["right angle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Curve",
+      "aliases": ["curved line"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trefoil",
+      "aliases": ["trefoil knot", "clover", "shamrock", "three leaf clover", "three leaved clover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quatrefoil",
+      "aliases": ["four leaf clover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lemniscate",
+      "aliases": [
+        "infinity symbol",
+        "infinity",
+        "infinity sign",
+        "figure eight",
+        "figure 8",
+        "lemniscate of bernoulli"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Trapezoidal prism",
+      "aliases": ["trapezoid prism", "trapezium prism"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rectangular pyramid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Irregular polygon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "X shape",
+      "aliases": ["x", "letter x", "saltire"],
+      "tier": "edge"
+    },
+    {
+      "display": "T shape",
+      "aliases": ["letter t"],
+      "tier": "edge"
+    },
+    {
+      "display": "U shape",
+      "aliases": ["horseshoe", "letter u"],
+      "tier": "edge"
+    },
+    {
+      "display": "S shape",
+      "aliases": ["letter s", "s curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "V shape",
+      "aliases": ["letter v"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lightning bolt",
+      "aliases": ["lightning"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Flower",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Leaf",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Shield",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hourglass",
+      "aliases": ["bow tie", "bowtie"],
+      "tier": "edge"
+    },
+    {
+      "display": "Asterisk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yin yang",
+      "aliases": ["taijitu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Concentric circles",
+      "aliases": ["bullseye"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rainbow",
+      "aliases": ["arch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bell curve",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trochoid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hypocycloid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rhombic prism",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gömböc",
+      "aliases": ["gomboc", "goemboec"],
+      "tier": "fattail",
+      "fact": "Set it down any way you like and it rolls back to the same resting point, much like a tortoise."
+    }
+  ],
+  "tail": [
+    "Heptadecagon|17-gon|heptakaidecagon",
+    "Octadecagon|18-gon",
+    "Enneadecagon|19-gon|nonadecagon",
+    "Icositetragon|24-gon",
+    "Tetracontagon|40-gon",
+    "Pentacontagon|50-gon",
+    "Hexacontagon|60-gon",
+    "Myriagon|10000-gon",
+    "Megagon|1000000-gon",
+    "Apeirogon",
+    "Digon|bigon|2-gon",
+    "Monogon|1-gon|henagon",
+    "Heptagram|seven pointed star|septagram",
+    "Octagram|eight pointed star|8 pointed star",
+    "Enneagram|nine pointed star|nonagram",
+    "Decagram|ten pointed star",
+    "Star polygon",
+    "Triskelion|triskele",
+    "Cyclic quadrilateral",
+    "Tangential quadrilateral",
+    "Right trapezoid|right trapezium",
+    "Dart|concave kite|penrose dart",
+    "Pentomino|pentominoes",
+    "Polyomino",
+    "Tetromino|tetris piece|tetris block",
+    "Domino",
+    "Hexomino",
+    "Heptahedron",
+    "Enneahedron",
+    "Decahedron",
+    "Pentahedron",
+    "Tetradecahedron",
+    "Truncated tetrahedron",
+    "Truncated cube",
+    "Truncated octahedron",
+    "Truncated dodecahedron",
+    "Truncated cuboctahedron|great rhombicuboctahedron",
+    "Truncated icosidodecahedron|great rhombicosidodecahedron",
+    "Rhombicuboctahedron|small rhombicuboctahedron",
+    "Rhombicosidodecahedron|small rhombicosidodecahedron",
+    "Icosidodecahedron",
+    "Snub cube|snub cuboctahedron",
+    "Snub dodecahedron|snub icosidodecahedron",
+    "Archimedean solid",
+    "Catalan solid",
+    "Johnson solid",
+    "Kepler-Poinsot polyhedron|kepler poinsot",
+    "Triakis tetrahedron",
+    "Tetrakis hexahedron",
+    "Triakis octahedron",
+    "Triakis icosahedron",
+    "Pentakis dodecahedron",
+    "Disdyakis dodecahedron|hexakis octahedron",
+    "Disdyakis triacontahedron|hexakis icosahedron|d120",
+    "Deltoidal icositetrahedron|trapezoidal icositetrahedron",
+    "Deltoidal hexecontahedron",
+    "Pentagonal icositetrahedron",
+    "Pentagonal hexecontahedron",
+    "Rhombic triacontahedron|d30",
+    "Rhombohedron",
+    "Trapezohedron|pentagonal trapezohedron|d10|deltohedron",
+    "Bipyramid|dipyramid|square bipyramid|double pyramid",
+    "Triangular bipyramid|triangular dipyramid",
+    "Pentagonal bipyramid|pentagonal dipyramid",
+    "Hexagonal bipyramid",
+    "Heptagonal prism|heptagon prism",
+    "Decagonal prism",
+    "Dodecagonal prism",
+    "Heptagonal pyramid",
+    "Octagonal pyramid",
+    "Octagonal antiprism",
+    "Pentagonal antiprism",
+    "Hexagonal antiprism",
+    "Oblique prism",
+    "Oblique cylinder",
+    "Elliptic cylinder|elliptical cylinder",
+    "Triangular cupola|cupola",
+    "Square cupola",
+    "Pentagonal cupola",
+    "Pentagonal rotunda|rotunda",
+    "Elongated triangular pyramid",
+    "Elongated square pyramid",
+    "Elongated pentagonal pyramid",
+    "Gyroelongated square pyramid",
+    "Gyroelongated pentagonal pyramid",
+    "Elongated triangular bipyramid",
+    "Elongated square bipyramid",
+    "Elongated pentagonal bipyramid",
+    "Gyroelongated square bipyramid",
+    "Elongated triangular cupola",
+    "Elongated square cupola",
+    "Elongated pentagonal cupola",
+    "Gyrobifastigium",
+    "Triangular orthobicupola",
+    "Square orthobicupola",
+    "Square gyrobicupola",
+    "Elongated square gyrobicupola|pseudo rhombicuboctahedron",
+    "Augmented triangular prism",
+    "Biaugmented triangular prism",
+    "Triaugmented triangular prism",
+    "Augmented hexagonal prism",
+    "Tridiminished icosahedron",
+    "Snub disphenoid",
+    "Snub square antiprism",
+    "Sphenocorona",
+    "Sphenomegacorona",
+    "Hebesphenomegacorona",
+    "Disphenocingulum",
+    "Bilunabirotunda",
+    "Triangular hebesphenorotunda",
+    "Disphenoid",
+    "Deltahedron",
+    "Small stellated dodecahedron",
+    "Great stellated dodecahedron",
+    "Great dodecahedron",
+    "Great icosahedron",
+    "Stella octangula|stellated octahedron",
+    "Szilassi polyhedron|szilassi",
+    "Császár polyhedron|csaszar",
+    "Pyritohedron",
+    "Scalenohedron",
+    "Zonohedron",
+    "Plesiohedron",
+    "Parallelohedron",
+    "Elongated dodecahedron",
+    "Geodesic dome|geodesic sphere|geodesic polyhedron",
+    "Goldberg polyhedron",
+    "Prismatoid",
+    "Scutoid",
+    "Ungula|cylindrical wedge",
+    "Spherical cap|dome|cap",
+    "Spherical segment|spherical zone",
+    "Spherical sector|spherical cone",
+    "Spherical wedge",
+    "Spherical shell|hollow sphere|shell",
+    "Spherical triangle",
+    "Double cone|bicone",
+    "Conoid",
+    "Hyperboloid|cooling tower",
+    "Paraboloid|dish",
+    "Hyperbolic paraboloid|pringle|saddle|saddle surface",
+    "Catenoid",
+    "Helicoid|spiral staircase",
+    "Cyclide|dupin cyclide",
+    "Superellipse|squircle|lame curve",
+    "Superellipsoid|superegg",
+    "Steinmetz solid|bicylinder|steinmetz",
+    "Oloid",
+    "Sphericon",
+    "Lens|lenticular shape|vesica piscis|vesica",
+    "Lemon",
+    "Gabriel's horn|torricelli's trumpet",
+    "Pseudosphere",
+    "Cinquefoil",
+    "Circular triangle",
+    "Circular segment|segment of a circle|circle segment",
+    "Arbelos|shoemaker's knife",
+    "Salinon|salt cellar",
+    "Stadium|racetrack|discorectangle|obround",
+    "Rounded rectangle|rounded square",
+    "Reuleaux polygon",
+    "Astroid",
+    "Deltoid curve|three-cusped hypocycloid|tricuspoid",
+    "Nephroid",
+    "Epicycloid",
+    "Epitrochoid|spirograph",
+    "Hypotrochoid",
+    "Cycloid",
+    "Limaçon|limacon",
+    "Rose curve|rhodonea|rose",
+    "Catenary",
+    "Conic section|conic",
+    "Archimedean spiral|archimedes spiral",
+    "Logarithmic spiral",
+    "Golden spiral|fibonacci spiral",
+    "Golden triangle",
+    "Fermat's spiral",
+    "Euler spiral|clothoid|cornu spiral",
+    "Conchoid",
+    "Cissoid",
+    "Witch of Agnesi",
+    "Folium of Descartes|folium",
+    "Lissajous curve|lissajous figure|lissajous",
+    "Lituus",
+    "Hilbert curve",
+    "Dragon curve",
+    "Menger sponge|menger",
+    "Sierpinski carpet",
+    "Julia set|julia",
+    "Cantor set|cantor dust",
+    "Pythagoras tree|pythagorean tree",
+    "Apollonian gasket",
+    "Barnsley fern|fern",
+    "Penrose triangle|impossible triangle|tribar",
+    "Penrose tile|penrose tiling",
+    "Penrose stairs|impossible stairs",
+    "Hat|einstein tile|hat monotile|aperiodic monotile",
+    "Spectre|spectre tile",
+    "Borromean rings",
+    "Cross-cap|crosscap",
+    "Boy's surface",
+    "Roman surface|steiner surface",
+    "Whitney umbrella",
+    "Monkey saddle",
+    "Real projective plane|projective plane",
+    "Double torus|genus 2 torus|two holed torus",
+    "Hypersphere|3-sphere|4d sphere|glome",
+    "Pentachoron|5-cell|4-simplex",
+    "24-cell|octaplex",
+    "120-cell",
+    "600-cell",
+    "16-cell|hexadecachoron",
+    "Penteract|5-cube",
+    "Simplex",
+    "Polytope",
+    "Polychoron",
+    "Duocylinder",
+    "Spherinder",
+    "Heronian triangle",
+    "Kepler triangle",
+    "Pythagorean triangle|3 4 5 triangle|3-4-5 triangle",
+    "Pedal triangle",
+    "Orthic triangle",
+    "Medial triangle",
+    "Isosceles right triangle|45 45 90 triangle|45-45-90 triangle",
+    "30-60-90 triangle|30 60 90",
+    "Varignon parallelogram",
+    "Zigzag|zig zag",
+    "Tomahawk",
+    "Balbis",
+    "Bicorn",
+    "Cog|gear",
+    "Barrel",
+    "Spindle",
+    "Crown",
+    "Obelisk",
+    "Fish",
+    "Kidney shape|kidney|bean",
+    "Pear shape|pear",
+    "Octant",
+    "Incircle|inscribed circle",
+    "Circumcircle|circumscribed circle",
+    "Icosihenagon|21-gon",
+    "Icosidigon|22-gon",
+    "Icositrigon|23-gon",
+    "Icosipentagon|25-gon|pentacosagon",
+    "Heptacontagon|70-gon",
+    "Octacontagon|80-gon",
+    "Enneacontagon|90-gon",
+    "257-gon|diacosipentacontaheptagon",
+    "65537-gon",
+    "Hexeract|6-cube",
+    "Orthoplex|cross polytope|5-orthoplex",
+    "Nonagonal prism|enneagonal prism",
+    "Rhombic icosahedron",
+    "Bilinski dodecahedron",
+    "Jessen's icosahedron",
+    "Schönhardt polyhedron|schonhardt",
+    "Reuleaux tetrahedron",
+    "Meissner body|meissner tetrahedron",
+    "Tractrix",
+    "Involute",
+    "Cassini oval|cassini",
+    "Cruciform",
+    "Strophoid",
+    "Kappa curve",
+    "Butterfly curve",
+    "Devil's curve",
+    "Trident curve",
+    "Serpentine curve|serpentine",
+    "Peano curve",
+    "Gosper curve|flowsnake",
+    "Lévy C curve|levy curve|c curve",
+    "Vicsek fractal|vicsek",
+    "T-square fractal|t square",
+    "Sierpinski tetrahedron|tetrix|sierpinski pyramid",
+    "Flower of life",
+    "Seed of life",
+    "Metatron's cube",
+    "Triquetra",
+    "Polycube|tetracube|soma cube",
+    "Polyiamond",
+    "Polyhex",
+    "Horn torus",
+    "Oblique cone",
+    "Oblique pyramid",
+    "Supertoroid",
+    "Tetrahemihexahedron"
+  ],
+  "ambiguous": [],
+  "notes": "Names the check reports as a typo apart are different real answers; an exact spelling always wins and a typo is only offered, so they are fine. Platonic, Archimedean and Catalan solids complete, named polygons to twenty sides and the round ones above, about thirty Johnson solids, common curves and fractals. Everyday shapes (heart, star, arrow) count. Pairs a letter or two apart (octagon and hectogon, prism names) are different shapes. Fat Tail sources: https://mathworld.wolfram.com/Gomboc.html and https://en.wikipedia.org/wiki/G%C3%B6mb%C3%B6c"
+}

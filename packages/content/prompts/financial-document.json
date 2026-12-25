@@ -1,0 +1,780 @@
+{
+  "id": "financial-document",
+  "slot": 3,
+  "text": "Name a financial document or filing.",
+  "label": "Financial document",
+  "category": "Finance",
+  "scope": "Statements, records, contracts, tax forms and company or regulatory filings, from any country.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 120,
+  "strip": {
+    "prefix": ["form", "sec", "a"],
+    "suffix": ["filing", "form"]
+  },
+  "sources": ["https://www.investor.gov/introduction-investing/investing-basics/glossary/forms-10-k-10-q-and-8-k"],
+  "answers": [
+    {
+      "display": "10-K",
+      "aliases": ["annual 10-k", "10-k report"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Balance sheet",
+      "aliases": ["statement of financial position"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Invoice",
+      "aliases": ["bill", "utility bill", "tax invoice"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Receipt",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Annual report",
+      "aliases": [
+        "annual accounts",
+        "financial report",
+        "accounts",
+        "financial statements",
+        "financial statement",
+        "financials"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bank statement",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Income statement",
+      "aliases": [
+        "profit and loss",
+        "p&l",
+        "profit and loss statement",
+        "p and l",
+        "p&l statement",
+        "pnl",
+        "profit and loss account",
+        "statement of earnings"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tax return",
+      "aliases": ["tax filing", "self assessment", "tax form"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cash flow statement",
+      "aliases": ["cash flow", "statement of cash flows"],
+      "tier": "consensus"
+    },
+    {
+      "display": "10-Q",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "8-K",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Prospectus",
+      "tier": "crowded",
+      "aliases": ["ipo prospectus", "ipo filing"]
+    },
+    {
+      "display": "Payslip",
+      "aliases": ["pay stub", "pay check stub", "wage slip", "payroll", "salary slip", "salary statement"],
+      "tier": "crowded"
+    },
+    {
+      "display": "S-1",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "13F",
+      "aliases": ["13f-hr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "W-2",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "1099",
+      "aliases": ["1099-div", "1099-b", "1099-int", "1099-k", "1099-nec", "1099-misc", "1099-r"],
+      "tier": "offindex"
+    },
+    {
+      "display": "W-4",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "1040",
+      "aliases": ["form 1040", "1040x", "1040-sr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cheque",
+      "aliases": ["check", "paycheck", "pay cheque"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Contract",
+      "aliases": ["agreement", "employment contract"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Will",
+      "aliases": ["last will and testament", "testament"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mortgage",
+      "aliases": ["mortgage deed", "mortgage agreement"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Loan agreement",
+      "aliases": ["loan", "facility agreement", "credit agreement", "student loan agreement"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deed",
+      "aliases": ["title deed", "deeds"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bond",
+      "aliases": ["bond certificate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Share certificate",
+      "aliases": ["stock certificate", "share certificates", "certificate of shares"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Promissory note",
+      "aliases": ["iou"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Purchase order",
+      "aliases": ["po"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Budget",
+      "tier": "offindex",
+      "aliases": ["budget sheet", "budget report"]
+    },
+    {
+      "display": "Proxy statement",
+      "aliases": ["def 14a", "14a", "proxy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Insurance policy",
+      "aliases": ["policy", "insurance", "insurance certificate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit report",
+      "aliases": ["credit file", "credit score report", "credit check"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Term sheet",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Business plan",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Quarterly report",
+      "aliases": ["interim report", "quarterly earnings", "quarterly results", "half year report", "quarterly filing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Earnings release",
+      "aliases": ["earnings report", "press release", "results announcement"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit card statement",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Quote",
+      "aliases": ["quotation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Estimate",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Ledger",
+      "aliases": ["general ledger"],
+      "tier": "offindex"
+    },
+    {
+      "display": "P60",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "P45",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Letter of credit",
+      "aliases": ["lc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Power of attorney",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Lease",
+      "aliases": ["lease agreement", "rental agreement", "tenancy agreement"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Expense report",
+      "aliases": ["expense claim", "expenses"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pitch deck",
+      "aliases": ["pitchbook"],
+      "tier": "offindex"
+    },
+    {
+      "display": "13D",
+      "aliases": ["schedule 13d"],
+      "tier": "edge"
+    },
+    {
+      "display": "13G",
+      "aliases": ["schedule 13g"],
+      "tier": "edge"
+    },
+    {
+      "display": "Form 4",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "20-F",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "S-4",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "6-K",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Form 3",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Form 144",
+      "aliases": ["144"],
+      "tier": "edge"
+    },
+    {
+      "display": "Form D",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "F-1",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "S-3",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "S-8",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "W-9",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "P11D",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "K-1",
+      "aliases": ["schedule k-1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trial balance",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Audit report",
+      "aliases": ["auditors report", "audit opinion", "audit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bill of lading",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bill of exchange",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Credit note",
+      "aliases": ["credit memo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Debit note",
+      "aliases": ["debit memo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Statement of changes in equity",
+      "aliases": ["statement of shareholders equity", "statement of retained earnings", "retained earnings statement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Notes to the accounts",
+      "aliases": ["footnotes", "notes to the financial statements"],
+      "tier": "edge"
+    },
+    {
+      "display": "MD&A",
+      "aliases": ["management discussion and analysis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shareholder letter",
+      "aliases": ["letter to shareholders"],
+      "tier": "edge"
+    },
+    {
+      "display": "KIID",
+      "aliases": ["key investor information document", "kid", "key information document"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fact sheet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Offering memorandum",
+      "aliases": ["private placement memorandum", "ppm", "offering circular", "information memorandum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indenture",
+      "aliases": ["trust deed", "bond indenture"],
+      "tier": "edge"
+    },
+    {
+      "display": "ISDA",
+      "aliases": ["isda master agreement", "master agreement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trade confirmation",
+      "aliases": ["contract note", "confirmation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shareholder agreement",
+      "aliases": ["shareholders agreement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Articles of incorporation",
+      "aliases": ["articles of association", "articles", "certificate of incorporation", "charter"],
+      "tier": "edge"
+    },
+    {
+      "display": "Memorandum of association",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Non-disclosure agreement",
+      "aliases": ["nda"],
+      "tier": "edge"
+    },
+    {
+      "display": "Letter of intent",
+      "aliases": ["loi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pro forma invoice",
+      "aliases": ["pro forma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Remittance advice",
+      "aliases": ["remittance slip", "remittance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank draft",
+      "aliases": ["bankers draft", "demand draft"],
+      "tier": "edge"
+    },
+    {
+      "display": "Money order",
+      "aliases": ["postal order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Deposit slip",
+      "aliases": ["paying in slip"],
+      "tier": "edge"
+    },
+    {
+      "display": "VAT return",
+      "aliases": ["vat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Confirmation statement",
+      "aliases": ["annual return", "cs01"],
+      "tier": "edge"
+    },
+    {
+      "display": "Guarantee",
+      "aliases": ["letter of guarantee", "bank guarantee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Statement of work",
+      "aliases": ["sow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Timesheet",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pension statement",
+      "aliases": ["annual pension statement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mortgage statement",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Registration statement",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Red herring",
+      "aliases": ["preliminary prospectus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Purchase agreement",
+      "aliases": ["share purchase agreement", "spa", "sale and purchase agreement", "sales agreement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Journal entry",
+      "aliases": ["journal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Statement of account",
+      "aliases": ["account statement", "billing statement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Delivery note",
+      "aliases": ["packing slip"],
+      "tier": "edge"
+    },
+    {
+      "display": "Certificate of deposit",
+      "aliases": ["cd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Standing order",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Direct debit mandate",
+      "aliases": ["direct debit", "mandate", "ach authorization"],
+      "tier": "edge"
+    },
+    {
+      "display": "Research report",
+      "aliases": ["analyst report", "equity research", "broker note"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loan application",
+      "aliases": ["mortgage application", "credit application", "application form", "credit card application"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brokerage statement",
+      "aliases": ["broker statement", "portfolio statement", "investment statement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Financial forecast",
+      "aliases": ["forecast", "projection", "financial projection", "cash flow forecast"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cap table",
+      "aliases": ["capitalization table", "capitalisation table"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tax assessment",
+      "aliases": ["tax bill", "council tax bill", "tax demand", "property tax bill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Earnings transcript",
+      "aliases": ["transcript", "earnings call transcript"],
+      "tier": "edge"
+    },
+    {
+      "display": "Valuation report",
+      "aliases": ["valuation", "appraisal", "appraisal report"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commercial invoice",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tally stick",
+      "aliases": ["tally", "tallies", "tally sticks"],
+      "tier": "fattail",
+      "fact": "In 1834, burning old tally sticks set fire to Britain's Houses of Parliament."
+    }
+  ],
+  "tail": [
+    "10-K405",
+    "424B|424b4|424b5|424b2|final prospectus",
+    "11-K",
+    "10-D",
+    "10-12B|form 10",
+    "SC TO|schedule to|tender offer statement",
+    "14D-9|sc 14d9",
+    "S-11",
+    "F-3",
+    "F-4",
+    "40-F",
+    "N-CSR",
+    "N-PORT",
+    "N-Q",
+    "N-1A",
+    "N-PX",
+    "Form ADV|adv",
+    "Form PF|pf",
+    "Form BD",
+    "Form U4|u4",
+    "Form U5|u5",
+    "Form 5",
+    "13H",
+    "NT 10-K|12b-25|nt 10-q",
+    "Form 15",
+    "Form 25",
+    "DRS|draft registration statement",
+    "Tombstone",
+    "Form 1065|1065",
+    "Form 1120|1120",
+    "Form 1098|1098",
+    "Form 990|990",
+    "1095|1095-a",
+    "W-8BEN|w-8|w-8ben-e",
+    "Schedule C",
+    "Schedule D",
+    "SA100",
+    "CT600",
+    "P32",
+    "T4",
+    "Form 16",
+    "SAFT",
+    "SAFE|simple agreement for future equity|safe note",
+    "Convertible note",
+    "Subscription agreement",
+    "Merger agreement",
+    "Fairness opinion",
+    "Comfort letter",
+    "Engagement letter",
+    "Management accounts",
+    "Bank reconciliation|reconciliation",
+    "Voucher",
+    "Cash book",
+    "Chart of accounts",
+    "Warrant certificate",
+    "Warehouse receipt",
+    "Passbook|bank book|savings book",
+    "Loan estimate",
+    "Closing disclosure",
+    "Bill of sale",
+    "Surety bond",
+    "Lien",
+    "Rating report|credit rating",
+    "ESG report|sustainability report",
+    "Whitepaper",
+    "Statement of affairs",
+    "Bankruptcy petition|bankruptcy filing|chapter 11|chapter 11 petition|bankruptcy",
+    "Investor presentation|presentation|slide deck",
+    "Management representation letter|management letter",
+    "Feasibility study",
+    "Financial plan|statement of advice",
+    "Operating agreement|llc agreement|llc operating agreement",
+    "Partnership agreement|limited partnership agreement|lpa",
+    "Franchise disclosure document|fdd|franchise agreement",
+    "Escrow agreement",
+    "Security agreement|ucc-1|ucc filing|ucc",
+    "Credit support annex|csa",
+    "Global master repurchase agreement|gmra|repurchase agreement",
+    "Side letter",
+    "Capital call notice|capital call",
+    "Dividend voucher|dividend statement|dividend warrant|dividend cheque",
+    "Register of members|shareholder register|share register|stock ledger",
+    "Stock transfer form|share transfer form|j30",
+    "Board minutes|minutes|meeting minutes",
+    "Board resolution|resolution",
+    "Notice of annual general meeting|notice of agm|notice of meeting|agm notice",
+    "Packing list",
+    "Certificate of origin",
+    "Customs declaration|customs form",
+    "Insurance claim|claim form|claim",
+    "Grant of probate|probate|letters of administration",
+    "Prenuptial agreement|prenup",
+    "Grant application",
+    "Offer letter|job offer|mortgage offer",
+    "Student aid application|fafsa",
+    "FBAR|fincen 114|foreign bank account report",
+    "Suspicious activity report|sar",
+    "Currency transaction report|ctr",
+    "KYC form|kyc",
+    "FOCUS report|x-17a-5",
+    "N-CEN",
+    "N-2",
+    "8-A",
+    "Form SD|conflict minerals report",
+    "Form TA-1|ta-1",
+    "Form 1-A|1-a|regulation a",
+    "Form C|crowdfunding form",
+    "Form 425|425",
+    "Information statement|def 14c|14c",
+    "Form 1041|1041",
+    "Form 1095-C|1095-c",
+    "Form 941|941",
+    "Form 940|940",
+    "Form 5500|5500",
+    "Form 8949|8949",
+    "Form 8938|8938",
+    "Form 4868|4868|tax extension",
+    "SS-4",
+    "I-9",
+    "W-7",
+    "Schedule A",
+    "Schedule B",
+    "Schedule E",
+    "Schedule SE",
+    "SA302",
+    "SA103",
+    "P85",
+    "P87",
+    "Micro-entity accounts|abbreviated accounts",
+    "Regulatory news announcement|rns|stock exchange announcement",
+    "TR-1",
+    "T1",
+    "T5",
+    "T2",
+    "Business activity statement|bas",
+    "PAYG summary|group certificate",
+    "Form 26AS|26as",
+    "GST return|gst|sales tax return",
+    "Income tax return India|itr",
+    "Draft red herring prospectus|drhp",
+    "Coupon",
+    "Bearer bond",
+    "Sales ledger|purchase ledger|day book|accounts receivable ledger",
+    "Aged debtors report|aging report|ageing report",
+    "Variance report",
+    "Amortization schedule|amortisation schedule|repayment schedule",
+    "Depreciation schedule",
+    "Fixed asset register|asset register",
+    "Inventory report|inventory|stock list|inventory list",
+    "Petty cash voucher|petty cash",
+    "Investment memo|investment memorandum",
+    "Investment policy statement|ips",
+    "Solvency and financial condition report|sfcr",
+    "Pillar 3 report|pillar 3|pillar three",
+    "Living will|resolution plan",
+    "Collection letter|demand letter|final notice|debt letter",
+    "Overdraft agreement",
+    "Hire purchase agreement|hire purchase",
+    "Work order|job sheet",
+    "Cost sheet|costing",
+    "Tax receipt"
+  ],
+  "ambiguous": [
+    {
+      "text": "statement",
+      "answers": ["bank-statement", "income-statement", "cash-flow-statement", "credit-card-statement"]
+    }
+  ],
+  "notes": "Ranked by how readily players would say each. US SEC and tax form numbers are accepted with or without the word Form. Fat Tail fact: https://webtest.parliament.uk/about/living-heritage/building/palace/estatehistory/from-the-parliamentary-collections/fire-of-westminster/tallysticks and https://en.wikipedia.org/wiki/Burning_of_Parliament Near-neighbour warnings are different real form names."
+}

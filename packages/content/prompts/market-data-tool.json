@@ -1,0 +1,940 @@
+{
+  "id": "market-data-tool",
+  "slot": 6,
+  "text": "Name a website, terminal or service with market data or research.",
+  "label": "Market data or research",
+  "category": "Finance",
+  "scope": "Sites, terminals, brokers, exchanges and firms that supply market data, news or research.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 100,
+  "strip": {
+    "prefix": [],
+    "suffix": ["terminal", "website", "app", "service", "com", "{legal}"]
+  },
+  "sources": ["https://www.wikiwand.com/en/articles/Pink_Sheets_LLC", "https://www.nasdaq.com/glossary/p/pink-sheets"],
+  "answers": [
+    {
+      "display": "Bloomberg",
+      "tier": "consensus",
+      "aliases": [
+        "bloomberg terminal",
+        "bberg",
+        "bbg",
+        "bloomberg.com",
+        "bloomberg news",
+        "bloomberg tv",
+        "bloomberg markets"
+      ]
+    },
+    {
+      "display": "Yahoo Finance",
+      "tier": "consensus",
+      "aliases": ["yahoo", "yfinance", "y finance", "yahoo stocks"]
+    },
+    {
+      "display": "TradingView",
+      "tier": "consensus",
+      "aliases": ["trading view", "tv", "trading view charts"]
+    },
+    {
+      "display": "Reuters",
+      "tier": "consensus",
+      "aliases": ["thomson reuters", "reuters news"]
+    },
+    {
+      "display": "Google Finance",
+      "tier": "consensus",
+      "aliases": ["google", "google stocks"]
+    },
+    {
+      "display": "Morningstar",
+      "tier": "crowded",
+      "aliases": ["morning star"]
+    },
+    {
+      "display": "FactSet",
+      "tier": "crowded",
+      "aliases": ["fact set"]
+    },
+    {
+      "display": "CNBC",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "S&P Capital IQ",
+      "tier": "crowded",
+      "aliases": ["capital iq", "capiq", "cap iq", "capitaliq", "s&p capital iq pro", "capital iq pro"]
+    },
+    {
+      "display": "LSEG Workspace",
+      "tier": "offindex",
+      "aliases": ["refinitiv", "eikon", "refinitiv eikon", "refinitiv workspace", "lseg", "workspace", "datastream"]
+    },
+    {
+      "display": "Finviz",
+      "tier": "offindex",
+      "aliases": ["finviz elite"]
+    },
+    {
+      "display": "Investing.com",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "MarketWatch",
+      "tier": "offindex",
+      "aliases": ["market watch"]
+    },
+    {
+      "display": "Seeking Alpha",
+      "tier": "offindex",
+      "aliases": ["seekingalpha"]
+    },
+    {
+      "display": "The Wall Street Journal",
+      "tier": "offindex",
+      "aliases": ["wsj", "wall street journal", "the journal"]
+    },
+    {
+      "display": "Financial Times",
+      "tier": "offindex",
+      "aliases": ["ft"]
+    },
+    {
+      "display": "CoinMarketCap",
+      "tier": "offindex",
+      "aliases": ["coin market cap", "cmc"]
+    },
+    {
+      "display": "CoinGecko",
+      "tier": "offindex",
+      "aliases": ["coin gecko"]
+    },
+    {
+      "display": "S&P Global",
+      "tier": "offindex",
+      "aliases": ["s and p", "standard and poors", "s&p"]
+    },
+    {
+      "display": "Moody's",
+      "tier": "offindex",
+      "aliases": ["moodys", "moody's analytics"]
+    },
+    {
+      "display": "Fitch",
+      "tier": "offindex",
+      "aliases": ["fitch ratings"]
+    },
+    {
+      "display": "PitchBook",
+      "tier": "offindex",
+      "aliases": ["pitch book"]
+    },
+    {
+      "display": "FRED",
+      "tier": "offindex",
+      "aliases": ["federal reserve economic data", "st louis fed", "st louis fed fred"]
+    },
+    {
+      "display": "EDGAR",
+      "tier": "offindex",
+      "aliases": ["sec edgar", "sec filings", "sec", "sec.gov", "sec website"]
+    },
+    {
+      "display": "Barron's",
+      "tier": "offindex",
+      "aliases": ["barrons"]
+    },
+    {
+      "display": "The Motley Fool",
+      "tier": "offindex",
+      "aliases": ["motley fool"]
+    },
+    {
+      "display": "Zacks",
+      "tier": "offindex",
+      "aliases": ["zacks investment research"]
+    },
+    {
+      "display": "Koyfin",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "MetaTrader",
+      "tier": "offindex",
+      "aliases": ["mt4", "mt5", "metatrader 4", "metatrader 5", "metaquotes"]
+    },
+    {
+      "display": "Thinkorswim",
+      "tier": "offindex",
+      "aliases": ["think or swim", "tos"]
+    },
+    {
+      "display": "Nasdaq",
+      "tier": "offindex",
+      "aliases": ["nasdaq.com"]
+    },
+    {
+      "display": "MSCI",
+      "tier": "offindex",
+      "aliases": ["barra", "msci barra"]
+    },
+    {
+      "display": "Forbes",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "The Economist",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "StockCharts",
+      "tier": "offindex",
+      "aliases": ["stock charts"]
+    },
+    {
+      "display": "Benzinga",
+      "tier": "offindex",
+      "aliases": ["benzinga pro"]
+    },
+    {
+      "display": "Dow Jones",
+      "tier": "offindex",
+      "aliases": ["dow jones newswires", "factiva"]
+    },
+    {
+      "display": "Business Insider",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Investopedia",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Robinhood",
+      "tier": "offindex",
+      "aliases": ["robinhood app"]
+    },
+    {
+      "display": "Interactive Brokers",
+      "tier": "offindex",
+      "aliases": ["ibkr", "trader workstation", "tws", "ib"]
+    },
+    {
+      "display": "Trading 212",
+      "tier": "offindex",
+      "aliases": ["t212"]
+    },
+    {
+      "display": "Coinbase",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Binance",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Reddit",
+      "tier": "offindex",
+      "aliases": ["wallstreetbets", "wsb", "r/wallstreetbets"]
+    },
+    {
+      "display": "X",
+      "tier": "offindex",
+      "aliases": ["twitter", "fintwit"]
+    },
+    {
+      "display": "BBC News",
+      "tier": "offindex",
+      "aliases": ["bbc", "bbc business"]
+    },
+    {
+      "display": "Charles Schwab",
+      "tier": "offindex",
+      "aliases": ["schwab"]
+    },
+    {
+      "display": "Fidelity",
+      "tier": "offindex",
+      "aliases": ["fidelity investments"]
+    },
+    {
+      "display": "eToro",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Fox Business",
+      "tier": "offindex",
+      "aliases": ["fox news"]
+    },
+    {
+      "display": "Stocktwits",
+      "tier": "edge",
+      "aliases": ["stock twits"]
+    },
+    {
+      "display": "TipRanks",
+      "tier": "edge",
+      "aliases": ["tip ranks"]
+    },
+    {
+      "display": "GuruFocus",
+      "tier": "edge",
+      "aliases": ["guru focus"]
+    },
+    {
+      "display": "Macrotrends",
+      "tier": "edge",
+      "aliases": ["macro trends"]
+    },
+    {
+      "display": "StockAnalysis",
+      "tier": "edge",
+      "aliases": ["stock analysis"]
+    },
+    {
+      "display": "Barchart",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Trading Economics",
+      "tier": "edge",
+      "aliases": ["tradingeconomics"]
+    },
+    {
+      "display": "TrendSpider",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "NinjaTrader",
+      "tier": "edge",
+      "aliases": ["ninja trader"]
+    },
+    {
+      "display": "TradeStation",
+      "tier": "edge",
+      "aliases": ["trade station"]
+    },
+    {
+      "display": "Glassnode",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Nansen",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Dune",
+      "tier": "edge",
+      "aliases": ["dune analytics"]
+    },
+    {
+      "display": "DeFiLlama",
+      "tier": "edge",
+      "aliases": ["defi llama"]
+    },
+    {
+      "display": "Etherscan",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Quandl",
+      "tier": "edge",
+      "aliases": ["nasdaq data link"]
+    },
+    {
+      "display": "Alpha Vantage",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Polygon.io",
+      "tier": "edge",
+      "aliases": ["polygon", "massive"]
+    },
+    {
+      "display": "IEX Cloud",
+      "tier": "edge",
+      "aliases": ["iex"]
+    },
+    {
+      "display": "Quiver Quantitative",
+      "tier": "edge",
+      "aliases": ["quiver quant", "quiver"]
+    },
+    {
+      "display": "Unusual Whales",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Crunchbase",
+      "tier": "edge",
+      "aliases": ["crunch base", "crunchbase pro"]
+    },
+    {
+      "display": "Preqin",
+      "tier": "edge",
+      "aliases": ["preqin pro"]
+    },
+    {
+      "display": "AlphaSense",
+      "tier": "edge",
+      "aliases": ["alpha sense", "alphasense tegus"]
+    },
+    {
+      "display": "Investor's Business Daily",
+      "tier": "edge",
+      "aliases": ["ibd", "marketsmith", "marketsurge"]
+    },
+    {
+      "display": "Gartner",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "IHS Markit",
+      "tier": "edge",
+      "aliases": ["markit", "ihs"]
+    },
+    {
+      "display": "Argus",
+      "tier": "edge",
+      "aliases": ["argus media"]
+    },
+    {
+      "display": "Platts",
+      "tier": "edge",
+      "aliases": ["s&p global platts"]
+    },
+    {
+      "display": "Kitco",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Forex Factory",
+      "tier": "edge",
+      "aliases": ["forexfactory"]
+    },
+    {
+      "display": "DailyFX",
+      "tier": "edge",
+      "aliases": ["daily fx"]
+    },
+    {
+      "display": "FXStreet",
+      "tier": "edge",
+      "aliases": ["fx street"]
+    },
+    {
+      "display": "Hargreaves Lansdown",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Simply Wall St",
+      "tier": "edge",
+      "aliases": ["simplywall.st"]
+    },
+    {
+      "display": "CoinDesk",
+      "tier": "edge",
+      "aliases": ["coin desk", "coindesk data"]
+    },
+    {
+      "display": "Webull",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "E-Trade",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Statista",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Federal Reserve",
+      "tier": "edge",
+      "aliases": ["the fed", "fed website"]
+    },
+    {
+      "display": "World Bank",
+      "tier": "edge",
+      "aliases": ["world bank data"]
+    },
+    {
+      "display": "IMF",
+      "tier": "edge",
+      "aliases": ["international monetary fund"]
+    },
+    {
+      "display": "Bureau of Labor Statistics",
+      "tier": "edge",
+      "aliases": ["bls"]
+    },
+    {
+      "display": "New York Stock Exchange",
+      "tier": "edge",
+      "aliases": ["nyse"]
+    },
+    {
+      "display": "London Stock Exchange",
+      "tier": "edge",
+      "aliases": ["lse"]
+    },
+    {
+      "display": "The New York Times",
+      "tier": "edge",
+      "aliases": ["nyt"]
+    },
+    {
+      "display": "Nikkei",
+      "tier": "edge",
+      "aliases": ["nikkei asia"]
+    },
+    {
+      "display": "The Economic Times",
+      "tier": "edge",
+      "aliases": ["et markets"]
+    },
+    {
+      "display": "Moneycontrol",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CNN Business",
+      "tier": "edge",
+      "aliases": ["cnn", "cnn money"]
+    },
+    {
+      "display": "TheStreet",
+      "tier": "edge",
+      "aliases": ["thestreet.com"]
+    },
+    {
+      "display": "Kiplinger",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Coinglass",
+      "tier": "edge",
+      "aliases": ["bybt"]
+    },
+    {
+      "display": "DEX Screener",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kraken",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Goldman Sachs",
+      "tier": "edge",
+      "aliases": ["goldman", "goldman sachs research", "marquee"]
+    },
+    {
+      "display": "JPMorgan",
+      "tier": "edge",
+      "aliases": ["jpm", "jpmorgan research", "chase"]
+    },
+    {
+      "display": "Morgan Stanley",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "OECD",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CB Insights",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Trustnet",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "ADVFN",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "IBISWorld",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Nielsen",
+      "tier": "edge",
+      "aliases": ["nielseniq"]
+    },
+    {
+      "display": "QuantConnect",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "XE",
+      "tier": "edge",
+      "aliases": ["xe.com"]
+    },
+    {
+      "display": "OANDA",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "FTSE Russell",
+      "tier": "edge",
+      "aliases": ["ftse", "russell"]
+    },
+    {
+      "display": "The Guardian",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Perplexity",
+      "tier": "edge",
+      "aliases": ["perplexity finance"]
+    },
+    {
+      "display": "Pink Sheets",
+      "tier": "fattail",
+      "aliases": ["pink sheet", "otc markets", "otc markets group", "otcmarkets.com"],
+      "fact": "This over-the-counter quote service took its name from the colour of the paper it was printed on."
+    }
+  ],
+  "tail": [
+    "Sierra Chart",
+    "Trade Ideas",
+    "Messari",
+    "Santiment",
+    "Tiingo",
+    "Finnhub",
+    "Databento",
+    "WhaleWisdom|whale wisdom",
+    "OpenInsider|open insider",
+    "Dataroma",
+    "Mergermarket|merger market",
+    "Tegus",
+    "Visible Alpha",
+    "CRSP",
+    "Compustat",
+    "WRDS|wharton research data services",
+    "ICE Data Services|ice|ice data|ice connect",
+    "CME DataMine|cme|cme group|fedwatch|cme fedwatch",
+    "CBOE DataShop|cboe",
+    "Value Line",
+    "Forrester",
+    "Bitcoinity",
+    "OpenBB|openbb terminal",
+    "Ortex",
+    "YCharts|y charts",
+    "AlphaQuery",
+    "Stockopedia",
+    "ShareScope|sharepad",
+    "Sentieo",
+    "Atom Finance",
+    "Quartr",
+    "Fiscal.ai|fiscal ai|finchat|stratosphere",
+    "Roic.ai|roic",
+    "TIKR",
+    "Marketbeat|market beat",
+    "Stock Rover",
+    "Finbox",
+    "InvestingPro|investing pro",
+    "Smartkarma",
+    "Third Bridge",
+    "GLG|gerson lehrman",
+    "Guidepoint",
+    "CreditSights",
+    "Reorg|octus",
+    "Debtwire",
+    "9fin",
+    "Dealogic",
+    "Burgiss",
+    "eVestment",
+    "HFR|hedge fund research",
+    "Eurekahedge",
+    "BarclayHedge|barclay hedge",
+    "Lipper",
+    "Orbis|bureau van dijk",
+    "Markit iBoxx|iboxx",
+    "TRACE|finra trace",
+    "FINRA",
+    "Wilshire",
+    "Interactive Data",
+    "SIX Financial Information|six",
+    "Quotron",
+    "Telerate",
+    "Instinet",
+    "CEIC",
+    "Haver Analytics|haver",
+    "Macrobond",
+    "Trefis",
+    "The Fly|theflyonthewall|fly on the wall",
+    "Briefing.com|briefing",
+    "MT Newswires",
+    "Newsquawk",
+    "FinancialJuice|financial juice",
+    "Estimize",
+    "SentimenTrader",
+    "Kaiko",
+    "The Block",
+    "CryptoQuant|crypto quant",
+    "Token Terminal",
+    "TickData",
+    "Norgate",
+    "EODHD|eod historical data",
+    "Twelve Data",
+    "Intrinio",
+    "Xignite",
+    "dxFeed",
+    "Activ Financial",
+    "QuoteMedia",
+    "CQG",
+    "eSignal",
+    "MultiCharts",
+    "AmiBroker",
+    "Bookmap",
+    "OptionStrat",
+    "Market Chameleon|marketchameleon",
+    "OptionMetrics",
+    "RavenPack",
+    "YipitData|yipit",
+    "Second Measure",
+    "Similarweb|similar web",
+    "Numerai",
+    "Redburn",
+    "Bernstein Research|bernstein",
+    "Evercore ISI",
+    "Wolfe Research",
+    "Jefferies Research",
+    "MoffettNathanson",
+    "S3 Partners",
+    "Fintel",
+    "CompaniesMarketCap|companies market cap",
+    "Wind|wind information|wind terminal",
+    "Freetrade",
+    "CFTC|commitments of traders|cot report",
+    "BEA|bureau of economic analysis",
+    "US Census Bureau|census bureau",
+    "ONS|office for national statistics",
+    "Eurostat",
+    "BIS|bank for international settlements",
+    "ECB|european central bank",
+    "Bank of England|boe",
+    "EIA|energy information administration",
+    "IEA|international energy agency",
+    "OPEC",
+    "USDA",
+    "US Treasury|treasury|treasurydirect",
+    "Companies House",
+    "SEDAR+|sedar",
+    "Our World in Data",
+    "MacroMicro",
+    "Finimize",
+    "Morning Brew",
+    "The Information",
+    "Axios",
+    "Semafor",
+    "Tracxn",
+    "Dealroom",
+    "Forge Global|forge",
+    "EquityZen",
+    "With Intelligence",
+    "MarketAxess",
+    "Tradeweb",
+    "UBS",
+    "Barclays|barclays live",
+    "Bank of America|bofa|merrill lynch",
+    "Citigroup|citi|citi velocity",
+    "Deutsche Bank",
+    "Alpaca",
+    "Rithmic",
+    "ProRealTime",
+    "MetaStock",
+    "TC2000|worden",
+    "VectorVest",
+    "Optuma",
+    "ChartMill",
+    "Chartink",
+    "Screener.in|screener",
+    "Tickertape",
+    "Trendlyne",
+    "Zerodha|kite",
+    "Groww",
+    "NSE India|nse",
+    "BSE|bombay stock exchange",
+    "Mint|livemint",
+    "Cheddar Flow",
+    "FlowAlgo",
+    "SpotGamma",
+    "OptionsProfitCalculator",
+    "Earnings Whispers",
+    "ApeWisdom",
+    "Capitol Trades",
+    "HedgeFollow",
+    "Sensor Tower",
+    "Placer.ai|placer",
+    "Thinknum",
+    "Kpler",
+    "Vortexa",
+    "Wood Mackenzie|woodmac",
+    "Rystad Energy|rystad",
+    "ICIS",
+    "Fastmarkets",
+    "CRU",
+    "BloombergNEF|bnef",
+    "OilPrice.com|oilprice",
+    "BullionVault",
+    "Myfxbook",
+    "CryptoCompare",
+    "LiveCoinWatch",
+    "DEXTools",
+    "Birdeye",
+    "Solscan",
+    "Blockchain.com|blockchain explorer",
+    "Coin Metrics",
+    "IntoTheBlock|sentora",
+    "Arkham|arkham intelligence",
+    "Chainalysis",
+    "LunarCrush",
+    "Decrypt",
+    "Cointelegraph",
+    "Blockworks",
+    "The Tie",
+    "Laevitas",
+    "Amberdata",
+    "L2Beat",
+    "Infront",
+    "EMMA|msrb",
+    "DBRS|dbrs morningstar|morningstar dbrs",
+    "KBRA|kroll",
+    "AM Best",
+    "ISS|institutional shareholder services",
+    "Glass Lewis",
+    "Sustainalytics",
+    "Dun & Bradstreet|dnb",
+    "Euromonitor",
+    "Mintel",
+    "IDC",
+    "McKinsey",
+    "Oxford Economics",
+    "Capital Economics",
+    "Pantheon Macroeconomics",
+    "BCA Research",
+    "Gavekal",
+    "Ned Davis Research|ndr",
+    "Strategas",
+    "TS Lombard",
+    "Rosenberg Research",
+    "Eurasia Group",
+    "Stratfor",
+    "CFRA",
+    "Argus Research",
+    "Axioma",
+    "RiskMetrics",
+    "OpenFIGI",
+    "Stooq",
+    "Kenneth French Data Library|ken french|french data library",
+    "Shiller data|shiller",
+    "Multpl",
+    "Portfolio Visualizer",
+    "ETF.com",
+    "ETF Database|etfdb",
+    "justETF",
+    "Dividend.com",
+    "Qualtrim",
+    "Value Investors Club",
+    "Substack",
+    "Sharesight",
+    "Investors Chronicle",
+    "Citywire",
+    "MoneyWeek",
+    "This is Money",
+    "The Times",
+    "The Telegraph",
+    "City AM",
+    "South China Morning Post|scmp",
+    "Caixin",
+    "Handelsblatt",
+    "Les Echos",
+    "Institutional Investor",
+    "Proactive Investors|proactive",
+    "London South East",
+    "Sharecast",
+    "InvestorPlace",
+    "Insider Monkey",
+    "24/7 Wall St",
+    "Fortune",
+    "Zero Hedge",
+    "Real Vision",
+    "Substantive Research",
+    "Symphony",
+    "Kensho",
+    "Aiera",
+    "Hebbia",
+    "BamSEC",
+    "Daloopa",
+    "Canalyst",
+    "TradeZero",
+    "Saxo|saxotrader",
+    "IG|ig index",
+    "Plus500",
+    "CMC Markets",
+    "cTrader",
+    "Moomoo|futu",
+    "Tiger Brokers",
+    "SoFi",
+    "Public.com|public",
+    "Revolut",
+    "Quantpedia",
+    "SSRN",
+    "Tushare",
+    "AkShare",
+    "Deribit",
+    "Eurex",
+    "Euronext",
+    "HKEX|hong kong stock exchange",
+    "ASX|australian securities exchange",
+    "TMX|tmx money",
+    "Bursa Malaysia",
+    "SGX|singapore exchange",
+    "Shanghai Stock Exchange",
+    "East Money",
+    "Naver Finance"
+  ],
+  "ambiguous": [],
+  "notes": "Open list. Retail, professional and crypto data sources, news and research providers. Well-known broker apps, exchanges and official statistics offices count, because they supply prices, charts or data. Fat Tail sources: https://www.wikiwand.com/en/articles/Pink_Sheets_LLC and https://www.fxcm.com/insights/pink-sheets/"
+}

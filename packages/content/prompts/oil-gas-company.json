@@ -1,0 +1,1561 @@
+{
+  "id": "oil-gas-company",
+  "slot": 2,
+  "text": "Name an oil or gas company.",
+  "label": "Oil or gas company",
+  "category": "Energy",
+  "scope": "Producers, refiners, pipelines, gas firms, services, traders, fuel brands, past or present.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 140,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "oil",
+      "gas",
+      "petroleum",
+      "energy",
+      "energies",
+      "oil and gas",
+      "oil company",
+      "resources",
+      "group",
+      "holdings",
+      "corporation",
+      "{legal}"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_largest_oil_and_gas_companies_by_revenue",
+    "https://www.fundinguniverse.com/company-histories/noble-affiliates-inc-history/"
+  ],
+  "answers": [
+    {
+      "display": "Shell",
+      "aliases": ["royal dutch shell", "royal dutch", "pennzoil", "quaker state"],
+      "tier": "consensus"
+    },
+    {
+      "display": "BP",
+      "aliases": [
+        "british petroleum",
+        "beyond petroleum",
+        "amoco bp",
+        "anglo persian oil",
+        "anglo persian oil company",
+        "anglo iranian",
+        "anglo iranian oil company"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "ExxonMobil",
+      "aliases": [
+        "exxon",
+        "mobil",
+        "exxon mobil",
+        "xom",
+        "humble oil",
+        "humble",
+        "socony",
+        "vacuum oil",
+        "standard oil of new jersey",
+        "exon"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Chevron",
+      "aliases": ["cvx", "chevron texaco", "chevrontexaco", "socal", "standard oil of california"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Saudi Aramco",
+      "aliases": ["aramco"],
+      "tier": "consensus"
+    },
+    {
+      "display": "TotalEnergies",
+      "aliases": ["total", "total fina elf", "totalfina"],
+      "tier": "consensus"
+    },
+    {
+      "display": "ConocoPhillips",
+      "aliases": ["conoco", "conoco phillips", "cop"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Gazprom",
+      "tier": "crowded"
+    },
+    {
+      "display": "Texaco",
+      "tier": "crowded"
+    },
+    {
+      "display": "Esso",
+      "tier": "crowded"
+    },
+    {
+      "display": "PetroChina",
+      "aliases": ["petro china", "cnpc", "china national petroleum"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sinopec",
+      "tier": "offindex"
+    },
+    {
+      "display": "Petrobras",
+      "aliases": ["petrobas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Petronas",
+      "tier": "offindex"
+    },
+    {
+      "display": "Pemex",
+      "tier": "offindex"
+    },
+    {
+      "display": "PDVSA",
+      "aliases": ["petroleos de venezuela"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Equinor",
+      "aliases": ["statoil"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Eni",
+      "aliases": ["agip"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Repsol",
+      "tier": "offindex"
+    },
+    {
+      "display": "Rosneft",
+      "tier": "offindex"
+    },
+    {
+      "display": "Lukoil",
+      "tier": "offindex"
+    },
+    {
+      "display": "Valero",
+      "tier": "offindex"
+    },
+    {
+      "display": "Marathon",
+      "aliases": ["marathon petroleum", "marathon oil"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Phillips 66",
+      "aliases": ["phillips", "psx"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Occidental",
+      "aliases": ["oxy", "occidental petroleum"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Halliburton",
+      "tier": "offindex"
+    },
+    {
+      "display": "SLB",
+      "aliases": ["schlumberger", "schlum"],
+      "tier": "offindex"
+    },
+    {
+      "display": "QatarEnergy",
+      "aliases": ["qatar petroleum", "qatargas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ADNOC",
+      "aliases": ["abu dhabi national oil", "abu dhabi national oil company"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gulf",
+      "aliases": ["gulf oil", "gulf oil corporation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Citgo",
+      "tier": "offindex"
+    },
+    {
+      "display": "Sunoco",
+      "tier": "offindex"
+    },
+    {
+      "display": "Amoco",
+      "aliases": ["standard oil of indiana"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Standard Oil",
+      "tier": "offindex"
+    },
+    {
+      "display": "Enbridge",
+      "tier": "offindex"
+    },
+    {
+      "display": "Suncor",
+      "tier": "offindex"
+    },
+    {
+      "display": "Kinder Morgan",
+      "tier": "offindex"
+    },
+    {
+      "display": "Hess",
+      "aliases": ["amerada hess"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Devon",
+      "tier": "offindex"
+    },
+    {
+      "display": "EOG",
+      "tier": "offindex"
+    },
+    {
+      "display": "Pioneer Natural Resources",
+      "aliases": ["pioneer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chesapeake",
+      "aliases": ["expand energy", "expand"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CNOOC",
+      "aliases": ["china national offshore oil"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sinclair",
+      "aliases": ["hf sinclair"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Baker Hughes",
+      "tier": "offindex"
+    },
+    {
+      "display": "Transocean",
+      "tier": "offindex"
+    },
+    {
+      "display": "Reliance",
+      "aliases": ["reliance industries", "jio bp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ONGC",
+      "aliases": ["oil and natural gas corporation", "oil and natural gas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Indian Oil",
+      "aliases": ["iocl"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Canadian Natural Resources",
+      "aliases": ["cnrl", "cnq", "canadian natural"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cenovus",
+      "tier": "edge"
+    },
+    {
+      "display": "Imperial Oil",
+      "aliases": ["imperial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Husky",
+      "tier": "edge"
+    },
+    {
+      "display": "Petro-Canada",
+      "aliases": ["petro canada"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TC Energy",
+      "aliases": ["transcanada"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pembina",
+      "tier": "edge"
+    },
+    {
+      "display": "Tourmaline",
+      "tier": "edge"
+    },
+    {
+      "display": "Ovintiv",
+      "aliases": ["encana"],
+      "tier": "edge"
+    },
+    {
+      "display": "ARC Resources",
+      "aliases": ["arc"],
+      "tier": "edge"
+    },
+    {
+      "display": "MEG",
+      "tier": "edge"
+    },
+    {
+      "display": "Woodside",
+      "tier": "offindex"
+    },
+    {
+      "display": "Santos",
+      "tier": "edge"
+    },
+    {
+      "display": "Ampol",
+      "aliases": ["caltex"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Origin",
+      "tier": "edge"
+    },
+    {
+      "display": "YPF",
+      "tier": "edge"
+    },
+    {
+      "display": "Ecopetrol",
+      "tier": "edge"
+    },
+    {
+      "display": "Petroecuador",
+      "tier": "edge"
+    },
+    {
+      "display": "Petroperu",
+      "tier": "edge"
+    },
+    {
+      "display": "YPFB",
+      "tier": "edge"
+    },
+    {
+      "display": "OMV",
+      "tier": "offindex"
+    },
+    {
+      "display": "MOL",
+      "tier": "edge"
+    },
+    {
+      "display": "PKN Orlen",
+      "aliases": ["orlen", "pkn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Neste",
+      "tier": "offindex"
+    },
+    {
+      "display": "Galp",
+      "aliases": ["galp energia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cepsa",
+      "aliases": ["moeve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hellenic Petroleum",
+      "aliases": ["helleniq"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aker BP",
+      "aliases": ["aker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Var Energi",
+      "tier": "edge"
+    },
+    {
+      "display": "Harbour",
+      "aliases": ["chrysaor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tullow",
+      "tier": "edge"
+    },
+    {
+      "display": "Cairn",
+      "aliases": ["capricorn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wintershall",
+      "aliases": ["wintershall dea"],
+      "tier": "edge"
+    },
+    {
+      "display": "Centrica",
+      "aliases": ["british gas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Novatek",
+      "tier": "edge"
+    },
+    {
+      "display": "Surgutneftegas",
+      "tier": "edge"
+    },
+    {
+      "display": "Tatneft",
+      "tier": "edge"
+    },
+    {
+      "display": "Transneft",
+      "tier": "edge"
+    },
+    {
+      "display": "TNK-BP",
+      "aliases": ["tnk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yukos",
+      "tier": "offindex"
+    },
+    {
+      "display": "Sibneft",
+      "aliases": ["gazprom neft"],
+      "tier": "edge"
+    },
+    {
+      "display": "NIOC",
+      "aliases": ["national iranian oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kuwait Petroleum",
+      "aliases": ["kpc", "q8", "kuwait oil company", "koc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "INOC",
+      "aliases": ["iraq national oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "NNPC",
+      "aliases": ["nigerian national petroleum"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sonatrach",
+      "tier": "edge"
+    },
+    {
+      "display": "Sonangol",
+      "tier": "edge"
+    },
+    {
+      "display": "National Oil Corporation of Libya",
+      "aliases": ["national oil corporation", "noc"],
+      "tier": "edge"
+    },
+    {
+      "display": "SOCAR",
+      "tier": "edge"
+    },
+    {
+      "display": "KazMunayGas",
+      "aliases": ["kazmunaygaz", "kmg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Naftogaz",
+      "tier": "edge"
+    },
+    {
+      "display": "PTT",
+      "tier": "edge"
+    },
+    {
+      "display": "Pertamina",
+      "tier": "edge"
+    },
+    {
+      "display": "Petrovietnam",
+      "tier": "edge"
+    },
+    {
+      "display": "CPC Taiwan",
+      "aliases": ["cpc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inpex",
+      "tier": "edge"
+    },
+    {
+      "display": "Eneos",
+      "aliases": ["nippon oil", "jx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Idemitsu",
+      "tier": "edge"
+    },
+    {
+      "display": "Cosmo",
+      "tier": "edge"
+    },
+    {
+      "display": "SK Innovation",
+      "aliases": ["sk energy"],
+      "tier": "edge"
+    },
+    {
+      "display": "GS Caltex",
+      "aliases": ["gs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sasol",
+      "tier": "edge"
+    },
+    {
+      "display": "Bharat Petroleum",
+      "aliases": ["bpcl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hindustan Petroleum",
+      "aliases": ["hpcl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cairn India",
+      "tier": "edge"
+    },
+    {
+      "display": "Coterra",
+      "aliases": ["cabot oil and gas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diamondback",
+      "aliases": ["fang"],
+      "tier": "edge"
+    },
+    {
+      "display": "APA",
+      "aliases": ["apache"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anadarko",
+      "tier": "edge"
+    },
+    {
+      "display": "Noble Corporation",
+      "aliases": ["noble drilling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Continental Resources",
+      "aliases": ["continental"],
+      "tier": "edge"
+    },
+    {
+      "display": "EQT",
+      "tier": "edge"
+    },
+    {
+      "display": "Antero",
+      "tier": "edge"
+    },
+    {
+      "display": "Range",
+      "tier": "edge"
+    },
+    {
+      "display": "Southwestern",
+      "tier": "edge"
+    },
+    {
+      "display": "Speedway",
+      "tier": "offindex"
+    },
+    {
+      "display": "Murphy",
+      "aliases": ["murphy oil", "murphy usa"],
+      "tier": "edge"
+    },
+    {
+      "display": "PBF",
+      "tier": "edge"
+    },
+    {
+      "display": "Delek",
+      "tier": "edge"
+    },
+    {
+      "display": "Tesoro",
+      "aliases": ["andeavor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Koch",
+      "aliases": ["koch industries", "flint hills"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Williams",
+      "aliases": ["williams companies"],
+      "tier": "edge"
+    },
+    {
+      "display": "ONEOK",
+      "tier": "edge"
+    },
+    {
+      "display": "Enterprise Products",
+      "aliases": ["enterprise"],
+      "tier": "edge"
+    },
+    {
+      "display": "Energy Transfer",
+      "aliases": ["etp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plains All American",
+      "aliases": ["plains"],
+      "tier": "edge"
+    },
+    {
+      "display": "Targa",
+      "tier": "edge"
+    },
+    {
+      "display": "Cheniere",
+      "tier": "offindex"
+    },
+    {
+      "display": "Venture Global",
+      "tier": "edge"
+    },
+    {
+      "display": "El Paso",
+      "tier": "edge"
+    },
+    {
+      "display": "Enron",
+      "tier": "offindex"
+    },
+    {
+      "display": "Magellan",
+      "tier": "edge"
+    },
+    {
+      "display": "Weatherford",
+      "tier": "edge"
+    },
+    {
+      "display": "NOV",
+      "aliases": ["national oilwell varco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Saipem",
+      "tier": "edge"
+    },
+    {
+      "display": "TechnipFMC",
+      "aliases": ["technip"],
+      "tier": "edge"
+    },
+    {
+      "display": "Subsea 7",
+      "tier": "edge"
+    },
+    {
+      "display": "Petrofac",
+      "tier": "edge"
+    },
+    {
+      "display": "Wood",
+      "aliases": ["wood group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Valaris",
+      "aliases": ["ensco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seadrill",
+      "tier": "edge"
+    },
+    {
+      "display": "Diamond Offshore",
+      "tier": "edge"
+    },
+    {
+      "display": "Nabors",
+      "tier": "edge"
+    },
+    {
+      "display": "Patterson-UTI",
+      "aliases": ["patterson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vitol",
+      "tier": "offindex"
+    },
+    {
+      "display": "Trafigura",
+      "tier": "edge"
+    },
+    {
+      "display": "Gunvor",
+      "tier": "edge"
+    },
+    {
+      "display": "Mercuria",
+      "tier": "edge"
+    },
+    {
+      "display": "Jet",
+      "aliases": ["jet petrol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Puma Energy",
+      "aliases": ["puma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Circle K",
+      "tier": "offindex"
+    },
+    {
+      "display": "76",
+      "aliases": ["union 76", "unocal", "union oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arco",
+      "aliases": ["atlantic richfield"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Elf",
+      "aliases": ["elf aquitaine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fina",
+      "aliases": ["petrofina"],
+      "tier": "edge"
+    },
+    {
+      "display": "Petron",
+      "tier": "edge"
+    },
+    {
+      "display": "Emarat",
+      "tier": "edge"
+    },
+    {
+      "display": "ENOC",
+      "aliases": ["emirates national oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "BHP Petroleum",
+      "tier": "edge"
+    },
+    {
+      "display": "Castrol",
+      "aliases": ["burmah", "burmah castrol"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Noble Energy",
+      "aliases": ["samedan", "samedan oil", "noble"],
+      "tier": "fattail",
+      "fact": "Noble Energy began as Samedan, named for the founder's children Sam, Ed and Ann."
+    },
+    {
+      "display": "Motor Oil Hellas",
+      "tier": "edge"
+    },
+    {
+      "display": "Petrom",
+      "aliases": ["omv petrom"],
+      "tier": "edge"
+    },
+    {
+      "display": "PGNiG",
+      "tier": "edge"
+    },
+    {
+      "display": "Bapco",
+      "aliases": ["nogaholding"],
+      "tier": "edge"
+    },
+    {
+      "display": "Engen",
+      "tier": "edge"
+    },
+    {
+      "display": "Vivo",
+      "tier": "edge"
+    },
+    {
+      "display": "Pakistan State Oil",
+      "aliases": ["pso"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thai Oil",
+      "tier": "edge"
+    },
+    {
+      "display": "Formosa Petrochemical",
+      "aliases": ["formosa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Viva",
+      "tier": "edge"
+    },
+    {
+      "display": "Whitecap",
+      "tier": "edge"
+    },
+    {
+      "display": "Raizen",
+      "tier": "edge"
+    },
+    {
+      "display": "Copec",
+      "tier": "edge"
+    },
+    {
+      "display": "Getty",
+      "aliases": ["getty oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ashland",
+      "tier": "edge"
+    },
+    {
+      "display": "Kerr-McGee",
+      "aliases": ["kerr mcgee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Irving",
+      "aliases": ["irving oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Texas Pacific",
+      "tier": "edge"
+    },
+    {
+      "display": "Ithaca",
+      "tier": "edge"
+    },
+    {
+      "display": "Premier Oil",
+      "aliases": ["premier"],
+      "tier": "edge"
+    },
+    {
+      "display": "Glencore",
+      "tier": "offindex"
+    },
+    {
+      "display": "Buc-ee's",
+      "aliases": ["bucees", "bucees gas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "LASMO",
+      "tier": "edge"
+    },
+    {
+      "display": "National Grid",
+      "tier": "edge"
+    },
+    {
+      "display": "BG Group",
+      "aliases": ["bg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Valvoline",
+      "tier": "edge"
+    },
+    {
+      "display": "QuikTrip",
+      "aliases": ["qt", "quick trip"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wawa",
+      "tier": "edge"
+    },
+    {
+      "display": "Sheetz",
+      "tier": "edge"
+    },
+    {
+      "display": "Pilot",
+      "aliases": ["pilot flying j", "flying j"],
+      "tier": "edge"
+    },
+    {
+      "display": "Love's",
+      "aliases": ["loves travel stops"],
+      "tier": "edge"
+    },
+    {
+      "display": "7-Eleven",
+      "aliases": ["seven eleven"],
+      "tier": "edge"
+    },
+    {
+      "display": "Casey's",
+      "aliases": ["caseys"],
+      "tier": "edge"
+    },
+    {
+      "display": "RaceTrac",
+      "tier": "edge"
+    },
+    {
+      "display": "Maverik",
+      "tier": "edge"
+    },
+    {
+      "display": "Colonial Pipeline",
+      "aliases": ["colonial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Motiva",
+      "tier": "edge"
+    },
+    {
+      "display": "SoCalGas",
+      "aliases": ["southern california gas", "southern california gas company"],
+      "tier": "edge"
+    },
+    {
+      "display": "Atmos Energy",
+      "aliases": ["atmos"],
+      "tier": "edge"
+    },
+    {
+      "display": "Engie",
+      "aliases": ["gdf suez", "gaz de france", "gdf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Uniper",
+      "tier": "edge"
+    },
+    {
+      "display": "Naturgy",
+      "aliases": ["gas natural fenosa", "gas natural"],
+      "tier": "edge"
+    },
+    {
+      "display": "Snam",
+      "tier": "edge"
+    },
+    {
+      "display": "Tokyo Gas",
+      "tier": "edge"
+    },
+    {
+      "display": "Osaka Gas",
+      "tier": "edge"
+    },
+    {
+      "display": "Kogas",
+      "aliases": ["korea gas"],
+      "tier": "edge"
+    },
+    {
+      "display": "GAIL",
+      "aliases": ["gas authority of india"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oil India",
+      "tier": "edge"
+    },
+    {
+      "display": "Nayara Energy",
+      "aliases": ["nayara", "essar oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Essar",
+      "tier": "edge"
+    },
+    {
+      "display": "Ineos",
+      "tier": "edge"
+    },
+    {
+      "display": "Perenco",
+      "tier": "edge"
+    },
+    {
+      "display": "Dangote",
+      "aliases": ["dangote refinery"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aral",
+      "tier": "edge"
+    },
+    {
+      "display": "Preem",
+      "tier": "edge"
+    },
+    {
+      "display": "OKQ8",
+      "tier": "edge"
+    },
+    {
+      "display": "Tamoil",
+      "tier": "edge"
+    },
+    {
+      "display": "Applegreen",
+      "tier": "edge"
+    },
+    {
+      "display": "Maxol",
+      "tier": "edge"
+    },
+    {
+      "display": "Sempra",
+      "tier": "edge"
+    },
+    {
+      "display": "Dominion Energy",
+      "aliases": ["dominion"],
+      "tier": "edge"
+    },
+    {
+      "display": "NiSource",
+      "tier": "edge"
+    },
+    {
+      "display": "New Fortress Energy",
+      "aliases": ["nfe", "new fortress"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tellurian",
+      "tier": "edge"
+    },
+    {
+      "display": "Nexen",
+      "tier": "edge"
+    },
+    {
+      "display": "Talisman",
+      "tier": "edge"
+    },
+    {
+      "display": "Syncrude",
+      "tier": "edge"
+    },
+    {
+      "display": "Trans Mountain",
+      "tier": "edge"
+    },
+    {
+      "display": "South Bow",
+      "tier": "edge"
+    },
+    {
+      "display": "AltaGas",
+      "tier": "edge"
+    },
+    {
+      "display": "Keyera",
+      "tier": "edge"
+    },
+    {
+      "display": "Oil Search",
+      "tier": "edge"
+    },
+    {
+      "display": "Cuadrilla",
+      "tier": "edge"
+    },
+    {
+      "display": "Rockhopper",
+      "tier": "edge"
+    },
+    {
+      "display": "IGas",
+      "tier": "edge"
+    },
+    {
+      "display": "Nord Stream",
+      "tier": "edge"
+    },
+    {
+      "display": "Zapata",
+      "aliases": ["zapata oil", "zapata petroleum"],
+      "tier": "edge"
+    },
+    {
+      "display": "BJ Services",
+      "tier": "edge"
+    },
+    {
+      "display": "Dresser",
+      "aliases": ["dresser industries"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smith International",
+      "tier": "edge"
+    },
+    {
+      "display": "Cameron",
+      "aliases": ["cooper cameron"],
+      "tier": "edge"
+    },
+    {
+      "display": "Global Marine",
+      "tier": "edge"
+    },
+    {
+      "display": "GlobalSantaFe",
+      "aliases": ["global santa fe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rowan",
+      "tier": "edge"
+    },
+    {
+      "display": "Pride International",
+      "aliases": ["pride"],
+      "tier": "edge"
+    },
+    {
+      "display": "Precision Drilling",
+      "aliases": ["precision"],
+      "tier": "edge"
+    },
+    {
+      "display": "Calor",
+      "aliases": ["calor gas"],
+      "tier": "edge"
+    },
+    {
+      "display": "AmeriGas",
+      "tier": "edge"
+    },
+    {
+      "display": "Ferrellgas",
+      "tier": "edge"
+    },
+    {
+      "display": "Suburban Propane",
+      "aliases": ["suburban"],
+      "tier": "edge"
+    },
+    {
+      "display": "TAQA",
+      "aliases": ["abu dhabi national energy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mubadala Energy",
+      "aliases": ["mubadala"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lundin Petroleum",
+      "aliases": ["lundin", "orron"],
+      "tier": "edge"
+    },
+    {
+      "display": "Denbury",
+      "tier": "edge"
+    },
+    {
+      "display": "California Resources",
+      "tier": "edge"
+    },
+    {
+      "display": "Magnolia Oil & Gas",
+      "aliases": ["magnolia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Northern Oil and Gas",
+      "aliases": ["nog"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tengizchevroil",
+      "aliases": ["tengiz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Phibro",
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Sonol",
+    "Paz",
+    "Bazan|oil refineries",
+    "Saras",
+    "Italiana Petroli|ip|api",
+    "INA",
+    "NIS",
+    "Rompetrol|kmg international",
+    "Lotos|grupa lotos",
+    "Belneftekhim",
+    "Uzbekneftegaz",
+    "Turkmengaz",
+    "TPAO",
+    "Tupras",
+    "Petrol Ofisi",
+    "OQ|oman oil",
+    "PDO|petroleum development oman",
+    "Dana Gas|dana",
+    "Crescent Petroleum|crescent",
+    "DNO",
+    "Genel",
+    "Gulf Keystone",
+    "Kosmos",
+    "Seplat",
+    "Oando",
+    "Sapetro",
+    "Rubis",
+    "Tema Oil Refinery",
+    "Kenya Pipeline",
+    "PetroSA",
+    "Sudapet",
+    "Syrian Petroleum",
+    "Yemen LNG",
+    "Petrobangla",
+    "OGDCL|oil and gas development company",
+    "Ceylon Petroleum|ceypetco",
+    "MOGE|myanma oil and gas",
+    "Brunei Shell",
+    "Medco",
+    "Bangchak",
+    "S-Oil|s oil",
+    "Hyundai Oilbank|oilbank",
+    "Kyushu Oil",
+    "Showa Shell",
+    "TonenGeneral|tonen",
+    "Japex",
+    "Mitsui Oil Exploration|moeco",
+    "Beach Energy|beach",
+    "Karoon",
+    "Senex",
+    "APA Group",
+    "Z Energy",
+    "Liberty",
+    "United Petroleum",
+    "Vermilion",
+    "Crescent Point|veren",
+    "Enerplus",
+    "Baytex",
+    "Peyto",
+    "Strathcona",
+    "Paramount",
+    "Birchcliff",
+    "NuVista",
+    "Kelt",
+    "Advantage",
+    "Athabasca",
+    "International Petroleum Corporation|ipc",
+    "Parex",
+    "Gran Tierra",
+    "Frontera|pacific rubiales",
+    "GeoPark",
+    "Canacol",
+    "Pan American",
+    "Tecpetrol",
+    "Pluspetrol",
+    "Vista",
+    "Ipiranga|ultrapar",
+    "Prio|petrorio",
+    "3R",
+    "Brava",
+    "Enauta",
+    "Terpel",
+    "ENAP",
+    "Ancap",
+    "Recope",
+    "Petrotrin",
+    "Talos",
+    "W&T Offshore",
+    "Comstock",
+    "CNX",
+    "Gulfport",
+    "Matador",
+    "Permian Resources",
+    "Civitas",
+    "SM Energy",
+    "CrownRock|crownquest",
+    "Endeavor",
+    "Mewbourne",
+    "Hilcorp",
+    "Chord|whiting|oasis",
+    "Laredo|vital",
+    "Callon",
+    "Centennial",
+    "Parsley",
+    "Concho",
+    "Cimarex",
+    "WPX",
+    "QEP",
+    "Newfield",
+    "Linn",
+    "SandRidge",
+    "XTO",
+    "Skelly",
+    "Cities Service",
+    "Tidewater",
+    "Burlington Resources|burlington",
+    "Triton",
+    "Petrohawk",
+    "Spectra",
+    "Enable",
+    "DCP",
+    "EnLink",
+    "Western Midstream",
+    "MPLX",
+    "Buckeye",
+    "NuStar",
+    "Holly|hollyfrontier",
+    "CVR",
+    "Par Pacific",
+    "Calumet",
+    "Monroe Energy",
+    "Parkland",
+    "Ultramar",
+    "World Kinect|world fuel",
+    "Hunt|hunt oil",
+    "Murco",
+    "Viper",
+    "Sitio",
+    "Oceaneering",
+    "Core Laboratories|core lab",
+    "Tenaris",
+    "Helmerich & Payne|h and p|helmerich",
+    "ChampionX",
+    "Cactus",
+    "RPC",
+    "ProPetro",
+    "Liberty Oilfield",
+    "TGS",
+    "PGS",
+    "CGG|viridien",
+    "Aker Solutions",
+    "McDermott",
+    "COSL|china oilfield services",
+    "Keppel",
+    "SBM Offshore|sbm",
+    "Vopak",
+    "Nakilat",
+    "Bashneft",
+    "Slavneft",
+    "Rusneft",
+    "Sakhalin Energy",
+    "Caspian Pipeline",
+    "EnQuest",
+    "Serica",
+    "Energean",
+    "Neptune",
+    "Enterprise Oil",
+    "Britoil",
+    "Kwik Trip",
+    "Kum & Go",
+    "Cumberland Farms",
+    "Stewart's Shops|stewarts",
+    "Royal Farms",
+    "ONE Gas",
+    "Southwest Gas",
+    "Piedmont Natural Gas|piedmont",
+    "Nicor|nicor gas",
+    "Spire",
+    "National Fuel Gas|national fuel",
+    "Italgas",
+    "Gasunie",
+    "Gasum",
+    "Cadent",
+    "SGN",
+    "Flogas",
+    "Petronet LNG|petronet",
+    "Indraprastha Gas|igl",
+    "Hong Kong and China Gas|towngas",
+    "China Gas",
+    "ENN",
+    "Kunlun",
+    "NextDecade",
+    "Bulgargaz|bulgarian energy holding",
+    "Srbijagas",
+    "Star Energy",
+    "Harken",
+    "Gulf Canada",
+    "Penn West|obsidian",
+    "Harvest Operations",
+    "Canadian Oil Sands",
+    "Gibson",
+    "Inter Pipeline",
+    "Tamarack Valley|tamarack",
+    "Headwater",
+    "Topaz",
+    "Freehold",
+    "PrairieSky",
+    "Cardinal",
+    "Cooper",
+    "Strike",
+    "Gull",
+    "Berry",
+    "Crescent Energy",
+    "Ranger",
+    "Rosetta",
+    "EXCO",
+    "Ultra Petroleum|ultra",
+    "Black Stone Minerals|black stone",
+    "Dorchester",
+    "Boardwalk",
+    "Crestwood",
+    "Genesis Energy|genesis",
+    "Kinetik",
+    "DT Midstream",
+    "Equitrans",
+    "Summit",
+    "Equilon",
+    "Alyeska|alyeska pipeline",
+    "Explorer Pipeline",
+    "Hercules Offshore|hercules",
+    "Vantage Drilling|vantage",
+    "Borr Drilling|borr",
+    "Shelf Drilling",
+    "ADES",
+    "Arabian Drilling",
+    "Expro",
+    "Hunting",
+    "KCA Deutag",
+    "Ensign",
+    "Trican",
+    "Calfrac",
+    "NexTier",
+    "FTS International|fts",
+    "Frank's International",
+    "Tetra",
+    "Oil States",
+    "Dril-Quip|innovex",
+    "Atwood",
+    "Bristow",
+    "Sound Energy",
+    "Hurricane",
+    "UK Oil & Gas|ukog",
+    "Diversified Energy|diversified",
+    "Pantheon",
+    "88 Energy",
+    "Ophir",
+    "SOCO|pharos energy",
+    "Burren",
+    "Maurel & Prom",
+    "Dragon Oil",
+    "Dolphin Energy|dolphin",
+    "St1",
+    "Avia",
+    "Rontec",
+    "Primax",
+    "Axion",
+    "Numaligarh Refinery|numaligarh",
+    "Conoil",
+    "Ardova|forte oil",
+    "Aiteo",
+    "GOIL|ghana oil",
+    "GNPC|ghana national petroleum",
+    "Namcor",
+    "GEPetrol",
+    "National Gas Company of Trinidad and Tobago",
+    "Staatsolie",
+    "EGPC|egyptian general petroleum",
+    "Ukrnafta",
+    "OKKO",
+    "WOG",
+    "Itera",
+    "Mabanaft",
+    "Litasco",
+    "BB Energy",
+    "Castleton|castleton commodities",
+    "Hartree",
+    "Eesti Gaas",
+    "Latvijas Gaze",
+    "Gaz-System",
+    "MND",
+    "Moldovagaz",
+    "BOTAS",
+    "Plinacro",
+    "Transgaz",
+    "Romgaz",
+    "Vaalco",
+    "Afentra",
+    "Africa Oil|meren",
+    "Nostrum",
+    "PetroTal",
+    "Hocol",
+    "Compania General de Combustibles|cgc"
+  ],
+  "ambiguous": [],
+  "notes": "Open list; big producers checked against the Wikipedia revenue list, the rest from editors' knowledge. Traders count. Fat Tail sources: https://www.fundinguniverse.com/company-histories/noble-affiliates-inc-history/ and https://www.encyclopedia.com/books/politics-and-business-magazines/noble-affiliates-inc Near-neighbour warnings are distinct real firms whose exact forms all match."
+}

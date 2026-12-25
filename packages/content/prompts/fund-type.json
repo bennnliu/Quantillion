@@ -1,0 +1,622 @@
+{
+  "id": "fund-type",
+  "slot": 3,
+  "text": "Name a type of investment fund.",
+  "label": "Fund type",
+  "category": "Investing",
+  "scope": "Kinds of fund or pooled vehicle, by structure, assets or style. \"Fund\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 80,
+  "strip": {
+    "prefix": [],
+    "suffix": ["fund", "funds"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Investment_fund",
+    "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-funds-etfs"
+  ],
+  "answers": [
+    {
+      "display": "Mutual fund",
+      "aliases": ["mutual", "mf", "mutuals"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Hedge fund",
+      "aliases": ["hedge"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Index fund",
+      "aliases": [
+        "index",
+        "index tracker",
+        "tracker",
+        "passive",
+        "passive fund",
+        "s&p 500 fund",
+        "index tracking",
+        "stock index",
+        "index funds"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Exchange-traded fund",
+      "aliases": ["etf", "exchange traded", "etfs"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Money market fund",
+      "aliases": ["money market", "mmf", "money fund"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pension fund",
+      "aliases": [
+        "pension",
+        "retirement fund",
+        "retirement",
+        "superannuation",
+        "super fund",
+        "super",
+        "provident fund",
+        "pensions",
+        "retirement savings"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Private equity fund",
+      "aliases": ["private equity", "pe", "pe fund"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Venture capital fund",
+      "aliases": ["venture capital", "vc", "vc fund", "venture", "startup fund", "start up"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Sovereign wealth fund",
+      "aliases": [
+        "sovereign wealth",
+        "swf",
+        "sovereign",
+        "national wealth fund",
+        "wealth fund",
+        "oil fund",
+        "state investment fund"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Bond fund",
+      "aliases": ["bond", "fixed income", "fixed income fund", "debt fund", "debt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Equity fund",
+      "aliases": [
+        "equity",
+        "stock fund",
+        "stocks",
+        "stocks and shares",
+        "shares",
+        "share fund",
+        "equities",
+        "us equity fund",
+        "global equity fund"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Real estate investment trust",
+      "aliases": ["reit", "reits"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Unit trust",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Investment trust",
+      "aliases": [
+        "closed end fund",
+        "closed end",
+        "closed ended",
+        "closed ended fund",
+        "cef",
+        "listed investment company",
+        "lic"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Balanced fund",
+      "aliases": [
+        "balanced",
+        "hybrid",
+        "hybrid fund",
+        "mixed asset",
+        "allocation fund",
+        "asset allocation",
+        "60 40",
+        "60/40 fund"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fund of funds",
+      "aliases": ["fof", "fofs", "multi manager", "manager of managers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Target-date fund",
+      "aliases": ["target date", "lifecycle", "life cycle", "target retirement"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Growth fund",
+      "aliases": ["growth", "aggressive growth", "capital growth"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Value fund",
+      "aliases": ["value"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Income fund",
+      "aliases": ["income", "dividend", "dividend fund", "equity income"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Active fund",
+      "aliases": ["active", "actively managed", "actively managed fund"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Real estate fund",
+      "aliases": ["real estate", "property", "property fund", "housing fund"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Emerging markets fund",
+      "aliases": ["emerging market", "emerging markets", "em fund", "em", "developing markets"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trust fund",
+      "aliases": ["trust"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Commodity fund",
+      "aliases": ["commodity", "commodities", "commodity pool", "commodities fund"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ESG fund",
+      "aliases": [
+        "esg",
+        "ethical",
+        "ethical fund",
+        "sustainable",
+        "sustainable fund",
+        "green",
+        "green fund",
+        "socially responsible",
+        "sri",
+        "climate fund",
+        "sustainability"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Open-end fund",
+      "aliases": [
+        "open end",
+        "open ended",
+        "open ended fund",
+        "open ended investment company",
+        "oeic",
+        "oeics",
+        "icvc",
+        "unitised"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Small-cap fund",
+      "aliases": ["small cap"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Large-cap fund",
+      "aliases": ["large cap", "blue chip", "blue chip fund"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sector fund",
+      "aliases": ["sector", "thematic", "thematic fund"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Global fund",
+      "aliases": ["global", "international fund", "world fund"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Government bond fund",
+      "aliases": ["government bond", "treasury fund", "treasury", "gilt fund", "gilt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crypto fund",
+      "aliases": [
+        "crypto",
+        "bitcoin fund",
+        "bitcoin",
+        "digital asset",
+        "cryptocurrency",
+        "cryptocurrency fund",
+        "bitcoin etf"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Technology fund",
+      "aliases": ["tech", "technology", "ai fund", "artificial intelligence", "semiconductor fund"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vulture fund",
+      "aliases": ["vulture", "distressed debt", "distressed", "distressed debt fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Endowment fund",
+      "aliases": ["endowment", "university endowment", "foundation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mid-cap fund",
+      "aliases": ["mid cap"],
+      "tier": "edge"
+    },
+    {
+      "display": "High-yield bond fund",
+      "aliases": ["high yield", "junk bond", "junk bond fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Municipal bond fund",
+      "aliases": ["municipal bond", "muni fund", "muni", "municipal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Corporate bond fund",
+      "aliases": ["corporate bond", "corporate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infrastructure fund",
+      "aliases": ["infrastructure", "infra"],
+      "tier": "edge"
+    },
+    {
+      "display": "Private credit fund",
+      "aliases": ["private credit", "private debt", "direct lending", "direct lending fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quant fund",
+      "aliases": ["quant", "quantitative", "systematic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Macro fund",
+      "aliases": ["macro", "global macro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Long-short fund",
+      "aliases": ["long short", "long/short equity", "long short equity", "short long"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interval fund",
+      "aliases": ["interval"],
+      "tier": "edge"
+    },
+    {
+      "display": "Feeder fund",
+      "aliases": ["feeder", "master feeder", "master fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smart beta fund",
+      "aliases": ["smart beta", "factor", "factor fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leveraged ETF",
+      "aliases": ["leveraged", "leveraged fund", "geared"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inverse ETF",
+      "aliases": ["inverse", "inverse fund", "short fund", "bear fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Charity fund",
+      "aliases": ["charity", "charitable"],
+      "tier": "edge"
+    },
+    {
+      "display": "UCITS",
+      "aliases": ["ucits fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "SICAV",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Absolute return fund",
+      "aliases": ["absolute return"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gold fund",
+      "aliases": ["gold", "precious metals", "precious metals fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Impact fund",
+      "aliases": ["impact", "impact investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Islamic fund",
+      "aliases": ["islamic", "sharia", "shariah compliant", "halal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Capital protected fund",
+      "aliases": ["capital protected", "guaranteed", "guaranteed fund", "capital guaranteed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exchange-traded note",
+      "aliases": ["etn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fixed maturity fund",
+      "aliases": ["fixed maturity", "fmp", "fixed maturity plan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liquid fund",
+      "aliases": ["liquid", "overnight fund", "cash fund", "cash"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arbitrage fund",
+      "aliases": ["arbitrage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Activist fund",
+      "aliases": ["activist"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit fund",
+      "aliases": ["credit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multi-asset fund",
+      "aliases": ["multi asset", "diversified", "diversified fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buyout fund",
+      "aliases": ["buyout", "lbo", "leveraged buyout"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seed fund",
+      "aliases": ["seed", "angel fund", "angel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wine fund",
+      "aliases": ["wine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Art fund",
+      "aliases": ["art"],
+      "tier": "edge"
+    },
+    {
+      "display": "Collective investment trust",
+      "aliases": [
+        "cit",
+        "collective",
+        "collective investment",
+        "collective investment scheme",
+        "pooled",
+        "pooled fund"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Special purpose acquisition company",
+      "aliases": ["spac", "blank check"],
+      "tier": "edge"
+    },
+    {
+      "display": "Country fund",
+      "aliases": [
+        "country",
+        "single country",
+        "china fund",
+        "india fund",
+        "japan fund",
+        "us fund",
+        "uk fund",
+        "america fund"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Asia fund",
+      "aliases": ["asian fund", "asia pacific fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Europe fund",
+      "aliases": ["european fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Offshore fund",
+      "aliases": ["offshore"],
+      "tier": "edge"
+    },
+    {
+      "display": "Momentum fund",
+      "aliases": ["momentum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Healthcare fund",
+      "aliases": ["healthcare", "health", "biotech", "pharma fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Energy fund",
+      "aliases": ["energy", "oil and gas fund", "clean energy fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Currency fund",
+      "aliases": ["currency", "forex", "fx fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unit investment trust",
+      "aliases": ["uit"],
+      "tier": "edge"
+    },
+    {
+      "display": "AIF",
+      "aliases": ["alternative investment fund", "alternative", "alternatives"],
+      "tier": "edge"
+    },
+    {
+      "display": "Violin fund",
+      "aliases": ["violin", "fine violins", "violin investment", "stradivarius", "stradivarius fund", "violins"],
+      "tier": "fattail",
+      "fact": "A syndicate called the Fine Violins Fund planned to buy old Italian violins and lend them free to promising players."
+    }
+  ],
+  "tail": [
+    "Event-driven fund|event driven",
+    "Merger arbitrage fund|merger arbitrage|merger arb|risk arbitrage",
+    "Market-neutral fund|market neutral|equity market neutral",
+    "Managed futures fund|managed futures|cta|trend following",
+    "Multi-strategy fund|multi strategy|multistrat|multi strat",
+    "Growth equity fund|growth equity|growth capital",
+    "Mezzanine fund|mezzanine",
+    "Secondaries fund|secondaries|secondary",
+    "Evergreen fund|evergreen",
+    "Search fund|search",
+    "Continuation fund|continuation|continuation vehicle",
+    "Real asset fund|real asset|real assets",
+    "Timber fund|timber|timberland|forestry",
+    "Farmland fund|farmland|agriculture|agricultural",
+    "Whisky fund|whisky|whiskey",
+    "Litigation finance fund|litigation|litigation finance",
+    "Royalty fund|royalty|royalties|music royalty",
+    "Unit-linked fund|unit linked",
+    "Segregated fund|segregated|seg fund",
+    "Common trust fund|common fund",
+    "Limited partnership|lp fund|private fund",
+    "Venture capital trust|vct",
+    "Enterprise Investment Scheme fund|eis|eis fund|seis",
+    "Business development company|bdc",
+    "Master limited partnership fund|mlp",
+    "Regional fund|regional",
+    "Frontier markets fund|frontier|frontier markets",
+    "Onshore fund|onshore",
+    "Domestic fund|domestic",
+    "Accumulation fund|accumulation|acc",
+    "Distributing fund|distributing|distribution",
+    "Ultra-short bond fund|ultra short|short duration|short term bond",
+    "Inflation-protected fund|inflation protected|tips fund|tips|inflation linked",
+    "Floating-rate fund|floating rate|bank loan fund|loan fund|senior loan",
+    "Convertible bond fund|convertible",
+    "Emerging market debt fund|emd|emerging market debt",
+    "Buffer fund|buffer|defined outcome",
+    "Covered call fund|covered call|option income",
+    "Stable value fund|stable value",
+    "Low volatility fund|low volatility|low vol|minimum volatility",
+    "Contrarian fund|contra|contrarian",
+    "Flexi-cap fund|flexi cap|multi cap|all cap",
+    "Micro-cap fund|micro cap",
+    "ELSS|tax saver fund|tax saver|equity linked savings scheme",
+    "Lifestyle fund|lifestyle|target risk",
+    "Volatility fund|volatility",
+    "Catastrophe bond fund|cat bond|catastrophe bond|insurance linked|ils",
+    "Cash management fund|cash management",
+    "Tax-exempt fund|tax exempt|tax free",
+    "Load fund|load",
+    "No-load fund|no load",
+    "Football player fund|football|third party ownership",
+    "Tontine|tontine fund",
+    "With-profits fund|with profits",
+    "LTAF|long term asset fund",
+    "ELTIF|european long term investment fund",
+    "Liability-driven investment fund|ldi|liability driven|ldi fund",
+    "Mortgage fund|mortgage|mortgage backed fund",
+    "Donor-advised fund|daf|donor advised",
+    "Opportunity zone fund|opportunity zone|qualified opportunity fund",
+    "Co-investment fund|co invest|coinvestment",
+    "Special situations fund|special situations|special sits|turnaround",
+    "Relative value fund|relative value|rv",
+    "Convertible arbitrage fund|convertible arbitrage|convertible arb",
+    "Fixed income arbitrage fund|fixed income arbitrage",
+    "Statistical arbitrage fund|statistical arbitrage|stat arb",
+    "Short-only fund|short only|short bias|dedicated short",
+    "Long-only fund|long only",
+    "130/30 fund|130 30",
+    "Tail risk fund|tail risk|black swan fund|black swan",
+    "Film fund|film|movie fund",
+    "Classic car fund|classic car|car fund",
+    "Carbon fund|carbon",
+    "Microfinance fund|microfinance",
+    "Vice fund|vice|sin fund|sin stocks",
+    "Faith-based fund|faith based|christian fund|catholic fund",
+    "Water fund|water",
+    "Preferred stock fund|preferred stock|preferred",
+    "Investment club|club",
+    "FCP|fonds commun de placement",
+    "ICAV",
+    "SICAF",
+    "RAIF|reserved alternative investment fund",
+    "InvIT|infrastructure investment trust",
+    "Student-managed fund|student managed|student investment fund",
+    "Tax-managed fund|tax managed"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by how often the type appears in beginner material. Active and passive are accepted as kinds of fund; passive sits with index fund. Fat Tail sources: https://www.overgrownpath.com/2008/03/investors-on-fiddle.html https://www.institutionalinvestor.com/article/b150nxxyhlkfhc/ticker-strings-attached-find-instruments-as-fine-investments Near-neighbour warnings are distinct real names, so they stay. Pots of money that are not investment vehicles (emergency fund, slush fund, college fund) do not count."
+}

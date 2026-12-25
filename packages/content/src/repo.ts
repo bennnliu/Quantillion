@@ -20,7 +20,7 @@ export function createContentRepo(bundle: ContentBundle): ContentRepo {
       let index = indexes.get(id);
       const prompt = prompts.get(id);
       if (!index && prompt) {
-        index = buildIndex(prompt).index;
+        index = buildIndex(prompt, { neighbours: false }).index;
         indexes.set(id, index);
       }
       return index;

@@ -1,0 +1,1308 @@
+{
+  "id": "poker-term",
+  "slot": 4,
+  "text": "Name a poker term.",
+  "label": "Poker term",
+  "category": "Poker",
+  "scope": "Actions, hands, hand nicknames, positions, bets, player types, variants and table talk.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 130,
+  "strip": {
+    "prefix": ["a", "the"],
+    "suffix": ["hand", "in poker", "poker", "suited", "offsuit", "card"]
+  },
+  "sources": [
+    "https://www.cardplayer.com/rules-of-poker/glossary",
+    "https://en.wikipedia.org/wiki/Doyle_Brunson",
+    "https://www.pokernews.com/news/2023/05/doyle-brunson-wsop-legacy-43636.htm"
+  ],
+  "answers": [
+    {
+      "display": "Fold",
+      "aliases": ["folding", "folded", "muck your hand", "lay down", "laydown"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Call",
+      "aliases": ["calling", "caller", "see", "see your bet", "i call"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Raise",
+      "aliases": ["raising", "raiser"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Check",
+      "aliases": ["checking"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bluff",
+      "aliases": ["bluffing", "bluffer", "bluffed", "bluffs", "bluf"],
+      "tier": "consensus"
+    },
+    {
+      "display": "All in",
+      "aliases": ["all-in", "shove", "jam", "shoving", "going all in", "push"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Flush",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Full house",
+      "aliases": ["boat", "full boat", "aces full", "queens full", "kings full"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Royal flush",
+      "aliases": ["royal", "royal straight flush"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Flop",
+      "aliases": ["the flop"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Turn",
+      "aliases": ["the turn", "fourth street"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Pot",
+      "aliases": ["the pot", "main pot"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Ante",
+      "aliases": ["antes", "ante up"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Straight flush",
+      "aliases": ["steel wheel"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Pair",
+      "aliases": ["one pair", "a pair"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Two pair",
+      "aliases": ["two pairs", "2 pair", "2 pairs", "double pair", "aces up"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Three of a kind",
+      "aliases": ["trips", "set", "triplets", "3 of a kind", "three of kind"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Four of a kind",
+      "aliases": ["quads", "quad", "4 of a kind"],
+      "tier": "offindex"
+    },
+    {
+      "display": "High card",
+      "aliases": ["nothing hand", "no pair", "king high", "queen high", "jack high", "ace high"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Big blind",
+      "aliases": ["bb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Small blind",
+      "aliases": ["sb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bet",
+      "aliases": ["betting", "bets", "wager"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chips",
+      "aliases": ["chip", "poker chips"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dealer",
+      "aliases": ["the dealer", "croupier"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Button",
+      "aliases": ["dealer button", "on the button", "btn", "buck"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hole cards",
+      "aliases": ["hole card", "pocket cards", "down cards"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Community cards",
+      "aliases": ["board", "the board", "community card", "shared cards"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Texas hold'em",
+      "aliases": [
+        "holdem",
+        "hold em",
+        "texas hold em",
+        "texas holdem",
+        "no limit holdem",
+        "nlhe",
+        "no limit texas holdem",
+        "texas"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Omaha",
+      "aliases": ["plo", "omaha hold'em", "pot limit omaha"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pocket aces",
+      "aliases": ["aces", "pocket rockets", "rockets", "bullets", "american airlines", "pair of aces", "aa", "aa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kicker",
+      "aliases": ["kickers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tell",
+      "aliases": ["tells"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Showdown",
+      "aliases": ["show down"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tilt",
+      "aliases": ["on tilt", "tilting", "tilted"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buy-in",
+      "aliases": ["buyin", "buy in"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Muck",
+      "aliases": ["mucking"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nuts",
+      "aliases": ["the nuts", "nut hand", "stone cold nuts", "the nut"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dead man's hand",
+      "aliases": ["aces and eights", "dead mans"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shuffle",
+      "aliases": ["shuffling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deal",
+      "aliases": ["dealing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deck",
+      "aliases": ["deck of cards", "pack of cards", "cards", "playing cards"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Side pot",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bad beat",
+      "aliases": ["bad beats"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fish",
+      "aliases": ["donkey", "donk", "sucker", "donkeys", "fishy", "pigeon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shark",
+      "aliases": ["card shark"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ace",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ace in the hole",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rake",
+      "aliases": ["the rake"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Outs",
+      "aliases": ["out"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pot odds",
+      "aliases": ["odds"],
+      "tier": "offindex"
+    },
+    {
+      "display": "High roller",
+      "aliases": ["high rollers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Whale",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wild card",
+      "aliases": ["wildcard", "wild cards", "joker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "No limit",
+      "aliases": ["nl"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Table stakes",
+      "aliases": ["stakes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Final table",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cash game",
+      "aliases": ["cash games", "ring game", "ring games"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pocket pair",
+      "aliases": ["pocket pairs", "pairs in the pocket"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pre-flop",
+      "aliases": ["preflop", "before the flop"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Suited",
+      "aliases": ["suited cards"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tournament",
+      "aliases": ["poker tournament", "tourney", "tournaments"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stack",
+      "aliases": ["chip stack", "stacks", "stacked"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hand",
+      "aliases": ["poker hand", "hands"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bankroll",
+      "aliases": ["bank roll", "bankroll management"],
+      "tier": "offindex"
+    },
+    {
+      "display": "River",
+      "aliases": ["the river", "fifth street"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Straight",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Poker face",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Check-raise",
+      "aliases": ["check raise", "check raising"],
+      "tier": "edge"
+    },
+    {
+      "display": "Slow play",
+      "aliases": ["slowplaying", "slow playing", "trapping", "trap", "sandbagging", "sandbag"],
+      "tier": "edge"
+    },
+    {
+      "display": "Semi-bluff",
+      "aliases": ["semi bluffing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heads up",
+      "aliases": ["heads-up", "hu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Short stack",
+      "aliases": ["short stacked"],
+      "tier": "edge"
+    },
+    {
+      "display": "Big stack",
+      "aliases": ["chip leader", "chip lead", "deep stack"],
+      "tier": "edge"
+    },
+    {
+      "display": "Big slick",
+      "aliases": ["ace king", "ak"],
+      "tier": "edge"
+    },
+    {
+      "display": "Under the gun",
+      "aliases": ["utg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cutoff",
+      "aliases": ["cut off", "co", "cut-off"],
+      "tier": "edge"
+    },
+    {
+      "display": "Straddle",
+      "aliases": ["straddling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Three-bet",
+      "aliases": ["3bet", "3-bet", "three betting", "3 betting", "reraise"],
+      "tier": "edge"
+    },
+    {
+      "display": "Four-bet",
+      "aliases": ["4bet", "4-bet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Continuation bet",
+      "aliases": ["c-bet", "cbet", "continuation betting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Value bet",
+      "aliases": ["value betting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Implied odds",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gutshot",
+      "aliases": ["inside straight", "gut shot", "inside straight draw", "gutshot straight draw", "belly buster"],
+      "tier": "edge"
+    },
+    {
+      "display": "Open-ended straight draw",
+      "aliases": ["open ended", "open ender", "oesd", "outside straight", "open ended straight"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flush draw",
+      "aliases": ["four flush", "drawing to a flush"],
+      "tier": "edge"
+    },
+    {
+      "display": "Straight draw",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Draw",
+      "aliases": ["drawing", "on a draw", "drawing hand"],
+      "tier": "edge"
+    },
+    {
+      "display": "Burn card",
+      "aliases": ["burn", "burn cards", "burn and turn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suited connectors",
+      "aliases": ["suited connector"],
+      "tier": "edge"
+    },
+    {
+      "display": "Connectors",
+      "aliases": ["connector"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rainbow",
+      "aliases": ["rainbow flop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Limp",
+      "aliases": ["limping", "limper", "open limp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nit",
+      "aliases": ["nits"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rock",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Maniac",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Calling station",
+      "aliases": ["station"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loose",
+      "aliases": ["loose player"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tight",
+      "aliases": ["tight player"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tight-aggressive",
+      "aliases": ["tag", "tight aggressive player"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loose-aggressive",
+      "aliases": ["lag", "loose aggressive player"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aggressive",
+      "aliases": ["aggression", "aggressor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Passive",
+      "aliases": ["loose passive", "tight passive"],
+      "tier": "edge"
+    },
+    {
+      "display": "GTO",
+      "aliases": ["game theory optimal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expected value",
+      "aliases": ["ev", "plus ev", "+ev"],
+      "tier": "edge"
+    },
+    {
+      "display": "Equity",
+      "aliases": ["pot equity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Range",
+      "aliases": ["hand range", "ranges", "opening range"],
+      "tier": "edge"
+    },
+    {
+      "display": "Overcard",
+      "aliases": ["over cards", "overcards"],
+      "tier": "edge"
+    },
+    {
+      "display": "Overpair",
+      "aliases": ["over pair"],
+      "tier": "edge"
+    },
+    {
+      "display": "Top pair",
+      "aliases": ["top pair top kicker", "tptk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Middle pair",
+      "aliases": ["second pair"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bottom pair",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pocket kings",
+      "aliases": ["cowboys", "kings", "kk", "king kong", "ace magnets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pocket queens",
+      "aliases": ["ladies", "queens", "qq"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pocket jacks",
+      "aliases": ["fishhooks", "hooks", "jacks", "jj", "fish hooks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pocket twos",
+      "aliases": ["deuces", "ducks", "pocket deuces", "twos", "pocket 2s", "22"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seven-deuce",
+      "aliases": [
+        "7-2",
+        "72 offsuit",
+        "seven two",
+        "7 2 offsuit",
+        "beer hand",
+        "the hammer",
+        "worst hand",
+        "2-7 offsuit",
+        "two seven",
+        "2 7 offsuit",
+        "seven two offsuit",
+        "seven deuce off suit"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Seven-card stud",
+      "aliases": ["stud", "7 card stud", "seven stud"],
+      "tier": "edge"
+    },
+    {
+      "display": "Five-card draw",
+      "aliases": ["5 card draw", "draw poker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Five-card stud",
+      "aliases": ["5 card stud"],
+      "tier": "edge"
+    },
+    {
+      "display": "Video poker",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Strip poker",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Split pot",
+      "aliases": ["chop", "chopping", "chop the pot", "splitting the pot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cooler",
+      "aliases": ["coolers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suck out",
+      "aliases": ["sucked out", "suckout"],
+      "tier": "edge"
+    },
+    {
+      "display": "Freezeout",
+      "aliases": ["freeze out", "freezeout tournament"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rebuy",
+      "aliases": ["re-buy", "rebuys"],
+      "tier": "edge"
+    },
+    {
+      "display": "Satellite",
+      "aliases": ["satellite tournament"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sit and go",
+      "aliases": ["sit n go", "sng", "sit & go"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multi-table tournament",
+      "aliases": ["mtt"],
+      "tier": "edge"
+    },
+    {
+      "display": "World Series of Poker",
+      "aliases": ["wsop", "world series"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bracelet",
+      "aliases": ["wsop bracelet", "gold bracelet"],
+      "tier": "edge"
+    },
+    {
+      "display": "In the money",
+      "aliases": ["itm", "cashing", "cash"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bubble",
+      "aliases": ["on the bubble", "bubble boy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bounty",
+      "aliases": ["knockout", "bounties", "ko", "pko"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pot limit",
+      "aliases": ["pl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fixed limit",
+      "aliases": ["limit", "limit holdem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Offsuit",
+      "aliases": ["off suit", "unsuited"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grinder",
+      "aliases": ["grinding", "grind"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hero call",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Poker room",
+      "aliases": ["card room", "cardroom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pot committed",
+      "aliases": ["pot commitment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Drawing dead",
+      "aliases": ["dead draw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Backdoor",
+      "aliases": [
+        "runner runner",
+        "backdoor draw",
+        "backdoor flush",
+        "backdoor straight",
+        "runner-runner",
+        "backdoor flush draw"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Position",
+      "aliases": ["in position", "ip", "positional advantage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Face card",
+      "aliases": ["paint", "picture card", "court card", "face cards", "king", "queen", "jack"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suit",
+      "aliases": ["suits", "hearts", "spades", "clubs", "diamonds", "spade", "heart", "club", "diamond"],
+      "tier": "edge"
+    },
+    {
+      "display": "High stakes",
+      "aliases": ["nosebleeds", "nosebleed", "high stakes poker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barrel",
+      "aliases": ["double barrel", "triple barrel", "barreling", "second barrel", "third barrel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air",
+      "aliases": ["stone cold bluff", "pure bluff", "total air"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coin flip",
+      "aliases": ["race", "coinflip", "flip"],
+      "tier": "edge"
+    },
+    {
+      "display": "Freeroll",
+      "aliases": ["freerolling", "freerolls"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rags",
+      "aliases": ["trash hand", "trash"],
+      "tier": "edge"
+    },
+    {
+      "display": "Double up",
+      "aliases": ["doubling up", "doubled up"],
+      "tier": "edge"
+    },
+    {
+      "display": "Solver",
+      "aliases": ["poker solver"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pocket tens",
+      "aliases": ["tens", "dimes", "tt", "pocket 10s", "10s", "1010"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lowball",
+      "aliases": ["low ball"],
+      "tier": "edge"
+    },
+    {
+      "display": "Razz",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wheel",
+      "aliases": ["bicycle", "baby straight", "ace to five straight"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rakeback",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Three-card poker",
+      "aliases": ["3 card poker", "teen patti", "three card"],
+      "tier": "edge"
+    },
+    {
+      "display": "Home game",
+      "aliases": ["home games", "kitchen table poker", "poker night"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hijack",
+      "aliases": ["hj", "hi jack"],
+      "tier": "edge"
+    },
+    {
+      "display": "Main event",
+      "aliases": ["wsop main event"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tank",
+      "aliases": ["tanking", "in the tank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bust",
+      "aliases": ["busted", "bust out", "busted out", "knocked out"],
+      "tier": "edge"
+    },
+    {
+      "display": "Five of a kind",
+      "aliases": ["5 of a kind"],
+      "tier": "edge"
+    },
+    {
+      "display": "Doyle Brunson",
+      "aliases": ["ten-deuce", "10-2", "ten two", "ten deuce", "texas dolly", "t2", "the brunson"],
+      "tier": "fattail",
+      "fact": "Doyle Brunson won the World Series main event in 1976 and again in 1977, both times holding a ten and a two."
+    },
+    {
+      "display": "Blocker",
+      "aliases": ["blockers", "card removal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Steal",
+      "aliases": ["blind steal", "stealing the blinds", "steal the blinds", "stealing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Insurance",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "World Poker Tour",
+      "aliases": ["wpt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Underdog",
+      "aliases": ["dog"],
+      "tier": "edge"
+    },
+    {
+      "display": "Card mechanic",
+      "aliases": ["cheating", "card sharp", "cardsharp", "cheat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Betting round",
+      "aliases": ["street", "betting rounds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Postflop",
+      "aliases": ["post flop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Casino",
+      "aliases": ["gambling", "gambler", "las vegas", "vegas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Poker table",
+      "aliases": ["table", "card table", "green felt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Winner",
+      "aliases": ["win", "winning hand"],
+      "tier": "edge"
+    },
+    {
+      "display": "Poker pro",
+      "aliases": ["pro", "professional", "professional poker player"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regular",
+      "aliases": ["reg", "regs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Recreational player",
+      "aliases": ["rec", "fun player", "recreational"],
+      "tier": "edge"
+    },
+    {
+      "display": "Good game",
+      "aliases": ["gg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nice hand",
+      "aliases": ["nh", "well played"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bet sizing",
+      "aliases": ["bet size", "sizing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minimum bet",
+      "aliases": ["min bet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jackpot",
+      "aliases": ["poker jackpot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sit out",
+      "aliases": ["sitting out"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Add-on|addon",
+    "Angle shooting|angle shooter|angle|shooting an angle",
+    "String bet|string raise|string betting",
+    "Splash the pot|splashing the pot|splashing",
+    "Slow roll|slowrolling|slow rolling",
+    "Rabbit hunting|rabbit hunt|rabbit cam",
+    "Family pot",
+    "Floating|float|float the flop",
+    "Donk bet|donk betting|donkey bet|lead bet",
+    "Probe bet",
+    "Blocking bet|block bet|blocker bet",
+    "Squeeze play|squeeze",
+    "Resteal|re-steal",
+    "Cold call|cold calling",
+    "Flat call|smooth call|flatting|flat|smooth calling",
+    "Overcall",
+    "Overbet|over bet",
+    "Min-raise|minimum raise|min raise|minraise",
+    "Min-cash|min cash",
+    "Snap call|insta call|snap",
+    "Crying call",
+    "Hero fold",
+    "Isolation raise|isolate|iso raise|isolation|iso",
+    "Broadway|broadway straight|ace high straight",
+    "Broadway cards|broadways",
+    "Wet board|wet|draw heavy board",
+    "Dry board|dry",
+    "Paired board",
+    "Brick|blank|bricked",
+    "Scare card",
+    "Counterfeit|counterfeited",
+    "Dominated|domination|dominated hand",
+    "Fold equity",
+    "Stack-to-pot ratio|spr",
+    "Effective stack",
+    "M-ratio|m ratio|harrington m",
+    "ICM|independent chip model",
+    "VPIP|voluntarily put in pot",
+    "PFR|preflop raise",
+    "HUD|heads up display",
+    "Polarized range|polarized|polarised",
+    "Balanced range|balance|balancing",
+    "Exploitative play|exploitative",
+    "Merged range|merging",
+    "Showdown value",
+    "Reverse implied odds",
+    "Rule of four and two|rule of 4 and 2|rule of 2 and 4",
+    "Variance",
+    "Downswing",
+    "Upswing",
+    "Heater|running hot|run good|sun run",
+    "Card dead",
+    "Cap game|cap",
+    "Mississippi straddle|button straddle",
+    "Dead money",
+    "Dead button",
+    "Bad beat jackpot",
+    "Time bank|timebank",
+    "Railbird|rail|railbirds|railing",
+    "Backer|staking|staked|backing|stake",
+    "Stud hi-lo|stud eight or better|seven stud hi lo",
+    "Omaha hi-lo|omaha eight or better|omaha 8|plo8|omaha 8 or better",
+    "Short deck|six plus holdem|6+ holdem|short deck holdem",
+    "Badugi",
+    "HORSE|h.o.r.s.e.",
+    "Deuce-to-seven|2-7 triple draw|triple draw|deuce to seven triple draw|2 7|kansas city lowball",
+    "Hi-lo|high low|hi lo split|high low split",
+    "Pineapple|crazy pineapple",
+    "Chinese poker|open face chinese|ofc",
+    "Caribbean stud",
+    "Pai gow poker",
+    "Dealer's choice",
+    "Follow the Queen",
+    "Courchevel",
+    "Mixed games|mixed game|eight game mix|8 game",
+    "Third street",
+    "Sixth street",
+    "Seventh street",
+    "Bring-in|bring in",
+    "Door card",
+    "Upcard|up card|exposed card",
+    "Stand pat|standing pat|pat hand|pat",
+    "Riffle shuffle|riffle",
+    "Cut the deck|cut|cut card",
+    "Misdeal|misdealt",
+    "Playing the board|play the board",
+    "Set mining|set mine",
+    "Top set",
+    "Middle set",
+    "Bottom set",
+    "Top two pair|top two",
+    "Two-tone board|two tone|monotone|monotone board",
+    "Nut flush|ace high flush",
+    "Nut straight",
+    "Second nuts",
+    "Royal flush draw",
+    "Wrap|wraparound straight draw|wrap draw",
+    "Combo draw|monster draw",
+    "Pocket nines|nines|99|wayne gretzky|gretzky|pocket 9s",
+    "Pocket eights|snowmen|eights|88|pocket 8s",
+    "Pocket sevens|walking sticks|sevens|77|hockey sticks|pocket 7s",
+    "Pocket sixes|sixes|66|route 66|pocket 6s",
+    "Pocket fives|speed limit|fives|55|presto|pocket 5s",
+    "Pocket fours|sailboats|fours|44|sail boats|pocket 4s",
+    "Pocket threes|crabs|treys|threes|33|pocket 3s",
+    "Ace-queen|little slick|aq|ace queen",
+    "Ace-jack|ajax|aj|ace jack",
+    "King-queen|royal marriage|marriage|kq|king queen",
+    "King-jack|kojak|kj|king jack",
+    "King-nine|canine|k9|king nine",
+    "Queen-jack|maverick|qj|queen jack",
+    "Queen-seven|computer hand|q7|the computer hand",
+    "Jack-five|jackson five|motown|j5|jackson 5",
+    "Nine-five|dolly parton|9-5|working nine to five|nine to five",
+    "Ten-four|broderick crawford|10-4|good buddy",
+    "Five-four|moneymaker|5-4|jesse james|colt 45",
+    "Seven-three|hachem|7-3|joe hachem",
+    "Three-nine|jack benny|9-3",
+    "Ace-three|ash tray|ashtray|a3",
+    "Suicide king|king of hearts",
+    "One-eyed jacks|one eyed jack",
+    "Case card|case ace",
+    "Quads over quads|set over set",
+    "Middle position|mp|middle positions",
+    "Early position|ep",
+    "Late position|lp",
+    "Lojack|lj|lo jack",
+    "Out of position|oop",
+    "Blind defence|blind defense|defending the blinds|defend the blinds|big blind defense",
+    "Big blind ante|bb ante|button ante|ante game",
+    "Bomb pot|bomb pots",
+    "Seven-deuce game|72 game",
+    "Run it twice|running it twice|run it three times",
+    "Seat change|seat change button",
+    "Table change",
+    "Kill pot|kill",
+    "Felt|felted",
+    "Hand for hand|hand for hand play",
+    "Shot clock",
+    "Shorthanded|short handed|six max|6 max",
+    "Full ring|nine handed|9 max",
+    "Level|blind level|blind levels|blinds up",
+    "Chip and a chair|a chip and a chair|chip and chair",
+    "Color up|chip race|colour up|race off",
+    "Big bet",
+    "Small ball",
+    "Fast play|fast playing",
+    "Metagame|meta game",
+    "Leveling war|levelling|leveling",
+    "Table image|image",
+    "Reverse tell|false tell",
+    "Speech play|table talk",
+    "Reading|read|reads|soul read",
+    "Protect your hand|card protector|protection",
+    "Pot control",
+    "Free card|freecard",
+    "Check in the dark|bet in the dark|blind check",
+    "Check back|check behind|checking back",
+    "Check-fold|check fold",
+    "Check-call|check call",
+    "Open|open raise|opening",
+    "Opener|openers|jacks or better",
+    "Gap concept",
+    "Underground game|private game",
+    "Collusion|soft playing|soft play",
+    "Marked cards|marked deck",
+    "Stacked deck|cold deck|stacking the deck",
+    "Bottom dealing|dealing seconds|dealing from the bottom",
+    "Hollywooding|hollywood|acting",
+    "Rounder|rounders",
+    "Triple crown",
+    "Poker boom|moneymaker effect",
+    "Player of the year",
+    "European Poker Tour|ept",
+    "Late registration|late reg",
+    "Re-entry|reentry",
+    "Turbo|hyper turbo",
+    "Double or nothing",
+    "Zoom|fast fold|rush poker",
+    "Multi-tabling|multitabling",
+    "Hand history",
+    "Quarter|quartered|getting quartered",
+    "Scoop|scooping|scoop the pot",
+    "Overlay",
+    "Guarantee|gtd|guaranteed prize pool",
+    "Prize pool|payout structure",
+    "Stop and go",
+    "Ace rag|weak ace|any ace|rag ace",
+    "Two-way hand",
+    "Undercard|undercards",
+    "Underpair|under pair",
+    "Snap fold",
+    "Acting out of turn|act out of turn|out of turn",
+    "Cards speak",
+    "Show one show all",
+    "Verbal is binding|verbal declaration",
+    "Four-colour deck|four color deck",
+    "Baby|baby card|small card",
+    "Bug",
+    "Deadwood|discard|discards",
+    "Floorman|floor|calling the floor|poker floor",
+    "Tournament director|td",
+    "Combinatorics|combos|combo counting",
+    "Micro stakes|low stakes|microstakes|small stakes",
+    "Winner takes all|winner take all|headhunter",
+    "Backraise|back raise|limp reraise",
+    "Bluff catcher|bluff catching|bluffcatcher|bluff catch",
+    "Thin value|thin value bet",
+    "Leak|leaks",
+    "Big blinds per 100|bb/100|win rate|winrate",
+    "Kicker problems|out kicked|outkicked",
+    "Nut low",
+    "River rat|rivered|getting rivered",
+    "ABC poker",
+    "A-game",
+    "Aggression factor",
+    "Any two cards|any two",
+    "Board texture|texture",
+    "Big O|five card omaha",
+    "Bot|poker bot|bots|bot farm",
+    "Bully|bullying the table",
+    "Bum hunting",
+    "Call the clock|calling the clock|clock",
+    "Chasing|chase|chasing a flush",
+    "Check down|checking down",
+    "Chip dumping|chip dump",
+    "Click it back|click back|clicking buttons",
+    "Cracked|aces cracked|cracked aces",
+    "Dead hand",
+    "Double gutshot|double belly buster",
+    "Double suited",
+    "Drawing thin",
+    "Dynamic board",
+    "Going south|ratholing|rathole|go south",
+    "Idiot end|dumb end|ignorant end",
+    "Last longer|last longer bet",
+    "Luckbox",
+    "Made hand|made hands",
+    "Makeup",
+    "Monster|monster hand",
+    "Misclick",
+    "Multiway pot|multi-way|multiway|multi way pot",
+    "One-gapper|gapper|two gapper|gappers",
+    "Option|the option",
+    "Post|posting|posting a blind|post the blind",
+    "Prop bet|proposition bet|side bet",
+    "Prop player",
+    "Rack|racks|chip rack",
+    "Range advantage|nut advantage",
+    "Return on investment|roi",
+    "Redraw",
+    "Run bad|running bad",
+    "Scared money",
+    "Shootout",
+    "Shot taking|take a shot|taking a shot",
+    "Single-table tournament|stt",
+    "Spew|spewing",
+    "Stab|taking a stab",
+    "Stuck",
+    "Single raised pot|srp",
+    "Villain",
+    "Hero",
+    "Walk",
+    "Whiff|whiffed|missed the flop",
+    "Favourite|favorite",
+    "Bleed|blinded out|blinding out|blinded off",
+    "Hand rankings|hand ranking|poker hand rankings",
+    "Rolled up",
+    "Spread limit",
+    "Vigorish|vig|juice",
+    "Pot-sized bet|pot size bet|pot bet|full pot",
+    "Half-pot bet|half pot",
+    "Overlimp|limp behind",
+    "Five-bet|5bet",
+    "Cold four-bet|cold 4 bet",
+    "Fit or fold",
+    "Bad beat story|bad beat stories",
+    "Under the gun plus one|utg+1|utg 1",
+    "Dry pot|dry side pot",
+    "Read 'em and weep|read them and weep",
+    "Ship it",
+    "Seat|seat draw",
+    "Stack off|stacking off",
+    "Lead out|leading out",
+    "Marker",
+    "High hand|high hand jackpot",
+    "Toke|tip|tipping|tip the dealer",
+    "Cage|cashier|cashier's cage",
+    "Bink|binked",
+    "Punt|punting|punted",
+    "Nut peddler|nut peddling",
+    "Bubble factor|icm pressure",
+    "Timing tell",
+    "Bet sizing tell|sizing tell",
+    "Drawn out|draw out|drew out",
+    "Squid game",
+    "Stand-up game",
+    "Equity denial|equity realization|denying equity",
+    "Irish poker",
+    "Indian poker|blind man's bluff",
+    "Greek hold'em",
+    "Let It Ride",
+    "Ultimate Texas Hold'em",
+    "Royal hold'em",
+    "Mississippi stud",
+    "Badeucey",
+    "Razzdugi",
+    "Badacey"
+  ],
+  "ambiguous": [
+    {
+      "text": "blind",
+      "answers": ["small-blind", "big-blind"]
+    },
+    {
+      "text": "blinds",
+      "answers": ["small-blind", "big-blind"]
+    }
+  ],
+  "notes": "Head ranked by how early a term appears in beginner glossaries. Hand nicknames that insult a group or comment on a person's looks were left out. Royal flush and straight flush are ranked separately in most rule books, so both count. The near neighbours are pocket pairs, exact names win and typos only ask. Fat tail: https://en.wikipedia.org/wiki/Doyle_Brunson and https://www.pokernews.com/news/2023/05/doyle-brunson-wsop-legacy-43636.htm The list was compared with the glossaries in sources; much of the tail rests on editors' own knowledge of the field."
+}

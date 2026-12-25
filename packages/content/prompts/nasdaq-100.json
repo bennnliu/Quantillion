@@ -1,0 +1,409 @@
+{
+  "id": "nasdaq-100",
+  "slot": 2,
+  "text": "Name a company in the Nasdaq-100.",
+  "label": "Nasdaq-100 company",
+  "category": "Equities",
+  "scope": "Members on 30 Nov 2026. Company name or ticker. Share classes count once.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 100,
+  "strip": {
+    "prefix": [],
+    "suffix": ["group", "holdings", "holding", "{legal}"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nasdaq-100",
+    "https://en.wikipedia.org/wiki/Historical_components_of_the_Nasdaq-100",
+    "https://jorgai.com/blog/nasdaq-100-changes-december-2026",
+    "https://stockanalysis.com/list/nasdaq-100-stocks/",
+    "https://stockmarketwatch.com/indices/nasdaq100/changes"
+  ],
+  "answers": [
+    {
+      "display": "Apple",
+      "aliases": ["aapl", "apple computer"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Microsoft",
+      "aliases": ["msft", "micro soft"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Amazon",
+      "aliases": ["amzn", "amazon.com", "aws"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Nvidia",
+      "aliases": ["nvda", "nvidea"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Alphabet",
+      "aliases": ["google", "googl", "goog", "youtube", "alphabet class a", "alphabet class c", "google alphabet"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Meta Platforms",
+      "aliases": ["meta", "facebook", "fb", "instagram", "whatsapp", "facebook meta"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tesla",
+      "aliases": ["tsla", "tesla motors"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Netflix",
+      "aliases": ["nflx", "net flix"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Costco",
+      "aliases": ["cost", "costco wholesale"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Advanced Micro Devices",
+      "aliases": ["amd"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Intel",
+      "aliases": ["intc"],
+      "tier": "crowded"
+    },
+    {
+      "display": "PepsiCo",
+      "aliases": ["pepsi", "pep", "pepsi cola"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Adobe",
+      "aliases": ["adbe", "adobe systems"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Starbucks",
+      "aliases": ["sbux"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PayPal",
+      "aliases": ["pypl", "pay pal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cisco",
+      "aliases": ["csco", "cisco systems"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Broadcom",
+      "aliases": ["avgo", "avago"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Qualcomm",
+      "aliases": ["qcom", "qualcom"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Airbnb",
+      "aliases": ["abnb", "air bnb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Palantir",
+      "aliases": ["pltr", "palantir technologies", "palentir"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SpaceX",
+      "aliases": ["spcx", "space x", "space exploration technologies", "starlink"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Walmart",
+      "aliases": ["wmt", "wal mart"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Comcast",
+      "aliases": ["cmcsa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "T-Mobile US",
+      "aliases": ["t mobile", "tmobile", "tmus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Micron Technology",
+      "aliases": ["micron", "mu"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Texas Instruments",
+      "aliases": ["txn", "ti"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Booking Holdings",
+      "aliases": ["bkng", "booking", "booking.com", "priceline"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shopify",
+      "aliases": ["shop"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ASML",
+      "aliases": ["asml holding"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amgen",
+      "aliases": ["amgn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Honeywell",
+      "aliases": ["hon", "honeywell technologies", "honeywell international"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mondelez",
+      "aliases": ["mdlz", "mondelez international", "oreo", "cadbury"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Marriott",
+      "aliases": ["mar", "marriott international"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Keurig Dr Pepper",
+      "aliases": ["kdp", "keurig", "dr pepper"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arm",
+      "aliases": ["arm holdings", "arm ltd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Applied Materials",
+      "aliases": ["amat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Analog Devices",
+      "aliases": ["adi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Autodesk",
+      "aliases": ["adsk", "auto desk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Automatic Data Processing",
+      "aliases": ["adp"],
+      "tier": "edge"
+    },
+    {
+      "display": "CrowdStrike",
+      "aliases": ["crwd", "crowd strike"],
+      "tier": "edge"
+    },
+    {
+      "display": "Palo Alto Networks",
+      "aliases": ["panw", "palo alto", "palo alto network"],
+      "tier": "edge"
+    },
+    {
+      "display": "DoorDash",
+      "aliases": ["dash", "door dash"],
+      "tier": "edge"
+    },
+    {
+      "display": "Datadog",
+      "aliases": ["ddog", "data dog"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gilead Sciences",
+      "aliases": ["gild", "gilead"],
+      "tier": "edge"
+    },
+    {
+      "display": "Intuit",
+      "aliases": ["intu", "turbotax", "quickbooks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Intuitive Surgical",
+      "aliases": ["isrg", "intuitive", "da vinci"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lam Research",
+      "aliases": ["lrcx", "lam"],
+      "tier": "edge"
+    },
+    {
+      "display": "KLA",
+      "aliases": ["klac", "kla tencor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marvell Technology",
+      "aliases": ["mrvl", "marvell"],
+      "tier": "edge"
+    },
+    {
+      "display": "MercadoLibre",
+      "aliases": ["meli", "mercado libre", "mercado"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moderna",
+      "aliases": ["mrna"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monster Beverage",
+      "aliases": ["mnst", "monster", "monster energy"],
+      "tier": "edge"
+    },
+    {
+      "display": "PDD Holdings",
+      "aliases": ["pdd", "temu", "pinduoduo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Strategy",
+      "aliases": ["mstr", "microstrategy", "micro strategy", "strategy inc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sandisk",
+      "aliases": ["sndk", "san disk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seagate",
+      "aliases": ["stx", "seagate technology"],
+      "tier": "edge"
+    },
+    {
+      "display": "Western Digital",
+      "aliases": ["wdc", "wd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regeneron",
+      "aliases": ["regn", "regeneron pharmaceuticals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vertex Pharmaceuticals",
+      "aliases": ["vrtx", "vertex"],
+      "tier": "edge"
+    },
+    {
+      "display": "AppLovin",
+      "aliases": ["app", "app lovin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Synopsys",
+      "aliases": ["snps", "synopsis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cadence Design Systems",
+      "aliases": ["cdns", "cadence"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fortinet",
+      "aliases": ["ftnt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Workday",
+      "aliases": ["wday"],
+      "tier": "edge"
+    },
+    {
+      "display": "Take-Two Interactive",
+      "aliases": ["ttwo", "take two", "rockstar games"],
+      "tier": "edge"
+    },
+    {
+      "display": "O'Reilly Automotive",
+      "aliases": ["orly", "oreilly", "oreillys"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coca-Cola Europacific Partners",
+      "aliases": ["ccep", "coca cola european partners", "coca cola europacific", "coke europacific"],
+      "tier": "edge"
+    },
+    {
+      "display": "CoreWeave",
+      "aliases": ["crwv", "core weave"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ross Stores",
+      "aliases": ["rost", "ross", "ross dress for less"],
+      "tier": "edge"
+    },
+    {
+      "display": "Axon",
+      "aliases": ["axon enterprise", "taser"],
+      "tier": "fattail",
+      "fact": "Its Taser stun gun takes its name from a Tom Swift adventure story about an electric rifle."
+    }
+  ],
+  "tail": [
+    "Alnylam|alny|alnylam pharmaceuticals",
+    "American Electric Power|aep",
+    "Astera Labs|alab|astera",
+    "Baker Hughes|bkr",
+    "Cintas|ctas",
+    "Constellation Energy|ceg|constellation",
+    "Copart|cprt",
+    "CSX|csx transportation",
+    "DexCom|dxcm|dex com",
+    "Diamondback Energy|fang|diamondback",
+    "Exelon|exc",
+    "Fastenal|fast",
+    "Ferrovial|fer",
+    "GE HealthCare|gehc|ge health|ge healthcare technologies",
+    "Honeywell Aerospace|hona|honeywell aero",
+    "Idexx Laboratories|idxx|idexx",
+    "Linde|lin",
+    "Lumentum|lite",
+    "Microchip Technology|mchp|microchip",
+    "Monolithic Power Systems|mpwr|monolithic power",
+    "Nebius|nbis|nebius group",
+    "NXP Semiconductors|nxpi|nxp",
+    "Old Dominion Freight Line|odfl|old dominion",
+    "Paccar|pcar",
+    "Paychex|payx",
+    "Rocket Lab|rklb|rocketlab|rocket lab usa",
+    "Roper Technologies|rop|roper",
+    "Teradyne|ter",
+    "Thomson Reuters|tri",
+    "Xcel Energy|xel|xcel"
+  ],
+  "ambiguous": [],
+  "notes": "Members on 30 Nov 2026: the June 2026 list plus SpaceX, Honeywell Aerospace and Moderna, minus Electronic Arts, Kraft Heinz and Warner Bros. Discovery. The 21 Dec 2026 changes are not applied, so Anthropic, GM, Hilton, Kimberly-Clark and Medline are out and Alnylam, CoreWeave, DexCom, Microchip and Old Dominion are in. Fat Tail sources: https://www.dictionary.com/articles/taser https://www.slashgear.com/1896148/what-taser-acronym-stand-for-meaning-explained-which-us-state-illegal-carry-around Checked against a member list captured on 12 Dec 2026 (101 tickers, 100 companies). Coca-Cola itself trades in New York and is out."
+}

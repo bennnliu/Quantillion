@@ -1,0 +1,1370 @@
+{
+  "id": "car-brand",
+  "slot": 1,
+  "text": "Name a car brand.",
+  "label": "Car brand",
+  "category": "Motoring",
+  "scope": "Any make of car, past or present. Van and truck makes count too. Model names do not.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 130,
+  "strip": {
+    "prefix": [],
+    "suffix": ["cars", "car", "motors", "motor", "motor company", "automobiles", "automotive", "auto", "{legal}"]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Peel_P50"],
+  "answers": [
+    {
+      "display": "Toyota",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Ford",
+      "aliases": ["ford motor"],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "BMW",
+      "aliases": ["beamer", "bimmer", "bayerische motoren werke", "bmw m"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Mercedes-Benz",
+      "aliases": ["mercedes", "merc", "benz", "mercedes amg", "amg", "mercades"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Honda",
+      "aliases": ["honda motor"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Volkswagen",
+      "aliases": ["vw", "volks wagen", "volkswagon"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Audi",
+      "aliases": [],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "Tesla",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Ferrari",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Porsche",
+      "aliases": ["porche"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Nissan",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Lamborghini",
+      "aliases": ["lambo"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Chevrolet",
+      "aliases": ["chevy"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Hyundai",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Kia",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Volvo",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Mazda",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Jeep",
+      "aliases": [],
+      "tier": "crowded",
+      "noFuzzy": true
+    },
+    {
+      "display": "Subaru",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "General Motors",
+      "aliases": ["gm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lexus",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jaguar",
+      "aliases": ["jag"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Land Rover",
+      "aliases": ["landrover", "range rover"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bentley",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rolls-Royce",
+      "aliases": ["rolls", "rr", "rolls royce motor cars", "roller"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bugatti",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "McLaren",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aston Martin",
+      "aliases": ["aston"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maserati",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alfa Romeo",
+      "aliases": ["alfa", "alpha romeo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fiat",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Peugeot",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Renault",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Citroën",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Skoda",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "SEAT",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Mini",
+      "aliases": ["mini cooper"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Mitsubishi",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Suzuki",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dodge",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chrysler",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cadillac",
+      "aliases": ["caddy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buick",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "GMC",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lincoln",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Acura",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Infiniti",
+      "aliases": ["infinity"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Opel",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Vauxhall",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dacia",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "BYD",
+      "aliases": ["build your dreams"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MG",
+      "aliases": ["morris garages"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lotus",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pontiac",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Saab",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Genesis",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ram",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stellantis",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rivian",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lucid",
+      "aliases": ["lucid motors"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polestar",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Smart",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lancia",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Daihatsu",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Isuzu",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Datsun",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Saturn",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hummer",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oldsmobile",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Plymouth",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mercury",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "DeLorean",
+      "aliases": ["dmc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tata",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Geely",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "NIO",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Daewoo",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Holden",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Koenigsegg",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pagani",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rover",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Triumph",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Austin",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Morris",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Daimler",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lada",
+      "aliases": ["vaz", "avtovaz"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Maybach",
+      "aliases": ["mercedes maybach"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cupra",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Abarth",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "DS",
+      "aliases": ["ds automobiles"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scion",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Studebaker",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mahindra",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Maruti",
+      "aliases": ["maruti suzuki"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chery",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Great Wall",
+      "aliases": ["gwm", "great wall motor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Haval",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "XPeng",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Li Auto",
+      "aliases": ["lixiang"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zeekr",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Xiaomi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ora",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Omoda",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jaecoo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lynk & Co",
+      "aliases": ["lynk and co", "lynk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hongqi",
+      "aliases": ["red flag"],
+      "tier": "edge"
+    },
+    {
+      "display": "Changan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "SAIC",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dongfeng",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BAIC",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "GAC",
+      "aliases": ["gac aion", "aion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leapmotor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Maxus",
+      "aliases": ["ldv"],
+      "tier": "edge"
+    },
+    {
+      "display": "Roewe",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wuling",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "VinFast",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Proton",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Perodua",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "SsangYong",
+      "aliases": ["ssang yong", "kgm", "kg mobility"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rimac",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Morgan",
+      "aliases": ["morgan motor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Caterham",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "TVR",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Noble",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ariel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Austin-Healey",
+      "aliases": ["healey"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hillman",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Reliant",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sunbeam",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trabant",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yugo",
+      "aliases": ["zastava"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alpine",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Shelby",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hennessey",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "SSC",
+      "aliases": ["ssc north america", "shelby supercars"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fisker",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Faraday Future",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Canoo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lordstown",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nikola",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Packard",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "AMC",
+      "aliases": ["american motors"],
+      "tier": "edge"
+    },
+    {
+      "display": "Edsel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hudson",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nash",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "DeSoto",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kaiser",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Willys",
+      "aliases": ["willys overland"],
+      "tier": "edge"
+    },
+    {
+      "display": "Duesenberg",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tucker",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Geo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hispano-Suiza",
+      "aliases": ["hispano suiza"],
+      "tier": "edge"
+    },
+    {
+      "display": "De Tomaso",
+      "aliases": ["detomaso"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pininfarina",
+      "aliases": ["automobili pininfarina"],
+      "tier": "edge"
+    },
+    {
+      "display": "NSU",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "DKW",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wartburg",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ruf",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brabus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Alpina",
+      "aliases": ["bmw alpina"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tatra",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "GAZ",
+      "aliases": ["volga"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hindustan",
+      "aliases": ["hindustan motors", "ambassador"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leyland",
+      "aliases": ["british leyland"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jensen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bristol",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Alvis",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Singer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Talbot",
+      "aliases": ["sunbeam talbot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lagonda",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ginetta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gordon Murray",
+      "aliases": ["gma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ineos",
+      "aliases": ["ineos grenadier"],
+      "tier": "edge"
+    },
+    {
+      "display": "AC",
+      "aliases": ["ac cars"],
+      "tier": "edge"
+    },
+    {
+      "display": "Panhard",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Simca",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Matra",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Spyker",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Zenvo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Baojun",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Avatr",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Denza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Seres",
+      "aliases": ["aito"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hino",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Scania",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MAN",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Iveco",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "DAF",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mack",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Peterbilt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kenworth",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Freightliner",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Slate",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Scout",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Karma",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Czinger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Saleen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Messerschmitt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "FAW",
+      "aliases": ["first auto works"],
+      "tier": "edge"
+    },
+    {
+      "display": "Afeela",
+      "aliases": ["sony honda mobility"],
+      "tier": "edge"
+    },
+    {
+      "display": "HSV",
+      "aliases": ["holden special vehicles"],
+      "tier": "edge"
+    },
+    {
+      "display": "International",
+      "aliases": ["international harvester", "navistar international"],
+      "tier": "edge"
+    },
+    {
+      "display": "KTM",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Renault Samsung",
+      "aliases": ["samsung", "renault korea"],
+      "tier": "edge"
+    },
+    {
+      "display": "Callaway",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lister",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Invicta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jowett",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Goggomobil",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lanchester",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mitsubishi Fuso",
+      "aliases": ["fuso"],
+      "tier": "edge"
+    },
+    {
+      "display": "David Brown",
+      "aliases": ["david brown automotive"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peel",
+      "aliases": ["peel engineering", "peel p50"],
+      "tier": "fattail",
+      "fact": "Its tiny P50 was once driven along the corridors of the BBC on the television show Top Gear."
+    }
+  ],
+  "tail": [
+    "Cord",
+    "Auburn",
+    "Pierce-Arrow|pierce arrow",
+    "Stutz",
+    "Checker",
+    "Eagle",
+    "Isotta Fraschini",
+    "Iso|Isetta|iso isetta",
+    "Italdesign",
+    "Cizeta",
+    "Autobianchi",
+    "Innocenti",
+    "Bertone",
+    "Zagato",
+    "Dallara",
+    "Mazzanti",
+    "Borgward",
+    "Horch",
+    "Wanderer",
+    "Glas",
+    "Wiesmann",
+    "Gumpert|apollo",
+    "Artega",
+    "Melkus",
+    "Praga",
+    "Moskvitch",
+    "UAZ",
+    "ZAZ",
+    "ZIL",
+    "Kamaz",
+    "Aurus",
+    "FSO|Polonez",
+    "Arrinera",
+    "Oltcit",
+    "ARO",
+    "Togg",
+    "Anadol",
+    "Premier",
+    "Force",
+    "Bajaj",
+    "Ashok Leyland",
+    "Riley",
+    "Wolseley",
+    "Standard",
+    "Humber",
+    "Vanden Plas",
+    "Armstrong Siddeley",
+    "Marcos",
+    "Radical",
+    "BAC|briggs automotive",
+    "Westfield",
+    "Ultima",
+    "LEVC|london taxi company|lti",
+    "Bond",
+    "Delage",
+    "Delahaye",
+    "Facel Vega",
+    "Ligier",
+    "Aixam",
+    "Venturi",
+    "Microcar",
+    "Pegaso",
+    "Santana",
+    "Hurtan",
+    "Donkervoort",
+    "Vencer",
+    "Gillet",
+    "Minerva",
+    "Imperia",
+    "Steyr",
+    "Puch",
+    "Austro-Daimler",
+    "Monteverdi",
+    "Sbarro",
+    "W Motors|lykan",
+    "Uniti",
+    "Think",
+    "Qoros",
+    "Forthing",
+    "Jetour",
+    "Exeed",
+    "Tank",
+    "Voyah",
+    "Yangwang",
+    "Fangchengbao",
+    "Deepal",
+    "Arcfox",
+    "IM Motors|im",
+    "Neta|Hozon",
+    "WM Motor|weltmeister",
+    "Human Horizons|hiphi",
+    "Luxeed",
+    "Skywell",
+    "JAC",
+    "Foton",
+    "Brilliance",
+    "Zotye",
+    "Lifan",
+    "Haima",
+    "Soueast",
+    "Nio Firefly|firefly",
+    "Onvo",
+    "Kaiyi",
+    "Mitsuoka",
+    "Toyopet",
+    "Prince",
+    "Eunos",
+    "Autozam",
+    "Efini",
+    "Navistar",
+    "Western Star",
+    "Aptera",
+    "Bollinger",
+    "Rezvani",
+    "Panoz",
+    "Vector",
+    "Mosler",
+    "Zimmer",
+    "Excalibur",
+    "Elio",
+    "Arrival",
+    "Riversimple",
+    "Sono",
+    "Lightyear",
+    "Microlino",
+    "Heinkel",
+    "Sinclair",
+    "Elva",
+    "Puma",
+    "Gurgel",
+    "Troller",
+    "IKA",
+    "Siam di Tella|siam",
+    "Bufori",
+    "Inokom",
+    "Tofas",
+    "Otosan",
+    "Saipa",
+    "Iran Khodro|ikco",
+    "Kantanka",
+    "Innoson",
+    "Mobius",
+    "Kiira",
+    "Wallyscar",
+    "Laraki",
+    "Bestune",
+    "Livan",
+    "Radar",
+    "Riich",
+    "Hawtai",
+    "JMC|jiangling",
+    "Landwind",
+    "Stelato",
+    "Maextro",
+    "Rox",
+    "iCar",
+    "Lepas",
+    "Sinotruk",
+    "UD Trucks|ud|nissan diesel",
+    "Merkur",
+    "Imperial",
+    "Valiant|chrysler valiant",
+    "Crosley",
+    "Graham-Paige|graham",
+    "Hupmobile",
+    "Franklin",
+    "Marmon",
+    "Oakland",
+    "LaSalle",
+    "Frazer",
+    "REO",
+    "Maxwell",
+    "Durant",
+    "Locomobile",
+    "Stanley|stanley steamer|stanley motor carriage",
+    "Winton",
+    "Duryea",
+    "Mercer",
+    "Ruxton",
+    "White|white motor company",
+    "Rossion",
+    "VLF",
+    "Local Motors",
+    "Coda",
+    "Wheego",
+    "Drako",
+    "Telo",
+    "Allard",
+    "Berkeley",
+    "Frazer Nash",
+    "HRG",
+    "Swift",
+    "Napier",
+    "Lea-Francis",
+    "Trojan",
+    "Gilbern",
+    "Fairthorpe",
+    "Cooper",
+    "Clan",
+    "Caparo",
+    "Zenos",
+    "Bowler",
+    "Mini Moke|moke",
+    "Crossley",
+    "Argyll",
+    "Amilcar",
+    "Salmson",
+    "Hotchkiss",
+    "Lorraine-Dietrich",
+    "De Dion-Bouton|de dion",
+    "Darracq",
+    "Gordini",
+    "Mega",
+    "Hommell",
+    "PGO",
+    "Siata",
+    "Moretti",
+    "Cisitalia",
+    "OSCA",
+    "Ghia",
+    "Bizzarrini",
+    "Glickenhaus|scuderia cameron glickenhaus",
+    "ATS",
+    "Itala",
+    "DR|dr automobiles",
+    "Piaggio",
+    "Lloyd",
+    "Hansa",
+    "Goliath",
+    "Adler",
+    "Stoewer",
+    "Hanomag",
+    "Robur",
+    "Barkas",
+    "e.GO|ego mobile",
+    "Isdera",
+    "Bitter",
+    "Mansory",
+    "Laurin & Klement",
+    "Aero",
+    "Jawa",
+    "Mastretta",
+    "VUHL",
+    "Zacua",
+    "FPV|ford performance vehicles",
+    "Elfin",
+    "Bolwell",
+    "Brabham",
+    "Asia Motors",
+    "Luxgen",
+    "Marussia",
+    "Evolute",
+    "Foxtron",
+    "GTA Spano|gta motor|spania gta",
+    "Tramontana",
+    "Ebro",
+    "Eicher",
+    "Tazzari",
+    "Tommykaira",
+    "Aspark",
+    "Ravon|uzdaewoo",
+    "Fuldamobil",
+    "Bedford",
+    "Commer",
+    "Sterling",
+    "ERF",
+    "Foden",
+    "BMC",
+    "Essex",
+    "Cunningham",
+    "Temsa",
+    "Karsan",
+    "Dennis",
+    "Dax",
+    "Singer Vehicle Design",
+    "Aiways",
+    "Hyptec|hyper",
+    "Bolloré",
+    "AM General",
+    "Zoox"
+  ],
+  "ambiguous": [],
+  "notes": "Open list, historic makes included. Range Rover is accepted as Land Rover. NEAR_NEIGHBOURS warnings are distinct real makes. Jackpot fact: https://en.wikipedia.org/wiki/Peel_P50 and https://www.topgear.com/car-news/peel-hits-usa."
+}

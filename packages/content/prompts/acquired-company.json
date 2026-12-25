@@ -1,0 +1,3294 @@
+{
+  "id": "acquired-company",
+  "slot": 5,
+  "text": "Name a company that was bought by another company.",
+  "label": "Company that was bought",
+  "category": "Deals",
+  "scope": "Any company or brand owner taken over in a completed deal, at any time.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 220,
+  "strip": {
+    "prefix": [],
+    "suffix": ["{legal}"]
+  },
+  "sources": [
+    "https://techcrunch.com/2015/04/15/ninebot-segways-into-the-future",
+    "https://www.spokesman.com/stories/2026/aug/05/saudi-arabias-pif-completes-acquisition-of-electro/",
+    "https://finance.yahoo.com/markets/stocks/articles/kimberly-clark-kmb-completes-kenvue-141047351.html"
+  ],
+  "answers": [
+    {
+      "display": "Instagram",
+      "aliases": ["insta"],
+      "tier": "consensus"
+    },
+    {
+      "display": "WhatsApp",
+      "aliases": ["whats app"],
+      "tier": "consensus"
+    },
+    {
+      "display": "YouTube",
+      "aliases": ["you tube"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Twitter",
+      "aliases": ["x"],
+      "tier": "consensus"
+    },
+    {
+      "display": "LinkedIn",
+      "aliases": ["linked in"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Activision Blizzard",
+      "aliases": ["activision", "blizzard", "blizzard entertainment"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pixar",
+      "aliases": ["pixar animation studios"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Marvel",
+      "aliases": ["marvel entertainment", "marvel comics", "marvel studios"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Whole Foods",
+      "aliases": ["whole foods market", "wholefoods"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Lucasfilm",
+      "aliases": ["lucas film", "star wars"],
+      "tier": "crowded"
+    },
+    {
+      "display": "GitHub",
+      "aliases": ["git hub"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Slack",
+      "tier": "crowded"
+    },
+    {
+      "display": "Skype",
+      "tier": "crowded"
+    },
+    {
+      "display": "Cadbury",
+      "aliases": ["cadburys", "cadbury's"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit Suisse",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bear Stearns",
+      "tier": "offindex"
+    },
+    {
+      "display": "Merrill Lynch",
+      "aliases": ["merrill"],
+      "tier": "offindex"
+    },
+    {
+      "display": "21st Century Fox",
+      "aliases": ["20th century fox", "fox", "twenty first century fox", "21cf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Time Warner",
+      "aliases": ["warner bros", "warner brothers", "warner", "warnermedia", "warner bros discovery", "wbd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ABC",
+      "aliases": ["capital cities abc", "capcities"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ESPN",
+      "tier": "offindex"
+    },
+    {
+      "display": "Twitch",
+      "tier": "offindex"
+    },
+    {
+      "display": "Ring",
+      "tier": "offindex"
+    },
+    {
+      "display": "Zappos",
+      "tier": "offindex"
+    },
+    {
+      "display": "Audible",
+      "tier": "offindex"
+    },
+    {
+      "display": "IMDb",
+      "tier": "offindex"
+    },
+    {
+      "display": "MGM",
+      "aliases": ["metro goldwyn mayer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Beats",
+      "aliases": ["beats electronics", "beats by dre", "beats by dr dre"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shazam",
+      "tier": "offindex"
+    },
+    {
+      "display": "Siri",
+      "tier": "offindex"
+    },
+    {
+      "display": "DeepMind",
+      "aliases": ["google deepmind", "deep mind"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Android",
+      "tier": "offindex"
+    },
+    {
+      "display": "Waze",
+      "tier": "offindex"
+    },
+    {
+      "display": "Fitbit",
+      "tier": "offindex"
+    },
+    {
+      "display": "Nest",
+      "aliases": ["nest labs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Motorola Mobility",
+      "aliases": ["motorola"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nokia phones",
+      "aliases": ["nokia", "nokia devices", "nokia mobile"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mojang",
+      "aliases": ["minecraft"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bethesda",
+      "aliases": ["zenimax", "zenimax media"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nuance",
+      "aliases": ["nuance communications"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Figma",
+      "tier": "offindex"
+    },
+    {
+      "display": "Tumblr",
+      "tier": "offindex"
+    },
+    {
+      "display": "Yahoo",
+      "aliases": ["yahoo!"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ben & Jerry's",
+      "aliases": ["ben and jerrys", "ben jerry"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Innocent Drinks",
+      "aliases": ["innocent"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Body Shop",
+      "aliases": ["the body shop"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PayPal",
+      "tier": "offindex"
+    },
+    {
+      "display": "Reddit",
+      "tier": "offindex"
+    },
+    {
+      "display": "Vine",
+      "tier": "offindex"
+    },
+    {
+      "display": "Oculus",
+      "aliases": ["oculus vr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VMware",
+      "aliases": ["vm ware"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Red Hat",
+      "aliases": ["redhat"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sun Microsystems",
+      "aliases": ["sun"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Compaq",
+      "tier": "offindex"
+    },
+    {
+      "display": "ARM",
+      "aliases": ["arm holdings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Heinz",
+      "aliases": ["hj heinz", "h j heinz"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kraft",
+      "aliases": ["kraft foods"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gillette",
+      "tier": "offindex"
+    },
+    {
+      "display": "Jaguar",
+      "aliases": ["jaguar land rover", "jlr", "land rover", "range rover"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Volvo Cars",
+      "aliases": ["volvo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bentley",
+      "tier": "offindex"
+    },
+    {
+      "display": "Rolls-Royce Motor Cars",
+      "aliases": ["rolls royce"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lamborghini",
+      "tier": "offindex"
+    },
+    {
+      "display": "Ducati",
+      "tier": "offindex"
+    },
+    {
+      "display": "Mini",
+      "aliases": ["mini cooper", "rover group"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Skoda",
+      "tier": "offindex"
+    },
+    {
+      "display": "Booking.com",
+      "aliases": ["booking"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Monsanto",
+      "tier": "offindex"
+    },
+    {
+      "display": "Chrysler",
+      "tier": "offindex"
+    },
+    {
+      "display": "Porsche",
+      "tier": "offindex"
+    },
+    {
+      "display": "Aston Martin",
+      "tier": "offindex"
+    },
+    {
+      "display": "Burger King",
+      "tier": "offindex"
+    },
+    {
+      "display": "Pizza Hut",
+      "tier": "offindex"
+    },
+    {
+      "display": "KFC",
+      "aliases": ["kentucky fried chicken"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Taco Bell",
+      "tier": "offindex"
+    },
+    {
+      "display": "Tiffany & Co.",
+      "aliases": ["tiffany", "tiffanys", "tiffany and co"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gucci",
+      "tier": "offindex"
+    },
+    {
+      "display": "Converse",
+      "tier": "offindex"
+    },
+    {
+      "display": "Reebok",
+      "tier": "offindex"
+    },
+    {
+      "display": "Asda",
+      "tier": "offindex"
+    },
+    {
+      "display": "MySpace",
+      "aliases": ["my space"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AOL",
+      "aliases": ["america online"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Electronic Arts",
+      "aliases": ["ea", "ea games"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hulu",
+      "tier": "offindex"
+    },
+    {
+      "display": "Sky",
+      "aliases": ["sky plc", "bskyb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NBCUniversal",
+      "aliases": ["nbc", "nbc universal", "universal", "universal studios"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Paramount",
+      "aliases": ["paramount global", "viacom", "viacomcbs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CBS",
+      "tier": "offindex"
+    },
+    {
+      "display": "The Washington Post",
+      "aliases": ["washington post"],
+      "tier": "offindex"
+    },
+    {
+      "display": "The Wall Street Journal",
+      "aliases": ["wall street journal", "wsj", "dow jones"],
+      "tier": "offindex"
+    },
+    {
+      "display": "HBO",
+      "tier": "offindex"
+    },
+    {
+      "display": "CNN",
+      "aliases": ["turner broadcasting", "turner"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sprint",
+      "aliases": ["sprint"],
+      "tier": "offindex"
+    },
+    {
+      "display": "US Steel",
+      "aliases": ["united states steel", "u s steel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AT&T",
+      "aliases": ["at&t corp", "att"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lehman Brothers",
+      "tier": "offindex"
+    },
+    {
+      "display": "Wells Fargo",
+      "tier": "offindex"
+    },
+    {
+      "display": "Snapple",
+      "tier": "edge"
+    },
+    {
+      "display": "Gatorade",
+      "aliases": ["stokely van camp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quaker Oats",
+      "aliases": ["quaker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pepperidge Farm",
+      "tier": "edge"
+    },
+    {
+      "display": "Kellanova",
+      "aliases": ["kellogg's", "kelloggs", "kellogg", "pringles"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wrigley",
+      "aliases": ["wrigleys", "wrigley's"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gerber",
+      "tier": "edge"
+    },
+    {
+      "display": "Hostess",
+      "aliases": ["hostess brands"],
+      "tier": "edge"
+    },
+    {
+      "display": "Costa Coffee",
+      "aliases": ["costa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tim Hortons",
+      "tier": "edge"
+    },
+    {
+      "display": "Popeyes",
+      "tier": "edge"
+    },
+    {
+      "display": "Subway",
+      "tier": "edge"
+    },
+    {
+      "display": "Dunkin'",
+      "aliases": ["dunkin donuts", "dunkin", "dunkin brands"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arby's",
+      "aliases": ["arbys"],
+      "tier": "edge"
+    },
+    {
+      "display": "Panera Bread",
+      "aliases": ["panera"],
+      "tier": "edge"
+    },
+    {
+      "display": "Krispy Kreme",
+      "tier": "edge"
+    },
+    {
+      "display": "Pret A Manger",
+      "aliases": ["pret"],
+      "tier": "edge"
+    },
+    {
+      "display": "Godiva",
+      "tier": "edge"
+    },
+    {
+      "display": "Anheuser-Busch",
+      "aliases": ["budweiser", "anheuser busch"],
+      "tier": "edge"
+    },
+    {
+      "display": "SABMiller",
+      "aliases": ["sab miller"],
+      "tier": "edge"
+    },
+    {
+      "display": "Miller Brewing",
+      "aliases": ["miller"],
+      "tier": "edge"
+    },
+    {
+      "display": "Patrón",
+      "aliases": ["patron tequila"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bulgari",
+      "aliases": ["bvlgari"],
+      "tier": "edge"
+    },
+    {
+      "display": "Versace",
+      "tier": "edge"
+    },
+    {
+      "display": "Jimmy Choo",
+      "tier": "edge"
+    },
+    {
+      "display": "Saint Laurent",
+      "aliases": ["yves saint laurent", "ysl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Balenciaga",
+      "tier": "edge"
+    },
+    {
+      "display": "Supreme",
+      "tier": "edge"
+    },
+    {
+      "display": "Vans",
+      "tier": "edge"
+    },
+    {
+      "display": "Timberland",
+      "tier": "edge"
+    },
+    {
+      "display": "The North Face",
+      "aliases": ["north face"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dr. Martens",
+      "aliases": ["doc martens"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ray-Ban",
+      "aliases": ["ray ban"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oakley",
+      "tier": "edge"
+    },
+    {
+      "display": "Fila",
+      "tier": "edge"
+    },
+    {
+      "display": "Umbro",
+      "tier": "edge"
+    },
+    {
+      "display": "Harrods",
+      "tier": "edge"
+    },
+    {
+      "display": "Selfridges",
+      "tier": "edge"
+    },
+    {
+      "display": "Morrisons",
+      "tier": "edge"
+    },
+    {
+      "display": "Safeway",
+      "tier": "edge"
+    },
+    {
+      "display": "Argos",
+      "tier": "edge"
+    },
+    {
+      "display": "Boots",
+      "aliases": ["alliance boots"],
+      "tier": "edge"
+    },
+    {
+      "display": "Walgreens",
+      "aliases": ["walgreens boots alliance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Toys R Us",
+      "aliases": ["toys r us"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blockbuster",
+      "tier": "edge"
+    },
+    {
+      "display": "Barnes & Noble",
+      "aliases": ["barnes and noble"],
+      "tier": "edge"
+    },
+    {
+      "display": "Waterstones",
+      "tier": "edge"
+    },
+    {
+      "display": "Jet.com",
+      "aliases": ["jet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flipkart",
+      "tier": "edge"
+    },
+    {
+      "display": "Flickr",
+      "tier": "edge"
+    },
+    {
+      "display": "Hotmail",
+      "tier": "edge"
+    },
+    {
+      "display": "Netscape",
+      "tier": "edge"
+    },
+    {
+      "display": "GeoCities",
+      "aliases": ["geo cities"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mint",
+      "aliases": ["mint.com"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trulia",
+      "aliases": ["trulia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Venmo",
+      "aliases": ["braintree"],
+      "tier": "edge"
+    },
+    {
+      "display": "Honey",
+      "tier": "edge"
+    },
+    {
+      "display": "Afterpay",
+      "tier": "edge"
+    },
+    {
+      "display": "Credit Karma",
+      "tier": "edge"
+    },
+    {
+      "display": "Mailchimp",
+      "tier": "edge"
+    },
+    {
+      "display": "Musical.ly",
+      "aliases": ["musically"],
+      "tier": "edge"
+    },
+    {
+      "display": "DoubleClick",
+      "aliases": ["double click"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pebble",
+      "aliases": ["pebble"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wiz",
+      "tier": "edge"
+    },
+    {
+      "display": "Splunk",
+      "tier": "edge"
+    },
+    {
+      "display": "Tableau",
+      "tier": "edge"
+    },
+    {
+      "display": "EMC",
+      "aliases": ["emc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alienware",
+      "tier": "edge"
+    },
+    {
+      "display": "Palm",
+      "tier": "edge"
+    },
+    {
+      "display": "Lotus",
+      "aliases": ["lotus development", "lotus notes"],
+      "tier": "edge"
+    },
+    {
+      "display": "MySQL",
+      "tier": "edge"
+    },
+    {
+      "display": "Broadcom",
+      "tier": "edge"
+    },
+    {
+      "display": "McAfee",
+      "tier": "edge"
+    },
+    {
+      "display": "Norton",
+      "aliases": ["symantec", "lifelock"],
+      "tier": "edge"
+    },
+    {
+      "display": "Avast",
+      "tier": "edge"
+    },
+    {
+      "display": "Zynga",
+      "tier": "edge"
+    },
+    {
+      "display": "King",
+      "aliases": ["king digital", "candy crush"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bungie",
+      "tier": "edge"
+    },
+    {
+      "display": "Naughty Dog",
+      "tier": "edge"
+    },
+    {
+      "display": "Supercell",
+      "tier": "edge"
+    },
+    {
+      "display": "Riot Games",
+      "aliases": ["riot"],
+      "tier": "edge"
+    },
+    {
+      "display": "DreamWorks Animation",
+      "aliases": ["dreamworks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Miramax",
+      "tier": "edge"
+    },
+    {
+      "display": "Columbia Pictures",
+      "aliases": ["columbia"],
+      "tier": "edge"
+    },
+    {
+      "display": "MTV",
+      "tier": "edge"
+    },
+    {
+      "display": "DC Comics",
+      "aliases": ["dc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Financial Times",
+      "aliases": ["ft"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Athletic",
+      "tier": "edge"
+    },
+    {
+      "display": "The Times",
+      "tier": "edge"
+    },
+    {
+      "display": "WWE",
+      "aliases": ["world wrestling entertainment"],
+      "tier": "edge"
+    },
+    {
+      "display": "UFC",
+      "tier": "edge"
+    },
+    {
+      "display": "Formula One",
+      "aliases": ["formula 1", "f1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cartoon Network",
+      "tier": "edge"
+    },
+    {
+      "display": "Nickelodeon",
+      "tier": "edge"
+    },
+    {
+      "display": "The Muppets",
+      "aliases": ["muppets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Virgin Media",
+      "tier": "edge"
+    },
+    {
+      "display": "Orange",
+      "tier": "edge"
+    },
+    {
+      "display": "XM Satellite Radio",
+      "aliases": ["xm radio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frontier",
+      "aliases": ["frontier communications"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pioneer Natural Resources",
+      "aliases": ["pioneer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mobil",
+      "tier": "edge"
+    },
+    {
+      "display": "Amoco",
+      "tier": "edge"
+    },
+    {
+      "display": "Texaco",
+      "tier": "edge"
+    },
+    {
+      "display": "Gulf Oil",
+      "aliases": ["gulf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Discover",
+      "aliases": ["discover financial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Countrywide",
+      "aliases": ["countrywide financial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Washington Mutual",
+      "aliases": ["wamu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wachovia",
+      "tier": "edge"
+    },
+    {
+      "display": "HBOS",
+      "aliases": ["halifax", "bank of scotland"],
+      "tier": "edge"
+    },
+    {
+      "display": "ABN AMRO",
+      "aliases": ["abn"],
+      "tier": "edge"
+    },
+    {
+      "display": "NatWest",
+      "aliases": ["national westminster bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Northern Rock",
+      "tier": "edge"
+    },
+    {
+      "display": "First Republic",
+      "aliases": ["first republic bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Silicon Valley Bank",
+      "aliases": ["silicon valley bank", "svb"],
+      "tier": "edge"
+    },
+    {
+      "display": "TD Ameritrade",
+      "aliases": ["ameritrade"],
+      "tier": "edge"
+    },
+    {
+      "display": "E*Trade",
+      "aliases": ["etrade", "e trade"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barings",
+      "aliases": ["barings bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Salomon Brothers",
+      "aliases": ["salomon", "salomon smith barney"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dean Witter",
+      "tier": "edge"
+    },
+    {
+      "display": "Chase Manhattan",
+      "aliases": ["chase"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank One",
+      "tier": "edge"
+    },
+    {
+      "display": "Worldpay",
+      "tier": "edge"
+    },
+    {
+      "display": "Refinitiv",
+      "tier": "edge"
+    },
+    {
+      "display": "NYSE",
+      "aliases": ["nyse euronext", "new york stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Travelers",
+      "tier": "edge"
+    },
+    {
+      "display": "Genentech",
+      "tier": "edge"
+    },
+    {
+      "display": "Allergan",
+      "tier": "edge"
+    },
+    {
+      "display": "Celgene",
+      "tier": "edge"
+    },
+    {
+      "display": "Wyeth",
+      "tier": "edge"
+    },
+    {
+      "display": "Kenvue",
+      "tier": "edge"
+    },
+    {
+      "display": "Aetna",
+      "tier": "edge"
+    },
+    {
+      "display": "Time Inc",
+      "tier": "edge"
+    },
+    {
+      "display": "Audi",
+      "tier": "edge"
+    },
+    {
+      "display": "Opel",
+      "aliases": ["vauxhall"],
+      "tier": "edge"
+    },
+    {
+      "display": "Saab Automobile",
+      "aliases": ["saab"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sony Ericsson",
+      "tier": "edge"
+    },
+    {
+      "display": "Hertz",
+      "tier": "edge"
+    },
+    {
+      "display": "Virgin Records",
+      "tier": "edge"
+    },
+    {
+      "display": "EMI",
+      "tier": "edge"
+    },
+    {
+      "display": "Motown",
+      "tier": "edge"
+    },
+    {
+      "display": "Tidal",
+      "tier": "edge"
+    },
+    {
+      "display": "Crunchyroll",
+      "tier": "edge"
+    },
+    {
+      "display": "Rotten Tomatoes",
+      "tier": "edge"
+    },
+    {
+      "display": "Hanna-Barbera",
+      "tier": "edge"
+    },
+    {
+      "display": "Business Insider",
+      "aliases": ["insider"],
+      "tier": "edge"
+    },
+    {
+      "display": "HuffPost",
+      "aliases": ["huffington post", "the huffington post"],
+      "tier": "edge"
+    },
+    {
+      "display": "Politico",
+      "tier": "edge"
+    },
+    {
+      "display": "Newsweek",
+      "tier": "edge"
+    },
+    {
+      "display": "Forbes",
+      "tier": "edge"
+    },
+    {
+      "display": "Fortune",
+      "tier": "edge"
+    },
+    {
+      "display": "Reuters",
+      "tier": "edge"
+    },
+    {
+      "display": "The Telegraph",
+      "aliases": ["daily telegraph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Los Angeles Times",
+      "aliases": ["la times"],
+      "tier": "edge"
+    },
+    {
+      "display": "National Geographic",
+      "aliases": ["nat geo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peppa Pig",
+      "aliases": ["entertainment one", "eone"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fisher-Price",
+      "tier": "edge"
+    },
+    {
+      "display": "Wizards of the Coast",
+      "aliases": ["dungeons and dragons", "magic the gathering"],
+      "tier": "edge"
+    },
+    {
+      "display": "SolarCity",
+      "tier": "edge"
+    },
+    {
+      "display": "xAI",
+      "aliases": ["grok"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dell",
+      "tier": "edge"
+    },
+    {
+      "display": "JBL",
+      "aliases": ["harman", "harman kardon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zendesk",
+      "tier": "edge"
+    },
+    {
+      "display": "Univision",
+      "tier": "edge"
+    },
+    {
+      "display": "Telemundo",
+      "tier": "edge"
+    },
+    {
+      "display": "New Line Cinema",
+      "aliases": ["new line"],
+      "tier": "edge"
+    },
+    {
+      "display": "United Artists",
+      "tier": "edge"
+    },
+    {
+      "display": "Michael Kors",
+      "tier": "edge"
+    },
+    {
+      "display": "Ugg",
+      "aliases": ["ugg australia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Giphy",
+      "tier": "edge"
+    },
+    {
+      "display": "Citrix",
+      "tier": "edge"
+    },
+    {
+      "display": "Red Lobster",
+      "tier": "edge"
+    },
+    {
+      "display": "Olive Garden",
+      "tier": "edge"
+    },
+    {
+      "display": "Domino's",
+      "aliases": ["dominos"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tropicana",
+      "tier": "edge"
+    },
+    {
+      "display": "SodaStream",
+      "aliases": ["soda stream"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maybelline",
+      "tier": "edge"
+    },
+    {
+      "display": "Neutrogena",
+      "tier": "edge"
+    },
+    {
+      "display": "Duracell",
+      "tier": "edge"
+    },
+    {
+      "display": "Boston Dynamics",
+      "tier": "edge"
+    },
+    {
+      "display": "Trello",
+      "tier": "edge"
+    },
+    {
+      "display": "Glassdoor",
+      "tier": "edge"
+    },
+    {
+      "display": "Indeed",
+      "tier": "edge"
+    },
+    {
+      "display": "Kayak",
+      "tier": "edge"
+    },
+    {
+      "display": "Grubhub",
+      "aliases": ["grub hub"],
+      "tier": "edge"
+    },
+    {
+      "display": "Postmates",
+      "tier": "edge"
+    },
+    {
+      "display": "Deliveroo",
+      "tier": "edge"
+    },
+    {
+      "display": "Napster",
+      "tier": "edge"
+    },
+    {
+      "display": "Pandora",
+      "tier": "edge"
+    },
+    {
+      "display": "Ferrari",
+      "tier": "edge"
+    },
+    {
+      "display": "Maserati",
+      "tier": "edge"
+    },
+    {
+      "display": "Alfa Romeo",
+      "tier": "edge"
+    },
+    {
+      "display": "SEAT",
+      "tier": "edge"
+    },
+    {
+      "display": "Toshiba",
+      "tier": "edge"
+    },
+    {
+      "display": "Dr Pepper",
+      "aliases": ["doctor pepper"],
+      "tier": "edge"
+    },
+    {
+      "display": "7Up",
+      "aliases": ["seven up"],
+      "tier": "edge"
+    },
+    {
+      "display": "Burberry",
+      "tier": "edge"
+    },
+    {
+      "display": "Fender",
+      "tier": "edge"
+    },
+    {
+      "display": "Gibson",
+      "tier": "edge"
+    },
+    {
+      "display": "Playboy",
+      "tier": "edge"
+    },
+    {
+      "display": "Tommy Hilfiger",
+      "tier": "edge"
+    },
+    {
+      "display": "Calvin Klein",
+      "tier": "edge"
+    },
+    {
+      "display": "Dior",
+      "aliases": ["christian dior"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sephora",
+      "tier": "edge"
+    },
+    {
+      "display": "Cartier",
+      "tier": "edge"
+    },
+    {
+      "display": "Skechers",
+      "tier": "edge"
+    },
+    {
+      "display": "Topshop",
+      "aliases": ["arcadia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Debenhams",
+      "tier": "edge"
+    },
+    {
+      "display": "Nordstrom",
+      "tier": "edge"
+    },
+    {
+      "display": "Sears",
+      "tier": "edge"
+    },
+    {
+      "display": "Petco",
+      "tier": "edge"
+    },
+    {
+      "display": "Staples",
+      "tier": "edge"
+    },
+    {
+      "display": "Foot Locker",
+      "tier": "edge"
+    },
+    {
+      "display": "Trader Joe's",
+      "aliases": ["trader joes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Avon",
+      "tier": "edge"
+    },
+    {
+      "display": "Olay",
+      "aliases": ["oil of olay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oral-B",
+      "aliases": ["oral b"],
+      "tier": "edge"
+    },
+    {
+      "display": "Durex",
+      "aliases": ["ssl international"],
+      "tier": "edge"
+    },
+    {
+      "display": "Macromedia",
+      "aliases": ["flash"],
+      "tier": "edge"
+    },
+    {
+      "display": "HashiCorp",
+      "tier": "edge"
+    },
+    {
+      "display": "SanDisk",
+      "tier": "edge"
+    },
+    {
+      "display": "Goodreads",
+      "tier": "edge"
+    },
+    {
+      "display": "Infinity Ward",
+      "tier": "edge"
+    },
+    {
+      "display": "BioWare",
+      "tier": "edge"
+    },
+    {
+      "display": "Rovio",
+      "aliases": ["angry birds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boost Mobile",
+      "tier": "edge"
+    },
+    {
+      "display": "DirecTV",
+      "tier": "edge"
+    },
+    {
+      "display": "EE",
+      "aliases": ["everything everywhere", "t-mobile uk"],
+      "tier": "edge"
+    },
+    {
+      "display": "KLM",
+      "tier": "edge"
+    },
+    {
+      "display": "Continental Airlines",
+      "aliases": ["continental"],
+      "tier": "edge"
+    },
+    {
+      "display": "US Airways",
+      "tier": "edge"
+    },
+    {
+      "display": "TWA",
+      "aliases": ["trans world airlines"],
+      "tier": "edge"
+    },
+    {
+      "display": "Raytheon",
+      "tier": "edge"
+    },
+    {
+      "display": "AMC",
+      "aliases": ["american motors", "jeep"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dodge",
+      "tier": "edge"
+    },
+    {
+      "display": "Cadillac",
+      "tier": "edge"
+    },
+    {
+      "display": "Chevrolet",
+      "tier": "edge"
+    },
+    {
+      "display": "Kia",
+      "tier": "edge"
+    },
+    {
+      "display": "Citroën",
+      "aliases": ["citroen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bugatti",
+      "tier": "edge"
+    },
+    {
+      "display": "Harley-Davidson",
+      "aliases": ["harley davidson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pirelli",
+      "tier": "edge"
+    },
+    {
+      "display": "Dunlop",
+      "tier": "edge"
+    },
+    {
+      "display": "23andMe",
+      "tier": "edge"
+    },
+    {
+      "display": "Jefferies",
+      "tier": "edge"
+    },
+    {
+      "display": "Charles Schwab",
+      "tier": "edge"
+    },
+    {
+      "display": "Chubb",
+      "tier": "edge"
+    },
+    {
+      "display": "GEICO",
+      "tier": "edge"
+    },
+    {
+      "display": "Dairy Queen",
+      "tier": "edge"
+    },
+    {
+      "display": "DHL",
+      "tier": "edge"
+    },
+    {
+      "display": "Royal Mail",
+      "aliases": ["ids"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sheraton",
+      "tier": "edge"
+    },
+    {
+      "display": "Ritz-Carlton",
+      "aliases": ["ritz carlton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hilton",
+      "tier": "edge"
+    },
+    {
+      "display": "Holiday Inn",
+      "tier": "edge"
+    },
+    {
+      "display": "Ladbrokes",
+      "tier": "edge"
+    },
+    {
+      "display": "William Hill",
+      "tier": "edge"
+    },
+    {
+      "display": "FanDuel",
+      "tier": "edge"
+    },
+    {
+      "display": "Expedia",
+      "tier": "edge"
+    },
+    {
+      "display": "Tripadvisor",
+      "tier": "edge"
+    },
+    {
+      "display": "Zoopla",
+      "tier": "edge"
+    },
+    {
+      "display": "Hoover",
+      "tier": "edge"
+    },
+    {
+      "display": "Black & Decker",
+      "aliases": ["black and decker"],
+      "tier": "edge"
+    },
+    {
+      "display": "DeWalt",
+      "tier": "edge"
+    },
+    {
+      "display": "Polaroid",
+      "tier": "edge"
+    },
+    {
+      "display": "O2",
+      "tier": "edge"
+    },
+    {
+      "display": "Segway",
+      "tier": "fattail",
+      "fact": "A Chinese rival it had accused of infringing its patents bought this scooter maker in 2015."
+    }
+  ],
+  "tail": [
+    "Vitaminwater|vitamin water|glaceau",
+    "Green & Black's|green and blacks",
+    "Goose Island",
+    "Casamigos",
+    "Kate Spade",
+    "Hunter Boots|hunter",
+    "Souq",
+    "Diapers.com|quidsi",
+    "Bebo",
+    "Friends Reunited",
+    "Broadcast.com",
+    "Delicious|del.icio.us",
+    "TweetDeck",
+    "Periscope",
+    "Kustomer",
+    "MoviePass",
+    "Looker",
+    "Mandiant",
+    "MuleSoft",
+    "ExactTarget|exacttarget",
+    "Heroku",
+    "Concur|concur",
+    "Qualtrics",
+    "3Com",
+    "PeopleSoft",
+    "Siebel",
+    "NetSuite",
+    "Cerner",
+    "Xilinx",
+    "Mellanox",
+    "Juniper Networks|juniper",
+    "Ansys",
+    "CyberArk",
+    "Informatica",
+    "SolarWinds",
+    "AVG",
+    "Rare|rareware",
+    "Insomniac|insomniac games",
+    "PopCap|popcap games",
+    "Playfish",
+    "Psygnosis",
+    "BellSouth",
+    "MCI|mci worldcom",
+    "Mannesmann",
+    "Hutchison Essar|hutchison essar",
+    "Hess",
+    "Anadarko",
+    "BG Group",
+    "Conoco",
+    "Arco|atlantic richfield",
+    "Abbey National|abbey",
+    "Bradford & Bingley",
+    "Alliance & Leicester",
+    "Morgan Grenfell",
+    "S.G. Warburg|warburg",
+    "Smith Barney",
+    "Donaldson, Lufkin & Jenrette|dlj",
+    "PaineWebber|paine webber",
+    "First Boston",
+    "Bankers Trust",
+    "FleetBoston|fleet",
+    "MBNA",
+    "IHS Markit|markit|ihs",
+    "Ellie Mae",
+    "Borsa Italiana|borsa italiana",
+    "Pharmacia",
+    "Warner-Lambert|warner lambert",
+    "Shire",
+    "Seagen|seattle genetics",
+    "Alexion",
+    "Alcon",
+    "Aventis",
+    "SmithKline Beecham|smithkline",
+    "Astra|astra",
+    "Horizon Therapeutics",
+    "Actavis|actavis",
+    "Nabisco|rjr nabisco",
+    "General Foods",
+    "Pillsbury",
+    "Keebler",
+    "Entenmann's|entenmanns",
+    "Marmite",
+    "Branston",
+    "HP Sauce",
+    "Lea & Perrins|lea and perrins",
+    "Colman's|colmans",
+    "Rowntree|rowntrees|kitkat",
+    "Thorntons",
+    "Walkers|walkers crisps",
+    "Orangina",
+    "Peet's|peets",
+    "Keurig|green mountain coffee",
+    "Blue Bottle|blue bottle coffee",
+    "RXBAR",
+    "Annie's|annies",
+    "Dollar Shave Club",
+    "Native",
+    "Too Faced",
+    "IT Cosmetics",
+    "The Ordinary|deciem",
+    "Aesop",
+    "Urban Decay",
+    "MAC Cosmetics|mac",
+    "Bobbi Brown",
+    "Kiehl's|kiehls",
+    "CeraVe|cerave",
+    "Energizer",
+    "Sharpie|sanford",
+    "Parker Pen|parker",
+    "Moleskine",
+    "Kiva Systems|kiva",
+    "Annapurna Labs",
+    "PillPack|pill pack",
+    "Eero",
+    "Blink",
+    "Zoox",
+    "One Medical",
+    "iRobot|roomba",
+    "SendGrid|sendgrid",
+    "Instapaper",
+    "Sparrow",
+    "Dark Sky",
+    "Beddit",
+    "PrimeSense",
+    "AuthenTec",
+    "PA Semi",
+    "Keyhole",
+    "Blogger|pyra labs",
+    "Picasa",
+    "Writely",
+    "Urchin",
+    "AdMob",
+    "ITA Software",
+    "Zagat",
+    "Wildfire",
+    "Titan Aerospace",
+    "Kaggle",
+    "Apigee",
+    "Firebase",
+    "Onavo",
+    "CTRL-labs|ctrl labs",
+    "Beluga",
+    "FriendFeed",
+    "Push Pop Press",
+    "Yammer",
+    "aQuantive",
+    "Xamarin",
+    "SwiftKey|swift key",
+    "Acompli",
+    "Sunrise",
+    "Wunderlist",
+    "npm",
+    "Semmle",
+    "Metaswitch",
+    "Visio|visio",
+    "Great Plains",
+    "Navision",
+    "GroupMe",
+    "Crashlytics",
+    "Gnip",
+    "Opsgenie|opsgenie",
+    "Lynda.com|lynda",
+    "SlideShare",
+    "Bitbucket",
+    "OpenTable|open table",
+    "Agoda|agoda",
+    "Skyscanner",
+    "Momondo",
+    "Orbitz",
+    "Travelocity",
+    "HomeAway|vrbo",
+    "StubHub|stub hub",
+    "Gumtree",
+    "Depop",
+    "Reverb",
+    "Elo7",
+    "Seamless",
+    "Wolt",
+    "Caviar",
+    "Just Eat Takeaway|just eat|takeaway.com",
+    "Careem",
+    "Cornershop",
+    "Drizly",
+    "Ticketfly|ticketfly",
+    "Last.fm|lastfm",
+    "Songza",
+    "Gimlet|gimlet media",
+    "Anchor",
+    "Blue Mountain Arts|bluemountain.com",
+    "MG|mg rover",
+    "Windsurf|codeium",
+    "Statsig",
+    "io Products|io|jony ive|io jony ive",
+    "Dayforce|ceridian",
+    "Smartsheet",
+    "Anaplan",
+    "Coupa|coupa software",
+    "SailPoint",
+    "Proofpoint",
+    "Cloudera",
+    "Kinder Morgan",
+    "Warner Music|warner music group",
+    "Def Jam|def jam recordings",
+    "Geffen Records|geffen",
+    "PolyGram",
+    "Bandcamp",
+    "Rhapsody",
+    "Polk Audio|polk",
+    "AKG",
+    "Marshall|marshall amplification",
+    "Steinway|steinway and sons",
+    "Parker Brothers",
+    "Milton Bradley",
+    "Tonka",
+    "American Girl",
+    "Matchbox",
+    "Thomas the Tank Engine|hit entertainment|thomas and friends",
+    "The Jim Henson Company|jim henson",
+    "Legendary Entertainment|legendary",
+    "Castle Rock Entertainment|castle rock",
+    "Funimation",
+    "Tubi",
+    "Pluto TV",
+    "Vudu",
+    "Fandango",
+    "Orion Pictures|orion",
+    "RKO",
+    "Channel 5",
+    "talkSPORT",
+    "The Independent",
+    "The Observer|observer",
+    "News of the World",
+    "Evening Standard",
+    "Axios",
+    "Gawker|gawker media",
+    "Vice|vice media",
+    "Quartz",
+    "The Atlantic",
+    "Sports Illustrated",
+    "People magazine|people|meredith",
+    "The Boston Globe|boston globe",
+    "Chicago Tribune|tribune",
+    "Gannett|usa today",
+    "BusinessWeek|bloomberg businessweek",
+    "MarketWatch",
+    "Fitch Ratings|fitch",
+    "Standard & Poor's|s&p|standard and poors",
+    "Platts",
+    "Kroll",
+    "Nielsen",
+    "HERE Technologies|here|here maps|navteq",
+    "Jamba Juice|jamba",
+    "Cinnabon",
+    "Auntie Anne's|auntie annes",
+    "Sonic|sonic drive-in",
+    "Buffalo Wild Wings",
+    "Jimmy John's|jimmy johns",
+    "Firehouse Subs",
+    "Papa Murphy's",
+    "Church's Chicken",
+    "Jersey Mike's|jersey mikes",
+    "Wagamama",
+    "PizzaExpress|pizza express",
+    "Greene King",
+    "Leon",
+    "Gail's|gails",
+    "Baskin-Robbins|baskin robbins",
+    "Haagen-Dazs|haagen dazs",
+    "Talenti",
+    "Clif Bar|clif",
+    "Kind|kind bars|kind snacks",
+    "Poppi",
+    "Siete|siete foods",
+    "Rockstar Energy|rockstar",
+    "Lipton|ekaterra",
+    "Tetley",
+    "Typhoo",
+    "PG Tips",
+    "Weetabix",
+    "Quorn",
+    "Jacob's|jacobs",
+    "McVitie's|mcvities|united biscuits",
+    "Findus",
+    "Birds Eye|birds eye",
+    "Terry's|terrys",
+    "Toblerone|jacobs suchard",
+    "Milka",
+    "Ghirardelli",
+    "Russell Stover",
+    "Ferrara|ferrara candy",
+    "Hotel Chocolat",
+    "Planters",
+    "Oscar Mayer",
+    "Jell-O|jello",
+    "Maxwell House",
+    "Smithfield|smithfield foods",
+    "Hillshire Brands|hillshire",
+    "Jimmy Dean",
+    "Ball Park",
+    "Ragu",
+    "Skippy",
+    "Hellmann's|hellmanns|bestfoods",
+    "Cholula",
+    "French's|frenchs",
+    "Frank's RedHot|franks red hot",
+    "Kettle Foods|kettle chips",
+    "Beam|jim beam",
+    "Allied Domecq",
+    "Seagram|seagrams",
+    "Grey Goose",
+    "Aviation Gin|aviation",
+    "Bulleit",
+    "Foster's|fosters",
+    "Carling",
+    "Bass|bass brewery",
+    "Newcastle Brown Ale|scottish and newcastle",
+    "Camden Town Brewery|camden town",
+    "Meantime",
+    "Beavertown",
+    "BrewDog",
+    "Modelo|grupo modelo|corona",
+    "Peroni",
+    "Pilsner Urquell",
+    "Lagunitas",
+    "Ballast Point",
+    "Givenchy",
+    "Fendi",
+    "Celine",
+    "Loewe",
+    "Marc Jacobs",
+    "Kenzo",
+    "Loro Piana",
+    "Rimowa",
+    "Birkenstock",
+    "Hublot",
+    "TAG Heuer",
+    "Zenith",
+    "Bottega Veneta",
+    "Alexander McQueen",
+    "Brioni",
+    "Boucheron",
+    "Montblanc|mont blanc",
+    "Van Cleef & Arpels|van cleef",
+    "IWC",
+    "Jaeger-LeCoultre|jaeger lecoultre",
+    "Panerai",
+    "Vacheron Constantin",
+    "A. Lange & Söhne|lange",
+    "Net-a-Porter|net a porter|ynap",
+    "Yoox",
+    "Farfetch",
+    "Matches Fashion|matchesfashion",
+    "Breitling",
+    "Harry Winston",
+    "Blancpain",
+    "Breguet",
+    "Stuart Weitzman",
+    "Champion",
+    "Hanes|hanesbrands",
+    "Wrangler",
+    "Lee",
+    "Nautica",
+    "Eddie Bauer",
+    "Merrell",
+    "Saucony",
+    "Keds",
+    "Sperry",
+    "Dickies",
+    "Napapijri",
+    "Arc'teryx|amer sports|arcteryx",
+    "Wilson",
+    "Louisville Slugger",
+    "Titleist|acushnet",
+    "TaylorMade",
+    "Sweaty Betty",
+    "Gymboree",
+    "Ann Taylor|ann inc",
+    "Miss Selfridge",
+    "Oasis",
+    "Warehouse",
+    "Karen Millen",
+    "Coast",
+    "Nasty Gal",
+    "PrettyLittleThing|pretty little thing",
+    "Dorothy Perkins",
+    "Burton",
+    "Jack Wills",
+    "Jaeger",
+    "Joules",
+    "FatFace|fat face",
+    "Reiss",
+    "Cath Kidston",
+    "Made.com",
+    "Habitat",
+    "Liberty",
+    "House of Fraser",
+    "Neiman Marcus",
+    "Saks Fifth Avenue|saks",
+    "Lord & Taylor|lord and taylor",
+    "Marshall Field's|marshall fields",
+    "Bloomingdale's|bloomingdales",
+    "Kmart",
+    "Family Dollar",
+    "PetSmart",
+    "Chewy",
+    "OfficeMax",
+    "Big 5",
+    "Bed Bath & Beyond|bed bath and beyond",
+    "Linens 'n Things",
+    "Zulily",
+    "Gilt",
+    "Albertsons",
+    "Harris Teeter",
+    "Fred Meyer",
+    "Ralphs",
+    "Food Lion|delhaize",
+    "Stop & Shop|stop and shop",
+    "Somerfield",
+    "Booker",
+    "Londis",
+    "Duane Reade",
+    "Eckerd",
+    "Superdrug",
+    "Lloyds Pharmacy|lloydspharmacy|celesio",
+    "Holland & Barrett|holland and barrett",
+    "GNC",
+    "Charlotte Tilbury",
+    "Jo Malone",
+    "Tom Ford",
+    "La Mer",
+    "Aveda",
+    "Smashbox",
+    "NYX",
+    "Kylie Cosmetics",
+    "Rhode",
+    "Drunk Elephant",
+    "Tatcha",
+    "Paula's Choice|paulas choice",
+    "Dermalogica",
+    "Lancome|lancôme",
+    "Redken",
+    "Garnier",
+    "Olaplex",
+    "Elemis",
+    "Schwarzkopf",
+    "Wella",
+    "Clairol",
+    "OPI",
+    "CoverGirl",
+    "Max Factor",
+    "Rimmel|rimmel london",
+    "Tampax|tambrands",
+    "Pantene",
+    "Vicks|richardson-vicks",
+    "Braun",
+    "Burt's Bees|burts bees",
+    "Tom's of Maine|toms of maine",
+    "Aveeno",
+    "Clearblue|unipath",
+    "Strepsils|boots healthcare",
+    "Billie",
+    "Carter-Wallace",
+    "Playtex",
+    "Dropcam",
+    "HipChat",
+    "Loom",
+    "Invision",
+    "Frame.io",
+    "Marketo",
+    "Magento",
+    "Omniture",
+    "Workfront",
+    "Behance",
+    "Fotolia",
+    "Typekit",
+    "Bitnami",
+    "Nicira",
+    "AirWatch",
+    "Pivotal",
+    "Heptio",
+    "Carbon Black",
+    "Webex",
+    "Meraki",
+    "AppDynamics",
+    "Duo Security|duo",
+    "Tandberg",
+    "Linksys",
+    "Scientific Atlanta",
+    "Flip Video|flip",
+    "IronPort",
+    "SourceFire",
+    "Meru",
+    "Aruba Networks",
+    "Nimble Storage|nimble",
+    "Cray",
+    "Silicon Graphics|sgi",
+    "Poly|polycom|plantronics",
+    "Digital Equipment Corporation|dec|digital equipment",
+    "Tandem Computers|tandem",
+    "EDS|electronic data systems",
+    "Mercury Interactive",
+    "Vertica",
+    "ArcSight",
+    "Apptio",
+    "Turbonomic",
+    "SPSS",
+    "Cognos",
+    "Rational Software|rational",
+    "Tivoli",
+    "Informix",
+    "The Weather Company|weather channel|weather underground",
+    "SoftLayer",
+    "Instana",
+    "Kenexa",
+    "Trusteer",
+    "Confluent",
+    "DataStax",
+    "BEA Systems|bea",
+    "Hyperion",
+    "JD Edwards|j d edwards",
+    "Sleepycat",
+    "Acme Packet",
+    "Taleo",
+    "Eloqua",
+    "Responsys",
+    "BlueKai",
+    "MICROS",
+    "Primavera",
+    "Ariba",
+    "Sybase",
+    "SuccessFactors",
+    "BusinessObjects|business objects",
+    "Fieldglass",
+    "Signavio",
+    "WalkMe",
+    "LeanIX",
+    "Altera",
+    "Mobileye",
+    "Habana Labs|habana",
+    "Nervana",
+    "Movidius",
+    "Moovit",
+    "Wind River",
+    "International Rectifier",
+    "Cypress Semiconductor|cypress",
+    "Spansion",
+    "Freescale",
+    "Atheros",
+    "CSR|cambridge silicon radio",
+    "Cavium",
+    "Inphi",
+    "LSI|lsi logic",
+    "CA Technologies|computer associates",
+    "Brocade",
+    "Linear Technology",
+    "Maxim|maxim integrated",
+    "National Semiconductor",
+    "Burr-Brown",
+    "Atmel",
+    "Microsemi",
+    "Hitachi GST|hgst",
+    "Maxtor",
+    "Seagate Technology|seagate",
+    "Elpida",
+    "ATI|ati technologies",
+    "Pensando",
+    "ZT Systems",
+    "3dfx",
+    "Ageia",
+    "Cumulus Networks",
+    "Run:ai|run ai",
+    "Icera",
+    "Alphawave",
+    "Graphcore",
+    "Ampere",
+    "SolarFlare",
+    "Imagination Technologies|imagination",
+    "Wolfson",
+    "Dialog Semiconductor|dialog",
+    "Coherent",
+    "Finisar",
+    "Rofin",
+    "Demandware",
+    "Buddy Media",
+    "Radian6",
+    "Pardot",
+    "Quip",
+    "ClickSoftware",
+    "Vlocity",
+    "Evergage",
+    "Own Company",
+    "Spiff",
+    "Data.com|jigsaw",
+    "Desk.com",
+    "Adaptive Insights",
+    "Peakon",
+    "Sana",
+    "Paradox",
+    "Moveworks",
+    "Element AI",
+    "Segment",
+    "Authy",
+    "Zipwhip",
+    "Auth0",
+    "ForeScout",
+    "Imperva",
+    "Barracuda|barracuda networks",
+    "Sophos",
+    "Darktrace",
+    "Mimecast",
+    "KnowBe4",
+    "Ping Identity",
+    "ForgeRock",
+    "Demisto",
+    "Expanse",
+    "Talon",
+    "Humio",
+    "Exabeam",
+    "LogRhythm",
+    "Bromium",
+    "Cylance",
+    "Good Technology",
+    "RSA Security|rsa",
+    "Thawte",
+    "Blue Coat",
+    "Veritas",
+    "PGP",
+    "MessageLabs",
+    "Altiris",
+    "PC Tools",
+    "Avira",
+    "Piriform|ccleaner",
+    "Kerio",
+    "Next|next computer",
+    "TestFlight",
+    "Workflow",
+    "Texture",
+    "HopStop",
+    "Embark",
+    "Topsy",
+    "Emagic",
+    "FingerWorks",
+    "Anobit",
+    "Faceshift",
+    "Metaio",
+    "Turi",
+    "Xnor.ai|xnor",
+    "Drive.ai",
+    "NextVR",
+    "Fleetsmith",
+    "AI Music",
+    "Primephonic",
+    "Pixelmator",
+    "Akonia",
+    "SoundJam",
+    "Lala",
+    "Quattro Wireless",
+    "DocVerse",
+    "Slide",
+    "Admeld",
+    "Meebo",
+    "Frommer's|frommers",
+    "Channel Intelligence",
+    "Bump",
+    "Quickoffice",
+    "Makani",
+    "Wavii",
+    "Skybox Imaging",
+    "Orbitera",
+    "Famebit",
+    "Moodstocks",
+    "API.ai|dialogflow",
+    "AppSheet",
+    "Alooma",
+    "Actifio",
+    "Socratic",
+    "Photomath",
+    "North",
+    "Tenor",
+    "Siemplify",
+    "BufferBox",
+    "Feedburner",
+    "JotSpot",
+    "Panoramio",
+    "Grand Central|grandcentral|google voice",
+    "Zingku",
+    "Postini",
+    "reCAPTCHA",
+    "Aardvark",
+    "Schaft",
+    "Meka",
+    "Redwood Robotics",
+    "Bot & Dolly",
+    "Face.com",
+    "Atlas Solutions",
+    "Parse",
+    "Moves",
+    "ProtoGeo",
+    "LiveRail",
+    "Masquerade|msqrd",
+    "tbh",
+    "Beat Games|beat saber",
+    "Within",
+    "Mapillary",
+    "Karma Science",
+    "Gowalla",
+    "Hot Potato",
+    "Drop.io",
+    "Snaptu",
+    "Ready at Dawn",
+    "Sanzaru Games",
+    "Camouflaj",
+    "PlayAI",
+    "Limitless",
+    "Woot",
+    "Shopbop",
+    "Lovefilm",
+    "AbeBooks|abe books",
+    "Book Depository|the book depository",
+    "Comixology",
+    "Double Helix Games",
+    "Evi",
+    "Ivona",
+    "Joyo",
+    "Elemental Technologies|elemental",
+    "Cloud9",
+    "Wickr",
+    "Selz",
+    "Wondery",
+    "Art19",
+    "CloudEndure",
+    "Fab.com",
+    "Bill Me Later",
+    "Rent.com",
+    "Shopping.com",
+    "Half.com",
+    "GittiGidiyor",
+    "Tradera",
+    "Mobile.de",
+    "Marktplaats",
+    "iZettle|izettle|zettle",
+    "Xoom",
+    "Paidy",
+    "Hyperwallet",
+    "TIO Networks",
+    "Swift Financial",
+    "Simility",
+    "VisiCorp",
+    "Forethought|powerpoint",
+    "Vermeer|frontpage",
+    "WebTV|webtv",
+    "Firefly",
+    "LinkExchange",
+    "Softimage",
+    "Groove Networks",
+    "Fast Search",
+    "Danger|sidekick",
+    "Tellme",
+    "Powerset",
+    "Massive",
+    "Farecast",
+    "Lionhead Studios|lionhead",
+    "Havok",
+    "Obsidian|obsidian entertainment",
+    "Ninja Theory",
+    "Playground Games",
+    "Double Fine",
+    "inXile",
+    "Undead Labs",
+    "Compulsion Games",
+    "Mixer|beam interactive",
+    "Simplygon",
+    "Revolution Analytics",
+    "Cloudyn",
+    "Deis",
+    "Bonsai",
+    "Lobe",
+    "Affirmed Networks",
+    "Clipchamp",
+    "CyberX",
+    "RiskIQ",
+    "Peer5",
+    "Two Hat",
+    "LiveLoop",
+    "Genee",
+    "Citus Data",
+    "id Software|id software",
+    "Arkane",
+    "MachineGames",
+    "Tango Gameworks",
+    "Treyarch",
+    "Raven Software",
+    "Neversoft",
+    "Vicarious Visions",
+    "Beenox",
+    "Toys for Bob",
+    "Sierra|sierra on-line",
+    "Westwood Studios|westwood",
+    "Bullfrog|bullfrog productions",
+    "Maxis",
+    "Origin Systems",
+    "Criterion Games|criterion",
+    "DICE",
+    "Respawn Entertainment|respawn",
+    "Codemasters",
+    "Glu Mobile|glu",
+    "Metalhead",
+    "Playdemic",
+    "Rockstar North|dma design",
+    "Firaxis",
+    "Visual Concepts",
+    "Gearbox",
+    "Peak Games",
+    "Gram Games",
+    "Small Giant Games",
+    "Rollic",
+    "NaturalMotion",
+    "Eidos|eidos interactive",
+    "Crystal Dynamics",
+    "Taito",
+    "Enix",
+    "Hudson Soft|hudson",
+    "Atlus",
+    "Monolith Soft",
+    "Retro Studios",
+    "Next Level Games",
+    "Shiver",
+    "Guerrilla Games|guerrilla",
+    "Media Molecule",
+    "Sucker Punch",
+    "Evolution Studios",
+    "Housemarque",
+    "Bluepoint",
+    "Nixxes",
+    "Firesprite",
+    "Haven Studios",
+    "Gaikai",
+    "OnLive",
+    "Bend Studio",
+    "Creative Assembly",
+    "Sports Interactive|football manager",
+    "Relic",
+    "Amplitude",
+    "Nadeo",
+    "Massive Entertainment",
+    "Red Storm",
+    "Funcom",
+    "Psyonix|rocket league",
+    "Harmonix",
+    "Mediatonic|fall guys",
+    "Sketchfab",
+    "Quixel",
+    "ArtStation",
+    "SuperAwesome",
+    "Rad Game Tools",
+    "Leyou",
+    "Digital Extremes",
+    "Splash Damage",
+    "Sumo Group|sumo",
+    "Jagex|runescape",
+    "Mythic Entertainment",
+    "Scopely",
+    "Kabam",
+    "Moonton",
+    "Playtika",
+    "Outfit7|talking tom",
+    "Miniclip",
+    "Grinding Gear Games",
+    "Techland",
+    "Coffee Stain",
+    "Saber Interactive|saber",
+    "Asmodee",
+    "Dark Horse Comics|dark horse",
+    "Atari",
+    "Midway",
+    "Interplay",
+    "Ameritech",
+    "Pacific Telesis|pacbell",
+    "GTE",
+    "NYNEX",
+    "Alltel",
+    "Vodafone AirTouch|airtouch",
+    "MetroPCS",
+    "Virgin Mobile",
+    "TracFone",
+    "Mint Mobile",
+    "US Cellular",
+    "Nextel",
+    "Clearwire",
+    "Level 3|level 3 communications",
+    "Qwest",
+    "Global Crossing",
+    "Time Warner Cable",
+    "Bright House",
+    "Adelphia",
+    "MediaOne",
+    "TCI|tele-communications inc",
+    "Cable & Wireless|cable and wireless",
+    "Telewest",
+    "NTL",
+    "Three UK|three|3 uk",
+    "TalkTalk",
+    "Carphone Warehouse",
+    "Phones 4u",
+    "One2One",
+    "Cellnet|bt cellnet",
+    "Telecity",
+    "Interxion",
+    "Switch",
+    "CyrusOne",
+    "QTS",
+    "CoreSite",
+    "Rackspace",
+    "Zayo",
+    "Inmarsat",
+    "Intelsat",
+    "OneWeb",
+    "Maxar",
+    "DigitalGlobe",
+    "Aer Lingus",
+    "BMI|british midland",
+    "Swiss|swiss international air lines",
+    "Austrian Airlines",
+    "Brussels Airlines",
+    "Iberia",
+    "Vueling",
+    "ITA Airways",
+    "SAS|scandinavian airlines",
+    "Northwest Airlines|northwest",
+    "America West",
+    "Eastern Air Lines|eastern airlines",
+    "Piedmont|piedmont airlines",
+    "PSA",
+    "Western Airlines",
+    "Republic Airlines",
+    "Ozark",
+    "AirTran",
+    "ATA",
+    "Morris Air",
+    "Virgin America",
+    "Hawaiian Airlines",
+    "Frontier Airlines",
+    "Air India",
+    "Vistara",
+    "Sahara",
+    "Asiana|asiana airlines",
+    "Tiger Airways",
+    "Impulse Airlines",
+    "Ansett",
+    "Compass Airlines",
+    "Flybe",
+    "British Caledonian",
+    "Dan-Air",
+    "Wideroe",
+    "McDonnell Douglas",
+    "Hughes|hughes aircraft",
+    "Rockwell Collins|rockwell",
+    "Goodrich",
+    "Sikorsky",
+    "Grumman",
+    "TRW",
+    "Orbital ATK|orbital",
+    "Aerojet Rocketdyne|aerojet",
+    "Spirit AeroSystems",
+    "Learjet",
+    "Cessna",
+    "Beechcraft",
+    "Gulfstream",
+    "Westland|agustawestland",
+    "De Havilland Canada|de havilland",
+    "Piper",
+    "Cobham",
+    "Meggitt",
+    "Ultra Electronics",
+    "GKN",
+    "Vickers",
+    "Marconi",
+    "Plessey",
+    "Ferranti",
+    "ICL",
+    "Racal",
+    "Hummer",
+    "Pontiac",
+    "Buick",
+    "Oldsmobile",
+    "Lincoln",
+    "Daewoo Motors|daewoo",
+    "SsangYong",
+    "Daihatsu",
+    "Proton",
+    "Lotus Cars",
+    "Lancia",
+    "Abarth",
+    "Talbot",
+    "Simca",
+    "Dacia",
+    "Lada|avtovaz",
+    "MAN",
+    "Scania",
+    "Navistar",
+    "Mack Trucks|mack",
+    "Freightliner",
+    "Detroit Diesel",
+    "Triumph",
+    "MV Agusta",
+    "Husqvarna",
+    "Moto Guzzi",
+    "Aprilia",
+    "Royal Enfield",
+    "Indian Motorcycle",
+    "Polestar",
+    "London Taxi Company|london electric vehicle company",
+    "Lagonda",
+    "Jensen",
+    "Rover",
+    "Leyland Trucks",
+    "Cruise|cruise automation",
+    "Avis",
+    "Budget",
+    "Dollar Thrifty|thrifty",
+    "Zipcar",
+    "Alamo",
+    "National Car Rental",
+    "Europcar",
+    "Kwik Fit",
+    "Halfords",
+    "RAC",
+    "AA",
+    "Green Flag",
+    "Firestone",
+    "Uniroyal",
+    "Cooper Tire|cooper tires",
+    "WABCO",
+    "Delphi",
+    "Hella",
+    "Vitesco",
+    "Unocal",
+    "Getty Oil|getty",
+    "Sohio",
+    "Burmah Castrol|castrol",
+    "XTO Energy|xto",
+    "Burlington Resources",
+    "Marathon Oil",
+    "Phillips Petroleum",
+    "Union Pacific Resources",
+    "Kerr-McGee",
+    "Noble Energy",
+    "Concho",
+    "Parsley",
+    "Endeavor|endeavor energy",
+    "CrownRock",
+    "Denbury",
+    "Southwestern Energy",
+    "Petrohawk",
+    "Enterprise Oil",
+    "LASMO",
+    "Britoil",
+    "Elf|elf aquitaine",
+    "Fina|petrofina",
+    "YPF",
+    "Nexen",
+    "Cairn India|cairn",
+    "Baker Hughes|baker hughes",
+    "Cameron",
+    "Smith International",
+    "Dresser",
+    "BJ Services",
+    "ChampionX",
+    "Magellan Midstream|magellan",
+    "Andeavor|tesoro",
+    "Speedway",
+    "Calpine",
+    "TXU",
+    "Scottish Power",
+    "Powergen",
+    "British Energy",
+    "npower|innogy",
+    "SSE Retail",
+    "Bulb",
+    "First Utility",
+    "Pepco",
+    "Progress Energy",
+    "PNM",
+    "Inco",
+    "Falconbridge",
+    "Xstrata",
+    "Alcan",
+    "Pechiney",
+    "Reynolds Metals",
+    "Alumina",
+    "WMC Resources",
+    "MIM Holdings",
+    "OZ Minerals",
+    "Newcrest",
+    "Goldcorp",
+    "Placer Dome",
+    "Homestake|homestake mining",
+    "Randgold",
+    "Normandy",
+    "Franco-Nevada",
+    "Kirkland Lake",
+    "Detour Gold",
+    "Arcadium Lithium",
+    "Livent",
+    "Allkem",
+    "De Beers",
+    "Corus|british steel",
+    "Arcelor",
+    "Bethlehem Steel",
+    "LTV",
+    "National Steel",
+    "Inland Steel",
+    "AK Steel",
+    "Lafarge",
+    "Aggregate Industries",
+    "RMC",
+    "Blue Circle",
+    "Hanson",
+    "Italcementi",
+    "Tarmac",
+    "Union Carbide",
+    "Rohm and Haas",
+    "Dow Corning",
+    "Nalco",
+    "Sigma-Aldrich|sigma aldrich",
+    "Airgas",
+    "Praxair",
+    "BOC",
+    "ICI",
+    "Syngenta",
+    "Pioneer Hi-Bred|pioneer hi-bred",
+    "Hercules",
+    "Cytec",
+    "W. R. Grace",
+    "Valspar",
+    "Dulux",
+    "Univar",
+    "Schering-Plough|schering plough",
+    "Organon",
+    "Upjohn",
+    "Searle|gd searle",
+    "Parke-Davis",
+    "Hospira",
+    "Medivation",
+    "Anacor",
+    "Array BioPharma|array",
+    "Arena Pharmaceuticals",
+    "Biohaven",
+    "Global Blood Therapeutics",
+    "Metsera",
+    "Pharmasset",
+    "Kite Pharma|kite",
+    "Immunomedics",
+    "Onyx",
+    "Immunex",
+    "MyoKardia",
+    "Medarex",
+    "Karuna",
+    "Mirati",
+    "Juno Therapeutics|juno",
+    "Receptos",
+    "Actelion",
+    "Centocor",
+    "Crucell",
+    "Synthes",
+    "DePuy",
+    "Biosense",
+    "Abiomed",
+    "Shockwave",
+    "Intra-Cellular Therapies",
+    "MedImmune",
+    "Cubist",
+    "Idenix",
+    "Acceleron",
+    "Prometheus Biosciences",
+    "Verona Pharma",
+    "Cidara",
+    "Seragen",
+    "ImClone",
+    "Loxo Oncology|loxo",
+    "ICOS",
+    "Prevail",
+    "Akouos",
+    "Morphic",
+    "Verve Therapeutics",
+    "Cerevel",
+    "ImmunoGen",
+    "Pharmacyclics",
+    "Knoll",
+    "Forest Laboratories|forest labs",
+    "Warner Chilcott",
+    "Kythera",
+    "Tobira",
+    "Ablynx",
+    "Bioverativ",
+    "Principia",
+    "Synthorx",
+    "Blueprint Medicines",
+    "Genzyme",
+    "Rhone-Poulenc",
+    "Marion Laboratories",
+    "Hoechst",
+    "Chiron",
+    "Sandoz",
+    "Ciba-Geigy",
+    "The Medicines Company|medicines company",
+    "Avexis",
+    "Chinook Therapeutics",
+    "MorphoSys",
+    "Avidity Biosciences",
+    "Ventana",
+    "Foundation Medicine",
+    "Flatiron Health|flatiron",
+    "Spark Therapeutics",
+    "Telavant",
+    "Carmot",
+    "Serono",
+    "Millipore",
+    "Millennium Pharmaceuticals",
+    "Nycomed",
+    "Ariad",
+    "Wellcome|burroughs wellcome|wellcome foundation",
+    "Block Drug",
+    "Human Genome Sciences",
+    "Tesaro",
+    "Affinivax",
+    "CureVac",
+    "Akcea",
+    "Banyu",
+    "Ratiopharm",
+    "Mylan",
+    "Meda",
+    "Ranbaxy",
+    "Barr",
+    "Ivax",
+    "Cephalon",
+    "Reata",
+    "Sage",
+    "Elan",
+    "Life Technologies",
+    "Invitrogen",
+    "Applied Biosystems",
+    "Fisher Scientific",
+    "Patheon",
+    "PPD",
+    "Dionex",
+    "Pall",
+    "Cepheid",
+    "Beckman Coulter",
+    "Cytiva|ge biopharma",
+    "Abcam",
+    "St. Jude Medical|st jude medical",
+    "Alere",
+    "Guidant",
+    "Covidien",
+    "Mazor Robotics",
+    "Zimmer Biomet|biomet",
+    "Wright Medical",
+    "CareFusion",
+    "C. R. Bard|bard|cr bard",
+    "Bausch + Lomb|bausch and lomb",
+    "Salix",
+    "Medco",
+    "Express Scripts",
+    "Caremark",
+    "Omnicare",
+    "Oak Street Health",
+    "Signify Health",
+    "MinuteClinic",
+    "Change Healthcare",
+    "Catamaran",
+    "Hologic",
+    "Exact Sciences",
+    "Grail",
+    "Livongo",
+    "Kidder Peabody",
+    "EF Hutton|e f hutton",
+    "Shearson|shearson lehman",
+    "Alex. Brown|alex brown",
+    "Robertson Stephens",
+    "Montgomery Securities",
+    "Hambrecht & Quist|hambrecht and quist",
+    "Kleinwort Benson",
+    "Hoare Govett",
+    "James Capel",
+    "Smith New Court",
+    "Cazenove",
+    "Dresdner Bank|dresdner",
+    "Postbank",
+    "HypoVereinsbank",
+    "Sal. Oppenheim|sal oppenheim",
+    "BNL|banca nazionale del lavoro",
+    "Fortis",
+    "Paribas",
+    "Credit Lyonnais|crédit lyonnais",
+    "CCF",
+    "Mediobanca",
+    "Banesto",
+    "Banco Popular",
+    "Bankia",
+    "TSB",
+    "Virgin Money",
+    "Co-operative Bank",
+    "Tesco Bank",
+    "Sainsbury's Bank",
+    "Cheltenham & Gloucester|cheltenham and gloucester",
+    "Midland Bank|midland",
+    "Scottish Widows",
+    "Clerical Medical",
+    "Coutts",
+    "Republic National Bank|republic",
+    "Household International|household finance|hfc",
+    "Marine Midland",
+    "Security Pacific",
+    "BankAmerica|bankamerica",
+    "Barnett Banks",
+    "LaSalle Bank|lasalle",
+    "U.S. Trust",
+    "J.P. Morgan & Co.|jp morgan",
+    "Manufacturers Hanover",
+    "National City",
+    "BBVA USA|bbva compass",
+    "Union Bank",
+    "Bank of the West",
+    "SunTrust",
+    "ING Direct",
+    "Riggs Bank",
+    "Signature Bank",
+    "People's United",
+    "TCF",
+    "Comerica",
+    "Cadence Bank",
+    "Synovus",
+    "Golden West",
+    "First Interstate",
+    "Crocker",
+    "Great Western|great western bank",
+    "Providian",
+    "optionsXpress",
+    "Scottrade",
+    "thinkorswim",
+    "Datek",
+    "ShareBuilder",
+    "Eaton Vance",
+    "BGI|barclays global investors|ishares",
+    "Preqin",
+    "Legg Mason",
+    "Franklin Templeton|templeton",
+    "OppenheimerFunds",
+    "Waddell & Reed",
+    "Janus",
+    "Henderson",
+    "Standard Life",
+    "Aberdeen",
+    "M&G",
+    "Gartmore",
+    "Mercury Asset Management",
+    "Cofunds",
+    "Hargreaves Lansdown",
+    "Nutmeg",
+    "Personal Capital",
+    "Finicity",
+    "Vocalink",
+    "Bitstamp",
+    "Deribit",
+    "Poloniex",
+    "Coincheck",
+    "NinjaTrader",
+    "Hidden Road",
+    "Bridge",
+    "Metronome",
+    "Simple|simple bank",
+    "Divvy",
+    "Weebly",
+    "Ingenico",
+    "First Data",
+    "TSYS",
+    "Vantiv",
+    "Heartland|heartland payment systems",
+    "VeriFone",
+    "Nets",
+    "SIX Payment",
+    "Paysafe",
+    "Skrill",
+    "Neteller",
+    "Earthport",
+    "Ebix",
+    "Moneygram",
+    "Envestnet",
+    "Yodlee",
+    "Bankrate",
+    "CBOT|chicago board of trade",
+    "NYMEX",
+    "COMEX",
+    "BATS|bats global markets",
+    "Philadelphia Stock Exchange",
+    "Boston Stock Exchange",
+    "American Stock Exchange|amex exchange",
+    "Archipelago",
+    "Instinet",
+    "INET",
+    "Island ECN",
+    "OMX",
+    "ISE|international securities exchange",
+    "Direct Edge",
+    "Euronext",
+    "LIFFE",
+    "LCH",
+    "Turquoise",
+    "Chi-X",
+    "IPE|international petroleum exchange",
+    "BME",
+    "Oslo Bors|oslo børs",
+    "Athens Stock Exchange",
+    "Irish Stock Exchange",
+    "Adenza",
+    "Calypso",
+    "Interactive Data",
+    "FTSE Russell|russell",
+    "FTSE",
+    "Barra",
+    "RiskMetrics",
+    "SunGard",
+    "DST",
+    "Advent",
+    "Eze",
+    "Charles River",
+    "SNL Financial",
+    "Capital IQ",
+    "Mergent",
+    "Dealogic",
+    "PitchBook",
+    "Mergermarket",
+    "Visible Alpha",
+    "IPREO",
+    "Quandl",
+    "Verafin",
+    "Willis",
+    "Towers Watson|towers perrin",
+    "General Re|gen re",
+    "BNSF|burlington northern",
+    "Lubrizol",
+    "See's Candies|sees candies",
+    "Fruit of the Loom",
+    "NetJets",
+    "Clayton Homes",
+    "Nebraska Furniture Mart",
+    "Borsheims",
+    "Helzberg",
+    "Benjamin Moore",
+    "Johns Manville",
+    "Shaw Industries",
+    "Precision Castparts",
+    "Marmon",
+    "Iscar",
+    "Alleghany",
+    "Pilot Flying J|pilot",
+    "Van Tuyl",
+    "Business Wire",
+    "Pampered Chef",
+    "Justin Brands",
+    "Brooks|brooks sports",
+    "Garan",
+    "Acme Brick",
+    "MidAmerican Energy",
+    "PacifiCorp",
+    "Nevada Energy|nv energy",
+    "OxyChem",
+    "Conrail",
+    "Santa Fe Railroad|santa fe|atchison topeka and santa fe",
+    "Southern Pacific",
+    "Kansas City Southern",
+    "Illinois Central",
+    "Florida East Coast",
+    "TNT",
+    "TNT Express",
+    "Airborne Express",
+    "Kinko's|kinkos",
+    "Mail Boxes Etc",
+    "Flying Tiger",
+    "Emery",
+    "Coyote Logistics",
+    "Con-way",
+    "APL",
+    "P&O|p and o",
+    "CP Ships",
+    "Sealand",
+    "Safmarine",
+    "Hamburg Sud|hamburg süd",
+    "Yodel",
+    "Hermes UK|evri",
+    "Starwood",
+    "Westin",
+    "Waldorf Astoria",
+    "Le Meridien",
+    "Kimpton",
+    "InterContinental",
+    "Fairmont",
+    "Raffles",
+    "Swissotel",
+    "Movenpick",
+    "La Quinta",
+    "Ramada",
+    "Days Inn",
+    "Motel 6",
+    "Caesars|caesars entertainment",
+    "Mirage|mirage resorts",
+    "Mandalay",
+    "Cosmopolitan",
+    "Coral",
+    "Betfair",
+    "Sky Betting and Gaming|sky bet",
+    "PokerStars|stars group",
+    "Full Tilt",
+    "Bwin",
+    "PartyGaming",
+    "Barstool Sports|barstool",
+    "Golden Nugget",
+    "Center Parcs",
+    "Butlin's|butlins",
+    "Alton Towers|tussauds",
+    "Madame Tussauds",
+    "SeaWorld",
+    "Six Flags",
+    "Legoland",
+    "Thomas Cook",
+    "First Choice",
+    "Lastminute.com|lastminute",
+    "Hotels.com",
+    "Hotwire",
+    "Trivago",
+    "Hostelworld",
+    "HotelTonight|hotel tonight",
+    "Luxury Retreats",
+    "Rentalcars.com",
+    "Qunar",
+    "Uber China",
+    "Hailo",
+    "MyTaxi",
+    "Jump|jump bikes",
+    "Motivate|citi bike",
+    "Spin",
+    "Foodpanda",
+    "Menulog",
+    "Hungryhouse",
+    "Eat24",
+    "Foodler",
+    "Whisk",
+    "Shipt",
+    "Peapod",
+    "FreshDirect",
+    "Blue Apron",
+    "Freshly",
+    "Home Chef",
+    "Plated",
+    "Green Chef",
+    "Graze",
+    "Abel & Cole|abel and cole",
+    "Milk & More",
+    "Redfin",
+    "StreetEasy",
+    "HotPads",
+    "Realtor.com|move inc",
+    "Foxtons",
+    "Mr. Cooper|mr cooper",
+    "Caliber Home Loans",
+    "Coldwell Banker",
+    "Century 21",
+    "Anywhere Real Estate|anywhere|realogy",
+    "Knotel",
+    "Trammell Crow",
+    "Equity Office Properties|equity office",
+    "Archstone",
+    "Hudson's Bay|hudsons bay",
+    "Zellers",
+    "Eaton's",
+    "Shaw Communications|shaw",
+    "Corel",
+    "Alstom Power|alstom",
+    "Westinghouse",
+    "RCA",
+    "Bucyrus",
+    "Case|case corporation|case ih",
+    "New Holland",
+    "Massey Ferguson",
+    "Fendt",
+    "Wirtgen",
+    "Trane",
+    "American Standard",
+    "York International",
+    "Carrier",
+    "Otis",
+    "Maytag",
+    "Indesit",
+    "Hotpoint",
+    "GE Appliances",
+    "Dirt Devil",
+    "Sunbeam",
+    "Mr. Coffee",
+    "Crock-Pot",
+    "Rubbermaid",
+    "Yankee Candle",
+    "Craftsman",
+    "Milwaukee Tool",
+    "Ryobi",
+    "Kuka",
+    "Gardner Denver",
+    "Tupperware",
+    "Pyrex",
+    "Le Creuset",
+    "Wedgwood",
+    "Waterford|waterford crystal",
+    "Royal Doulton",
+    "Simmons",
+    "Mattress Firm",
+    "Sealy",
+    "Dreams",
+    "Casper",
+    "Singer",
+    "Minolta",
+    "Ilford",
+    "Sylvania",
+    "Osram",
+    "Grundig",
+    "Telefunken",
+    "Blaupunkt",
+    "Sharp",
+    "Sanyo",
+    "Aiwa",
+    "JVC",
+    "Marantz",
+    "Denon",
+    "Boston Acoustics",
+    "Bowers & Wilkins|bowers and wilkins",
+    "Skullcandy",
+    "Jaybird",
+    "Ultimate Ears",
+    "Blue Microphones",
+    "Astro Gaming",
+    "SteelSeries",
+    "HyperX",
+    "Elgato",
+    "Origin PC",
+    "VoodooPC",
+    "ThinkPad|ibm pc|ibm pc business",
+    "Gateway",
+    "Packard Bell",
+    "eMachines",
+    "Commodore",
+    "Amiga",
+    "Sinclair",
+    "Acorn",
+    "Psion",
+    "Handspring",
+    "Alcatel-Lucent|lucent|alcatel",
+    "Bell Labs",
+    "Withings",
+    "Tile",
+    "August Home",
+    "SmartThings",
+    "Viv",
+    "Loopay|looppay",
+    "Joyent",
+    "Revolv"
+  ],
+  "ambiguous": [],
+  "notes": "Open list of well known completed takeovers, including buyouts and brands that were once companies; pending deals left out. Jackpot checked: https://techcrunch.com/2015/04/15/ninebot-segways-into-the-future and https://www.industryweek.com/intellectual-property/china-copycat-ninebot-buys-segway Edge is one point over the usual band because many takeovers are well known to practitioners only. A second reviewer widened the tail to about two thousand names from general deal knowledge (checked by search: Kenvue, Electronic Arts and Warner Bros. Discovery all closed in 2026). Purchases of a controlling stake or of the brand count."
+}

@@ -1,0 +1,1337 @@
+{
+  "id": "professional-firm",
+  "slot": 2,
+  "text": "Name an accounting, consulting or law firm.",
+  "label": "Professional firm",
+  "category": "Services",
+  "scope": "Accountancy, audit, consulting and law firms anywhere, past or present.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 150,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "llp",
+      "consulting",
+      "consultants",
+      "consulting group",
+      "and company",
+      "and co",
+      "company",
+      "co",
+      "partners",
+      "law",
+      "law firm",
+      "group",
+      "{legal}"
+    ]
+  },
+  "sources": [
+    "https://www.accountingtoday.com/2026-the-top-100-firms-and-regional-leaders",
+    "https://www.abajournal.com/news/article/am-law-100s-gross-revenue-rankings-show-minor-shifts"
+  ],
+  "answers": [
+    {
+      "display": "Deloitte",
+      "aliases": [
+        "deloitte touche",
+        "dtt",
+        "deloitte and touche",
+        "touche ross",
+        "deloitte touche tohmatsu",
+        "monitor deloitte"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "PwC",
+      "aliases": [
+        "pricewaterhousecoopers",
+        "price waterhouse coopers",
+        "price waterhouse",
+        "pricewaterhouse",
+        "coopers and lybrand",
+        "coopers"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "EY",
+      "aliases": ["ernst and young", "ernst young", "earnst and young", "ernst and whinney", "arthur young"],
+      "tier": "consensus"
+    },
+    {
+      "display": "KPMG",
+      "aliases": ["kpgm", "peat marwick", "kpmg peat marwick"],
+      "tier": "consensus"
+    },
+    {
+      "display": "McKinsey",
+      "aliases": ["mckinsey and company", "mck", "mckinzie"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Boston Consulting Group",
+      "aliases": ["bcg", "boston consulting", "boston consultancy group"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bain",
+      "aliases": ["bain and company"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Accenture",
+      "aliases": ["andersen consulting"],
+      "tier": "consensus"
+    },
+    {
+      "display": "BDO",
+      "aliases": ["binder dijker otte"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Grant Thornton",
+      "aliases": ["grant thorton"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Arthur Andersen",
+      "aliases": ["andersen"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Kirkland & Ellis",
+      "aliases": ["kirkland", "kirkland and ellis"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Booz Allen Hamilton",
+      "aliases": ["booz allen", "booz"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oliver Wyman",
+      "aliases": ["wyman"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kearney",
+      "aliases": ["at kearney", "a t kearney"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Roland Berger",
+      "tier": "offindex"
+    },
+    {
+      "display": "RSM",
+      "aliases": ["rsm us", "mcgladrey"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Forvis Mazars",
+      "aliases": ["mazars", "forvis", "bkd", "dhg", "dixon hughes goodman"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crowe",
+      "aliases": ["crowe horwath"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Baker McKenzie",
+      "tier": "offindex"
+    },
+    {
+      "display": "Latham & Watkins",
+      "aliases": ["latham"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Skadden",
+      "aliases": ["skadden arps", "skadden arps slate meagher and flom"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Clifford Chance",
+      "tier": "offindex"
+    },
+    {
+      "display": "Linklaters",
+      "tier": "offindex"
+    },
+    {
+      "display": "A&O Shearman",
+      "aliases": ["allen and overy", "a and o", "ao shearman", "shearman and sterling", "shearman", "allen overy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Freshfields",
+      "aliases": ["freshfields bruckhaus deringer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "DLA Piper",
+      "aliases": ["dla"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Slaughter and May",
+      "aliases": ["slaughter", "slaughters"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sullivan & Cromwell",
+      "aliases": ["sullcrom"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wachtell",
+      "aliases": ["wachtell lipton", "wlrk", "wachtell lipton rosen and katz"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cravath",
+      "aliases": ["cravath swaine and moore"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mossack Fonseca",
+      "aliases": ["mossack"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Capgemini",
+      "aliases": ["cap gemini", "capgemini invent"],
+      "tier": "offindex"
+    },
+    {
+      "display": "L.E.K. Consulting",
+      "aliases": ["lek"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Strategy&",
+      "aliases": ["strategy and", "booz and company"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gibson Dunn",
+      "aliases": ["gibson dunn and crutcher", "gibson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "White & Case",
+      "tier": "offindex"
+    },
+    {
+      "display": "Jones Day",
+      "tier": "offindex"
+    },
+    {
+      "display": "Gartner",
+      "tier": "offindex"
+    },
+    {
+      "display": "FTI Consulting",
+      "aliases": ["fti"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Willis Towers Watson",
+      "aliases": ["wtw", "towers watson", "towers perrin", "watson wyatt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alvarez & Marsal",
+      "aliases": ["a and m", "alvarez"],
+      "tier": "edge"
+    },
+    {
+      "display": "TCS Consulting",
+      "aliases": ["tata consultancy services", "tcs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infosys Consulting",
+      "aliases": ["infosys"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cognizant",
+      "tier": "edge"
+    },
+    {
+      "display": "IBM Consulting",
+      "aliases": ["ibm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CGI",
+      "tier": "edge"
+    },
+    {
+      "display": "Gallup",
+      "tier": "edge"
+    },
+    {
+      "display": "AlixPartners",
+      "aliases": ["alix partners"],
+      "tier": "edge"
+    },
+    {
+      "display": "ZS Associates",
+      "aliases": ["zs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Simon-Kucher",
+      "aliases": ["simon kucher"],
+      "tier": "edge"
+    },
+    {
+      "display": "OC&C",
+      "aliases": ["oc and c"],
+      "tier": "edge"
+    },
+    {
+      "display": "Charles River Associates",
+      "aliases": ["cra"],
+      "tier": "edge"
+    },
+    {
+      "display": "Analysis Group",
+      "tier": "edge"
+    },
+    {
+      "display": "Cornerstone Research",
+      "aliases": ["cornerstone"],
+      "tier": "edge"
+    },
+    {
+      "display": "NERA",
+      "aliases": ["nera economic consulting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Huron",
+      "tier": "edge"
+    },
+    {
+      "display": "West Monroe",
+      "tier": "edge"
+    },
+    {
+      "display": "Slalom",
+      "tier": "edge"
+    },
+    {
+      "display": "Protiviti",
+      "tier": "edge"
+    },
+    {
+      "display": "PA Consulting",
+      "aliases": ["pa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kroll",
+      "aliases": ["duff and phelps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Guidehouse",
+      "aliases": ["navigant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mercer",
+      "tier": "offindex"
+    },
+    {
+      "display": "Aon",
+      "tier": "offindex"
+    },
+    {
+      "display": "Korn Ferry",
+      "tier": "edge"
+    },
+    {
+      "display": "CohnReznick",
+      "aliases": ["cohn reznick"],
+      "tier": "edge"
+    },
+    {
+      "display": "Baker Tilly",
+      "tier": "edge"
+    },
+    {
+      "display": "Moss Adams",
+      "tier": "edge"
+    },
+    {
+      "display": "CBIZ",
+      "aliases": ["marcum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plante Moran",
+      "tier": "edge"
+    },
+    {
+      "display": "Moore",
+      "aliases": ["moore stephens", "moore global"],
+      "tier": "edge"
+    },
+    {
+      "display": "HLB",
+      "tier": "edge"
+    },
+    {
+      "display": "Nexia",
+      "tier": "edge"
+    },
+    {
+      "display": "UHY",
+      "aliases": ["UHY Hacker Young", "hacker young"],
+      "tier": "edge"
+    },
+    {
+      "display": "PKF",
+      "tier": "edge"
+    },
+    {
+      "display": "Davis Polk",
+      "aliases": ["davis polk and wardwell"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Simpson Thacher",
+      "aliases": ["simpson thacher and bartlett", "stb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Paul Weiss",
+      "aliases": ["paul weiss rifkind wharton and garrison"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sidley Austin",
+      "aliases": ["sidley"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ropes & Gray",
+      "aliases": ["ropes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Goodwin",
+      "aliases": ["goodwin procter"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cooley",
+      "tier": "edge"
+    },
+    {
+      "display": "Morgan Lewis",
+      "aliases": ["morgan lewis and bockius"],
+      "tier": "edge"
+    },
+    {
+      "display": "Weil Gotshal",
+      "aliases": ["weil", "weil gotshal and manges"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quinn Emanuel",
+      "aliases": ["quinn emanuel urquhart and sullivan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hogan Lovells",
+      "aliases": ["hogan and hartson", "lovells", "hogan lovells cadwalader", "hogan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Norton Rose Fulbright",
+      "aliases": ["norton rose"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CMS",
+      "aliases": ["cms cameron mckenna", "cameron mckenna"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dentons",
+      "tier": "offindex"
+    },
+    {
+      "display": "Greenberg Traurig",
+      "aliases": ["greenberg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mayer Brown",
+      "tier": "edge"
+    },
+    {
+      "display": "Orrick",
+      "tier": "edge"
+    },
+    {
+      "display": "Paul Hastings",
+      "tier": "edge"
+    },
+    {
+      "display": "Milbank",
+      "tier": "edge"
+    },
+    {
+      "display": "Cleary Gottlieb",
+      "aliases": ["cleary", "cleary gottlieb steen and hamilton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Debevoise & Plimpton",
+      "aliases": ["debevoise"],
+      "tier": "edge"
+    },
+    {
+      "display": "Covington",
+      "aliases": ["covington and burling"],
+      "tier": "edge"
+    },
+    {
+      "display": "WilmerHale",
+      "aliases": ["wilmer hale"],
+      "tier": "edge"
+    },
+    {
+      "display": "O'Melveny",
+      "aliases": ["omelveny and myers"],
+      "tier": "edge"
+    },
+    {
+      "display": "King & Spalding",
+      "tier": "edge"
+    },
+    {
+      "display": "Proskauer",
+      "aliases": ["proskauer rose"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fried Frank",
+      "aliases": ["fried frank harris shriver and jacobson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Willkie",
+      "aliases": ["willkie farr and gallagher"],
+      "tier": "edge"
+    },
+    {
+      "display": "Akin",
+      "aliases": ["akin gump"],
+      "tier": "edge"
+    },
+    {
+      "display": "K&L Gates",
+      "aliases": ["kl gates"],
+      "tier": "edge"
+    },
+    {
+      "display": "Holland & Knight",
+      "tier": "edge"
+    },
+    {
+      "display": "Reed Smith",
+      "tier": "edge"
+    },
+    {
+      "display": "Winston & Strawn",
+      "aliases": ["winston", "winston taylor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Perkins Coie",
+      "tier": "edge"
+    },
+    {
+      "display": "Wilson Sonsini",
+      "aliases": ["wsgr", "wilson sonsini goodrich and rosati"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boies Schiller Flexner",
+      "aliases": ["boies schiller", "bsf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Herbert Smith Freehills Kramer",
+      "aliases": ["herbert smith", "herbert smith freehills", "hsf", "kramer levin", "hsf kramer", "freehills"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ashurst",
+      "aliases": ["ashurst perkins coie"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eversheds Sutherland",
+      "aliases": ["eversheds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pinsent Masons",
+      "aliases": ["pinsents"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bird & Bird",
+      "tier": "edge"
+    },
+    {
+      "display": "Simmons & Simmons",
+      "tier": "edge"
+    },
+    {
+      "display": "Taylor Wessing",
+      "tier": "edge"
+    },
+    {
+      "display": "Travers Smith",
+      "tier": "edge"
+    },
+    {
+      "display": "Macfarlanes",
+      "tier": "edge"
+    },
+    {
+      "display": "Ince",
+      "tier": "edge"
+    },
+    {
+      "display": "Irwin Mitchell",
+      "tier": "edge"
+    },
+    {
+      "display": "Maples",
+      "aliases": ["maples group", "maples and calder"],
+      "tier": "edge"
+    },
+    {
+      "display": "Appleby",
+      "tier": "edge"
+    },
+    {
+      "display": "Walkers",
+      "tier": "edge"
+    },
+    {
+      "display": "Ogier",
+      "tier": "edge"
+    },
+    {
+      "display": "King & Wood Mallesons",
+      "aliases": ["kwm"],
+      "tier": "edge"
+    },
+    {
+      "display": "MinterEllison",
+      "aliases": ["minter ellison"],
+      "tier": "edge"
+    },
+    {
+      "display": "Allens",
+      "tier": "edge"
+    },
+    {
+      "display": "Clayton Utz",
+      "tier": "edge"
+    },
+    {
+      "display": "Gilbert + Tobin",
+      "aliases": ["gilbert and tobin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yingke",
+      "tier": "edge"
+    },
+    {
+      "display": "Dacheng",
+      "tier": "edge"
+    },
+    {
+      "display": "Morgan & Morgan",
+      "aliases": ["morgan and morgan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cellino & Barnes",
+      "aliases": ["cellino and barnes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arthur D. Little",
+      "aliases": ["adl", "a d little"],
+      "tier": "fattail",
+      "fact": "In 1921 Arthur D. Little chemists made two silk purses from sows' ears, just to beat the proverb."
+    },
+    {
+      "display": "Monitor Group",
+      "aliases": ["monitor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parthenon",
+      "aliases": ["parthenon group", "ey parthenon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Milliman",
+      "tier": "edge"
+    },
+    {
+      "display": "Forrester",
+      "tier": "edge"
+    },
+    {
+      "display": "IDC",
+      "tier": "edge"
+    },
+    {
+      "display": "Sapient",
+      "aliases": ["publicis sapient"],
+      "tier": "edge"
+    },
+    {
+      "display": "BearingPoint",
+      "aliases": ["bearing point"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wavestone",
+      "tier": "edge"
+    },
+    {
+      "display": "Atos",
+      "tier": "edge"
+    },
+    {
+      "display": "IQVIA",
+      "aliases": ["quintiles"],
+      "tier": "edge"
+    },
+    {
+      "display": "Teneo",
+      "tier": "edge"
+    },
+    {
+      "display": "Gerson Lehrman Group",
+      "aliases": ["glg"],
+      "tier": "edge"
+    },
+    {
+      "display": "CliftonLarsonAllen",
+      "aliases": ["cla"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dewey & LeBoeuf",
+      "aliases": ["dewey", "dewey and leboeuf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cadwalader",
+      "aliases": ["cadwalader wickersham and taft"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dechert",
+      "tier": "edge"
+    },
+    {
+      "display": "Baker Botts",
+      "tier": "edge"
+    },
+    {
+      "display": "Vinson & Elkins",
+      "aliases": ["v and e", "vinson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foley & Lardner",
+      "aliases": ["foley"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bryan Cave",
+      "aliases": ["bryan cave leighton paisner", "bclp", "berwin leighton paisner"],
+      "tier": "edge"
+    },
+    {
+      "display": "Squire Patton Boggs",
+      "aliases": ["squire sanders", "patton boggs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arnold & Porter",
+      "tier": "edge"
+    },
+    {
+      "display": "Morrison Foerster",
+      "aliases": ["mofo", "morrison and foerster"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fenwick",
+      "aliases": ["fenwick and west"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leigh Day",
+      "tier": "edge"
+    },
+    {
+      "display": "Mishcon de Reya",
+      "aliases": ["mishcon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carter-Ruck",
+      "aliases": ["carter ruck"],
+      "tier": "edge"
+    },
+    {
+      "display": "Withers",
+      "aliases": ["withersworldwide"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clyde & Co",
+      "aliases": ["clyde"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kennedys",
+      "tier": "edge"
+    },
+    {
+      "display": "DWF",
+      "tier": "edge"
+    },
+    {
+      "display": "Gowling WLG",
+      "aliases": ["gowlings", "gowling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Addleshaw Goddard",
+      "aliases": ["addleshaw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Osborne Clarke",
+      "tier": "edge"
+    },
+    {
+      "display": "Fieldfisher",
+      "tier": "edge"
+    },
+    {
+      "display": "Shoosmiths",
+      "tier": "edge"
+    },
+    {
+      "display": "H&R Block",
+      "aliases": ["h and r block", "hr block"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Marsh McLennan",
+      "aliases": ["marsh", "marsh and mclennan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jackson Hewitt",
+      "tier": "edge"
+    },
+    {
+      "display": "Wipro",
+      "tier": "edge"
+    },
+    {
+      "display": "HCLTech",
+      "aliases": ["hcl"],
+      "tier": "edge"
+    },
+    {
+      "display": "DXC",
+      "aliases": ["dxc technology"],
+      "tier": "edge"
+    },
+    {
+      "display": "NTT Data",
+      "tier": "edge"
+    },
+    {
+      "display": "EPAM",
+      "aliases": ["epam systems"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thoughtworks",
+      "tier": "edge"
+    },
+    {
+      "display": "Slater and Gordon",
+      "aliases": ["slaters"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jacoby & Meyers",
+      "tier": "edge"
+    },
+    {
+      "display": "Jenner & Block",
+      "aliases": ["jenner"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rose Law Firm",
+      "tier": "edge"
+    },
+    {
+      "display": "Arup",
+      "tier": "edge"
+    },
+    {
+      "display": "WSP",
+      "tier": "edge"
+    },
+    {
+      "display": "AtkinsRéalis",
+      "aliases": ["atkins", "snc lavalin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mott MacDonald",
+      "tier": "edge"
+    },
+    {
+      "display": "AECOM",
+      "tier": "edge"
+    },
+    {
+      "display": "Jacobs",
+      "aliases": ["jacobs engineering"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bridgespan",
+      "tier": "edge"
+    },
+    {
+      "display": "Dalberg",
+      "tier": "edge"
+    },
+    {
+      "display": "IDEO",
+      "tier": "edge"
+    },
+    {
+      "display": "Innosight",
+      "tier": "edge"
+    },
+    {
+      "display": "Capco",
+      "tier": "edge"
+    },
+    {
+      "display": "Baringa",
+      "tier": "edge"
+    },
+    {
+      "display": "Begbies Traynor",
+      "aliases": ["begbies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barnett Waddingham",
+      "tier": "edge"
+    },
+    {
+      "display": "Womble Bond Dickinson",
+      "aliases": ["womble"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liberty Tax",
+      "tier": "edge"
+    },
+    {
+      "display": "Fragomen",
+      "tier": "edge"
+    },
+    {
+      "display": "Milberg",
+      "tier": "edge"
+    },
+    {
+      "display": "Motley Rice",
+      "tier": "edge"
+    },
+    {
+      "display": "TLT",
+      "tier": "edge"
+    },
+    {
+      "display": "Mills & Reeve",
+      "tier": "edge"
+    },
+    {
+      "display": "Hill Dickinson",
+      "tier": "edge"
+    },
+    {
+      "display": "Corrs Chambers Westgarth",
+      "aliases": ["corrs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Allen & Gledhill",
+      "tier": "edge"
+    },
+    {
+      "display": "Elixirr",
+      "tier": "edge"
+    },
+    {
+      "display": "Nixon Peabody",
+      "tier": "edge"
+    },
+    {
+      "display": "Barnes & Thornburg",
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Marakon",
+    "Stern Stewart",
+    "Kepner-Tregoe",
+    "Hay Group",
+    "Sia Partners|sia",
+    "Eight Advisory",
+    "Kea & Company|kea",
+    "Horvath",
+    "Q Perior",
+    "Sopra Steria",
+    "Avanade",
+    "North Highland",
+    "Point B",
+    "Credera",
+    "Exponent",
+    "Ankura",
+    "StoneTurn",
+    "Berkeley Research Group|brg",
+    "Compass Lexecon",
+    "Brattle|brattle group",
+    "Frontier Economics",
+    "Oxera",
+    "Putnam Associates|putnam",
+    "ClearView Healthcare|clearview",
+    "Chartis",
+    "Vivaldi",
+    "Brunswick",
+    "Hackett|hackett group",
+    "Guidepoint",
+    "AlphaSights",
+    "Third Bridge",
+    "Smith & Williamson|evelyn partners",
+    "Saffery|saffery champness",
+    "Haysmacintyre",
+    "MHA|macintyre hudson",
+    "Azets",
+    "Blick Rothenberg",
+    "Buzzacott",
+    "Kingston Smith",
+    "Menzies",
+    "Price Bailey",
+    "Armanino",
+    "EisnerAmper|eisner amper",
+    "Wipfli",
+    "Citrin Cooperman",
+    "Friedman",
+    "Anchin",
+    "Marks Paneth",
+    "Cherry Bekaert",
+    "Elliott Davis",
+    "Withum",
+    "Berkowitz Pollack Brant",
+    "Kreston",
+    "Russell Bedford",
+    "Ryan",
+    "Andersen Global|andersen tax|wtas",
+    "ShineWing",
+    "Pan-China",
+    "S.R. Batliboi|batliboi",
+    "BSR",
+    "Walker Chandiok",
+    "Lodha",
+    "Heller Ehrman",
+    "Brobeck",
+    "Howrey",
+    "Bingham McCutchen|bingham",
+    "Thacher Proffitt",
+    "Coudert Brothers|coudert",
+    "Stroock",
+    "Cahill Gordon|cahill",
+    "Schulte Roth & Zabel|schulte",
+    "Baker Hostetler|bakerhostetler",
+    "Bracewell",
+    "Haynes Boone|haynes and boone",
+    "Foley Hoag",
+    "McDermott Will & Schulte|mcdermott|mcdermott will and emery",
+    "Katten|katten muchin",
+    "Seyfarth|seyfarth shaw",
+    "Littler|littler mendelson",
+    "Ogletree|ogletree deakins",
+    "Fish & Richardson",
+    "Finnegan",
+    "Kilpatrick|kilpatrick townsend",
+    "Alston & Bird|alston",
+    "Troutman Pepper|troutman|pepper hamilton|troutman pepper locke",
+    "Ballard Spahr",
+    "Blank Rome",
+    "Duane Morris",
+    "Fox Rothschild",
+    "Cozen O'Connor|cozen",
+    "Gordon Rees",
+    "Lewis Brisbois",
+    "Jackson Lewis",
+    "Polsinelli",
+    "Husch Blackwell",
+    "Locke Lord",
+    "Venable",
+    "Steptoe|steptoe and johnson",
+    "Crowell & Moring|crowell",
+    "Hunton|hunton andrews kurth",
+    "McGuireWoods|mcguire woods",
+    "Sheppard Mullin",
+    "Manatt",
+    "Loeb & Loeb",
+    "Pillsbury",
+    "Gunderson Dettmer|gunderson",
+    "Irell & Manella|irell",
+    "Munger Tolles|munger tolles and olson",
+    "Susman Godfrey|susman",
+    "Kellogg Hansen",
+    "Williams & Connolly",
+    "Bartlit Beck",
+    "Selendy Gay",
+    "Kasowitz|kasowitz benson torres",
+    "Hagens Berman",
+    "Robbins Geller",
+    "Bernstein Litowitz|blbg",
+    "Labaton",
+    "Pomerantz",
+    "Levi & Korsinsky",
+    "Rosen Law",
+    "Schillings",
+    "Farrer|farrer and co",
+    "Charles Russell Speechlys|charles russell",
+    "Stephenson Harwood",
+    "Watson Farley & Williams|wfw",
+    "Holman Fenwick Willan|hfw",
+    "Burges Salmon",
+    "Trowers & Hamlins|trowers",
+    "Olswang",
+    "Nabarro",
+    "SJ Berwin",
+    "Wragge",
+    "Cuatrecasas",
+    "Garrigues",
+    "Uria Menendez|uria",
+    "Gleiss Lutz",
+    "Hengeler Mueller|hengeler",
+    "Noerr",
+    "De Brauw",
+    "Loyens & Loeff|loyens",
+    "Stibbe",
+    "Houthoff",
+    "Gide|gide loyrette nouel",
+    "Bredin Prat",
+    "Chiomenti",
+    "BonelliErede",
+    "Mannheimer Swartling",
+    "Schoenherr",
+    "Bar & Karrer",
+    "Lenz & Staehelin",
+    "Homburger",
+    "A&L Goodbody",
+    "Arthur Cox",
+    "Matheson",
+    "McCann FitzGerald",
+    "Blakes|blake cassels and graydon",
+    "McCarthy Tetrault",
+    "Osler",
+    "Torys",
+    "Stikeman Elliott|stikeman",
+    "Davies Ward",
+    "Fasken",
+    "Bennett Jones",
+    "Nishimura & Asahi|nishimura",
+    "Mori Hamada",
+    "Anderson Mori & Tomotsune",
+    "Kim & Chang",
+    "Lee & Ko",
+    "Zhong Lun",
+    "JunHe",
+    "Fangda",
+    "Han Kun",
+    "AZB",
+    "Cyril Amarchand Mangaldas|cyril amarchand|amarchand",
+    "Shardul Amarchand Mangaldas|shardul amarchand",
+    "Khaitan|khaitan and co",
+    "Trilegal",
+    "Mattos Filho",
+    "Pinheiro Neto",
+    "Bowmans",
+    "Webber Wentzel",
+    "ENS|ensafrica",
+    "Al Tamimi",
+    "Conyers",
+    "Carey Olsen",
+    "Mourant",
+    "Harneys",
+    "TaxAssist Accountants|taxassist",
+    "Interpath",
+    "Quantuma",
+    "Johnston Carmichael",
+    "Larking Gowen",
+    "Dixon Wilson",
+    "LTIMindtree|mindtree",
+    "Tech Mahindra",
+    "FSG",
+    "Prophet",
+    "Lippincott",
+    "Hymans Robertson",
+    "Lane Clark & Peacock|lcp",
+    "Segal",
+    "Buck|buck consultants",
+    "Newton Europe",
+    "Eden McCallum",
+    "Partners in Performance",
+    "Nous Group|nous",
+    "Scyne|scyne advisory",
+    "ghSMART",
+    "Trinity Life Sciences",
+    "Health Advances",
+    "Bates White",
+    "Secretariat",
+    "Weitz & Luxenberg",
+    "Hall & Wilcox",
+    "Lander & Rogers",
+    "Maurice Blackburn",
+    "Russell McVeagh",
+    "Bell Gully",
+    "Chapman Tripp",
+    "Mason Hayes & Curran",
+    "William Fry",
+    "Shepherd and Wedderburn",
+    "Brodies",
+    "Burness Paull",
+    "Dickson Minto",
+    "Weightmans",
+    "Bevan Brittan",
+    "Keoghs",
+    "Fletchers",
+    "Thompsons",
+    "Penningtons Manches Cooper|penningtons",
+    "Russell-Cooke",
+    "Bates Wells",
+    "Bindmans",
+    "Harbottle & Lewis",
+    "Payne Hicks Beach",
+    "Boodle Hatfield",
+    "Howard Kennedy",
+    "Fladgate",
+    "Forsters",
+    "Collyer Bristow",
+    "Freeths",
+    "Gateley",
+    "Knights",
+    "Browne Jacobson",
+    "Faegre Drinker|faegre",
+    "Dorsey & Whitney|dorsey",
+    "Thompson Hine",
+    "Frost Brown Todd",
+    "Akerman",
+    "Carlton Fields",
+    "Buchanan Ingersoll & Rooney|buchanan ingersoll",
+    "Dickinson Wright",
+    "Dykema",
+    "Stinson",
+    "Saul Ewing",
+    "Holland & Hart",
+    "Davis Wright Tremaine|davis wright",
+    "Stoel Rives",
+    "Nelson Mullins",
+    "Bass Berry & Sims|bass berry",
+    "Spencer Fane",
+    "Lowenstein Sandler|lowenstein",
+    "Patterson Belknap",
+    "Hughes Hubbard & Reed|hughes hubbard",
+    "Curtis Mallet-Prevost|curtis",
+    "Kelley Drye",
+    "Wiley Rein|wiley",
+    "Axinn",
+    "Elias Law Group",
+    "Wolf Theiss",
+    "J Sagar Associates|jsa",
+    "Luthra",
+    "Global Law Office",
+    "Jingtian & Gongcheng|jingtian",
+    "TMI Associates|tmi",
+    "Nagashima Ohno & Tsunematsu|nagashima",
+    "Bae Kim & Lee|bkl",
+    "Yulchon",
+    "Shin & Kim",
+    "Machado Meyer",
+    "Rajah & Tann",
+    "WongPartnership",
+    "Drew & Napier",
+    "Heuking",
+    "Luther",
+    "Lathrop GPM",
+    "Kirton McConkie",
+    "Quarles & Brady|quarles",
+    "Robinson & Cole",
+    "Day Pitney",
+    "Goulston & Storrs",
+    "Mintz|mintz levin",
+    "Choate|choate hall and stewart",
+    "Edelson",
+    "Lieff Cabraser",
+    "Cohen Milstein",
+    "Sullivan & Worcester",
+    "Allen Matkins"
+  ],
+  "ambiguous": [
+    {
+      "text": "morgan",
+      "answers": ["morgan-lewis", "morgan-and-morgan"]
+    },
+    {
+      "text": "baker",
+      "answers": ["baker-mckenzie", "baker-tilly", "baker-botts", "baker-hostetler"]
+    }
+  ],
+  "notes": "Open list from editors' knowledge; tiers follow fame. Fictional firms are left out. Fat Tail sources: https://libraries.mit.edu/news/archives-exhibits-report/1192 and https://alum.mit.edu/node/2453 Near-neighbour warnings are distinct real firms whose exact forms all match."
+}

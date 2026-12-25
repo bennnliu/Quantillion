@@ -1,0 +1,2278 @@
+{
+  "id": "corporate-action",
+  "slot": 4,
+  "text": "Name something a company can do that moves its stock.",
+  "label": "Corporate action",
+  "category": "Companies",
+  "scope": "Any deal, decision or announcement by a company that investors react to.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 80,
+  "strip": {
+    "prefix": [
+      "a",
+      "an",
+      "company",
+      "announce",
+      "announcing",
+      "announces",
+      "declare",
+      "declaring",
+      "do",
+      "doing",
+      "make",
+      "have",
+      "get",
+      "conduct",
+      "report",
+      "announce a",
+      "announce an",
+      "announcing a",
+      "announcing an",
+      "announces a",
+      "announces an",
+      "declare a",
+      "declare an",
+      "declaring a",
+      "declaring an",
+      "do a",
+      "do an",
+      "doing a",
+      "doing an",
+      "make a",
+      "make an",
+      "have a",
+      "have an",
+      "get a",
+      "get an",
+      "conduct a",
+      "conduct an",
+      "report a",
+      "report an"
+    ],
+    "suffix": ["announcement", "news"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Corporate_action",
+    "https://www.interactivebrokers.com/campus/trading-lessons/types-of-corporate-action/",
+    "https://www.fidelity.com/glossary/corporate-actions-glossary"
+  ],
+  "answers": [
+    {
+      "display": "Stock split",
+      "aliases": [
+        "split its stock",
+        "split",
+        "share split",
+        "forward split",
+        "split shares",
+        "split stock",
+        "splitting its stock",
+        "splitting stock",
+        "splitting shares"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pay a dividend",
+      "aliases": [
+        "dividend",
+        "dividends",
+        "issue dividends",
+        "issue a dividend",
+        "cash dividend",
+        "start paying dividends",
+        "initiate a dividend",
+        "declare a dividend",
+        "pay dividends",
+        "dividend payment",
+        "paying a dividend",
+        "Pay dividend",
+        "paying dividend",
+        "issuing dividends",
+        "issuing a dividend",
+        "issue dividend",
+        "issuing dividend",
+        "starting paying dividends",
+        "initiating a dividend",
+        "initiate dividend",
+        "initiating dividend",
+        "declaring a dividend",
+        "declare dividend",
+        "declaring dividend",
+        "paying dividends"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Share buyback",
+      "aliases": [
+        "buyback",
+        "stock buyback",
+        "share repurchase",
+        "buy back shares",
+        "repurchase shares",
+        "buybacks",
+        "repurchase",
+        "buy back stock",
+        "stock repurchase",
+        "buyback program",
+        "buy its own stock",
+        "buy shares",
+        "buy back its shares",
+        "buy its own shares",
+        "buy back its own shares",
+        "buy back its stock",
+        "buying back shares",
+        "buying back stock",
+        "buying its own stock",
+        "buy own stock",
+        "buying own stock",
+        "buying shares",
+        "buying back its shares",
+        "buying its own shares",
+        "buy own shares",
+        "buying own shares",
+        "buying back its own shares",
+        "buy back own shares",
+        "buying back own shares",
+        "buying back its stock"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Report earnings",
+      "aliases": [
+        "earnings",
+        "earnings report",
+        "quarterly earnings",
+        "quarterly report",
+        "quarterly results",
+        "release earnings",
+        "financial results",
+        "results",
+        "earnings release",
+        "report results",
+        "earnings call",
+        "quarterly earnings report",
+        "reporting earnings",
+        "releasing earnings",
+        "reporting results",
+        "quarter results",
+        "financial statements",
+        "release financial statements",
+        "announce results"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Merger",
+      "aliases": [
+        "merge",
+        "merge with another company",
+        "mergers",
+        "m&a",
+        "merger and acquisition",
+        "mergers and acquisitions",
+        "merging",
+        "merging with another company"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Acquisition",
+      "aliases": [
+        "acquire a company",
+        "acquire another company",
+        "buy another company",
+        "buy a company",
+        "takeover",
+        "acquire",
+        "acquisitions",
+        "make an acquisition",
+        "buy a competitor",
+        "buy a rival",
+        "acquiring a company",
+        "acquire company",
+        "acquiring company",
+        "acquiring another company",
+        "buying another company",
+        "buying a company",
+        "buy company",
+        "buying company",
+        "making an acquisition",
+        "make acquisition",
+        "making acquisition",
+        "buying a competitor",
+        "buy competitor",
+        "buying competitor",
+        "buying a rival",
+        "buy rival",
+        "buying rival",
+        "buy a new company"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Lay off workers",
+      "aliases": [
+        "layoffs",
+        "layoff",
+        "fire workers",
+        "job cuts",
+        "cut jobs",
+        "fire people",
+        "fire employees",
+        "lay off employees",
+        "downsizing",
+        "downsize",
+        "lay off staff",
+        "redundancies",
+        "reduce headcount",
+        "cut staff",
+        "mass layoffs",
+        "laying off workers",
+        "laying off",
+        "firing workers",
+        "cut workforce",
+        "reduce workforce",
+        "mass firing",
+        "fire staff",
+        "firing",
+        "fire someone",
+        "ai layoffs"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Launch a new product",
+      "aliases": [
+        "new product",
+        "product launch",
+        "release a new product",
+        "release a product",
+        "launch a product",
+        "new product launch",
+        "launch product",
+        "product release",
+        "product announcement",
+        "unveil a product",
+        "release new products",
+        "launch new products",
+        "new products",
+        "new iphone",
+        "new product line",
+        "launching a new product",
+        "launching new product",
+        "releasing a new product",
+        "release new product",
+        "releasing a product",
+        "release product",
+        "launching a product",
+        "releasing new products",
+        "launching new products",
+        "launch new product",
+        "new technology",
+        "new car",
+        "new phone"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Go bankrupt",
+      "aliases": [
+        "bankruptcy",
+        "file for bankruptcy",
+        "chapter 11",
+        "declare bankruptcy",
+        "bankruptcy filing",
+        "chapter 7",
+        "insolvency",
+        "administration",
+        "go into administration",
+        "go bust",
+        "file bankruptcy",
+        "bankrupt",
+        "going bankrupt",
+        "filing for bankruptcy",
+        "declaring bankruptcy",
+        "going into administration",
+        "going bust",
+        "filing bankruptcy"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "IPO",
+      "aliases": [
+        "go public",
+        "initial public offering",
+        "going public",
+        "list its shares",
+        "float",
+        "flotation",
+        "list shares"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Fire the CEO",
+      "aliases": [
+        "sack the ceo",
+        "fire ceo",
+        "oust the ceo",
+        "remove the ceo",
+        "ceo fired",
+        "firing the CEO",
+        "firing CEO",
+        "sacking the ceo",
+        "sack ceo",
+        "sacking ceo",
+        "oust ceo",
+        "remove ceo"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Reverse stock split",
+      "aliases": [
+        "reverse split",
+        "share consolidation",
+        "reverse share split",
+        "consolidate shares",
+        "stock consolidation"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Issue new shares",
+      "aliases": [
+        "issue shares",
+        "share issue",
+        "secondary offering",
+        "stock offering",
+        "share offering",
+        "dilution",
+        "dilute shareholders",
+        "issue stock",
+        "sell shares",
+        "issue more shares",
+        "follow-on offering",
+        "equity raise",
+        "raise equity",
+        "seasoned equity offering",
+        "dilute",
+        "share dilution",
+        "stock issuance",
+        "offering",
+        "sell stock",
+        "issue more stock",
+        "raise capital",
+        "raise money",
+        "capital raise",
+        "issuing new shares",
+        "issuing shares",
+        "diluting shareholders",
+        "issuing stock",
+        "selling shares",
+        "issuing more shares",
+        "raising equity"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Spin-off",
+      "aliases": [
+        "spin off a division",
+        "spin off a business",
+        "spin-out",
+        "demerger",
+        "demerge",
+        "spinning off a division",
+        "spin off division",
+        "spinning off division",
+        "spinning off",
+        "spinning off a business",
+        "spin off business",
+        "spinning off business"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Change the CEO",
+      "aliases": [
+        "new ceo",
+        "ceo change",
+        "hire a new ceo",
+        "appoint a new ceo",
+        "replace the ceo",
+        "change ceo",
+        "management change",
+        "leadership change",
+        "hire a ceo",
+        "new management",
+        "change management",
+        "change leadership",
+        "changing the CEO",
+        "changing CEO",
+        "hiring a new ceo",
+        "hire new ceo",
+        "hiring new ceo",
+        "appointing a new ceo",
+        "appoint new ceo",
+        "appointing new ceo",
+        "replacing the ceo",
+        "replace ceo",
+        "replacing ceo",
+        "hiring a ceo",
+        "hire ceo",
+        "hiring ceo",
+        "changing management",
+        "changing leadership"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "CEO resignation",
+      "aliases": [
+        "ceo resigns",
+        "ceo steps down",
+        "ceo quits",
+        "ceo departure",
+        "ceo leaves",
+        "ceo retires",
+        "founder leaves",
+        "founder steps down"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Beat earnings",
+      "aliases": [
+        "earnings beat",
+        "beat expectations",
+        "beat estimates",
+        "good earnings",
+        "beat forecasts",
+        "beat earnings estimates",
+        "record profits",
+        "positive earnings",
+        "strong earnings",
+        "beating earnings",
+        "beating expectations",
+        "beating estimates",
+        "beating forecasts",
+        "beating earnings estimates",
+        "good quarter",
+        "record earnings",
+        "good results"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Miss earnings",
+      "aliases": [
+        "earnings miss",
+        "miss expectations",
+        "miss estimates",
+        "bad earnings",
+        "miss forecasts",
+        "post a loss",
+        "report a loss",
+        "poor earnings",
+        "lose money",
+        "make a loss",
+        "losses",
+        "loss",
+        "missing earnings",
+        "missing expectations",
+        "missing estimates",
+        "missing forecasts",
+        "posting a loss",
+        "post loss",
+        "posting loss",
+        "reporting a loss",
+        "report loss",
+        "reporting loss",
+        "losing money",
+        "making a loss",
+        "make loss",
+        "making loss",
+        "miss targets",
+        "missed earnings",
+        "bad quarter",
+        "bad results"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Raise guidance",
+      "aliases": [
+        "increase guidance",
+        "raise forecast",
+        "raise outlook",
+        "guidance raise",
+        "upgrade guidance",
+        "raise its forecast",
+        "raising guidance",
+        "increasing guidance",
+        "raising forecast",
+        "raising outlook",
+        "raising its forecast"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cut guidance",
+      "aliases": [
+        "lower guidance",
+        "profit warning",
+        "guidance cut",
+        "lower outlook",
+        "issue a profit warning",
+        "cut forecast",
+        "reduce guidance",
+        "cut its forecast",
+        "cutting guidance",
+        "lowering guidance",
+        "lowering outlook",
+        "issuing a profit warning",
+        "issue profit warning",
+        "issuing profit warning",
+        "cutting forecast",
+        "reducing guidance",
+        "cutting its forecast"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Issue guidance",
+      "aliases": [
+        "guidance",
+        "earnings guidance",
+        "give guidance",
+        "forecast",
+        "outlook",
+        "forward guidance",
+        "pre-announce earnings",
+        "issuing guidance",
+        "giving guidance"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cut the dividend",
+      "aliases": [
+        "dividend cut",
+        "suspend the dividend",
+        "suspend dividend",
+        "cut dividends",
+        "reduce the dividend",
+        "stop paying dividends",
+        "eliminate dividend",
+        "cut dividend",
+        "cancel dividend",
+        "suspend dividends",
+        "cutting the dividend",
+        "cutting dividend",
+        "suspending the dividend",
+        "suspending dividend",
+        "cutting dividends",
+        "reducing the dividend",
+        "reduce dividend",
+        "reducing dividend",
+        "stopping paying dividends",
+        "suspending dividends"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Raise the dividend",
+      "aliases": [
+        "increase the dividend",
+        "dividend increase",
+        "dividend hike",
+        "raise dividend",
+        "increase dividends",
+        "raise dividends",
+        "dividend raise",
+        "hike dividend",
+        "raising the dividend",
+        "raising dividend",
+        "increasing the dividend",
+        "increase dividend",
+        "increasing dividend",
+        "increasing dividends",
+        "raising dividends",
+        "hiking dividend"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Special dividend",
+      "aliases": ["one-off dividend", "extra dividend", "one-time dividend", "special cash dividend"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stock dividend",
+      "aliases": [
+        "scrip issue",
+        "bonus issue",
+        "bonus shares",
+        "share dividend",
+        "capitalisation issue",
+        "dividend in shares",
+        "bonus share issue"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Go private",
+      "aliases": [
+        "take private",
+        "taken private",
+        "going private",
+        "take the company private",
+        "privatize",
+        "privatise",
+        "taking private",
+        "taking the company private",
+        "take company private",
+        "taking company private"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Delist",
+      "aliases": ["delisting", "delist from the exchange", "voluntary delisting", "delist from exchange"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Commit fraud",
+      "aliases": [
+        "fraud",
+        "accounting fraud",
+        "cook the books",
+        "cooking the books",
+        "scandal",
+        "accounting scandal",
+        "fake its accounts",
+        "corporate fraud",
+        "lie to investors",
+        "lie",
+        "lie to shareholders",
+        "committing fraud",
+        "cook books",
+        "cooking books",
+        "fake accounts",
+        "embezzlement",
+        "tax fraud",
+        "bribery",
+        "corruption",
+        "break the law"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Recall a product",
+      "aliases": [
+        "product recall",
+        "recall",
+        "recall products",
+        "vehicle recall",
+        "safety recall",
+        "recalling a product",
+        "Recall product",
+        "recalling product",
+        "recalling products"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Raise prices",
+      "aliases": [
+        "price increase",
+        "increase prices",
+        "price hike",
+        "hike prices",
+        "raise price",
+        "raising prices",
+        "increasing prices",
+        "hiking prices",
+        "raising price",
+        "price rise",
+        "price rises",
+        "raise its prices"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cut prices",
+      "aliases": [
+        "price cut",
+        "lower prices",
+        "reduce prices",
+        "drop prices",
+        "slash prices",
+        "discounts",
+        "cutting prices",
+        "lowering prices",
+        "reducing prices",
+        "slashing prices"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sell a division",
+      "aliases": [
+        "divestiture",
+        "divest",
+        "asset sale",
+        "sell assets",
+        "divestment",
+        "sell a business",
+        "sell off assets",
+        "sell a subsidiary",
+        "disposal",
+        "sell a unit",
+        "carve out sale",
+        "selling a division",
+        "Sell division",
+        "selling division",
+        "selling assets",
+        "selling a business",
+        "sell business",
+        "selling business",
+        "selling off assets",
+        "selling a subsidiary",
+        "sell subsidiary",
+        "selling subsidiary",
+        "selling a unit",
+        "sell unit",
+        "selling unit"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Win a contract",
+      "aliases": [
+        "new contract",
+        "sign a contract",
+        "win a big contract",
+        "government contract",
+        "sign a deal",
+        "big contract",
+        "contract win",
+        "land a contract",
+        "win a government contract",
+        "secure a contract",
+        "winning a contract",
+        "Win contract",
+        "winning contract",
+        "signing a contract",
+        "sign contract",
+        "signing contract",
+        "winning a big contract",
+        "win big contract",
+        "winning big contract",
+        "signing a deal",
+        "sign deal",
+        "signing deal",
+        "land contract",
+        "winning a government contract",
+        "win government contract",
+        "winning government contract",
+        "secure contract"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Partnership",
+      "aliases": [
+        "partner with another company",
+        "announce a partnership",
+        "strategic partnership",
+        "partner",
+        "sign a partnership",
+        "collaboration",
+        "collaborate",
+        "strategic alliance",
+        "alliance",
+        "partnering with another company",
+        "announcing a partnership",
+        "announce partnership",
+        "announcing partnership",
+        "signing a partnership",
+        "sign partnership",
+        "signing partnership"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Expand",
+      "aliases": [
+        "expansion",
+        "expand overseas",
+        "international expansion",
+        "enter a new market",
+        "open new stores",
+        "expand internationally",
+        "expand abroad",
+        "new markets",
+        "open new locations",
+        "open stores",
+        "grow",
+        "growth",
+        "open a new store",
+        "expanding overseas",
+        "entering a new market",
+        "enter new market",
+        "entering new market",
+        "opening new stores",
+        "expanding internationally",
+        "expanding abroad",
+        "opening new locations",
+        "opening stores",
+        "opening a new store",
+        "open new store",
+        "opening new store",
+        "open a store",
+        "go international"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Close stores",
+      "aliases": [
+        "store closures",
+        "close shops",
+        "close a factory",
+        "factory closure",
+        "shut down a plant",
+        "plant closure",
+        "close factories",
+        "shut stores",
+        "close plants",
+        "close locations",
+        "closing stores",
+        "closing shops",
+        "closing a factory",
+        "close factory",
+        "closing factory",
+        "shutting down a plant",
+        "shut down plant",
+        "shutting down plant",
+        "closing factories",
+        "shutting stores",
+        "closing plants",
+        "closing locations"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Restructure",
+      "aliases": [
+        "restructuring",
+        "reorganisation",
+        "reorganization",
+        "corporate restructuring",
+        "reorganise",
+        "reorganize"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Get sued",
+      "aliases": [
+        "lawsuit",
+        "sue",
+        "settle a lawsuit",
+        "lawsuits",
+        "litigation",
+        "legal action",
+        "settlement",
+        "be sued",
+        "legal settlement",
+        "sue a rival",
+        "face a lawsuit",
+        "getting sued",
+        "settling a lawsuit",
+        "settle lawsuit",
+        "settling lawsuit",
+        "sue rival",
+        "face lawsuit",
+        "lose a lawsuit",
+        "lose a court case"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Insider buying",
+      "aliases": [
+        "insiders buy",
+        "ceo buys shares",
+        "ceo buys stock",
+        "director buying",
+        "directors buy shares",
+        "executives buy shares"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Insider selling",
+      "aliases": [
+        "insiders sell",
+        "ceo sells shares",
+        "ceo sells stock",
+        "director selling",
+        "directors sell shares",
+        "executives sell shares"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cut costs",
+      "aliases": [
+        "cost cutting",
+        "reduce costs",
+        "cost cuts",
+        "reduce spending",
+        "slash costs",
+        "cost reduction",
+        "cutting costs",
+        "reducing costs",
+        "reducing spending",
+        "slashing costs"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Issue debt",
+      "aliases": [
+        "issue bonds",
+        "borrow money",
+        "bond issue",
+        "take on debt",
+        "raise debt",
+        "debt offering",
+        "sell bonds",
+        "take out a loan",
+        "borrow",
+        "bond offering",
+        "corporate bond issue",
+        "issue corporate bonds",
+        "issuing debt",
+        "issuing bonds",
+        "borrowing money",
+        "taking on debt",
+        "raising debt",
+        "selling bonds",
+        "taking out a loan",
+        "take out loan",
+        "taking out loan",
+        "issuing corporate bonds"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pay down debt",
+      "aliases": [
+        "repay debt",
+        "reduce debt",
+        "debt repayment",
+        "pay off debt",
+        "deleverage",
+        "deleveraging",
+        "paying down debt",
+        "repaying debt",
+        "reducing debt",
+        "paying off debt"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Invest in AI",
+      "aliases": [
+        "ai investment",
+        "announce ai",
+        "launch an ai product",
+        "ai",
+        "use ai",
+        "adopt ai",
+        "pivot to ai",
+        "ai announcement",
+        "integrate ai",
+        "investing in AI",
+        "announcing ai",
+        "launching an ai product",
+        "launch ai product",
+        "launching ai product",
+        "adopting ai"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hire more people",
+      "aliases": [
+        "hire",
+        "hiring",
+        "hiring spree",
+        "hire workers",
+        "hire employees",
+        "recruit",
+        "hire staff",
+        "hiring more people",
+        "hiring workers",
+        "hiring employees",
+        "hiring staff"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Change its name",
+      "aliases": [
+        "name change",
+        "rename",
+        "rebrand",
+        "rebranding",
+        "change name",
+        "change the company name",
+        "rename the company",
+        "changing its name",
+        "changing name",
+        "changing the company name",
+        "change company name",
+        "changing company name",
+        "renaming the company",
+        "rename company",
+        "renaming company"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Default on debt",
+      "aliases": [
+        "default",
+        "miss a debt payment",
+        "default on its debt",
+        "debt default",
+        "default on a loan",
+        "defaulting on debt",
+        "missing a debt payment",
+        "miss debt payment",
+        "missing debt payment",
+        "defaulting on its debt",
+        "defaulting on a loan",
+        "default on loan",
+        "defaulting on loan"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Break up the company",
+      "aliases": [
+        "break up",
+        "split up the company",
+        "split the company",
+        "split up",
+        "separate into two companies",
+        "corporate breakup",
+        "Break up company",
+        "splitting up the company",
+        "split up company",
+        "splitting up company",
+        "splitting the company",
+        "split company",
+        "splitting company",
+        "splitting up"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Restate earnings",
+      "aliases": [
+        "restatement",
+        "restate accounts",
+        "earnings restatement",
+        "accounting restatement",
+        "restate financials",
+        "restate its accounts",
+        "restating earnings",
+        "restating accounts",
+        "restating financials",
+        "restating its accounts",
+        "restate"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Suffer a data breach",
+      "aliases": ["data breach", "get hacked", "hack", "cyberattack", "hacked", "Suffer data breach", "getting hacked"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FDA approval",
+      "aliases": [
+        "drug approval",
+        "get fda approval",
+        "get a drug approved",
+        "regulatory approval",
+        "win fda approval",
+        "win approval",
+        "getting fda approval",
+        "getting a drug approved",
+        "get drug approved",
+        "getting drug approved",
+        "winning fda approval",
+        "winning approval"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Clinical trial results",
+      "aliases": [
+        "clinical trial",
+        "drug trial results",
+        "trial results",
+        "drug trial",
+        "publish trial results",
+        "release trial data",
+        "failed drug trial",
+        "releasing trial data"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Insider trading",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rights issue",
+      "aliases": ["rights offering", "issue rights", "rights issuance", "issuing rights"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tender offer",
+      "aliases": [
+        "self-tender",
+        "self tender offer",
+        "make a tender offer",
+        "making a tender offer",
+        "make tender offer",
+        "making tender offer"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Tracking stock",
+      "aliases": ["issue tracking stock", "tracking shares", "issuing tracking stock"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carve-out",
+      "aliases": ["equity carve-out", "partial spin-off"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hostile takeover",
+      "aliases": [
+        "hostile bid",
+        "launch a hostile takeover",
+        "hostile takeover bid",
+        "launching a hostile takeover",
+        "launch hostile takeover",
+        "launching hostile takeover"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Reject a takeover",
+      "aliases": [
+        "reject a takeover bid",
+        "reject a bid",
+        "reject an offer",
+        "turn down a takeover",
+        "refuse a buyout",
+        "Reject takeover",
+        "reject takeover bid",
+        "reject bid",
+        "reject offer",
+        "turn down takeover",
+        "refuse buyout"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Get acquired",
+      "aliases": [
+        "get taken over",
+        "sell the company",
+        "agree to be acquired",
+        "be acquired",
+        "get bought",
+        "sell itself",
+        "receive a takeover offer",
+        "accept a takeover offer",
+        "get bought out",
+        "sell the business",
+        "buyout",
+        "sell out",
+        "sell company",
+        "get taken over by another company",
+        "getting acquired",
+        "getting taken over",
+        "selling the company",
+        "selling company",
+        "getting bought",
+        "selling itself",
+        "receive takeover offer",
+        "accept takeover offer",
+        "getting bought out",
+        "selling the business",
+        "selling out",
+        "getting taken over by another company"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Leveraged buyout",
+      "aliases": ["lbo", "management buyout", "mbo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Poison pill",
+      "aliases": [
+        "adopt a poison pill",
+        "shareholder rights plan",
+        "adopting a poison pill",
+        "adopt poison pill",
+        "adopting poison pill"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Joint venture",
+      "aliases": ["jv", "form a joint venture", "form joint venture"],
+      "tier": "edge"
+    },
+    {
+      "display": "SPAC merger",
+      "aliases": [
+        "spac",
+        "merge with a spac",
+        "de-spac",
+        "reverse merger",
+        "reverse takeover",
+        "merging with a spac",
+        "merge with spac",
+        "merging with spac"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Join an index",
+      "aliases": [
+        "index inclusion",
+        "get added to the s&p 500",
+        "s&p 500 inclusion",
+        "join the s&p 500",
+        "added to the s&p 500",
+        "index addition",
+        "enter the s&p 500",
+        "joining an index",
+        "Join index",
+        "joining index",
+        "getting added to the s&p 500",
+        "get added to s&p 500",
+        "getting added to s&p 500",
+        "joining the s&p 500",
+        "join s&p 500",
+        "joining s&p 500",
+        "added to s&p 500",
+        "entering the s&p 500",
+        "enter s&p 500",
+        "entering s&p 500"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Leave an index",
+      "aliases": [
+        "index removal",
+        "index deletion",
+        "get removed from the s&p 500",
+        "dropped from the index",
+        "dropped from the s&p 500",
+        "leaving an index",
+        "Leave index",
+        "leaving index",
+        "getting removed from the s&p 500",
+        "get removed from s&p 500",
+        "getting removed from s&p 500",
+        "dropped from index",
+        "dropped from s&p 500"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Write-down",
+      "aliases": [
+        "write down assets",
+        "impairment",
+        "write-off",
+        "goodwill impairment",
+        "asset write-down",
+        "impairment charge"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Move headquarters",
+      "aliases": [
+        "relocate",
+        "move hq",
+        "move its headquarters",
+        "relocate headquarters",
+        "move overseas",
+        "move offshore",
+        "redomicile",
+        "corporate inversion",
+        "tax inversion",
+        "relocation",
+        "reincorporate",
+        "moving headquarters",
+        "moving hq",
+        "moving its headquarters",
+        "moving overseas",
+        "moving offshore",
+        "redomiciliation"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Buy Bitcoin",
+      "aliases": [
+        "buy crypto",
+        "bitcoin treasury",
+        "hold bitcoin",
+        "crypto treasury",
+        "invest in bitcoin",
+        "buy cryptocurrency",
+        "accept bitcoin",
+        "buying Bitcoin",
+        "buying crypto",
+        "investing in bitcoin",
+        "buying cryptocurrency",
+        "invest in crypto"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Invest in research",
+      "aliases": [
+        "r&d",
+        "research and development",
+        "increase r&d",
+        "invest in r&d",
+        "increase r&d spending",
+        "spend more on r&d",
+        "innovation",
+        "innovate",
+        "invest",
+        "investing in research",
+        "increasing r&d",
+        "investing in r&d",
+        "increasing r&d spending"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Capital expenditure",
+      "aliases": [
+        "capex",
+        "raise capex",
+        "increase capex",
+        "invest in new equipment",
+        "build a factory",
+        "build a new factory",
+        "open a factory",
+        "new factory",
+        "new plant",
+        "capital spending",
+        "raising capex",
+        "increasing capex",
+        "investing in new equipment",
+        "building a factory",
+        "build factory",
+        "building factory",
+        "building a new factory",
+        "build new factory",
+        "building new factory",
+        "opening a factory",
+        "open factory",
+        "opening factory",
+        "buy land",
+        "open a new factory"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Hold an investor day",
+      "aliases": [
+        "investor day",
+        "capital markets day",
+        "investor presentation",
+        "analyst day",
+        "investor meeting",
+        "Hold investor day"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Shareholder meeting",
+      "aliases": [
+        "agm",
+        "annual general meeting",
+        "annual meeting",
+        "hold an agm",
+        "hold agm",
+        "shareholder vote",
+        "vote"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "File a 10-K",
+      "aliases": [
+        "annual report",
+        "10-k",
+        "publish annual report",
+        "10-q",
+        "sec filing",
+        "release annual report",
+        "file a 10-q",
+        "filing a 10-K",
+        "File 10-K",
+        "filing 10-K",
+        "releasing annual report",
+        "filing a 10-q",
+        "file 10-q",
+        "filing 10-q"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Delay its results",
+      "aliases": [
+        "late filing",
+        "delay earnings",
+        "miss a filing deadline",
+        "postpone earnings",
+        "delay annual report",
+        "delaying its results",
+        "Delay results",
+        "delaying results",
+        "delaying earnings",
+        "missing a filing deadline",
+        "miss filing deadline",
+        "missing filing deadline",
+        "delaying annual report"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Change auditor",
+      "aliases": [
+        "auditor resigns",
+        "auditor resignation",
+        "fire the auditor",
+        "change auditors",
+        "switch auditors",
+        "new auditor",
+        "changing auditor",
+        "firing the auditor",
+        "fire auditor",
+        "firing auditor",
+        "changing auditors"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Delay a product",
+      "aliases": [
+        "product delay",
+        "delay a launch",
+        "delay product launch",
+        "launch delay",
+        "delay production",
+        "delaying a product",
+        "Delay product",
+        "delaying product",
+        "delaying a launch",
+        "delay launch",
+        "delaying launch",
+        "delaying product launch",
+        "delaying production"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Discontinue a product",
+      "aliases": [
+        "discontinue product",
+        "kill a product",
+        "cancel a product",
+        "stop selling a product",
+        "end a product line",
+        "discontinue a product line",
+        "discontinuing a product",
+        "discontinuing product",
+        "kill product",
+        "cancel product",
+        "stopping selling a product",
+        "stop selling product",
+        "stopping selling product",
+        "end product line",
+        "discontinuing a product line",
+        "discontinue product line",
+        "discontinuing product line"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Launch a subscription",
+      "aliases": [
+        "subscription service",
+        "subscription",
+        "start a subscription service",
+        "raise subscription prices",
+        "launching a subscription",
+        "Launch subscription",
+        "launching subscription",
+        "starting a subscription service",
+        "start subscription service",
+        "starting subscription service",
+        "raising subscription prices"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Advertising campaign",
+      "aliases": [
+        "marketing campaign",
+        "ad campaign",
+        "advertise",
+        "advertising",
+        "marketing",
+        "super bowl ad",
+        "celebrity endorsement",
+        "celebrity partnership",
+        "run an ad",
+        "run ad",
+        "hire a celebrity",
+        "sign a celebrity",
+        "brand ambassador",
+        "advert"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Patent win",
+      "aliases": [
+        "patent",
+        "file a patent",
+        "get a patent",
+        "new patent",
+        "win a patent case",
+        "patent approval",
+        "filing a patent",
+        "file patent",
+        "filing patent",
+        "getting a patent",
+        "get patent",
+        "getting patent",
+        "winning a patent case",
+        "win patent case",
+        "winning patent case"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Settle with regulators",
+      "aliases": [
+        "pay a fine",
+        "get fined",
+        "fine",
+        "fined",
+        "regulatory fine",
+        "sec settlement",
+        "pay a penalty",
+        "settling with regulators",
+        "paying a fine",
+        "pay fine",
+        "paying fine",
+        "getting fined",
+        "paying a penalty",
+        "pay penalty",
+        "paying penalty"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Come under investigation",
+      "aliases": [
+        "sec investigation",
+        "investigation",
+        "regulatory probe",
+        "antitrust investigation",
+        "get investigated",
+        "be investigated",
+        "probe",
+        "getting investigated"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "CFO resignation",
+      "aliases": [
+        "cfo resigns",
+        "cfo leaves",
+        "new cfo",
+        "cfo change",
+        "cfo departure",
+        "change the cfo",
+        "changing the cfo",
+        "change cfo",
+        "changing cfo"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Board change",
+      "aliases": [
+        "board shake-up",
+        "change the board",
+        "new board member",
+        "new chairman",
+        "appoint a new director",
+        "new directors",
+        "changing the board",
+        "change board",
+        "changing board",
+        "appointing a new director",
+        "appoint new director",
+        "appointing new director"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Raise wages",
+      "aliases": [
+        "pay rise",
+        "increase wages",
+        "wage increase",
+        "raise pay",
+        "higher wages",
+        "increase salaries",
+        "raise salaries",
+        "raise minimum wage",
+        "raising wages",
+        "increasing wages",
+        "raising pay",
+        "increasing salaries",
+        "raising salaries",
+        "raising minimum wage"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Strike",
+      "aliases": [
+        "labour dispute",
+        "worker strike",
+        "workers strike",
+        "union deal",
+        "labor dispute",
+        "strikes",
+        "union",
+        "unionise",
+        "unionize"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Return-to-office order",
+      "aliases": [
+        "return to office",
+        "end remote work",
+        "rto mandate",
+        "return to office mandate",
+        "end working from home"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Boost production",
+      "aliases": [
+        "increase production",
+        "raise output",
+        "increase output",
+        "ramp up production",
+        "ramp production",
+        "expand capacity",
+        "boosting production",
+        "increasing production",
+        "raising output",
+        "increasing output",
+        "expanding capacity"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Cut production",
+      "aliases": [
+        "reduce production",
+        "halt production",
+        "cut output",
+        "stop production",
+        "suspend production",
+        "reduce output",
+        "production cut",
+        "cutting production",
+        "reducing production",
+        "cutting output",
+        "stopping production",
+        "suspending production",
+        "reducing output"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Discover oil",
+      "aliases": [
+        "oil discovery",
+        "strike oil",
+        "find oil",
+        "find gold",
+        "mineral discovery",
+        "gold discovery",
+        "new discovery",
+        "make a discovery",
+        "making a discovery",
+        "make discovery",
+        "making discovery"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Post record sales",
+      "aliases": [
+        "record sales",
+        "sales growth",
+        "increase sales",
+        "sales figures",
+        "sales report",
+        "revenue growth",
+        "increase revenue",
+        "report sales",
+        "grow revenue",
+        "monthly sales figures",
+        "record revenue",
+        "sales numbers",
+        "posting record sales",
+        "increasing sales",
+        "increasing revenue",
+        "reporting sales"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Raise profits",
+      "aliases": [
+        "increase profits",
+        "make a profit",
+        "profit",
+        "increase profit",
+        "turn a profit",
+        "become profitable",
+        "profitability",
+        "improve margins",
+        "raising profits",
+        "increasing profits",
+        "making a profit",
+        "make profit",
+        "making profit",
+        "increasing profit",
+        "turn profit"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Withdraw guidance",
+      "aliases": [
+        "pull guidance",
+        "suspend guidance",
+        "withdraw its guidance",
+        "scrap guidance",
+        "withdrawing guidance",
+        "suspending guidance",
+        "withdrawing its guidance"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Cause a controversy",
+      "aliases": [
+        "controversy",
+        "controversial ad",
+        "controversial statement",
+        "bad press",
+        "bad publicity",
+        "pr disaster",
+        "political statement",
+        "take a political stance",
+        "political stance",
+        "Cause controversy",
+        "taking a political stance",
+        "take political stance",
+        "taking political stance",
+        "boycott",
+        "crisis"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Political donation",
+      "aliases": ["donate to politics", "donate to a campaign", "donate to campaign"],
+      "tier": "edge"
+    },
+    {
+      "display": "CEO tweet",
+      "aliases": [
+        "ceo tweets",
+        "tweet",
+        "tweeting",
+        "elon tweet",
+        "tweets",
+        "post on social media",
+        "social media post",
+        "posting on social media"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Outsource",
+      "aliases": [
+        "outsourcing",
+        "offshoring",
+        "offshore jobs",
+        "move production overseas",
+        "move production abroad",
+        "move manufacturing",
+        "moving production overseas",
+        "moving production abroad",
+        "moving manufacturing"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Pull out of a country",
+      "aliases": [
+        "exit a market",
+        "exit a country",
+        "leave a country",
+        "market exit",
+        "withdraw from a market",
+        "exit china",
+        "leave russia",
+        "exit russia",
+        "Pull out of country",
+        "exiting a market",
+        "exit market",
+        "exiting market",
+        "exiting a country",
+        "exit country",
+        "exiting country",
+        "leaving a country",
+        "leave country",
+        "leaving country",
+        "withdrawing from a market",
+        "withdraw from market",
+        "withdrawing from market",
+        "exiting china",
+        "leaving russia",
+        "exiting russia"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Liquidate",
+      "aliases": [
+        "liquidation",
+        "wind up",
+        "wind down",
+        "liquidating dividend",
+        "dissolve",
+        "liquidate the company",
+        "shut down",
+        "cease trading",
+        "close down",
+        "go out of business",
+        "shut down the company",
+        "winding up",
+        "liquidate company",
+        "shutting down",
+        "closing down",
+        "going out of business",
+        "shutting down the company",
+        "shut down company",
+        "shutting down company"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Get a bailout",
+      "aliases": [
+        "bailout",
+        "government bailout",
+        "be bailed out",
+        "rescue package",
+        "getting a bailout",
+        "Get bailout",
+        "getting bailout"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Pay bonuses",
+      "aliases": [
+        "bonus",
+        "bonuses",
+        "employee bonuses",
+        "pay out bonuses",
+        "executive bonus",
+        "paying bonuses",
+        "paying out bonuses"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Product demo",
+      "aliases": [
+        "demo",
+        "demo day",
+        "keynote",
+        "product event",
+        "developer conference",
+        "apple event",
+        "unveil a prototype",
+        "prototype",
+        "product showcase",
+        "unveil prototype"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Hold a press conference",
+      "aliases": [
+        "press release",
+        "issue a press release",
+        "press conference",
+        "make an announcement",
+        "announcement",
+        "announce news",
+        "news release",
+        "interview",
+        "ceo interview",
+        "Hold press conference",
+        "issuing a press release",
+        "issue press release",
+        "issuing press release",
+        "making an announcement",
+        "make announcement",
+        "making announcement",
+        "announcing news"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Vaccine approval",
+      "aliases": [
+        "vaccine",
+        "develop a vaccine",
+        "new drug",
+        "develop a new drug",
+        "develop a drug",
+        "new vaccine",
+        "drug discovery",
+        "develop vaccine",
+        "develop new drug",
+        "develop drug"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Diversify",
+      "aliases": [
+        "diversification",
+        "diversify its business",
+        "enter a new industry",
+        "new business line",
+        "new line of business",
+        "diversify business",
+        "entering a new industry",
+        "enter new industry",
+        "entering new industry"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Freeze hiring",
+      "aliases": [
+        "hiring freeze",
+        "stop hiring",
+        "wage freeze",
+        "pay freeze",
+        "salary cuts",
+        "cut pay",
+        "pay cut",
+        "cut wages",
+        "cut salaries",
+        "stopping hiring",
+        "cutting pay",
+        "cutting wages",
+        "cutting salaries"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Sign a sponsorship",
+      "aliases": [
+        "sponsorship",
+        "sponsor a team",
+        "sponsorship deal",
+        "sponsor",
+        "stadium naming rights",
+        "signing a sponsorship",
+        "Sign sponsorship",
+        "signing sponsorship",
+        "sponsor team"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Employee stock options",
+      "aliases": [
+        "stock options",
+        "grant stock options",
+        "employee stock plan",
+        "stock based compensation",
+        "esop",
+        "executive pay",
+        "ceo pay",
+        "ceo pay package",
+        "executive compensation",
+        "give stock options",
+        "giving stock options",
+        "stock grant",
+        "share grant"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Environmental disaster",
+      "aliases": [
+        "oil spill",
+        "have an accident",
+        "pollute",
+        "pollution",
+        "industrial accident",
+        "plant explosion",
+        "explosion",
+        "factory fire",
+        "cause an oil spill",
+        "plane crash",
+        "have accident",
+        "cause oil spill"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Launch an app",
+      "aliases": ["launch a website", "new app", "new website", "app"],
+      "tier": "edge"
+    },
+    {
+      "display": "Release a game",
+      "aliases": ["new game", "release a movie", "new movie", "new film", "release a film"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suffer an outage",
+      "aliases": ["outage", "service outage", "website crash", "it outage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Win a lawsuit",
+      "aliases": ["win a court case", "win lawsuit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Donate to charity",
+      "aliases": ["donate", "charity", "donation", "philanthropy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Product failure",
+      "aliases": ["product flop", "product defect", "safety issue", "defective product"],
+      "tier": "edge"
+    },
+    {
+      "display": "Workplace scandal",
+      "aliases": ["harassment scandal", "sexual harassment", "ceo scandal", "ceo arrested"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buy a stake",
+      "aliases": [
+        "take a stake",
+        "minority stake",
+        "strategic investment",
+        "buy a stake in another company",
+        "invest in another company",
+        "buy a stake in a rival",
+        "invest in a startup",
+        "equity investment",
+        "buying a stake",
+        "Buy stake",
+        "buying stake",
+        "taking a stake",
+        "take stake",
+        "taking stake",
+        "buying a stake in another company",
+        "buy stake in another company",
+        "buying stake in another company",
+        "investing in another company",
+        "buying a stake in a rival",
+        "buy stake in rival",
+        "buying stake in rival",
+        "investing in a startup",
+        "invest in startup",
+        "investing in startup"
+      ]
+    },
+    {
+      "display": "Lose a big customer",
+      "aliases": [
+        "lose a customer",
+        "lose a contract",
+        "customer loss",
+        "contract loss",
+        "lose a client",
+        "lose customers",
+        "lose a big contract",
+        "losing a big customer",
+        "Lose big customer",
+        "losing big customer",
+        "losing a customer",
+        "lose customer",
+        "losing customer",
+        "losing a contract",
+        "lose contract",
+        "losing contract",
+        "losing a client",
+        "lose client",
+        "losing client",
+        "losing customers",
+        "losing a big contract",
+        "lose big contract",
+        "losing big contract"
+      ]
+    },
+    {
+      "display": "Pivot to blockchain",
+      "aliases": [
+        "blockchain pivot",
+        "blockchain rename",
+        "add blockchain to its name",
+        "become a blockchain company",
+        "put blockchain in its name",
+        "add blockchain to name",
+        "become blockchain company",
+        "put blockchain in name"
+      ],
+      "tier": "fattail",
+      "fact": "Long Island Iced Tea Corp. said it would become Long Blockchain in 2017, and its shares almost tripled in a day."
+    }
+  ],
+  "tail": [
+    "Dividend reinvestment plan|drip|dividend reinvestment|start a drip|starting a drip|start drip|starting drip",
+    "Scrip dividend|optional dividend|dividend option",
+    "Return of capital|capital return|capital repayment|return capital|return cash to shareholders|b share scheme|capital reduction",
+    "Accelerated share repurchase|asr|accelerated buyback",
+    "At-the-market offering|atm offering|atm|at the market",
+    "Private placement|pipe|pipe deal|private investment in public equity|share placement|placing|share placing",
+    "Convertible bond issue|issue convertible bonds|convertible notes|convertible bond|convertible offering|convertible note offering|issue convertibles|issue convertible notes|issuing convertible bonds|issuing convertibles|issuing convertible notes|issue convertible debt|convertible debt",
+    "Exchange offer|debt exchange|debt exchange offer",
+    "Debt-for-equity swap|debt to equity swap|debt equity swap|debt for equity",
+    "Refinance debt|refinancing|debt refinancing|refinance",
+    "Split-off|splitting off",
+    "Secondary listing|dual listing|dual-list|cross-listing|list on another exchange|list in hong kong",
+    "Switch exchanges|change exchange|move its listing|uplisting|uplist|move to nasdaq|move from nyse to nasdaq|transfer listing|change listing|switch exchange|uplist to nasdaq|changing exchange|moving its listing|move listing|moving listing|moving to nasdaq|moving from nyse to nasdaq|changing listing",
+    "Direct listing|direct public offering|dpo",
+    "Issue ADRs|adr|adr program|adr programme|adr ratio change|issuing ADRs",
+    "Change ticker|ticker change|new ticker|change ticker symbol|ticker symbol change|change its ticker|symbol change|changing ticker|changing ticker symbol|changing its ticker",
+    "Eliminate dual-class shares|dual-class shares|share reclassification|reclassification|reclassify shares|share class change|create dual-class shares",
+    "Cancel treasury shares|cancel shares|retire shares|share cancellation|treasury stock|retire treasury stock",
+    "Issue warrants|warrants|warrant issue|warrant exercise|issuing warrants",
+    "Lock-up expiry|lockup expiration|end of lock-up",
+    "Greenshoe option|greenshoe|overallotment|over-allotment option",
+    "Redeem preferred stock|call its bonds|redeem bonds|redeem debt|early redemption|bond redemption|bond call|call bonds",
+    "Issue preferred stock|preferred stock|preferred shares|issue preferred shares|preference shares|issuing preferred stock|issuing preferred shares",
+    "Trading halt|halt trading|suspend trading|request a trading halt|trading suspension|stock halt|suspending trading|request trading halt",
+    "Strategic review|strategic alternatives|explore strategic alternatives|explore a sale|review strategic alternatives|put itself up for sale|consider a sale|explore sale|consider sale",
+    "Settle with an activist|activist settlement|activist investor|activist campaign|proxy fight|proxy battle|let an activist on the board|settling with an activist|Settle with activist|settling with activist|let activist on board",
+    "White knight deal|white knight|find a white knight|find white knight",
+    "Abandon a merger|call off a merger|merger break-up|cancel a merger|terminate a merger|deal collapse|merger collapse|walk away from a deal|failed merger|cancel an acquisition|Abandon merger|call off merger|cancel merger|terminate merger|walk away from deal|cancel acquisition",
+    "Raise its bid|sweeten the offer|raise its offer|increase its bid|raise its takeover offer|raising its bid|Raise bid|raising bid|sweeten offer|raising its offer|raise offer|raising offer|increasing its bid|increase bid|increasing bid|raising its takeover offer|raise takeover offer|raising takeover offer",
+    "Sell a stake|sell its stake|stake sale|sell a minority stake|selling a stake|Sell stake|selling stake|selling its stake|selling a minority stake|sell minority stake|selling minority stake",
+    "Strategic investor|get an investment|bring in an investor|get investment|investment from nvidia|anchor investor|get funding|funding|funding round|getting an investment|getting investment|bring in investor|getting funding",
+    "Sale and leaseback|sale-leaseback|sell and lease back property|sell real estate|sell property|sell its headquarters|sell its buildings|selling real estate|selling property|selling its headquarters|sell headquarters|selling headquarters|selling its buildings|sell buildings|selling buildings",
+    "Royalty deal|licensing deal|license its technology|licence deal|licensing agreement|licensing|license agreement|license technology",
+    "Supply deal|supply agreement|sign a supply deal|supplier deal|new supplier|change supplier|long-term supply agreement|signing a supply deal|sign supply deal|signing supply deal|changing supplier",
+    "Land a big customer|big customer|new customer|win a customer|win a client|win new customers|new customers|sign a big client|Land big customer|winning a customer|win customer|winning customer|winning a client|win client|winning client|winning new customers|signing a big client|sign big client|signing big client",
+    "Publish user numbers|subscriber growth|user growth|subscriber numbers|gain subscribers|user numbers|add subscribers|report user growth|reporting user growth",
+    "Vehicle deliveries|deliveries|delivery numbers|report deliveries|deliveries report|delivery figures|reporting deliveries",
+    "Same-store sales|like-for-like sales|comparable sales|same store sales report|trading update|trading statement",
+    "Kitchen sinking|big bath|kitchen sink quarter|big bath accounting",
+    "Smooth earnings|earnings management|manage earnings|manipulate earnings|earnings manipulation",
+    "Change accounting policy|accounting change|change accounting methods|change in accounting|change its fiscal year|change accounting|changing accounting policy|changing accounting methods|changing its fiscal year|change fiscal year|changing fiscal year|changing accounting",
+    "Leak news|leak|leak information|rumour|rumours|rumor|rumors|leak a rumour|deal rumours|leak rumour",
+    "Redesign a product|product redesign|new logo|logo change|change its logo|change the recipe|update a product|upgrade a product|product update|new coke|change logo|Redesign product|changing its logo|changing logo|changing the recipe|change recipe|changing recipe|update product|upgrade product",
+    "Pull an advert|pull an ad|apologise|apology|public apology|issue an apology|Pull advert|pull ad|issuing an apology|issue apology|issuing apology",
+    "Sustainability pledge|net zero pledge|go green|esg|climate pledge|net zero target|esg pledge|sustainability|reduce emissions|going green|reducing emissions",
+    "Cut CEO pay|ceo pay cut|ceo takes a pay cut|one dollar salary|cutting CEO pay|ceo takes pay cut",
+    "Hedge its costs|hedge|fuel hedging|hedging|hedge fuel|currency hedging|Hedge costs",
+    "Lobby the government|lobbying|lobby|get a subsidy|subsidy|government subsidy|get a tax break|tax break|government grant|tax credit|Lobby government|getting a subsidy|get subsidy|getting subsidy|getting a tax break|get tax break|getting tax break",
+    "Be nationalised|nationalisation|nationalization|be nationalized|nationalised",
+    "Vertical integration|integrate vertically|buy a supplier|vertical merger|bring production in-house|buying a supplier|buy supplier|buying supplier",
+    "Pivot|change strategy|strategy change|new strategy|change its business model|change direction|new business model|turnaround plan|strategic pivot|turnaround|changing strategy|changing its business model|change business model|changing business model|changing direction",
+    "Shareholder letter|letter to shareholders|ceo letter|write to shareholders|publish a shareholder letter|publish shareholder letter",
+    "Shareholder perks|shareholder benefits|shareholder rewards",
+    "Pension buyout|pension risk transfer|pension deal|pension contribution|pension deficit",
+    "Tax settlement|tax dispute|tax bill|avoid taxes|tax avoidance|tax evasion|pay less tax|paying less tax",
+    "Franchise its stores|franchise|franchising|refranchising|Franchise stores",
+    "Build a data centre|data centre|data center|build a data center|build data centers|build data centres|building a data centre|Build data centre|building data centre|building a data center|build data center|building data center|building data centers|building data centres",
+    "Launch a rocket|rocket launch|test flight|space launch|launching a rocket|Launch rocket|launching rocket",
+    "Stockpile inventory|inventory build|inventory|build inventory|inventory write-down|excess inventory|building inventory",
+    "Crack down on password sharing|password sharing|password sharing crackdown",
+    "Add advertising|ad tier|ad-supported tier|introduce ads|add ads|show ads",
+    "Force majeure|declare force majeure|declaring force majeure",
+    "Demutualise|demutualisation|demutualization|demutualize",
+    "Suspend buybacks|stop buybacks|pause buybacks|cancel buyback|cancel buybacks|halt buybacks",
+    "Set a record date|record date|ex-dividend|ex-dividend date"
+  ],
+  "ambiguous": [],
+  "notes": "An open question, so the list goes past the formal corporate actions to everyday business news. Opposites are separate answers (raise and cut the dividend, beat and miss earnings). Fat tail sources: https://www.cbc.ca/1.4460502 (up more than 183 percent on the day) and https://siliconangle.com/2017/12/21/shares-drinks-maker-surge-300-following-blockchain-name-change/ Near-neighbour warnings are accepted: each pair is two real answers, and an exact name always wins over a typo."
+}

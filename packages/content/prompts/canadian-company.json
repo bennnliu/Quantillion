@@ -1,0 +1,1796 @@
+{
+  "id": "canadian-company",
+  "slot": 2,
+  "text": "Name a Canadian company.",
+  "label": "Canadian company",
+  "category": "World",
+  "scope": "Companies founded or based in Canada, listed or not. Brands and defunct firms count.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 120,
+  "strip": {
+    "prefix": [],
+    "suffix": ["group", "holdings", "holding", "{legal}", "corporation", "inc", "company"]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/S%26P/TSX_60", "https://en.wikipedia.org/wiki/Ganong_Bros."],
+  "answers": [
+    {
+      "display": "Shopify",
+      "aliases": ["shop"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tim Hortons",
+      "aliases": ["tims", "timmies", "tim horton's"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Royal Bank of Canada",
+      "aliases": ["rbc", "royal bank", "ry"],
+      "tier": "consensus"
+    },
+    {
+      "display": "BlackBerry",
+      "aliases": ["research in motion", "rim"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Lululemon",
+      "aliases": ["lulu", "lululemon athletica"],
+      "tier": "consensus"
+    },
+    {
+      "display": "TD Bank",
+      "aliases": ["td", "toronto dominion", "toronto-dominion", "td canada trust"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Air Canada",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Canada Goose",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Bombardier",
+      "tier": "consensus",
+      "aliases": ["canadair"]
+    },
+    {
+      "display": "Scotiabank",
+      "aliases": ["bank of nova scotia", "bns"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Bank of Montreal",
+      "aliases": ["bmo"],
+      "tier": "crowded"
+    },
+    {
+      "display": "CIBC",
+      "aliases": ["canadian imperial bank of commerce", "simplii", "simplii financial"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Rogers",
+      "aliases": ["rogers communications", "rogers sportsnet", "sportsnet"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Bell",
+      "aliases": ["bell canada", "bce"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Canadian Tire",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Enbridge",
+      "aliases": ["enb"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Nortel",
+      "aliases": ["northern telecom", "nortel networks"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Telus",
+      "tier": "offindex",
+      "aliases": ["public mobile", "telus health"]
+    },
+    {
+      "display": "Roots",
+      "tier": "offindex",
+      "aliases": ["roots canada"]
+    },
+    {
+      "display": "McCain Foods",
+      "aliases": ["mccain"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Loblaws",
+      "aliases": [
+        "loblaw",
+        "president's choice",
+        "no frills",
+        "superstore",
+        "real canadian superstore",
+        "pc financial"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Couche-Tard",
+      "aliases": ["alimentation couche-tard", "circle k", "couche"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dollarama",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Suncor",
+      "aliases": ["petro-canada", "petro canada", "suncor energy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "WestJet",
+      "aliases": ["west jet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hudson's Bay",
+      "aliases": ["hbc", "the bay", "hudson's bay company", "hudsons bay company", "zellers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Canadian National Railway",
+      "aliases": ["cn", "cn rail", "canadian national", "cnr"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Canadian Pacific Kansas City",
+      "aliases": ["cpkc", "canadian pacific", "cp rail", "cp"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Manulife",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Sun Life",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Brookfield",
+      "aliases": ["brookfield corporation", "brookfield asset management"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Thomson Reuters",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Magna",
+      "aliases": ["magna international"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Barrick",
+      "aliases": ["barrick gold", "barrick mining"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TC Energy",
+      "aliases": ["transcanada"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Restaurant Brands International",
+      "aliases": ["rbi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ski-Doo",
+      "aliases": ["brp", "bombardier recreational products", "sea-doo", "can-am"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sobeys",
+      "tier": "offindex",
+      "aliases": ["iga", "freshco", "empire company"]
+    },
+    {
+      "display": "Metro",
+      "aliases": ["metro inc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Canopy Growth",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Aritzia",
+      "tier": "offindex",
+      "aliases": ["tna", "wilfred"]
+    },
+    {
+      "display": "Molson",
+      "aliases": ["molson coors", "molson canadian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Labatt",
+      "tier": "offindex",
+      "aliases": ["labatts", "labatt blue"]
+    },
+    {
+      "display": "Seagram",
+      "aliases": ["seagrams"],
+      "tier": "offindex"
+    },
+    {
+      "display": "National Bank of Canada",
+      "aliases": ["national bank"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Constellation Software",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Nutrien",
+      "aliases": ["potashcorp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Saputo",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "CAE",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Corus",
+      "tier": "offindex",
+      "aliases": ["corus entertainment", "global tv", "global television"]
+    },
+    {
+      "display": "Kinross",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Teck",
+      "aliases": ["teck resources"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cirque du Soleil",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Lionsgate",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Desjardins",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "OpenText",
+      "aliases": ["open text"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fairfax",
+      "aliases": ["fairfax financial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aurora Cannabis",
+      "aliases": ["aurora"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cohere",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Cameco",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Hootsuite",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "SkipTheDishes",
+      "aliases": ["skip the dishes", "skip"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arc'teryx",
+      "aliases": ["arcteryx"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gildan",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Aldo",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Spin Master",
+      "aliases": ["paw patrol"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Imax",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "CBC",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Second Cup",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Boston Pizza",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Shoppers Drug Mart",
+      "aliases": ["shoppers", "pharmaprix"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Indigo",
+      "aliases": ["chapters"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Porter Airlines",
+      "aliases": ["porter"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Canada Post",
+      "tier": "offindex",
+      "aliases": ["postes canada"]
+    },
+    {
+      "display": "SNC-Lavalin",
+      "aliases": ["snc lavalin", "atkinsrealis"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Great-West Lifeco",
+      "aliases": ["great west life", "canada life"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MAC Cosmetics",
+      "aliases": ["mac"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ballard Power",
+      "aliases": ["ballard"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Eaton's",
+      "aliases": ["eaton", "t eaton"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crown Royal",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wattpad",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Corel",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tilray",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cenovus",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Imperial Oil",
+      "aliases": ["esso canada"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canadian Natural Resources",
+      "aliases": ["cnq", "canadian natural"],
+      "tier": "edge"
+    },
+    {
+      "display": "Husky Energy",
+      "aliases": ["husky"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pembina",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Hydro-Québec",
+      "aliases": ["hydro quebec"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hydro One",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ontario Power Generation",
+      "aliases": ["opg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fortis",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Emera",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Algonquin Power",
+      "aliases": ["algonquin"],
+      "tier": "edge"
+    },
+    {
+      "display": "TransAlta",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Franco-Nevada",
+      "aliases": ["franco nevada"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wheaton Precious Metals",
+      "aliases": ["wheaton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Agnico Eagle",
+      "aliases": ["agnico"],
+      "tier": "edge"
+    },
+    {
+      "display": "First Quantum",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ivanhoe Mines",
+      "aliases": ["ivanhoe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lundin Mining",
+      "aliases": ["lundin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yamana Gold",
+      "aliases": ["yamana"],
+      "tier": "edge"
+    },
+    {
+      "display": "Goldcorp",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Inco",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Falconbridge",
+      "tier": "edge",
+      "aliases": ["noranda"]
+    },
+    {
+      "display": "Alcan",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Quebecor",
+      "aliases": ["videotron"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shaw",
+      "aliases": ["shaw communications"],
+      "tier": "edge"
+    },
+    {
+      "display": "Freedom Mobile",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bell Media",
+      "tier": "edge",
+      "aliases": ["ctv", "tsn"]
+    },
+    {
+      "display": "Postmedia",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CGI",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Celestica",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kinaxis",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Descartes",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lightspeed",
+      "aliases": ["lightspeed commerce"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nuvei",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wealthsimple",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "D2L",
+      "aliases": ["desire2learn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mitel",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "ATI",
+      "aliases": ["ati technologies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matrox",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Xanadu",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "D-Wave",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sierra Wireless",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bauer",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CCM",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mackage",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Moose Knuckles",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kanuk",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Joe Fresh",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "La Senza",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Reitmans",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Le Château",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Danier",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mega Bloks",
+      "aliases": ["mega brands"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nelvana",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "DHX Media",
+      "aliases": ["wildbrain"],
+      "tier": "edge"
+    },
+    {
+      "display": "Entertainment One",
+      "aliases": ["eone"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alliance Atlantis",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Swiss Chalet",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Harvey's",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "A&W Canada",
+      "aliases": ["a&w"],
+      "tier": "edge"
+    },
+    {
+      "display": "St-Hubert",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "New York Fries",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "BeaverTails",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Booster Juice",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pizza Pizza",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mary Brown's",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "MTY Food Group",
+      "aliases": ["mty", "thai express"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cara",
+      "aliases": ["recipe unlimited"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maple Leaf Foods",
+      "aliases": ["maple leaf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clearwater",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cavendish Farms",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Irving Oil",
+      "aliases": ["irving"],
+      "tier": "edge"
+    },
+    {
+      "display": "J.D. Irving",
+      "aliases": ["jd irving"],
+      "tier": "edge"
+    },
+    {
+      "display": "Weston",
+      "aliases": ["george weston"],
+      "tier": "edge"
+    },
+    {
+      "display": "London Drugs",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Jean Coutu",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Rexall",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Rona",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Home Hardware",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Giant Tiger",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mark's",
+      "aliases": ["marks work wearhouse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sport Chek",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sleep Country",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Leon's",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "The Brick",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Air Transat",
+      "aliases": ["transat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sunwing",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "VIA Rail",
+      "aliases": ["via"],
+      "tier": "edge"
+    },
+    {
+      "display": "Purolator",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "TFI International",
+      "aliases": ["tfi", "transforce"],
+      "tier": "edge"
+    },
+    {
+      "display": "Waste Connections",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "GFL",
+      "aliases": ["gfl environmental"],
+      "tier": "edge"
+    },
+    {
+      "display": "WSP",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Stantec",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Intact",
+      "aliases": ["intact financial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Power Corporation",
+      "aliases": ["power corp"],
+      "tier": "edge"
+    },
+    {
+      "display": "IGM",
+      "aliases": ["ig wealth"],
+      "tier": "edge"
+    },
+    {
+      "display": "Onex",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CPP Investments",
+      "aliases": ["cppib", "canada pension plan"],
+      "tier": "edge"
+    },
+    {
+      "display": "CDPQ",
+      "aliases": ["caisse de depot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ontario Teachers'",
+      "aliases": ["otpp", "ontario teachers pension plan"],
+      "tier": "edge"
+    },
+    {
+      "display": "OMERS",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "TMX Group",
+      "aliases": ["tmx", "toronto stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "EQ Bank",
+      "aliases": ["equitable bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tangerine",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Laurentian Bank",
+      "aliases": ["laurentian"],
+      "tier": "edge"
+    },
+    {
+      "display": "ATB Financial",
+      "aliases": ["atb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vancity",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Four Seasons",
+      "aliases": ["four seasons hotels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fairmont",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MEC",
+      "aliases": ["mountain equipment co-op", "mountain equipment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bulk Barn",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Keg",
+      "aliases": ["keg"],
+      "tier": "edge"
+    },
+    {
+      "display": "DavidsTea",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yellow Pages",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "1Password",
+      "aliases": ["agilebits"],
+      "tier": "edge"
+    },
+    {
+      "display": "FreshBooks",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hopper",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ecobee",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Valeant",
+      "aliases": ["bausch health", "bausch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Apotex",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Herschel",
+      "aliases": ["herschel supply"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sorel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Harry Rosen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Holt Renfrew",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Birks",
+      "aliases": ["maison birks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Laura Secord",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kicking Horse Coffee",
+      "aliases": ["kicking horse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sleeman",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Moosehead",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Save-On-Foods",
+      "aliases": ["pattison", "jim pattison group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lee Valley",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Crave",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cineplex",
+      "aliases": ["cineplex odeon"],
+      "tier": "edge"
+    },
+    {
+      "display": "BioWare",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Globe and Mail",
+      "aliases": ["the globe and mail"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cogeco",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fido",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Koodo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Canadian Airlines",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ritchie Bros",
+      "aliases": ["ritchie brothers", "rb global"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Ordinary",
+      "aliases": ["deciem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canada Dry",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BC Hydro",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Canadian Club",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Plenty of Fish",
+      "aliases": ["pof"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flickr",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Questrade",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Koho",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Future Shop",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Black's Photography",
+      "aliases": ["blacks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canadian Solar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "LCBO",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Whistler Blackcomb",
+      "aliases": ["intrawest"],
+      "tier": "edge"
+    },
+    {
+      "display": "White Spot",
+      "aliases": ["triple o's"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mr. Sub",
+      "aliases": ["mister sub"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robin's Donuts",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Smoke's Poutinerie",
+      "aliases": ["smokes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alexander Keith's",
+      "aliases": ["keiths"],
+      "tier": "edge"
+    },
+    {
+      "display": "Steam Whistle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Montana's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kelseys",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jack Astor's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Moxies",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Milestones",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cora",
+      "aliases": ["chez cora"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pizza Nova",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pizza 73",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Panago",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "John Fluevog",
+      "aliases": ["fluevog"],
+      "tier": "edge"
+    },
+    {
+      "display": "Native Shoes",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "La Vie en Rose",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pet Valu",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Old Dutch",
+      "aliases": ["old dutch foods"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hawkins Cheezies",
+      "aliases": ["cheezies", "hawkins"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clearly Canadian",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Massey Ferguson",
+      "aliases": ["massey harris"],
+      "tier": "edge"
+    },
+    {
+      "display": "Avro Canada",
+      "aliases": ["avro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bre-X",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Placer Dome",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "CHUM",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "City",
+      "aliases": ["citytv"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wave Financial",
+      "aliases": ["wave"],
+      "tier": "edge"
+    },
+    {
+      "display": "Neo Financial",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Manitoba Hydro",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cargojet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Saje",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Structube",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Article",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Endy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Royal LePage",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cadillac Fairview",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Canada's Wonderland",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BC Ferries",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Virgin Plus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mark Anthony Group",
+      "aliases": ["white claw", "mike's hard lemonade"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ganong",
+      "aliases": ["ganong bros", "ganong brothers"],
+      "tier": "fattail",
+      "fact": "This New Brunswick candy maker has made pink cinnamon sweets called Chicken Bones since 1885."
+    }
+  ],
+  "tail": [
+    "Freshii",
+    "East Side Mario's",
+    "Earls",
+    "Cactus Club|cactus club cafe",
+    "Umbra",
+    "Manitobah Mukluks|manitobah",
+    "Nature's Path",
+    "CCL Industries|ccl",
+    "FirstService",
+    "Tourmaline",
+    "ARC Resources",
+    "MEG Energy",
+    "Crescent Point|veren",
+    "Whitecap",
+    "Ovintiv|encana",
+    "Nexen",
+    "Talisman",
+    "Methanex",
+    "NOVA Chemicals",
+    "Agrium",
+    "West Fraser",
+    "Canfor",
+    "Resolute Forest Products|resolute|abitibi",
+    "Domtar",
+    "Cascades",
+    "Kruger",
+    "Tembec",
+    "Atco",
+    "AltaGas",
+    "Keyera",
+    "Gibson Energy",
+    "Parkland",
+    "Capital Power",
+    "Boralex",
+    "Northland Power",
+    "Brookfield Renewable",
+    "Brookfield Infrastructure",
+    "RioCan",
+    "Choice Properties",
+    "SmartCentres",
+    "H&R",
+    "Allied Properties",
+    "Colliers",
+    "Altus",
+    "Boyd Group|boyd",
+    "AutoCanada",
+    "Linamar",
+    "Martinrea",
+    "NFI Group|new flyer|nfi",
+    "Lion Electric",
+    "Prevost",
+    "Nova Bus",
+    "De Havilland Canada|de havilland",
+    "Viking Air",
+    "Pratt & Whitney Canada",
+    "Heroux-Devtek",
+    "MDA|mda space",
+    "Telesat",
+    "COM DEV",
+    "DALSA|teledyne dalsa",
+    "Evertz",
+    "Enghouse",
+    "Docebo",
+    "Coveo",
+    "Dayforce|ceridian",
+    "Ada",
+    "Clio",
+    "Vidyard",
+    "PointClickCare",
+    "Geotab",
+    "Kik",
+    "Dapper Labs|dapper",
+    "Sanctuary AI",
+    "Waabi",
+    "Element AI",
+    "Bitfarms",
+    "Hut 8",
+    "Biovail",
+    "Pharmascience",
+    "Jamieson",
+    "AbCellera",
+    "Zymeworks",
+    "Well Health",
+    "Organigram",
+    "Cronos",
+    "SNDL",
+    "HEXO",
+    "Great Canadian Gaming",
+    "Clearly|clearly contacts",
+    "Well.ca",
+    "Frank And Oak",
+    "Peace Collective",
+    "Kit and Ace",
+    "Kamik",
+    "Baffin",
+    "Tilley",
+    "Pajar",
+    "Rudsak",
+    "Soia & Kyo",
+    "M0851",
+    "Lolë",
+    "Dynamite|garage clothing|groupe dynamite",
+    "Ardene",
+    "Suzy Shier",
+    "Bootlegger",
+    "Tip Top Tailors",
+    "Simons|la maison simons",
+    "Ssense",
+    "Peoples Jewellers",
+    "Purdys|purdys chocolatier",
+    "Dare Foods|dare",
+    "Redpath",
+    "Rogers Chocolates",
+    "Van Houtte",
+    "Big Rock",
+    "Corby",
+    "Andrew Peller",
+    "Cott|primo water",
+    "Lassonde",
+    "Agropur",
+    "Premium Brands",
+    "SunOpta",
+    "High Liner",
+    "Schneiders",
+    "Olymel",
+    "Co-op|federated co-operatives",
+    "Longo's",
+    "Farm Boy",
+    "Freson Bros",
+    "Uniprix",
+    "Brunet",
+    "Familiprix",
+    "Peavey Mart",
+    "Princess Auto",
+    "Kal Tire",
+    "Hart Stores",
+    "Dorel",
+    "Cinar",
+    "Teletoon",
+    "Stingray",
+    "Breakthrough Entertainment",
+    "Behaviour Interactive",
+    "Digital Extremes",
+    "Relic Entertainment|relic",
+    "Ludia",
+    "Nordion",
+    "Torstar|toronto star",
+    "SaskTel",
+    "Eastlink",
+    "Flair Airlines|flair",
+    "Greyhound Canada",
+    "Canada Steamship Lines",
+    "Algoma Steel|algoma",
+    "Stelco",
+    "Dofasco",
+    "Russel Metals",
+    "Toromont",
+    "Finning",
+    "Ag Growth",
+    "Winpak",
+    "Transcontinental",
+    "Hudbay|hudbay minerals",
+    "Eldorado Gold",
+    "IAMGOLD",
+    "B2Gold",
+    "SSR Mining",
+    "Pan American Silver",
+    "Alamos Gold",
+    "Capstone",
+    "Sherritt",
+    "Tentree",
+    "Vessi",
+    "DUER",
+    "Reigning Champ",
+    "Nudestix",
+    "Marcelle",
+    "Annabelle Cosmetics",
+    "Lise Watier",
+    "Cake Beauty",
+    "COBS Bread|cobs",
+    "Osmow's",
+    "Mucho Burrito",
+    "Quesada",
+    "Timothy's|timothys coffee",
+    "Balzac's",
+    "Blenz|blenz coffee",
+    "Country Style",
+    "Coffee Time",
+    "Poutineville",
+    "La Belle Province",
+    "Covered Bridge",
+    "Humpty Dumpty",
+    "Mill Street",
+    "Okanagan Spring",
+    "Coast Capital",
+    "Meridian|meridian credit union",
+    "Home Capital",
+    "Tridel",
+    "Mattamy|mattamy homes",
+    "Oxford Properties",
+    "Ivanhoé Cambridge",
+    "EllisDon",
+    "PCL Construction|pcl",
+    "Aecon",
+    "Ledcor",
+    "Golder|golder associates",
+    "Bricklin",
+    "Hydrogenics",
+    "Westport",
+    "Loop Industries",
+    "Li-Cycle",
+    "New Gold",
+    "Torex Gold|torex",
+    "Osisko|osisko gold",
+    "Detour Gold",
+    "Denison Mines|denison",
+    "NexGen Energy|nexgen",
+    "Centerra Gold|centerra",
+    "Equinox Gold",
+    "First Majestic",
+    "Lundin Gold",
+    "Orla Mining|orla",
+    "Seabridge Gold|seabridge",
+    "OceanaGold",
+    "Peyto",
+    "Baytex",
+    "Vermilion Energy|vermilion",
+    "Paramount Resources",
+    "Birchcliff",
+    "NuVista",
+    "Strathcona Resources|strathcona",
+    "South Bow",
+    "Inter Pipeline",
+    "Trican",
+    "Precision Drilling",
+    "Ensign Energy|ensign",
+    "Enerplus",
+    "EPCOR",
+    "ENMAX",
+    "SaskPower",
+    "NB Power",
+    "FortisBC",
+    "Toronto Hydro",
+    "Nova Scotia Power",
+    "Marine Atlantic",
+    "Canadian North",
+    "Wardair",
+    "CanJet",
+    "Zoom Airlines",
+    "Jetsgo",
+    "Lynx Air",
+    "Bearskin Airlines",
+    "Pacific Western Airlines",
+    "Bison Transport",
+    "Day & Ross",
+    "CHC Helicopter",
+    "Softchoice",
+    "TekSavvy",
+    "Chatr",
+    "Lucky Mobile",
+    "Borrowell",
+    "Coinsquare",
+    "NDAX",
+    "Bitbuy",
+    "Shakepay",
+    "ApplyBoard",
+    "Axonify",
+    "Bench Accounting",
+    "Unbounce",
+    "Thinkific",
+    "Benevity",
+    "Jobber",
+    "Klei Entertainment|klei",
+    "Capybara Games",
+    "Eidos-Montréal",
+    "Inkbox",
+    "RW&CO",
+    "Woodward's",
+    "Mappins",
+    "Sunrise Records",
+    "Sail Outdoors",
+    "Sports Experts",
+    "Altitude Sports",
+    "Mondetta",
+    "Sher-Wood|sherwood hockey",
+    "Hespeler",
+    "National Film Board|nfb",
+    "YTV",
+    "Treehouse|treehouse tv",
+    "Metrolinx",
+    "Global Pet Foods",
+    "Spence Diamonds",
+    "Consumers Distributing",
+    "Beaver Lumber",
+    "Sam the Record Man",
+    "Cervélo",
+    "Rocky Mountain Bicycles",
+    "Norco",
+    "Devinci",
+    "Argon 18",
+    "Louis Garneau",
+    "Stanfield's",
+    "Delta Hotels",
+    "Sandman Hotels|sandman",
+    "CAA",
+    "Co-operators",
+    "Empire Life",
+    "ivari",
+    "Definity|economical insurance|economical",
+    "Wawanesa",
+    "Beneva",
+    "Industrial Alliance|ia financial",
+    "CI Financial",
+    "Fiera Capital|fiera",
+    "Mackenzie Investments|mackenzie",
+    "AGF",
+    "Sprott",
+    "Canaccord Genuity|canaccord",
+    "AIMCo",
+    "BCI",
+    "PSP Investments|psp",
+    "Export Development Canada|edc",
+    "BDC",
+    "Trisura",
+    "goeasy|easyfinancial",
+    "Propel Holdings",
+    "Money Mart",
+    "General Fusion",
+    "CarbonCure",
+    "Carbon Engineering",
+    "Svante",
+    "Hydrostor",
+    "Nord Quantique",
+    "AlayaCare",
+    "PocketPills",
+    "Trulioo",
+    "Visier",
+    "Elastic Path",
+    "Copperleaf",
+    "Absolute Software",
+    "Sandvine",
+    "QNX",
+    "Certicom",
+    "Newbridge Networks|newbridge",
+    "JDS Uniphase|jds fitel",
+    "Gandalf Technologies",
+    "Cognos",
+    "Delrina",
+    "Softimage",
+    "Alias Research",
+    "Discreet Logic",
+    "Side Effects Software|sidefx",
+    "Zarlink",
+    "PMC-Sierra",
+    "Genesis Microchip",
+    "Gennum",
+    "Leitch",
+    "Miranda Technologies",
+    "Kepler Communications",
+    "GHGSat",
+    "NorthStar Earth & Space",
+    "Magellan Aerospace",
+    "Diamond Aircraft",
+    "Bristol Aerospace"
+  ],
+  "ambiguous": [],
+  "notes": "Open list: large listed firms, household brands, pension funds and some defunct or renamed firms. Restaurant Brands counts apart from Tim Hortons because players name both. Burger King is American and not an alias. Ubisoft is French and out. Fat Tail sources: https://en.wikipedia.org/wiki/Ganong_Bros. https://www.cbc.ca/news/canada/new-brunswick/chicken-bones-candy-ganong-st-stephen-1.4454303 Flickr counts because it was built by Ludicorp in Vancouver. Slack is left out: its head office was in San Francisco. Zellers and Noranda are aliases of the firms that took them over."
+}

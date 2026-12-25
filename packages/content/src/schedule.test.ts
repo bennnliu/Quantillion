@@ -6,10 +6,10 @@ import { contentRoot } from './load';
 import { PROMPT_PLAN, plannedPrompt, plannedSlots } from './plan';
 import { pickPractice } from './practice';
 import {
-  CYCLE_DAYS,
   conflictTest,
   formatSchedule,
   generateSchedule,
+  MIN_GAP_DAYS,
   mulberry32,
   SCHEDULE_ROWS,
   validateConflicts,
@@ -27,17 +27,16 @@ const editRow = (change: (rows: string[][]) => void) => {
 };
 
 describe('plan', () => {
-  it('has 42 prompts, six per slot', () => {
-    expect(PROMPT_PLAN).toHaveLength(42);
-    expect(plannedSlots().map((s) => s.length)).toEqual(Array(7).fill(CYCLE_DAYS));
-    expect(new Set(PROMPT_PLAN.map((p) => p.id)).size).toBe(42);
+  it('has 31 prompts per slot, one for each day of the longest month', () => {
+    expect(PROMPT_PLAN).toHaveLength(217);
+    expect(plannedSlots().map((s) => s.length)).toEqual(Array(7).fill(31));
+    expect(new Set(PROMPT_PLAN.map((p) => p.id)).size).toBe(217);
   });
 });
 
 describe('committed schedule.json and conflicts.json', () => {
   it('are valid', () => {
     expect(issues).toEqual([]);
-    expect(conflicts).toHaveLength(8);
     expect(schedule.length).toBeGreaterThanOrEqual(SCHEDULE_ROWS);
   });
 
@@ -47,13 +46,13 @@ describe('committed schedule.json and conflicts.json', () => {
       expect(row.map((id) => plannedPrompt(id)?.slot)).toEqual([1, 2, 3, 4, 5, 6, 7]);
       expect(hasConflict(row)).toBe(false);
       for (const id of row) {
-        expect(day - (lastUse.get(id) ?? -99)).toBeGreaterThanOrEqual(3);
+        expect(day - (lastUse.get(id) ?? -99)).toBeGreaterThanOrEqual(MIN_GAP_DAYS);
         lastUse.set(id, day);
       }
     });
-    for (let d = 0; d < schedule.length; d += CYCLE_DAYS) {
-      expect(new Set(schedule.slice(d, d + CYCLE_DAYS).flat()).size).toBe(42);
-    }
+    // Any 34 days hold the whole bank, and the first month does so without a repeat.
+    expect(new Set(schedule.slice(0, 31).flat()).size).toBe(217);
+    for (let d = 0; d + 34 <= schedule.length; d++) expect(new Set(schedule.slice(d, d + 34).flat()).size).toBe(217);
   });
 });
 
@@ -84,8 +83,8 @@ describe('generateSchedule', () => {
   it('refuses bad input', () => {
     expect(() => generateSchedule({ conflicts, from: 5 })).toThrow(/only 0 earlier/);
     expect(() => generateSchedule({ conflicts, from: Number.NaN })).toThrow(/--from/);
-    expect(() => generateSchedule({ conflicts, rows: 10 })).toThrow(/multiple/);
-    expect(() => generateSchedule({ conflicts, slots: [['a']] })).toThrow(/exactly 6/);
+    expect(() => generateSchedule({ conflicts, rows: 0 })).toThrow(/whole number/);
+    expect(() => generateSchedule({ conflicts, slots: [['a']] })).toThrow(/more than 30/);
     const impossible = plannedSlots()[1]!.map((id): [string, string] => ['currency', id]);
     expect(() => generateSchedule({ conflicts: impossible, rows: 6 })).toThrow(/No valid order/);
   });
@@ -94,7 +93,6 @@ describe('generateSchedule', () => {
 describe('validateSchedule and validateConflicts', () => {
   it('report each broken rule', () => {
     expect(codes('x')).toContain('SCHEDULE_SHAPE');
-    expect(codes(schedule.slice(0, 7))).toContain('SCHEDULE_LENGTH');
     expect(codes(editRow((r) => void r[0]!.pop()))).toContain('SCHEDULE_ROW');
     expect(
       codes(
@@ -111,13 +109,6 @@ describe('validateSchedule and validateConflicts', () => {
         }),
       ),
     ).toContain('SCHEDULE_GAP');
-    expect(
-      codes(
-        editRow((r) => {
-          r[3] = [...r[0]!];
-        }),
-      ),
-    ).toContain('SCHEDULE_CYCLE');
     expect(codes(editRow((r) => Object.assign(r[0]!, { 0: 'market-animal', 3: 'trading-slang' })))).toContain(
       'SCHEDULE_CONFLICT',
     );

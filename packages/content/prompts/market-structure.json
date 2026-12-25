@@ -1,0 +1,1250 @@
+{
+  "id": "market-structure",
+  "slot": 4,
+  "text": "Name a term about how orders and exchanges work.",
+  "label": "Orders and exchanges",
+  "category": "Market structure",
+  "scope": "Order types, quotes, venues, roles, rules, auctions, clearing and jargon of how trading works.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 100,
+  "strip": {
+    "prefix": ["the", "stock"],
+    "suffix": ["order", "orders", "trading", "trade", "system"]
+  },
+  "sources": [
+    "https://convextrade.com/glossary/topic/market-microstructure",
+    "https://www.iex.io/technology",
+    "https://www.marketplace.org/story/2018/09/19/the-business-case-stock-market-bump"
+  ],
+  "answers": [
+    {
+      "display": "Bid",
+      "aliases": ["bid price", "best bid", "bids", "highest bid", "buy price", "bidding", "bidder"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Ask",
+      "aliases": ["ask price", "offer", "best ask", "asks", "offer price", "best offer", "sell price", "asking price"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bid-ask spread",
+      "aliases": [
+        "spread",
+        "bid ask",
+        "bid offer spread",
+        "spreads",
+        "bid and ask",
+        "bid/ask",
+        "the spread",
+        "wide spread",
+        "tight spread",
+        "penny spread"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Limit order",
+      "aliases": ["limit", "limit price", "buy limit", "sell limit", "limit buy", "limit sell", "lmt"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Market order",
+      "aliases": ["market", "market price", "at market", "market buy", "market sell", "mkt"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Liquidity",
+      "aliases": ["liquid", "liquidity pool"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Order book",
+      "aliases": ["limit order book", "lob", "book", "central limit order book", "clob", "the book", "orderbook"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Market maker",
+      "aliases": ["market makers", "market making", "mm", "marketmaker"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Volume",
+      "aliases": ["trading volume", "volumes", "daily volume", "average daily volume", "adv", "share volume"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Stop order",
+      "aliases": [
+        "stop loss",
+        "stop",
+        "stop loss order",
+        "stop market order",
+        "stop market",
+        "stops",
+        "sell stop",
+        "buy stop",
+        "stopped out",
+        "stop out",
+        "sell stop order",
+        "guaranteed stop"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Dark pool",
+      "aliases": ["dark pools", "dark liquidity", "dark trading"],
+      "tier": "crowded"
+    },
+    {
+      "display": "High-frequency trading",
+      "aliases": ["hft", "high frequency", "high-frequency trader", "high frequency traders"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Slippage",
+      "aliases": ["price slippage", "negative slippage", "positive slippage"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Payment for order flow",
+      "aliases": ["pfof", "order flow payment"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Buy order",
+      "aliases": ["buy", "buying", "long", "going long", "buyer", "buyers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sell order",
+      "aliases": ["sell", "selling", "seller", "sellers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Short selling",
+      "aliases": ["short", "shorting", "short sale", "short sell", "going short"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Broker",
+      "aliases": ["brokerage", "stockbroker", "broker dealer", "broker-dealer", "brokers", "online broker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Exchange",
+      "aliases": [
+        "stock exchange",
+        "stock market",
+        "exchanges",
+        "nyse",
+        "nasdaq",
+        "new york stock exchange",
+        "cboe",
+        "cme",
+        "lse",
+        "london stock exchange",
+        "tokyo stock exchange",
+        "hong kong stock exchange",
+        "euronext",
+        "iex",
+        "tse",
+        "hkex",
+        "bats",
+        "memx",
+        "nyse arca"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trader",
+      "aliases": ["traders"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stop-limit order",
+      "aliases": ["stop limit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trailing stop",
+      "aliases": ["trailing stop loss", "trailing stop order", "trailing", "trailing stop limit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fill",
+      "aliases": ["filled", "fills", "order fill", "filled order", "full fill"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Partial fill",
+      "aliases": ["partially filled", "partial", "partial fills"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Execution",
+      "aliases": ["trade execution", "order execution", "executed", "execute"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fill or kill",
+      "aliases": ["fok"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Good till cancelled",
+      "aliases": [
+        "gtc",
+        "good til canceled",
+        "good until cancelled",
+        "good till canceled",
+        "good til cancelled",
+        "good until canceled"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Day order",
+      "aliases": ["good for day", "day", "gfd", "good for the day"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Iceberg order",
+      "aliases": ["iceberg", "hidden size", "reserve order", "icebergs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Settlement",
+      "aliases": ["settle", "settlement date", "settling", "settlement cycle", "trade settlement"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Clearing house",
+      "aliases": [
+        "clearinghouse",
+        "clearing",
+        "ccp",
+        "central counterparty",
+        "clearing houses",
+        "dtcc",
+        "cleared",
+        "nscc",
+        "occ",
+        "options clearing corporation",
+        "lch",
+        "eurex clearing"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Circuit breaker",
+      "aliases": ["circuit breakers", "market wide circuit breaker", "mwcb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trading halt",
+      "aliases": ["halt", "halted", "trading suspension", "suspended", "trading halts", "suspension"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Opening bell",
+      "aliases": ["market open", "open", "the open", "bell", "the bell", "opening"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Closing bell",
+      "aliases": ["market close", "close", "the close", "closing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pre-market",
+      "aliases": ["premarket", "pre-market trading", "before hours", "pre market hours"],
+      "tier": "offindex"
+    },
+    {
+      "display": "After-hours trading",
+      "aliases": [
+        "after hours",
+        "extended hours",
+        "post market",
+        "aftermarket",
+        "extended hours trading",
+        "postmarket"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Listing",
+      "aliases": ["listed", "listing requirements", "listed company"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Delisting",
+      "aliases": ["delisted", "delist"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ticker",
+      "aliases": ["ticker symbol", "symbol", "stock symbol", "ticker tape", "tickers", "stock ticker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tick size",
+      "aliases": ["tick", "minimum price increment", "ticks", "minimum tick", "penny increment"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Market depth",
+      "aliases": ["depth", "depth of market", "dom", "depth of book"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Order flow",
+      "aliases": ["flow", "toxic flow", "order flow toxicity"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Volatility",
+      "aliases": ["volatile"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Margin",
+      "aliases": [
+        "margin call",
+        "buying on margin",
+        "margin account",
+        "initial margin",
+        "maintenance margin",
+        "margin requirement",
+        "variation margin",
+        "span margin",
+        "cross margin",
+        "isolated margin"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arbitrage",
+      "aliases": ["arb", "arbitrageur"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Algorithmic trading",
+      "aliases": [
+        "algo",
+        "algo trading",
+        "algorithm",
+        "algos",
+        "automated trading",
+        "algorithms",
+        "algorithmic",
+        "program trading",
+        "bots",
+        "trading bot"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Front running",
+      "aliases": ["frontrunning", "front-running"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Price",
+      "aliases": ["quoted price", "share price", "stock price", "best price", "execution price", "average price"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quote",
+      "aliases": ["quotes", "quotation", "price quote", "stock quote", "quoting", "real time quotes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Commission",
+      "aliases": ["commissions", "brokerage fee", "commission free", "broker fee", "zero commission"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lot",
+      "aliases": ["round lot", "lot size", "board lot", "lots", "100 shares", "standard lot"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Floor trading",
+      "aliases": ["trading floor", "floor trader", "the floor", "floor broker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "National best bid and offer",
+      "aliases": [
+        "nbbo",
+        "national best bid offer",
+        "bbo",
+        "best bid and offer",
+        "inside quote",
+        "top of book",
+        "inside market",
+        "protected quote"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Odd lot",
+      "aliases": ["odd lots"],
+      "tier": "edge"
+    },
+    {
+      "display": "Immediate or cancel",
+      "aliases": ["ioc"],
+      "tier": "edge"
+    },
+    {
+      "display": "All or none",
+      "aliases": ["aon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market on close",
+      "aliases": ["moc", "market on close order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Limit on close",
+      "aliases": ["loc", "limit on close order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market on open",
+      "aliases": ["moo", "market on open order"],
+      "tier": "edge"
+    },
+    {
+      "display": "VWAP",
+      "aliases": ["volume weighted average price", "vwap order"],
+      "tier": "edge"
+    },
+    {
+      "display": "TWAP",
+      "aliases": ["time weighted average price"],
+      "tier": "edge"
+    },
+    {
+      "display": "Time in force",
+      "aliases": ["tif"],
+      "tier": "edge"
+    },
+    {
+      "display": "Good till date",
+      "aliases": ["gtd", "good til date", "good until date"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bracket order",
+      "aliases": ["bracket"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matching engine",
+      "aliases": ["order matching", "match engine", "matching", "trade matching", "matching orders", "match"],
+      "tier": "edge"
+    },
+    {
+      "display": "Price-time priority",
+      "aliases": ["fifo", "first in first out", "time priority", "price time", "price priority"],
+      "tier": "edge"
+    },
+    {
+      "display": "Queue position",
+      "aliases": ["queue", "queue priority", "place in line"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maker-taker",
+      "aliases": [
+        "maker taker",
+        "maker taker fees",
+        "maker fee",
+        "taker fee",
+        "maker",
+        "taker",
+        "maker/taker",
+        "maker taker model"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Exchange fee",
+      "aliases": [
+        "fees",
+        "transaction fee",
+        "exchange fees",
+        "transaction fees",
+        "trading fees",
+        "fee",
+        "sec fee",
+        "section 31 fee",
+        "trading activity fee"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Last price",
+      "aliases": ["last", "last trade", "last sale", "last traded price"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mid price",
+      "aliases": ["midpoint", "mid", "midpoint price", "mid market", "mid-price"],
+      "tier": "edge"
+    },
+    {
+      "display": "Opening auction",
+      "aliases": ["opening cross", "open auction", "opening print"],
+      "tier": "edge"
+    },
+    {
+      "display": "Closing auction",
+      "aliases": ["closing cross", "close auction", "closing print"],
+      "tier": "edge"
+    },
+    {
+      "display": "Best execution",
+      "aliases": ["best ex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Price improvement",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Price discovery",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Order imbalance",
+      "aliases": [
+        "imbalance",
+        "order imbalances",
+        "buy imbalance",
+        "sell imbalance",
+        "order book imbalance",
+        "auction imbalance"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Designated market maker",
+      "aliases": ["dmm", "specialist", "specialists", "nyse specialist"],
+      "tier": "edge"
+    },
+    {
+      "display": "Internalization",
+      "aliases": ["internalisation", "internalizer", "internaliser", "internalized"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wholesaler",
+      "aliases": ["wholesalers", "wholesale market maker", "citadel securities"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smart order routing",
+      "aliases": ["smart order router", "sor", "smart routing", "order routing", "routing", "smart order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Electronic communication network",
+      "aliases": ["ecn", "ecns"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alternative trading system",
+      "aliases": ["ats", "alternative trading systems"],
+      "tier": "edge"
+    },
+    {
+      "display": "Over the counter",
+      "aliases": ["otc", "otc market", "over-the-counter", "pink sheets", "otc markets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Block trade",
+      "aliases": ["block", "block trading", "blocks", "block order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market impact",
+      "aliases": ["price impact", "impact"],
+      "tier": "edge"
+    },
+    {
+      "display": "Latency",
+      "aliases": ["low latency", "speed", "ultra low latency"],
+      "tier": "edge"
+    },
+    {
+      "display": "Colocation",
+      "aliases": ["co-location", "co location", "colo", "colocated"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flash crash",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Spoofing",
+      "aliases": ["spoof", "spoofer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Layering",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wash trade",
+      "aliases": ["wash trading", "wash sale", "wash trades"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quote stuffing",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Uptick rule",
+      "aliases": ["short sale rule", "ssr", "alternative uptick rule", "uptick"],
+      "tier": "edge"
+    },
+    {
+      "display": "Failure to deliver",
+      "aliases": ["ftd", "fail to deliver", "fails to deliver", "ftds", "failed trade", "settlement failure"],
+      "tier": "edge"
+    },
+    {
+      "display": "Level 2",
+      "aliases": ["level ii", "level 2 data", "level two", "l2", "level 2 quotes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Level 1",
+      "aliases": ["level one", "level i", "l1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Time and sales",
+      "aliases": ["the tape", "tape", "tape reading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Order type",
+      "aliases": ["order types"],
+      "tier": "edge"
+    },
+    {
+      "display": "Price taker",
+      "aliases": [
+        "liquidity taker",
+        "aggressive order",
+        "marketable order",
+        "marketable limit order",
+        "taking liquidity",
+        "crossing the spread",
+        "cross the spread",
+        "aggressor"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Liquidity provider",
+      "aliases": [
+        "lp",
+        "liquidity providers",
+        "providing liquidity",
+        "passive order",
+        "adding liquidity",
+        "resting order",
+        "post liquidity"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Cancel order",
+      "aliases": [
+        "cancel",
+        "cancelled order",
+        "canceled order",
+        "cancellation",
+        "cancelled",
+        "cancel replace",
+        "order cancellation",
+        "modify order"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Pending order",
+      "aliases": ["open order", "working order", "open orders", "pending orders", "live order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hidden order",
+      "aliases": ["hidden orders", "non-displayed order", "hidden", "hidden liquidity", "non displayed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Custodian",
+      "aliases": ["custody", "custodian bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Counterparty",
+      "aliases": ["counterparties", "counter party"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regulation NMS",
+      "aliases": ["reg nms", "national market system", "nms"],
+      "tier": "edge"
+    },
+    {
+      "display": "SEC",
+      "aliases": ["securities and exchange commission", "regulator", "regulators"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lit market",
+      "aliases": ["lit exchange", "lit venue", "lit pool", "lit", "displayed order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Auction",
+      "aliases": ["call auction", "periodic auction", "auctions"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clearing broker",
+      "aliases": ["clearing firm", "clearing member"],
+      "tier": "edge"
+    },
+    {
+      "display": "Open interest",
+      "aliases": ["oi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trading hours",
+      "aliases": ["market hours", "regular trading hours", "rth", "core hours", "trading session", "session"],
+      "tier": "edge"
+    },
+    {
+      "display": "24-hour trading",
+      "aliases": [
+        "overnight trading",
+        "overnight",
+        "24/7 trading",
+        "24/5 trading",
+        "overnight session",
+        "round the clock trading"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Limit up-limit down",
+      "aliases": [
+        "limit up limit down",
+        "luld",
+        "limit down",
+        "limit up",
+        "price bands",
+        "price band",
+        "price limits",
+        "price limit",
+        "daily limit"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Naked short selling",
+      "aliases": ["naked short", "naked shorting"],
+      "tier": "edge"
+    },
+    {
+      "display": "One cancels the other",
+      "aliases": ["oco", "one cancels other"],
+      "tier": "edge"
+    },
+    {
+      "display": "IPO",
+      "aliases": ["initial public offering", "going public"],
+      "tier": "edge"
+    },
+    {
+      "display": "Day trading",
+      "aliases": ["day trader", "daytrading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leverage",
+      "aliases": ["leveraged"],
+      "tier": "edge"
+    },
+    {
+      "display": "Open outcry",
+      "aliases": ["pit trading", "pit", "trading pit", "the pit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Closing price",
+      "aliases": ["previous close", "official close"],
+      "tier": "edge"
+    },
+    {
+      "display": "Opening price",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "T+1",
+      "aliases": ["t1", "t plus one", "t+1 settlement"],
+      "tier": "edge"
+    },
+    {
+      "display": "FINRA",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Position",
+      "aliases": ["open position", "close position"],
+      "tier": "edge"
+    },
+    {
+      "display": "Take profit",
+      "aliases": ["take profit order", "tp", "profit target"],
+      "tier": "edge"
+    },
+    {
+      "display": "Supply and demand",
+      "aliases": ["supply", "demand"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stock",
+      "aliases": ["shares", "equities", "equity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Post-only",
+      "aliases": ["post only", "add liquidity only"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pegged order",
+      "aliases": ["peg", "pegged", "midpoint peg", "primary peg", "market peg", "peg order", "discretionary peg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market data feed",
+      "aliases": ["direct feed", "market data", "data feed", "proprietary feed", "itch", "feed", "tick data"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crossing network",
+      "aliases": ["crossing", "cross trade", "crossing trade", "cross", "crossing networks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ex-dividend date",
+      "aliases": ["ex date", "ex-dividend"],
+      "tier": "edge"
+    },
+    {
+      "display": "Direct market access",
+      "aliases": ["dma", "sponsored access", "direct access", "naked access"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rebate",
+      "aliases": ["liquidity rebate", "exchange rebate", "maker rebate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Short interest",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fat-finger check",
+      "aliases": [
+        "fat finger",
+        "fat finger error",
+        "pre-trade risk check",
+        "pre-trade risk checks",
+        "risk check",
+        "pre trade risk"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Order size",
+      "aliases": [
+        "size",
+        "bid size",
+        "ask size",
+        "quantity",
+        "lot quantity",
+        "order quantity",
+        "minimum order",
+        "contract size"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Secondary market",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trade date",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Decentralized exchange",
+      "aliases": ["dex", "decentralised exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regulation",
+      "aliases": ["market regulation", "regulations"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hedge",
+      "aliases": ["hedging", "hedger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trade",
+      "aliases": ["transaction", "trades"],
+      "tier": "edge"
+    },
+    {
+      "display": "Speed bump",
+      "aliases": ["speed bumps", "iex speed bump", "magic shoebox", "magic shoe box", "coiled fiber"],
+      "tier": "fattail",
+      "fact": "The exchange IEX coils miles of optical fibre in a box, just to slow orders by 350 millionths of a second."
+    },
+    {
+      "display": "Physical delivery",
+      "aliases": ["physical settlement", "physically settled"],
+      "tier": "edge"
+    },
+    {
+      "display": "Primary market",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Direct listing",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Prime broker",
+      "aliases": ["prime brokerage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Illiquid",
+      "aliases": ["illiquidity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash settlement",
+      "aliases": ["cash settled"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pattern day trader rule",
+      "aliases": ["pdt", "pdt rule", "pattern day trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fractional share",
+      "aliases": ["fractional shares", "fractional trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dealer",
+      "aliases": ["dealers", "dealer broker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Futures contract",
+      "aliases": ["futures", "future", "contract"],
+      "tier": "edge"
+    },
+    {
+      "display": "Options contract",
+      "aliases": ["options", "option", "listed options"],
+      "tier": "edge"
+    },
+    {
+      "display": "Derivatives",
+      "aliases": ["derivative"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spot market",
+      "aliases": ["spot", "spot price", "cash market"],
+      "tier": "edge"
+    },
+    {
+      "display": "Investor",
+      "aliases": ["investors", "retail investor", "retail trader", "retail"],
+      "tier": "edge"
+    },
+    {
+      "display": "Institutional investor",
+      "aliases": ["institution", "institutions", "institutional"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market manipulation",
+      "aliases": ["manipulation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Insider trading",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pump and dump",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trading platform",
+      "aliases": ["robinhood", "trading app", "platform", "broker app"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trading account",
+      "aliases": ["brokerage account"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stock split",
+      "aliases": ["split", "reverse split"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expiration date",
+      "aliases": ["expiration", "expiry", "expiry date"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mark to market",
+      "aliases": ["mark price", "marked to market"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gap",
+      "aliases": ["gap up", "gap down", "price gap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Transaction cost",
+      "aliases": ["transaction costs", "trading cost", "trading costs"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "MiFID|mifid ii|mifid 2|mifir",
+    "Triple witching|quadruple witching|quad witching|triple witching hour|witching hour|witching",
+    "CFTC|commodity futures trading commission",
+    "Liquidation|forced liquidation|liquidated",
+    "Market holiday|holidays|half day",
+    "Position limit|position limits",
+    "Trade-through|trade through rule|order protection rule|rule 611|trade-through rule|trade through",
+    "Locked market|locked markets",
+    "Crossed market|crossed markets|crossed quotes",
+    "Sub-penny rule|subpenny|rule 612|sub penny|sub-penny pricing",
+    "Rule 605",
+    "Regulation SHO|reg sho|threshold list|threshold securities",
+    "Regulation ATS|reg ats",
+    "Regulation SCI|reg sci",
+    "Market Access Rule|rule 15c3-5|15c3-5",
+    "Systematic internaliser|systematic internalizer|si",
+    "Multilateral trading facility|mtf",
+    "Large in scale|lis|large in scale waiver",
+    "Double volume cap",
+    "Single-dealer platform|sdp",
+    "Conditional order|conditional orders|contingent order|if then order|if-touched",
+    "Indication of interest|ioi|indications of interest",
+    "Request for quote|rfq",
+    "Price collar|auction collar|collar",
+    "Volatility auction|volatility interruption|reopening auction|halt auction",
+    "Pro rata matching|pro-rata allocation|pro rata|pro-rata",
+    "Size priority",
+    "Queue jumping|penny jumping|pennying|penny jump",
+    "Pinging|ping orders|ping",
+    "Momentum ignition",
+    "Adverse selection|picked off|getting picked off",
+    "Inventory risk|inventory|inventory management",
+    "Implementation shortfall|arrival price|shortfall",
+    "Percentage of volume|pov|participation rate|pov algo",
+    "Sweep order|intermarket sweep order|iso|sweep|sweep to fill|intermarket sweep",
+    "Not held order|not held|discretionary order|discretion",
+    "Market if touched|mit",
+    "Limit if touched|lit order",
+    "Minimum quantity|min quantity|minimum fill",
+    "Scale order|scaling in|scaled order",
+    "Basket order|basket|portfolio trade|basket trade",
+    "One triggers the other|oto|one triggers other",
+    "Cancel on disconnect|kill switch",
+    "Self-trade prevention|self match prevention|self-match prevention|smp|stp|self trade",
+    "Clearly erroneous trade|busted trade|broken trade|bust|erroneous trade|clearly erroneous|trade bust",
+    "Stub quote|stub quotes",
+    "Mini flash crash",
+    "Message traffic|order to trade ratio|cancel rate|cancel to trade ratio|message rate",
+    "FIX protocol|fix|financial information exchange",
+    "Microwave tower|microwave|microwave network|laser link",
+    "FPGA",
+    "Order management system|oms",
+    "Consolidated audit trail|cat|audit trail",
+    "Trade reporting facility|trf|trade reporting|trade report",
+    "Novation",
+    "Central securities depository|csd|dtc|depository trust company|depository|euroclear|clearstream|crest",
+    "Delivery versus payment|dvp|delivery vs payment",
+    "Default fund|guarantee fund|default waterfall",
+    "Give-up|give up trade|give-up trade",
+    "Allocation|trade allocation|allocations|average price account",
+    "Seat|exchange seat|exchange membership|member firm|membership|exchange member",
+    "Demutualization|demutualisation",
+    "Self-regulatory organization|sro|self regulation",
+    "Inverted venue|inverted exchange|taker-maker|taker maker|inverted fee model",
+    "Access fee|access fee cap|30 mils|mils",
+    "Effective spread|realized spread|realised spread|effective half spread",
+    "Kyle's lambda|kyle lambda|kyle model",
+    "Probability of informed trading|pin|vpin",
+    "Glosten-Milgrom model|glosten milgrom",
+    "Informed trader|informed trading",
+    "Order anticipation|predatory trading",
+    "Fragmentation|market fragmentation|fragmented market|liquidity fragmentation",
+    "Consolidation|market consolidation|consolidated market",
+    "Market microstructure|microstructure|market structure",
+    "Quote-driven market|dealer market|quote driven",
+    "Order-driven market|order driven|auction market",
+    "Interdealer broker|inter-dealer broker|idb",
+    "Upstairs market|upstairs trading|upstairs",
+    "Principal trade|principal trading|riskless principal",
+    "Swap execution facility|sef",
+    "Cross-listing|dual listing|cross listed|dual listed|dual listings",
+    "Unlisted trading privileges|utp",
+    "Primary listing exchange|primary exchange|listing exchange",
+    "Grey market|gray market",
+    "Retail liquidity program|rlp|retail price improvement",
+    "Market-on-close imbalance|moc imbalance|imbalance feed|noii",
+    "Mass cancel|cancel all|purge",
+    "Tick size pilot|tick pilot",
+    "Hand signals|open outcry hand signals|arb hand signals",
+    "Halt code|news pending|t1 halt|news halt|halt pending news",
+    "At the opening|opg|auction only order|at the open",
+    "Buy-in|forced buy-in|buy in",
+    "Notional value|notional|order value",
+    "Crumbling quote|crumbling quote indicator|d-peg",
+    "MEV|maximal extractable value|miner extractable value|sandwich attack",
+    "Automated market maker|amm|constant product",
+    "Execution management system|ems",
+    "Agency trade|agency trading|agency broker",
+    "Noise trader|noise traders|uninformed trader",
+    "Same-day settlement|t+0|t0|instant settlement|atomic settlement",
+    "Rule 606|606 report",
+    "Organised trading facility|organized trading facility|otf",
+    "Consolidated tape|sip|securities information processor",
+    "Latency arbitrage",
+    "Days to cover|short interest ratio",
+    "Hard to borrow|htb",
+    "Securities lending|stock loan|stock borrow|stock lending",
+    "Stale quote sniping|sniping|latency sniping|stale quote",
+    "T+2|t2|t plus two|t+2 settlement",
+    "Batch auction|frequent batch auction",
+    "Alternative display facility|adf",
+    "Locate|locates|share locate|locate requirement|borrow locate",
+    "Limit on open|loo",
+    "Netting|net settlement|continuous net settlement|cns|multilateral netting",
+    "Trade confirmation|trade confirm|confirmation|contract note",
+    "Flash trading|flash order|flash orders|flash boys",
+    "Continuous trading|continuous market",
+    "Parity|parity allocation",
+    "T+3|t3|t plus three",
+    "Hit the bid|hitting the bid",
+    "Lift the offer|lifting the offer|lift the ask|take the offer",
+    "Join the bid|join the offer",
+    "Walking the book|walk the book|sweep the book",
+    "Legging in|leg risk|leg in|legging risk|leg",
+    "Requote|requotes",
+    "Stop hunting|stop hunt|stop run",
+    "Touch",
+    "Fast market|slow market",
+    "Thin market|thinly traded|thin trading",
+    "Funding rate",
+    "Auto-deleveraging|adl",
+    "Insurance fund",
+    "Transaction cost analysis|tca",
+    "Markout|markouts|post trade markout",
+    "Quote fading|quote fade|phantom liquidity|ghost liquidity|fading",
+    "Marking the close|banging the close",
+    "Painting the tape",
+    "Churning",
+    "Tick test|lee ready|lee-ready algorithm|trade sign|trade classification",
+    "Roll model|roll measure",
+    "Square root law|square root impact law",
+    "Almgren-Chriss model|almgren chriss",
+    "Bid-ask bounce",
+    "Quoting obligation|market maker obligation",
+    "Two-sided quote|two way price|two sided market|two way market|two way quote",
+    "One-sided market",
+    "Firm quote|firm price",
+    "Indicative price|indicative quote|indicative match price",
+    "Reference price",
+    "Decimalization|decimalisation|decimal pricing|fractions",
+    "Large trader report|commitments of traders|cot report",
+    "Form 13F|13f",
+    "SIPC",
+    "CUSIP|isin|sedol|security identifier",
+    "Book-entry form|book entry|dematerialization|dematerialisation",
+    "Street name|nominee|nominee account",
+    "Transfer agent|registrar",
+    "Omnibus account",
+    "Settlement risk|herstatt risk",
+    "Straight-through processing",
+    "Back office|middle office",
+    "Reconciliation|affirmation|trade affirmation",
+    "Blotter|trade blotter",
+    "Trade ticket|order ticket|deal ticket",
+    "Parent order|metaorder",
+    "Child order|child orders|order slicing",
+    "Guaranteed VWAP",
+    "Index rebalance|index rebalancing|rebalancing",
+    "Rollover|futures roll|roll",
+    "Opening range",
+    "Liquidity crisis|liquidity crunch"
+  ],
+  "ambiguous": [
+    {
+      "text": "order",
+      "answers": ["market-order", "limit-order", "stop-order"]
+    }
+  ],
+  "notes": "Head ranked by what beginner trading guides explain first. The bid and the ask are two answers. Order types overlap with the order type prompt, which is in the same round. Near neighbours are different real terms, and exact names win. Fat tail: https://www.iex.io/technology and https://www.marketplace.org/story/2018/09/19/the-business-case-stock-market-bump The fibre was lengthened from 38 to 44 miles after a data centre move in 2024, so the fact gives only the delay. The list was compared with the glossaries in sources; much of the tail rests on editors' own knowledge of the field."
+}

@@ -1,0 +1,2814 @@
+{
+  "id": "probability-term",
+  "slot": 7,
+  "text": "Name a term from probability or statistics.",
+  "label": "Probability or stats term",
+  "category": "Statistics",
+  "scope": "Any concept, measure, chart, rule, test or distribution from probability or statistics.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 180,
+  "strip": {
+    "prefix": [],
+    "suffix": ["distribution", "distributions", "test", "tests", "theorem"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Law_of_the_unconscious_statistician",
+    "https://www.wikipedia.org/wiki/List_of_probability_topics"
+  ],
+  "ambiguous": [],
+  "notes": "Wide on purpose: any real term counts, so the reviewed lists of the distribution and stat-test prompts are included. Similar names (quartile, quantile, quintile and so on) are real, separate terms; typing one exactly always finds it. Head ranked by school and first-year course use. Fat Tail fact: https://en.wikipedia.org/wiki/Law_of_the_unconscious_statistician and https://mathworld.wolfram.com/LawoftheUnconsciousStatistician.html",
+  "answers": [
+    {
+      "display": "Mean",
+      "aliases": ["average", "arithmetic mean", "population mean", "sample mean", "avg", "x bar", "mu"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Median",
+      "aliases": ["middle value"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Mode",
+      "aliases": ["modal value", "modal", "modal class"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Standard deviation",
+      "aliases": [
+        "sd",
+        "std",
+        "stdev",
+        "std dev",
+        "sigma",
+        "population standard deviation",
+        "sample standard deviation",
+        "standard dev"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Variance",
+      "aliases": ["var", "sigma squared", "sample variance", "population variance"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Probability",
+      "aliases": ["chance", "odds of an event", "likelihood of an event"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Normal distribution",
+      "aliases": [
+        "normal",
+        "gaussian",
+        "gaussian distribution",
+        "bell curve",
+        "gauss",
+        "normal curve",
+        "standard normal",
+        "standard normal distribution",
+        "laplace-gauss"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Correlation",
+      "aliases": [
+        "correlation coefficient",
+        "positive correlation",
+        "negative correlation",
+        "pearson correlation",
+        "pearson correlation coefficient",
+        "r value",
+        "pearson r",
+        "corr",
+        "pearson",
+        "pearson correlation test"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Expected value",
+      "aliases": ["expectation", "ev", "mathematical expectation", "expected return", "expected"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Range",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "P-value",
+      "aliases": ["p", "probability value"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Standard error",
+      "aliases": ["se", "standard error of the mean", "sem"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Confidence interval",
+      "aliases": ["ci", "confidence", "95 confidence interval"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Bayes' theorem",
+      "aliases": ["bayes", "bayes rule", "bayes law", "bayesian"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Dependent events",
+      "aliases": ["dependent", "dependence", "dependent event", "statistical dependence"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Survey",
+      "aliases": ["poll", "opinion poll", "questionnaire"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Weighted average",
+      "aliases": ["weighted mean"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Accuracy",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Descriptive statistics",
+      "aliases": ["summary statistics", "descriptive", "summary statistic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Time series",
+      "aliases": ["time series analysis"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Variable",
+      "aliases": ["variables"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Percentage",
+      "aliases": ["percent", "probability scale"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Likely",
+      "aliases": ["unlikely", "likeliness"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Even chance",
+      "aliases": ["50/50", "evens", "fifty fifty", "equally likely", "equally likely outcomes", "equiprobable"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Line graph",
+      "aliases": ["line chart", "line plot"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Graph",
+      "aliases": ["chart", "plot", "statistical graph"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Statistics",
+      "aliases": ["stats"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Random variable",
+      "aliases": [
+        "rv",
+        "discrete random variable",
+        "continuous random variable",
+        "stochastic variable",
+        "random variables"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sample",
+      "aliases": ["sampling unit", "samples"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Population",
+      "aliases": ["populations"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sample space",
+      "aliases": ["outcome space", "omega"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Event",
+      "aliases": ["events", "simple event", "compound event"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Outcome",
+      "aliases": ["result", "outcomes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Odds",
+      "aliases": ["odds against", "odds in favour", "odds in favor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Independence",
+      "aliases": ["independent events", "statistical independence", "independent", "independent event"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mutually exclusive events",
+      "aliases": ["mutually exclusive", "disjoint events", "disjoint", "mutually exclusive event"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Conditional probability",
+      "aliases": ["conditional"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Joint probability",
+      "aliases": ["joint distribution", "joint", "joint probability distribution"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Marginal probability",
+      "aliases": ["marginal", "marginal distribution"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Regression",
+      "aliases": ["regression analysis"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Linear regression",
+      "aliases": [
+        "line of best fit",
+        "best fit line",
+        "regression line",
+        "simple linear regression",
+        "ols",
+        "ordinary least squares",
+        "least squares",
+        "trend line"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Logistic regression",
+      "aliases": ["logit regression", "logit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hypothesis testing",
+      "aliases": ["hypothesis test", "significance test", "hypothesis tests", "test of significance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Null hypothesis",
+      "aliases": ["null", "h0"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alternative hypothesis",
+      "aliases": ["alternate hypothesis", "h1", "ha", "alternative"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Statistical significance",
+      "aliases": [
+        "significance",
+        "significant",
+        "significance level",
+        "alpha",
+        "level of significance",
+        "alpha level",
+        "statistically significant"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Type I error",
+      "aliases": ["type 1 error", "false positive", "type one error", "type 1", "type i", "false positives"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Type II error",
+      "aliases": [
+        "type 2 error",
+        "false negative",
+        "type two error",
+        "type 2",
+        "type ii",
+        "beta error",
+        "false negatives"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Outlier",
+      "aliases": ["outliers", "anomaly"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Skewness",
+      "aliases": ["skew", "positive skew", "negative skew", "right skew", "left skew", "skewed distribution", "skewed"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kurtosis",
+      "aliases": ["excess kurtosis", "leptokurtic", "platykurtic", "mesokurtic", "leptokurtosis"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Percentile",
+      "aliases": ["percentiles", "centile"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quartile",
+      "aliases": ["quartiles", "lower quartile", "upper quartile", "first quartile", "third quartile"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Interquartile range",
+      "aliases": ["iqr", "midspread"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Z-score",
+      "aliases": ["standard score", "z value", "z"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Covariance",
+      "aliases": ["cov"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Central limit theorem",
+      "aliases": ["clt", "central limit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Law of large numbers",
+      "aliases": [
+        "lln",
+        "large numbers",
+        "weak law of large numbers",
+        "strong law of large numbers",
+        "law of averages"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Histogram",
+      "aliases": ["histograms"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Box plot",
+      "aliases": ["box and whisker plot", "box and whisker", "box and whiskers", "whisker plot"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Scatter plot",
+      "aliases": ["scatter graph", "scatter diagram", "scattergram", "scatter"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Frequency",
+      "aliases": ["absolute frequency", "frequencies"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Probability distribution",
+      "aliases": ["distribution"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Probability density function",
+      "aliases": ["pdf", "density", "density function", "probability density"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cumulative distribution function",
+      "aliases": ["cdf", "cumulative", "distribution function", "cumulative distribution", "cumulative probability"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Probability mass function",
+      "aliases": ["pmf", "mass function", "probability mass"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Binomial distribution",
+      "aliases": ["binomial", "binomial probability"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Poisson distribution",
+      "aliases": ["poisson", "possion"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Uniform distribution",
+      "aliases": ["uniform", "rectangular", "continuous uniform"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Exponential distribution",
+      "aliases": ["exponential", "negative exponential"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Permutation",
+      "aliases": ["permutations", "npr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Combination",
+      "aliases": ["combinations", "ncr", "n choose k", "binomial coefficient"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Factorial",
+      "aliases": ["factorials"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Degrees of freedom",
+      "aliases": ["df", "dof", "degree of freedom"],
+      "tier": "offindex"
+    },
+    {
+      "display": "R-squared",
+      "aliases": ["r2", "coefficient of determination", "adjusted r squared"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Margin of error",
+      "aliases": ["moe", "error margin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bias",
+      "aliases": ["statistical bias", "biased"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Randomness",
+      "aliases": ["random", "chance variation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Likelihood",
+      "aliases": ["likelihood function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Prior probability",
+      "aliases": ["prior", "prior distribution", "priors"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Posterior probability",
+      "aliases": ["posterior", "posterior distribution"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Residual",
+      "aliases": ["residuals", "error term"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dice",
+      "aliases": ["die roll", "rolling dice", "dice roll", "loaded dice", "fair dice", "a die", "die"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coin toss",
+      "aliases": [
+        "coin flip",
+        "flipping a coin",
+        "heads or tails",
+        "fair coin",
+        "coin",
+        "heads",
+        "tails",
+        "biased coin",
+        "coins"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Random walk",
+      "aliases": ["drunkards walk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Markov chain",
+      "aliases": ["markov", "markov chains", "markov process"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Monte Carlo simulation",
+      "aliases": ["monte carlo", "monte carlo method"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sampling",
+      "aliases": ["statistical sampling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Random sample",
+      "aliases": ["simple random sample", "random sampling", "simple random sampling", "srs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quantile",
+      "aliases": ["quantiles"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tree diagram",
+      "aliases": ["probability tree", "decision tree", "tree"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Venn diagram",
+      "aliases": ["venn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Data",
+      "aliases": ["data set", "data point"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Average deviation",
+      "aliases": [
+        "mean absolute deviation",
+        "mad",
+        "mean deviation",
+        "absolute deviation",
+        "average absolute deviation"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Causation",
+      "aliases": ["causality", "cause and effect", "causal inference"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Statistic",
+      "aliases": ["sample statistic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Parameter",
+      "aliases": ["population parameter", "parameters"],
+      "tier": "offindex"
+    },
+    {
+      "display": "T-test",
+      "aliases": [
+        "t",
+        "student t test",
+        "students t test",
+        "student t",
+        "two sample t test",
+        "one sample t test",
+        "independent t-test",
+        "gosset",
+        "two sample",
+        "two sample t"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chi-squared test",
+      "aliases": [
+        "chi squared",
+        "chi square",
+        "chi square test",
+        "chisq",
+        "chi2",
+        "chi",
+        "chi squared distribution",
+        "chi square distribution",
+        "x2",
+        "x2 chi",
+        "pearson chi squared",
+        "pearson's chi square",
+        "chi square test of independence"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "ANOVA",
+      "aliases": ["analysis of variance", "one way anova", "two way anova", "f anova"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hypothesis",
+      "aliases": ["hypotheses"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bar chart",
+      "aliases": ["bar graph", "bar plot"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pie chart",
+      "aliases": ["pie"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Relative frequency",
+      "aliases": ["proportion", "relative frequencies"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Estimate",
+      "aliases": ["estimation", "estimator", "point estimate", "point estimation", "estimators"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sample size",
+      "aliases": ["n"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pareto principle",
+      "aliases": ["80/20 rule"],
+      "tier": "edge"
+    },
+    {
+      "display": "Power law",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Binomial theorem",
+      "aliases": ["binomial expansion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pascal's triangle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Raw data",
+      "aliases": ["primary data", "secondary data"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grouped data",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bivariate data",
+      "aliases": ["bivariate", "bivariate analysis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multivariate analysis",
+      "aliases": ["multivariate", "multivariate statistics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maximum",
+      "aliases": ["max"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minimum",
+      "aliases": ["min"],
+      "tier": "edge"
+    },
+    {
+      "display": "Measurement error",
+      "aliases": [
+        "random error",
+        "systematic error",
+        "absolute error",
+        "error",
+        "errors",
+        "standard error of measurement",
+        "percent error",
+        "percentage error"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Slope",
+      "aliases": ["slope coefficient", "regression coefficient", "beta coefficient"],
+      "tier": "edge"
+    },
+    {
+      "display": "Intercept",
+      "aliases": ["y intercept"],
+      "tier": "edge"
+    },
+    {
+      "display": "Volatility",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Expected frequency",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rank",
+      "aliases": ["ranking", "ranks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Representative sample",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Geometric mean",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Harmonic mean",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trimmed mean",
+      "aliases": ["truncated mean"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moving average",
+      "aliases": ["rolling average", "rolling mean", "running average"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coefficient of variation",
+      "aliases": ["cv", "relative standard deviation", "rsd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Decile",
+      "aliases": ["deciles"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quintile",
+      "aliases": ["quintiles"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quartile deviation",
+      "aliases": ["semi interquartile range"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moment",
+      "aliases": ["moments", "central moment", "raw moment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moment-generating function",
+      "aliases": ["mgf", "moment generating"],
+      "tier": "edge"
+    },
+    {
+      "display": "Characteristic function",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Conditional expectation",
+      "aliases": ["conditional mean", "conditional expected value"],
+      "tier": "edge"
+    },
+    {
+      "display": "Law of total probability",
+      "aliases": ["total probability"],
+      "tier": "edge"
+    },
+    {
+      "display": "Law of total expectation",
+      "aliases": [
+        "tower property",
+        "tower rule",
+        "iterated expectations",
+        "law of iterated expectations",
+        "adam's law"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Statistical power",
+      "aliases": ["power", "power of a test", "power analysis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Effect size",
+      "aliases": ["cohen's d"],
+      "tier": "edge"
+    },
+    {
+      "display": "Critical value",
+      "aliases": ["critical region", "rejection region", "critical values"],
+      "tier": "edge"
+    },
+    {
+      "display": "Test statistic",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "One-tailed test",
+      "aliases": ["one tailed", "one sided test", "one sided", "single tailed test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Two-tailed test",
+      "aliases": ["two tailed", "two sided test", "two sided"],
+      "tier": "edge"
+    },
+    {
+      "display": "Confidence level",
+      "aliases": ["confidence coefficient"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credible interval",
+      "aliases": ["bayesian credible interval"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prediction interval",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Maximum likelihood estimation",
+      "aliases": ["mle", "maximum likelihood", "maximum likelihood estimator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Method of moments",
+      "aliases": ["moment estimation", "gmm", "generalized method of moments", "generalised method of moments"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bayesian inference",
+      "aliases": ["bayesian statistics", "bayesian probability"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frequentist inference",
+      "aliases": ["frequentist", "frequentist statistics", "frequentist probability", "frequentism"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bootstrapping",
+      "aliases": ["bootstrap", "bootstrap resampling", "bootstrap test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jackknife",
+      "aliases": ["jackknife resampling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Resampling",
+      "aliases": ["resample"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cross-validation",
+      "aliases": ["k fold cross validation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Overfitting",
+      "aliases": ["overfit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Underfitting",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Multicollinearity",
+      "aliases": ["collinearity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heteroscedasticity",
+      "aliases": ["heteroskedasticity", "heteroscedastic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Homoscedasticity",
+      "aliases": ["homoskedasticity", "homoscedastic", "equal variances", "homogeneity of variance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Autocorrelation",
+      "aliases": ["serial correlation", "autocorrelation function", "acf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stationarity",
+      "aliases": ["stationary"],
+      "tier": "edge"
+    },
+    {
+      "display": "Confounding variable",
+      "aliases": ["confounder", "confounding", "confounding factor", "lurking variable", "third variable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Independent variable",
+      "aliases": [
+        "explanatory variable",
+        "predictor",
+        "predictor variable",
+        "regressor",
+        "feature",
+        "covariate",
+        "covariates"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Dependent variable",
+      "aliases": ["response variable", "response", "outcome variable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Categorical variable",
+      "aliases": ["categorical data", "qualitative variable", "qualitative data", "qualitative"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quantitative data",
+      "aliases": ["quantitative variable", "quantitative", "numerical data", "numerical variable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Discrete variable",
+      "aliases": ["discrete", "discrete data", "discrete distribution"],
+      "tier": "edge"
+    },
+    {
+      "display": "Continuous variable",
+      "aliases": ["continuous", "continuous data", "continuous distribution"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nominal data",
+      "aliases": ["nominal", "nominal variable", "nominal scale"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ordinal data",
+      "aliases": ["ordinal", "ordinal variable", "ordinal scale"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interval scale",
+      "aliases": ["interval data", "interval"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ratio scale",
+      "aliases": ["ratio data"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stratified sampling",
+      "aliases": ["stratified sample", "stratified", "stratified random sampling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cluster sampling",
+      "aliases": ["cluster sample"],
+      "tier": "edge"
+    },
+    {
+      "display": "Systematic sampling",
+      "aliases": ["systematic sample", "systematic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Convenience sampling",
+      "aliases": ["convenience sample", "convenience"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quota sampling",
+      "aliases": ["quota", "quota sample"],
+      "tier": "edge"
+    },
+    {
+      "display": "Snowball sampling",
+      "aliases": ["snowball", "snowball sample"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rejection sampling",
+      "aliases": ["acceptance rejection"],
+      "tier": "edge"
+    },
+    {
+      "display": "Importance sampling",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Selection bias",
+      "aliases": ["sampling bias"],
+      "tier": "edge"
+    },
+    {
+      "display": "Survivorship bias",
+      "aliases": ["survivor bias", "survival bias"],
+      "tier": "edge"
+    },
+    {
+      "display": "Publication bias",
+      "aliases": ["file drawer problem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Response bias",
+      "aliases": ["nonresponse bias"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sampling error",
+      "aliases": ["sampling variation", "sampling variability"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sampling distribution",
+      "aliases": ["sampling distribution of the mean"],
+      "tier": "edge"
+    },
+    {
+      "display": "Standardization",
+      "aliases": ["standardisation", "normalization", "normalisation", "standardized score", "standardizing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tail",
+      "aliases": ["fat tail", "heavy tail", "long tail", "fat tails", "heavy tails", "tail risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Law of small numbers",
+      "aliases": ["small numbers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gambler's fallacy",
+      "aliases": ["monte carlo fallacy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Base rate fallacy",
+      "aliases": ["base rate", "base rate neglect"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regression to the mean",
+      "aliases": ["regression toward the mean", "mean reversion", "regression towards the mean"],
+      "tier": "edge"
+    },
+    {
+      "display": "Simpson's paradox",
+      "aliases": ["simpson paradox", "simpson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monty Hall problem",
+      "aliases": ["monty hall"],
+      "tier": "edge"
+    },
+    {
+      "display": "Birthday problem",
+      "aliases": ["birthday paradox"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gambler's ruin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "St. Petersburg paradox",
+      "aliases": ["saint petersburg paradox", "petersburg paradox"],
+      "tier": "edge"
+    },
+    {
+      "display": "Martingale",
+      "aliases": ["martingales"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brownian motion",
+      "aliases": ["wiener process"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stochastic process",
+      "aliases": ["random process", "stochastic", "stochastic processes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kernel density estimation",
+      "aliases": ["kde", "kernel density"],
+      "tier": "edge"
+    },
+    {
+      "display": "Entropy",
+      "aliases": ["shannon entropy", "information entropy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kullback-Leibler divergence",
+      "aliases": ["kl divergence", "relative entropy", "kld", "kullback leibler"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mutual information",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean squared error",
+      "aliases": ["mse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Root mean square error",
+      "aliases": ["rmse", "root mean squared error", "rms error"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean absolute error",
+      "aliases": ["mae"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sum of squares",
+      "aliases": ["ss", "residual sum of squares", "total sum of squares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Principal component analysis",
+      "aliases": ["pca", "principal components"],
+      "tier": "edge"
+    },
+    {
+      "display": "Factor analysis",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cluster analysis",
+      "aliases": ["clustering"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multiple regression",
+      "aliases": ["multiple linear regression", "multivariate regression", "multilinear regression"],
+      "tier": "edge"
+    },
+    {
+      "display": "Polynomial regression",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Generalized linear model",
+      "aliases": ["glm", "generalised linear model"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dummy variable",
+      "aliases": ["indicator variable", "dummy variables", "indicator function", "indicator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interaction effect",
+      "aliases": ["interaction", "interaction term"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spearman's rank correlation",
+      "aliases": [
+        "spearman",
+        "spearmans rank",
+        "spearman rank",
+        "spearman rho",
+        "spearman correlation",
+        "rank correlation",
+        "spearman coefficient",
+        "spearman rank correlation",
+        "spearman rank correlation coefficient",
+        "spearman's rho"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Kendall's tau",
+      "aliases": ["kendall", "kendall tau", "kendall rank correlation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Contingency table",
+      "aliases": ["two way table", "cross tabulation", "crosstab"],
+      "tier": "edge"
+    },
+    {
+      "display": "Confusion matrix",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sensitivity",
+      "aliases": ["recall", "true positive rate", "true positive"],
+      "tier": "edge"
+    },
+    {
+      "display": "Specificity",
+      "aliases": ["true negative rate", "true negative"],
+      "tier": "edge"
+    },
+    {
+      "display": "ROC curve",
+      "aliases": ["roc", "receiver operating characteristic", "auc", "area under the curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Precision",
+      "aliases": ["positive predictive value", "ppv"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frequency table",
+      "aliases": ["frequency distribution", "tally chart", "frequency chart", "tally"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stem-and-leaf plot",
+      "aliases": ["stem and leaf", "stemplot", "stem and leaf diagram"],
+      "tier": "edge"
+    },
+    {
+      "display": "Q-Q plot",
+      "aliases": ["quantile quantile plot", "normal probability plot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dot plot",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Violin plot",
+      "aliases": ["violin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cumulative frequency",
+      "aliases": ["ogive", "cumulative frequency graph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Five-number summary",
+      "aliases": ["five number", "5 number summary"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inferential statistics",
+      "aliases": ["statistical inference", "inference", "inferential"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nonparametric statistics",
+      "aliases": ["nonparametric", "non parametric test", "distribution free"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parametric statistics",
+      "aliases": ["parametric", "parametric test", "parametric model"],
+      "tier": "edge"
+    },
+    {
+      "display": "Empirical rule",
+      "aliases": ["68 95 99.7 rule", "68-95-99", "three sigma rule", "68 95 99 7"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chebyshev's inequality",
+      "aliases": ["chebyshev", "chebychev"],
+      "tier": "edge"
+    },
+    {
+      "display": "Markov's inequality",
+      "aliases": ["markov inequality"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jensen's inequality",
+      "aliases": ["jensen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inclusion-exclusion principle",
+      "aliases": ["inclusion exclusion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Addition rule",
+      "aliases": ["sum rule", "addition law", "or rule"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multiplication rule",
+      "aliases": ["product rule", "chain rule", "multiplication law", "and rule"],
+      "tier": "edge"
+    },
+    {
+      "display": "Complement",
+      "aliases": ["complementary event", "complementary events", "complement rule"],
+      "tier": "edge"
+    },
+    {
+      "display": "Union",
+      "aliases": ["union of events"],
+      "tier": "edge"
+    },
+    {
+      "display": "Intersection",
+      "aliases": ["intersection of events"],
+      "tier": "edge"
+    },
+    {
+      "display": "With replacement",
+      "aliases": ["sampling with replacement", "replacement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Without replacement",
+      "aliases": ["sampling without replacement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bernoulli trial",
+      "aliases": ["bernoulli", "bernoulli distribution", "bernoulli trials"],
+      "tier": "edge"
+    },
+    {
+      "display": "Independent and identically distributed",
+      "aliases": ["iid", "identically distributed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Experiment",
+      "aliases": ["random experiment", "trial", "trials"],
+      "tier": "edge"
+    },
+    {
+      "display": "Randomized controlled trial",
+      "aliases": ["rct", "randomised controlled trial", "clinical trial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Control group",
+      "aliases": ["control"],
+      "tier": "edge"
+    },
+    {
+      "display": "Placebo effect",
+      "aliases": ["placebo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Treatment group",
+      "aliases": ["treatment", "experimental group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blinding",
+      "aliases": ["double blind", "double blind study", "blind study", "single blind"],
+      "tier": "edge"
+    },
+    {
+      "display": "A/B testing",
+      "aliases": ["ab test", "split testing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Observational study",
+      "aliases": ["observational"],
+      "tier": "edge"
+    },
+    {
+      "display": "Census",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Meta-analysis",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "P-hacking",
+      "aliases": ["data dredging", "data snooping", "data mining"],
+      "tier": "edge"
+    },
+    {
+      "display": "Odds ratio",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Relative risk",
+      "aliases": ["risk ratio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hazard ratio",
+      "aliases": ["hazard"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bayes factor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bayesian network",
+      "aliases": ["bayes net", "belief network"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hidden Markov model",
+      "aliases": ["hmm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Markov chain Monte Carlo",
+      "aliases": ["mcmc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Law of truly large numbers",
+      "aliases": ["truly large numbers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Certainty",
+      "aliases": ["certain", "certain event", "sure event"],
+      "tier": "edge"
+    },
+    {
+      "display": "Impossibility",
+      "aliases": ["impossible", "impossible event"],
+      "tier": "edge"
+    },
+    {
+      "display": "Uncertainty",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Unbiased estimator",
+      "aliases": ["unbiased", "unbiasedness"],
+      "tier": "edge"
+    },
+    {
+      "display": "Consistency",
+      "aliases": ["consistent estimator", "consistent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Efficiency",
+      "aliases": ["efficient estimator", "statistical efficiency"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robust statistics",
+      "aliases": ["robustness", "robust"],
+      "tier": "edge"
+    },
+    {
+      "display": "Random number",
+      "aliases": ["random number generator", "rng", "random numbers", "pseudorandom number"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dispersion",
+      "aliases": ["spread", "statistical dispersion", "variability", "variation", "measure of spread"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central tendency",
+      "aliases": ["measure of central tendency", "measures of central tendency"],
+      "tier": "edge"
+    },
+    {
+      "display": "Theoretical probability",
+      "aliases": ["classical probability"],
+      "tier": "edge"
+    },
+    {
+      "display": "Experimental probability",
+      "aliases": ["empirical probability"],
+      "tier": "edge"
+    },
+    {
+      "display": "Subjective probability",
+      "aliases": ["degree of belief"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean difference",
+      "aliases": ["difference in means"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seasonality",
+      "aliases": ["seasonal variation", "trend"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interpolation",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Extrapolation",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Benford's law",
+      "aliases": ["benford", "first digit law", "newcomb-benford"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zipf's law",
+      "aliases": ["zipf", "zipf distribution", "zipfian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Goodness of fit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mixture model",
+      "aliases": [
+        "gaussian mixture model",
+        "mixture distribution",
+        "mixture of gaussians",
+        "normal mixture",
+        "mixture",
+        "gaussian mixture",
+        "mixtures"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "White noise",
+      "aliases": ["noise"],
+      "tier": "edge"
+    },
+    {
+      "display": "Decision theory",
+      "aliases": ["bayesian decision theory"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cohort study",
+      "aliases": ["cohort", "longitudinal study"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reliability",
+      "aliases": ["test retest reliability"],
+      "tier": "edge"
+    },
+    {
+      "display": "Six sigma",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Heat map",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pareto chart",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bimodal distribution",
+      "aliases": ["bimodal", "multimodal", "multimodal distribution", "bimodality"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spurious correlation",
+      "aliases": ["spurious relationship", "spurious"],
+      "tier": "edge"
+    },
+    {
+      "display": "Histogram bin",
+      "aliases": ["bin", "bins", "class interval", "bin width", "sturges rule", "class width"],
+      "tier": "edge"
+    },
+    {
+      "display": "Correlation matrix",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Loss function",
+      "aliases": ["cost function"],
+      "tier": "edge"
+    },
+    {
+      "display": "ARIMA",
+      "aliases": ["autoregressive integrated moving average"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kelly criterion",
+      "aliases": ["kelly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Playing cards",
+      "aliases": ["cards", "deck of cards", "drawing cards", "card"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lottery",
+      "aliases": ["lotto", "raffle"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Risk",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gambling",
+      "aliases": ["betting", "bet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Roulette",
+      "aliases": ["roulette wheel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spinner",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Drawing marbles",
+      "aliases": ["marbles", "marble", "balls in a bag"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fairness",
+      "aliases": ["fair", "fair game", "unfair"],
+      "tier": "edge"
+    },
+    {
+      "display": "Luck",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Counting principle",
+      "aliases": ["fundamental counting principle", "multiplication principle", "counting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Set",
+      "aliases": ["subset", "set theory", "sets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prediction",
+      "aliases": ["forecast", "forecasting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Symmetric distribution",
+      "aliases": ["symmetric", "symmetry"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rare event",
+      "aliases": ["black swan", "black swan event"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cluster",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Machine learning",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Random forest",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Neural network",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Difference in differences",
+      "aliases": ["diff in diff", "did"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regression discontinuity",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Counterfactual",
+      "aliases": ["potential outcomes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Average treatment effect",
+      "aliases": ["ate", "treatment effect"],
+      "tier": "edge"
+    },
+    {
+      "display": "Markov property",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Value at risk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sharpe ratio",
+      "aliases": ["sharpe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Explained variance",
+      "aliases": ["variance explained"],
+      "tier": "edge"
+    },
+    {
+      "display": "Big data",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Quality control",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Law of the unconscious statistician",
+      "aliases": ["lotus", "unconscious statistician"],
+      "tier": "fattail",
+      "fact": "Its name teases people who take this rule for averages as a definition, when it really needs a proof."
+    },
+    {
+      "display": "Log-normal distribution",
+      "aliases": ["Log-normal", "galton"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cauchy distribution",
+      "aliases": ["Cauchy", "lorentz", "lorentzian", "cauchy-lorentz", "breit-wigner"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pareto distribution",
+      "aliases": ["Pareto", "power law pareto"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Student's t distribution",
+      "aliases": ["Student's t", "students", "student", "t distribution"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Geometric distribution",
+      "aliases": ["Geometric"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Beta distribution",
+      "aliases": ["Beta"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gamma distribution",
+      "aliases": ["Gamma"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Weibull distribution",
+      "aliases": ["Weibull", "rosin-rammler"],
+      "tier": "offindex"
+    },
+    {
+      "display": "F distribution",
+      "aliases": ["F", "fisher snedecor", "snedecor f", "f ratio"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Negative binomial distribution",
+      "aliases": ["Negative binomial", "pascal", "polya"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hypergeometric distribution",
+      "aliases": ["Hypergeometric"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Multinomial distribution",
+      "aliases": ["Multinomial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Laplace distribution",
+      "aliases": ["Laplace", "double exponential"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Logistic distribution",
+      "aliases": ["Logistic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Multivariate normal distribution",
+      "aliases": ["Multivariate normal", "multivariate gaussian", "mvn", "joint normal", "bivariate normal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Discrete uniform distribution",
+      "aliases": ["Discrete uniform"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dirichlet distribution",
+      "aliases": ["Dirichlet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gumbel distribution",
+      "aliases": ["Gumbel", "type 1 extreme value"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rayleigh distribution",
+      "aliases": ["Rayleigh"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Erlang distribution",
+      "aliases": ["Erlang"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Triangular distribution",
+      "aliases": ["Triangular", "triangle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Generalized extreme value distribution",
+      "aliases": ["Generalized extreme value", "gev", "fisher-tippett"],
+      "tier": "edge"
+    },
+    {
+      "display": "Generalized Pareto distribution",
+      "aliases": ["Generalized Pareto", "gpd", "generalised pareto"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fréchet distribution",
+      "aliases": ["Fréchet", "type 2 extreme value"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inverse gamma distribution",
+      "aliases": ["Inverse gamma", "reciprocal gamma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wishart distribution",
+      "aliases": ["Wishart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rademacher distribution",
+      "aliases": ["Rademacher", "random sign"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beta-binomial distribution",
+      "aliases": ["Beta-binomial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Skellam distribution",
+      "aliases": ["Skellam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lévy distribution",
+      "aliases": ["Lévy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stable distribution",
+      "aliases": ["Stable", "levy alpha-stable", "alpha stable", "levy stable", "pareto stable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inverse Gaussian distribution",
+      "aliases": ["Inverse Gaussian", "wald"],
+      "tier": "edge"
+    },
+    {
+      "display": "Half-normal distribution",
+      "aliases": ["Half-normal", "folded normal half"],
+      "tier": "edge"
+    },
+    {
+      "display": "Von Mises distribution",
+      "aliases": ["Von Mises", "circular normal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arcsine distribution",
+      "aliases": ["Arcsine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tweedie distribution",
+      "aliases": ["Tweedie", "compound poisson gamma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Skew normal distribution",
+      "aliases": ["Skew normal", "skewed normal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gompertz distribution",
+      "aliases": ["Gompertz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maxwell-Boltzmann distribution",
+      "aliases": ["Maxwell-Boltzmann", "maxwell", "boltzmann velocity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tracy-Widom distribution",
+      "aliases": ["Tracy-Widom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Categorical distribution",
+      "aliases": ["Categorical", "multinoulli", "generalized bernoulli"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boltzmann distribution",
+      "aliases": ["Boltzmann", "truncated geometric"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dirac delta distribution",
+      "aliases": ["Dirac delta", "delta", "dirac"],
+      "tier": "edge"
+    },
+    {
+      "display": "Variance-gamma distribution",
+      "aliases": ["Variance-gamma", "generalized laplace", "bessel function distribution"],
+      "tier": "edge"
+    },
+    {
+      "display": "Normal-inverse Gaussian distribution",
+      "aliases": ["Normal-inverse Gaussian", "nig"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rice distribution",
+      "aliases": ["Rice", "rician", "ricean"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chi distribution",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Multivariate t distribution",
+      "aliases": ["Multivariate t", "multivariate student"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bose-Einstein distribution",
+      "aliases": ["Bose-Einstein"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fermi-Dirac distribution",
+      "aliases": ["Fermi-Dirac"],
+      "tier": "edge"
+    },
+    {
+      "display": "Compound Poisson distribution",
+      "aliases": ["Compound Poisson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Degenerate distribution",
+      "aliases": ["Degenerate", "deterministic", "point mass"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zeta distribution",
+      "aliases": ["Zeta", "riemann zeta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Truncated normal distribution",
+      "aliases": ["Truncated normal", "truncated gaussian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Log-logistic distribution",
+      "aliases": ["Log-logistic", "fisk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperbolic distribution",
+      "aliases": ["Hyperbolic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Voigt distribution",
+      "aliases": ["Voigt", "voigt profile"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kolmogorov distribution",
+      "aliases": ["Kolmogorov"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hotelling's T-squared distribution",
+      "aliases": ["Hotelling's T-squared", "hotelling", "t squared"],
+      "tier": "edge"
+    },
+    {
+      "display": "PERT distribution",
+      "aliases": ["PERT", "beta-pert"],
+      "tier": "edge"
+    },
+    {
+      "display": "Generalized hyperbolic distribution",
+      "aliases": ["Generalized hyperbolic", "ghd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gibbs distribution",
+      "aliases": ["Gibbs", "boltzmann-gibbs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wigner semicircle distribution",
+      "aliases": ["Wigner semicircle", "semicircle", "semi circle law", "sato-tate", "wigner"],
+      "tier": "edge"
+    },
+    {
+      "display": "Planck distribution",
+      "aliases": ["Planck"],
+      "tier": "edge"
+    },
+    {
+      "display": "F-test",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Z-test",
+      "aliases": ["one sample z", "two sample z", "two proportion z", "one proportion z"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kolmogorov-Smirnov test",
+      "aliases": ["ks", "smirnov", "kolmogorov-smirnov"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shapiro-Wilk test",
+      "aliases": ["Shapiro-Wilk", "shapiro", "shapiro wilks", "normality"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paired t-test",
+      "aliases": ["paired t", "paired difference", "dependent t-test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Welch's t-test",
+      "aliases": ["welch", "welch t", "welchs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mann-Whitney U test",
+      "aliases": ["Mann-Whitney U", "mann whitney", "u test", "mann whitney wilcoxon", "wilcoxon rank sum", "rank sum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wilcoxon signed-rank test",
+      "aliases": ["Wilcoxon signed-rank", "wilcoxon", "signed rank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kruskal-Wallis test",
+      "aliases": ["Kruskal-Wallis", "kruskal", "kruskal wallis h", "h test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Augmented Dickey-Fuller test",
+      "aliases": ["Augmented Dickey-Fuller", "adf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fisher's exact test",
+      "aliases": ["fisher exact", "fisher's exact", "fisher"],
+      "tier": "edge"
+    },
+    {
+      "display": "Binomial test",
+      "aliases": ["exact binomial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jarque-Bera test",
+      "aliases": ["Jarque-Bera", "jb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Durbin-Watson test",
+      "aliases": ["Durbin-Watson", "dw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dickey-Fuller test",
+      "aliases": ["Dickey-Fuller", "df test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sign test",
+      "aliases": ["sign"],
+      "tier": "edge"
+    },
+    {
+      "display": "McNemar's test",
+      "aliases": ["mcnemar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Friedman test",
+      "aliases": ["friedman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Levene's test",
+      "aliases": ["levene"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tukey's HSD",
+      "aliases": ["tukey", "tukey hsd", "hsd", "honestly significant difference", "tukey range"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anderson-Darling test",
+      "aliases": ["Anderson-Darling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Granger causality test",
+      "aliases": ["Granger causality", "granger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Permutation test",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wald test",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Log-rank test",
+      "aliases": ["log rank", "mantel cox"],
+      "tier": "edge"
+    },
+    {
+      "display": "MANOVA",
+      "aliases": ["multivariate analysis of variance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ljung-Box test",
+      "aliases": ["Ljung-Box", "ljung"],
+      "tier": "edge"
+    },
+    {
+      "display": "White test",
+      "aliases": ["white"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hausman test",
+      "aliases": ["hausman", "durbin wu hausman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chow test",
+      "aliases": ["chow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Runs test",
+      "aliases": ["runs", "wald wolfowitz", "median runs test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mantel-Haenszel test",
+      "aliases": ["Mantel-Haenszel", "cochran mantel haenszel", "cmh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cramér-von Mises test",
+      "aliases": ["Cramér-von Mises"],
+      "tier": "edge"
+    },
+    {
+      "display": "ANCOVA",
+      "aliases": ["analysis of covariance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Score test",
+      "aliases": ["lagrange multiplier", "lm test", "rao score", "lm", "score"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grubbs' test",
+      "aliases": ["grubbs", "grubbs's"],
+      "tier": "edge"
+    },
+    {
+      "display": "MANCOVA",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Variance ratio test",
+      "aliases": ["lo mackinlay", "variance ratio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hotelling's T-squared test",
+      "aliases": ["hotellings t2"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scheffé's method",
+      "aliases": ["scheffe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dunn's test",
+      "aliases": ["dunn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sequential probability ratio test",
+      "aliases": ["sprt", "wald sequential"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Bertrand's box paradox|bertrand's box",
+    "Bertrand paradox|bertrand",
+    "ARMA",
+    "ARCH|autoregressive conditional heteroskedasticity",
+    "Gibbs sampling|gibbs sampler",
+    "Metropolis-Hastings algorithm|metropolis hastings|metropolis algorithm",
+    "Univariate analysis|univariate",
+    "Paired data|matched pairs",
+    "Index number",
+    "Standardized residual|studentized residual",
+    "Midrange",
+    "Midhinge",
+    "Trimean",
+    "Winsorizing|winsorized mean|winsorising|winsorization",
+    "Quadratic mean|root mean square|rms",
+    "Interquartile mean|iqm",
+    "Bessel's correction|bessel correction",
+    "Pooled variance|pooled standard deviation",
+    "Fano factor",
+    "Index of dispersion|variance to mean ratio|dispersion index",
+    "Signal-to-noise ratio|snr|signal to noise",
+    "Cumulant|cumulants|cumulant generating function",
+    "Probability-generating function|pgf|generating function|probability generating",
+    "Survival function|survivor function|reliability function|survival",
+    "Hazard function|hazard rate|failure rate",
+    "Survival analysis",
+    "Kaplan-Meier estimator|kaplan meier",
+    "Censoring|censored data|right censoring",
+    "Truncation|truncated data",
+    "Copula|copulas|gaussian copula",
+    "Tail dependence",
+    "Order statistic|order statistics",
+    "Sigma-algebra|sigma field|borel sigma algebra",
+    "Probability space|probability triple",
+    "Probability measure|measure",
+    "Probability axioms|kolmogorov axioms|axioms of probability",
+    "Almost surely|almost sure|almost sure convergence|with probability one|almost certain",
+    "Convergence in distribution|weak convergence",
+    "Convergence in probability",
+    "Filtration",
+    "Stopping time",
+    "Ergodicity|ergodic|ergodic theory",
+    "Sufficient statistic|sufficiency|sufficient",
+    "Ancillary statistic|ancillary",
+    "Complete statistic|completeness",
+    "Nuisance parameter|nuisance",
+    "Pivotal quantity|pivot|pivotal",
+    "Fisher information|information matrix",
+    "Cramér-Rao bound|cramer rao|cramer rao lower bound",
+    "Rao-Blackwell theorem|rao blackwell",
+    "Gauss-Markov theorem|gauss markov|blue|best linear unbiased estimator",
+    "Neyman-Pearson lemma|neyman pearson",
+    "Glivenko-Cantelli theorem|glivenko cantelli",
+    "Slutsky's theorem|slutsky",
+    "Delta method",
+    "Continuous mapping theorem|continuous mapping",
+    "Borel-Cantelli lemma|borel cantelli",
+    "Berry-Esseen theorem|berry esseen",
+    "Hoeffding's inequality|hoeffding",
+    "Chernoff bound|chernoff",
+    "Boole's inequality|union bound|boole",
+    "Bonferroni correction|bonferroni",
+    "Holm-Bonferroni method|holm",
+    "False discovery rate|fdr|benjamini hochberg",
+    "Family-wise error rate|fwer|familywise error",
+    "Multiple comparisons|multiple testing|multiple comparisons problem|look elsewhere effect",
+    "Conjugate prior|conjugate|conjugacy",
+    "Jeffreys prior|jeffreys",
+    "Uninformative prior|flat prior|noninformative prior|principle of indifference",
+    "Hyperparameter|hyperprior|hyperparameters",
+    "Maximum a posteriori|map|map estimate",
+    "Empirical Bayes",
+    "Naive Bayes|naive bayes classifier",
+    "Expectation-maximization algorithm|em algorithm|expectation maximization|expectation maximisation",
+    "Bias-variance tradeoff|bias variance|bias variance decomposition",
+    "Akaike information criterion|aic|akaike",
+    "Bayesian information criterion|bic|schwarz criterion",
+    "Likelihood ratio|likelihood ratio test|lrt|lr test",
+    "Log-likelihood",
+    "Score function",
+    "Residual plot",
+    "Leverage|leverage point|high leverage point",
+    "Cook's distance|cook",
+    "Mahalanobis distance|mahalanobis",
+    "Influential point|influence|influential observation",
+    "Variance inflation factor|vif",
+    "Ridge regression|ridge|tikhonov regularization",
+    "Lasso|lasso regression",
+    "Quantile regression",
+    "Probit model|probit|probit regression",
+    "Poisson regression",
+    "Stepwise regression|stepwise",
+    "LOESS|lowess|local regression",
+    "Nonlinear regression",
+    "Instrumental variable|instrumental variables|iv",
+    "Endogeneity|endogenous variable|endogenous",
+    "Exogeneity|exogenous variable|exogenous",
+    "Fixed effects|fixed effect",
+    "Random effects|random effect|mixed model|mixed effects",
+    "Partial correlation",
+    "Covariance matrix|variance covariance matrix",
+    "Scatter matrix|scatterplot matrix|splom",
+    "Correlogram",
+    "Lag|lagged variable",
+    "Autoregressive model|autoregression|ar model|autoregressive",
+    "Exponential smoothing",
+    "GARCH",
+    "Cointegration",
+    "Unit root",
+    "Imputation|missing data|multiple imputation",
+    "Latent variable|hidden variable",
+    "Mediator variable|mediation|mediator",
+    "Moderator variable|moderation|moderator",
+    "Propensity score|propensity score matching",
+    "Collider bias|berkson's paradox|collider|berkson",
+    "Ecological fallacy",
+    "Prosecutor's fallacy",
+    "Conjunction fallacy|linda problem",
+    "Hot hand fallacy|hot hand",
+    "Texas sharpshooter fallacy|texas sharpshooter",
+    "Boy or girl paradox|two child problem",
+    "Buffon's needle|buffon",
+    "Coupon collector's problem|coupon collector",
+    "Secretary problem",
+    "Urn problem|urn model|polya urn|urn",
+    "Derangement|derangements|hat check problem",
+    "Memorylessness|memoryless|memoryless property",
+    "Exchangeability|exchangeable",
+    "Pairwise independence",
+    "Conditional independence|conditionally independent",
+    "Uncorrelated|uncorrelatedness|zero correlation",
+    "Convolution",
+    "Unimodal distribution|unimodal|unimodality",
+    "Location parameter",
+    "Scale parameter",
+    "Shape parameter",
+    "Rate parameter|lambda",
+    "Support",
+    "Realization|realisation|random variate|variate",
+    "Exponential family",
+    "Law of the iterated logarithm|iterated logarithm",
+    "Large deviations theory|large deviations|large deviation principle",
+    "Extreme value theory|evt|extreme value",
+    "Empirical distribution function|ecdf|empirical cdf|empirical distribution|Empirical",
+    "Frequency polygon",
+    "Forest plot",
+    "Funnel plot",
+    "Bubble chart|bubble plot",
+    "Pictogram|pictograph",
+    "Run chart",
+    "Control chart|shewhart chart|statistical process control|spc",
+    "Pictorial fallacy|misleading graph",
+    "Bland-Altman plot|bland altman",
+    "Likert scale|likert",
+    "Inter-rater reliability|cohen's kappa|kappa",
+    "Cronbach's alpha|cronbach",
+    "Validity|internal validity|external validity|construct validity",
+    "Cramér's V",
+    "Phi coefficient|matthews correlation coefficient|mcc",
+    "Point-biserial correlation|point biserial",
+    "Intraclass correlation|icc",
+    "Gini coefficient|gini",
+    "F1 score|f score|f measure",
+    "Brier score|brier",
+    "Likelihood principle",
+    "Factorial design|factorial experiment",
+    "Latin square|latin square design",
+    "Randomized block design|block design|blocking|randomised block design",
+    "Design of experiments|experimental design|doe",
+    "Repeated measures|repeated measures design|within subjects design",
+    "Case-control study|case control",
+    "Cross-sectional study|cross sectional|cross sectional data",
+    "Panel data|longitudinal data",
+    "Randomization|randomisation|random assignment|random allocation",
+    "Hawthorne effect|observer effect",
+    "Sampling frame",
+    "Finite population correction|finite population correction factor",
+    "Multistage sampling",
+    "Stationary distribution|steady state distribution|equilibrium distribution",
+    "Transition matrix|transition probability|stochastic matrix",
+    "Poisson process",
+    "Random matrix",
+    "Random field|markov random field",
+    "Kalman filter",
+    "Particle filter|sequential monte carlo",
+    "Variance reduction|antithetic variates|control variate|control variates",
+    "Inverse transform sampling|inverse transform",
+    "Box-Muller transform|box muller",
+    "Box-Cox transformation|box cox",
+    "Log transformation|log transform",
+    "Stein's paradox|james stein estimator|james stein|shrinkage",
+    "Dutch book",
+    "Bayesian updating|bayes update",
+    "Anscombe's quartet|anscombe",
+    "Goodhart's law|goodhart",
+    "Lindley's paradox|lindley",
+    "Freedman's paradox",
+    "Zero-one law|kolmogorov zero one law|0-1 law",
+    "Total variation distance|total variation",
+    "Wasserstein distance|wasserstein|earth mover's distance",
+    "Hellinger distance|hellinger",
+    "Kolmogorov extension theorem",
+    "Portmanteau theorem|portmanteau lemma",
+    "Donsker's theorem|donsker",
+    "Radon-Nikodym derivative|radon nikodym",
+    "Independent increments",
+    "Stochastic dominance",
+    "Median absolute deviation",
+    "Breakdown point",
+    "Isotonic regression",
+    "Minimax estimator|minimax",
+    "Admissibility|admissible decision rule",
+    "Probability integral transform",
+    "Nested sampling",
+    "Wakeby distribution|Wakeby",
+    "Negative hypergeometric distribution|Negative hypergeometric",
+    "Poisson binomial distribution|Poisson binomial",
+    "Fisher's noncentral hypergeometric distribution|Fisher's noncentral hypergeometric",
+    "Wallenius' noncentral hypergeometric distribution|Wallenius' noncentral hypergeometric|wallenius",
+    "Soliton distribution|Soliton|robust soliton|ideal soliton",
+    "Zipf-Mandelbrot distribution|Zipf-Mandelbrot|pareto-zipf|mandelbrot law",
+    "Beta negative binomial distribution|Beta negative binomial",
+    "Borel distribution|Borel",
+    "Discrete phase-type distribution|Discrete phase-type",
+    "Extended negative binomial distribution|Extended negative binomial",
+    "Logarithmic distribution|Logarithmic|log series|logarithmic series|fisher log series",
+    "Gauss-Kuzmin distribution|Gauss-Kuzmin",
+    "Hermite distribution|Hermite",
+    "Mixed Poisson distribution|Mixed Poisson",
+    "Parabolic fractal distribution|Parabolic fractal",
+    "Displaced Poisson distribution|Displaced Poisson|hyper-poisson",
+    "Conway-Maxwell-Poisson distribution|Conway-Maxwell-Poisson|com-poisson|cmp",
+    "Zero-truncated Poisson distribution|Zero-truncated Poisson|positive poisson",
+    "Zero-inflated Poisson distribution|Zero-inflated Poisson|zip",
+    "Yule-Simon distribution|Yule-Simon|yule",
+    "Modified half-normal distribution|Modified half-normal",
+    "Irwin-Hall distribution|Irwin-Hall|uniform sum",
+    "Bates distribution|Bates",
+    "Kent distribution|Kent|fisher-bingham",
+    "Metalog distribution|Metalog|meta-logistic",
+    "Logit metalog distribution|Logit metalog",
+    "Log metalog distribution|Log metalog",
+    "Raised cosine distribution|Raised cosine",
+    "Reciprocal distribution|Reciprocal|log uniform",
+    "Trapezoidal distribution|Trapezoidal",
+    "U-quadratic distribution|U-quadratic|u shaped",
+    "Von Mises-Fisher distribution|Von Mises-Fisher|vmf",
+    "Bingham distribution|Bingham",
+    "Continuous Bernoulli distribution|Continuous Bernoulli",
+    "Wrapped normal distribution|Wrapped normal",
+    "Wrapped Cauchy distribution|Wrapped Cauchy",
+    "Wrapped exponential distribution|Wrapped exponential",
+    "Wrapped Lévy distribution|Wrapped Lévy",
+    "Wrapped Laplace distribution|Wrapped Laplace",
+    "Dirac comb distribution|Dirac comb",
+    "Beta prime distribution|Beta prime|inverted beta|beta of the second kind",
+    "Birnbaum-Saunders distribution|Birnbaum-Saunders|fatigue life",
+    "Dagum distribution|Dagum",
+    "Exponential-logarithmic distribution|Exponential-logarithmic",
+    "Exponentiated Weibull distribution|Exponentiated Weibull",
+    "Folded normal distribution|Folded normal",
+    "Generalized gamma distribution|Generalized gamma|stacy",
+    "Gamma-Gompertz distribution|Gamma-Gompertz",
+    "Hartman-Watson distribution|Hartman-Watson",
+    "Log-Cauchy distribution|Log-Cauchy",
+    "Log-Laplace distribution|Log-Laplace",
+    "Mittag-Leffler distribution|Mittag-Leffler",
+    "Nakagami distribution|Nakagami|nakagami-m",
+    "Pearson distribution|pearson family",
+    "Pearson type III distribution|Pearson type III",
+    "Pearson type IV distribution|Pearson type IV",
+    "Phase-type distribution|Phase-type",
+    "Shifted Gompertz distribution|Shifted Gompertz",
+    "Type-2 Gumbel distribution|Type-2 Gumbel",
+    "Behrens-Fisher distribution|Behrens-Fisher",
+    "Chernoff's distribution|Chernoff's",
+    "Exponentially modified Gaussian distribution|Exponentially modified Gaussian|exgaussian|emg",
+    "Fisher's z distribution|Fisher's z|fisher z",
+    "Skewed generalized t distribution|Skewed generalized t",
+    "Generalized logistic distribution|Generalized logistic",
+    "Generalized normal distribution|Generalized normal|generalized gaussian|exponential power|subbotin",
+    "Geometric stable distribution|Geometric stable|linnik geometric",
+    "Holtsmark distribution|Holtsmark",
+    "Hyperbolic secant distribution|Hyperbolic secant|sech",
+    "Johnson SU distribution|Johnson SU|johnson",
+    "Landau distribution|Landau",
+    "Linnik distribution|Linnik",
+    "Map-Airy distribution|Map-Airy|airy",
+    "Normal-exponential-gamma distribution|Normal-exponential-gamma",
+    "Champernowne distribution|Champernowne",
+    "Chen distribution|Chen",
+    "Rectified Gaussian distribution|Rectified Gaussian",
+    "Ewens sampling formula|ewens",
+    "Balding-Nichols distribution|Balding-Nichols",
+    "Negative multinomial distribution|Negative multinomial",
+    "Dirichlet negative multinomial distribution|Dirichlet negative multinomial",
+    "Dirichlet-multinomial distribution|Dirichlet-multinomial|multivariate polya|compound dirichlet multinomial",
+    "Generalized multivariate log-gamma distribution|Generalized multivariate log-gamma",
+    "Marshall-Olkin exponential distribution|Marshall-Olkin exponential|marshall olkin",
+    "Continuous categorical distribution|Continuous categorical",
+    "Cantor distribution|Cantor|devil's staircase",
+    "Matrix normal distribution|Matrix normal|matrix gaussian",
+    "Inverse-Wishart distribution|Inverse-Wishart|inverted wishart",
+    "LKJ distribution|LKJ|lewandowski kurowicka joe",
+    "Hurwitz zeta distribution|Hurwitz zeta",
+    "Noncentral t distribution|Noncentral t",
+    "Noncentral chi-squared distribution|Noncentral chi-squared|noncentral chi square",
+    "Noncentral F distribution|Noncentral F",
+    "Noncentral beta distribution|Noncentral beta",
+    "Inverse chi-squared distribution|Inverse chi-squared|inverse chi square",
+    "Scaled inverse chi-squared distribution|Scaled inverse chi-squared",
+    "Normal-gamma distribution|Normal-gamma|gaussian gamma",
+    "Normal-inverse-gamma distribution|Normal-inverse-gamma",
+    "Normal-Wishart distribution|Normal-Wishart",
+    "Matrix t distribution|Matrix t",
+    "Delaporte distribution|Delaporte",
+    "Flory-Schulz distribution|Flory-Schulz|schulz flory",
+    "Davis distribution|Davis",
+    "Benini distribution|Benini",
+    "Kaniadakis distribution|Kaniadakis",
+    "Poisson-Dirichlet distribution|Poisson-Dirichlet|griffiths engen mccloskey",
+    "Slash distribution|Slash",
+    "Wilks' lambda distribution|Wilks' lambda|wilks",
+    "Porter-Thomas distribution|Porter-Thomas",
+    "Zero-inflated distribution|Zero-inflated|zero inflated model",
+    "Elliptical distribution|Elliptical",
+    "Matrix gamma distribution|Matrix gamma",
+    "Relativistic Breit-Wigner distribution|Relativistic Breit-Wigner",
+    "Asymmetric Laplace distribution|Asymmetric Laplace",
+    "Inverse exponential distribution|Inverse exponential",
+    "Log-t distribution|Log-t|log student",
+    "Power function distribution|Power function",
+    "Half-Cauchy distribution|Half-Cauchy",
+    "Horseshoe distribution|Horseshoe",
+    "Spike-and-slab distribution|Spike-and-slab|spike slab",
+    "Studentized range distribution|Studentized range",
+    "Tukey's quick test|tukey duckworth|tukey quick|quick test",
+    "G-test|g|likelihood ratio g",
+    "Kendall's W test|Kendall's W|kendall w|concordance",
+    "Hartley's Fmax|hartley|fmax",
+    "Cochran's C test|Cochran's C|cochran c",
+    "Fligner-Killeen test|Fligner-Killeen|fligner",
+    "Ansari-Bradley test|Ansari-Bradley|ansari",
+    "Mood's scale test|mood|mood scale",
+    "Siegel-Tukey test|Siegel-Tukey",
+    "Conover test|conover|squared ranks",
+    "Klotz test|klotz",
+    "Duncan's multiple range|duncan|duncan mrt",
+    "Games-Howell test|Games-Howell",
+    "Nemenyi test|nemenyi",
+    "Fisher's LSD|lsd|least significant difference",
+    "Repeated measures ANOVA|rm anova",
+    "Pillai's trace|pillai",
+    "Box's M test|Box's M|box m",
+    "Mauchly's sphericity test|mauchly|sphericity",
+    "Alexander-Govern test|Alexander-Govern",
+    "Page's trend test|page trend",
+    "Jonckheere-Terpstra test|Jonckheere-Terpstra|jonckheere",
+    "Cochran-Armitage test|Cochran-Armitage|armitage",
+    "Breslow-Day test|Breslow-Day",
+    "Boschloo's test|boschloo",
+    "Multinomial test",
+    "Poisson means test|e test",
+    "Quantile test",
+    "Shapiro-Francia test|Shapiro-Francia",
+    "D'Agostino's K-squared test|D'Agostino's K-squared|dagostino|d'agostino pearson|omnibus|k squared",
+    "Skewness test",
+    "Kurtosis test",
+    "Kuiper's test|kuiper",
+    "Watson's U-squared test|Watson's U-squared|watson u2|watson",
+    "Mardia's test|mardia",
+    "Henze-Zirkler test|Henze-Zirkler",
+    "Ryan-Joiner test|Ryan-Joiner",
+    "Baringhaus-Henze test|Baringhaus-Henze|bhep",
+    "Epps-Singleton test|Epps-Singleton",
+    "Baumgartner-Weiss-Schindler test|Baumgartner-Weiss-Schindler|bws",
+    "Brunner-Munzel test|Brunner-Munzel",
+    "Chauvenet's criterion|chauvenet",
+    "Rosner's test|rosner|generalized esd",
+    "Tietjen-Moore test|Tietjen-Moore",
+    "Goodman-Kruskal gamma|goodman kruskal",
+    "Hoeffding's D test|Hoeffding's D",
+    "Blomqvist's beta|blomqvist",
+    "Chatterjee's xi|chatterjee",
+    "Distance correlation test|distance correlation|dcor",
+    "Mantel test|mantel",
+    "Zivot-Andrews test|Zivot-Andrews",
+    "Elliott-Rothenberg-Stock test|Elliott-Rothenberg-Stock|ers|dfgls",
+    "Goldfeld-Quandt test|Goldfeld-Quandt",
+    "Glejser test|glejser",
+    "Park test|park",
+    "ARCH-LM test|engle arch|lagrange multiplier arch",
+    "Sargan test|sargan",
+    "Hansen J-test|j test|hansen|overidentification",
+    "Phillips-Ouliaris test|Phillips-Ouliaris",
+    "CUSUM test|cusum",
+    "Quandt-Andrews test|Quandt-Andrews|qlr",
+    "Bai-Perron test|Bai-Perron",
+    "Vuong test|vuong",
+    "Cox test|cox non nested|cox",
+    "Pesaran CD test|pesaran",
+    "BDS test|bds|brock dechert scheinkman",
+    "Im-Pesaran-Shin test|Im-Pesaran-Shin|ips",
+    "Levin-Lin-Chu test|Levin-Lin-Chu|llc",
+    "Hadri test|hadri",
+    "Gibbons-Ross-Shanken test|Gibbons-Ross-Shanken|grs",
+    "Kupiec test|kupiec|pof test|pof",
+    "Christoffersen test|christoffersen",
+    "Henriksson-Merton test|Henriksson-Merton",
+    "TOST|two one-sided tests|equivalence",
+    "White's reality check|reality check",
+    "Hansen's SPA|spa|superior predictive ability",
+    "Model confidence set|mcs",
+    "Harvey-Collier test|Harvey-Collier",
+    "Rayleigh test",
+    "Pettitt test|pettitt",
+    "DeLong test|delong",
+    "Tajima's D test|Tajima's D|tajima",
+    "Hardy-Weinberg test|hardy weinberg",
+    "Optional stopping theorem|optional stopping|optional sampling theorem",
+    "Martingale convergence theorem|martingale convergence",
+    "Detailed balance|reversibility|reversible",
+    "Directed acyclic graph|dag",
+    "Synthetic control",
+    "Perplexity",
+    "Treemap|tree map",
+    "Law of total variance|eve's law|conditional variance formula",
+    "Bartlett's test|bartlett",
+    "Phillips-Perron test|Phillips-Perron|pp test|pp",
+    "Kwiatkowski-Phillips-Schmidt-Shin test|Kwiatkowski-Phillips-Schmidt-Shin|kpss",
+    "Breusch-Pagan test|Breusch-Pagan",
+    "Johansen test|johansen",
+    "Engle-Granger test|Engle-Granger",
+    "Dunnett's test|dunnett",
+    "Lilliefors test|Lilliefors",
+    "Ramsey RESET|reset|ramsey",
+    "Mann-Kendall test|Mann-Kendall|mann kendall trend",
+    "Hosmer-Lemeshow test|Hosmer-Lemeshow",
+    "Breusch-Godfrey test|Breusch-Godfrey",
+    "Dixon's Q test|Dixon's Q|dixon|q test|dixon q",
+    "Mood's median test|mood median",
+    "Brown-Forsythe test|Brown-Forsythe",
+    "Diebold-Mariano test|Diebold-Mariano",
+    "Box-Pierce test|Box-Pierce|portmanteau",
+    "Newman-Keuls test|Newman-Keuls|student newman keuls|snk",
+    "Marchenko-Pastur distribution|Marchenko-Pastur|marcenko pastur",
+    "Tukey lambda distribution|Tukey lambda",
+    "Kumaraswamy distribution|Kumaraswamy",
+    "Burr distribution|Burr|burr type 12|singh-maddala",
+    "Lomax distribution|Lomax|pareto type 2",
+    "Logit-normal distribution|Logit-normal|logistic normal",
+    "Barnard's exact test|barnard",
+    "Cochran's Q test|Cochran's Q|cochran q|cochran"
+  ]
+}

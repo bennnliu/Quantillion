@@ -1,0 +1,779 @@
+{
+  "id": "investment",
+  "slot": 3,
+  "text": "Name something you can invest in.",
+  "label": "Investment",
+  "category": "Investing",
+  "scope": "Assets, products and ventures people put money into. No single companies or tickers.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 90,
+  "strip": {
+    "prefix": [],
+    "suffix": ["fund", "funds"]
+  },
+  "sources": [
+    "https://www.cbsnews.com/news/new-kim-racing-pigeon-sells-record-1-9-million-belgium",
+    "https://www.euronews.com/2020/11/15/belgian-pigeon-sells-for-1-6m-at-high-stakes-bird-auction"
+  ],
+  "answers": [
+    {
+      "display": "Stocks",
+      "aliases": [
+        "stock",
+        "share",
+        "shares",
+        "equity",
+        "equities",
+        "stock market",
+        "shares in a company",
+        "penny stocks",
+        "blue chip stocks",
+        "dividend stocks",
+        "growth stocks",
+        "blue chips",
+        "tech shares",
+        "individual stocks",
+        "small caps"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bonds",
+      "aliases": [
+        "bond",
+        "government bonds",
+        "corporate bonds",
+        "fixed income",
+        "treasuries",
+        "treasury bonds",
+        "gilts",
+        "treasury",
+        "treasury bond",
+        "bond funds",
+        "us treasuries"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Real estate",
+      "aliases": [
+        "property",
+        "house",
+        "housing",
+        "real property",
+        "home",
+        "buy to let",
+        "rental property",
+        "properties",
+        "houses",
+        "apartment",
+        "flat",
+        "flats",
+        "apartments",
+        "building",
+        "buildings",
+        "rental",
+        "rentals",
+        "property development",
+        "airbnb",
+        "student housing"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Gold",
+      "aliases": ["gold bullion", "gold bars", "gold coins", "gold etf", "bullion"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cryptocurrency",
+      "aliases": ["crypto", "digital currency", "digital assets"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Index funds",
+      "aliases": [
+        "index fund",
+        "tracker",
+        "tracker fund",
+        "s&p 500",
+        "index",
+        "index tracker",
+        "ftse 100",
+        "total market fund",
+        "s&p",
+        "dow jones",
+        "nasdaq",
+        "ftse"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "ETFs",
+      "aliases": ["etf", "exchange traded fund", "s&p 500 etf", "exchange traded"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Mutual funds",
+      "aliases": [
+        "mutual fund",
+        "unit trust",
+        "fund",
+        "investment fund",
+        "managed fund",
+        "sip",
+        "unit trusts",
+        "active funds"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bitcoin",
+      "aliases": ["btc"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Art",
+      "aliases": ["artwork", "paintings", "painting", "fine art", "sculpture", "photography", "photographs"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Business",
+      "aliases": [
+        "startup",
+        "small business",
+        "private business",
+        "companies",
+        "restaurant",
+        "private company",
+        "my own business",
+        "entrepreneurship",
+        "new business",
+        "businesses"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Silver",
+      "tier": "crowded",
+      "aliases": ["silver bullion", "silver coins"]
+    },
+    {
+      "display": "Commodities",
+      "aliases": ["commodity", "raw materials"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Land",
+      "aliases": ["farmland", "agricultural land", "farm", "ranch", "building plot"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wine",
+      "aliases": ["fine wine", "vintage wine", "champagne", "bordeaux"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Whisky",
+      "aliases": ["whiskey", "whisky casks", "whisky cask", "scotch"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Watches",
+      "aliases": ["watch", "rolex", "luxury watches", "patek philippe"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Classic cars",
+      "aliases": ["classic car", "cars", "car", "vintage cars", "supercars", "motorbikes", "motorcycles"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oil",
+      "aliases": ["crude oil"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ethereum",
+      "aliases": ["eth", "ether"],
+      "tier": "offindex"
+    },
+    {
+      "display": "REITs",
+      "aliases": ["reit", "real estate investment trust"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Options",
+      "aliases": ["option", "options trading", "stock options", "calls", "puts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Futures",
+      "aliases": ["future"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Forex",
+      "aliases": [
+        "fx",
+        "currencies",
+        "currency",
+        "foreign currency",
+        "foreign exchange",
+        "forex trading",
+        "currency trading"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "NFTs",
+      "aliases": ["nft", "non fungible token", "crypto art", "cryptopunks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Savings account",
+      "aliases": ["savings", "cash", "savings accounts", "high yield savings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Certificates of deposit",
+      "aliases": ["cd", "certificate of deposit", "fixed deposit", "fd", "term deposit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pension",
+      "aliases": [
+        "retirement",
+        "retirement fund",
+        "401k",
+        "ira",
+        "roth ira",
+        "sipp",
+        "retirement account",
+        "pension fund",
+        "superannuation",
+        "super",
+        "provident fund"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yourself",
+      "aliases": [
+        "education",
+        "myself",
+        "your education",
+        "self",
+        "skills",
+        "your health",
+        "health",
+        "knowledge",
+        "training",
+        "personal development",
+        "learning",
+        "fitness",
+        "self improvement"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Collectibles",
+      "aliases": ["collectible", "collectables", "antiques", "antique", "collection", "collecting", "vintage items"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Private equity",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Hedge funds",
+      "aliases": ["hedge fund"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Venture capital",
+      "aliases": ["vc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jewellery",
+      "aliases": ["jewelry", "jewels"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Precious metals",
+      "aliases": ["metals", "precious metal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Money market funds",
+      "aliases": ["money market"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Treasury bills",
+      "aliases": ["t bill", "t bills"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ISA",
+      "aliases": [
+        "individual savings account",
+        "stocks and shares isa",
+        "lifetime isa",
+        "lisa",
+        "junior isa",
+        "cash isa"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Life insurance",
+      "aliases": ["whole life insurance", "insurance", "endowment", "ulip"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Franchise",
+      "aliases": ["franchises"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Diamonds",
+      "aliases": ["diamond"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Platinum",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Copper",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Coins",
+      "aliases": ["coin", "rare coins"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Technology",
+      "aliases": ["tech", "tech stocks", "robotics", "robots", "software", "apps", "app"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Artificial intelligence",
+      "aliases": ["ai"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TIPS",
+      "aliases": ["inflation linked bonds", "index linked gilts", "i bonds", "series i bonds", "savings bonds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Premium Bonds",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Annuities",
+      "aliases": ["annuity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peer-to-peer lending",
+      "aliases": ["p2p", "p2p lending", "peer to peer", "loans", "lending", "debt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crowdfunding",
+      "aliases": ["equity crowdfunding", "kickstarter"],
+      "tier": "edge"
+    },
+    {
+      "display": "Palladium",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Uranium",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Timberland",
+      "aliases": ["timber", "forestry", "forest", "woodland", "trees"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stamps",
+      "aliases": ["stamp", "stamp collecting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sports cards",
+      "aliases": [
+        "trading cards",
+        "baseball cards",
+        "pokemon cards",
+        "pokemon",
+        "magic cards",
+        "magic the gathering",
+        "collectible cards"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Comics",
+      "aliases": ["comic books", "comic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sneakers",
+      "aliases": ["trainers", "shoes", "jordans", "air jordans"],
+      "tier": "edge"
+    },
+    {
+      "display": "Handbags",
+      "aliases": ["handbag", "birkin", "hermes birkin bags", "luxury bags"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lego",
+      "aliases": ["lego sets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parking spaces",
+      "aliases": ["parking space", "garage", "garages", "car park"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commercial property",
+      "aliases": [
+        "commercial real estate",
+        "office buildings",
+        "offices",
+        "warehouses",
+        "hotels",
+        "hotel",
+        "shopping centre",
+        "office",
+        "shops",
+        "warehouse"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Racehorses",
+      "aliases": ["racehorse", "horses", "horse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Livestock",
+      "aliases": ["cattle", "cows", "cow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infrastructure",
+      "tier": "edge",
+      "aliases": ["roads", "toll roads"]
+    },
+    {
+      "display": "Solar panels",
+      "aliases": [
+        "solar",
+        "renewable energy",
+        "wind farm",
+        "wind",
+        "wind farms",
+        "wind power",
+        "green energy",
+        "clean energy",
+        "solar farm"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Music royalties",
+      "aliases": ["royalties", "music rights"],
+      "tier": "edge"
+    },
+    {
+      "display": "Derivatives",
+      "aliases": ["derivative"],
+      "tier": "edge"
+    },
+    {
+      "display": "IPOs",
+      "aliases": ["ipo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stablecoins",
+      "aliases": ["stablecoin", "usdt", "tether"],
+      "tier": "edge"
+    },
+    {
+      "display": "Meme coins",
+      "aliases": ["meme coin", "dogecoin", "doge", "shiba inu", "pepe", "shib"],
+      "tier": "edge"
+    },
+    {
+      "display": "Solana",
+      "aliases": ["sol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Holiday homes",
+      "aliases": ["holiday home", "vacation home", "holiday let", "timeshare", "second home"],
+      "tier": "edge"
+    },
+    {
+      "display": "Films",
+      "aliases": ["film", "movie", "movies", "cinema", "tv shows"],
+      "tier": "edge"
+    },
+    {
+      "display": "Patents",
+      "aliases": ["intellectual property", "patent", "copyright", "trademarks", "ip"],
+      "tier": "edge"
+    },
+    {
+      "display": "Water",
+      "aliases": ["water rights"],
+      "tier": "edge"
+    },
+    {
+      "display": "CFDs",
+      "aliases": ["cfd", "contracts for difference"],
+      "tier": "edge"
+    },
+    {
+      "display": "Litecoin",
+      "aliases": ["ltc"],
+      "tier": "edge"
+    },
+    {
+      "display": "XRP",
+      "aliases": ["ripple"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cardano",
+      "aliases": ["ada"],
+      "tier": "edge"
+    },
+    {
+      "display": "Altcoins",
+      "aliases": ["altcoin", "tokens"],
+      "tier": "edge"
+    },
+    {
+      "display": "Preferred shares",
+      "aliases": ["preferred stock"],
+      "tier": "edge"
+    },
+    {
+      "display": "Junk bonds",
+      "aliases": ["high yield bonds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Municipal bonds",
+      "aliases": ["munis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Toys",
+      "aliases": ["action figures", "toy", "beanie babies", "funko pops", "funko"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yachts",
+      "aliases": ["boats", "boat", "yacht"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sports teams",
+      "aliases": ["sports team", "football club", "football", "sports", "football clubs", "soccer team"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lithium",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Natural gas",
+      "aliases": ["gas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wheat",
+      "aliases": ["corn", "coffee", "cocoa", "soybeans"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lottery",
+      "aliases": ["lottery tickets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gemstones",
+      "aliases": ["gems", "precious stones", "gem", "rubies", "ruby", "emeralds", "emerald", "sapphires", "sapphire"],
+      "tier": "edge"
+    },
+    {
+      "display": "Healthcare",
+      "aliases": ["biotech", "pharma", "pharmaceuticals", "medicine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Energy",
+      "aliases": ["energy stocks", "electricity", "nuclear energy", "nuclear", "nuclear power"],
+      "tier": "edge"
+    },
+    {
+      "display": "Emerging markets",
+      "aliases": ["emerging market"],
+      "tier": "edge"
+    },
+    {
+      "display": "Racing pigeons",
+      "aliases": ["racing pigeon", "pigeon", "pigeons"],
+      "tier": "fattail",
+      "fact": "A Belgian racing pigeon called New Kim sold at auction for 1.6 million euros in 2020."
+    }
+  ],
+  "tail": [
+    "Domain names|domain|domain name|websites|website|online business|blog",
+    "Carbon credits|carbon|carbon allowances",
+    "Swaps|swap",
+    "Warrants|warrant",
+    "Structured products|structured notes|structured product",
+    "SPACs|spac",
+    "Litigation finance|litigation funding|lawsuits",
+    "Catastrophe bonds|cat bonds|cat bond",
+    "Tokenised assets|tokenized assets",
+    "Convertible bonds|convertibles",
+    "Closed-end funds|investment trust|investment trusts|closed end fund",
+    "Private credit|private debt",
+    "Angel investing|angel investment",
+    "Sukuk",
+    "Mortgage-backed securities|mbs",
+    "CLOs|clo|collateralised loan obligation",
+    "Leveraged ETFs|leveraged etf",
+    "Guitars|guitar|violins|violin|musical instruments",
+    "Rare books|books|first editions|manuscripts|book",
+    "Video games|retro video games",
+    "Memorabilia|sports memorabilia|autographs|signed shirts|movie memorabilia",
+    "Fossils|fossil|dinosaur bones|meteorites",
+    "Furniture",
+    "Aircraft|planes|jets",
+    "Shipping containers|containers",
+    "Vending machines|vending machine",
+    "Laundromats|laundromat|launderette",
+    "Storage units|self storage",
+    "Vineyards|vineyard",
+    "Theatre productions|broadway shows|west end show",
+    "Bamboo",
+    "Truffle orchards|truffles",
+    "Children|kids|family|my children|my kids",
+    "Rare earths|rare earth metals|rare earth",
+    "Nickel",
+    "Cobalt",
+    "Iron ore|iron|steel",
+    "Rhodium",
+    "Zinc",
+    "Tin",
+    "Aluminium|aluminum",
+    "Semiconductors|chips|microchips",
+    "Defence|defense|weapons|arms",
+    "Space|space exploration",
+    "Cannabis|marijuana|weed",
+    "Quantum computing",
+    "Cybersecurity",
+    "Crypto mining|bitcoin mining|mining rigs",
+    "Staking|crypto staking|yield farming|defi",
+    "BNB",
+    "Polkadot",
+    "Chainlink",
+    "Monero",
+    "Avalanche",
+    "Bitcoin Cash",
+    "Vinyl records|vinyl|records",
+    "Cameras|camera",
+    "Vintage clothing|vintage clothes|designer clothes|clothes|fashion",
+    "Rugs|carpets|persian rugs",
+    "Maps|antique maps",
+    "Militaria|medals|war medals",
+    "Arcade machines|pinball machines|arcade",
+    "ATMs|cash machines|atm machines",
+    "Car washes|car wash",
+    "Billboards|billboard|advertising space",
+    "Cell towers|phone masts",
+    "Data centres|data centers|data center",
+    "Number plates|number plate|license plates|licence plates|private number plates",
+    "Taxi medallions|taxi medallion",
+    "Greyhounds|racing greyhounds|dogs",
+    "Beehives|bees",
+    "Sheep|goats|pigs|chickens",
+    "Cheese|parmesan",
+    "Cigars|cigar",
+    "Fountain pens|pens",
+    "Tulip bulbs|tulips|tulip",
+    "Olive groves|olive grove|olives",
+    "Avocado farms|avocado|avocados|orchard|orchards",
+    "Christmas trees|christmas tree farm",
+    "Teak|teak plantation",
+    "Care homes|nursing homes",
+    "Caravan parks|mobile home parks|mobile homes|trailer parks",
+    "Tiny homes",
+    "YouTube channels|youtube channel",
+    "Target-date funds|target date",
+    "Fund of funds",
+    "Factor funds|smart beta",
+    "Thematic funds|thematic",
+    "ESG funds|esg|sustainable investing|impact investing|green investing",
+    "Robo-advisers|robo advisor|robo adviser",
+    "Managed accounts|separately managed account|sma",
+    "Business development companies|bdc|bdcs",
+    "Master limited partnerships|mlp|mlps",
+    "Leveraged buyouts|lbo|buyouts",
+    "Leveraged loans|bank loans|syndicated loans",
+    "Tax liens|tax lien certificates",
+    "Life settlements|viaticals|life settlement",
+    "Microfinance|microloans",
+    "Community shares",
+    "War bonds",
+    "Zero-coupon bonds|zero coupon|zeros",
+    "Green bonds|green bond",
+    "Venture capital trusts|vct|vcts",
+    "EIS|enterprise investment scheme|seis",
+    "Volatility|vix",
+    "Inverse ETFs|inverse etf",
+    "Binary options|binary option",
+    "Spread bets|spread betting",
+    "Perpetual futures|perps|perpetuals",
+    "Exchange-traded notes|etn|etns",
+    "Commercial paper",
+    "Collateralised debt obligations|cdo|cdos",
+    "Asset-backed securities|abs",
+    "Credit default swaps|cds",
+    "Weather derivatives",
+    "Invoice factoring|invoices|factoring",
+    "Football players|footballers",
+    "Podcasts|podcast",
+    "Electric vehicles|electric cars|ev",
+    "Guns|firearms",
+    "Perfume|perfumes"
+  ],
+  "ambiguous": [],
+  "notes": "Assets and ventures a player might name. Houses and horses are different answers and match exactly. Single coins are kept because people treat them as things to invest in. 'Tokens' points to altcoins. Fat Tail: https://www.euronews.com/2020/11/15/belgian-pigeon-sells-for-1-6m-at-high-stakes-bird-auction and https://www.cbsnews.com/news/new-kim-racing-pigeon-sells-record-1-9-million-belgium"
+}

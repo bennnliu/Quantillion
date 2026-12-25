@@ -1,0 +1,920 @@
+{
+  "id": "financial-law",
+  "slot": 5,
+  "text": "Name a law or rule about money, trade or markets.",
+  "label": "Money or market law",
+  "category": "Law",
+  "scope": "Named acts, regulations, directives, rulebooks and legal rules on money, business or trade.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 110,
+  "strip": {
+    "prefix": ["{country}"],
+    "suffix": ["act", "law", "laws"]
+  },
+  "sources": [
+    "https://www.investor.gov/introduction-investing/basics/role-sec/laws-govern-securities-industry",
+    "https://en.wikipedia.org/wiki/Onion_Futures_Act"
+  ],
+  "answers": [
+    {
+      "display": "Sarbanes-Oxley Act",
+      "aliases": ["sox", "sarbox", "sarbanes", "sarbanes oxley act of 2002", "sarbanes oxly", "sarbanes oxely"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Dodd-Frank Act",
+      "aliases": ["dodd frank", "dodd frank wall street reform and consumer protection act", "dodd-frank reform"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Glass-Steagall Act",
+      "aliases": ["glass steagall", "banking act of 1933"],
+      "tier": "consensus"
+    },
+    {
+      "display": "General Data Protection Regulation",
+      "aliases": ["gdpr"],
+      "tier": "consensus"
+    },
+    {
+      "display": "MiFID II",
+      "aliases": ["mifid", "mifid 2", "markets in financial instruments directive", "mifir"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Basel III",
+      "aliases": ["basel 3"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Volcker Rule",
+      "aliases": ["volker rule", "volcker"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sherman Antitrust Act",
+      "aliases": ["sherman act", "sherman anti trust act", "sherman"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Smoot-Hawley Tariff Act",
+      "aliases": ["smoot hawley", "smoot hawley tariff", "hawley smoot tariff", "tariff act of 1930", "tariff act"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Securities Act of 1933",
+      "aliases": ["1933 act", "truth in securities act"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Gramm-Leach-Bliley Act",
+      "aliases": [
+        "gramm leach bliley",
+        "gramm leach bliley act",
+        "glba",
+        "financial services modernization act",
+        "gramm leach"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Know Your Customer",
+      "aliases": ["kyc", "know your customer rules"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Securities Exchange Act",
+      "aliases": ["securities exchange act of 1934", "exchange act", "1934 act", "securities act of 1934"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Basel Accords",
+      "aliases": ["basel accord", "basel i", "basel 1", "basel ii", "basel 2", "basel iv", "basel 4", "basel rules"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Foreign Corrupt Practices Act",
+      "aliases": ["fcpa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Anti-money laundering rules",
+      "aliases": [
+        "aml",
+        "anti money laundering",
+        "anti money laundering act",
+        "money laundering regulations",
+        "anti money laundering directive",
+        "amld",
+        "aml directive",
+        "money laundering control act"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Clayton Act",
+      "aliases": ["clayton antitrust act"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Federal Reserve Act",
+      "aliases": ["fed act", "federal reserve act of 1913"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank Secrecy Act",
+      "aliases": ["bsa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Patriot Act",
+      "aliases": ["usa patriot act"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Investment Company Act",
+      "aliases": ["investment company act of 1940", "40 act", "1940 act"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Investment Advisers Act",
+      "aliases": ["investment advisors act", "advisers act", "investment advisers act of 1940"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Uptick rule",
+      "aliases": ["up tick rule", "short sale rule", "alternative uptick rule", "rule 10a-1", "uptick"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pattern day trader rule",
+      "aliases": ["pdt", "pdt rule", "pattern day trading rule"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Solvency II",
+      "aliases": ["solvency 2", "solvency"],
+      "tier": "offindex"
+    },
+    {
+      "display": "European Market Infrastructure Regulation",
+      "aliases": ["emir"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Markets in Crypto-Assets Regulation",
+      "aliases": ["mica", "micar", "markets in crypto assets"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Payment Services Directive",
+      "aliases": ["psd2", "psd 2", "psd", "payment services directive 2"],
+      "tier": "offindex"
+    },
+    {
+      "display": "UCITS Directive",
+      "aliases": ["ucits"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Regulation T",
+      "aliases": ["reg t"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Corn Laws",
+      "aliases": ["corn law", "importation act 1815"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Digital Markets Act",
+      "aliases": ["dma"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Inflation Reduction Act",
+      "aliases": ["ira act"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CHIPS and Science Act",
+      "aliases": ["chips act", "chips"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fair Credit Reporting Act",
+      "aliases": ["fcra"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Truth in Lending Act",
+      "aliases": ["tila", "truth in lending"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Consumer Credit Act",
+      "aliases": ["cca", "consumer credit act 1974"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Companies Act",
+      "tier": "offindex",
+      "aliases": ["company law", "corporate law"]
+    },
+    {
+      "display": "Competition Act",
+      "aliases": ["competition law", "monopoly law", "monopolies act", "anti monopoly law", "enterprise act"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chapter 11 bankruptcy",
+      "aliases": ["chapter 11", "ch 11"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Social Security Act",
+      "tier": "offindex"
+    },
+    {
+      "display": "Insider trading laws",
+      "aliases": ["insider trading", "insider trading rules", "insider trading sanctions act", "insider dealing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stamp Act",
+      "tier": "offindex"
+    },
+    {
+      "display": "Tea Act",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bribery Act",
+      "aliases": ["uk bribery act"],
+      "tier": "offindex"
+    },
+    {
+      "display": "One Big Beautiful Bill Act",
+      "aliases": ["obbba", "big beautiful bill"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tax Cuts and Jobs Act",
+      "aliases": ["tcja", "trump tax cuts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CARES Act",
+      "tier": "offindex"
+    },
+    {
+      "display": "Chapter 7 bankruptcy",
+      "aliases": ["chapter 7"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Data Protection Act",
+      "aliases": ["dpa", "data protection law", "data protection"],
+      "tier": "offindex"
+    },
+    {
+      "display": "US Bankruptcy Code",
+      "aliases": ["bankruptcy code", "bankruptcy law", "bankruptcy act", "chapter 13", "bankruptcy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Consumer Rights Act",
+      "aliases": ["consumer rights", "consumer protection act", "consumer law"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Internal Revenue Code",
+      "aliases": ["tax law", "tax code", "irs code"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Copyright Act",
+      "aliases": ["copyright law", "copyright", "dmca", "digital millennium copyright act"],
+      "tier": "offindex"
+    },
+    {
+      "display": "American Rescue Plan Act",
+      "aliases": ["american rescue plan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Magnuson-Moss Warranty Act",
+      "aliases": ["magnuson moss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regulation FD",
+      "aliases": ["reg fd", "regulation fair disclosure", "fair disclosure"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regulation NMS",
+      "aliases": ["reg nms"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regulation SHO",
+      "aliases": ["reg sho"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regulation D",
+      "aliases": ["reg d"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rule 144A",
+      "aliases": ["144a"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rule 10b-5",
+      "aliases": ["10b5", "10b-5", "rule 10b5"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regulation Best Interest",
+      "aliases": ["reg bi", "best interest rule"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wash sale rule",
+      "aliases": ["wash sale", "wash trade rule"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sharia law",
+      "aliases": ["sharia", "shariah", "islamic finance law"],
+      "tier": "edge"
+    },
+    {
+      "display": "GENIUS Act",
+      "aliases": ["genius"],
+      "tier": "edge"
+    },
+    {
+      "display": "JOBS Act",
+      "aliases": ["jumpstart our business startups act", "jobs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commodity Exchange Act",
+      "aliases": ["cea"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commodity Futures Modernization Act",
+      "aliases": ["cfma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hart-Scott-Rodino Act",
+      "aliases": ["hsr", "hsr act", "hart scott rodino", "hart scott"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gold Reserve Act",
+      "aliases": ["gold reserve act", "gold reserve act of 1934"],
+      "tier": "edge"
+    },
+    {
+      "display": "Executive Order 6102",
+      "aliases": ["eo 6102", "6102", "gold confiscation order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coinage Act",
+      "aliases": ["coinage act of 1792", "coinage act of 1873", "coinage act of 1965"],
+      "tier": "edge"
+    },
+    {
+      "display": "Employee Retirement Income Security Act",
+      "aliases": ["erisa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fair Debt Collection Practices Act",
+      "aliases": ["fdcpa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit CARD Act",
+      "aliases": ["card act"],
+      "tier": "edge"
+    },
+    {
+      "display": "Community Reinvestment Act",
+      "aliases": ["cra"],
+      "tier": "edge"
+    },
+    {
+      "display": "FATCA",
+      "aliases": ["foreign account tax compliance act"],
+      "tier": "edge"
+    },
+    {
+      "display": "Durbin Amendment",
+      "aliases": ["durbin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Financial Services and Markets Act",
+      "aliases": ["fsma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Consumer Duty",
+      "aliases": ["fca consumer duty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jones Act",
+      "aliases": ["merchant marine act"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buy American Act",
+      "aliases": ["buy american"],
+      "tier": "edge"
+    },
+    {
+      "display": "Navigation Acts",
+      "aliases": ["navigation act"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bubble Act",
+      "aliases": ["south sea bubble act"],
+      "tier": "edge"
+    },
+    {
+      "display": "Usury laws",
+      "aliases": ["usury law", "usury"],
+      "tier": "edge"
+    },
+    {
+      "display": "Uniform Commercial Code",
+      "aliases": ["ucc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Digital Operational Resilience Act",
+      "aliases": ["dora"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market Abuse Regulation",
+      "aliases": ["mar", "market abuse directive"],
+      "tier": "edge"
+    },
+    {
+      "display": "International Financial Reporting Standards",
+      "aliases": ["ifrs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Generally Accepted Accounting Principles",
+      "aliases": ["gaap", "us gaap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trade Expansion Act Section 232",
+      "aliases": ["section 232", "trade expansion act"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trade Act Section 301",
+      "aliases": ["section 301", "trade act of 1974", "trade act"],
+      "tier": "edge"
+    },
+    {
+      "display": "International Emergency Economic Powers Act",
+      "aliases": ["ieepa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fair Labor Standards Act",
+      "aliases": ["flsa", "minimum wage law", "minimum wage", "national minimum wage act", "minimum wage act"],
+      "tier": "edge"
+    },
+    {
+      "display": "Circuit breaker rules",
+      "aliases": ["circuit breaker", "circuit breakers", "limit up limit down", "luld"],
+      "tier": "edge"
+    },
+    {
+      "display": "T+1 settlement rule",
+      "aliases": ["t+1", "t plus 1", "t+1 settlement", "t+2"],
+      "tier": "edge"
+    },
+    {
+      "display": "North American Free Trade Agreement",
+      "aliases": ["nafta"],
+      "tier": "edge"
+    },
+    {
+      "display": "USMCA",
+      "aliases": ["united states mexico canada agreement"],
+      "tier": "edge"
+    },
+    {
+      "display": "General Agreement on Tariffs and Trade",
+      "aliases": ["gatt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Federal Trade Commission Act",
+      "aliases": ["ftc act"],
+      "tier": "edge"
+    },
+    {
+      "display": "Emergency Economic Stabilization Act",
+      "aliases": ["tarp act", "tarp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sugar Act",
+      "tier": "edge"
+    },
+    {
+      "display": "Poor Laws",
+      "aliases": ["poor law"],
+      "tier": "edge"
+    },
+    {
+      "display": "Code of Hammurabi",
+      "aliases": ["hammurabi", "hammurabi's code"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fraud Act 2006",
+      "aliases": ["fraud act"],
+      "tier": "edge"
+    },
+    {
+      "display": "Proceeds of Crime Act",
+      "aliases": ["poca"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trading with the Enemy Act",
+      "tier": "edge"
+    },
+    {
+      "display": "Magnitsky Act",
+      "aliases": ["global magnitsky act", "magnitsky"],
+      "tier": "edge"
+    },
+    {
+      "display": "CLARITY Act",
+      "aliases": ["digital asset market clarity act"],
+      "tier": "edge"
+    },
+    {
+      "display": "National Labor Relations Act",
+      "aliases": ["wagner act", "nlra"],
+      "tier": "edge"
+    },
+    {
+      "display": "Taft-Hartley Act",
+      "aliases": ["taft hartley"],
+      "tier": "edge"
+    },
+    {
+      "display": "California Consumer Privacy Act",
+      "aliases": ["ccpa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Farm Bill",
+      "tier": "edge"
+    },
+    {
+      "display": "Equal Credit Opportunity Act",
+      "aliases": ["ecoa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Common Reporting Standard",
+      "aliases": ["crs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sale of Goods Act",
+      "aliases": ["sales of goods act"],
+      "tier": "edge"
+    },
+    {
+      "display": "Value Added Tax Act",
+      "aliases": ["vat act", "vat", "vat directive"],
+      "tier": "edge"
+    },
+    {
+      "display": "Income Tax Act",
+      "aliases": ["income tax", "income tax law"],
+      "tier": "edge"
+    },
+    {
+      "display": "Patent Act",
+      "aliases": ["patent law", "patents act"],
+      "tier": "edge"
+    },
+    {
+      "display": "Occupational Safety and Health Act",
+      "aliases": ["osha", "health and safety at work act", "health and safety"],
+      "tier": "edge"
+    },
+    {
+      "display": "Equal Pay Act",
+      "aliases": ["equal pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Employment Rights Act",
+      "aliases": ["employment law", "employment rights"],
+      "tier": "edge"
+    },
+    {
+      "display": "Digital Services Act",
+      "aliases": ["dsa"],
+      "tier": "edge"
+    },
+    {
+      "display": "EU AI Act",
+      "aliases": ["ai act", "artificial intelligence act"],
+      "tier": "edge"
+    },
+    {
+      "display": "American Recovery and Reinvestment Act",
+      "aliases": ["recovery act", "arra"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infrastructure Investment and Jobs Act",
+      "aliases": ["infrastructure act", "bipartisan infrastructure law", "infrastructure bill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blue sky laws",
+      "aliases": ["blue sky law", "blue sky"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sunday trading laws",
+      "aliases": ["sunday trading act", "sunday trading", "blue laws"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regulation Z",
+      "aliases": ["reg z"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fiduciary rule",
+      "aliases": ["dol fiduciary rule", "fiduciary duty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Best execution rule",
+      "aliases": ["best execution", "best ex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fundamental Review of the Trading Book",
+      "aliases": ["frtb"],
+      "tier": "edge"
+    },
+    {
+      "display": "FCA Handbook",
+      "aliases": ["fca rules"],
+      "tier": "edge"
+    },
+    {
+      "display": "Howey test",
+      "aliases": ["howey"],
+      "tier": "edge"
+    },
+    {
+      "display": "Short Selling Regulation",
+      "aliases": ["short selling rules", "short selling ban", "short selling law", "naked short selling ban"],
+      "tier": "edge"
+    },
+    {
+      "display": "Onion Futures Act",
+      "aliases": ["onion act"],
+      "tier": "fattail",
+      "fact": "It bans futures trading in onions in the US, after traders cornered the market in the 1950s."
+    },
+    {
+      "display": "Williams Act"
+    },
+    {
+      "display": "Townshend Acts"
+    },
+    {
+      "display": "Currency Act"
+    },
+    {
+      "display": "Robinson-Patman Act",
+      "aliases": ["robinson patman"]
+    },
+    {
+      "display": "Capital Requirements Directive",
+      "aliases": ["crd", "crd iv", "capital requirements regulation", "crr"]
+    },
+    {
+      "display": "Insolvency Act 1986",
+      "aliases": ["insolvency act", "insolvency law"]
+    },
+    {
+      "display": "Finance Act",
+      "aliases": ["finance bill"]
+    },
+    {
+      "display": "Lanham Act",
+      "aliases": ["trademark act", "trademark law"]
+    },
+    {
+      "display": "Family and Medical Leave Act",
+      "aliases": ["fmla"]
+    },
+    {
+      "display": "Interstate Commerce Act"
+    },
+    {
+      "display": "Regulation E",
+      "aliases": ["reg e"]
+    },
+    {
+      "display": "Regulation A",
+      "aliases": ["reg a", "reg a+", "regulation a+"]
+    },
+    {
+      "display": "Regulation Crowdfunding",
+      "aliases": ["reg cf", "regulation cf"]
+    },
+    {
+      "display": "Rule 144",
+      "aliases": ["sec rule 144"]
+    },
+    {
+      "display": "Suitability rule",
+      "aliases": ["finra rule 2111", "suitability"]
+    },
+    {
+      "display": "Travel rule",
+      "aliases": ["fatf travel rule"]
+    },
+    {
+      "display": "Bank ring-fencing rules",
+      "aliases": ["ring fencing", "ring fence", "banking reform act"]
+    },
+    {
+      "display": "Corporate Transparency Act",
+      "aliases": ["cta", "beneficial ownership rule"]
+    }
+  ],
+  "tail": [
+    "Celler-Kefauver Act",
+    "Federal Deposit Insurance Act|fdic act",
+    "Garn-St Germain Act|garn st germain",
+    "Depository Institutions Deregulation and Monetary Control Act|monetary control act|didmca",
+    "Riegle-Neal Act|riegle neal",
+    "Private Securities Litigation Reform Act|pslra",
+    "Securities Investor Protection Act|sipa",
+    "Trust Indenture Act",
+    "Public Utility Holding Company Act|puhca",
+    "Emergency Banking Act",
+    "Silver Purchase Act|sherman silver purchase act",
+    "Bland-Allison Act",
+    "Gold Standard Act",
+    "Bank Charter Act|peel's act|bank charter act 1844",
+    "Joint Stock Companies Act",
+    "Gaming Act 1845|gaming act",
+    "Statute of Anne",
+    "Statute of Monopolies",
+    "Sumptuary laws|sumptuary law",
+    "Truck Acts|truck act",
+    "Lex Mercatoria|law merchant",
+    "Usury Act 1571",
+    "Banking Act of 1935",
+    "Banking Act 2009",
+    "Financial Services Act 1986|financial services act",
+    "Criminal Finances Act",
+    "Sapin II|sapin 2|loi sapin",
+    "Loi Pacte|pacte law",
+    "Glass Ceiling Act",
+    "Foreign Investment and National Security Act|finsa",
+    "Export Control Reform Act",
+    "Holding Foreign Companies Accountable Act|hfcaa",
+    "Economic Recovery Tax Act",
+    "Revenue Act|revenue act of 1913",
+    "Market Access Rule|rule 15c3-5|15c3-5",
+    "Net capital rule|sec net capital rule",
+    "Prudent man rule|prudent investor rule",
+    "Business judgment rule|business judgement rule",
+    "FAS 157|mark to market rule|fair value accounting rule",
+    "Reciprocal Tariff Act|reciprocal trade agreements act",
+    "Regulation S|reg s",
+    "Regulation Q|reg q",
+    "Order Protection Rule|order protection rule|trade through rule",
+    "McFadden Act",
+    "Electronic Fund Transfer Act",
+    "Hague-Visby Rules|hague rules",
+    "Bretton Woods Agreements Act",
+    "PRIIPs Regulation|priips",
+    "Bank Recovery and Resolution Directive|brrd",
+    "Humphrey-Hawkins Act|full employment and balanced growth act",
+    "Employment Act of 1946",
+    "Gramm-Rudman-Hollings Act|gramm rudman",
+    "Statute of Frauds",
+    "Bank Holding Company Act|bhc act",
+    "National Bank Act|national banking act",
+    "Senior Managers and Certification Regime|smcr|smr|senior managers regime",
+    "Alternative Investment Fund Managers Directive|aifmd",
+    "Corporate Sustainability Reporting Directive|csrd",
+    "Sustainable Finance Disclosure Regulation|sfdr",
+    "FINRA rules|finra rulebook",
+    "Trade Descriptions Act",
+    "Fordney-McCumber Tariff|fordney mccumber",
+    "McKinley Tariff|mckinley tariff act",
+    "Tariff of Abominations|tariff of 1828",
+    "Underwood Tariff|underwood tariff act",
+    "Embargo Act|embargo act of 1807",
+    "Webb-Pomerene Act|webb pomerene",
+    "Edge Act",
+    "Legal Tender Act",
+    "Pension Protection Act",
+    "SECURE Act|secure 2.0",
+    "Truth in Savings Act|tisa",
+    "Real Estate Settlement Procedures Act|respa",
+    "Home Mortgage Disclosure Act|hmda",
+    "CAN-SPAM Act|can spam",
+    "Modern Slavery Act",
+    "Economic Crime and Corporate Transparency Act|economic crime act|eccta",
+    "Retail Distribution Review|rdr",
+    "Client Assets Sourcebook|cass|cass rules",
+    "Regulation M|reg m",
+    "Regulation SCI|reg sci",
+    "Regulation ATS|reg ats",
+    "Regulation S-K|reg s-k",
+    "Regulation W|reg w",
+    "Regulation U|reg u",
+    "Rule 12b-1|12b-1",
+    "Rule 15c3-3|15c3-3|customer protection rule",
+    "Rule 606|sec rule 606",
+    "Benchmarks Regulation|bmr|eu benchmarks regulation",
+    "Prospectus Regulation|prospectus directive",
+    "Securities Financing Transactions Regulation|sftr",
+    "Central Securities Depositories Regulation|csdr",
+    "Carbon Border Adjustment Mechanism|cbam",
+    "Insolvency and Bankruptcy Code|ibc",
+    "SEBI Act|sebi regulations",
+    "Foreign Exchange Management Act|fema",
+    "Goods and Services Tax Act|gst act|gst",
+    "Lemon laws|lemon law",
+    "Corporation Tax Act|corporation tax",
+    "Unfair Contract Terms Act",
+    "Misrepresentation Act",
+    "Partnership Act",
+    "Fair Trading Act",
+    "Bank Act",
+    "Position limit rules|position limits|position limit",
+    "Accredited investor rule|accredited investor",
+    "Defend Trade Secrets Act|trade secrets act|trade secrets law",
+    "Rule 10b5-1|10b5-1"
+  ],
+  "ambiguous": [
+    {
+      "text": "Securities Act",
+      "answers": ["securities-act-of-1933", "securities-exchange-act"]
+    },
+    {
+      "text": "Basel",
+      "answers": ["basel-iii", "basel-accords"]
+    },
+    {
+      "text": "antitrust",
+      "answers": ["sherman-antitrust-act", "clayton-act"]
+    },
+    {
+      "text": "antitrust law",
+      "answers": ["sherman-antitrust-act", "clayton-act"]
+    },
+    {
+      "text": "Banking Act",
+      "answers": ["glass-steagall-act", "banking-act-of-1935", "banking-act-2009"]
+    },
+    {
+      "text": "securities law",
+      "answers": ["securities-act-of-1933", "securities-exchange-act"]
+    }
+  ],
+  "notes": "Laws, rules and regulatory codes; treaties and trade deals belong to economic-agreement. Economic 'laws' such as Gresham's law are economics, not legislation, and are left out. Fat Tail fact sources: https://en.wikipedia.org/wiki/Onion_Futures_Act ; https://www.npr.org/transcripts/450769853 NEAR_NEIGHBOURS warnings (Regulation D, Q, S, T, FD; Basel II and III) are distinct real rules that exact typing separates. The three best-known trade agreements also count, since they are binding trade rules. NEAR_NEIGHBOURS warnings are distinct real rules. Tax and employment codes count as rules on money or business. The Taylor rule and k-percent rule are policy formulas, not law, and are out, like Gresham's law."
+}

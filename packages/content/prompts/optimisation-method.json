@@ -1,0 +1,1315 @@
+{
+  "id": "optimisation-method",
+  "slot": 7,
+  "text": "Name an optimisation method or problem.",
+  "label": "Optimisation",
+  "category": "Optimisation",
+  "scope": "Algorithms, solution methods and classic problems of finding the best answer, in any field.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "method",
+      "methods",
+      "algorithm",
+      "algorithms",
+      "optimisation",
+      "optimization",
+      "optimizer",
+      "optimiser",
+      "problem",
+      "problems"
+    ]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Cuckoo_search", "https://arxiv.org/pdf/1003.1594v1.pdf"],
+  "ambiguous": [
+    {
+      "text": "Hungarian",
+      "answers": ["hungarian-algorithm", "assignment-problem"]
+    }
+  ],
+  "notes": "British and American spellings are both listed. Fat Tail fact: https://en.wikipedia.org/wiki/Cuckoo_search and https://arxiv.org/pdf/1003.1594v1.pdf Goal seek and Solver, the spreadsheet tools, count as one answer.",
+  "answers": [
+    {
+      "display": "Gradient descent",
+      "aliases": [
+        "gd",
+        "steepest descent",
+        "batch gradient descent",
+        "gradient",
+        "gradient ascent",
+        "method of steepest descent",
+        "vanilla gradient descent"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Linear programming",
+      "aliases": ["lp", "linear optimization", "linear optimisation", "linear program", "linear", "linear programme"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Travelling salesman problem",
+      "aliases": [
+        "traveling salesman",
+        "tsp",
+        "travelling salesperson",
+        "traveling salesperson",
+        "travelling salesman",
+        "salesman problem"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Simplex method",
+      "aliases": ["simplex", "dantzig", "dantzig simplex"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Knapsack problem",
+      "aliases": ["knapsack", "0/1 knapsack", "backpack problem", "rucksack problem"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Newton's method",
+      "aliases": ["newton", "newton raphson", "newtons"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Genetic algorithm",
+      "aliases": ["ga", "genetic", "genetic algorithms"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Stochastic gradient descent",
+      "aliases": ["sgd", "stochastic gradient", "minibatch gradient descent", "sgd with momentum"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Simulated annealing",
+      "aliases": ["sa", "annealing"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Dynamic programming",
+      "aliases": ["dp", "dynamic program", "dynamic"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Adam",
+      "aliases": ["adam optimizer", "adaptive moment estimation"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Derivative test",
+      "aliases": [
+        "differentiation",
+        "calculus",
+        "first derivative test",
+        "second derivative test",
+        "maxima and minima",
+        "setting the derivative to zero",
+        "derivative"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Profit maximization",
+      "aliases": [
+        "profit maximisation",
+        "cost minimization",
+        "cost minimisation",
+        "maximizing profit",
+        "minimizing cost",
+        "maximise profit",
+        "maximize profit",
+        "minimise cost",
+        "minimize cost",
+        "revenue maximization",
+        "revenue maximisation"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quadratic programming",
+      "aliases": ["qp", "quadratic optimization", "quadratic optimisation", "quadratic program", "quadratic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Integer programming",
+      "aliases": ["ip", "integer linear programming", "ilp", "integer program", "integer optimization", "integer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mixed-integer programming",
+      "aliases": ["mip", "milp", "mixed integer linear programming", "mixed integer", "mixed integer program"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Convex optimization",
+      "aliases": ["convex optimisation", "convex programming", "convex"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nonlinear programming",
+      "aliases": ["nlp", "nonlinear optimization", "nonlinear optimisation", "nonlinear"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lagrange multipliers",
+      "aliases": [
+        "lagrangian",
+        "lagrange multiplier",
+        "lagrange",
+        "method of lagrange multipliers",
+        "lagrangian method",
+        "lagrangian multiplier",
+        "constrained optimization",
+        "constrained optimisation"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Least squares",
+      "aliases": [
+        "ordinary least squares",
+        "ols",
+        "linear regression",
+        "linear least squares",
+        "method of least squares",
+        "curve fitting"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Particle swarm optimization",
+      "aliases": [
+        "pso",
+        "particle swarm",
+        "particle swarm optimisation",
+        "swarm optimization",
+        "swarm optimisation",
+        "swarm intelligence",
+        "swarm"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ant colony optimization",
+      "aliases": ["aco", "ant colony", "ant colony optimisation", "ants", "ant"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Greedy algorithm",
+      "aliases": ["greedy", "greedy search"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Branch and bound",
+      "aliases": ["b&b", "branch bound", "bnb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hill climbing",
+      "aliases": ["hill climb", "local search"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Grid search",
+      "aliases": ["parameter sweep", "brute force", "brute force search", "exhaustive search"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Random search",
+      "aliases": ["random", "random restart"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bayesian optimization",
+      "aliases": ["bayesian optimisation", "bayes opt", "bayesian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Portfolio optimization",
+      "aliases": [
+        "portfolio optimisation",
+        "mean variance",
+        "mean variance optimization",
+        "markowitz",
+        "mean variance optimisation",
+        "mvo",
+        "markowitz portfolio",
+        "efficient frontier",
+        "markowitz optimization"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shortest path problem",
+      "aliases": ["shortest path", "dijkstra", "dijkstras algorithm", "dijkstra algorithm", "shortest route"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Conjugate gradient method",
+      "aliases": ["conjugate gradient", "cg", "conjugate gradients"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Interior-point method",
+      "aliases": ["interior point", "barrier method", "interior points"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BFGS",
+      "aliases": ["broyden fletcher goldfarb shanno", "bfgs algorithm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quasi-Newton method",
+      "aliases": ["quasi newton", "quasi newton methods"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gauss-Newton algorithm",
+      "aliases": ["gauss newton"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vehicle routing problem",
+      "aliases": ["vrp", "vehicle routing", "routing problem", "routing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Assignment problem",
+      "aliases": ["assignment", "job assignment"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bin packing problem",
+      "aliases": ["bin packing", "packing problem", "bin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Scheduling problem",
+      "aliases": ["scheduling", "job scheduling", "timetabling", "scheduling problems"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Transportation problem",
+      "aliases": ["transportation", "transport problem", "transport"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maximum flow problem",
+      "aliases": ["max flow", "maximum flow", "ford fulkerson", "network flow", "max flow min cut", "flow problem"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Minimum spanning tree",
+      "aliases": ["mst", "kruskal", "prim", "prims algorithm", "kruskals algorithm", "spanning tree"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Karush-Kuhn-Tucker conditions",
+      "aliases": ["kkt", "karush kuhn tucker", "kuhn tucker", "kkt conditions"],
+      "tier": "offindex"
+    },
+    {
+      "display": "RMSprop",
+      "aliases": ["root mean square propagation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Momentum",
+      "aliases": [
+        "heavy ball method",
+        "gradient descent with momentum",
+        "momentum method",
+        "polyak momentum",
+        "heavy ball"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "AdaGrad",
+      "aliases": ["adaptive gradient"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Backpropagation",
+      "aliases": ["backprop"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Evolutionary algorithm",
+      "aliases": [
+        "evolutionary",
+        "evolutionary optimization",
+        "evolution strategy",
+        "evolution strategies",
+        "evolutionary computation",
+        "evolutionary optimisation",
+        "evolutionary programming",
+        "es"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Multi-objective optimization",
+      "aliases": [
+        "multi objective optimisation",
+        "multiobjective",
+        "pareto optimization",
+        "pareto optimisation",
+        "pareto front",
+        "multicriteria optimization",
+        "pareto"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Combinatorial optimization",
+      "aliases": ["combinatorial optimisation", "combinatorial", "discrete optimization", "discrete optimisation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Facility location problem",
+      "aliases": ["facility location", "warehouse location problem", "location problem", "p median problem"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maximum likelihood estimation",
+      "aliases": ["mle", "maximum likelihood"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bisection method",
+      "aliases": ["bisection", "binary search", "interval halving"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Monte Carlo",
+      "aliases": [
+        "monte carlo method",
+        "monte carlo optimization",
+        "monte carlo simulation",
+        "monte carlo optimisation"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kelly criterion",
+      "aliases": ["kelly", "kelly betting"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trial and error",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "L-BFGS",
+      "aliases": ["limited memory bfgs", "l bfgs b"],
+      "tier": "edge"
+    },
+    {
+      "display": "Levenberg-Marquardt algorithm",
+      "aliases": ["levenberg marquardt", "lm algorithm", "damped least squares", "lma", "levenberg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nelder-Mead method",
+      "aliases": ["nelder mead", "downhill simplex", "amoeba method", "simplex search", "downhill simplex method"],
+      "tier": "edge"
+    },
+    {
+      "display": "Powell's method",
+      "aliases": ["powell", "cobyla", "bobyqa", "newuoa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Golden-section search",
+      "aliases": ["golden section", "golden ratio search", "golden search"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ternary search",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fibonacci search",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Line search",
+      "aliases": [
+        "backtracking line search",
+        "exact line search",
+        "armijo",
+        "wolfe conditions",
+        "armijo rule",
+        "backtracking",
+        "armijo line search"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Trust region method",
+      "aliases": ["trust region", "trust regions"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coordinate descent",
+      "aliases": ["coordinate", "coordinate ascent", "cyclic coordinate descent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Subgradient method",
+      "aliases": ["subgradient", "subgradient descent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Proximal gradient method",
+      "aliases": ["proximal gradient", "ista", "proximal", "proximal gradient descent", "proximal methods"],
+      "tier": "edge"
+    },
+    {
+      "display": "FISTA",
+      "aliases": ["fast iterative shrinkage thresholding"],
+      "tier": "edge"
+    },
+    {
+      "display": "ADMM",
+      "aliases": ["alternating direction method of multipliers", "alternating direction"],
+      "tier": "edge"
+    },
+    {
+      "display": "Augmented Lagrangian method",
+      "aliases": ["augmented lagrangian", "method of multipliers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Penalty method",
+      "aliases": ["penalty", "penalty function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Projected gradient descent",
+      "aliases": ["pgd", "projected gradient"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frank-Wolfe algorithm",
+      "aliases": ["frank wolfe", "conditional gradient"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nesterov accelerated gradient",
+      "aliases": ["nesterov", "nag", "accelerated gradient descent", "nesterov momentum", "accelerated gradient"],
+      "tier": "edge"
+    },
+    {
+      "display": "AdamW",
+      "aliases": ["adam with weight decay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adadelta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Muon",
+      "aliases": ["muon optimizer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Differential evolution",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tabu search",
+      "aliases": ["tabu", "taboo search"],
+      "tier": "edge"
+    },
+    {
+      "display": "CMA-ES",
+      "aliases": ["cma", "covariance matrix adaptation", "covariance matrix adaptation evolution strategy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cutting-plane method",
+      "aliases": ["cutting plane", "cutting planes", "gomory cut", "gomory", "gomory cuts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Branch and cut",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Column generation",
+      "aliases": ["dantzig wolfe", "dantzig wolfe decomposition"],
+      "tier": "edge"
+    },
+    {
+      "display": "Benders decomposition",
+      "aliases": ["benders", "l shaped method"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lagrangian relaxation",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lagrangian duality",
+      "aliases": [
+        "duality",
+        "dual problem",
+        "strong duality",
+        "weak duality",
+        "dual",
+        "primal dual",
+        "primal dual method"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Linear relaxation",
+      "aliases": ["lp relaxation", "relaxation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ellipsoid method",
+      "aliases": ["ellipsoid", "khachiyan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Karmarkar's algorithm",
+      "aliases": ["karmarkar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Big M method",
+      "aliases": ["big m"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hungarian algorithm",
+      "aliases": ["hungarian method", "kuhn munkres"],
+      "tier": "edge"
+    },
+    {
+      "display": "Semidefinite programming",
+      "aliases": ["sdp", "semidefinite"],
+      "tier": "edge"
+    },
+    {
+      "display": "Second-order cone programming",
+      "aliases": [
+        "socp",
+        "second order cone",
+        "cone programming",
+        "conic programming",
+        "conic optimization",
+        "conic optimisation",
+        "conic"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Geometric programming",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Goal programming",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stochastic programming",
+      "aliases": [
+        "stochastic optimization",
+        "stochastic optimisation",
+        "stochastic program",
+        "two stage stochastic programming"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Robust optimization",
+      "aliases": ["robust optimisation", "robust", "minimax optimization"],
+      "tier": "edge"
+    },
+    {
+      "display": "Constraint programming",
+      "aliases": ["cp", "constraint satisfaction problem", "csp", "constraint satisfaction", "constraint optimization"],
+      "tier": "edge"
+    },
+    {
+      "display": "Binary integer programming",
+      "aliases": [
+        "zero one programming",
+        "0-1 integer programming",
+        "binary programming",
+        "binary linear programming",
+        "binary optimization"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Quadratic assignment problem",
+      "aliases": ["qap", "quadratic assignment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sequential quadratic programming",
+      "aliases": ["sqp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Optimal control",
+      "aliases": ["optimal control theory", "pontryagin", "pontryagin maximum principle", "bang bang control"],
+      "tier": "edge"
+    },
+    {
+      "display": "Model predictive control",
+      "aliases": ["mpc", "receding horizon control"],
+      "tier": "edge"
+    },
+    {
+      "display": "Linear-quadratic regulator",
+      "aliases": ["lqr", "linear quadratic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Calculus of variations",
+      "aliases": [
+        "euler lagrange",
+        "euler lagrange equation",
+        "variational calculus",
+        "brachistochrone",
+        "brachistochrone problem"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Optimal transport",
+      "aliases": [
+        "monge kantorovich",
+        "earth mover's distance",
+        "wasserstein",
+        "kantorovich",
+        "sinkhorn algorithm",
+        "sinkhorn"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Reinforcement learning",
+      "aliases": ["q learning", "policy gradient", "rl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gradient boosting",
+      "aliases": ["xgboost"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expectation-maximization algorithm",
+      "aliases": ["em", "em algorithm", "expectation maximization", "expectation maximisation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minimax",
+      "aliases": ["minmax", "alpha beta pruning", "minimax problem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bellman-Ford algorithm",
+      "aliases": ["bellman ford"],
+      "tier": "edge"
+    },
+    {
+      "display": "A* search",
+      "aliases": ["a star", "a*", "a star search"],
+      "tier": "edge"
+    },
+    {
+      "display": "Floyd-Warshall algorithm",
+      "aliases": ["floyd warshall"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bellman equation",
+      "aliases": ["hamilton jacobi bellman", "hjb", "value iteration", "bellman", "policy iteration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beam search",
+      "aliases": ["beam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Iterated local search",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Large neighborhood search",
+      "aliases": ["large neighbourhood search", "lns", "adaptive large neighborhood search"],
+      "tier": "edge"
+    },
+    {
+      "display": "2-opt",
+      "aliases": ["two opt", "3-opt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lin-Kernighan heuristic",
+      "aliases": ["lin kernighan", "lkh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nearest neighbor heuristic",
+      "aliases": ["nearest neighbour", "nearest neighbor", "nearest neighbour algorithm", "nearest neighbor algorithm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Christofides algorithm",
+      "aliases": ["christofides"],
+      "tier": "edge"
+    },
+    {
+      "display": "GRASP",
+      "aliases": ["greedy randomized adaptive search procedure"],
+      "tier": "edge"
+    },
+    {
+      "display": "Metaheuristic",
+      "aliases": ["heuristic", "heuristics", "metaheuristics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Global optimization",
+      "aliases": ["global optimisation", "global", "global search", "global minimum", "global maximum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Local optimization",
+      "aliases": ["local optimisation", "local minimum", "local maximum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unconstrained optimization",
+      "aliases": ["unconstrained optimisation", "unconstrained"],
+      "tier": "edge"
+    },
+    {
+      "display": "Derivative-free optimization",
+      "aliases": [
+        "derivative free",
+        "black box optimization",
+        "black box optimisation",
+        "zeroth order optimization",
+        "derivative free optimisation",
+        "gradient free"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperparameter optimization",
+      "aliases": ["hyperparameter tuning", "hyperparameter optimisation", "parameter tuning"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperband",
+      "aliases": ["successive halving"],
+      "tier": "edge"
+    },
+    {
+      "display": "Early stopping",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Learning rate schedule",
+      "aliases": ["learning rate decay", "cosine annealing", "learning rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regularization",
+      "aliases": [
+        "lasso",
+        "ridge regression",
+        "ridge",
+        "l1 regularization",
+        "l2 regularization",
+        "regularisation",
+        "weight decay"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Nonlinear least squares",
+      "aliases": ["nls"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multi-armed bandit",
+      "aliases": ["bandit", "bandits", "thompson sampling", "upper confidence bound"],
+      "tier": "edge"
+    },
+    {
+      "display": "Job shop scheduling",
+      "aliases": ["job shop", "flow shop scheduling", "flow shop", "open shop scheduling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nurse scheduling problem",
+      "aliases": ["nurse scheduling", "nurse rostering", "crew scheduling", "staff scheduling", "rostering"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cutting stock problem",
+      "aliases": ["cutting stock"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diet problem",
+      "aliases": ["stigler diet", "stigler diet problem", "diet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Set cover problem",
+      "aliases": ["set cover", "set covering", "set covering problem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vertex cover",
+      "aliases": ["minimum vertex cover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Graph coloring",
+      "aliases": ["graph colouring", "graph coloring problem", "graph colouring problem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maximum cut",
+      "aliases": ["max cut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minimum cut",
+      "aliases": ["min cut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maximum clique problem",
+      "aliases": ["clique problem", "max clique", "clique", "maximum clique"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minimum-cost flow problem",
+      "aliases": ["min cost flow", "minimum cost flow", "min cost max flow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matching problem",
+      "aliases": ["maximum matching", "bipartite matching", "matching"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stable marriage problem",
+      "aliases": ["stable marriage", "gale shapley", "stable matching"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chinese postman problem",
+      "aliases": ["route inspection problem", "chinese postman", "postman problem", "route inspection"],
+      "tier": "edge"
+    },
+    {
+      "display": "Steiner tree problem",
+      "aliases": ["steiner tree", "steiner"],
+      "tier": "edge"
+    },
+    {
+      "display": "Subset sum problem",
+      "aliases": ["subset sum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Partition problem",
+      "aliases": ["number partitioning", "partition"],
+      "tier": "edge"
+    },
+    {
+      "display": "Satisfiability",
+      "aliases": ["sat", "max sat", "maximum satisfiability", "boolean satisfiability"],
+      "tier": "edge"
+    },
+    {
+      "display": "Secretary problem",
+      "aliases": ["optimal stopping", "optimal stopping problem", "marriage problem", "37 percent rule"],
+      "tier": "edge"
+    },
+    {
+      "display": "Newsvendor problem",
+      "aliases": ["newsvendor", "newsboy problem", "newsvendor model", "newsboy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Economic order quantity",
+      "aliases": [
+        "eoq",
+        "inventory problem",
+        "inventory optimization",
+        "lot sizing",
+        "inventory management",
+        "inventory"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Production planning",
+      "aliases": [
+        "product mix problem",
+        "production scheduling",
+        "product mix",
+        "resource allocation",
+        "blending problem",
+        "resource allocation problem"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Quantum annealing",
+      "aliases": ["quantum annealer", "d wave"],
+      "tier": "edge"
+    },
+    {
+      "display": "QAOA",
+      "aliases": ["quantum approximate optimization algorithm", "quantum approximate optimisation algorithm"],
+      "tier": "edge"
+    },
+    {
+      "display": "QUBO",
+      "aliases": ["quadratic unconstrained binary optimization", "quadratic unconstrained binary optimisation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Topology optimization",
+      "aliases": ["topology optimisation", "topology", "shape optimization", "shape optimisation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Black-Litterman model",
+      "aliases": ["black litterman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Risk parity",
+      "aliases": ["equal risk contribution", "hierarchical risk parity", "hrp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Almgren-Chriss model",
+      "aliases": ["almgren chriss", "optimal execution"],
+      "tier": "edge"
+    },
+    {
+      "display": "CVaR optimization",
+      "aliases": ["cvar", "cvar optimisation", "cvar minimization", "rockafellar uryasev"],
+      "tier": "edge"
+    },
+    {
+      "display": "K-means clustering",
+      "aliases": ["k means", "lloyd's algorithm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Critical path method",
+      "aliases": ["cpm", "critical path", "pert"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coin change problem",
+      "aliases": ["coin change", "change making problem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eight queens puzzle",
+      "aliases": ["n queens", "eight queens", "8 queens"],
+      "tier": "edge"
+    },
+    {
+      "display": "Utility maximization",
+      "aliases": ["utility maximisation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Supply chain optimization",
+      "aliases": ["supply chain optimisation", "supply chain"],
+      "tier": "edge"
+    },
+    {
+      "display": "Huffman coding",
+      "aliases": ["huffman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Divide and conquer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Completing the square",
+      "aliases": ["vertex formula", "vertex of a parabola"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fencing problem",
+      "aliases": ["maximum area problem", "max area", "box problem", "maximum volume box"],
+      "tier": "edge"
+    },
+    {
+      "display": "Graphical method",
+      "aliases": ["graphical linear programming", "corner point method", "corner point", "feasible region"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minimum variance portfolio",
+      "aliases": ["minimum variance", "min variance", "global minimum variance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maximum Sharpe ratio portfolio",
+      "aliases": ["max sharpe", "tangency portfolio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Price optimization",
+      "aliases": ["price optimisation", "dynamic pricing", "yield management", "revenue management"],
+      "tier": "edge"
+    },
+    {
+      "display": "Support vector machine",
+      "aliases": ["svm", "max margin", "maximum margin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Principal component analysis",
+      "aliases": ["pca"],
+      "tier": "edge"
+    },
+    {
+      "display": "A/B testing",
+      "aliases": ["ab testing", "split testing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Load balancing",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cuckoo search",
+      "aliases": ["cuckoo", "cuckoo algorithm", "cuckoo optimization", "cuckoo optimisation"],
+      "tier": "fattail",
+      "fact": "It copies birds that sneak their eggs into the nests of others: poor solutions get thrown out."
+    }
+  ],
+  "tail": [
+    "Variable neighborhood search|variable neighbourhood search|vns",
+    "Tree-structured Parzen estimator|tpe",
+    "Quadratically constrained quadratic programming|qcqp",
+    "Independent set problem|maximum independent set|max independent set",
+    "Branch and price",
+    "Two-phase simplex method|two phase method|two phase simplex",
+    "Dual simplex method|dual simplex|revised simplex|revised simplex method",
+    "Mirror descent|mirror|multiplicative weights",
+    "Stochastic average gradient|sag|saga|svrg|variance reduced gradient",
+    "Shampoo|shampoo optimizer",
+    "Lion|lion optimizer",
+    "Nadam",
+    "AdaMax",
+    "AMSGrad",
+    "Broyden's method|broyden",
+    "DFP|davidon fletcher powell|dfp formula",
+    "SR1|symmetric rank one|symmetric rank 1",
+    "Maximum subarray problem|kadane|maximum subarray",
+    "Activity selection problem|interval scheduling|activity selection",
+    "Artificial bee colony algorithm|abc|bee colony|artificial bee colony|bees algorithm|bees|bee",
+    "Firefly algorithm|firefly",
+    "Bat algorithm|bat",
+    "Grey wolf optimizer|grey wolf|gwo|gray wolf|grey wolf optimization|gray wolf optimizer|grey wolf optimisation",
+    "Whale optimization algorithm|whale optimization|whale|woa|whale optimisation",
+    "Harmony search|harmony",
+    "Glowworm swarm optimization|glowworm|gso|glowworm swarm",
+    "Flower pollination algorithm|flower pollination",
+    "Gravitational search algorithm|gravitational search|gsa",
+    "Imperialist competitive algorithm|imperialist competitive",
+    "Teaching-learning-based optimization|tlbo|teaching learning based optimisation|teaching learning",
+    "Bacterial foraging optimization|bacterial foraging|bacterial foraging optimisation",
+    "Artificial immune system|clonal selection algorithm|clonal selection|artificial immune systems",
+    "Invasive weed optimization|invasive weed|invasive weed optimisation",
+    "Shuffled frog leaping algorithm|frog leaping|shuffled frog leaping",
+    "Moth-flame optimization|moth flame|moth flame optimisation",
+    "Harris hawks optimization|harris hawks|hho|harris hawks optimisation",
+    "Dragonfly algorithm|dragonfly",
+    "Salp swarm algorithm|salp swarm|salp",
+    "Sine cosine algorithm|sine cosine|sca",
+    "Krill herd algorithm|krill herd|krill",
+    "Cat swarm optimization|cat swarm|cat swarm optimisation",
+    "Fish swarm algorithm|artificial fish swarm|fish school search|fish swarm",
+    "Biogeography-based optimization|bbo|biogeography based optimisation|biogeography",
+    "Memetic algorithm|memetic|memetic algorithms",
+    "Cultural algorithm|cultural",
+    "Genetic programming",
+    "Neuroevolution|neat|neuroevolution of augmenting topologies",
+    "Estimation of distribution algorithm|eda|estimation of distribution",
+    "Cross-entropy method|cross entropy",
+    "Scatter search",
+    "Path relinking",
+    "Guided local search",
+    "Extremal optimization|extremal optimisation|extremal",
+    "Threshold accepting|great deluge algorithm|threshold accepting algorithm|great deluge",
+    "Late acceptance hill climbing|late acceptance",
+    "Basin-hopping",
+    "Parallel tempering|replica exchange",
+    "Stochastic tunneling|stochastic tunnelling",
+    "NSGA-II|nsga|nsga 2|nsga iii|non dominated sorting genetic algorithm",
+    "SPEA2|spea|strength pareto evolutionary algorithm",
+    "MOEA/D",
+    "Surrogate optimization|surrogate modelling|surrogate model|response surface methodology|response surface|kriging|surrogate|surrogate modeling",
+    "DIRECT algorithm|dividing rectangles|direct",
+    "Lipschitz optimization|shubert piyavskii|lipschitz|lipschitz optimisation",
+    "Pattern search|hooke jeeves|hooke and jeeves|compass search",
+    "Mesh adaptive direct search|mads",
+    "Rosenbrock method|rosenbrock",
+    "Brent's method|brent",
+    "Successive parabolic interpolation|parabolic interpolation",
+    "Secant method|secant",
+    "Halley's method|halley",
+    "Barzilai-Borwein method|barzilai borwein",
+    "Fletcher-Reeves method|fletcher reeves",
+    "Polak-Ribière method|polak ribiere",
+    "Hestenes-Stiefel method|hestenes stiefel",
+    "Truncated Newton method|truncated newton|newton cg|hessian free optimization|hessian free optimisation",
+    "Natural gradient descent|natural gradient",
+    "K-FAC|kronecker factored approximate curvature",
+    "SPSA|simultaneous perturbation stochastic approximation|simultaneous perturbation",
+    "Robbins-Monro algorithm|robbins monro|stochastic approximation",
+    "Kiefer-Wolfowitz algorithm|kiefer wolfowitz",
+    "Stochastic weight averaging|swa|polyak averaging|polyak ruppert averaging",
+    "Sharpness-aware minimization|sam|sharpness aware minimisation",
+    "LAMB|lars|layerwise adaptive rate scaling",
+    "RAdam|rectified adam",
+    "Adafactor",
+    "Rprop|resilient backpropagation|resilient propagation",
+    "Stochastic dual coordinate ascent|sdca|dual coordinate ascent",
+    "Sequential minimal optimization|smo|sequential minimal optimisation",
+    "Majorization-minimization|mm algorithm|majorize minimization|minorize maximization|majorisation minimisation",
+    "Iteratively reweighted least squares|irls|weighted least squares",
+    "Difference of convex programming|dc programming|dca|convex concave procedure|cccp",
+    "Successive convex approximation",
+    "Successive linear programming|slp|sequential linear programming",
+    "Alternating minimization|block coordinate descent|alternating least squares|als|alternating minimisation",
+    "Douglas-Rachford splitting|douglas rachford|operator splitting",
+    "Primal-dual hybrid gradient|pdhg|chambolle pock|pdlp",
+    "Proximal point algorithm|proximal point",
+    "Bregman method|bregman|split bregman",
+    "Bundle method|bundle",
+    "Active-set method|active set",
+    "Generalized reduced gradient|grg|reduced gradient|generalised reduced gradient",
+    "Affine scaling|affine",
+    "Mehrotra predictor-corrector method|mehrotra|predictor corrector",
+    "Criss-cross algorithm|criss cross",
+    "Network simplex algorithm|network simplex",
+    "Fourier-Motzkin elimination|fourier motzkin",
+    "Sum-of-squares optimization|sos|sum of squares|sum of squares programming",
+    "Disjunctive programming",
+    "Fractional programming|linear fractional programming|dinkelbach|dinkelbach method",
+    "Bilevel optimization|bilevel|bilevel programming|bilevel optimisation",
+    "Mathematical program with equilibrium constraints|mpec",
+    "Linear complementarity problem|lcp|lemke's algorithm|complementarity problem|lemke",
+    "Semi-infinite programming|semi infinite",
+    "Chance-constrained programming|chance constrained|chance constraints",
+    "Distributionally robust optimization|dro|distributionally robust optimisation",
+    "Stochastic dual dynamic programming|sddp",
+    "Progressive hedging",
+    "Parametric programming",
+    "Infinite-dimensional optimization|infinite dimensional optimisation",
+    "Vector optimization|vector optimisation",
+    "Submodular optimization|submodular|submodular maximization|submodular optimisation|submodular minimization",
+    "Online convex optimization|online optimization|online gradient descent|follow the regularized leader|ftrl",
+    "Differential dynamic programming|ddp|ilqr|iterative lqr",
+    "Viterbi algorithm|viterbi",
+    "Edmonds-Karp algorithm|edmonds karp|dinic|dinics algorithm|dinic algorithm",
+    "Push-relabel algorithm|push relabel",
+    "Blossom algorithm|blossom|edmonds blossom",
+    "Auction algorithm|bertsekas auction",
+    "Johnson's rule|johnson rule",
+    "Clarke-Wright savings algorithm|clarke wright|savings algorithm",
+    "Held-Karp algorithm|held karp",
+    "Orienteering problem|orienteering|prize collecting tsp",
+    "Generalized assignment problem|gap|generalised assignment problem",
+    "Multiple knapsack problem|multidimensional knapsack|unbounded knapsack",
+    "Strip packing problem|strip packing",
+    "Circle packing|sphere packing",
+    "Weber problem|geometric median|fermat point|fermat weber",
+    "K-center problem|k centre|k center|k median",
+    "Art gallery problem|art gallery",
+    "Isoperimetric problem|isoperimetric|dido's problem",
+    "Minimum bounding box|smallest enclosing circle|smallest circle problem|minimum enclosing circle",
+    "Chebyshev approximation|remez algorithm|remez|minimax approximation",
+    "Compressed sensing|basis pursuit|matching pursuit",
+    "Matrix chain multiplication|matrix chain",
+    "Longest common subsequence|lcs",
+    "Feedback arc set|feedback vertex set|linear ordering problem",
+    "Dominating set|minimum dominating set",
+    "Longest path problem|longest path",
+    "Bottleneck travelling salesman problem|bottleneck tsp",
+    "Travelling purchaser problem|traveling purchaser problem|travelling purchaser",
+    "Pickup and delivery problem|dial a ride|pickup and delivery|dial a ride problem",
+    "Unit commitment problem|unit commitment|economic dispatch",
+    "Optimal power flow|opf|power flow",
+    "Airline fleet assignment|fleet assignment|aircraft scheduling",
+    "Weapon target assignment problem|weapon target assignment",
+    "Multi-commodity flow problem|multicommodity flow",
+    "Network design problem|network design",
+    "Hub location problem|hub location|maximal covering location problem",
+    "Wolfe duality|fenchel duality|fenchel",
+    "Slater's condition|slater",
+    "Data envelopment analysis|dea",
+    "Multidisciplinary design optimization|mdo|multidisciplinary design optimisation",
+    "Taguchi method|taguchi|design of experiments",
+    "Randomized rounding|randomised rounding|rounding",
+    "Local ratio method|approximation algorithm",
+    "Goal seek|solver|excel solver",
+    "Northwest corner method|northwest corner|north west corner rule",
+    "Vogel's approximation method|vogel|vogel's approximation",
+    "Stepping stone method|stepping stone",
+    "MODI method|modi|modified distribution method",
+    "Expected improvement|acquisition function",
+    "Sophia|sophia optimizer",
+    "Adan|adan optimizer",
+    "Jaya algorithm|jaya",
+    "Slime mould algorithm|slime mould|slime mold",
+    "Crow search algorithm|crow",
+    "Grasshopper optimization algorithm|grasshopper",
+    "Chicken swarm optimization|chicken swarm",
+    "Elephant herding optimization|elephant herding",
+    "Water cycle algorithm|water cycle",
+    "Black hole algorithm|black hole"
+  ]
+}

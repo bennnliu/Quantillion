@@ -1,0 +1,2843 @@
+{
+  "id": "fashion-brand",
+  "slot": 1,
+  "text": "Name a clothing, shoe or sportswear brand.",
+  "label": "Clothing brand",
+  "category": "Fashion",
+  "scope": "Any label or clothes shop brand: luxury, high street, sport, outdoor or footwear.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 200,
+  "strip": {
+    "prefix": [],
+    "suffix": ["clothing", "apparel", "shoes", "brand", "group", "{legal}"]
+  },
+  "sources": [
+    "https://www.dezeen.com/2019/08/28/vollebak-plant-and-algae-t-shirt-sustainable-biodegradable-fashion/",
+    "https://www.fastcompany.com/90392905/when-youre-done-with-this-t-shirt-bury-it-it-turns-into-worm-food-in-12-weeks"
+  ],
+  "answers": [
+    {
+      "display": "Nike",
+      "aliases": ["nike acg", "nike sb"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Adidas",
+      "aliases": ["addidas", "adidas originals"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Gucci",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Puma",
+      "aliases": [],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "Zara",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "H&M",
+      "aliases": ["h and m", "hennes", "hennes and mauritz", "hennes & mauritz", "hm"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Louis Vuitton",
+      "aliases": ["lv", "vuitton", "louis v", "louis vitton", "louie vuitton"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Levi's",
+      "aliases": ["levis", "levi strauss"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Prada",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Under Armour",
+      "aliases": ["under armor", "ua"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Uniqlo",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "New Balance",
+      "aliases": ["nb"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Vans",
+      "aliases": [],
+      "tier": "crowded",
+      "noFuzzy": true
+    },
+    {
+      "display": "Converse",
+      "aliases": ["chuck taylor", "all star"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Balenciaga",
+      "aliases": ["balenci"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Supreme",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Reebok",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Asics",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jordan",
+      "aliases": ["air jordan", "jordans", "nike jordan", "jordan brand"],
+      "tier": "offindex"
+    },
+    {
+      "display": "The North Face",
+      "aliases": ["north face", "tnf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Patagonia",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Columbia",
+      "aliases": ["columbia sportswear"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lululemon",
+      "aliases": ["lulu lemon", "lulu"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gymshark",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Skechers",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Timberland",
+      "aliases": ["timbs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dr. Martens",
+      "aliases": ["doc martens", "docs", "dr martins", "doc martins"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crocs",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "UGG",
+      "aliases": ["uggs", "ugg boots"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Birkenstock",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chanel",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dior",
+      "aliases": ["christian dior"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Versace",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Burberry",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hermès",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Armani",
+      "aliases": ["giorgio armani", "emporio armani", "armani exchange"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ralph Lauren",
+      "aliases": ["polo", "polo ralph lauren", "rl", "rlx"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tommy Hilfiger",
+      "aliases": ["tommy", "hilfiger"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Calvin Klein",
+      "aliases": ["ck", "calvins"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lacoste",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hugo Boss",
+      "aliases": ["boss"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dolce & Gabbana",
+      "aliases": ["dolce and gabbana", "d&g", "dolce"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fendi",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yves Saint Laurent",
+      "aliases": ["ysl", "saint laurent"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Givenchy",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Off-White",
+      "aliases": ["off white"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Moncler",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Canada Goose",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stone Island",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fila",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Champion",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Umbro",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kappa",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Ellesse",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gap",
+      "aliases": ["the gap"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Primark",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shein",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Next",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Abercrombie & Fitch",
+      "aliases": ["abercrombie", "a&f", "abercrombie and fitch"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hollister",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "American Eagle",
+      "aliases": ["american eagle outfitters", "aeo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Carhartt",
+      "aliases": ["carhartt wip"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Diesel",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Superdry",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Victoria's Secret",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Michael Kors",
+      "aliases": ["mk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coach",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Marks & Spencer",
+      "aliases": ["m&s", "marks and spencer", "marks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Decathlon",
+      "aliases": ["quechua"],
+      "tier": "offindex"
+    },
+    {
+      "display": "JD Sports",
+      "aliases": ["jd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "On",
+      "aliases": ["on running", "on cloud"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Hoka",
+      "aliases": ["hoka one one"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Salomon",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Brooks",
+      "aliases": ["brooks running"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hunter",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Clarks",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jimmy Choo",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Christian Louboutin",
+      "aliases": ["louboutin", "louboutins"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Steve Madden",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vivienne Westwood",
+      "aliases": ["westwood"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alexander McQueen",
+      "aliases": ["mcqueen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Valentino",
+      "aliases": ["valentino garavani"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bottega Veneta",
+      "aliases": ["bottega"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Celine",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Miu Miu",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tom Ford",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Marc Jacobs",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kate Spade",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ted Baker",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Barbour",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stüssy",
+      "aliases": ["stussy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fear of God",
+      "aliases": ["essentials"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yeezy",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hanes",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fruit of the Loom",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Speedo",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Skims",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Old Navy",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Banana Republic",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Urban Outfitters",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Forever 21",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Boohoo",
+      "aliases": ["boohooman"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ASOS",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "River Island",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Topshop",
+      "aliases": ["topman"],
+      "tier": "offindex"
+    },
+    {
+      "display": "New Look",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mango",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Benetton",
+      "aliases": ["united colors of benetton"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Guess",
+      "aliases": ["guess jeans"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wrangler",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lee",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Dickies",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Caterpillar",
+      "aliases": ["cat"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fred Perry",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oakley",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ray-Ban",
+      "aliases": ["ray ban"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quiksilver",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Billabong",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lonsdale",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Slazenger",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "New Era",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Juicy Couture",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ed Hardy",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "DKNY",
+      "aliases": ["donna karan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dorothy Perkins",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kangol",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bench",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Saucony",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mizuno",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Merrell",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Keen",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Kickers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sperry",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Toms",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Allbirds",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Golden Goose",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Manolo Blahnik",
+      "aliases": ["manolo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aldo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ecco",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Geox",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Stella McCartney",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Loewe",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Kenzo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Balmain",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chloé",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lanvin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tory Burch",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Paul Smith",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mulberry",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Belstaff",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Berghaus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rab",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Arc'teryx",
+      "aliases": ["arcteryx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mammut",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Helly Hansen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jack Wolfskin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mountain Warehouse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Regatta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fjällräven",
+      "aliases": ["fjall raven"],
+      "tier": "edge"
+    },
+    {
+      "display": "C.P. Company",
+      "aliases": ["cp company"],
+      "tier": "edge"
+    },
+    {
+      "display": "Palace",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "A Bathing Ape",
+      "aliases": ["bape"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kith",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ami",
+      "aliases": ["ami paris"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Acne Studios",
+      "aliases": ["acne"],
+      "tier": "edge"
+    },
+    {
+      "display": "A.P.C.",
+      "aliases": ["apc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Comme des Garçons",
+      "aliases": ["cdg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Issey Miyake",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yohji Yamamoto",
+      "aliases": ["yohji"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rick Owens",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Maison Margiela",
+      "aliases": ["margiela"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jacquemus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Amiri",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trapstar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Corteiz",
+      "aliases": ["crtz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Represent",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jockey",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Triumph",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Calzedonia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fabletics",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Athleta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sweaty Betty",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Alo Yoga",
+      "aliases": ["alo"],
+      "tier": "edge"
+    },
+    {
+      "display": "J.Crew",
+      "aliases": ["j crew"],
+      "tier": "edge"
+    },
+    {
+      "display": "Madewell",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Anthropologie",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Free People",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fashion Nova",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "PrettyLittleThing",
+      "aliases": ["plt", "pretty little thing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Missguided",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bershka",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pull&Bear",
+      "aliases": ["pull and bear"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stradivarius",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Massimo Dutti",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "COS",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "& Other Stories",
+      "aliases": ["other stories"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arket",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Reserved",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sisley",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pepe Jeans",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "G-Star",
+      "aliases": ["g star raw"],
+      "tier": "edge"
+    },
+    {
+      "display": "True Religion",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ben Sherman",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jack Wills",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "FatFace",
+      "aliases": ["fat face"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monsoon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Accessorize",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Reiss",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "AllSaints",
+      "aliases": ["all saints"],
+      "tier": "edge"
+    },
+    {
+      "display": "Whistles",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Karen Millen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "French Connection",
+      "aliases": ["fcuk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matalan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "George",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "F&F",
+      "aliases": ["f and f"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tu",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Brooks Brothers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lands' End",
+      "aliases": ["lands end"],
+      "tier": "edge"
+    },
+    {
+      "display": "L.L.Bean",
+      "aliases": ["ll bean"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nautica",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Izod",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gant",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Roxy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rip Curl",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "O'Neill",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hurley",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Volcom",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "DC Shoes",
+      "aliases": ["dc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Etnies",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Heelys",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "K-Swiss",
+      "aliases": ["k swiss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Karrimor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Everlast",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Li-Ning",
+      "aliases": ["li ning"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Onitsuka Tiger",
+      "aliases": ["onitsuka"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diadora",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lotto",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hummel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Castore",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Admiral",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Le Coq Sportif",
+      "aliases": ["coq sportif"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sergio Tacchini",
+      "aliases": ["tacchini"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mitchell & Ness",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Canterbury",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bata",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kurt Geiger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Schuh",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hush Puppies",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Red Wing",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Teva",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Havaianas",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stuart Weitzman",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bally",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Salvatore Ferragamo",
+      "aliases": ["ferragamo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tod's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cole Haan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nine West",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Longchamp",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Schiaparelli",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mugler",
+      "aliases": ["thierry mugler", "manfred thierry mugler"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jean Paul Gaultier",
+      "aliases": ["gaultier", "jpg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chrome Hearts",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vetements",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Roberto Cavalli",
+      "aliases": ["cavalli"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moschino",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Missoni",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Max Mara",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brunello Cucinelli",
+      "aliases": ["cucinelli"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loro Piana",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Zegna",
+      "aliases": ["ermenegildo zegna"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brioni",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Charles Tyrwhitt",
+      "aliases": ["tyrwhitt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Everlane",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Reformation",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Isabel Marant",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Desigual",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jack & Jones",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vero Moda",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Esprit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Craghoppers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trespass",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Eddie Bauer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tommy Bahama",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lilly Pulitzer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aerie",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "PacSun",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Zumiez",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aeropostale",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Carter's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Spanx",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Savage X Fenty",
+      "aliases": ["fenty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Agent Provocateur",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ann Summers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wonderbra",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cotton On",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kathmandu",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aritzia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "U.S. Polo Assn.",
+      "aliases": ["us polo", "us polo association"],
+      "tier": "edge"
+    },
+    {
+      "display": "FUBU",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Von Dutch",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rocawear",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sean John",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ecko",
+      "aliases": ["ecko unlimited", "marc ecko"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bebe",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BCBG",
+      "aliases": ["bcbgmaxazria"],
+      "tier": "edge"
+    },
+    {
+      "display": "Theory",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vince",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rag & Bone",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Helmut Lang",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jil Sander",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Row",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Oscar de la Renta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Carolina Herrera",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vera Wang",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Halston",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Perry Ellis",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jigsaw",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hobbs",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "LK Bennett",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Phase Eight",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Coast",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Oasis",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Warehouse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Miss Selfridge",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wallis",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Burton",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Peacocks",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Boden",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The White Company",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cath Kidston",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Laura Ashley",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Radley",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Crew Clothing",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Musto",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Henri Lloyd",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "K-Way",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "RVCA",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Obey",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "HUF",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Thrasher",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brandy Melville",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cider",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Princess Polly",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Oh Polly",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "House of CB",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nasty Gal",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hot Topic",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Express",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Limited",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Buckle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lucky Brand",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "7 For All Mankind",
+      "aliases": ["seven for all mankind", "sevens"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nudie Jeans",
+      "aliases": ["nudie"],
+      "tier": "edge"
+    },
+    {
+      "display": "Replay",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Scotch & Soda",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Björn Borg",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vaude",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Salewa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Spyder",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rapha",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Castelli",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gola",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Superga",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Keds",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dunlop",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ariat",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vivobarefoot",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vibram",
+      "aliases": ["vibram fivefingers", "five fingers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bombas",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Happy Socks",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stetson",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Alaïa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Goyard",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dunhill",
+      "aliases": ["alfred dunhill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pucci",
+      "aliases": ["emilio pucci"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fiorucci",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "JW Anderson",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Simone Rocha",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Erdem",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dries Van Noten",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ann Demeulemeester",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Raf Simons",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Telfar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lemaire",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Marine Serre",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rhude",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aimé Leon Dore",
+      "aliases": ["ald"],
+      "tier": "edge"
+    },
+    {
+      "display": "Golf Wang",
+      "aliases": ["golf"],
+      "tier": "edge"
+    },
+    {
+      "display": "OVO",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Drew House",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hellstar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sp5der",
+      "aliases": ["spider"],
+      "tier": "edge"
+    },
+    {
+      "display": "Syna World",
+      "aliases": ["syna"],
+      "tier": "edge"
+    },
+    {
+      "display": "Broken Planet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Denim Tears",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Billionaire Boys Club",
+      "aliases": ["bbc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Muji",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "GU",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Giordano",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Suitsupply",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jos. A. Bank",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Men's Wearhouse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bonobos",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "J.Lindeberg",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "FootJoy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Callaway",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "C&A",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pierre Cardin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Furla",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pinko",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Zudio",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mr Price",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Harley-Davidson",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gildan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "American Apparel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tecovas",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Capezio",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Airwalk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Buffalo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Demonia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dolls Kill",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Halara",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "White Fox",
+      "aliases": ["white fox boutique"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cole Buxton",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wolford",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nobull",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "TYR",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Arena",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Orlebar Brown",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vilebrequin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Penguin",
+      "aliases": ["original penguin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Farah",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Merc",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Baracuta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Alpha Industries",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Schott",
+      "aliases": ["schott nyc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Avirex",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "TK Maxx",
+      "aliases": ["tj maxx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lipsy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Motel Rocks",
+      "aliases": ["motel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wilson",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Head",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yonex",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rawlings",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Spalding",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ben Davis",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kookaï",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Seafolly",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "House of Sunny",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Quiz",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BDG",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vollebak",
+      "aliases": [],
+      "tier": "fattail",
+      "fact": "Bury its wood and algae T-shirt in the garden and in about 12 weeks it has become worm food."
+    }
+  ],
+  "tail": [
+    "Veja",
+    "Camper",
+    "Icebreaker",
+    "Napapijri",
+    "Moose Knuckles",
+    "Intimissimi",
+    "Vuori",
+    "Monki",
+    "Weekday",
+    "Lyle & Scott|lyle and scott",
+    "Joules",
+    "White Stuff",
+    "Seasalt",
+    "Element",
+    "Osiris",
+    "Donnay",
+    "Joma",
+    "Macron",
+    "Errea",
+    "Kelme",
+    "Robe di Kappa",
+    "Starter",
+    "Russell Athletic|russell",
+    "Majestic",
+    "Fanatics",
+    "Gilbert",
+    "Grays",
+    "Kukri",
+    "O'Neills",
+    "Peak",
+    "361 Degrees|361",
+    "Xtep",
+    "Erke",
+    "Bosideng",
+    "Peacebird",
+    "Semir",
+    "Metersbonwe",
+    "Urban Revivo",
+    "Office",
+    "Russell & Bromley",
+    "Church's",
+    "Loake",
+    "Crockett & Jones",
+    "John Lobb",
+    "Grenson",
+    "Cheaney",
+    "Tricker's",
+    "Alden",
+    "Allen Edmonds",
+    "Florsheim",
+    "Rockport",
+    "Sebago",
+    "Wolverine",
+    "Danner",
+    "Chippewa",
+    "Blundstone",
+    "R.M. Williams|rm williams",
+    "Sorel",
+    "Muck Boot|muck boots",
+    "Chaco",
+    "Sanuk",
+    "Ipanema",
+    "Fitflop",
+    "Melissa",
+    "Roger Vivier",
+    "Gianvito Rossi",
+    "Aquazzura",
+    "Sergio Rossi",
+    "Hogan",
+    "Santoni",
+    "Magnanni",
+    "Zanotti|giuseppe zanotti",
+    "Buscemi",
+    "Common Projects",
+    "Axel Arigato",
+    "Filling Pieces",
+    "Naturalizer",
+    "Dune",
+    "Moda in Pelle",
+    "Irregular Choice",
+    "Start-rite",
+    "Lelli Kelly",
+    "Stride Rite",
+    "Inov-8|inov8",
+    "La Sportiva",
+    "Scarpa",
+    "Meindl",
+    "Lowa",
+    "Hanwag",
+    "Altra",
+    "Topo Athletic|topo",
+    "Newton",
+    "Karhu",
+    "Pony",
+    "British Knights",
+    "L.A. Gear|la gear",
+    "Avia",
+    "And1",
+    "Ewing Athletics|ewing",
+    "Courrèges",
+    "Paco Rabanne|rabanne",
+    "Nina Ricci",
+    "Rochas",
+    "Sacai",
+    "Undercover",
+    "Kapital",
+    "Needles",
+    "Visvim",
+    "Evisu",
+    "Neighborhood",
+    "WTAPS",
+    "Human Made",
+    "Anti Social Social Club|assc",
+    "Gallery Dept",
+    "Ambush",
+    "Heron Preston",
+    "Palm Angels",
+    "Marcelo Burlon",
+    "Philipp Plein",
+    "Etro",
+    "Marni",
+    "Canali",
+    "Kiton",
+    "Corneliani",
+    "Boglioli",
+    "Gieves & Hawkes",
+    "Hackett",
+    "Turnbull & Asser",
+    "T.M.Lewin|tm lewin",
+    "Hawes & Curtis",
+    "Moss Bros|moss",
+    "Aquascutum",
+    "Daks",
+    "Pringle|pringle of scotland",
+    "Mackintosh",
+    "Sunspel",
+    "John Smedley",
+    "Johnstons of Elgin",
+    "Oliver Spencer",
+    "Folk",
+    "Universal Works",
+    "YMC",
+    "Albam",
+    "Percival",
+    "Spoke",
+    "Proper Cloth",
+    "Cuts",
+    "True Classic",
+    "Ganni",
+    "Rixo",
+    "Zimmermann",
+    "Self-Portrait",
+    "Sandro",
+    "Maje",
+    "The Kooples|kooples",
+    "Zadig & Voltaire|zadig",
+    "Sézane",
+    "Petit Bateau",
+    "Saint James",
+    "Agnès b|agnes b",
+    "Springfield",
+    "Cortefiel",
+    "Scalpers",
+    "El Ganso",
+    "Oysho",
+    "Lefties",
+    "Sinsay",
+    "Cropp",
+    "House",
+    "Mohito",
+    "LC Waikiki",
+    "Koton",
+    "DeFacto",
+    "Mavi",
+    "Only",
+    "Selected Homme|selected",
+    "s.Oliver|s oliver",
+    "Tom Tailor",
+    "Marc O'Polo",
+    "Bugatti",
+    "Camel Active",
+    "Mustang",
+    "Marc Cain",
+    "Escada",
+    "Strellson",
+    "Joop",
+    "Lindex",
+    "KappAhl",
+    "Cubus",
+    "Dressmann",
+    "Peak Performance",
+    "Haglöfs",
+    "Norrøna",
+    "Tentree",
+    "Cotopaxi",
+    "Marmot",
+    "Mountain Hardwear",
+    "Outdoor Research",
+    "Black Diamond",
+    "Montane",
+    "Peter Storm",
+    "Hi-Tec",
+    "Gelert",
+    "Sprayground",
+    "Woolrich",
+    "Pendleton",
+    "Filson",
+    "Duluth Trading",
+    "Chubbies",
+    "Vineyard Vines",
+    "Southern Tide",
+    "Talbots",
+    "Chico's",
+    "Ann Taylor|loft",
+    "Torrid",
+    "Lane Bryant",
+    "Rue21",
+    "Justice",
+    "OshKosh|osh kosh",
+    "Gymboree",
+    "The Children's Place",
+    "JoJo Maman Bébé",
+    "Mayoral",
+    "La Perla",
+    "Boux Avenue",
+    "Playtex",
+    "Bonds",
+    "Peter Alexander",
+    "Country Road",
+    "Lorna Jane",
+    "Witchery",
+    "Roots",
+    "Garage",
+    "Ardene",
+    "Joe Fresh",
+    "Kirkland",
+    "Manyavar",
+    "Fabindia",
+    "Allen Solly",
+    "Van Heusen",
+    "Peter England",
+    "Louis Philippe",
+    "Raymond",
+    "Proenza Schouler",
+    "Khaite",
+    "Totême",
+    "Nanushka",
+    "Bill Blass",
+    "Nicole Farhi",
+    "Rebecca Minkoff",
+    "Bonmarché",
+    "M&Co",
+    "Edinburgh Woollen Mill",
+    "Austin Reed",
+    "Hush",
+    "Toast",
+    "Aertex",
+    "Penfield",
+    "Sloggi",
+    "Tezenis",
+    "Yamamay",
+    "Edikted",
+    "I Saw It First",
+    "In The Style",
+    "Wet Seal",
+    "Delia's",
+    "Citizens of Humanity",
+    "AG Jeans|ag",
+    "Paige",
+    "Frame",
+    "Mother",
+    "Denham",
+    "Tiger of Sweden",
+    "Samsøe Samsøe|samsoe samsoe",
+    "Filippa K",
+    "Rains",
+    "Norse Projects",
+    "Our Legacy",
+    "CDLP",
+    "Eton",
+    "Hestra",
+    "Didriksons",
+    "Houdini",
+    "Dynafit",
+    "Schöffel",
+    "Bogner",
+    "Kjus",
+    "Descente",
+    "Colmar",
+    "Rossignol",
+    "Obermeyer",
+    "Dakine",
+    "686",
+    "Assos",
+    "Pearl Izumi",
+    "Gore Wear|gore",
+    "2XU",
+    "Skins",
+    "Tracksmith",
+    "Rhone",
+    "Ten Thousand",
+    "Zoggs",
+    "Bella+Canvas|bella canvas",
+    "Tommy John",
+    "MeUndies",
+    "Stance",
+    "Falke",
+    "Pretty Polly",
+    "Aristoc",
+    "47 Brand|47",
+    "Dansko",
+    "Naot",
+    "Rocket Dog",
+    "Pleaser",
+    "Naked Wolfe",
+    "Vagabond",
+    "Novesta",
+    "Feiyue",
+    "Xero Shoes|xero",
+    "Barker",
+    "George Cox",
+    "Solovair",
+    "Thorogood",
+    "Justin",
+    "Tony Lama",
+    "Lucchese",
+    "Berluti",
+    "Delvaux",
+    "Trussardi",
+    "Ermanno Scervino",
+    "Blumarine",
+    "Krizia",
+    "Iceberg",
+    "Margaret Howell",
+    "Christopher Kane",
+    "Roksanda",
+    "Mary Katrantzou",
+    "Temperley London|temperley",
+    "Jenny Packham",
+    "Haider Ackermann",
+    "Martine Rose",
+    "Wales Bonner",
+    "Coperni",
+    "Patou",
+    "Carven",
+    "Cacharel",
+    "Hood by Air|hba",
+    "John Elliott",
+    "Noah",
+    "Eric Emanuel",
+    "Market|chinatown market",
+    "Fugazi",
+    "KidSuper",
+    "Bode",
+    "Mastermind Japan|mastermind",
+    "Wacoal",
+    "Beams",
+    "Snidel",
+    "Bossini",
+    "Baleno",
+    "Spao",
+    "Ader Error",
+    "Penshoppe",
+    "Shanghai Tang",
+    "Charles & Keith",
+    "Pedro",
+    "Pomelo",
+    "Biba",
+    "Sabyasachi",
+    "Westside",
+    "Pantaloons",
+    "Bewakoof",
+    "The Souled Store",
+    "Snitch",
+    "Monte Carlo",
+    "Woodland",
+    "Relaxo",
+    "Sparx",
+    "Campus",
+    "Khaadi",
+    "Gul Ahmed",
+    "Junaid Jamshed",
+    "MaXhosa",
+    "Truworths",
+    "Osklen",
+    "Farm Rio",
+    "Riachuelo",
+    "Totto",
+    "Penalty",
+    "Topper",
+    "Olympikus",
+    "Indochino",
+    "Untuckit",
+    "Faherty",
+    "Buck Mason",
+    "Todd Snyder",
+    "Taylor Stitch",
+    "Peter Millar",
+    "TravisMathew",
+    "Titleist",
+    "Ping",
+    "Galvin Green",
+    "G/FORE",
+    "Malbon|malbon golf",
+    "Bonpoint",
+    "Jacadi",
+    "La Redoute",
+    "Damart",
+    "Simply Be",
+    "Jacamo",
+    "Bonprix",
+    "Kiabi",
+    "Jules",
+    "Celio",
+    "Jennyfer",
+    "Pimkie",
+    "Camaïeu",
+    "Promod",
+    "Etam",
+    "Naf Naf",
+    "Comptoir des Cotonniers",
+    "Ba&sh|bash",
+    "Claudie Pierlot",
+    "American Vintage",
+    "Eden Park",
+    "Aigle",
+    "Armor Lux",
+    "Façonnable",
+    "Christian Lacroix|lacroix",
+    "Kaporal",
+    "OVS",
+    "Terranova",
+    "Subdued",
+    "Liu Jo",
+    "Twinset",
+    "Patrizia Pepe",
+    "Elisabetta Franchi",
+    "Stefanel",
+    "GAS Jeans",
+    "Herno",
+    "Peuterey",
+    "Ecoalf",
+    "Bimba y Lola",
+    "Adolfo Dominguez",
+    "Pedro del Hierro",
+    "Pikolinos",
+    "El Naturalista",
+    "Rieker",
+    "Gabor",
+    "Tamaris",
+    "Deichmann",
+    "Marco Tozzi",
+    "Uhlsport",
+    "Jako",
+    "Kempa",
+    "Patrick",
+    "Warrix",
+    "Ripndip",
+    "Primitive",
+    "Diamond Supply|diamond supply co",
+    "Emerica",
+    "Globe",
+    "Lakai",
+    "Supra",
+    "Adio",
+    "DVS",
+    "Orvis",
+    "KÜHL",
+    "prAna",
+    "Royal Robbins",
+    "Simms",
+    "Sitka",
+    "KUIU",
+    "Carbon38",
+    "Outdoor Voices",
+    "Set Active",
+    "Buffbunny",
+    "YoungLA",
+    "Alphalete",
+    "Gymreapers",
+    "NVGTN",
+    "Ryderwear",
+    "AYBL",
+    "Bo+Tee|bo and tee",
+    "TALA",
+    "Adanola",
+    "Pangaia",
+    "Lounge Underwear|lounge",
+    "Bravissimo",
+    "Figleaves",
+    "Curvy Kate",
+    "Chantelle",
+    "Aubade",
+    "Hanro",
+    "Zimmerli",
+    "Derek Rose",
+    "Seraphine",
+    "Mamas & Papas",
+    "Mothercare",
+    "Polarn O. Pyret",
+    "Frugi",
+    "Mini Rodini",
+    "Bobo Choses",
+    "Hatley",
+    "Hanna Andersson",
+    "Djerf Avenue",
+    "Yours Clothing|yours",
+    "Minga London|minga",
+    "Aries",
+    "Babolat",
+    "Easton",
+    "Bauer",
+    "CCM",
+    "Prince",
+    "Mitre",
+    "Sondico",
+    "Firetrap",
+    "No Fear",
+    "Miss Sixty",
+    "Playboy",
+    "Bugle Boy",
+    "JNCO",
+    "Members Only",
+    "Jordache",
+    "Gloria Vanderbilt",
+    "Sergio Valente",
+    "Bongo",
+    "Baby Phat",
+    "Phat Farm",
+    "Apple Bottoms",
+    "Affliction",
+    "XOXO",
+    "Tapout",
+    "Mossimo",
+    "Merona",
+    "Cat & Jack",
+    "Goodfellow"
+  ],
+  "ambiguous": [],
+  "notes": "Open list. Shop labels count, as players think of them as brands. NEAR_NEIGHBOURS warnings are distinct real brands. Jackpot fact: https://www.dezeen.com/2019/08/28/vollebak-plant-and-algae-t-shirt-sustainable-biodegradable-fashion/ and https://www.fastcompany.com/90392905/when-youre-done-with-this-t-shirt-bury-it-it-turns-into-worm-food-in-12-weeks."
+}

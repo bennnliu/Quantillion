@@ -1,0 +1,779 @@
+{
+  "id": "regulator",
+  "slot": 3,
+  "text": "Name a financial regulator or watchdog.",
+  "label": "Regulator",
+  "category": "Regulation",
+  "scope": "Bodies that supervise finance anywhere, including central banks. Former ones count.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 120,
+  "strip": {
+    "prefix": ["the"],
+    "suffix": []
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_financial_supervisory_authorities_by_country",
+    "https://en.wikipedia.org/wiki/Supervisory_and_Financial_Information_Authority",
+    "https://www.fca.org.uk/firms/passporting/regulators-eu-eea"
+  ],
+  "answers": [
+    {
+      "display": "SEC",
+      "aliases": ["Securities and Exchange Commission", "US Securities and Exchange Commission", "US SEC"],
+      "tier": "consensus"
+    },
+    {
+      "display": "FCA",
+      "aliases": ["Financial Conduct Authority", "UK FCA"],
+      "tier": "consensus"
+    },
+    {
+      "display": "CFTC",
+      "aliases": ["Commodity Futures Trading Commission"],
+      "tier": "consensus"
+    },
+    {
+      "display": "FINRA",
+      "aliases": ["Financial Industry Regulatory Authority"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Federal Reserve",
+      "aliases": [
+        "Fed",
+        "The Fed",
+        "Federal Reserve Board",
+        "Federal Reserve System",
+        "US Fed",
+        "Federal Reserve Bank",
+        "the federal reserve"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "BaFin",
+      "aliases": ["Federal Financial Supervisory Authority", "Bundesanstalt für Finanzdienstleistungsaufsicht"],
+      "tier": "consensus"
+    },
+    {
+      "display": "FDIC",
+      "aliases": ["Federal Deposit Insurance Corporation"],
+      "tier": "crowded"
+    },
+    {
+      "display": "OCC",
+      "aliases": [
+        "Office of the Comptroller of the Currency",
+        "Comptroller of the Currency",
+        "comptroller",
+        "Office of Comptroller of the Currency"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "CFPB",
+      "aliases": ["Consumer Financial Protection Bureau"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Financial Services Authority",
+      "aliases": ["UK FSA", "FSA UK", "British FSA"],
+      "tier": "crowded"
+    },
+    {
+      "display": "EBA",
+      "aliases": ["European Banking Authority"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PRA",
+      "aliases": ["Prudential Regulation Authority"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank of England",
+      "aliases": ["BoE", "the old lady of threadneedle street"],
+      "tier": "offindex"
+    },
+    {
+      "display": "European Central Bank",
+      "aliases": ["ECB"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ESMA",
+      "aliases": ["European Securities and Markets Authority"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ASIC",
+      "aliases": ["Australian Securities and Investments Commission"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MAS",
+      "aliases": ["Monetary Authority of Singapore"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SEBI",
+      "aliases": ["Securities and Exchange Board of India", "Indian SEC"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FINMA",
+      "aliases": ["Swiss Financial Market Supervisory Authority", "Swiss FINMA"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SFC",
+      "aliases": ["Securities and Futures Commission", "Hong Kong SFC"],
+      "tier": "offindex"
+    },
+    {
+      "display": "HKMA",
+      "aliases": ["Hong Kong Monetary Authority"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CSRC",
+      "aliases": ["China Securities Regulatory Commission", "Chinese SEC"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AMF",
+      "aliases": ["Autorité des marchés financiers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CySEC",
+      "aliases": ["Cyprus Securities and Exchange Commission", "Cyprus SEC"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NFA",
+      "aliases": ["National Futures Association"],
+      "tier": "offindex"
+    },
+    {
+      "display": "APRA",
+      "aliases": ["Australian Prudential Regulation Authority"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CONSOB",
+      "tier": "offindex",
+      "aliases": ["Commissione Nazionale per le Societa e la Borsa", "Italian SEC"]
+    },
+    {
+      "display": "FinCEN",
+      "aliases": ["Financial Crimes Enforcement Network"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NYDFS",
+      "aliases": ["New York Department of Financial Services", "DFS"],
+      "tier": "offindex"
+    },
+    {
+      "display": "OSC",
+      "aliases": ["Ontario Securities Commission"],
+      "tier": "offindex"
+    },
+    {
+      "display": "RBI",
+      "aliases": ["Reserve Bank of India"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Financial Stability Board",
+      "aliases": ["FSB"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Basel Committee",
+      "aliases": ["Basel Committee on Banking Supervision", "BCBS"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Financial Ombudsman Service",
+      "aliases": ["FOS", "Financial Ombudsman", "ombudsman", "Financial Ombudsman UK"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PBOC",
+      "aliases": ["People's Bank of China"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank of Japan",
+      "aliases": ["BoJ"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Financial Services Agency",
+      "aliases": ["Japan FSA", "JFSA", "FSA Japan", "Japanese FSA"],
+      "tier": "offindex"
+    },
+    {
+      "display": "EIOPA",
+      "aliases": ["European Insurance and Occupational Pensions Authority"],
+      "tier": "edge"
+    },
+    {
+      "display": "IOSCO",
+      "aliases": ["International Organization of Securities Commissions"],
+      "tier": "edge"
+    },
+    {
+      "display": "FATF",
+      "aliases": ["Financial Action Task Force"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank for International Settlements",
+      "aliases": ["BIS"],
+      "tier": "edge"
+    },
+    {
+      "display": "OFAC",
+      "aliases": ["Office of Foreign Assets Control"],
+      "tier": "edge"
+    },
+    {
+      "display": "NCUA",
+      "aliases": ["National Credit Union Administration"],
+      "tier": "edge"
+    },
+    {
+      "display": "FHFA",
+      "aliases": ["Federal Housing Finance Agency"],
+      "tier": "edge"
+    },
+    {
+      "display": "OTS",
+      "aliases": ["Office of Thrift Supervision"],
+      "tier": "edge"
+    },
+    {
+      "display": "PCAOB",
+      "aliases": ["Public Company Accounting Oversight Board"],
+      "tier": "edge"
+    },
+    {
+      "display": "FTC",
+      "aliases": ["Federal Trade Commission"],
+      "tier": "edge"
+    },
+    {
+      "display": "MSRB",
+      "aliases": ["Municipal Securities Rulemaking Board"],
+      "tier": "edge"
+    },
+    {
+      "display": "SIPC",
+      "aliases": ["Securities Investor Protection Corporation"],
+      "tier": "edge"
+    },
+    {
+      "display": "CIRO",
+      "aliases": ["Canadian Investment Regulatory Organization", "IIROC"],
+      "tier": "edge"
+    },
+    {
+      "display": "OSFI",
+      "aliases": ["Office of the Superintendent of Financial Institutions"],
+      "tier": "edge"
+    },
+    {
+      "display": "CSA",
+      "aliases": ["Canadian Securities Administrators"],
+      "tier": "edge"
+    },
+    {
+      "display": "FCAC",
+      "aliases": ["Financial Consumer Agency of Canada"],
+      "tier": "edge"
+    },
+    {
+      "display": "FRC",
+      "aliases": ["Financial Reporting Council"],
+      "tier": "edge"
+    },
+    {
+      "display": "PSR",
+      "aliases": ["Payment Systems Regulator"],
+      "tier": "edge"
+    },
+    {
+      "display": "TPR",
+      "aliases": ["The Pensions Regulator", "Pensions Regulator"],
+      "tier": "edge"
+    },
+    {
+      "display": "SFO",
+      "aliases": ["Serious Fraud Office"],
+      "tier": "edge"
+    },
+    {
+      "display": "Competition and Markets Authority",
+      "aliases": ["CMA", "UK CMA"],
+      "tier": "edge"
+    },
+    {
+      "display": "ACPR",
+      "tier": "edge",
+      "aliases": ["French Prudential Supervision and Resolution Authority"]
+    },
+    {
+      "display": "AFM",
+      "aliases": ["Dutch Authority for the Financial Markets"],
+      "tier": "edge"
+    },
+    {
+      "display": "DNB",
+      "aliases": ["De Nederlandsche Bank", "Dutch central bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "FSMA",
+      "tier": "edge",
+      "aliases": ["Financial Services and Markets Authority"]
+    },
+    {
+      "display": "CNMV",
+      "tier": "edge",
+      "aliases": ["Comisión Nacional del Mercado de Valores", "National Securities Market Commission"]
+    },
+    {
+      "display": "CMVM",
+      "tier": "edge",
+      "aliases": ["Portuguese Securities Market Commission"]
+    },
+    {
+      "display": "Finansinspektionen",
+      "aliases": ["Swedish FSA", "Swedish Financial Supervisory Authority", "FI Sweden"],
+      "tier": "edge"
+    },
+    {
+      "display": "Norwegian FSA",
+      "aliases": ["Financial Supervisory Authority of Norway", "Finanstilsynet Norway"],
+      "tier": "edge"
+    },
+    {
+      "display": "KNF",
+      "aliases": ["Polish Financial Supervision Authority", "Polish FSA"],
+      "tier": "edge"
+    },
+    {
+      "display": "CSSF",
+      "tier": "edge",
+      "aliases": ["Commission de Surveillance du Secteur Financier"]
+    },
+    {
+      "display": "FMA",
+      "aliases": ["Financial Markets Authority", "FMA New Zealand"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central Bank of Ireland",
+      "aliases": ["CBI"],
+      "tier": "edge"
+    },
+    {
+      "display": "MFSA",
+      "aliases": ["Malta Financial Services Authority"],
+      "tier": "edge"
+    },
+    {
+      "display": "CBR",
+      "aliases": ["Bank of Russia", "Central Bank of Russia"],
+      "tier": "edge"
+    },
+    {
+      "display": "NFRA",
+      "aliases": [
+        "National Financial Regulatory Administration",
+        "CBIRC",
+        "China Banking and Insurance Regulatory Commission",
+        "CBRC"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "SESC",
+      "tier": "edge",
+      "aliases": ["Securities and Exchange Surveillance Commission"]
+    },
+    {
+      "display": "Financial Services Commission",
+      "aliases": ["Korea FSC", "South Korea FSC"],
+      "tier": "edge"
+    },
+    {
+      "display": "FSS",
+      "aliases": ["Financial Supervisory Service"],
+      "tier": "edge"
+    },
+    {
+      "display": "DFSA",
+      "aliases": ["Dubai Financial Services Authority"],
+      "tier": "edge"
+    },
+    {
+      "display": "VARA",
+      "aliases": ["Virtual Assets Regulatory Authority", "Dubai VARA"],
+      "tier": "edge"
+    },
+    {
+      "display": "SCA",
+      "aliases": ["Securities and Commodities Authority"],
+      "tier": "edge"
+    },
+    {
+      "display": "FSRA",
+      "aliases": ["ADGM FSRA", "Financial Services Regulatory Authority"],
+      "tier": "edge"
+    },
+    {
+      "display": "SAMA",
+      "aliases": ["Saudi Central Bank", "Saudi Arabian Monetary Authority"],
+      "tier": "edge"
+    },
+    {
+      "display": "FSCA",
+      "aliases": ["Financial Sector Conduct Authority", "FSB South Africa"],
+      "tier": "edge"
+    },
+    {
+      "display": "SARB",
+      "aliases": ["South African Reserve Bank", "South African central bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "CVM",
+      "aliases": ["Comissão de Valores Mobiliários"],
+      "tier": "edge"
+    },
+    {
+      "display": "BCB",
+      "aliases": ["Central Bank of Brazil"],
+      "tier": "edge"
+    },
+    {
+      "display": "CNBV",
+      "tier": "edge",
+      "aliases": ["Comisión Nacional Bancaria y de Valores"]
+    },
+    {
+      "display": "OJK",
+      "aliases": ["Otoritas Jasa Keuangan"],
+      "tier": "edge"
+    },
+    {
+      "display": "CIMA",
+      "aliases": ["Cayman Islands Monetary Authority"],
+      "tier": "edge"
+    },
+    {
+      "display": "BMA",
+      "aliases": ["Bermuda Monetary Authority"],
+      "tier": "edge"
+    },
+    {
+      "display": "JFSC",
+      "aliases": ["Jersey Financial Services Commission"],
+      "tier": "edge"
+    },
+    {
+      "display": "GFSC",
+      "aliases": ["Guernsey Financial Services Commission"],
+      "tier": "edge"
+    },
+    {
+      "display": "AUSTRAC",
+      "aliases": ["Australian Transaction Reports and Analysis Centre"],
+      "tier": "edge"
+    },
+    {
+      "display": "RBA",
+      "aliases": ["Reserve Bank of Australia"],
+      "tier": "edge"
+    },
+    {
+      "display": "RBNZ",
+      "aliases": ["Reserve Bank of New Zealand"],
+      "tier": "edge"
+    },
+    {
+      "display": "FINTRAC",
+      "aliases": ["Financial Transactions and Reports Analysis Centre of Canada"],
+      "tier": "edge"
+    },
+    {
+      "display": "BOK",
+      "aliases": ["Bank of Korea"],
+      "tier": "edge"
+    },
+    {
+      "display": "Banca d'Italia",
+      "aliases": ["Bank of Italy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Banque de France",
+      "aliases": ["Bank of France"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bundesbank",
+      "aliases": ["Deutsche Bundesbank"],
+      "tier": "edge"
+    },
+    {
+      "display": "SNB",
+      "aliases": ["Swiss National Bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Riksbank",
+      "aliases": ["Sveriges Riksbank", "Swedish central bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Canada",
+      "aliases": ["BoC"],
+      "tier": "edge"
+    },
+    {
+      "display": "FSOC",
+      "aliases": ["Financial Stability Oversight Council"],
+      "tier": "edge"
+    },
+    {
+      "display": "NAIC",
+      "aliases": ["National Association of Insurance Commissioners"],
+      "tier": "edge"
+    },
+    {
+      "display": "NASD",
+      "aliases": ["National Association of Securities Dealers"],
+      "tier": "edge"
+    },
+    {
+      "display": "FASB",
+      "aliases": ["Financial Accounting Standards Board"],
+      "tier": "edge"
+    },
+    {
+      "display": "IASB",
+      "aliases": ["International Accounting Standards Board"],
+      "tier": "edge"
+    },
+    {
+      "display": "Takeover Panel",
+      "aliases": ["Panel on Takeovers and Mergers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Capital Market Authority",
+      "aliases": ["CMA Saudi Arabia", "Saudi CMA"],
+      "tier": "edge"
+    },
+    {
+      "display": "FSCS",
+      "aliases": ["Financial Services Compensation Scheme"],
+      "tier": "edge"
+    },
+    {
+      "display": "ASIF",
+      "aliases": [
+        "Supervisory and Financial Information Authority",
+        "Vatican ASIF",
+        "AIF",
+        "Vatican watchdog",
+        "Financial Information Authority",
+        "Vatican regulator",
+        "Vatican financial watchdog"
+      ],
+      "tier": "fattail",
+      "fact": "Even Vatican City has a money watchdog, set up by Pope Benedict XVI in 2010."
+    }
+  ],
+  "tail": [
+    "AFCA|Australian Financial Complaints Authority",
+    "ACCC|Australian Competition and Consumer Commission",
+    "IRDAI|IRDA|Insurance Regulatory and Development Authority of India|Insurance Regulatory and Development Authority",
+    "PFRDA|Pension Fund Regulatory and Development Authority",
+    "IBBI|Insolvency and Bankruptcy Board of India",
+    "NFRA India|National Financial Reporting Authority",
+    "IFSCA|International Financial Services Centres Authority",
+    "SECP|Securities and Exchange Commission of Pakistan",
+    "SBP|State Bank of Pakistan",
+    "SEBON|Securities Board of Nepal",
+    "Bangladesh Bank",
+    "BSEC|Bangladesh Securities and Exchange Commission",
+    "CBSL|Central Bank of Sri Lanka",
+    "RMA|Royal Monetary Authority of Bhutan",
+    "SC Malaysia|Securities Commission Malaysia|Securities Commission",
+    "BNM|Bank Negara Malaysia|Bank Negara",
+    "Labuan FSA",
+    "BSP|Bangko Sentral ng Pilipinas",
+    "Philippines SEC",
+    "Thai SEC|SEC Thailand",
+    "Bank of Thailand|BoT",
+    "SSC Vietnam|State Securities Commission",
+    "NBC|National Bank of Cambodia",
+    "SERC|Securities and Exchange Regulator of Cambodia",
+    "Monetary Authority of Macao|AMCM",
+    "MPFA|Mandatory Provident Fund Schemes Authority",
+    "AFRC|Accounting and Financial Reporting Council",
+    "Insurance Authority",
+    "ISA|Israel Securities Authority",
+    "Bank of Israel",
+    "QFCRA|Qatar Financial Centre Regulatory Authority",
+    "QFMA|Qatar Financial Markets Authority",
+    "QCB|Qatar Central Bank",
+    "CBUAE|Central Bank of the UAE",
+    "CBB|Central Bank of Bahrain",
+    "AFSA|Astana Financial Services Authority",
+    "SPK|Capital Markets Board of Turkey",
+    "BDDK|Banking Regulation and Supervision Agency",
+    "TMSF|Savings Deposit Insurance Fund",
+    "EFSA|Egyptian Financial Regulatory Authority|FRA",
+    "AMMC|Moroccan Capital Market Authority",
+    "COSOB",
+    "JSC|Jordan Securities Commission",
+    "NAMFISA|Namibia Financial Institutions Supervisory Authority",
+    "NBFIRA",
+    "SECZIM|SECZ|Securities and Exchange Commission of Zimbabwe",
+    "IPEC",
+    "SEC Nigeria|Nigerian SEC",
+    "CBN|Central Bank of Nigeria",
+    "NAICOM|National Insurance Commission",
+    "PENCOM|National Pension Commission",
+    "SEC Ghana",
+    "Bank of Ghana",
+    "CMA Kenya|Capital Markets Authority",
+    "IRA|Insurance Regulatory Authority",
+    "FSC Mauritius",
+    "FSA Seychelles",
+    "NCR|National Credit Regulator",
+    "COBAC",
+    "COSUMAF",
+    "CREPMF|AMF-UMOA",
+    "BCRA|Central Bank of Argentina",
+    "CNV|Comisión Nacional de Valores",
+    "SBS|Superintendencia de Banca y Seguros",
+    "SMV|Superintendencia del Mercado de Valores",
+    "SFC Colombia|Superfinanciera|Superintendencia Financiera de Colombia",
+    "CMF|Comisión para el Mercado Financiero",
+    "SUSEP",
+    "PREVIC",
+    "CONDUSEF",
+    "CNSF",
+    "SUDEBAN",
+    "SUGEVAL",
+    "ECCB|Eastern Caribbean Central Bank",
+    "BVIFSC|BVI Financial Services Commission",
+    "IOMFSA|Isle of Man Financial Services Authority",
+    "TCIFSC",
+    "Anguilla FSC",
+    "Belize FSC|IFSC|International Financial Services Commission",
+    "VFSC|Vanuatu Financial Services Commission",
+    "SCB|Securities Commission of the Bahamas",
+    "CBCS|Central Bank of Curaçao and Sint Maarten",
+    "NSSMC|National Securities and Stock Market Commission",
+    "NBU|National Bank of Ukraine",
+    "CNB|Czech National Bank",
+    "MNB|Magyar Nemzeti Bank|Hungarian National Bank",
+    "BNR|National Bank of Romania",
+    "ASF|Romanian Financial Supervisory Authority",
+    "BNB|Bulgarian National Bank",
+    "HANFA",
+    "HNB|Croatian National Bank",
+    "ATVP",
+    "National Bank of Slovakia|Slovak National Bank",
+    "Bank of Lithuania",
+    "Latvijas Banka|Bank of Latvia",
+    "Finantsinspektsioon|Estonian Financial Supervision Authority",
+    "FIN-FSA|Finnish Financial Supervisory Authority",
+    "CBI Iceland|Central Bank of Iceland",
+    "HCMC|Hellenic Capital Market Commission",
+    "Bank of Greece",
+    "CBC|Central Bank of Cyprus",
+    "IVASS|Italian insurance regulator",
+    "COVIP",
+    "Banco de España|Bank of Spain",
+    "NBB|National Bank of Belgium",
+    "OeNB|Austrian National Bank",
+    "Norges Bank",
+    "Danmarks Nationalbank",
+    "AMF Quebec|Quebec AMF",
+    "BCSC|British Columbia Securities Commission",
+    "ASC|Alberta Securities Commission",
+    "FSRAO|Financial Services Regulatory Authority of Ontario",
+    "BCFSA|BC Financial Services Authority",
+    "SRB|Single Resolution Board",
+    "SSM|Single Supervisory Mechanism",
+    "ESRB|European Systemic Risk Board",
+    "AMLA|Anti-Money Laundering Authority",
+    "OFR|Office of Financial Research",
+    "NASAA|North American Securities Administrators Association",
+    "CSBS|Conference of State Bank Supervisors",
+    "Farm Credit Administration",
+    "EBSA|Employee Benefits Security Administration",
+    "PBGC|Pension Benefit Guaranty Corporation",
+    "FFIEC|Federal Financial Institutions Examination Council",
+    "NYSE Regulation",
+    "GASB|Governmental Accounting Standards Board",
+    "Lending Standards Board",
+    "PIA|Personal Investment Authority",
+    "SIB|Securities and Investments Board",
+    "SFA|Securities and Futures Authority",
+    "IMRO|Investment Management Regulatory Organisation",
+    "FIMBRA",
+    "Egmont Group",
+    "IAIS|International Association of Insurance Supervisors",
+    "IOPS|International Organisation of Pension Supervisors",
+    "CPMI|Committee on Payments and Market Infrastructures",
+    "Forward Markets Commission|FMC",
+    "Austrian FMA|Financial Market Authority Austria|Austrian Financial Market Authority",
+    "Taiwan FSC|Financial Supervisory Commission",
+    "Gibraltar FSC|Gibraltar Financial Services Commission",
+    "Danish FSA|Finanstilsynet Denmark|Danish Financial Supervisory Authority",
+    "National Bank of Serbia",
+    "OFT|Office of Fair Trading",
+    "OFSI|Office of Financial Sanctions Implementation",
+    "SAFE|State Administration of Foreign Exchange",
+    "New York Fed|Federal Reserve Bank of New York|NY Fed",
+    "DFPI|California Department of Financial Protection and Innovation",
+    "Texas State Securities Board|TSSB",
+    "CIPF|Canadian Investor Protection Fund",
+    "IFSRA|Irish Financial Services Regulatory Authority"
+  ],
+  "ambiguous": [
+    {
+      "text": "central bank",
+      "answers": ["federal-reserve", "bank-of-england", "european-central-bank", "rbi"]
+    },
+    {
+      "text": "fsa",
+      "answers": ["financial-services-authority", "financial-services-agency"]
+    },
+    {
+      "text": "fsc",
+      "answers": ["financial-services-commission", "taiwan-fsc", "fsc-mauritius"]
+    },
+    {
+      "text": "finanstilsynet",
+      "answers": ["norwegian-fsa", "danish-fsa"]
+    },
+    {
+      "text": "nbs",
+      "answers": ["national-bank-of-slovakia", "national-bank-of-serbia"]
+    }
+  ],
+  "notes": "Ranked by news fame, US and UK first. Acronyms shared by several countries go to the best known (SEC, FCA) or ask which (FSA, FSC). Central banks that supervise are included, so this overlaps the central-bank prompt. Warnings left are distinct real names a letter apart, and exact text wins. Fat tail sources: https://en.wikipedia.org/wiki/Supervisory_and_Financial_Information_Authority and https://www.vatican.va/content/romancuria/en/istituzioni-collegate-con-la-santa-sede/autorita-di-informazione-finanziaria/profilo.html Tax offices, police and other-sector watchdogs (IRS, HMRC, FBI, Ofcom, Ofgem) do not count."
+}

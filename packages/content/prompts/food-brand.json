@@ -1,0 +1,2850 @@
+{
+  "id": "food-brand",
+  "slot": 1,
+  "text": "Name a packaged food or snack brand.",
+  "label": "Food brand",
+  "category": "Food",
+  "scope": "Brands on packaged food, snacks, sweets, cereal, sauces or dairy. Food makers count too.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 200,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "crackers",
+      "cookies",
+      "sauce",
+      "ketchup",
+      "soup",
+      "yogurt",
+      "yoghurt",
+      "bars",
+      "bar",
+      "sweets",
+      "ice cream",
+      "foods",
+      "food",
+      "crisps",
+      "chips",
+      "cereal",
+      "chocolate",
+      "biscuits",
+      "group",
+      "{legal}"
+    ]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Kendal_Mint_Cake"],
+  "answers": [
+    {
+      "display": "Oreo",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Nestlé",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Heinz",
+      "aliases": ["heinz beanz"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Kellogg's",
+      "aliases": ["kellogs", "kelloggs"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cadbury",
+      "aliases": ["cadburys", "dairy milk", "cadbury dairy milk"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Doritos",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pringles",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Walkers",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Lay's",
+      "aliases": ["lays"],
+      "tier": "consensus"
+    },
+    {
+      "display": "KitKat",
+      "aliases": ["kit kat", "kitkat chunky"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Kraft",
+      "aliases": ["kraft heinz", "kraft mac and cheese", "mac and cheese", "kraft singles", "kraft dinner", "kd"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Mars",
+      "aliases": ["mars bar"],
+      "tier": "crowded",
+      "noFuzzy": true
+    },
+    {
+      "display": "Snickers",
+      "aliases": ["marathon"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Haribo",
+      "aliases": ["starmix", "tangfastics"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Nutella",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Cheetos",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "McVitie's",
+      "aliases": ["mcvities", "digestives", "hobnobs", "chocolate digestives"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Hershey's",
+      "aliases": ["hersheys", "hershey", "hersheys kisses", "hershey kisses"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Danone",
+      "aliases": ["dannon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mondelez",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Unilever",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "General Mills",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ferrero",
+      "aliases": ["ferrero rocher"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lindt",
+      "aliases": ["lindor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Milka",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Toblerone",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kinder",
+      "aliases": ["kinder bueno", "kinder surprise", "kinder egg", "kinder joy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "M&M's",
+      "aliases": ["m&m", "m and ms", "mms"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Twix",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bounty",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Skittles",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Starburst",
+      "aliases": ["opal fruits"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maltesers",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Galaxy",
+      "aliases": ["dove chocolate", "dove"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reese's",
+      "aliases": ["reeses", "reeses pieces"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ritz",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pop-Tarts",
+      "aliases": ["pop tarts", "poptarts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quaker",
+      "aliases": ["quaker oats"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cheerios",
+      "aliases": ["honey nut cheerios"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Weetabix",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Special K",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Frosties",
+      "aliases": ["frosted flakes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coco Pops",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cocoa Puffs",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lucky Charms",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Campbell's",
+      "aliases": ["campbells"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hellmann's",
+      "aliases": ["hellmanns", "best foods"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Marmite",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vegemite",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Philadelphia",
+      "aliases": ["philly"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yoplait",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Müller",
+      "aliases": ["muller"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Activia",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Birds Eye",
+      "aliases": ["captain birdseye"],
+      "tier": "offindex"
+    },
+    {
+      "display": "McCain",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ben & Jerry's",
+      "aliases": ["ben and jerrys"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Häagen-Dazs",
+      "aliases": ["haagen dazs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Magnum",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tyson",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spam",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maggi",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Knorr",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Barilla",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Takis",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ruffles",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tostitos",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fritos",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cheez-It",
+      "aliases": ["cheez it", "cheezits"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Goldfish",
+      "aliases": ["pepperidge farm goldfish"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kettle",
+      "aliases": ["kettle chips"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tyrrells",
+      "aliases": ["tyrells"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Monster Munch",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quavers",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wotsits",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hula Hoops",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Skips",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jaffa Cakes",
+      "aliases": ["mcvities jaffa cakes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Twinkies",
+      "aliases": ["twinkie", "hostess twinkies"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nature Valley",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lotus Biscoff",
+      "aliases": ["lotus", "biscoff"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chips Ahoy",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Little Debbie",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Warburtons",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hovis",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mr Kipling",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oxo",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "HP",
+      "aliases": ["hp sauce"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tabasco",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "French's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kikkoman",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Old El Paso",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Uncle Ben's",
+      "aliases": ["ben's original", "bens original", "uncle bens"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pot Noodle",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Green Giant",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Del Monte",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dole",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chiquita",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oscar Mayer",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quorn",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Beyond Meat",
+      "aliases": ["beyond"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cathedral City",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Babybel",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "The Laughing Cow",
+      "aliases": ["laughing cow"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kerrygold",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chobani",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oatly",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wall's",
+      "aliases": ["walls"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Skippy",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jif",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nesquik",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shreddies",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rice Krispies",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Corn Flakes",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Froot Loops",
+      "aliases": ["fruit loops"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wrigley's",
+      "aliases": ["wrigleys", "wrigley"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Extra",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Trident",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mentos",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tic Tac",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nerds",
+      "aliases": ["nerds gummy clusters", "nerds rope"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sour Patch Kids",
+      "aliases": ["sour patch"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Werther's Original",
+      "aliases": ["werthers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Smarties",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aero",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Crunchie",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Flake",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Wispa",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Twirl",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Milky Way",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Butterfinger",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Godiva",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Celebrations",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quality Street",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mini Cheddars",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arnott's",
+      "aliases": ["tim tam", "tim tams"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Eggo",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Betty Crocker",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pillsbury",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jell-O",
+      "aliases": ["jello"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Creme Egg",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "After Eight",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Terry's Chocolate Orange",
+      "aliases": ["terrys", "chocolate orange"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hostess",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Frito-Lay",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "PepsiCo",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Milkybar",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rolo",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Heroes",
+      "aliases": ["cadbury heroes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Roses",
+      "aliases": ["cadbury roses"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crunch",
+      "aliases": ["nestle crunch", "crunch bar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fruity Pebbles",
+      "aliases": ["pebbles", "cocoa pebbles"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cornetto",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Penguin",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jammie Dodgers",
+      "aliases": ["jammy dodgers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maruchan",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Krispy Kreme",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Uncrustables",
+      "aliases": ["smuckers uncrustables"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kirkland",
+      "aliases": ["kirkland signature"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Great Value",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kind",
+      "aliases": ["kind bar"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Clif",
+      "aliases": ["clif bar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Belvita",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tunnock's",
+      "aliases": ["tunnocks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fox's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Walker's Shortbread",
+      "aliases": ["walkers shortbread"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bahlsen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nabisco",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Keebler",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Entenmann's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sara Lee",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kingsmill",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Patak's",
+      "aliases": ["pataks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bisto",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Colman's",
+      "aliases": ["colmans"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lea & Perrins",
+      "aliases": ["lea and perrins"],
+      "tier": "edge"
+    },
+    {
+      "display": "Branston",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sriracha",
+      "aliases": ["huy fong"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lee Kum Kee",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nando's",
+      "aliases": ["nandos"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dolmio",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nissin",
+      "aliases": ["cup noodles", "top ramen", "cup noodle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indomie",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Samyang",
+      "aliases": ["buldak"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nongshim",
+      "aliases": ["shin ramyun"],
+      "tier": "edge"
+    },
+    {
+      "display": "John West",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "StarKist",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bumble Bee",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hormel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jimmy Dean",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Perdue",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Richmond",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Linda McCartney",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Impossible",
+      "aliases": ["impossible foods"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dairylea",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lurpak",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Anchor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Flora",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "I Can't Believe It's Not Butter",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "President",
+      "aliases": ["président"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arla",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lactalis",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fage",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yakult",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Alpro",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Carte D'Or",
+      "aliases": ["carte dor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Breyers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ambrosia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Angel Delight",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bonne Maman",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Smucker's",
+      "aliases": ["smuckers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peter Pan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ovaltine",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Milo",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Horlicks",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Alpen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Shredded Wheat",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Crunchy Nut",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cinnamon Toast Crunch",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cap'n Crunch",
+      "aliases": ["captain crunch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Post",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Trix",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Orbit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Polo",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Bassett's",
+      "aliases": ["bassetts", "jelly babies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maynards",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rowntree's",
+      "aliases": ["rowntrees", "fruit pastilles"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swizzels",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chupa Chups",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jolly Rancher",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Swedish Fish",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jelly Belly",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yorkie",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Baby Ruth",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "3 Musketeers",
+      "aliases": ["three musketeers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Guylian",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ghirardelli",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Green & Black's",
+      "aliases": ["green and blacks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tony's Chocolonely",
+      "aliases": ["tonys"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thorntons",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ritter Sport",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Feastables",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sun Chips",
+      "aliases": ["sunchips"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pom-Bear",
+      "aliases": ["pom bears"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frazzles",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nik Naks",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "McCoy's",
+      "aliases": ["mccoys"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smiths",
+      "aliases": ["smiths chips"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tayto",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Planters",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "KP",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jack Link's",
+      "aliases": ["jack links"],
+      "tier": "edge"
+    },
+    {
+      "display": "Slim Jim",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kashi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trebor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Seabrook",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Peperami",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Soreen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Space Raiders",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Twiglets",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jacob's",
+      "aliases": ["cream crackers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ryvita",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Triscuit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wheat Thins",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Goya",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bimbo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Calbee",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Glico",
+      "aliases": ["pocky"],
+      "tier": "edge"
+    },
+    {
+      "display": "Meiji",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lotte",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Haldiram's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Britannia",
+      "aliases": ["good day"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parle",
+      "aliases": ["parle g"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amul",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Funyuns",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Snyder's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Utz",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Buitoni",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Napolina",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bertolli",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rao's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Prego",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ragu",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Annie's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stouffer's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lean Cuisine",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "DiGiorno",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chicago Town",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Goodfella's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dr. Oetker",
+      "aliases": ["oetker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aunt Bessie's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Young's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Findus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hot Pockets",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aunt Jemima",
+      "aliases": ["pearl milling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Duncan Hines",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cool Whip",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Velveeta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lunchables",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kool-Aid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gerber",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aptamil",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Land O'Lakes",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Boursin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yeo Valley",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Petits Filous",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Clover",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stork",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Graze",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nakd",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Larabar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Huel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Butterkist",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Orville Redenbacher's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Smartfood",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "SkinnyPop",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cracker Jack",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Twizzlers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Red Vines",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Airheads",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Laffy Taffy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ring Pop",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pez",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tootsie Roll",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Milk Duds",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Junior Mints",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Almond Joy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "York",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Freddo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Double Decker",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Boost",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fudge",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Curly Wurly",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lion",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Côte d'Or",
+      "aliases": ["cote dor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Storck",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Raffaello",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Honey Bunches of Oats",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Grape-Nuts",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Life",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chex",
+      "aliases": ["chex mix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Raisin Bran",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Golden Grahams",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cookie Crisp",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cheestrings",
+      "aliases": ["cheese strings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fruit Roll-Ups",
+      "aliases": ["fruit roll up"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gushers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fruit by the Foot",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Welch's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mott's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nutri-Grain",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pepperidge Farm",
+      "aliases": ["milano"],
+      "tier": "edge"
+    },
+    {
+      "display": "Famous Amos",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fig Newtons",
+      "aliases": ["newtons"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nutter Butter",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nilla Wafers",
+      "aliases": ["nilla"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loyd Grossman",
+      "aliases": ["lloyd grossman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sharwood's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Schwartz",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "McCormick",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Old Bay",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Morton Salt",
+      "aliases": ["morton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maldon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tate & Lyle",
+      "aliases": ["lyles golden syrup", "lyle's"],
+      "tier": "edge"
+    },
+    {
+      "display": "Silver Spoon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Crisco",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hidden Valley",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Newman's Own",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Miracle Whip",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sweet Baby Ray's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "A.1.",
+      "aliases": ["a1 steak sauce"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grey Poupon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Frank's RedHot",
+      "aliases": ["franks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cholula",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Valentina",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vlasic",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chef Boyardee",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "SpaghettiOs",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Progresso",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bush's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hamburger Helper",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rice-A-Roni",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stove Top",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ball Park",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nathan's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hillshire Farm",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Butterball",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Johnsonville",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Smithfield",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ore-Ida",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bagel Bites",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Klondike",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Drumstick",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dippin' Dots",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Good Humor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Popsicle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Talenti",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Halo Top",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Blue Bell",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Blue Bunny",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Viennetta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Twister",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hi-Chew",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lemonhead",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Now and Later",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mike and Ike",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hot Tamales",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Peeps",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dots",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hubba Bubba",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Juicy Fruit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Doublemint",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Altoids",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Life Savers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ice Breakers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Russell Stover",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "See's Candies",
+      "aliases": ["sees"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heath",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Skor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mr. Goodbar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sugar Daddy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Take 5",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Whatchamacallit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Revels",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Minstrels",
+      "aliases": ["galaxy minstrels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fry's",
+      "aliases": ["frys turkish delight", "frys chocolate cream", "turkish delight"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cadbury Buttons",
+      "aliases": ["buttons", "giant buttons"],
+      "tier": "edge"
+    },
+    {
+      "display": "Daim",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Love Hearts",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Parma Violets",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Drumstick Squashies",
+      "aliases": ["squashies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fisherman's Friend",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hotel Chocolat",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Weet-Bix",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sabra",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ajinomoto",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Atkins",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "SlimFast",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stacy's",
+      "aliases": ["stacys pita chips"],
+      "tier": "edge"
+    },
+    {
+      "display": "Veggie Straws",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Blue Diamond",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wonderful Pistachios",
+      "aliases": ["wonderful"],
+      "tier": "edge"
+    },
+    {
+      "display": "Justin's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bird's",
+      "aliases": ["birds custard"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wonder Bread",
+      "aliases": ["wonder"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dave's Killer Bread",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "King's Hawaiian",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mission",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Daisy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Oikos",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Go-Gurt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jarlsberg",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gardein",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MorningStar Farms",
+      "aliases": ["morningstar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boca",
+      "aliases": ["boca burger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swanson",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bovril",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Weight Watchers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wagon Wheels",
+      "aliases": ["wagon wheel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sensations",
+      "aliases": ["walkers sensations"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dunkaroos",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "White Rabbit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lao Gan Ma",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wattie's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gü",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Eskimo Pie",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Little Bites",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Greggs",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trader Joe's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Joe & Seph's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rummo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yan Yan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Perfect Bar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Romney's",
+      "aliases": ["romneys kendal mint cake", "romney's mint cake", "romneys mint cake"],
+      "tier": "fattail",
+      "fact": "Its Kendal Mint Cake went to the top of Everest with the first climbers to reach it in 1953."
+    },
+    {
+      "display": "LU",
+      "aliases": [],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Kellanova",
+    "Ferrara",
+    "Grenade",
+    "Leibniz",
+    "Kewpie",
+    "Tilda",
+    "Batchelors",
+    "Princes",
+    "Bernard Matthews",
+    "Hartley's",
+    "Sun-Pat|sun pat",
+    "Jordans",
+    "Ready Brek",
+    "Popchips",
+    "Discos",
+    "Golden Wonder",
+    "Mr Porky",
+    "Transform-a-Snack",
+    "Carr's",
+    "Tuc",
+    "Gamesa",
+    "Sabritas",
+    "Barcel",
+    "Elma Chips",
+    "Koikeya",
+    "Morinaga",
+    "Kameda",
+    "Want Want",
+    "Orion|choco pie",
+    "Crown",
+    "MTR",
+    "Kurkure",
+    "Bikaji",
+    "Bugles",
+    "Combos",
+    "Herr's",
+    "Wise",
+    "Cape Cod",
+    "Zapp's",
+    "Old Dutch",
+    "Hawkins",
+    "Lorenz",
+    "Funny-Frisch",
+    "Chio",
+    "Estrella",
+    "OLW",
+    "Streets",
+    "Sanitarium",
+    "Allen's",
+    "Whittaker's",
+    "Manner",
+    "Loacker",
+    "Leckerli",
+    "Balocco",
+    "Mulino Bianco",
+    "Pavesi",
+    "Galbusera",
+    "Galbani",
+    "De Cecco",
+    "Rana",
+    "Mutti",
+    "Cirio",
+    "Filippo Berio",
+    "Sacla",
+    "Hunt's",
+    "Muir Glen",
+    "Amy's",
+    "Healthy Choice",
+    "Marie Callender's",
+    "Hungry-Man",
+    "Tombstone",
+    "Red Baron",
+    "Totino's",
+    "Iglo",
+    "Frosta",
+    "Bisquick",
+    "Reddi-wip",
+    "Organix",
+    "Ella's Kitchen",
+    "Cow & Gate",
+    "SMA",
+    "Silk",
+    "Stonyfield",
+    "Tillamook",
+    "Sargento",
+    "Pilgrim's Choice",
+    "Rachel's",
+    "Onken",
+    "Frubes",
+    "Elle & Vire",
+    "Cravendale",
+    "Utterly Butterly",
+    "Country Life",
+    "Saputo",
+    "Parmalat",
+    "Zott",
+    "Ehrmann",
+    "Bel",
+    "Valio",
+    "Fonterra",
+    "Mainland",
+    "Anlene",
+    "Biona",
+    "Meridian",
+    "Whole Earth",
+    "Pip & Nut|pip and nut",
+    "Eat Natural",
+    "Trek",
+    "Quest",
+    "RXBar",
+    "PowerBar",
+    "Fulfil",
+    "Barebells",
+    "Soylent",
+    "Proper|propercorn",
+    "Pop Secret",
+    "Good & Plenty",
+    "Sweetarts",
+    "Warheads",
+    "Push Pop",
+    "Fun Dip",
+    "Dum Dums",
+    "Whoppers",
+    "Raisinets",
+    "Mounds",
+    "100 Grand",
+    "PayDay",
+    "Oh Henry",
+    "Coffee Crisp",
+    "Big Turk",
+    "Cherry Ripe",
+    "Violet Crumble",
+    "Caramac",
+    "Picnic",
+    "Toffee Crisp",
+    "Drifter",
+    "Munchies",
+    "Matchmakers",
+    "Black Magic",
+    "Leonidas",
+    "Neuhaus",
+    "Valrhona",
+    "Cailler",
+    "Frey",
+    "Stollwerck",
+    "Wedel",
+    "Roshen",
+    "Alpenliebe",
+    "Perugina|baci",
+    "Venchi",
+    "Toffifee",
+    "Merci",
+    "Knoppers",
+    "Hanuta",
+    "Duplo",
+    "Yogurette",
+    "Mon Chéri",
+    "Osem|bamba",
+    "Bissli",
+    "Conagra",
+    "Golden Nuggets",
+    "Curiously Cinnamon",
+    "Krave",
+    "Maryland Cookies|maryland",
+    "Party Rings",
+    "Burton's",
+    "Super Noodles",
+    "Homepride",
+    "Blue Dragon",
+    "Amoy",
+    "Encona",
+    "Levi Roots|reggae reggae sauce|reggae reggae",
+    "Hebrew National",
+    "Boar's Head",
+    "Fray Bentos",
+    "Ginsters",
+    "Pukka|pukka pies",
+    "Mattessons",
+    "Gorton's",
+    "Banquet",
+    "Dreyer's|edy's",
+    "Solero",
+    "Calippo",
+    "Fab",
+    "Mackie's",
+    "Little Moons",
+    "Dentyne",
+    "Bazooka",
+    "Airwaves",
+    "5th Avenue",
+    "Krackle",
+    "Charleston Chew",
+    "Necco|necco wafers",
+    "Sno-Caps",
+    "Goobers",
+    "Topic",
+    "Ripple",
+    "Star Bar",
+    "Chomp",
+    "Walnut Whip",
+    "Refreshers",
+    "Bournville",
+    "Fruittella",
+    "Chewits",
+    "Black Jacks",
+    "Marabou",
+    "Fazer",
+    "Wasa",
+    "Twisties",
+    "Lucky Me!",
+    "Oishi",
+    "Jack 'n Jill",
+    "Patanjali",
+    "MDH",
+    "Ülker",
+    "Almarai",
+    "S&B",
+    "Hippeas",
+    "Pirate's Booty",
+    "PopCorners",
+    "Robertson's",
+    "Tiptree|wilkin and sons",
+    "Thomas'|thomas english muffins",
+    "Martin's",
+    "Siggi's",
+    "Leerdammer",
+    "Tofurky",
+    "Violife",
+    "Daiya",
+    "Cauldron",
+    "Heck",
+    "Mr Whippy",
+    "Primula",
+    "Rowse",
+    "Saxa",
+    "Pam",
+    "Border Biscuits|border",
+    "Nairn's",
+    "Scampi Fries",
+    "Chipsticks",
+    "Pork Farms",
+    "Orkla",
+    "Premier Foods",
+    "Grupo Nutresa",
+    "JBS",
+    "Cargill",
+    "Associated British Foods|abf",
+    "Greencore",
+    "Malt-O-Meal",
+    "Cream of Wheat",
+    "Tate's Bake Shop|tates",
+    "Stella D'oro",
+    "Mother's Cookies",
+    "Archway",
+    "Voortman",
+    "Dare",
+    "Lance",
+    "Tastykake",
+    "Drake's",
+    "Lawry's",
+    "Mrs. Dash",
+    "Tapatío",
+    "Texas Pete",
+    "Crystal",
+    "Marie Sharp's",
+    "Claussen",
+    "Mt. Olive",
+    "Haywards",
+    "Baxters",
+    "Crosse & Blackwell",
+    "Contadina",
+    "Ro-Tel",
+    "Zatarain's",
+    "Shake 'n Bake|shake and bake",
+    "Bar-S",
+    "Herta",
+    "Ye Olde Oak",
+    "Van de Kamp's",
+    "Mrs. Paul's",
+    "Alexia",
+    "Cascadian Farm",
+    "El Monterey",
+    "Marshmallow Fluff|fluff",
+    "Turkey Hill",
+    "Kasugai",
+    "Big League Chew",
+    "Bubblicious",
+    "Stimorol",
+    "Stride",
+    "Brach's",
+    "Whitman's",
+    "Zero",
+    "Zagnut",
+    "Clark Bar",
+    "Sky Bar",
+    "Abba-Zaba",
+    "Jakemans",
+    "Uncle Joe's Mint Balls|uncle joes",
+    "Katjes",
+    "Trolli",
+    "Malaco",
+    "Freia",
+    "Anthon Berg",
+    "Suchard",
+    "Ragusa",
+    "Novi",
+    "Droste",
+    "Verkade",
+    "Unox",
+    "Calvé",
+    "Conimex",
+    "Finn Crisp",
+    "Kalles",
+    "Abba",
+    "Felix",
+    "Kühne",
+    "Hengstenberg",
+    "Thomy",
+    "Boy Bawang",
+    "Monde Nissin",
+    "SkyFlakes",
+    "Datu Puti",
+    "Mang Tomas",
+    "Jufran",
+    "Khong Guan",
+    "Julie's",
+    "Munchy's",
+    "Bango",
+    "Indofood",
+    "SilverQueen",
+    "Beng-Beng",
+    "Lijjat",
+    "Balaji",
+    "Bingo!",
+    "Sunfeast",
+    "Aashirvaad",
+    "Mother Dairy",
+    "Kissan",
+    "Saffola",
+    "Gits",
+    "Simba",
+    "Mrs. Ball's|mrs balls chutney",
+    "All Gold",
+    "KOO",
+    "Bakers",
+    "Ouma",
+    "Jungle Oats",
+    "Red Rock Deli",
+    "Shapes",
+    "Tiny Teddy",
+    "MasterFoods",
+    "Bega",
+    "Golden Gaytime",
+    "Paddle Pop",
+    "Four'N Twenty",
+    "The Natural Confectionery Co|natural confectionery",
+    "Darrell Lea",
+    "Cobs",
+    "La Costeña",
+    "Herdez",
+    "Marinela|gansito",
+    "Vero",
+    "Pulparindo",
+    "De La Rosa",
+    "Duvalín",
+    "Carlos V",
+    "Arcor",
+    "Bon o Bon",
+    "Garoto",
+    "Bauducco",
+    "Sadia",
+    "Perdigão",
+    "Eti",
+    "Alyonka",
+    "Americana",
+    "Elite",
+    "Telma",
+    "Mizkan",
+    "House Foods",
+    "Bibigo|cj",
+    "Deliciously Ella",
+    "Boom Chicka Pop|angies",
+    "Terra Chips|terra",
+    "Late July",
+    "Siete",
+    "Munchos",
+    "Andy Capp's|andy capps hot fries",
+    "Gardetto's",
+    "Corn Nuts",
+    "David Seeds|david sunflower seeds",
+    "Nocciolata",
+    "Guerrero",
+    "Ortega",
+    "Borden",
+    "Horizon",
+    "Noosa",
+    "Liberté",
+    "The Collective",
+    "Castello",
+    "Saint Agur",
+    "Port Salut",
+    "Lightlife",
+    "Vivera",
+    "Miyoko's",
+    "Just Egg|eat just",
+    "Tony Chachere's",
+    "Walden Farms",
+    "Kodiak Cakes|kodiak",
+    "Magic Spoon",
+    "Lesser Evil",
+    "Poppables",
+    "Bare Snacks",
+    "Sahale",
+    "Mary's Gone Crackers",
+    "Simple Mills",
+    "Peanut Chews",
+    "Cella's",
+    "Charms",
+    "Blow Pop",
+    "Bit-O-Honey",
+    "Mary Jane",
+    "Pixy Stix",
+    "Runts",
+    "Gobstopper|everlasting gobstoppers",
+    "Bottle Caps",
+    "Mamba",
+    "Chiclets",
+    "Eclipse"
+  ],
+  "ambiguous": [],
+  "notes": "Open list. Well known makers (Mondelez, Unilever, Ferrero) count, as do product brands. NEAR_NEIGHBOURS warnings are distinct real brands. Jackpot fact: https://en.wikipedia.org/wiki/Kendal_Mint_Cake and https://www.countrylife.co.uk/food-drink/how-kendal-mint-cake-conquered-the-world-and-mount-everest."
+}

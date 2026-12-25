@@ -1,0 +1,930 @@
+{
+  "id": "chart-type",
+  "slot": 4,
+  "text": "Name a type of chart or graph.",
+  "label": "Chart type",
+  "category": "Charts",
+  "scope": "Any chart, graph, plot or diagram from business, science, trading or everyday use.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 100,
+  "strip": {
+    "prefix": [],
+    "suffix": ["chart", "charts", "graph", "graphs", "plot", "plots", "diagram", "diagrams"]
+  },
+  "sources": [
+    "https://dev.to/jscharting/50-chart-types-for-data-visualization-explained-1f5g",
+    "https://www.tableau.com/data-insights/reference-library/visual-analytics/charts"
+  ],
+  "answers": [
+    {
+      "display": "Bar chart",
+      "aliases": ["bar", "bars", "horizontal bar chart"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pie chart",
+      "aliases": ["pie", "circle graph", "circle chart", "circle"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Line chart",
+      "aliases": ["line", "lines", "line graph", "multi line", "double line graph", "stacked line"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Scatter plot",
+      "aliases": [
+        "scatter",
+        "scatterplot",
+        "scattergram",
+        "scattergraph",
+        "scatter diagram",
+        "xy",
+        "x y plot",
+        "xy scatter"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Histogram",
+      "aliases": ["histo", "histograph"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Candlestick chart",
+      "aliases": ["candlestick", "candle", "candles", "japanese candlestick"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Column chart",
+      "aliases": ["column", "vertical bar chart"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Heat map",
+      "aliases": ["heatmap", "heat"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Box plot",
+      "aliases": [
+        "box and whisker",
+        "box and whisker plot",
+        "box",
+        "box-and-whiskers",
+        "whisker",
+        "boxplot",
+        "box whisker"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Gantt chart",
+      "aliases": ["gantt"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Venn diagram",
+      "aliases": ["venn"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Area chart",
+      "aliases": ["area", "mountain chart", "mountain"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bubble chart",
+      "aliases": ["bubble", "packed bubble"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Doughnut chart",
+      "aliases": ["donut", "doughnut", "donut chart", "ring chart"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Flowchart",
+      "aliases": ["flow", "flow chart", "process chart", "process flow", "process"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pictogram",
+      "aliases": ["pictograph", "picture graph", "picture", "icon chart", "icon array", "isotype", "pictorial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Radar chart",
+      "aliases": ["radar", "spider", "spider chart", "web chart", "star chart", "spider web", "spiderweb", "star"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tree map",
+      "aliases": ["treemap", "tree mapping"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Organisation chart",
+      "aliases": [
+        "org chart",
+        "org",
+        "organizational",
+        "organisational",
+        "organisation",
+        "organization chart",
+        "organogram",
+        "organigram",
+        "hierarchy",
+        "organisational structure",
+        "organizational structure",
+        "organisation structure"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stacked bar chart",
+      "aliases": ["stacked bar", "stacked", "stacked column", "stacked column chart"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pareto chart",
+      "aliases": ["pareto"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Waterfall chart",
+      "aliases": ["waterfall", "bridge chart", "cascade chart"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Funnel chart",
+      "aliases": ["funnel", "sales funnel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tree diagram",
+      "aliases": ["tree", "probability tree", "decision tree"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tally chart",
+      "aliases": ["tally", "tally marks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dot plot",
+      "aliases": ["dot", "dots", "strip plot", "stripplot"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stem-and-leaf plot",
+      "aliases": ["stem and leaf", "stem leaf", "stemplot", "stem"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Violin plot",
+      "aliases": ["violin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sankey diagram",
+      "aliases": ["sankey", "alluvial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Map",
+      "aliases": ["geographic map", "geographical map", "cartographic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Timeline",
+      "aliases": ["time line", "chronology"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gauge chart",
+      "aliases": ["gauge", "speedometer", "dial", "dial chart", "bullet gauge"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Combo chart",
+      "aliases": ["combo", "combination", "combination chart", "mixed chart", "bar and line chart"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stock chart",
+      "aliases": [
+        "ohlc",
+        "ohlc chart",
+        "open high low close",
+        "high low close",
+        "hlc",
+        "stock",
+        "price chart",
+        "stock market",
+        "share price"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mind map",
+      "aliases": ["mindmap", "spidergram", "brainstorm", "concept map"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Grouped bar chart",
+      "aliases": [
+        "clustered bar",
+        "clustered column",
+        "grouped",
+        "grouped bar",
+        "double bar",
+        "double bar graph",
+        "clustered",
+        "side by side bar",
+        "multiple bar chart"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Network graph",
+      "aliases": ["network", "node link", "network diagram", "node graph", "node-link diagram"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bell curve",
+      "aliases": ["normal distribution", "normal", "normal curve", "bell", "distribution", "gaussian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Word cloud",
+      "aliases": ["wordcloud", "tag cloud"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sunburst chart",
+      "aliases": ["sunburst", "multilevel pie", "multi-level pie"],
+      "tier": "offindex"
+    },
+    {
+      "display": "3D chart",
+      "aliases": ["3d", "3d bar chart", "3d plot", "three dimensional"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Table",
+      "aliases": ["data table", "tables"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Renko chart",
+      "aliases": ["renko"],
+      "tier": "edge"
+    },
+    {
+      "display": "Choropleth map",
+      "aliases": ["choropleth", "filled map", "shaded map"],
+      "tier": "edge"
+    },
+    {
+      "display": "Point and figure",
+      "aliases": ["point & figure", "p&f", "pnf", "point figure"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heikin-Ashi chart",
+      "aliases": ["heikin ashi", "heiken ashi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tick chart",
+      "aliases": ["tick", "ticks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bullet chart",
+      "aliases": ["bullet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sparkline",
+      "aliases": ["sparklines", "spark line"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marimekko chart",
+      "aliases": ["marimekko", "mekko", "mosaic", "mosaic plot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Slope chart",
+      "aliases": ["slope", "slopegraph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Step chart",
+      "aliases": ["step", "step line", "stair step", "stair"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lollipop chart",
+      "aliases": ["lollipop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dumbbell chart",
+      "aliases": ["dumbbell", "connected dot plot", "dna chart", "barbell"],
+      "tier": "edge"
+    },
+    {
+      "display": "Population pyramid",
+      "aliases": ["pyramid", "age pyramid", "pyramid chart", "age sex pyramid"],
+      "tier": "edge"
+    },
+    {
+      "display": "Polar area chart",
+      "aliases": ["coxcomb", "rose", "nightingale rose", "polar area", "rose diagram", "nightingale", "rose chart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Contour plot",
+      "aliases": ["contour", "contour map", "isoline", "topographic map", "contour line", "topographic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Surface plot",
+      "aliases": ["surface", "3d surface", "surface graph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Density plot",
+      "aliases": ["density", "kde", "kernel density", "kernel density plot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cumulative frequency graph",
+      "aliases": ["ogive", "cumulative", "cumulative frequency", "cdf", "cumulative distribution"],
+      "tier": "edge"
+    },
+    {
+      "display": "Q-Q plot",
+      "aliases": ["qq", "quantile quantile", "quantile-quantile", "normal probability plot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Control chart",
+      "aliases": ["control", "shewhart", "shewhart chart", "spc chart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Error bar chart",
+      "aliases": ["error bars", "error bar", "confidence interval plot", "confidence interval"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stacked area chart",
+      "aliases": ["stacked area", "100 percent stacked area"],
+      "tier": "edge"
+    },
+    {
+      "display": "Streamgraph",
+      "aliases": ["stream", "stream graph", "theme river", "themeriver"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chord diagram",
+      "aliases": ["chord"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fishbone diagram",
+      "aliases": ["fishbone", "ishikawa", "cause and effect", "ishikawa diagram", "cause and effect diagram"],
+      "tier": "edge"
+    },
+    {
+      "display": "Entity relationship diagram",
+      "aliases": ["er diagram", "erd", "er", "entity relationship"],
+      "tier": "edge"
+    },
+    {
+      "display": "UML diagram",
+      "aliases": ["uml", "class diagram", "sequence diagram"],
+      "tier": "edge"
+    },
+    {
+      "display": "PERT chart",
+      "aliases": ["pert"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swimlane diagram",
+      "aliases": ["swimlane", "swim lane", "cross functional flowchart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Correlation matrix",
+      "aliases": ["correlogram", "correlation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pair plot",
+      "aliases": ["pairs plot", "scatter matrix", "scatterplot matrix", "splom", "pair"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parallel coordinates",
+      "aliases": ["parallel coordinate", "parallel coordinates plot", "parallel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Waffle chart",
+      "aliases": ["waffle", "square pie", "unit chart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Volume chart",
+      "aliases": ["volume", "volume bars"],
+      "tier": "edge"
+    },
+    {
+      "display": "Volume profile",
+      "aliases": ["market profile", "tpo", "volume by price"],
+      "tier": "edge"
+    },
+    {
+      "display": "Range bar chart",
+      "aliases": ["range bar", "range bars", "range chart", "range"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bar-line graph",
+      "aliases": ["bar-line"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dendrogram",
+      "aliases": ["cluster tree", "phylogenetic tree", "cladogram", "hierarchical tree", "hierarchical"],
+      "tier": "edge"
+    },
+    {
+      "display": "Family tree",
+      "aliases": ["genealogy", "pedigree chart", "pedigree"],
+      "tier": "edge"
+    },
+    {
+      "display": "Circuit diagram",
+      "aliases": ["circuit", "wiring diagram", "wiring", "schematic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Phase diagram",
+      "aliases": ["phase"],
+      "tier": "edge"
+    },
+    {
+      "display": "Function graph",
+      "aliases": [
+        "function",
+        "parabola",
+        "equation graph",
+        "linear",
+        "linear graph",
+        "quadratic graph",
+        "quadratic",
+        "exponential",
+        "exponential graph",
+        "sine wave",
+        "sine graph",
+        "coordinate graph",
+        "coordinate",
+        "cartesian graph",
+        "cartesian",
+        "curve",
+        "curve chart",
+        "cosine",
+        "sine"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Logarithmic chart",
+      "aliases": ["log", "logarithmic", "semi-log", "log-log", "log scale", "semi log", "log log"],
+      "tier": "edge"
+    },
+    {
+      "display": "Radial bar chart",
+      "aliases": ["radial bar", "circular bar", "radial", "circular bar chart", "radial column"],
+      "tier": "edge"
+    },
+    {
+      "display": "Time series plot",
+      "aliases": ["time series", "time"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dual-axis chart",
+      "aliases": ["dual axis", "double axis", "secondary axis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diverging bar chart",
+      "aliases": ["diverging", "diverging bar", "butterfly chart", "tornado", "tornado chart", "butterfly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Burndown chart",
+      "aliases": ["burndown", "burn down"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kanban board",
+      "aliases": ["kanban"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seating chart",
+      "aliases": ["seating"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eye chart",
+      "aliases": ["eye", "snellen", "snellen chart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Birth chart",
+      "aliases": [
+        "astrology chart",
+        "natal",
+        "natal chart",
+        "birth",
+        "zodiac",
+        "horoscope",
+        "astrological chart",
+        "astrology"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Reward chart",
+      "aliases": [
+        "star reward chart",
+        "behaviour chart",
+        "chore",
+        "chore chart",
+        "behavior chart",
+        "sticker chart",
+        "reward"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Growth chart",
+      "aliases": ["growth", "height chart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flip chart",
+      "aliases": ["flipchart", "flip"],
+      "tier": "edge"
+    },
+    {
+      "display": "T-chart",
+      "aliases": ["t", "two column chart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Punnett square",
+      "aliases": ["punnett", "punnet square"],
+      "tier": "edge"
+    },
+    {
+      "display": "Football field chart",
+      "aliases": ["football field", "valuation football field"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yield curve",
+      "aliases": ["yield"],
+      "tier": "edge"
+    },
+    {
+      "display": "Payoff diagram",
+      "aliases": ["payoff", "pay-off", "profit and loss diagram", "profit loss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Supply and demand curve",
+      "aliases": ["supply and demand", "demand curve", "supply curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Break-even chart",
+      "aliases": ["break even", "breakeven"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hockey stick graph",
+      "aliases": ["hockey stick"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dot density map",
+      "aliases": ["dot map", "dot density", "dot distribution map"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cartogram",
+      "aliases": ["cartograms", "area cartogram"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bubble map",
+      "aliases": ["symbol map", "proportional symbol", "proportional symbol map"],
+      "tier": "edge"
+    },
+    {
+      "display": "Line of best fit",
+      "aliases": ["regression", "regression plot", "trend line", "trendline", "trend"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frequency table",
+      "tier": "edge"
+    },
+    {
+      "display": "Cycle diagram",
+      "aliases": ["cycle", "life cycle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infographic",
+      "aliases": ["infographics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Percentage bar chart",
+      "aliases": ["percentage bar", "percentage", "percent bar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Weather map",
+      "aliases": ["weather", "weather chart", "isobar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Periodic table",
+      "aliases": ["periodic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Music chart",
+      "aliases": ["music", "top 40", "billboard"],
+      "tier": "edge"
+    },
+    {
+      "display": "Color chart",
+      "aliases": ["colour chart", "color", "colour", "color wheel", "colour wheel", "paint chart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multiplication chart",
+      "aliases": ["multiplication", "times table", "multiplication table", "times tables"],
+      "tier": "edge"
+    },
+    {
+      "display": "Size chart",
+      "aliases": ["sizing", "size"],
+      "tier": "edge"
+    },
+    {
+      "display": "Electrocardiogram",
+      "aliases": ["ecg", "ekg"],
+      "tier": "edge"
+    },
+    {
+      "display": "SWOT diagram",
+      "aliases": ["swot", "swot analysis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Distance-time graph",
+      "aliases": ["distance time", "speed time", "velocity time", "velocity-time graph", "motion graph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Food chain diagram",
+      "aliases": ["food web", "food chain"],
+      "tier": "edge"
+    },
+    {
+      "display": "Number line",
+      "tier": "edge"
+    },
+    {
+      "display": "Conversion chart",
+      "aliases": ["conversion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frequency polygon",
+      "aliases": ["frequency", "polygon", "frequency chart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pivot chart",
+      "aliases": ["pivot", "pivot table"],
+      "tier": "edge"
+    },
+    {
+      "display": "Food pyramid",
+      "tier": "edge"
+    },
+    {
+      "display": "Progress chart",
+      "aliases": ["progress", "progress bar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Roadmap",
+      "aliases": ["road map"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tide chart",
+      "aliases": ["tide", "tides"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anatomy chart",
+      "aliases": ["anatomy", "body", "human body", "anatomical"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tournament bracket",
+      "aliases": ["bracket", "brackets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Star map",
+      "aliases": ["star map chart", "constellation", "constellation map"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chernoff faces",
+      "aliases": ["chernoff", "chernoff face"],
+      "tier": "fattail",
+      "fact": "This chart draws every row of data as a cartoon face, so a big nose might mean high costs."
+    }
+  ],
+  "tail": [
+    "Kagi chart|kagi",
+    "KWL chart|kwl",
+    "Ternary plot|ternary|triangle plot|triangular|triplot",
+    "ROC curve|roc",
+    "Residual plot|residual|residuals",
+    "Bode plot|bode",
+    "Scree plot|scree",
+    "Block diagram|block",
+    "Polar plot|polar",
+    "Three line break|line break|three-line break|3 line break",
+    "Ridgeline plot|ridgeline|joyplot|joy plot|ridge",
+    "Beeswarm plot|beeswarm|bee swarm|swarm|swarm plot",
+    "Hexbin plot|hexbin|hexagonal bin|hex bin",
+    "Horizon chart|horizon",
+    "Bump chart|bump|ranking chart",
+    "Candlevolume|candle volume",
+    "Equivolume chart|equivolume",
+    "Fan chart|fan",
+    "Calendar heat map|calendar|calendar chart",
+    "Icicle chart|icicle|partition chart",
+    "Circle packing|circle pack|packed circles|circular packing",
+    "Arc diagram|arc",
+    "Euler diagram|euler",
+    "Hasse diagram|hasse",
+    "Voronoi diagram|voronoi",
+    "Argand diagram|argand",
+    "Feynman diagram|feynman",
+    "Hertzsprung-Russell diagram|hertzsprung russell|hr diagram|h-r diagram",
+    "Free body diagram|free body|force diagram",
+    "Ladder diagram|ladder",
+    "State diagram|state|state machine diagram|state transition",
+    "Data flow diagram|dfd|data flow",
+    "Use case diagram|use case",
+    "Nassi-Shneiderman diagram|nassi shneiderman|structogram",
+    "Letter-value plot|boxen|boxen plot|letter-value",
+    "Raincloud plot|raincloud",
+    "Rug plot|rug",
+    "Forest plot|forest|meta-analysis plot",
+    "Funnel plot",
+    "Volcano plot|volcano",
+    "Manhattan plot|manhattan",
+    "Bland-Altman plot|bland altman|difference plot",
+    "Kaplan-Meier curve|kaplan meier|survival curve|survival|survival plot",
+    "Lorenz curve|lorenz",
+    "Nyquist plot|nyquist",
+    "Smith chart|smith",
+    "Root locus|root locus plot",
+    "Phase portrait|phase plane|phase space",
+    "Recurrence plot|recurrence",
+    "Lag plot|lag",
+    "Autocorrelation plot|acf plot|acf|autocorrelation|pacf",
+    "Biplot|pca plot|pca",
+    "Andrews plot|andrews|andrews curve",
+    "Quiver plot|quiver|vector field|vector|vector plot|slope field|direction field",
+    "Streamline plot|streamline",
+    "Wind rose|wind",
+    "Climograph|climate graph|climate|climatograph|climagraph|rainfall",
+    "Hydrograph|storm hydrograph|flood hydrograph",
+    "Nomogram|nomograph|alignment chart|alignment",
+    "Stiff diagram|stiff",
+    "Piper diagram|piper",
+    "Spectrogram|sonogram",
+    "Periodogram|power spectrum|spectrum",
+    "Seismogram|seismograph",
+    "Barcode plot|warming stripes|climate stripes|stripes|barcode",
+    "Variwide chart|variwide|variable width bar|variable width column",
+    "Spineplot|spine",
+    "Span chart|floating bar|floating bar chart|column range|floating|span",
+    "Spiral plot|spiral|spiral timeline",
+    "Connected scatter plot|connected scatter|connected scatterplot",
+    "Quadrant chart|quadrant|magic quadrant|four quadrant|2x2 matrix|bcg matrix|matrix|matrix chart|matrix diagram",
+    "Affinity diagram|affinity",
+    "Value stream map|value stream|vsm",
+    "Customer journey map|journey map|customer journey",
+    "Tape diagram|bar model|tape",
+    "Isometric diagram|isometric",
+    "Ramachandran plot|ramachandran",
+    "Pourbaix diagram|pourbaix",
+    "Sector rotation graph|relative rotation graph|rrg",
+    "Hollow candle chart|hollow candles|hollow candle",
+    "Footprint chart|footprint|order flow chart",
+    "Depth chart|depth|market depth",
+    "Seasonality chart|seasonality|seasonal",
+    "Volatility surface plot|volatility surface|volatility smile",
+    "Efficient frontier plot|efficient frontier",
+    "Drawdown chart|drawdown|underwater|underwater chart",
+    "Fed dot plot",
+    "Decision matrix|pugh matrix",
+    "RACI chart|raci",
+    "Ringelmann chart|ringelmann",
+    "P-P plot|pp|probability-probability",
+    "Run chart|run",
+    "Burnup chart|burnup|burn-up|burn up",
+    "Anchor chart|anchor",
+    "Nautical chart|nautical|sea chart|marine chart|navigation",
+    "Flame graph|flame",
+    "Carroll diagram|carroll",
+    "Spaghetti plot|spaghetti",
+    "Floor plan|floorplan",
+    "Truth table",
+    "Logic gate diagram|logic gate|logic|logic diagram",
+    "Ray diagram|ray",
+    "Lewis structure|lewis|lewis dot|lewis dot structure",
+    "Orbital diagram|orbital",
+    "Energy level diagram|energy level|energy",
+    "Titration curve|titration",
+    "Moon phase chart|moon|moon phase|moon phases|lunar",
+    "BMI chart|bmi|weight",
+    "Pain chart|pain|pain scale",
+    "Dichotomous key",
+    "Two-way table|contingency table",
+    "Moody chart|moody",
+    "Cobweb plot|cobweb",
+    "Bifurcation diagram|bifurcation",
+    "Penrose diagram|penrose",
+    "Spacetime diagram|spacetime|minkowski",
+    "Causal loop diagram|causal loop",
+    "Harvey balls|harvey ball",
+    "Parliament chart|parliament|hemicycle",
+    "Win-loss chart|win loss|win/loss",
+    "Tile grid map|tile grid|hex map|hexagon map",
+    "Elevation profile|elevation",
+    "Baseline chart|baseline",
+    "Site map|sitemap",
+    "Pie of pie|bar of pie",
+    "Semicircle chart|half pie|semi circle|semicircle|half doughnut|half donut",
+    "Proportional area chart|proportional area",
+    "Word tree",
+    "Spline chart|spline",
+    "Work breakdown structure|wbs",
+    "Critical path diagram|critical path",
+    "Activity diagram|activity",
+    "Learning curve|learning|loss curve",
+    "Calibration plot|calibration",
+    "Lift chart|lift",
+    "Precision-recall curve|precision recall",
+    "P-V diagram|pressure volume|pv",
+    "Skew-T diagram|skew-t",
+    "Piping and instrumentation diagram|p&id",
+    "Bar chart race|bar race|racing bar",
+    "Circle of fifths",
+    "Guitar chord chart|guitar chord|guitar",
+    "Karyotype",
+    "Y-chart",
+    "Target diagram|target|bullseye"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by presence in chart menus and school lessons. Everyday charts (eye, seating, birth) count because players say them. Fat tail sources: https://utstat.toronto.edu/reid/research/chernoff2018.pdf and https://en.wikipedia.org/wiki/Chernoff_face Near neighbours in the check are all real, separate names. The Edge tier may run slightly over its band because plain words stay out of the Dark Pool."
+}

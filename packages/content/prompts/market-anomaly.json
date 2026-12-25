@@ -1,0 +1,634 @@
+{
+  "id": "market-anomaly",
+  "slot": 4,
+  "text": "Name a market effect, anomaly or seasonal pattern.",
+  "label": "Market effect",
+  "category": "Markets",
+  "scope": "A market effect, anomaly, calendar pattern or folk indicator. \"Effect\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 65,
+  "strip": {
+    "prefix": [],
+    "suffix": ["effect", "anomaly"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mispricing",
+    "https://www.ifo.de/DocDL/cesifo1_wp4409.pdf",
+    "https://ideas.repec.org/r/bla/jfinan/v42y1987i5p1385-87.html"
+  ],
+  "answers": [
+    {
+      "display": "January effect",
+      "aliases": ["january"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Santa Claus rally",
+      "aliases": [
+        "santa rally",
+        "santa effect",
+        "christmas rally",
+        "christmas effect",
+        "santa",
+        "santa claus",
+        "christmas",
+        "december effect",
+        "december",
+        "year end rally",
+        "end of year rally"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sell in May and go away",
+      "aliases": [
+        "sell in may",
+        "halloween",
+        "halloween effect",
+        "halloween indicator",
+        "may effect",
+        "best six months",
+        "sell in may and come back in november",
+        "winter effect"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Momentum",
+      "aliases": ["momentum effect", "momentum anomaly", "momentum factor"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Weekend effect",
+      "aliases": [
+        "monday effect",
+        "day of the week effect",
+        "blue monday",
+        "monday",
+        "tuesday effect",
+        "wednesday effect",
+        "thursday effect",
+        "monday morning effect"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Size effect",
+      "aliases": [
+        "small firm effect",
+        "small cap effect",
+        "small cap",
+        "small firm",
+        "small caps",
+        "size premium",
+        "size factor",
+        "small cap premium",
+        "size"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Value effect",
+      "aliases": ["value premium", "value anomaly", "value factor", "book to market effect", "book to market", "value"],
+      "tier": "crowded"
+    },
+    {
+      "display": "September effect",
+      "aliases": ["september slump", "september"],
+      "tier": "crowded"
+    },
+    {
+      "display": "October effect",
+      "aliases": ["mark twain effect", "october"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Turn of the month effect",
+      "aliases": ["turn of the month", "turn of month", "month end effect", "month end rebalancing", "payday effect"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Turn of the year effect",
+      "aliases": ["turn of the year"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Holiday effect",
+      "aliases": ["pre holiday effect", "thanksgiving effect", "thanksgiving rally", "easter effect", "thanksgiving"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Post-earnings announcement drift",
+      "aliases": [
+        "pead",
+        "earnings drift",
+        "post earnings drift",
+        "sluggish price adjustment",
+        "price drift",
+        "post announcement drift",
+        "earnings surprise",
+        "earnings effect",
+        "earnings surprise effect"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Herding",
+      "aliases": ["herd behaviour", "herd behavior", "herd mentality", "bandwagon effect"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mean reversion",
+      "aliases": ["reversion to the mean"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Long-term reversal",
+      "aliases": ["long run reversal", "reversal", "reversal effect", "winner loser effect"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Short-term reversal",
+      "aliases": ["short run reversal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Low volatility anomaly",
+      "aliases": [
+        "low volatility",
+        "low vol",
+        "low vol anomaly",
+        "low volatility effect",
+        "low beta anomaly",
+        "low beta",
+        "betting against beta",
+        "Beta anomaly",
+        "low risk anomaly",
+        "volatility effect"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Disposition effect",
+      "aliases": ["disposition"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Super Bowl indicator",
+      "aliases": ["super bowl", "super bowl effect", "super bowl theory"],
+      "tier": "offindex"
+    },
+    {
+      "display": "January barometer",
+      "aliases": [
+        "as january goes so goes the year",
+        "january barometer effect",
+        "first five days",
+        "first five days of january"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Presidential election cycle",
+      "aliases": ["presidential cycle", "election cycle", "election cycle theory"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Summer doldrums",
+      "aliases": ["summer slump", "summer lull", "summer effect", "summer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Overreaction",
+      "aliases": ["overreaction effect", "overreaction hypothesis"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Underreaction",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "IPO underpricing",
+      "aliases": ["underpricing", "ipo pop"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Index effect",
+      "aliases": [
+        "index inclusion effect",
+        "index inclusion",
+        "index rebalancing",
+        "index rebalancing effect",
+        "s&p 500 inclusion",
+        "s&p effect",
+        "russell reconstitution",
+        "russell effect"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Equity premium puzzle",
+      "aliases": ["equity premium", "equity risk premium", "equity risk premium puzzle"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Home bias",
+      "aliases": ["home country bias"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dead cat bounce",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Window dressing",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tax-loss selling",
+      "aliases": ["tax loss harvesting", "tax selling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bubble",
+      "aliases": ["bubbles", "speculative bubble"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Carry",
+      "aliases": [
+        "carry trade",
+        "carry anomaly",
+        "forward premium puzzle",
+        "forward premium anomaly",
+        "forward discount puzzle"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quality",
+      "aliases": [
+        "quality factor",
+        "quality premium",
+        "quality minus junk",
+        "profitability",
+        "profitability anomaly",
+        "profitability factor",
+        "Gross profitability premium"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Accruals anomaly",
+      "aliases": ["accrual anomaly", "accruals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Asset growth anomaly",
+      "aliases": ["investment effect", "asset growth", "investment factor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liquidity premium",
+      "aliases": ["illiquidity premium", "liquidity effect", "illiquidity effect", "liquidity", "illiquidity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Neglected firm effect",
+      "aliases": ["neglected firm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Low P/E effect",
+      "aliases": ["low pe effect", "low pe", "pe effect"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dividend yield effect",
+      "aliases": ["dogs of the dow", "dividend effect", "high dividend yield"],
+      "tier": "edge"
+    },
+    {
+      "display": "Closed-end fund puzzle",
+      "aliases": ["closed end fund discount"],
+      "tier": "edge"
+    },
+    {
+      "display": "Volatility clustering",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Volatility smile",
+      "aliases": ["volatility skew", "smile"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leverage effect",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Volatility risk premium",
+      "aliases": ["variance risk premium"],
+      "tier": "edge"
+    },
+    {
+      "display": "Triple witching",
+      "aliases": ["witching hour", "quadruple witching", "witching", "options expiry effect", "expiration effect"],
+      "tier": "edge"
+    },
+    {
+      "display": "Max pain",
+      "aliases": ["pinning", "pin risk effect", "stock pinning", "gamma pinning", "option pinning"],
+      "tier": "edge"
+    },
+    {
+      "display": "Friday rally",
+      "aliases": ["friday effect", "friday"],
+      "tier": "edge"
+    },
+    {
+      "display": "Overnight effect",
+      "aliases": ["overnight return anomaly", "overnight drift", "night effect"],
+      "tier": "edge"
+    },
+    {
+      "display": "52-week high effect",
+      "aliases": ["52 week high"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buyback anomaly",
+      "aliases": ["buyback drift", "repurchase anomaly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Idiosyncratic volatility puzzle",
+      "aliases": ["idiosyncratic volatility", "ivol puzzle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lottery stock effect",
+      "aliases": ["lottery effect", "max effect", "lottery stocks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Winner's curse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Announcement premium",
+      "aliases": ["earnings announcement premium", "earnings announcement", "earnings announcement effect"],
+      "tier": "edge"
+    },
+    {
+      "display": "FOMC drift",
+      "aliases": ["pre fomc drift", "pre fomc announcement drift", "fed drift"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sunshine effect",
+      "aliases": ["weather effect", "rain effect", "weather"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lunar effect",
+      "aliases": ["moon phase effect", "full moon effect", "lunar cycle", "full moon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seasonal affective disorder effect",
+      "aliases": ["sad effect"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hemline index",
+      "aliases": ["hemline", "hem line index", "hemline theory", "skirt length theory"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kondratiev wave",
+      "aliases": ["kondratieff wave", "k wave"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rosh Hashanah effect",
+      "aliases": ["sell rosh hashanah buy yom kippur", "yom kippur effect", "yom kippur", "sell rosh hashanah"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ramadan effect",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chinese New Year effect",
+      "aliases": ["lunar new year effect"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diwali effect",
+      "aliases": ["muhurat trading", "diwali rally"],
+      "tier": "edge"
+    },
+    {
+      "display": "Short squeeze",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Limits to arbitrage",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Calendar effect",
+      "aliases": ["seasonality", "calendar anomaly", "seasonal effect", "commodity seasonality"],
+      "tier": "edge"
+    },
+    {
+      "display": "Friday the 13th",
+      "aliases": ["friday the thirteenth", "friday 13th", "friday 13", "friday 13th effect", "friday the 13th effect"],
+      "tier": "fattail",
+      "fact": "A 1987 study of stock returns on this date was titled like a horror sequel: Part VII."
+    },
+    {
+      "display": "Black swan",
+      "aliases": ["black swan event"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bear market rally",
+      "aliases": ["relief rally", "sucker rally"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Panic selling",
+      "aliases": ["panic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FOMO",
+      "aliases": ["fear of missing out"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loss aversion",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wealth effect",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Insider trading effect",
+      "aliases": ["insider buying", "insider trading anomaly", "insider trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bitcoin halving cycle",
+      "aliases": ["bitcoin halving", "halving cycle", "four year cycle", "bitcoin cycle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Volatility crush",
+      "aliases": ["iv crush", "vol crush"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yield curve inversion",
+      "aliases": ["inverted yield curve", "yield curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Big Mac index",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Summer rally",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Anchoring",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bull trap or bear trap",
+      "aliases": ["bear trap", "bull trap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Overconfidence",
+      "aliases": ["overconfidence bias"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turnaround Tuesday",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Meme stock effect",
+      "aliases": ["meme stocks", "meme stock", "meme stock rally"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Other January effect",
+    "Half-month effect",
+    "Hour-of-the-day effect|time of day effect|power hour",
+    "Same-month seasonality|return seasonality",
+    "Sporting sentiment effect|world cup effect|football effect|soccer effect|olympics effect|olympic effect|world cup",
+    "Skyscraper index|skyscraper curse|skyscraper indicator",
+    "Lipstick index|lipstick|lipstick effect",
+    "Aspirin count theory",
+    "Men's underwear index|underwear index",
+    "Magazine cover indicator|magazine cover effect|magazine indicator",
+    "Boston snow indicator",
+    "Friday news dumping|friday announcement effect",
+    "Industry momentum|sector momentum",
+    "Time-series momentum|trend following|trend effect",
+    "Residual momentum",
+    "Earnings momentum",
+    "Distress puzzle|distress anomaly|financial distress puzzle",
+    "External financing anomaly",
+    "Seasoned equity offering drift|seo drift",
+    "Merger arbitrage premium|merger arbitrage|m&a announcement effect",
+    "Spin-off effect|spinoff anomaly|spin off effect",
+    "Attention effect|limited attention",
+    "Ticker effect|name effect|alphabet effect",
+    "Round number effect|round numbers",
+    "Nominal price illusion|low price effect|penny stock effect",
+    "Election day effect",
+    "Twin shares puzzle|siamese twins|dual listed company mispricing|dual listing puzzle",
+    "Fat tails|fat tail|leptokurtosis",
+    "Term premium",
+    "Intraday U-shape|u shape|volatility u shape|intraday seasonality|lunch effect|lunchtime effect|midday lull",
+    "Stock split effect|stock split anomaly|split drift",
+    "Net issuance anomaly|share issuance anomaly",
+    "Decennial cycle|decennial pattern|year ending in five",
+    "Momentum crash|momentum crashes",
+    "Flash crash",
+    "Gamma squeeze",
+    "Greater fool|greater fool theory",
+    "Reflexivity",
+    "Tax day effect",
+    "IPO long-run underperformance|long run ipo underperformance|ipo underperformance",
+    "Daylight saving effect|daylight saving anomaly",
+    "Uptober",
+    "Kimchi premium",
+    "Altseason",
+    "Cramer effect|inverse cramer",
+    "Swimsuit issue indicator|swimsuit indicator|sports illustrated indicator|sports illustrated",
+    "Hindenburg omen",
+    "Cardboard box index",
+    "Champagne index|champagne indicator",
+    "Waffle House index",
+    "Endowment effect",
+    "Ostrich effect",
+    "Quarter-end effect|quarter end|quarter end rebalancing|end of quarter rebalancing",
+    "Volatility drag",
+    "Roll yield",
+    "Analyst dispersion anomaly|analyst forecast dispersion|dispersion anomaly",
+    "Analyst revision effect|analyst revision|revision momentum|analyst revisions",
+    "Short interest effect|short interest anomaly|short interest",
+    "Value Line enigma|value line",
+    "Lead-lag effect|lead lag",
+    "Gap fill|opening gap|gap",
+    "Crowding|crowded trade",
+    "Ex-dividend effect|ex dividend|ex dividend day effect|dividend capture",
+    "Dividend month premium|dividend month",
+    "Dividend puzzle",
+    "Excess volatility puzzle|excess volatility",
+    "Risk-free rate puzzle",
+    "Sin stock premium|sin stocks|sin stock",
+    "Greenium|green premium",
+    "Conglomerate discount|diversification discount|holding company discount",
+    "On-the-run premium|on the run|on the run off the run",
+    "Covered interest parity deviation|cip deviation|cross currency basis",
+    "Negative swap spread|negative swap spreads",
+    "R&D anomaly|r&d effect|research and development effect",
+    "Vanna rally|vanna",
+    "Butter in Bangladesh|bangladesh butter|butter production",
+    "Sunspot effect|sunspots|sunspot cycle",
+    "Geomagnetic storm effect|geomagnetic storm|geomagnetic storms",
+    "Solar eclipse effect|solar eclipse|eclipse",
+    "Elliott wave|elliott wave theory",
+    "Death cross",
+    "Golden cross",
+    "Convenience yield"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by editors. The words effect and anomaly are optional. Folk indicators and well known market puzzles count. Jackpot Friday the 13th: https://ideas.repec.org/r/bla/jfinan/v42y1987i5p1385-87.html and https://www.ifo.de/DocDL/cesifo1_wp4409.pdf ."
+}

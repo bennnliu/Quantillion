@@ -1,0 +1,653 @@
+{
+  "id": "metal",
+  "slot": 1,
+  "text": "Name a metal or alloy.",
+  "label": "Metal or alloy",
+  "category": "Science",
+  "scope": "Any metallic element or named alloy. Metalloids such as silicon count too.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": ["metal", "alloy"]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/List_of_named_alloys"],
+  "answers": [
+    {
+      "display": "Iron",
+      "aliases": ["fe", "ferrum"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Gold",
+      "aliases": [
+        "au",
+        "yellow gold",
+        "24 carat gold",
+        "18 carat gold",
+        "18k gold",
+        "24k gold",
+        "solid gold",
+        "fine gold"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Silver",
+      "aliases": ["ag", "fine silver", "pure silver", "argentum"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Copper",
+      "aliases": ["cu"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Steel",
+      "aliases": ["carbon steel", "mild steel", "high carbon steel", "low carbon steel", "alloy steel"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Aluminium",
+      "aliases": ["aluminum", "al", "aluminium alloy", "7075 aluminium", "6061 aluminium"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bronze",
+      "aliases": ["tin bronze"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Lead",
+      "aliases": ["pb", "plumbum"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tin",
+      "aliases": ["sn", "stannum"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Brass",
+      "aliases": ["yellow brass", "cartridge brass", "naval brass", "admiralty brass"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Titanium",
+      "aliases": ["ti", "grade 5 titanium", "ti 6al 4v", "titanium alloy"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Platinum",
+      "aliases": ["pt"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Zinc",
+      "aliases": ["zn"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Nickel",
+      "aliases": ["ni"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Mercury",
+      "aliases": ["hg", "quicksilver"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Stainless steel",
+      "aliases": ["stainless", "inox", "316 stainless steel", "304 stainless steel", "surgical stainless steel"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Pewter",
+      "tier": "offindex"
+    },
+    {
+      "display": "Lithium",
+      "aliases": ["li"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Uranium",
+      "aliases": ["depleted uranium", "u", "enriched uranium"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Magnesium",
+      "aliases": ["mg"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sodium",
+      "aliases": ["na", "natrium"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Potassium",
+      "aliases": ["k", "kalium"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Calcium",
+      "aliases": ["ca"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cobalt",
+      "aliases": ["co"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chromium",
+      "aliases": ["chrome", "chromium metal", "cr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tungsten",
+      "aliases": ["wolfram", "w"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Manganese",
+      "aliases": ["mn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Palladium",
+      "aliases": ["pd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sterling silver",
+      "aliases": ["sterling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "White gold",
+      "tier": "offindex"
+    },
+    {
+      "display": "Rose gold",
+      "aliases": ["pink gold", "red gold"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cast iron",
+      "aliases": ["grey iron", "gray iron", "ductile iron", "white iron"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Plutonium",
+      "aliases": ["pu"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Solder",
+      "aliases": ["soft solder", "silver solder", "lead tin solder"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Silicon",
+      "aliases": ["si"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bismuth",
+      "aliases": ["bi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Barium",
+      "aliases": ["ba"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Radium",
+      "aliases": ["ra"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cadmium",
+      "aliases": ["cd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arsenic",
+      "tier": "offindex"
+    },
+    {
+      "display": "Zirconium",
+      "aliases": ["zr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rhodium",
+      "aliases": ["rh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Iridium",
+      "aliases": ["ir"],
+      "tier": "edge"
+    },
+    {
+      "display": "Osmium",
+      "aliases": ["os"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ruthenium",
+      "aliases": ["ru"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beryllium",
+      "tier": "edge"
+    },
+    {
+      "display": "Strontium",
+      "aliases": ["sr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gallium",
+      "aliases": ["ga"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indium",
+      "tier": "edge"
+    },
+    {
+      "display": "Germanium",
+      "aliases": ["ge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Antimony",
+      "aliases": ["stibium", "sb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boron",
+      "tier": "edge"
+    },
+    {
+      "display": "Molybdenum",
+      "aliases": ["moly", "mo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vanadium",
+      "tier": "edge"
+    },
+    {
+      "display": "Niobium",
+      "aliases": ["columbium", "nb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tantalum",
+      "aliases": ["ta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Neodymium",
+      "aliases": ["nd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Caesium",
+      "aliases": ["cesium", "cs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rubidium",
+      "aliases": ["rb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thorium",
+      "aliases": ["th"],
+      "tier": "edge"
+    },
+    {
+      "display": "Polonium",
+      "tier": "edge"
+    },
+    {
+      "display": "Electrum",
+      "tier": "edge"
+    },
+    {
+      "display": "Wrought iron",
+      "tier": "edge"
+    },
+    {
+      "display": "Pig iron",
+      "tier": "edge"
+    },
+    {
+      "display": "Cupronickel",
+      "aliases": ["copper nickel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nichrome",
+      "tier": "edge"
+    },
+    {
+      "display": "Duralumin",
+      "aliases": ["dural"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amalgam",
+      "aliases": ["dental amalgam", "mercury amalgam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Damascus steel",
+      "aliases": ["damascus", "pattern welded steel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Galvanised steel",
+      "aliases": ["galvanized steel", "galvanised iron", "galvanized iron"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scandium",
+      "tier": "edge"
+    },
+    {
+      "display": "Yttrium",
+      "tier": "edge"
+    },
+    {
+      "display": "Lanthanum",
+      "tier": "edge"
+    },
+    {
+      "display": "Cerium",
+      "tier": "edge"
+    },
+    {
+      "display": "Hafnium",
+      "aliases": ["hf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rhenium",
+      "aliases": ["re"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thallium",
+      "tier": "edge"
+    },
+    {
+      "display": "Invar",
+      "tier": "edge"
+    },
+    {
+      "display": "Inconel",
+      "aliases": ["inconel 718"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nickel silver",
+      "aliases": ["german silver", "paktong", "alpaca", "new silver"],
+      "tier": "edge"
+    },
+    {
+      "display": "Babbitt",
+      "aliases": ["babbit", "white metal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chromoly",
+      "aliases": ["chrome moly", "chrome molybdenum steel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Selenium",
+      "tier": "edge"
+    },
+    {
+      "display": "Tellurium",
+      "tier": "edge"
+    },
+    {
+      "display": "Francium",
+      "tier": "edge"
+    },
+    {
+      "display": "Americium",
+      "tier": "edge"
+    },
+    {
+      "display": "Einsteinium",
+      "tier": "edge"
+    },
+    {
+      "display": "Technetium",
+      "tier": "edge"
+    },
+    {
+      "display": "Samarium",
+      "tier": "edge"
+    },
+    {
+      "display": "Europium",
+      "tier": "edge"
+    },
+    {
+      "display": "Gunmetal",
+      "aliases": ["red brass"],
+      "tier": "edge"
+    },
+    {
+      "display": "Orichalcum",
+      "tier": "edge"
+    },
+    {
+      "display": "Monel",
+      "tier": "edge"
+    },
+    {
+      "display": "Tool steel",
+      "tier": "edge"
+    },
+    {
+      "display": "High-speed steel",
+      "aliases": ["hss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Astatine",
+      "tier": "edge"
+    },
+    {
+      "display": "Permalloy",
+      "aliases": ["supermalloy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cobalt chrome",
+      "aliases": ["cobalt chromium", "cobalt chromium alloy", "cochrome"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nitinol",
+      "aliases": ["nickel titanium", "niti"],
+      "tier": "fattail",
+      "fact": "Its name joins nickel, titanium and the Naval Ordnance Laboratory, where its talent was found."
+    }
+  ],
+  "tail": [
+    "Actinium",
+    "Protactinium",
+    "Neptunium",
+    "Curium",
+    "Berkelium",
+    "Californium",
+    "Fermium",
+    "Mendelevium",
+    "Nobelium",
+    "Lawrencium",
+    "Rutherfordium|kurchatovium",
+    "Dubnium",
+    "Seaborgium",
+    "Bohrium",
+    "Hassium",
+    "Meitnerium",
+    "Darmstadtium",
+    "Roentgenium",
+    "Copernicium",
+    "Nihonium",
+    "Flerovium",
+    "Moscovium",
+    "Livermorium",
+    "Praseodymium",
+    "Promethium",
+    "Gadolinium|gd",
+    "Terbium",
+    "Dysprosium",
+    "Holmium",
+    "Erbium",
+    "Thulium",
+    "Ytterbium",
+    "Lutetium",
+    "Alnico",
+    "Bell metal",
+    "Phosphor bronze",
+    "Aluminium bronze|aluminum bronze|nickel aluminium bronze",
+    "Silicon bronze",
+    "Speculum metal|speculum",
+    "Ormolu",
+    "Pinchbeck",
+    "Tombac",
+    "Muntz metal",
+    "Gilding metal",
+    "Billon",
+    "Shakudo",
+    "Shibuichi",
+    "Tumbaga",
+    "Constantan",
+    "Manganin",
+    "Hastelloy",
+    "Nimonic",
+    "Chromel",
+    "Alumel",
+    "Kanthal",
+    "Kovar",
+    "Elinvar",
+    "Mumetal|mu metal",
+    "Maraging steel",
+    "Weathering steel|corten|cor ten steel",
+    "Spring steel",
+    "Silver steel",
+    "Silicon steel|electrical steel",
+    "Wootz steel|wootz|bulat steel|bulat",
+    "Crucible steel|cast steel",
+    "Manganese steel|hadfield steel|mangalloy",
+    "Chrome steel",
+    "Tungsten steel",
+    "Surgical steel",
+    "Spiegeleisen",
+    "Ferrochrome|ferrochromium",
+    "Ferromanganese",
+    "Ferrosilicon",
+    "Ferronickel",
+    "Mischmetal",
+    "Ferrocerium|flint metal",
+    "Terfenol-D|terfenol",
+    "Magnalium",
+    "Zamak|mazak",
+    "Britannia metal|britannium",
+    "Type metal",
+    "Terne",
+    "Pot metal|monkey metal",
+    "Wood's metal",
+    "Rose's metal|rose metal",
+    "Field's metal",
+    "Galinstan",
+    "NaK|sodium potassium alloy",
+    "Britannia silver",
+    "Coin silver",
+    "Crown gold",
+    "Green gold",
+    "Purple gold",
+    "Beryllium copper|copper beryllium|beryllium bronze",
+    "Nordic gold",
+    "Stellite",
+    "Vitallium",
+    "Devarda's alloy",
+    "Dutch metal",
+    "Corinthian bronze",
+    "Panchaloha|panchadhatu|ashtadhatu",
+    "Y alloy",
+    "Meteoric iron|meteorite iron",
+    "Sponge iron|direct reduced iron",
+    "Blister steel",
+    "Shear steel",
+    "Tamahagane",
+    "Boron steel",
+    "Vanadium steel",
+    "Nickel steel",
+    "Austenitic steel",
+    "Martensitic steel",
+    "Duplex steel",
+    "Arsenical bronze",
+    "White bronze",
+    "Latten",
+    "Potin",
+    "Blue gold",
+    "Argentium|argentium silver",
+    "Tibetan silver",
+    "Elektron",
+    "Magnox",
+    "Zircaloy|zircalloy",
+    "Incoloy",
+    "Waspaloy",
+    "Udimet",
+    "Haynes 230|haynes",
+    "Rene 41|rené 41",
+    "Staballoy",
+    "Samarium cobalt",
+    "Neodymium iron boron|neodymium magnet|ndfeb|neo magnet",
+    "Silumin",
+    "Hiduminium",
+    "Birmabright",
+    "Hepatizon",
+    "Sendust",
+    "Metglas|metallic glass|amorphous metal",
+    "Liquidmetal|liquid metal",
+    "Nicrosil",
+    "Nisil",
+    "Cerrosafe",
+    "Lipowitz's alloy|lipowitz",
+    "Newton's metal",
+    "Queen's metal",
+    "Prince's metal|princes metal",
+    "Bath metal",
+    "Ferrovanadium",
+    "Ferrotitanium",
+    "Ferrotungsten",
+    "Ferroniobium",
+    "Carpenter 20|alloy 20",
+    "Lead-bismuth eutectic|lead bismuth",
+    "Aluminium-lithium|aluminium lithium|al li",
+    "Titanium aluminide",
+    "Nickel aluminide",
+    "Niobium-titanium|niobium titanium|nbti"
+  ],
+  "ambiguous": [],
+  "notes": "Metallic elements from the periodic table, with metalloids, plus named alloys checked against the Wikipedia list. Tiers are editors' judgement. Near neighbours (cerium, curium, beryllium, berkelium, chrome, chromel and the like) are different real metals, so each scores as typed. Jackpot checked: https://cameo.mfa.org/wiki/Nitinol and https://education.mrsec.wisc.edu/memory-metal/"
+}

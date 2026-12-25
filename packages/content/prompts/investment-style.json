@@ -1,0 +1,1095 @@
+{
+  "id": "investment-style",
+  "slot": 4,
+  "text": "Name an investment style or factor.",
+  "label": "Investment style or factor",
+  "category": "Investing",
+  "scope": "Styles, factors, approaches and portfolio recipes count. The word \"investing\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 80,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "investing",
+      "investment",
+      "investments",
+      "investor",
+      "strategy",
+      "strategies",
+      "style",
+      "factor",
+      "approach",
+      "stocks",
+      "stock",
+      "premium"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Factor_investing",
+    "https://funds.aqr.com/Insights/Strategies/Understanding-Factor-Investing",
+    "https://www.invesco.com/apac/en/institutional/insights/factor-investing/factor-investing-foundations-five-equity-factors.html"
+  ],
+  "answers": [
+    {
+      "display": "Value investing",
+      "aliases": [
+        "value",
+        "value factor",
+        "hml",
+        "high minus low",
+        "value investor",
+        "bargain hunting",
+        "bargain",
+        "cheap"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Growth investing",
+      "aliases": ["growth", "growth stocks", "growth factor", "growth investor"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Index investing",
+      "aliases": [
+        "index",
+        "index funds",
+        "index fund",
+        "passive investing",
+        "passive",
+        "indexing",
+        "index tracking",
+        "passive management",
+        "tracker funds",
+        "s&p 500",
+        "hands off",
+        "low cost"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Momentum",
+      "aliases": [
+        "momentum investing",
+        "momentum factor",
+        "umd",
+        "up minus down",
+        "winners minus losers",
+        "wml",
+        "mom",
+        "momentum trading"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Dividend investing",
+      "aliases": [
+        "dividend",
+        "dividends",
+        "dividend growth",
+        "dividend yield",
+        "high dividend yield",
+        "high dividend",
+        "dividend growth investing"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Day trading",
+      "aliases": ["day trader", "intraday trading", "day"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Buy and hold",
+      "aliases": [
+        "long-term investing",
+        "long term",
+        "buy and hold investing",
+        "hold",
+        "long term hold",
+        "hodl",
+        "buy & hold",
+        "set and forget",
+        "patient"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Income investing",
+      "aliases": ["income", "yield", "passive income", "high yield"],
+      "tier": "consensus"
+    },
+    {
+      "display": "ESG",
+      "aliases": [
+        "esg investing",
+        "sustainable investing",
+        "sustainable",
+        "environmental social and governance",
+        "responsible investing",
+        "socially responsible investing",
+        "sri",
+        "ethical investing",
+        "ethical",
+        "green investing",
+        "socially responsible",
+        "green"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Contrarian",
+      "aliases": ["contrarian investing", "going against the crowd", "contrarian investor", "contrarianism"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Dollar-cost averaging",
+      "aliases": ["dca", "pound cost averaging", "regular investing", "monthly investing"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Small cap",
+      "aliases": [
+        "size",
+        "size factor",
+        "smb",
+        "small minus big",
+        "small caps",
+        "small cap investing",
+        "small cap premium",
+        "small size",
+        "small"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Penny stock investing",
+      "aliases": ["penny stocks", "penny stock", "penny"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gold investing",
+      "aliases": ["gold", "gold bug", "precious metals", "silver"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Blend",
+      "aliases": ["core", "growth and value blend"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hedge fund",
+      "aliases": ["hedge funds"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Active investing",
+      "aliases": ["active", "active management", "stock picking", "actively managed", "stock picker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quality",
+      "aliases": ["quality investing", "quality factor", "quality minus junk", "qmj", "high quality"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Low volatility",
+      "aliases": ["low vol", "minimum volatility", "min vol", "low volatility factor", "volatility"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Large cap",
+      "aliases": [
+        "big cap",
+        "blue chip",
+        "blue chip investing",
+        "blue chips",
+        "large caps",
+        "mega cap",
+        "large cap investing",
+        "large",
+        "mega"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mid cap",
+      "aliases": ["mid caps", "mid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aggressive",
+      "aliases": [
+        "aggressive investing",
+        "high risk",
+        "risky",
+        "aggressive growth",
+        "high risk high reward",
+        "risk seeking"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Conservative",
+      "aliases": ["conservative investing", "low risk", "risk averse", "cautious", "capital preservation", "safe"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Balanced",
+      "aliases": [
+        "balanced portfolio",
+        "moderate",
+        "60/40",
+        "60/40 portfolio",
+        "sixty forty",
+        "balanced fund",
+        "moderate risk"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Swing trading",
+      "aliases": ["swing trader", "swing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Scalping",
+      "aliases": ["scalper"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Diversification",
+      "aliases": ["diversified", "diversify", "diversified portfolio"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Short selling",
+      "aliases": ["shorting", "short", "short only"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Speculation",
+      "aliases": ["speculative", "speculating", "speculator", "gambling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GARP",
+      "aliases": ["growth at a reasonable price", "growth at reasonable price"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Technical analysis",
+      "aliases": ["technical", "technical trading", "charting", "technicals", "chartist", "chart", "chart reading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fundamental analysis",
+      "aliases": ["fundamental", "fundamentals", "fundamental investing", "bottom-up fundamental"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quantitative investing",
+      "aliases": [
+        "quant",
+        "quantitative",
+        "quant investing",
+        "algorithmic trading",
+        "algo trading",
+        "algorithmic",
+        "systematic",
+        "systematic investing",
+        "quant trading",
+        "quantitative trading"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hedging",
+      "aliases": ["hedge", "hedged"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Real estate",
+      "aliases": [
+        "real estate investing",
+        "property investing",
+        "property",
+        "reits",
+        "reit investing",
+        "buy to let",
+        "rental property",
+        "reit"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Venture capital",
+      "aliases": [
+        "vc",
+        "startup investing",
+        "angel investing",
+        "early stage investing",
+        "angel investor",
+        "venture investing",
+        "venture"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Private equity",
+      "aliases": ["pe", "buyout investing", "leveraged buyouts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Market timing",
+      "aliases": ["timing the market", "timing", "tactical market timing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Copy trading",
+      "aliases": ["social trading", "mirror trading", "copy investing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bond investing",
+      "aliases": ["bonds", "bond", "fixed income investing", "credit investing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sector investing",
+      "aliases": [
+        "sector",
+        "sector rotation",
+        "industry rotation",
+        "sector rotation strategy",
+        "sector investor",
+        "energy",
+        "healthcare",
+        "biotech",
+        "pharma",
+        "oil"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Thematic investing",
+      "aliases": ["thematic", "theme investing", "megatrend investing", "themes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tech investing",
+      "aliases": ["tech", "tech stocks", "technology", "technology investing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crypto investing",
+      "aliases": ["crypto", "cryptocurrency", "bitcoin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Emerging markets",
+      "aliases": ["emerging market", "emerging markets investing", "em", "frontier markets"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Global investing",
+      "aliases": ["global", "global equity", "worldwide investing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "International investing",
+      "aliases": [
+        "international",
+        "foreign stocks",
+        "overseas investing",
+        "international diversification",
+        "foreign investing"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Short-term investing",
+      "aliases": ["short term"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stock investing",
+      "aliases": ["equity", "equities", "stocks", "equity investing", "stock market investing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Activist investing",
+      "aliases": ["activist", "shareholder activism", "activism", "activist investor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Impact investing",
+      "aliases": ["impact", "social impact investing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trend following",
+      "aliases": ["trend", "trend trading", "trend follower", "managed futures", "cta"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arbitrage",
+      "aliases": ["arb", "arbitrageur"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Options trading",
+      "aliases": ["options", "wheel strategy", "option selling", "option trading", "the wheel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Factor investing",
+      "aliases": ["smart beta", "factor", "multi-factor", "multi-factor investing", "strategic beta", "factor tilt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buy low sell high",
+      "aliases": ["buy low"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Warren Buffett style",
+      "aliases": ["buffett style", "buffett", "warren buffett", "berkshire style"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cigar butt investing",
+      "aliases": ["cigar butt", "cigar butts", "cigar butt approach"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cloning",
+      "aliases": ["coattail investing", "13f cloning", "coattail"],
+      "tier": "edge"
+    },
+    {
+      "display": "Collectibles",
+      "aliases": [
+        "art investing",
+        "art",
+        "collectible investing",
+        "wine investing",
+        "wine",
+        "watches",
+        "classic cars",
+        "cars",
+        "whisky",
+        "stamps",
+        "sports cards"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Magnificent Seven",
+      "aliases": ["mag 7", "magnificent 7", "faang", "faang investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Deep value",
+      "aliases": [
+        "net-net",
+        "net nets",
+        "net-net investing",
+        "graham net-net",
+        "ncav",
+        "asset play",
+        "asset-based investing"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Dogs of the Dow",
+      "aliases": ["dow dogs", "dogs of the dow strategy", "dogs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Long/short equity",
+      "aliases": ["long short"],
+      "tier": "edge"
+    },
+    {
+      "display": "Long only",
+      "aliases": ["long"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market neutral",
+      "aliases": ["equity market neutral"],
+      "tier": "edge"
+    },
+    {
+      "display": "Global macro",
+      "aliases": ["macro", "macro investing", "macro trading", "macro strategy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Event-driven",
+      "aliases": ["event driven investing", "special situations", "special situation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Merger arbitrage",
+      "aliases": ["risk arbitrage", "merger arb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Statistical arbitrage",
+      "aliases": ["stat arb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pairs trading",
+      "aliases": ["pairs trade", "pair trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Distressed investing",
+      "aliases": [
+        "distressed debt",
+        "distressed",
+        "vulture investing",
+        "distressed debt investing",
+        "distressed securities"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Turnaround investing",
+      "aliases": ["turnaround", "turnarounds", "recovery investing", "turnaround stocks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Risk parity",
+      "aliases": ["all weather portfolio", "all weather"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tactical asset allocation",
+      "aliases": ["tactical", "taa", "asset rotation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Strategic asset allocation",
+      "aliases": ["asset allocation", "strategic", "saa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Core-satellite",
+      "aliases": ["core and satellite", "core-satellite investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barbell strategy",
+      "aliases": ["barbell", "barbell investing", "barbell portfolio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Permanent portfolio",
+      "aliases": ["harry browne permanent portfolio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Three-fund portfolio",
+      "aliases": [
+        "three fund",
+        "bogleheads",
+        "boglehead",
+        "bogle",
+        "lazy portfolio",
+        "3 fund portfolio",
+        "couch potato portfolio",
+        "three fund portfolio investing",
+        "couch potato investing",
+        "lazy",
+        "lazy investing",
+        "john bogle",
+        "jack bogle"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Lump sum investing",
+      "aliases": ["lump sum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dividend aristocrats",
+      "aliases": ["dividend kings", "dividend aristocrat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Defensive investing",
+      "aliases": ["defensive", "defensive stocks", "consumer staples", "non-cyclical"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cyclical investing",
+      "aliases": ["cyclical", "cyclicals", "cyclical stocks", "business cycle investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Top-down investing",
+      "aliases": ["top down"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bottom-up investing",
+      "aliases": ["bottom up"],
+      "tier": "edge"
+    },
+    {
+      "display": "High conviction",
+      "aliases": [
+        "concentrated",
+        "concentrated portfolio",
+        "focus investing",
+        "concentrated investing",
+        "conviction investing",
+        "focused investing"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Profitability",
+      "aliases": [
+        "profitability factor",
+        "rmw",
+        "robust minus weak",
+        "gross profitability",
+        "operating profitability",
+        "profitable",
+        "roe",
+        "return on equity",
+        "roic",
+        "return on capital",
+        "high roe"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Market beta",
+      "aliases": [
+        "beta",
+        "market",
+        "market factor",
+        "market risk",
+        "market risk premium",
+        "equity risk premium",
+        "mkt",
+        "market risk factor"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Carry",
+      "aliases": ["carry trade", "carry factor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liquidity",
+      "aliases": ["liquidity factor", "illiquidity premium", "illiquidity", "liquidity premium", "pastor-stambaugh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Betting against beta",
+      "aliases": ["low beta", "bab"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean reversion",
+      "aliases": ["reversion to the mean", "mean reversion trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buy the dip",
+      "aliases": ["dip buying", "buying the dip", "btd", "bottom fishing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sin stocks",
+      "aliases": ["vice investing", "sin stock investing", "sin", "vice"],
+      "tier": "edge"
+    },
+    {
+      "display": "Faith-based investing",
+      "aliases": [
+        "islamic investing",
+        "sharia investing",
+        "halal investing",
+        "shariah compliant",
+        "sharia-compliant",
+        "faith based",
+        "biblically responsible investing",
+        "shariah investing",
+        "halal",
+        "religious investing"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Magic formula",
+      "aliases": ["magic formula investing", "greenblatt magic formula", "greenblatt"],
+      "tier": "edge"
+    },
+    {
+      "display": "CAN SLIM",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Commodity investing",
+      "aliases": ["commodities", "commodity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leveraged investing",
+      "aliases": ["leverage", "leveraged", "margin investing", "buying on margin", "hedgefundie", "leveraged etfs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Position trading",
+      "aliases": ["position trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "High-frequency trading",
+      "aliases": ["hft", "high frequency"],
+      "tier": "edge"
+    },
+    {
+      "display": "News trading",
+      "aliases": ["news-based trading", "earnings trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alternative investing",
+      "aliases": ["alternatives", "alternative investments"],
+      "tier": "edge"
+    },
+    {
+      "display": "ETF investing",
+      "aliases": ["etf", "etfs", "exchange-traded funds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mutual fund investing",
+      "aliases": ["mutual fund", "mutual funds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Target-date investing",
+      "aliases": [
+        "target date",
+        "target-date fund",
+        "glide path",
+        "lifecycle investing",
+        "lifecycle fund",
+        "retirement investing",
+        "retirement"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Tax-loss harvesting",
+      "aliases": ["tax-efficient investing", "tax efficient"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robo-investing",
+      "aliases": ["robo-advisor", "robo-adviser", "robo", "automated investing", "automated"],
+      "tier": "edge"
+    },
+    {
+      "display": "FIRE",
+      "aliases": ["fire movement", "financial independence retire early"],
+      "tier": "edge"
+    },
+    {
+      "display": "Micro cap",
+      "aliases": ["microcaps", "nano cap", "micro", "nano"],
+      "tier": "edge"
+    },
+    {
+      "display": "Equal weight",
+      "aliases": ["equal weighting", "equal weighted", "1/n", "equally weighted"],
+      "tier": "edge"
+    },
+    {
+      "display": "Meme stock investing",
+      "aliases": ["meme stocks", "yolo", "meme stock", "yolo investing", "fomo", "meme"],
+      "tier": "edge"
+    },
+    {
+      "display": "Absolute return",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Relative return",
+      "aliases": ["benchmark-relative"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infrastructure investing",
+      "aliases": ["infrastructure"],
+      "tier": "edge"
+    },
+    {
+      "display": "Private credit",
+      "aliases": ["direct lending", "private debt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Averaging down",
+      "aliases": ["average down"],
+      "tier": "edge"
+    },
+    {
+      "display": "Value averaging",
+      "aliases": ["value cost averaging"],
+      "tier": "edge"
+    },
+    {
+      "display": "All-cap",
+      "aliases": ["go anywhere", "unconstrained", "multi-cap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multi-asset",
+      "aliases": ["multi-strategy", "multi-strat", "multi-manager"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyper-growth",
+      "aliases": [
+        "disruptive innovation",
+        "innovation investing",
+        "disruptive growth",
+        "high growth",
+        "disruption",
+        "cathie wood style",
+        "ark"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Compounders",
+      "aliases": ["quality growth", "compounder", "compounding", "quality compounders"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wide moat",
+      "aliases": ["moat", "economic moat", "moat investing", "wide moat investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Currency factor",
+      "aliases": ["currency", "fx", "forex", "currency trading", "forex trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Machine learning investing",
+      "aliases": ["machine learning", "artificial intelligence", "ai", "ai trading", "alternative data"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crowdfunding",
+      "aliases": ["equity crowdfunding", "crowdfunding investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peer-to-peer lending",
+      "aliases": ["p2p lending", "p2p"],
+      "tier": "edge"
+    },
+    {
+      "display": "IPO investing",
+      "aliases": ["ipo", "ipos", "ipo flipping", "stagging", "spac investing", "spac"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seasonality",
+      "aliases": ["seasonal investing", "seasonal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Drip investing",
+      "aliases": ["drip", "dividend reinvestment", "dividend reinvesting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Micro-investing",
+      "aliases": ["round-ups", "spare change investing", "fractional investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Large-cap growth",
+      "aliases": ["large growth"],
+      "tier": "edge"
+    },
+    {
+      "display": "Large-cap value",
+      "aliases": ["large value"],
+      "tier": "edge"
+    },
+    {
+      "display": "Small-cap value",
+      "aliases": ["small value"],
+      "tier": "edge"
+    },
+    {
+      "display": "Small-cap growth",
+      "aliases": ["small growth"],
+      "tier": "edge"
+    },
+    {
+      "display": "High-yield bonds",
+      "aliases": ["junk bonds", "junk", "junk bond investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "DIY investing",
+      "aliases": ["self directed", "self-directed investing", "diy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Domestic investing",
+      "aliases": ["domestic", "home bias", "us stocks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Futures trading",
+      "aliases": ["futures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash investing",
+      "aliases": ["cash", "money market", "savings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coffee can investing",
+      "aliases": ["coffee can", "coffee can portfolio", "coffee can approach"],
+      "tier": "fattail",
+      "fact": "Robert Kirby named it after the Old West habit of keeping valuables in a coffee can under the mattress."
+    }
+  ],
+  "tail": [
+    "Sell in May|halloween strategy|halloween effect|halloween indicator",
+    "Covered call writing|covered calls|covered call|buy-write",
+    "Martingale",
+    "Investment factor|cma|conservative minus aggressive|asset growth|asset growth factor",
+    "Short-term reversal",
+    "Long-term reversal|reversal|debondt-thaler|winner-loser reversal",
+    "Accruals|accrual|accruals anomaly|low accruals|earnings quality",
+    "Shareholder yield|buyback yield|buybacks|buyback investing|buyback achievers|total yield",
+    "Net issuance|net share issuance|share issuance",
+    "Earnings yield",
+    "Free cash flow yield|free cash flow|fcf yield|cash cows",
+    "Book-to-market|price to book|low price to book|low p/b",
+    "Low P/E|price to earnings|low p/e investing",
+    "Earnings momentum|earnings revisions|earnings surprise|post earnings announcement drift|earnings revision|analyst revisions|pead",
+    "Price momentum|cross-sectional momentum",
+    "Time-series momentum|absolute momentum|tsmom",
+    "Dual momentum",
+    "Idiosyncratic volatility|ivol|residual volatility",
+    "Piotroski F-score|piotroski|f-score",
+    "Financial leverage factor|low leverage|low debt",
+    "Term premium|term|term factor|duration factor|duration",
+    "Credit premium|credit|credit factor|default factor|credit spread factor",
+    "Inflation factor|inflation|inflation hedging|inflation hedge",
+    "Economic growth factor|gdp growth|industrial production",
+    "Sentiment|sentiment investing|investor sentiment|sentiment factor",
+    "Crowding|crowding factor",
+    "Volatility risk premium|volatility selling|short volatility|short vol|vol selling",
+    "Tail risk hedging|tail hedging|long volatility|tail-risk|long vol|black swan investing",
+    "Portable alpha",
+    "Alpha seeking|alpha",
+    "Alternative risk premia|risk premia|style premia|arp",
+    "Rebalancing|constant mix|volatility harvesting",
+    "CPPI|constant proportion portfolio insurance|portfolio insurance",
+    "Volatility targeting|target volatility|vol targeting|managed volatility",
+    "Mean-variance optimisation|mean-variance|markowitz|modern portfolio theory|mpt|minimum variance|mean variance optimization|efficient frontier",
+    "Black-Litterman",
+    "Fundamental indexing|fundamental index|fundamentally weighted|rafi",
+    "Direct indexing|custom indexing",
+    "Enhanced indexing|enhanced index|index enhancement|closet indexing|index plus",
+    "Cap-weighted|market cap weighted|cap weighting|market-cap weighting",
+    "130/30|active extension",
+    "Immunisation|immunization|liability-driven investing|ldi|liability driven investment|liability-driven",
+    "Bond ladder|laddering|bond laddering|ladder",
+    "Bullet strategy|bullet",
+    "Buy and monitor|buy and homework",
+    "Buy and maintain",
+    "Core plus",
+    "Relative strength investing|relative strength",
+    "Convertible arbitrage|convertible arb",
+    "Fixed income arbitrage",
+    "Volatility arbitrage|vol arb",
+    "Capital structure arbitrage",
+    "Closed-end fund arbitrage|closed end fund discount",
+    "Spin-off investing|spin-offs",
+    "Growth at any price",
+    "Fast growers|tenbagger|tenbaggers|multibagger|100 baggers|hundred baggers|multibaggers",
+    "Scuttlebutt|scuttlebutt method|scuttlebutt investing",
+    "Invest in what you know|buy what you know|peter lynch|peter lynch style|lynch style",
+    "Margin of safety|benjamin graham|graham style|defensive investor|graham",
+    "Investment clock|merrill lynch investment clock",
+    "Country rotation|country|country factor|country selection",
+    "Style rotation|factor rotation|factor timing",
+    "Golden butterfly",
+    "Yale model|endowment model|swensen model|swensen|endowment",
+    "Total return|total return investing",
+    "Bucket strategy|bucket|bucketing",
+    "Coffeehouse portfolio",
+    "Benchmark-agnostic",
+    "Fund of funds|manager of managers",
+    "Exclusionary screening|negative screening|divestment|exclusion|fossil fuel divestment",
+    "Best-in-class investing|positive screening|best in class|esg integration",
+    "Low carbon|climate investing|clean energy|carbon neutral investing|renewables|clean energy investing",
+    "Gender lens investing|gender lens",
+    "Farmland investing|farmland|timberland|timber|land",
+    "Litigation finance|litigation funding",
+    "Secondaries|secondary investing",
+    "Growth equity",
+    "Preferred stock investing|preferred stocks|preferreds",
+    "Special dividend capture|dividend capture|dividend stripping",
+    "Insider following|insider buying|following insiders|congress trading|insider trades",
+    "Trading range breakout|breakout trading|breakout",
+    "Grid trading|grid",
+    "Dartboard investing|dartboard|random stock picking|monkey portfolio|throwing darts|random walk",
+    "Discretionary|discretionary investing|discretionary trading",
+    "Goals-based investing|goals based|goal-based investing",
+    "Pyramiding|scaling in",
+    "Naive diversification",
+    "Intangible value|intangibles",
+    "Coskewness|skewness|max effect|lottery stocks",
+    "Quality at a reasonable price|quarp|qarp",
+    "Nifty Fifty|one-decision stocks",
+    "Anti-ESG|anti-woke investing",
+    "Conglomerate investing|holding company investing|serial acquirers|sum of the parts",
+    "Cannibal stocks|cannibals|uber cannibals",
+    "Mid-cap growth|mid growth",
+    "Mid-cap value|mid value",
+    "Fama-French factors|fama french|three factor|five factor|three factor model|five factor model|carhart",
+    "Relative value|relative value investing",
+    "Quantamental|quantamental investing",
+    "Convertible bonds|convertibles|convertible|convertible bond investing",
+    "Asset-light|asset light investing",
+    "Catalyst investing|catalyst",
+    "Value-add|opportunistic"
+  ],
+  "ambiguous": [
+    {
+      "text": "multi",
+      "answers": ["factor-investing", "multi-asset"]
+    }
+  ],
+  "notes": "Styles and factors share one entry where the idea is the same (value and HML, size and SMB). Trading styles and asset classes that beginners name count too. Fat tail sources: https://novelinvestor.com/the-coffee-can-approach/ and https://freetrade.io/news/coffee-can-investing Near-neighbour warnings are accepted: each pair is two real answers, and an exact name always wins over a typo."
+}

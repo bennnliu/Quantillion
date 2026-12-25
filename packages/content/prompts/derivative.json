@@ -1,0 +1,587 @@
+{
+  "id": "derivative",
+  "slot": 3,
+  "text": "Name a type of derivative.",
+  "label": "Derivative",
+  "category": "Derivatives",
+  "scope": "Kinds of derivative contract or product. Option strategies such as straddles don't count.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 90,
+  "strip": {
+    "prefix": ["a type of"],
+    "suffix": ["contract", "contracts", "derivative", "derivatives"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Derivative_(finance)",
+    "https://en.wikipedia.org/wiki/Exotic_option",
+    "https://upstox.com/learning-center/futures-and-options/what-are-mountain-range-options/article-724/",
+    "https://www.daytrading.com/himalaya-options"
+  ],
+  "answers": [
+    {
+      "display": "Option",
+      "aliases": ["options", "stock option", "equity option", "options contract", "share option"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Future",
+      "aliases": ["futures", "futures contract"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Swap",
+      "aliases": ["swaps", "swap agreement"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Forward",
+      "aliases": ["forwards", "forward contract"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Call option",
+      "aliases": ["call", "calls"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Put option",
+      "aliases": ["put", "puts"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Credit default swap",
+      "aliases": ["CDS", "credit swap", "credit default"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Interest rate swap",
+      "aliases": ["IRS", "vanilla swap", "plain vanilla swap", "fixed for floating swap", "rate swap"],
+      "tier": "crowded"
+    },
+    {
+      "display": "CFD",
+      "aliases": ["contract for difference", "contracts for difference", "cfds"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Currency swap",
+      "aliases": ["cross-currency swap", "CCS", "XCCY swap", "cross currency"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FX swap",
+      "aliases": ["foreign exchange swap", "forex swap"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Warrant",
+      "tier": "offindex",
+      "aliases": ["stock warrant"]
+    },
+    {
+      "display": "Swaption",
+      "tier": "offindex",
+      "aliases": ["swap option"]
+    },
+    {
+      "display": "Collateralized debt obligation",
+      "aliases": ["CDO", "collateralised debt obligation", "collateralized debt obligations"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mortgage-backed security",
+      "aliases": ["MBS", "mortgage backed securities", "mortgage derivative"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FX forward",
+      "aliases": ["currency forward", "forex forward"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Forward rate agreement",
+      "aliases": ["FRA"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Total return swap",
+      "aliases": ["TRS"],
+      "tier": "offindex"
+    },
+    {
+      "display": "American option",
+      "tier": "offindex",
+      "aliases": ["American style", "American-style option"]
+    },
+    {
+      "display": "European option",
+      "tier": "offindex",
+      "aliases": ["European style", "European-style option"]
+    },
+    {
+      "display": "Binary option",
+      "aliases": ["digital option", "binary", "digital"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Barrier option",
+      "aliases": ["barrier"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Asian option",
+      "aliases": ["average option", "average price option", "Asian style", "average rate option"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Exotic option",
+      "aliases": ["exotic", "exotics", "exotic derivative"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Perpetual swap",
+      "aliases": ["perpetual future", "perpetual", "perp", "perps", "perpetual futures"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Index option",
+      "tier": "offindex",
+      "aliases": ["stock index option"]
+    },
+    {
+      "display": "Index future",
+      "aliases": ["stock index future"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Currency option",
+      "aliases": ["FX option", "forex option"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Commodity future",
+      "tier": "offindex",
+      "aliases": ["oil future", "gold future", "agricultural future"]
+    },
+    {
+      "display": "Interest rate derivative",
+      "aliases": ["rate derivative", "interest rate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit derivative",
+      "tier": "offindex",
+      "aliases": ["credit"]
+    },
+    {
+      "display": "Weather derivative",
+      "aliases": ["weather"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vanilla option",
+      "aliases": ["vanilla", "plain vanilla"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Equity derivative",
+      "tier": "offindex",
+      "aliases": ["equity"]
+    },
+    {
+      "display": "Commodity derivative",
+      "tier": "offindex",
+      "aliases": ["commodity", "commodities"]
+    },
+    {
+      "display": "Structured note",
+      "aliases": ["structured product", "structured"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Convertible bond",
+      "aliases": ["convertible"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Interest rate future",
+      "aliases": ["rate future", "eurodollar future"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bermudan option",
+      "aliases": ["Bermuda option", "Bermudan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lookback option",
+      "aliases": ["lookback"],
+      "tier": "edge"
+    },
+    {
+      "display": "Knock-out option",
+      "aliases": [
+        "knockout",
+        "knock out",
+        "up and out",
+        "down and out",
+        "up-and-out option",
+        "down-and-out option",
+        "knock-out barrier"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Knock-in option",
+      "aliases": ["knock in", "up and in", "down and in", "up-and-in option", "down-and-in option"],
+      "tier": "edge"
+    },
+    {
+      "display": "LEAPS",
+      "aliases": ["long-term equity anticipation securities"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zero-day option",
+      "aliases": ["0DTE", "0DTE option", "zero DTE", "zero day", "zero days to expiration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commodity swap",
+      "tier": "edge",
+      "aliases": ["oil swap"]
+    },
+    {
+      "display": "Equity swap",
+      "tier": "edge",
+      "aliases": ["stock swap"]
+    },
+    {
+      "display": "Inflation swap",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Variance swap",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Volatility swap",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Overnight index swap",
+      "aliases": ["OIS"],
+      "tier": "edge"
+    },
+    {
+      "display": "Basis swap",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Asset swap",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "FX derivative",
+      "aliases": ["currency derivative", "foreign exchange derivative"],
+      "tier": "edge"
+    },
+    {
+      "display": "CDO squared",
+      "aliases": ["CDO^2"],
+      "tier": "edge"
+    },
+    {
+      "display": "Synthetic CDO",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Collateralized loan obligation",
+      "aliases": ["CLO"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit-linked note",
+      "aliases": ["CLN"],
+      "tier": "edge"
+    },
+    {
+      "display": "Asset-backed security",
+      "aliases": ["ABS"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interest rate cap",
+      "aliases": ["cap", "caplet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interest rate floor",
+      "aliases": ["floor", "floorlet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interest rate collar",
+      "aliases": ["collar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Currency future",
+      "aliases": ["FX future"],
+      "tier": "edge"
+    },
+    {
+      "display": "Employee stock option",
+      "aliases": ["ESO", "employee option", "executive stock option"],
+      "tier": "edge"
+    },
+    {
+      "display": "Futures option",
+      "aliases": ["option on futures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turbo warrant",
+      "aliases": ["turbo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Covered warrant",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Credit default index swap",
+      "aliases": ["CDS index", "CDX", "iTraxx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Real option",
+      "tier": "edge",
+      "aliases": ["real options"]
+    },
+    {
+      "display": "Non-deliverable forward",
+      "aliases": ["NDF"],
+      "tier": "edge"
+    },
+    {
+      "display": "Energy derivative",
+      "aliases": ["energy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Catastrophe bond",
+      "aliases": ["cat bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bond option",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Compound option",
+      "aliases": ["option on an option", "Compound"],
+      "tier": "edge"
+    },
+    {
+      "display": "Basket option",
+      "aliases": ["Basket"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quanto option",
+      "aliases": ["quanto"],
+      "tier": "edge"
+    },
+    {
+      "display": "CMBS",
+      "aliases": ["commercial mortgage-backed security"],
+      "tier": "edge"
+    },
+    {
+      "display": "RMBS",
+      "aliases": ["residential mortgage-backed security"],
+      "tier": "edge"
+    },
+    {
+      "display": "CMO",
+      "aliases": ["collateralized mortgage obligation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Single-stock future",
+      "aliases": ["single stock future", "stock future", "equity future"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spread bet",
+      "aliases": ["spread betting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Over-the-counter derivative",
+      "aliases": ["OTC"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commodity option",
+      "aliases": ["options on commodities"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interest rate option",
+      "aliases": ["rate option"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crypto derivative",
+      "aliases": ["crypto future", "bitcoin future", "bitcoin futures", "crypto option", "bitcoin option"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bond future",
+      "aliases": ["Treasury future", "treasury futures", "bond futures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Himalaya option",
+      "aliases": ["Himalayan option", "Himalaya", "Himalayan"],
+      "tier": "fattail",
+      "fact": "Banks have sold a mountain range of options, with names like Himalaya, Everest and Atlas."
+    }
+  ],
+  "tail": [
+    "Zero-coupon swap",
+    "Amortising swap|amortizing swap",
+    "Accreting swap|step-up swap",
+    "Constant maturity swap|CMS",
+    "Forward starting swap",
+    "Callable swap|cancellable swap",
+    "Puttable swap",
+    "Dividend swap",
+    "Correlation swap",
+    "Dispersion swap",
+    "Property derivative|real estate swap",
+    "Freight derivative|FFA|forward freight agreement",
+    "Inflation derivative",
+    "Longevity swap|longevity derivative",
+    "Mortality derivative|death derivative",
+    "Electricity derivative|power swap",
+    "Emissions derivative|carbon derivative",
+    "Catastrophe swap|cat swap",
+    "Loan credit default swap|LCDS",
+    "Recovery swap",
+    "Basket default swap",
+    "First-to-default swap|nth to default swap",
+    "Contingent credit default swap|CCDS",
+    "Credit spread option",
+    "Chooser option|as you like it option|Chooser",
+    "Rainbow option|Rainbow",
+    "Composite option",
+    "Exchange option|Margrabe option",
+    "Spread option",
+    "Outperformance option",
+    "Cliquet option|cliquet|ratchet option",
+    "Shout option|Shout",
+    "Ladder option|Ladder",
+    "Range option",
+    "Range accrual",
+    "Forward start option",
+    "Gap option",
+    "Power option",
+    "Supershare option|Supershare",
+    "Parisian option|Parisian",
+    "Russian option",
+    "Israeli option|game option",
+    "Canary option|Canary",
+    "Verde option|Verde",
+    "Perpetual option",
+    "Installment option|instalment option",
+    "Contingent premium option",
+    "Touch option|one touch option|one touch",
+    "No-touch option|no touch",
+    "Double barrier option",
+    "Asset-or-nothing option",
+    "Cash-or-nothing option",
+    "Timer option|Timer",
+    "Swing option",
+    "Mountain range option",
+    "Everest option|Everest",
+    "Atlas option|Atlas",
+    "Altiplano option|Altiplano",
+    "Annapurna option|Annapurna",
+    "Napoleon option|Napoleon",
+    "Autocallable|autocall|autocallable note",
+    "Accumulator|accumulator option",
+    "Decumulator",
+    "Target redemption forward|TARF",
+    "Reverse convertible|reverse convertible note",
+    "Equity-linked note|ELN",
+    "Principal protected note",
+    "Inverse floater",
+    "PRDC|power reverse dual currency",
+    "Snowball",
+    "Contingent convertible|CoCo|CoCo bond",
+    "Interest-only strip|IO strip",
+    "Principal-only strip|PO strip",
+    "Subscription right|stock rights|rights",
+    "Callable bull/bear contract|CBBC",
+    "Knock-out certificate|knock out warrant",
+    "Certificate",
+    "Stock appreciation right|SAR",
+    "Phantom stock",
+    "Contingent value right|CVR",
+    "Dividend future",
+    "Volatility derivative|VIX derivative|volatility option|VIX option|VIX|volatility",
+    "Event contract|prediction market contract|prediction market|binary event contract",
+    "Total return future",
+    "Variance future",
+    "Outright forward|outright",
+    "Flexible forward|window forward",
+    "FLEX option",
+    "Exchange-traded derivative|ETD",
+    "ETF option",
+    "Weekly option|weeklies|weekly",
+    "Commodity forward",
+    "Equity forward",
+    "Bond forward",
+    "VIX future|volatility future",
+    "Gamma swap",
+    "Corridor variance swap|conditional variance swap",
+    "Equity index swap|index swap",
+    "Range forward",
+    "Participating forward",
+    "Prepaid forward|variable prepaid forward",
+    "Extendible option",
+    "Reset option",
+    "Fade-in option",
+    "Bonus certificate",
+    "Discount certificate",
+    "Participatory note|P-note|participation note",
+    "Mini future|micro future|e-mini",
+    "Embedded derivative|embedded option",
+    "Cross-currency basis swap",
+    "Worst-of option|best-of option",
+    "Swap future"
+  ],
+  "ambiguous": [
+    {
+      "text": "knock option",
+      "answers": ["knock-in-option", "knock-out-option"]
+    },
+    {
+      "text": "cross-currency basis",
+      "answers": ["cross-currency-basis-swap", "currency-swap"]
+    }
+  ],
+  "notes": "Ranked by textbook prominence: the four basic types, then common swaps, options and structured products. Option spreads and strategies are left to their own prompt. Warnings left are distinct real names a letter apart, and exact text wins. Fat tail sources: https://www.daytrading.com/himalaya-options and https://upstox.com/learning-center/futures-and-options/what-are-mountain-range-options/article-724/"
+}

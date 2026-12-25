@@ -1,0 +1,841 @@
+{
+  "id": "python-module",
+  "slot": 6,
+  "text": "Name a module in Python's standard library.",
+  "label": "Python standard module",
+  "category": "Code",
+  "scope": "Modules and submodules of Python's standard library, including ones since removed.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 190,
+  "strip": {
+    "prefix": [],
+    "suffix": ["module", "library", "package"]
+  },
+  "sources": [
+    "https://android.googlesource.com/platform/external/python/cpython2/+/96459324c3f633af4b35c29a16ac25aeb7894a7d/Lib/antigravity.py"
+  ],
+  "notes": "The near-neighbour warning (futures, __future__) is two real names. Built from sys.stdlib_module_names of a local CPython 3.13 (private modules left out), with the 3.14 additions, the modules removed in 3.12 and 3.13, and well-known submodules. Jackpot: antigravity, source https://android.googlesource.com/platform/external/python/cpython2/+/96459324c3f633af4b35c29a16ac25aeb7894a7d/Lib/antigravity.py and https://www.python.org/pipermail/baypiggies/2009-May/004738.html Python 3.15 adds profiling and math.integer. Python 2 modules count as removed ones.",
+  "answers": [
+    {
+      "display": "os",
+      "tier": "consensus"
+    },
+    {
+      "display": "sys",
+      "tier": "consensus"
+    },
+    {
+      "display": "math",
+      "tier": "consensus"
+    },
+    {
+      "display": "random",
+      "tier": "consensus"
+    },
+    {
+      "display": "datetime",
+      "tier": "consensus"
+    },
+    {
+      "display": "time",
+      "tier": "consensus"
+    },
+    {
+      "display": "re",
+      "aliases": ["regex", "regular expressions"],
+      "tier": "consensus"
+    },
+    {
+      "display": "json",
+      "tier": "consensus"
+    },
+    {
+      "display": "collections",
+      "tier": "consensus"
+    },
+    {
+      "display": "csv",
+      "tier": "consensus"
+    },
+    {
+      "display": "itertools",
+      "tier": "crowded"
+    },
+    {
+      "display": "functools",
+      "tier": "crowded"
+    },
+    {
+      "display": "this",
+      "aliases": ["zen of python", "import this"],
+      "tier": "crowded"
+    },
+    {
+      "display": "subprocess",
+      "tier": "offindex"
+    },
+    {
+      "display": "pathlib",
+      "tier": "offindex"
+    },
+    {
+      "display": "threading",
+      "tier": "offindex"
+    },
+    {
+      "display": "multiprocessing",
+      "tier": "offindex"
+    },
+    {
+      "display": "asyncio",
+      "tier": "offindex"
+    },
+    {
+      "display": "logging",
+      "tier": "offindex"
+    },
+    {
+      "display": "argparse",
+      "tier": "offindex"
+    },
+    {
+      "display": "unittest",
+      "tier": "offindex"
+    },
+    {
+      "display": "string",
+      "tier": "offindex"
+    },
+    {
+      "display": "copy",
+      "tier": "offindex"
+    },
+    {
+      "display": "heapq",
+      "tier": "offindex"
+    },
+    {
+      "display": "bisect",
+      "tier": "offindex"
+    },
+    {
+      "display": "statistics",
+      "tier": "offindex"
+    },
+    {
+      "display": "sqlite3",
+      "aliases": ["sqlite"],
+      "tier": "offindex"
+    },
+    {
+      "display": "socket",
+      "tier": "offindex"
+    },
+    {
+      "display": "urllib",
+      "tier": "offindex"
+    },
+    {
+      "display": "http",
+      "tier": "offindex"
+    },
+    {
+      "display": "email",
+      "tier": "offindex"
+    },
+    {
+      "display": "shutil",
+      "tier": "offindex"
+    },
+    {
+      "display": "glob",
+      "tier": "offindex"
+    },
+    {
+      "display": "pickle",
+      "tier": "offindex",
+      "aliases": ["cpickle"]
+    },
+    {
+      "display": "typing",
+      "tier": "offindex"
+    },
+    {
+      "display": "dataclasses",
+      "tier": "offindex"
+    },
+    {
+      "display": "enum",
+      "tier": "offindex"
+    },
+    {
+      "display": "tkinter",
+      "aliases": ["tk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "turtle",
+      "tier": "offindex"
+    },
+    {
+      "display": "decimal",
+      "tier": "offindex"
+    },
+    {
+      "display": "fractions",
+      "tier": "offindex"
+    },
+    {
+      "display": "array",
+      "tier": "offindex"
+    },
+    {
+      "display": "queue",
+      "tier": "offindex"
+    },
+    {
+      "display": "hashlib",
+      "tier": "offindex"
+    },
+    {
+      "display": "secrets",
+      "tier": "offindex"
+    },
+    {
+      "display": "uuid",
+      "tier": "offindex"
+    },
+    {
+      "display": "zipfile",
+      "tier": "offindex"
+    },
+    {
+      "display": "calendar",
+      "tier": "offindex"
+    },
+    {
+      "display": "timeit",
+      "tier": "offindex"
+    },
+    {
+      "display": "pdb",
+      "tier": "offindex"
+    },
+    {
+      "display": "inspect",
+      "tier": "offindex"
+    },
+    {
+      "display": "operator",
+      "tier": "offindex"
+    },
+    {
+      "display": "io",
+      "tier": "offindex"
+    },
+    {
+      "display": "abc",
+      "tier": "offindex"
+    },
+    {
+      "display": "contextlib",
+      "tier": "offindex"
+    },
+    {
+      "display": "os.path",
+      "tier": "offindex"
+    },
+    {
+      "display": "base64",
+      "tier": "edge"
+    },
+    {
+      "display": "hmac",
+      "tier": "edge"
+    },
+    {
+      "display": "ssl",
+      "tier": "edge"
+    },
+    {
+      "display": "concurrent",
+      "aliases": ["concurrent.futures", "futures"],
+      "tier": "edge"
+    },
+    {
+      "display": "ctypes",
+      "tier": "edge"
+    },
+    {
+      "display": "gc",
+      "tier": "edge"
+    },
+    {
+      "display": "types",
+      "tier": "edge"
+    },
+    {
+      "display": "pprint",
+      "tier": "edge"
+    },
+    {
+      "display": "textwrap",
+      "tier": "edge"
+    },
+    {
+      "display": "difflib",
+      "tier": "edge"
+    },
+    {
+      "display": "unicodedata",
+      "tier": "edge"
+    },
+    {
+      "display": "codecs",
+      "tier": "edge"
+    },
+    {
+      "display": "configparser",
+      "tier": "edge"
+    },
+    {
+      "display": "tomllib",
+      "tier": "edge"
+    },
+    {
+      "display": "xml",
+      "aliases": ["ElementTree", "xml.etree.ElementTree", "etree"],
+      "tier": "edge"
+    },
+    {
+      "display": "html",
+      "tier": "edge"
+    },
+    {
+      "display": "html.parser",
+      "tier": "edge"
+    },
+    {
+      "display": "json.tool",
+      "tier": "edge"
+    },
+    {
+      "display": "zlib",
+      "tier": "edge"
+    },
+    {
+      "display": "gzip",
+      "tier": "edge"
+    },
+    {
+      "display": "bz2",
+      "tier": "edge"
+    },
+    {
+      "display": "lzma",
+      "tier": "edge"
+    },
+    {
+      "display": "tarfile",
+      "tier": "edge"
+    },
+    {
+      "display": "tempfile",
+      "tier": "edge"
+    },
+    {
+      "display": "fnmatch",
+      "tier": "edge"
+    },
+    {
+      "display": "filecmp",
+      "tier": "edge"
+    },
+    {
+      "display": "stat",
+      "tier": "edge"
+    },
+    {
+      "display": "platform",
+      "tier": "edge"
+    },
+    {
+      "display": "getpass",
+      "tier": "edge"
+    },
+    {
+      "display": "curses",
+      "tier": "edge"
+    },
+    {
+      "display": "readline",
+      "tier": "edge"
+    },
+    {
+      "display": "cmath",
+      "tier": "edge"
+    },
+    {
+      "display": "zoneinfo",
+      "tier": "edge"
+    },
+    {
+      "display": "venv",
+      "tier": "edge"
+    },
+    {
+      "display": "ensurepip",
+      "tier": "edge"
+    },
+    {
+      "display": "importlib",
+      "tier": "edge"
+    },
+    {
+      "display": "pkgutil",
+      "tier": "edge"
+    },
+    {
+      "display": "warnings",
+      "tier": "edge"
+    },
+    {
+      "display": "traceback",
+      "tier": "edge"
+    },
+    {
+      "display": "atexit",
+      "tier": "edge"
+    },
+    {
+      "display": "builtins",
+      "tier": "edge"
+    },
+    {
+      "display": "keyword",
+      "tier": "edge"
+    },
+    {
+      "display": "token",
+      "tier": "edge"
+    },
+    {
+      "display": "tokenize",
+      "tier": "edge"
+    },
+    {
+      "display": "ast",
+      "tier": "edge"
+    },
+    {
+      "display": "dis",
+      "tier": "edge"
+    },
+    {
+      "display": "doctest",
+      "tier": "edge"
+    },
+    {
+      "display": "cProfile",
+      "tier": "edge"
+    },
+    {
+      "display": "profile",
+      "tier": "edge"
+    },
+    {
+      "display": "trace",
+      "tier": "edge"
+    },
+    {
+      "display": "tracemalloc",
+      "tier": "edge"
+    },
+    {
+      "display": "shelve",
+      "tier": "edge"
+    },
+    {
+      "display": "smtplib",
+      "tier": "edge"
+    },
+    {
+      "display": "ftplib",
+      "tier": "edge"
+    },
+    {
+      "display": "poplib",
+      "tier": "edge"
+    },
+    {
+      "display": "imaplib",
+      "tier": "edge"
+    },
+    {
+      "display": "socketserver",
+      "tier": "edge"
+    },
+    {
+      "display": "http.server",
+      "aliases": ["simplehttpserver", "basehttpserver"],
+      "tier": "edge"
+    },
+    {
+      "display": "http.client",
+      "aliases": ["httplib"],
+      "tier": "edge"
+    },
+    {
+      "display": "urllib.request",
+      "aliases": ["urllib2"],
+      "tier": "edge"
+    },
+    {
+      "display": "webbrowser",
+      "tier": "edge"
+    },
+    {
+      "display": "locale",
+      "tier": "edge"
+    },
+    {
+      "display": "gettext",
+      "tier": "edge"
+    },
+    {
+      "display": "shlex",
+      "tier": "edge"
+    },
+    {
+      "display": "collections.abc",
+      "tier": "edge"
+    },
+    {
+      "display": "urllib.parse",
+      "aliases": ["urlparse"],
+      "tier": "edge"
+    },
+    {
+      "display": "logging.handlers",
+      "tier": "edge"
+    },
+    {
+      "display": "email.mime",
+      "tier": "edge"
+    },
+    {
+      "display": "unittest.mock",
+      "aliases": ["mock"],
+      "tier": "edge"
+    },
+    {
+      "display": "struct",
+      "tier": "edge"
+    },
+    {
+      "display": "signal",
+      "tier": "edge"
+    },
+    {
+      "display": "getopt",
+      "tier": "edge"
+    },
+    {
+      "display": "weakref",
+      "tier": "edge"
+    },
+    {
+      "display": "ipaddress",
+      "tier": "edge"
+    },
+    {
+      "display": "select",
+      "tier": "edge"
+    },
+    {
+      "display": "contextvars",
+      "tier": "edge"
+    },
+    {
+      "display": "cgi",
+      "tier": "edge"
+    },
+    {
+      "display": "site",
+      "tier": "edge"
+    },
+    {
+      "display": "cmd",
+      "tier": "edge"
+    },
+    {
+      "display": "code",
+      "tier": "edge"
+    },
+    {
+      "display": "wave",
+      "tier": "edge"
+    },
+    {
+      "display": "sched",
+      "tier": "edge"
+    },
+    {
+      "display": "numbers",
+      "tier": "edge"
+    },
+    {
+      "display": "resource",
+      "tier": "edge"
+    },
+    {
+      "display": "errno",
+      "tier": "edge"
+    },
+    {
+      "display": "distutils",
+      "tier": "edge"
+    },
+    {
+      "display": "pydoc",
+      "tier": "edge"
+    },
+    {
+      "display": "tkinter.ttk",
+      "aliases": ["ttk"],
+      "tier": "edge"
+    },
+    {
+      "display": "xml.dom",
+      "aliases": ["minidom", "xml.dom.minidom"],
+      "tier": "edge"
+    },
+    {
+      "display": "selectors",
+      "tier": "edge"
+    },
+    {
+      "display": "graphlib",
+      "tier": "edge"
+    },
+    {
+      "display": "sysconfig",
+      "tier": "edge"
+    },
+    {
+      "display": "pwd",
+      "tier": "edge"
+    },
+    {
+      "display": "main",
+      "aliases": ["__main__"],
+      "tier": "edge"
+    },
+    {
+      "display": "future",
+      "aliases": ["__future__"],
+      "tier": "edge"
+    },
+    {
+      "display": "lib2to3",
+      "aliases": ["2to3"],
+      "tier": "edge"
+    },
+    {
+      "display": "antigravity",
+      "tier": "fattail",
+      "fact": "Importing antigravity opens an xkcd comic about flying with Python."
+    }
+  ],
+  "tail": [
+    "bdb",
+    "binascii",
+    "codeop",
+    "colorsys",
+    "compileall",
+    "copyreg",
+    "dbm",
+    "encodings",
+    "faulthandler",
+    "fcntl",
+    "fileinput",
+    "genericpath",
+    "grp",
+    "idlelib",
+    "linecache",
+    "mailbox",
+    "marshal",
+    "mimetypes",
+    "mmap",
+    "modulefinder",
+    "msvcrt",
+    "netrc",
+    "nt",
+    "ntpath",
+    "nturl2path",
+    "opcode",
+    "optparse",
+    "pickletools",
+    "plistlib",
+    "posix",
+    "posixpath",
+    "pstats",
+    "pty",
+    "py_compile",
+    "pyclbr",
+    "pydoc_data",
+    "pyexpat",
+    "quopri",
+    "reprlib",
+    "rlcompleter",
+    "runpy",
+    "sre_compile",
+    "sre_constants",
+    "sre_parse",
+    "stringprep",
+    "symtable",
+    "syslog",
+    "tabnanny",
+    "termios",
+    "tty",
+    "turtledemo",
+    "winreg",
+    "winsound",
+    "wsgiref",
+    "xmlrpc|xmlrpclib|xmlrpc.client|xmlrpc.server|simplexmlrpcserver",
+    "zipapp",
+    "zipimport",
+    "aifc",
+    "audioop",
+    "cgitb",
+    "chunk",
+    "crypt",
+    "imghdr",
+    "mailcap",
+    "msilib",
+    "nis",
+    "nntplib",
+    "ossaudiodev",
+    "pipes",
+    "sndhdr",
+    "spwd",
+    "sunau",
+    "telnetlib",
+    "uu",
+    "xdrlib",
+    "imp",
+    "asynchat",
+    "asyncore",
+    "smtpd",
+    "formatter",
+    "parser",
+    "symbol",
+    "binhex",
+    "dummy_threading",
+    "macpath",
+    "StringIO|cStringIO",
+    "thread|_thread",
+    "annotationlib",
+    "compression",
+    "compression.zstd|zstd",
+    "string.templatelib|templatelib",
+    "multiprocessing.shared_memory|shared_memory",
+    "concurrent.interpreters|interpreters",
+    "xml.sax",
+    "xml.parsers.expat|expat",
+    "importlib.metadata",
+    "importlib.resources",
+    "urllib.error",
+    "urllib.robotparser|robotparser",
+    "http.cookies|cookie",
+    "http.cookiejar|cookiejar",
+    "email.message",
+    "encodings.idna",
+    "tkinter.messagebox|messagebox",
+    "tkinter.filedialog|filedialog",
+    "curses.ascii",
+    "asyncio.subprocess",
+    "logging.config",
+    "dbm.gnu|gdbm",
+    "dbm.ndbm|ndbm",
+    "profiling",
+    "profiling.sampling",
+    "profiling.tracing",
+    "math.integer",
+    "ctypes.util",
+    "multiprocessing.pool",
+    "multiprocessing.managers",
+    "multiprocessing.dummy",
+    "bsddb",
+    "sets",
+    "md5",
+    "sha",
+    "commands",
+    "UserDict",
+    "UserList",
+    "UserString",
+    "distutils.core",
+    "json.decoder",
+    "json.encoder",
+    "test",
+    "rexec",
+    "popen2",
+    "new",
+    "htmllib",
+    "sgmllib",
+    "rfc822",
+    "mimetools",
+    "exceptions",
+    "anydbm",
+    "whichdb",
+    "repr",
+    "tkinter.simpledialog|simpledialog",
+    "tkinter.scrolledtext|scrolledtext",
+    "tkinter.font",
+    "tkinter.colorchooser|colorchooser",
+    "tkinter.tix|tix",
+    "tkinter.dnd",
+    "html.entities|htmlentitydefs",
+    "wsgiref.simple_server",
+    "dummy_thread",
+    "dbm.sqlite3",
+    "dbm.dumb|dumbdbm",
+    "pathlib.types",
+    "importlib.abc",
+    "importlib.util",
+    "importlib.machinery",
+    "email.mime.text",
+    "email.utils",
+    "email.parser",
+    "email.policy",
+    "email.header",
+    "curses.panel",
+    "curses.textpad",
+    "dircache",
+    "statvfs",
+    "mhlib",
+    "multifile",
+    "MimeWriter",
+    "ihooks",
+    "Bastion",
+    "fpformat",
+    "hotshot",
+    "imputil",
+    "compiler",
+    "future_builtins",
+    "posixfile",
+    "xmllib",
+    "gopherlib",
+    "whrandom",
+    "mutex",
+    "asyncio.queues",
+    "asyncio.taskgroups",
+    "concurrent.futures.thread",
+    "concurrent.futures.process",
+    "multiprocessing.connection",
+    "xml.etree.cElementTree|celementtree",
+    "unittest.case"
+  ],
+  "ambiguous": []
+}

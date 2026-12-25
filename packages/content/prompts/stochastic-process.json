@@ -1,0 +1,877 @@
+{
+  "id": "stochastic-process",
+  "slot": 7,
+  "text": "Name a stochastic process.",
+  "label": "Stochastic process",
+  "category": "Probability",
+  "scope": "Named random processes and models, in any field. The word \"process\" or \"model\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 70,
+  "strip": {
+    "prefix": [],
+    "suffix": ["process", "processes", "model", "models"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_stochastic_processes_topics",
+    "https://en.wikipedia.org/wiki/Chinese_restaurant_process"
+  ],
+  "ambiguous": [],
+  "notes": "Includes price, rate and volatility models that are defined by a random process, and time series processes. Fat Tail fact: https://en.wikipedia.org/wiki/Chinese_restaurant_process and https://arxiv.org/pdf/1106.2697 A Karhunen-Loève expansion is a theorem, not a process, so it is out. Monte Carlo is a method, not a process.",
+  "answers": [
+    {
+      "display": "Brownian motion",
+      "aliases": [
+        "brownian",
+        "wiener process",
+        "wiener",
+        "standard brownian motion",
+        "bm",
+        "arithmetic brownian motion",
+        "brownian movement",
+        "bachelier"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Poisson process",
+      "aliases": ["poisson", "homogeneous poisson process", "poisson point process", "poisson counting process"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Markov chain",
+      "aliases": [
+        "markov chains",
+        "markov",
+        "markov process",
+        "discrete time markov chain",
+        "dtmc",
+        "discrete markov chain"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Random walk",
+      "aliases": [
+        "simple random walk",
+        "symmetric random walk",
+        "drunkard's walk",
+        "drunk walk",
+        "srw",
+        "gaussian random walk"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Geometric Brownian motion",
+      "aliases": [
+        "gbm",
+        "black scholes",
+        "geometric bm",
+        "black scholes model",
+        "exponential brownian motion",
+        "samuelson model"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Ornstein-Uhlenbeck process",
+      "aliases": [
+        "ou",
+        "ornstein uhlenbeck",
+        "mean reverting process",
+        "mean reversion",
+        "ornstein",
+        "uhlenbeck",
+        "mean reverting"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Martingale",
+      "aliases": ["martingales", "martingale process"],
+      "tier": "crowded"
+    },
+    {
+      "display": "ARCH",
+      "aliases": ["autoregressive conditional heteroskedasticity"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lévy process",
+      "aliases": ["levy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gaussian process",
+      "aliases": ["gaussian", "gp", "normal process"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bernoulli process",
+      "aliases": ["bernoulli", "coin flipping", "coin toss", "coin flips", "bernoulli trials"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jump diffusion",
+      "aliases": ["jump diffusion process", "merton jump diffusion", "merton", "jump diffusion model", "mjd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "White noise",
+      "aliases": ["gaussian white noise", "noise"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cox-Ingersoll-Ross process",
+      "aliases": [
+        "cir",
+        "cox ingersoll ross",
+        "square root process",
+        "feller process square root",
+        "feller square root process"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vasicek model",
+      "aliases": ["vasicek"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Heston model",
+      "aliases": ["heston", "heston process"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Branching process",
+      "aliases": ["galton watson process", "galton watson", "branching", "bienayme galton watson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Birth-death process",
+      "aliases": ["birth and death process", "birth death", "birth and death"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Itô process",
+      "aliases": ["ito", "ito diffusion", "ito processes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Diffusion process",
+      "aliases": ["diffusion"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hidden Markov model",
+      "aliases": ["hmm", "hidden markov", "hidden markov chain"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stationary process",
+      "aliases": [
+        "stationary",
+        "strictly stationary process",
+        "weakly stationary process",
+        "wide sense stationary process",
+        "stationary stochastic process"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Compound Poisson process",
+      "aliases": ["compound poisson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Continuous-time Markov chain",
+      "aliases": ["ctmc", "continuous time markov process", "continuous markov chain", "markov jump process"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Renewal process",
+      "aliases": ["renewal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Autoregressive process",
+      "aliases": ["ar", "autoregression", "ar(1)", "ar(p)", "autoregressive", "first order autoregressive"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Moving average process",
+      "aliases": ["ma", "moving average", "ma(1)", "ma(q)"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ARMA",
+      "aliases": ["autoregressive moving average", "arma process"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ARIMA",
+      "aliases": ["autoregressive integrated moving average", "arima process", "sarima"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GARCH",
+      "aliases": ["garch(1,1)", "generalized autoregressive conditional heteroskedasticity", "generalised arch"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Queue",
+      "aliases": [
+        "queueing process",
+        "m/m/1 queue",
+        "mm1",
+        "queue process",
+        "queuing",
+        "queueing",
+        "queuing process",
+        "queuing theory",
+        "queueing theory",
+        "queues"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gambler's ruin",
+      "aliases": ["gambler ruin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Markov decision process",
+      "aliases": ["mdp", "markov decision"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fractional Brownian motion",
+      "aliases": ["fbm", "fractional brownian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hawkes process",
+      "aliases": ["hawkes", "self exciting process", "self exciting point process", "hawkes point process"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Brownian bridge",
+      "aliases": ["tied down brownian motion"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Radioactive decay",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Black-Derman-Toy model",
+      "aliases": ["bdt", "black derman toy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stochastic differential equation",
+      "aliases": ["sde", "sdes", "stochastic differential equations"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hull-White model",
+      "aliases": ["hull white", "extended vasicek"],
+      "tier": "edge"
+    },
+    {
+      "display": "SABR model",
+      "aliases": ["sabr", "stochastic alpha beta rho"],
+      "tier": "edge"
+    },
+    {
+      "display": "Variance gamma process",
+      "aliases": ["variance gamma", "vg process", "vg", "laplace motion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gamma process",
+      "aliases": ["gamma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bessel process",
+      "aliases": ["bessel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dirichlet process",
+      "aliases": ["dirichlet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Point process",
+      "aliases": ["point processes", "spatial point process"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cox process",
+      "aliases": ["doubly stochastic poisson process", "cox", "doubly stochastic poisson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Non-homogeneous Poisson process",
+      "aliases": [
+        "inhomogeneous poisson process",
+        "nonhomogeneous poisson",
+        "inhomogeneous poisson",
+        "nhpp",
+        "time varying poisson process"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Counting process",
+      "aliases": ["counting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Semi-Markov process",
+      "aliases": ["semi markov", "markov renewal process"],
+      "tier": "edge"
+    },
+    {
+      "display": "Submartingale",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Supermartingale",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Local martingale",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Semimartingale",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lévy flight",
+      "aliases": ["levy flights"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stable process",
+      "aliases": ["alpha stable process", "levy stable process", "alpha stable", "stable levy process"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inverse Gaussian process",
+      "aliases": ["inverse gaussian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Normal-inverse Gaussian process",
+      "aliases": ["nig", "normal inverse gaussian"],
+      "tier": "edge"
+    },
+    {
+      "display": "CGMY process",
+      "aliases": ["cgmy", "tempered stable process", "kobol", "tempered stable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Constant elasticity of variance model",
+      "aliases": ["cev", "constant elasticity of variance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Local volatility model",
+      "aliases": ["local volatility", "dupire", "dupire model", "local vol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stochastic volatility model",
+      "aliases": ["stochastic volatility", "stoch vol", "sv model"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rough volatility",
+      "aliases": ["rough bergomi", "rough vol", "rough heston"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bergomi model",
+      "aliases": ["bergomi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bates model",
+      "aliases": ["bates", "stochastic volatility jump"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kou model",
+      "aliases": ["kou", "double exponential jump diffusion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ho-Lee model",
+      "aliases": ["ho lee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Black-Karasinski model",
+      "aliases": ["black karasinski"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heath-Jarrow-Morton framework",
+      "aliases": ["hjm", "heath jarrow morton"],
+      "tier": "edge"
+    },
+    {
+      "display": "LIBOR market model",
+      "aliases": ["bgm", "brace gatarek musiela", "lmm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brownian motion with drift",
+      "aliases": ["drifted brownian motion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reflected Brownian motion",
+      "aliases": ["reflecting brownian motion", "reflected brownian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brownian excursion",
+      "aliases": ["excursion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brownian meander",
+      "aliases": ["meander"],
+      "tier": "edge"
+    },
+    {
+      "display": "Two-dimensional Brownian motion",
+      "aliases": [
+        "planar brownian motion",
+        "2d brownian motion",
+        "multidimensional brownian motion",
+        "correlated brownian motion"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Self-avoiding walk",
+      "aliases": ["saw", "self avoiding random walk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Biased random walk",
+      "aliases": ["asymmetric random walk", "random walk with drift"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lazy random walk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Telegraph process",
+      "aliases": ["random telegraph process", "telegraph", "random telegraph signal", "telegraph noise", "kac process"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shot noise",
+      "aliases": ["shot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pink noise",
+      "aliases": ["1/f noise", "flicker noise"],
+      "tier": "edge"
+    },
+    {
+      "display": "Red noise",
+      "aliases": ["brown noise", "brownian noise"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pólya's urn",
+      "aliases": ["polya urn", "polya", "polya process", "urn process", "urn model", "urn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ehrenfest model",
+      "aliases": ["ehrenfest", "ehrenfest urn", "dog flea model", "ehrenfest chain"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pure birth process",
+      "aliases": ["yule process", "yule", "yule furry process", "birth process", "pure birth"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pure death process",
+      "aliases": ["death process"],
+      "tier": "edge"
+    },
+    {
+      "display": "Metropolis-Hastings algorithm",
+      "aliases": ["mcmc", "markov chain monte carlo", "metropolis hastings", "metropolis", "monte carlo markov chain"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gibbs sampling",
+      "aliases": ["gibbs sampler", "gibbs"],
+      "tier": "edge"
+    },
+    {
+      "display": "SIR epidemic process",
+      "aliases": [
+        "stochastic sir",
+        "sir",
+        "epidemic process",
+        "sir model",
+        "epidemic model",
+        "epidemic",
+        "seir",
+        "seir model"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Contact process",
+      "aliases": ["contact"],
+      "tier": "edge"
+    },
+    {
+      "display": "Percolation",
+      "aliases": ["percolation process", "directed percolation", "bond percolation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ising model",
+      "aliases": ["ising", "glauber dynamics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Random field",
+      "aliases": ["gaussian random field", "random fields", "grf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Markov random field",
+      "aliases": ["mrf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Langevin dynamics",
+      "aliases": ["langevin", "langevin equation", "langevin process", "langevin diffusion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gauss-Markov process",
+      "aliases": ["gauss markov"],
+      "tier": "edge"
+    },
+    {
+      "display": "Feller process",
+      "aliases": ["feller"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regime-switching model",
+      "aliases": ["regime switching", "markov switching", "markov switching model", "hamilton model"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vector autoregression",
+      "aliases": ["var", "vector autoregressive", "vector autoregressive process"],
+      "tier": "edge"
+    },
+    {
+      "display": "ARFIMA",
+      "aliases": ["farima", "fractionally integrated arma", "fractional arima"],
+      "tier": "edge"
+    },
+    {
+      "display": "EGARCH",
+      "aliases": ["exponential garch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kalman filter process",
+      "aliases": ["state space model", "linear gaussian state space model", "kalman filter", "kalman", "state space"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reversible Markov chain",
+      "aliases": ["reversible process", "reversible"],
+      "tier": "edge"
+    },
+    {
+      "display": "Absorbing Markov chain",
+      "aliases": ["absorbing chain"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ergodic process",
+      "aliases": ["ergodic", "ergodic markov chain"],
+      "tier": "edge"
+    },
+    {
+      "display": "Independent and identically distributed sequence",
+      "aliases": ["iid", "iid process", "iid sequence", "dice", "dice roll", "rolling dice", "dice rolls"],
+      "tier": "edge"
+    },
+    {
+      "display": "M/M/c queue",
+      "aliases": ["mmc", "multi server queue", "erlang c"],
+      "tier": "edge"
+    },
+    {
+      "display": "M/G/1 queue",
+      "aliases": ["mg1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jump process",
+      "aliases": ["jump", "pure jump process"],
+      "tier": "edge"
+    },
+    {
+      "display": "Risk process",
+      "aliases": ["cramer lundberg", "cramer lundberg model", "ruin process", "surplus process"],
+      "tier": "edge"
+    },
+    {
+      "display": "Random walk on a graph",
+      "aliases": ["random walk on graphs", "random surfer", "pagerank", "random surfer model"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stochastic gradient descent",
+      "aliases": ["sgd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cyclostationary process",
+      "aliases": ["cyclostationary"],
+      "tier": "edge"
+    },
+    {
+      "display": "Self-similar process",
+      "aliases": ["self similar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Binomial tree",
+      "aliases": [
+        "binomial",
+        "crr",
+        "cox ross rubinstein",
+        "binomial options pricing model",
+        "binomial lattice",
+        "binomial option pricing"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trinomial tree",
+      "aliases": ["trinomial", "trinomial lattice"],
+      "tier": "edge"
+    },
+    {
+      "display": "GJR-GARCH",
+      "aliases": ["gjr", "threshold garch", "tgarch"],
+      "tier": "edge"
+    },
+    {
+      "display": "VARMA",
+      "aliases": ["vector arma", "varmax"],
+      "tier": "edge"
+    },
+    {
+      "display": "ARMAX",
+      "aliases": ["arimax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cauchy process",
+      "aliases": ["cauchy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Card shuffling",
+      "aliases": ["riffle shuffle", "shuffling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lognormal process",
+      "aliases": ["lognormal", "displaced diffusion", "shifted lognormal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Garman-Kohlhagen model",
+      "aliases": ["garman kohlhagen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Potts model",
+      "aliases": ["potts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chinese restaurant process",
+      "aliases": ["chinese restaurant", "crp"],
+      "tier": "fattail",
+      "fact": "Each new diner joins a busy table or starts a new one, in a restaurant with endless tables."
+    }
+  ],
+  "tail": [
+    "Subordinator|subordinated process|time changed brownian motion|subordinated brownian motion",
+    "Skellam process|skellam",
+    "Negative binomial process",
+    "Beta process",
+    "Indian buffet process|ibp|indian buffet",
+    "Pitman-Yor process|pitman yor",
+    "Stick-breaking process|stick breaking|gem process",
+    "Moran process|moran|moran model",
+    "Wright-Fisher model|wright fisher|wright fisher process|fisher wright",
+    "Coalescent process|kingman's coalescent|coalescent|kingman coalescent",
+    "Fleming-Viot process|fleming viot",
+    "Wishart process|wishart",
+    "Jacobi process|jacobi|jacobi diffusion",
+    "Dyson Brownian motion|dyson",
+    "Schramm-Loewner evolution|sle|schramm loewner|stochastic loewner evolution",
+    "Loop-erased random walk|lerw|loop erased walk",
+    "Reinforced random walk|edge reinforced random walk",
+    "Quantum walk|quantum random walk",
+    "Random walk in random environment|rwre",
+    "Continuous-time random walk|ctrw",
+    "Persistent random walk|correlated random walk",
+    "Branching random walk",
+    "Branching Brownian motion",
+    "Bellman-Harris process|bellman harris|age dependent branching process",
+    "Crump-Mode-Jagers process|crump mode jagers",
+    "Voter model|voter",
+    "Exclusion process|asep|tasep|simple exclusion process|asymmetric simple exclusion process|totally asymmetric simple exclusion process",
+    "Zero-range process|zero range",
+    "Interacting particle system",
+    "Chinese restaurant franchise|hierarchical dirichlet process|hdp",
+    "Determinantal point process|dpp|determinantal",
+    "Matérn process|matern|matern point process|matern gaussian process",
+    "Thomas process|thomas cluster process|neyman scott process|neyman scott",
+    "Gibbs point process|gibbs process",
+    "Strauss process|strauss",
+    "Marked point process|marked poisson process",
+    "Marked renewal reward process|renewal reward process|renewal reward",
+    "Alternating renewal process",
+    "Delayed renewal process",
+    "Regenerative process|regenerative",
+    "Piecewise-deterministic Markov process|pdmp|piecewise deterministic",
+    "Markov-modulated Poisson process|mmpp|markov modulated poisson",
+    "Markovian arrival process|markov arrival process|batch markovian arrival process",
+    "Markov additive process",
+    "Additive process|sato process",
+    "Affine process|affine jump diffusion|affine",
+    "Pearson diffusion",
+    "Sticky Brownian motion|sticky",
+    "Skew Brownian motion",
+    "Killed Brownian motion|absorbed brownian motion",
+    "Integrated Brownian motion",
+    "Brownian motion on a sphere|spherical brownian motion",
+    "Brownian sheet",
+    "Brownian web",
+    "Brownian snake|superprocess|super brownian motion|dawson watanabe superprocess",
+    "Brownian tree|continuum random tree",
+    "Gaussian free field|gff",
+    "Airy process|airy",
+    "KPZ equation|kardar parisi zhang|kpz",
+    "Fractional Ornstein-Uhlenbeck process|fractional ou",
+    "Generalized Ornstein-Uhlenbeck process|levy driven ou",
+    "Barndorff-Nielsen-Shephard model|bns|barndorff nielsen shephard",
+    "Multifractal random walk|mrw",
+    "Markov switching multifractal|msm",
+    "Hermite process|rosenblatt process|rosenblatt",
+    "Lévy bridge|gamma bridge",
+    "Volterra process",
+    "Hunt process",
+    "Predictable process",
+    "Adapted process|adapted|non anticipating process",
+    "Càdlàg process|cadlag",
+    "Progressively measurable process",
+    "Harris chain",
+    "Uniform empirical process|empirical process|empirical",
+    "Doob martingale|levy martingale",
+    "Exponential martingale|doleans dade exponential|stochastic exponential",
+    "De Moivre's martingale",
+    "Reverse martingale|backward martingale",
+    "Quasimartingale",
+    "3/2 model|three halves model",
+    "Chen model",
+    "Longstaff-Schwartz model|longstaff schwartz",
+    "Rendleman-Bartter model|rendleman bartter",
+    "Schwartz one-factor model|schwartz model|gibson schwartz",
+    "Abelian sandpile model|sandpile|sandpile model",
+    "Forest-fire model|forest fire",
+    "Diffusion-limited aggregation|dla",
+    "Eden growth model|eden model",
+    "First-passage percolation",
+    "Random sequential adsorption|car parking problem|random car parking",
+    "Preferential attachment process|preferential attachment|barabasi albert|barabasi albert model",
+    "Random graph process|erdos renyi process|erdos renyi",
+    "Fragmentation process",
+    "Simulated annealing",
+    "Autoregressive conditional duration|acd",
+    "Threshold autoregressive model|tar|setar",
+    "INAR process|integer valued autoregressive",
+    "Bilinear process",
+    "Harmonic process",
+    "Queue network|jackson network|queueing network",
+    "Fork-join queue|fork join",
+    "Fluid queue",
+    "Hidden semi-Markov model|hsmm",
+    "Variable-order Markov model|variable order markov|variable length markov chain",
+    "Higher-order Markov chain|second order markov chain",
+    "Partially observable Markov decision process|pomdp",
+    "Quantum stochastic process|quantum brownian motion",
+    "Binomial process|binomial point process",
+    "IGARCH|integrated garch",
+    "HAR model|heterogeneous autoregressive|har",
+    "Meixner process|meixner",
+    "Compensated Poisson process|compensated poisson",
+    "Fractional Poisson process|fractional poisson",
+    "Blue noise",
+    "Violet noise|purple noise",
+    "Wiener sausage",
+    "Elephant random walk",
+    "Lévy walk|levy walk",
+    "Hoppe urn|hoppe",
+    "Stochastic block model|sbm",
+    "Watts-Strogatz model|watts strogatz|small world network",
+    "Ballistic deposition",
+    "G2++ model|g2++|two factor gaussian model",
+    "CIR++ model|cir++",
+    "Cheyette model|cheyette",
+    "Brennan-Schwartz model|brennan schwartz",
+    "Stein-Stein model|stein stein",
+    "Schöbel-Zhu model|schobel zhu",
+    "Double Heston model|double heston",
+    "Fong-Vasicek model|fong vasicek",
+    "M/D/1 queue|m/d/1",
+    "Dam process|storage process",
+    "Rayleigh process|rayleigh",
+    "Gillespie algorithm|gillespie",
+    "Stochastic Lotka-Volterra model|lotka volterra",
+    "Vector error correction model|vecm|error correction model",
+    "Bernoulli scheme|bernoulli shift",
+    "Random waypoint model|random waypoint"
+  ]
+}

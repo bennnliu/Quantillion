@@ -1,0 +1,946 @@
+{
+  "id": "trading-strategy",
+  "slot": 4,
+  "text": "Name a trading strategy.",
+  "label": "Trading strategy",
+  "category": "Strategy",
+  "scope": "Any named way to trade or invest, for any market. Chart set-ups and main option trades count.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 130,
+  "strip": {
+    "prefix": [],
+    "suffix": ["strategy", "strategies", "trading", "trade", "trades", "investing", "system", "method", "approach"]
+  },
+  "sources": [
+    "https://papers.ssrn.com/abstract=3247865",
+    "https://www.daytrading.com/types-of-traders",
+    "https://newtraderu.com/2020/08/15/turtle-soup-trading-strategy"
+  ],
+  "answers": [
+    {
+      "display": "Day trading",
+      "aliases": ["intraday", "intraday trading", "daytrade", "day"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Swing trading",
+      "aliases": ["swing"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Scalping",
+      "aliases": ["scalp", "scalper", "1 minute scalping"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Buy and hold",
+      "aliases": [
+        "hold",
+        "holding",
+        "hodl",
+        "hodling",
+        "long term investing",
+        "long term",
+        "long term holding",
+        "buy hold"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Trend following",
+      "aliases": ["trend", "trend trading", "trend follow", "follow the trend", "trading the trend"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Momentum trading",
+      "aliases": ["momentum", "momo", "momentum investing"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Arbitrage",
+      "aliases": ["arb", "arbing"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Buy the dip",
+      "aliases": ["dip buying", "btd", "btfd", "buying the dip", "buying dips"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Short selling",
+      "aliases": ["short", "shorting", "going short", "sell short"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pairs trading",
+      "aliases": ["pairs", "pair trade", "pair trading"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Carry trade",
+      "aliases": ["carry", "currency carry"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Mean reversion",
+      "aliases": ["reversion to the mean", "mean reverting"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Dollar-cost averaging",
+      "aliases": ["dca", "cost averaging", "pound cost averaging", "dollar cost average"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Breakout trading",
+      "aliases": ["breakout", "breakouts", "trading breakouts", "breakdown"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Position trading",
+      "aliases": ["position"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Value investing",
+      "aliases": ["value"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Growth investing",
+      "aliases": ["growth"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dividend investing",
+      "aliases": ["dividend", "dividends", "dividend growth", "income investing", "income"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Index investing",
+      "aliases": ["index", "indexing", "passive investing", "passive", "index fund investing", "index funds"],
+      "tier": "offindex"
+    },
+    {
+      "display": "News trading",
+      "aliases": ["news", "trading the news", "event trading", "trade the news"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Range trading",
+      "aliases": ["range", "range bound", "channel trading", "sideways trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reversal trading",
+      "aliases": ["reversal", "reversals"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Contrarian trading",
+      "aliases": ["contrarian", "contrarian investing", "fade the crowd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Algorithmic trading",
+      "aliases": [
+        "algo",
+        "algo trading",
+        "algos",
+        "automated trading",
+        "bot trading",
+        "automated",
+        "bots",
+        "algorithmic",
+        "auto trading",
+        "autotrading"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "High-frequency trading",
+      "aliases": ["hft", "high frequency"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Market making",
+      "aliases": ["market maker", "mm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Statistical arbitrage",
+      "aliases": ["stat arb", "statarb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Long/short equity",
+      "aliases": ["long short", "long and short", "equity long short"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hedging",
+      "aliases": ["hedge", "hedged"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Price action",
+      "aliases": ["price action trading", "pa trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Copy trading",
+      "aliases": ["copy", "social trading", "mirror trading", "copytrading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Grid trading",
+      "aliases": ["grid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Martingale",
+      "aliases": ["doubling down", "martingale betting", "double down"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Moving average crossover",
+      "aliases": [
+        "moving average",
+        "ma crossover",
+        "ma cross",
+        "sma crossover",
+        "ema crossover",
+        "golden cross",
+        "crossover",
+        "moving averages",
+        "ema",
+        "sma"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gap trading",
+      "aliases": ["gap", "gap and go", "gap fill", "fade the gap", "fading the gap"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Support and resistance",
+      "aliases": ["support resistance", "s&r"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Options trading",
+      "aliases": ["options", "option trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Covered call",
+      "aliases": ["covered calls", "buy write", "covered call writing", "selling calls", "sell calls"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Straddle",
+      "aliases": ["long straddle", "short straddle"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wheel strategy",
+      "aliases": ["wheel", "the wheel", "options wheel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Iron condor",
+      "aliases": ["condor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Technical analysis",
+      "aliases": ["technical trading", "technicals", "ta"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fundamental analysis",
+      "aliases": ["fundamental trading", "fundamentals", "fundamental"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sector rotation",
+      "aliases": ["rotation", "sector investing", "sector"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Global macro",
+      "aliases": ["macro", "macro trading", "macro investing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quantitative trading",
+      "aliases": ["quant", "quant trading", "quantitative", "systematic trading", "systematic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Merger arbitrage",
+      "aliases": ["merger arb", "risk arbitrage", "risk arb", "deal arb", "m&a arbitrage"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Margin trading",
+      "aliases": ["margin", "leverage trading", "leverage", "leveraged trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Paper trading",
+      "aliases": ["paper", "demo trading", "simulated trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Diversification",
+      "aliases": ["diversify", "diversified", "diversifying"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Averaging down",
+      "aliases": ["average down"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Futures trading",
+      "aliases": ["futures"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Forex trading",
+      "aliases": ["forex", "fx trading", "currency trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crypto trading",
+      "aliases": ["crypto", "bitcoin trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Commodity trading",
+      "aliases": ["commodities trading", "commodity"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stock trading",
+      "aliases": ["share trading", "equity trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Going long",
+      "aliases": ["long", "buying long", "buying stocks", "go long"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buying calls",
+      "aliases": ["long call", "call", "buy calls"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buying puts",
+      "aliases": ["long put", "put", "buy puts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Risk management",
+      "aliases": ["stop loss", "stop losses", "position sizing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pullback trading",
+      "aliases": ["pullback", "pullbacks", "buying pullbacks", "retracement trading", "retracement"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buy low, sell high",
+      "aliases": ["buy low"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Real estate investing",
+      "aliases": ["real estate", "property investing", "property"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fibonacci trading",
+      "aliases": ["fibonacci", "fib", "fibonacci retracement", "fib retracement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smart money concepts",
+      "aliases": ["smc", "ict", "inner circle trader", "smart money"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seasonal trading",
+      "aliases": ["seasonal", "seasonality", "seasonals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Event-driven trading",
+      "aliases": ["event driven", "event-driven investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turtle trading",
+      "aliases": ["turtle", "turtles", "turtle traders"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Opening range breakout",
+      "aliases": ["orb", "opening range", "open range breakout"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dogs of the Dow",
+      "aliases": ["dogs of dow", "dow dogs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Overnight trading",
+      "aliases": ["overnight", "overnight holding"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pyramiding",
+      "aliases": ["pyramid", "averaging up", "average up"],
+      "tier": "edge"
+    },
+    {
+      "display": "Averaging in",
+      "aliases": ["scaling in", "scale in", "scaling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market timing",
+      "aliases": ["timing the market", "time the market"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tape reading",
+      "aliases": ["reading the tape", "order flow trading", "order flow", "orderflow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market neutral",
+      "aliases": ["equity market neutral", "dollar neutral", "beta neutral"],
+      "tier": "edge"
+    },
+    {
+      "display": "Convertible arbitrage",
+      "aliases": ["convertible arb", "convert arb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Index arbitrage",
+      "aliases": ["index arb", "program trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Triangular arbitrage",
+      "aliases": ["tri arb", "triangle arbitrage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Volatility trading",
+      "aliases": ["volatility", "vol trading", "trading volatility"],
+      "tier": "edge"
+    },
+    {
+      "display": "Volatility arbitrage",
+      "aliases": ["vol arb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Delta-neutral trading",
+      "aliases": ["delta neutral", "delta hedging"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gamma scalping",
+      "aliases": ["gamma scalp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Butterfly spread",
+      "aliases": ["butterfly", "iron butterfly", "broken wing butterfly", "iron fly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Strangle",
+      "aliases": ["long strangle", "short strangle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit spread",
+      "aliases": ["bull put spread", "bear call spread", "selling credit spreads"],
+      "tier": "edge"
+    },
+    {
+      "display": "Debit spread",
+      "aliases": ["bull call spread", "bear put spread"],
+      "tier": "edge"
+    },
+    {
+      "display": "Calendar spread",
+      "aliases": ["calendar", "time spread"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash-secured put",
+      "aliases": ["cash secured puts", "csp", "selling puts", "put selling", "sell puts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Protective put",
+      "aliases": ["married put"],
+      "tier": "edge"
+    },
+    {
+      "display": "Collar",
+      "aliases": ["protective collar", "zero cost collar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Short squeeze trading",
+      "aliases": ["short squeeze", "squeeze", "squeeze play"],
+      "tier": "edge"
+    },
+    {
+      "display": "VWAP trading",
+      "aliases": ["vwap", "vwap bounce", "vwap reversion", "vwap execution"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pump and dump",
+      "aliases": ["pump"],
+      "tier": "edge"
+    },
+    {
+      "display": "Earnings trading",
+      "aliases": ["earnings", "trading earnings", "earnings play", "earnings run"],
+      "tier": "edge"
+    },
+    {
+      "display": "Post-earnings drift",
+      "aliases": ["pead", "post earnings announcement drift", "earnings momentum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Factor investing",
+      "aliases": ["factor", "smart beta", "multi-factor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Relative strength trading",
+      "aliases": ["relative strength", "relative strength investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Relative value",
+      "aliases": ["relative value arbitrage", "rv trading", "rel val"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fixed income arbitrage",
+      "aliases": ["bond arbitrage", "fixed income arb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Activist investing",
+      "aliases": ["activist", "activism", "shareholder activism"],
+      "tier": "edge"
+    },
+    {
+      "display": "Distressed investing",
+      "aliases": ["distressed", "distressed debt", "vulture investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rebalancing",
+      "aliases": ["portfolio rebalancing", "rebalance"],
+      "tier": "edge"
+    },
+    {
+      "display": "60/40 portfolio",
+      "aliases": ["60 40", "sixty forty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barbell strategy",
+      "aliases": ["barbell"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bond ladder",
+      "aliases": ["laddering", "ladder", "bond laddering", "cd ladder"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elliott wave",
+      "aliases": ["elliott wave trading", "elliot wave", "waves", "wave trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fading",
+      "aliases": ["fade", "fade the move", "fading the move"],
+      "tier": "edge"
+    },
+    {
+      "display": "IPO flipping",
+      "aliases": ["ipo", "ipo investing", "stagging", "flipping", "ipo trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Insider trading",
+      "aliases": ["insider buying", "following insiders", "insider"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spread trading",
+      "aliases": ["spread", "spreads"],
+      "tier": "edge"
+    },
+    {
+      "display": "RSI strategy",
+      "aliases": ["rsi", "rsi divergence", "overbought and oversold", "oversold bounce"],
+      "tier": "edge"
+    },
+    {
+      "display": "MACD strategy",
+      "aliases": ["macd", "macd crossover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bollinger band strategy",
+      "aliases": ["bollinger", "bollinger bands", "bollinger band squeeze", "bollinger squeeze"],
+      "tier": "edge"
+    },
+    {
+      "display": "Candlestick trading",
+      "aliases": ["candlestick", "candlesticks", "candlestick patterns"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chart pattern trading",
+      "aliases": [
+        "chart patterns",
+        "pattern trading",
+        "patterns",
+        "head and shoulders",
+        "cup and handle",
+        "double top",
+        "triple top",
+        "double bottom",
+        "triangles"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Penny stock trading",
+      "aliases": ["penny stocks", "penny stock"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yield farming",
+      "aliases": ["liquidity mining", "farming"],
+      "tier": "edge"
+    },
+    {
+      "display": "CANSLIM",
+      "aliases": ["can slim", "canslim investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Risk parity",
+      "aliases": ["all weather", "all weather portfolio", "risk parity portfolio"],
+      "tier": "edge"
+    },
+    {
+      "display": "0DTE trading",
+      "aliases": ["0dte", "zero dte", "zero day options", "0 dte"],
+      "tier": "edge"
+    },
+    {
+      "display": "Latency arbitrage",
+      "aliases": ["latency arb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sniping",
+      "aliases": ["snipe", "token sniping"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stop hunting",
+      "aliases": ["stop hunt", "liquidity grab", "liquidity sweep"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trend line trading",
+      "aliases": ["trendline", "trendlines", "trendline trading", "trend line"],
+      "tier": "edge"
+    },
+    {
+      "display": "Small-cap investing",
+      "aliases": ["small cap", "small caps", "size factor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sell in May",
+      "aliases": ["sell in may and go away", "halloween strategy", "halloween indicator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bull flag trading",
+      "aliases": ["bull flag", "flag", "flag trading", "flags"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trailing stop strategy",
+      "aliases": ["trailing stop", "trailing stops"],
+      "tier": "edge"
+    },
+    {
+      "display": "LEAPS",
+      "aliases": ["leap", "leaps options"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bond trading",
+      "aliases": ["bonds trading", "bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "YOLO trade",
+      "aliases": ["yolo", "all in", "going all in"],
+      "tier": "edge"
+    },
+    {
+      "display": "ESG investing",
+      "aliases": ["esg", "sustainable investing", "ethical investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bottom-up investing",
+      "aliases": ["bottom up", "stock picking"],
+      "tier": "edge"
+    },
+    {
+      "display": "Machine learning trading",
+      "aliases": ["machine learning", "ai trading", "deep learning trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buy the rumour, sell the news",
+      "aliases": ["buy the rumor sell the news", "buy the rumor", "buy the rumour", "sell the news"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thematic investing",
+      "aliases": ["thematic", "themes", "theme investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sentiment trading",
+      "aliases": ["sentiment", "social sentiment trading", "sentiment analysis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Supply and demand trading",
+      "aliases": ["supply and demand", "supply and demand zones"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spread betting",
+      "tier": "edge"
+    },
+    {
+      "display": "Staking",
+      "aliases": ["crypto staking"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blue chip investing",
+      "aliases": ["blue chips", "blue chip", "large cap", "large cap investing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Signal trading",
+      "aliases": ["signals", "trading signals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Discretionary trading",
+      "aliases": ["manual trading", "manual", "discretionary"],
+      "tier": "edge"
+    },
+    {
+      "display": "Asset allocation",
+      "aliases": ["strategic asset allocation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dividend reinvestment",
+      "aliases": ["reinvesting dividends", "reinvest dividends", "drip"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gold trading",
+      "aliases": ["gold"],
+      "tier": "edge"
+    },
+    {
+      "display": "ETF trading",
+      "aliases": ["etfs", "etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "After-hours trading",
+      "aliases": ["after hours", "premarket", "pre-market trading", "extended hours trading", "premarket trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turtle Soup",
+      "aliases": ["turtle soup pattern", "turtle soup plus one"],
+      "tier": "fattail",
+      "fact": "Turtle Soup eats the famous Turtle traders for lunch: it bets that their 20-day breakouts will fail."
+    }
+  ],
+  "tail": [
+    "Cash and carry|cash and carry arbitrage|basis trade|basis trading|basis",
+    "Reverse cash and carry|reverse cash and carry arbitrage",
+    "Funding rate arbitrage|funding arb|funding arbitrage|funding rate farming",
+    "Yield curve trade|steepener|flattener|curve trade|curve trading|yield curve",
+    "Riding the yield curve|roll down|rolling down the yield curve|rolldown",
+    "Bond immunisation|immunisation|immunization|immunized portfolio",
+    "Bullet strategy|bullet",
+    "Core and satellite|core satellite",
+    "Constant proportion portfolio insurance|cppi|portfolio insurance",
+    "Permanent portfolio|harry browne portfolio",
+    "Magic formula investing|magic formula|greenblatt formula",
+    "Net-net investing|net net|net nets|cigar butt|cigar butt investing|cigar butts",
+    "GARP|growth at a reasonable price",
+    "Value averaging|dollar value averaging",
+    "Dual momentum|antonacci dual momentum",
+    "Time series momentum|tsmom|absolute momentum",
+    "Cross-sectional momentum|xsmom",
+    "Managed futures|cta|cta trend",
+    "Tactical asset allocation|tactical allocation|taa|tactical",
+    "Low volatility investing|low vol|low volatility|low volatility anomaly",
+    "Quality investing|quality",
+    "Quality minus junk|qmj",
+    "Dispersion trading|dispersion|dispersion trade",
+    "Tail hedging|tail hedge|tail risk hedging|black swan investing|black swan protection",
+    "Dividend capture|dividend stripping|dividend harvesting",
+    "Dividend arbitrage|div arb",
+    "Capital structure arbitrage|cap structure arbitrage|capital structure arb",
+    "ETF arbitrage|etf arb|creation redemption arbitrage",
+    "Closed-end fund arbitrage|cef arbitrage|closed end fund discount",
+    "Dual-listed arbitrage|dual listing arbitrage|adr arbitrage|cross listing arbitrage",
+    "Spatial arbitrage|cross exchange arbitrage|geographic arbitrage|cross-border arbitrage|exchange arbitrage",
+    "Regulatory arbitrage|reg arb",
+    "Cross-currency basis trade|basis swap arbitrage",
+    "SPAC arbitrage|spac arb",
+    "Holding company arbitrage|holdco arbitrage|stub trade|stub trading",
+    "Spin-off investing|spin offs|spinoffs|spinoff investing|spin-off",
+    "Special situations|special situation investing|special sits",
+    "Crack spread|crack spread trade",
+    "Crush spread|soybean crush|crush",
+    "Spark spread|spark spread trade",
+    "Intermarket spread|inter-commodity spread",
+    "Intramarket spread|futures calendar spread|intra-commodity spread",
+    "Index rebalancing trade|index inclusion|index rebalance|index inclusion trade",
+    "January effect trading|january effect",
+    "Santa Claus rally trade|santa claus rally|santa rally",
+    "Turn of the month|turn of the month effect",
+    "Turnaround Tuesday|turnaround tuesday trade",
+    "Pre-FOMC drift|fomc drift|trading the fed|fed trade",
+    "Holy Grail setup|holy grail",
+    "Triple screen|elder triple screen|triple screen trading",
+    "Donchian channel breakout|donchian|donchian channel|donchian breakout",
+    "Keltner channel strategy|keltner|keltner channel",
+    "Ichimoku strategy|ichimoku|ichimoku cloud",
+    "Parabolic SAR strategy|parabolic sar",
+    "Supertrend strategy|supertrend",
+    "Pivot point trading|pivot|pivots|pivot points|camarilla",
+    "Wyckoff method|wyckoff|accumulation and distribution",
+    "Harmonic trading|harmonic|harmonics|harmonic patterns|gartley|abcd pattern|abcd",
+    "Gann trading|gann|gann theory",
+    "Market profile|volume profile|volume profile trading",
+    "Darvas box|darvas|box trading|darvas box theory",
+    "Fair value gap trading|fair value gap|fvg",
+    "Order block trading|order blocks|order block",
+    "Break and retest|break retest|breakout and retest",
+    "Inside bar strategy|inside bar",
+    "Pin bar strategy|pin bar|pin bars",
+    "Engulfing strategy|engulfing|bullish engulfing",
+    "Renko trading|renko",
+    "Heikin-Ashi trading|heikin ashi|heiken ashi",
+    "Volatility contraction pattern|vcp",
+    "Volatility breakout|larry williams breakout|vol breakout",
+    "Failed breakout|false breakout|fakeout|fakeouts",
+    "Red to green|red to green move",
+    "TWAP execution|twap|time weighted average price",
+    "Iceberging|order slicing|slicing",
+    "Anti-martingale|reverse martingale|paroli",
+    "Kelly betting|kelly|kelly criterion",
+    "Short the rip|sell the rip|sell the rally|selling rallies",
+    "Tax-loss harvesting|tax loss selling|tax harvesting|tax loss",
+    "Bucket strategy|buckets|bucket",
+    "130/30|130 30|one thirty thirty|short extension",
+    "Best ideas portfolio|best ideas|coattail investing|13f cloning|cloning|coattail",
+    "Vertical spread|verticals|vertical",
+    "Risk reversal|risk reversals",
+    "Poor man's covered call|pmcc",
+    "Jade lizard|jade",
+    "Diagonal spread|diagonal",
+    "Box spread|box spread arbitrage",
+    "Conversion arbitrage|conversion|put call parity arbitrage|reverse conversion",
+    "Short volatility|selling volatility|short vol|selling premium|premium selling|selling options|option selling|option writing|theta gang|variance premium",
+    "Long volatility|long vol|buying volatility",
+    "VIX roll yield|vix futures basis|contango trade",
+    "Commodity roll strategy|roll yield|commodity carry",
+    "Weekend effect|weekend trading|monday effect",
+    "Naked put|naked puts|short put",
+    "Naked call|naked calls|short call",
+    "Front running",
+    "Dow theory",
+    "Lump sum investing|lump sum",
+    "Perpetual futures trading|perps|perp trading",
+    "MEV|sandwich attack|sandwiching|maximal extractable value",
+    "Country rotation|international diversification|country selection",
+    "Bottom fishing|catching the falling knife|falling knife|bottom picking|catch the falling knife|knife catching",
+    "Top-down investing|top down",
+    "Betting against beta|bab",
+    "Buffer strategy|buffer|buffer etf|defined outcome",
+    "Ratio spread|backspread|ratio backspread|call ratio backspread",
+    "Synthetic long|synthetic|synthetic stock",
+    "London breakout|london breakout strategy",
+    "Divergence trading|divergence",
+    "Leveraged ETF trading|leveraged etf|leveraged etfs",
+    "Defensive investing|defensive",
+    "Emerging markets investing|emerging markets|emerging market",
+    "Long only",
+    "Stochastic strategy|stochastic|stochastics|stochastic oscillator",
+    "ADX strategy|adx",
+    "Swing failure pattern|sfp",
+    "Momentum ignition",
+    "Spoofing|layering",
+    "Wash trading|wash trade",
+    "Power hour trading|power hour",
+    "Multi-strategy|multi strat",
+    "Quantamental investing|quantamental",
+    "Three bar play",
+    "Big lizard",
+    "Covered put",
+    "Christmas tree spread|christmas tree",
+    "Multi-timeframe analysis|multi timeframe|multiple time frame"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by how often each appears in broker and educational lists; quant items follow 151 Trading Strategies. Fat tail sources: https://newtraderu.com/2020/08/15/turtle-soup-trading-strategy and https://www.luxalgo.com/library/concept/turtle-soup/ Illegal practices are listed only because they are named ways of trading; the name counts, not a recommendation. Near neighbours in the check are all real, separate names. The Edge tier may run slightly over its band because plain words stay out of the Dark Pool."
+}

@@ -1,0 +1,357 @@
+{
+  "id": "dax-cac",
+  "slot": 2,
+  "text": "Name a company in the DAX or the CAC 40.",
+  "label": "DAX or CAC 40 company",
+  "category": "Equities",
+  "scope": "Members of either index on 30 Nov 2026. Company, brand or ticker.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 80,
+  "strip": {
+    "prefix": [],
+    "suffix": ["group", "holdings", "holding", "{legal}"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/DAX",
+    "https://en.wikipedia.org/wiki/CAC_40",
+    "https://www.ariva.de/dax-40",
+    "https://epargnebourse.fr/composition-du-cac-40.html",
+    "https://stoxx.com/stoxx-announces-scheduled-adjustments-to-dax-blue-chip-indices-jun-3-2026/",
+    "https://www.toutsurmesfinances.com/bourse/a/bourse-de-paris-la-composition-de-l-indice-cac-40"
+  ],
+  "answers": [
+    {
+      "display": "Siemens",
+      "aliases": ["sie"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Volkswagen",
+      "aliases": ["vw", "volkswagen group", "vow3", "audi", "skoda", "seat", "lamborghini", "bentley"],
+      "tier": "consensus"
+    },
+    {
+      "display": "BMW",
+      "aliases": ["bayerische motoren werke", "mini"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Mercedes-Benz",
+      "aliases": ["mercedes", "mbg", "mercedes benz group", "daimler", "mercedes amg", "amg"],
+      "tier": "consensus"
+    },
+    {
+      "display": "LVMH",
+      "aliases": [
+        "moet hennessy louis vuitton",
+        "louis vuitton",
+        "mc",
+        "dior",
+        "sephora",
+        "moet hennessy",
+        "christian dior",
+        "fendi",
+        "tiffany",
+        "givenchy",
+        "tag heuer"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Adidas",
+      "aliases": ["ads"],
+      "tier": "consensus"
+    },
+    {
+      "display": "L'Oréal",
+      "aliases": ["loreal", "or", "l'oreal paris", "lancome", "garnier", "maybelline"],
+      "tier": "consensus"
+    },
+    {
+      "display": "SAP",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Airbus",
+      "aliases": ["air", "eads"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Allianz",
+      "aliases": ["alv"],
+      "tier": "crowded"
+    },
+    {
+      "display": "BASF",
+      "aliases": ["bas"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Bayer",
+      "aliases": ["bayn", "aspirin"],
+      "tier": "crowded"
+    },
+    {
+      "display": "BNP Paribas",
+      "aliases": ["bnp"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Deutsche Bank",
+      "aliases": ["dbk", "postbank"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hermès",
+      "aliases": ["rms", "hermes international", "birkin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Danone",
+      "aliases": ["bn", "evian", "actimel", "activia"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Renault",
+      "aliases": ["rno", "dacia"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Michelin",
+      "aliases": ["ml"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kering",
+      "aliases": ["ker", "gucci", "ysl", "yves saint laurent", "saint laurent", "balenciaga", "bottega veneta"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Carrefour",
+      "aliases": ["ca"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sanofi",
+      "aliases": ["san"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deutsche Telekom",
+      "aliases": ["dte", "telekom", "t mobile"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deutsche Post",
+      "aliases": ["dhl", "dhl group"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Orange",
+      "aliases": ["ora", "france telecom"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Société Générale",
+      "aliases": ["gle", "socgen", "soc gen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stellantis",
+      "aliases": ["stlap", "peugeot", "citroen", "fiat", "jeep", "opel", "vauxhall"],
+      "tier": "offindex"
+    },
+    {
+      "display": "EssilorLuxottica",
+      "aliases": ["el", "essilor", "luxottica", "ray ban"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TotalEnergies",
+      "aliases": ["total", "tte"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AXA",
+      "aliases": ["cs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pernod Ricard",
+      "aliases": ["ri", "pernod", "absolut"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Commerzbank",
+      "aliases": ["cbk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Merck",
+      "aliases": ["mrk", "merck kgaa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Siemens Energy",
+      "aliases": ["enr", "siemens gamesa"],
+      "tier": "edge"
+    },
+    {
+      "display": "E.ON",
+      "aliases": ["eoan", "eon"],
+      "tier": "edge"
+    },
+    {
+      "display": "RWE",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Deutsche Börse",
+      "aliases": ["db1", "deutsche boerse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Munich Re",
+      "aliases": ["muv2", "muenchener rueck", "munich reinsurance", "munchener ruck"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fresenius",
+      "aliases": ["fre"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vonovia",
+      "aliases": ["vna"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beiersdorf",
+      "aliases": ["bei", "nivea"],
+      "tier": "edge"
+    },
+    {
+      "display": "Engie",
+      "aliases": ["engi", "gdf suez"],
+      "tier": "edge"
+    },
+    {
+      "display": "Veolia",
+      "aliases": ["vie"],
+      "tier": "edge"
+    },
+    {
+      "display": "Saint-Gobain",
+      "aliases": ["sgo", "saint gobain", "st gobain"],
+      "tier": "edge"
+    },
+    {
+      "display": "ArcelorMittal",
+      "aliases": ["mt", "arcelor mittal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crédit Agricole",
+      "aliases": ["aca"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zalando",
+      "aliases": ["zal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Liquide",
+      "aliases": ["ai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Capgemini",
+      "aliases": ["cap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Safran",
+      "aliases": ["saf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thales",
+      "aliases": ["ho"],
+      "tier": "edge"
+    },
+    {
+      "display": "Henkel",
+      "aliases": ["hen3", "hen", "persil", "schwarzkopf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vinci",
+      "aliases": ["dg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Schneider Electric",
+      "aliases": ["su", "schneider"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infineon",
+      "aliases": ["ifx", "infineon technologies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Continental",
+      "aliases": ["con"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rheinmetall",
+      "aliases": ["rhm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unibail-Rodamco-Westfield",
+      "aliases": ["urw", "unibail", "westfield", "unibail rodamco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Accor",
+      "aliases": ["ac", "ibis", "novotel", "sofitel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brenntag",
+      "aliases": ["bnr"],
+      "tier": "fattail",
+      "fact": "This chemicals distributor began in Berlin in 1874 as a farm produce wholesaler whose best seller was eggs."
+    }
+  ],
+  "tail": [
+    "Fresenius Medical Care|fme|fresenius medical",
+    "GEA|g1a|gea group",
+    "Hannover Re|hnr1|hannover rueck|hannover rück|hannover",
+    "Hochtief|hot",
+    "Qiagen|qia",
+    "Scout24|g24",
+    "Symrise|sy1",
+    "Bureau Veritas|bvi",
+    "Eiffage|fgr",
+    "Eurofins Scientific|erf|eurofins",
+    "Euronext|enx",
+    "Siemens Healthineers|shl|healthineers",
+    "Daimler Truck|dtg",
+    "Heidelberg Materials|hei|heidelbergcement|heidelberg cement",
+    "Publicis|pub|publicis groupe",
+    "Legrand|lr",
+    "MTU Aero Engines|mtx|mtu|mtu aero",
+    "STMicroelectronics|stmpa|stm|stmicro",
+    "Dassault Systèmes|dsy|dassault",
+    "Bouygues|en|bouygues telecom"
+  ],
+  "ambiguous": [],
+  "notes": "40 DAX and 40 CAC 40 members on 30 Nov 2026, with Airbus counted once (79). Hochtief replaced Porsche SE in the DAX on 22 June 2026, so Porsche is out. The CAC 40 has not changed since December 2025. Fat Tail sources: https://corporate.brenntag.com/en/about/150th-anniversary/ https://en.wikipedia.org/wiki/Brenntag Both indices were left unchanged by the September 2026 reviews. Edenred left the CAC 40 on 22 Dec 2025 and is out; MTU Aero Engines is in. Porsche AG left the DAX in September 2025 and Porsche SE in June 2026, so a bare Porsche stays out."
+}

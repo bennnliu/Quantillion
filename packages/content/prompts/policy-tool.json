@@ -1,0 +1,893 @@
+{
+  "id": "policy-tool",
+  "slot": 4,
+  "text": "Name a tool of central banks or governments to steer the economy.",
+  "label": "Policy tool",
+  "category": "Economics",
+  "scope": "Any lever a central bank or government uses to steer the economy, money or banks.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 80,
+  "strip": {
+    "prefix": [],
+    "suffix": []
+  },
+  "sources": [
+    "https://rba.gov.au/education/resources/explainers/unconventional-monetary-policy.html",
+    "https://www.bankofengland.co.uk/quarterly-bulletin/1982/q1/the-supplementary-special-deposits-scheme",
+    "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/1985/developments-in-uk-banking-and-monetary-statistics-since-the-radcliffe-report.pdf"
+  ],
+  "answers": [
+    {
+      "display": "Interest rates",
+      "aliases": [
+        "interest rate",
+        "rates",
+        "raise interest rates",
+        "raising interest rates",
+        "lower interest rates",
+        "lowering interest rates",
+        "cut interest rates",
+        "cutting interest rates",
+        "raise rates",
+        "cut rates",
+        "lower rates",
+        "policy rate",
+        "base rate",
+        "bank rate",
+        "raising rates",
+        "cutting rates",
+        "rate hike",
+        "rate cut",
+        "interest",
+        "official cash rate",
+        "cash rate",
+        "overnight rate",
+        "monetary policy rate",
+        "fed funds rate",
+        "federal funds rate",
+        "prime rate",
+        "loan prime rate",
+        "interest rate cut",
+        "interest rate hike",
+        "raise interest"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Quantitative easing",
+      "aliases": [
+        "qe",
+        "asset purchases",
+        "asset purchase programme",
+        "asset purchase program",
+        "bond buying",
+        "buying bonds",
+        "large scale asset purchases",
+        "lsap",
+        "money printing",
+        "printing money",
+        "corporate bond purchases",
+        "mortgage backed securities purchases",
+        "mbs purchases",
+        "etf purchases",
+        "print money",
+        "buying government bonds"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Taxes",
+      "aliases": [
+        "tax",
+        "taxation",
+        "tax cuts",
+        "tax rises",
+        "tax increases",
+        "tax policy",
+        "raising taxes",
+        "cutting taxes",
+        "vat",
+        "income tax",
+        "corporation tax",
+        "corporate tax",
+        "sales tax",
+        "wealth tax",
+        "inheritance tax",
+        "capital gains tax",
+        "property tax",
+        "national insurance",
+        "payroll tax",
+        "business rates",
+        "dividend tax",
+        "payroll tax cut",
+        "raise taxes",
+        "cut taxes",
+        "tax rate",
+        "tax hikes"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Government spending",
+      "aliases": [
+        "public spending",
+        "spending",
+        "government expenditure",
+        "spending cuts",
+        "public investment",
+        "defense spending",
+        "defence spending",
+        "military spending",
+        "education spending",
+        "healthcare spending",
+        "social spending",
+        "public sector pay",
+        "health spending"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Reserve requirements",
+      "aliases": [
+        "reserve requirement",
+        "reserve ratio",
+        "cash reserve ratio",
+        "crr",
+        "required reserves",
+        "minimum reserve requirement",
+        "reserve requirement ratio",
+        "rrr",
+        "bank reserves",
+        "excess reserves"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Open market operations",
+      "aliases": ["open market operation", "omo", "omos"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Quantitative tightening",
+      "aliases": [
+        "qt",
+        "balance sheet runoff",
+        "balance sheet reduction",
+        "selling bonds",
+        "tapering",
+        "taper",
+        "sell bonds"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Forward guidance",
+      "aliases": ["guidance", "dot plot", "communication", "speeches", "press conference"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Tariffs",
+      "aliases": [
+        "tariff",
+        "import duties",
+        "import tax",
+        "customs duties",
+        "trade war",
+        "trade barriers",
+        "import duty"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Fiscal policy",
+      "aliases": ["fiscal", "budget", "government budget", "budget deficit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Monetary policy",
+      "aliases": ["monetary", "monetary easing", "monetary tightening", "easing", "tightening"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Discount rate",
+      "aliases": ["discount window", "discount window lending"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Repo",
+      "aliases": [
+        "repos",
+        "repurchase agreements",
+        "repurchase agreement",
+        "repo rate",
+        "repo operations",
+        "repo facility",
+        "repo facilities"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reverse repo",
+      "aliases": ["reverse repos", "reverse repurchase", "reverse repo rate", "rrp", "overnight reverse repo facility"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Interest on reserves",
+      "aliases": ["interest on reserve balances", "iorb", "ioer", "interest on excess reserves"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deposit facility rate",
+      "aliases": ["deposit facility", "deposit rate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Negative interest rates",
+      "aliases": ["nirp", "negative rates", "negative interest rate policy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zero interest rate policy",
+      "aliases": ["zirp", "zero rates"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yield curve control",
+      "aliases": ["ycc", "yield targeting"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Inflation targeting",
+      "aliases": ["inflation target"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lender of last resort",
+      "aliases": ["emergency lending", "emergency liquidity assistance", "ela"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bailout",
+      "aliases": [
+        "bailouts",
+        "bank bailout",
+        "rescue package",
+        "bank recapitalisation",
+        "bank recapitalization",
+        "recapitalisation"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Subsidies",
+      "aliases": [
+        "subsidy",
+        "agricultural subsidies",
+        "farm subsidies",
+        "energy subsidies",
+        "fuel subsidy",
+        "farm subsidy",
+        "grants",
+        "government grants"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stimulus",
+      "aliases": [
+        "stimulus package",
+        "fiscal stimulus",
+        "stimulus checks",
+        "stimulus cheques",
+        "cares act",
+        "economic stimulus"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Austerity",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Price controls",
+      "aliases": [
+        "price control",
+        "price cap",
+        "price caps",
+        "price ceiling",
+        "price floor",
+        "energy price cap",
+        "energy price guarantee",
+        "price freeze",
+        "minimum price",
+        "price support",
+        "price supports"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Capital controls",
+      "aliases": ["capital control", "exchange controls"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Currency intervention",
+      "aliases": [
+        "fx intervention",
+        "foreign exchange intervention",
+        "currency interventions",
+        "buying currency",
+        "currency manipulation",
+        "foreign exchange"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Devaluation",
+      "aliases": ["currency devaluation", "devalue"],
+      "tier": "edge"
+    },
+    {
+      "display": "Currency peg",
+      "aliases": [
+        "peg",
+        "pegging",
+        "fixed exchange rate",
+        "currency board",
+        "dollar peg",
+        "exchange rate targeting",
+        "crawling peg"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Capital requirements",
+      "aliases": [
+        "capital requirement",
+        "capital adequacy",
+        "capital ratios",
+        "capital buffers",
+        "capital buffer",
+        "basel iii",
+        "basel"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Countercyclical capital buffer",
+      "aliases": ["ccyb", "countercyclical buffer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stress tests",
+      "aliases": ["stress test", "stress testing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minimum wage",
+      "aliases": ["national minimum wage", "living wage"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Regulation",
+      "aliases": [
+        "regulations",
+        "bank regulation",
+        "banking regulation",
+        "financial regulation",
+        "laws",
+        "legislation"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Quotas",
+      "aliases": ["quota", "import quota", "import quotas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sanctions",
+      "aliases": ["sanction"],
+      "tier": "edge"
+    },
+    {
+      "display": "Embargo",
+      "aliases": ["embargoes", "trade embargo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Helicopter money",
+      "aliases": ["helicopter drop"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Operation Twist",
+      "aliases": ["maturity extension program", "maturity extension programme"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jawboning",
+      "aliases": ["jawbone", "open mouth operations"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unemployment benefits",
+      "aliases": [
+        "unemployment insurance",
+        "welfare",
+        "benefits",
+        "transfer payments",
+        "social security",
+        "welfare payments",
+        "child benefit",
+        "food stamps",
+        "pensions",
+        "state pension"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Government borrowing",
+      "aliases": [
+        "borrowing",
+        "issuing bonds",
+        "government bonds",
+        "debt issuance",
+        "deficit spending",
+        "bond issuance",
+        "deficit financing",
+        "national debt",
+        "government debt",
+        "debt",
+        "treasury bonds",
+        "gilts",
+        "treasury bills",
+        "war bonds",
+        "savings bonds",
+        "treasuries"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Nationalisation",
+      "aliases": ["nationalization", "nationalise", "nationalize"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Privatisation",
+      "aliases": ["privatization", "privatise", "privatize"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trade agreements",
+      "aliases": ["trade agreement", "free trade agreement", "free trade", "trade deals", "trade deal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Macroprudential policy",
+      "aliases": [
+        "macroprudential",
+        "macroprudential tools",
+        "macroprudential buffers",
+        "macroprudential buffer",
+        "macroprudential regulation"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Public works",
+      "aliases": ["infrastructure spending", "infrastructure", "infrastructure investment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Money supply",
+      "aliases": ["controlling the money supply", "money printer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Automatic stabilisers",
+      "aliases": ["automatic stabilizers", "automatic stabiliser"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Swap lines",
+      "aliases": [
+        "currency swap lines",
+        "swap line",
+        "central bank swaps",
+        "dollar swap lines",
+        "fx swaps",
+        "foreign exchange swaps"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tax credits",
+      "aliases": [
+        "tax credit",
+        "tax breaks",
+        "tax break",
+        "tax relief",
+        "tax incentives",
+        "tax rebates",
+        "tax rebate",
+        "child tax credit",
+        "r&d tax credit",
+        "tax holiday"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Universal basic income",
+      "aliases": ["ubi", "basic income"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Furlough",
+      "aliases": ["furlough scheme", "job retention scheme"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TLTRO",
+      "aliases": ["targeted longer term refinancing operations", "targeted long term refinancing operations", "tltros"],
+      "tier": "edge"
+    },
+    {
+      "display": "Main refinancing operations",
+      "aliases": ["mro", "refi rate", "main refinancing rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Standing facilities",
+      "aliases": [
+        "standing facility",
+        "marginal lending facility",
+        "marginal standing facility",
+        "msf",
+        "marginal lending rate",
+        "standing deposit facility",
+        "liquidity adjustment facility"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Window guidance",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Moral suasion",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit controls",
+      "aliases": [
+        "credit control",
+        "credit ceilings",
+        "credit ceiling",
+        "lending limits",
+        "credit guidance",
+        "directed lending"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Loan-to-value limits",
+      "aliases": ["ltv limits", "ltv caps", "loan to value limits", "loan to value caps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Debt-to-income limits",
+      "aliases": ["dti limits", "debt to income limits", "loan to income limits"],
+      "tier": "edge"
+    },
+    {
+      "display": "Margin requirements",
+      "aliases": ["margin requirement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Funding for Lending",
+      "aliases": ["funding for lending scheme", "fls"],
+      "tier": "edge"
+    },
+    {
+      "display": "Statutory liquidity ratio",
+      "aliases": ["slr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sterilisation",
+      "aliases": ["sterilization", "sterilised intervention"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit easing",
+      "aliases": ["qualitative easing", "qqe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foreign exchange reserves",
+      "aliases": ["fx reserves", "currency reserves", "gold reserves"],
+      "tier": "edge"
+    },
+    {
+      "display": "Deposit insurance",
+      "aliases": ["deposit guarantee", "fdic insurance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loan guarantees",
+      "aliases": ["loan guarantee", "government guarantees", "mortgage guarantee scheme"],
+      "tier": "edge"
+    },
+    {
+      "display": "Price level targeting",
+      "aliases": ["average inflation targeting", "ait", "flexible average inflation targeting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nominal GDP targeting",
+      "aliases": ["ngdp targeting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Industrial policy",
+      "aliases": ["chips act", "inflation reduction act"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wage controls",
+      "aliases": ["incomes policy", "wage freeze", "price and wage controls"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rent control",
+      "aliases": ["rent controls", "rent caps", "rent cap", "rent freeze"],
+      "tier": "edge"
+    },
+    {
+      "display": "Windfall tax",
+      "aliases": ["windfall taxes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sin tax",
+      "aliases": ["sin taxes", "excise duty", "excise taxes", "fuel duty", "tobacco tax", "alcohol duty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carbon tax",
+      "aliases": ["carbon pricing", "emissions trading", "cap and trade"],
+      "tier": "edge"
+    },
+    {
+      "display": "Export controls",
+      "aliases": ["export ban", "export bans", "export restrictions"],
+      "tier": "edge"
+    },
+    {
+      "display": "Export subsidies",
+      "aliases": ["export subsidy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anti-dumping duties",
+      "aliases": ["anti dumping", "countervailing duties"],
+      "tier": "edge"
+    },
+    {
+      "display": "Antitrust",
+      "aliases": ["competition law", "antitrust policy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Immigration policy",
+      "aliases": ["immigration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Strategic petroleum reserve",
+      "aliases": ["spr", "strategic reserves", "oil reserve release"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sovereign wealth fund",
+      "aliases": ["sovereign wealth funds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paycheck Protection Program",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Troubled Asset Relief Program",
+      "aliases": ["tarp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash for Clunkers",
+      "aliases": ["scrappage scheme", "car scrappage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bad bank",
+      "aliases": ["asset management company"],
+      "tier": "edge"
+    },
+    {
+      "display": "Debt relief",
+      "aliases": ["debt forgiveness", "debt jubilee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Debt ceiling",
+      "aliases": ["debt limit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Demonetisation",
+      "aliases": ["demonetization"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gold standard",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Transaction tax",
+      "aliases": ["financial transaction tax", "tobin tax", "stamp duty", "stamp duty holiday"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rationing",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Corset",
+      "aliases": ["supplementary special deposits", "supplementary special deposits scheme", "corset scheme"],
+      "tier": "fattail",
+      "fact": "Britain squeezed bank lending in the 1970s with a scheme nicknamed the corset."
+    },
+    {
+      "display": "Exchange rate policy",
+      "aliases": ["exchange rate", "exchange rates"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deregulation",
+      "aliases": ["deregulate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trade policy",
+      "aliases": ["trade"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liquidity requirements",
+      "aliases": ["liquidity coverage ratio", "lcr", "liquidity rules"],
+      "tier": "edge"
+    },
+    {
+      "display": "New Deal",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Central bank digital currency",
+      "aliases": ["cbdc", "digital currency", "digital pound", "digital euro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Freeports",
+      "aliases": ["special economic zones", "special economic zone", "enterprise zones", "opportunity zones"],
+      "tier": "edge"
+    },
+    {
+      "display": "Import ban",
+      "aliases": ["import bans"],
+      "tier": "edge"
+    },
+    {
+      "display": "Government loans",
+      "aliases": ["loans", "government lending"],
+      "tier": "edge"
+    },
+    {
+      "display": "Education",
+      "aliases": ["education and training", "job training", "skills training"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Tiered reserves|tiering|tiered reserve remuneration",
+    "Outright Monetary Transactions|omt",
+    "Pandemic Emergency Purchase Programme|pepp",
+    "Transmission Protection Instrument|tpi",
+    "Securities Markets Programme|smp",
+    "Primary Dealer Credit Facility|pdcf",
+    "Commercial Paper Funding Facility|cpff",
+    "Main Street Lending Program",
+    "Help to Buy",
+    "Eat Out to Help Out",
+    "Fiscal rules|balanced budget rule|debt brake",
+    "Keynesian stimulus|pump priming",
+    "Supply-side reforms|structural reforms|supply side policy|supply side",
+    "Currency redenomination|redenomination",
+    "Financial repression",
+    "Short selling ban|short sale ban",
+    "Bank holiday",
+    "Deposit freeze|corralito",
+    "Dollarisation|dollarization",
+    "Monetary financing|debt monetisation|debt monetization|monetising debt",
+    "Job guarantee|job creation schemes|job creation|jobs programme",
+    "Vouchers",
+    "Public private partnership|ppp scheme",
+    "Buffer stock|buffer stocks",
+    "Licensing|licences|licenses",
+    "LTRO|longer term refinancing operations|long term refinancing operations|ltros",
+    "Term Auction Facility|taf",
+    "Bank Term Funding Program|btfp",
+    "Standing repo facility|srf",
+    "Lombard rate|lombard lending",
+    "Special deposits",
+    "Term deposit facility|term deposits",
+    "Central bank bills|sterilisation bonds|central bank securities",
+    "Money supply targeting|monetary targeting",
+    "Term Funding Scheme|tfs|tfsme",
+    "Capital conservation buffer|ccb",
+    "Systemic risk buffer",
+    "Leverage ratio",
+    "Ring-fencing",
+    "Bail-in|bank resolution|resolution",
+    "Revaluation|currency revaluation",
+    "Managed float|dirty float",
+    "Floating exchange rate|floating currency",
+    "Currency union|monetary union",
+    "Bank levy|bank tax",
+    "Raising the retirement age|retirement age",
+    "Term Asset-Backed Securities Loan Facility|talf",
+    "Interest rate corridor|corridor system|corridor",
+    "Floor system",
+    "Medium-term lending facility|mlf",
+    "Central bank independence",
+    "Dual mandate",
+    "Taylor rule",
+    "Agricultural price support|intervention buying",
+    "Land reform",
+    "Expropriation",
+    "Debt restructuring|sovereign default|default",
+    "Local content requirements|local content rules",
+    "Golden share",
+    "Seigniorage",
+    "Capital allowances|bonus depreciation|accelerated depreciation|full expensing",
+    "Bank supervision|supervision|banking supervision",
+    "Planning reform|housing policy",
+    "Central planning|five year plan",
+    "Wage subsidy|wage subsidies",
+    "IMF loan|imf bailout",
+    "Nudge policy|nudge|nudging"
+  ],
+  "ambiguous": [
+    {
+      "text": "bonds",
+      "answers": ["government-borrowing", "quantitative-easing"]
+    },
+    {
+      "text": "bond",
+      "answers": ["government-borrowing", "quantitative-easing"]
+    },
+    {
+      "text": "ppp",
+      "answers": ["paycheck-protection-program", "public-private-partnership"]
+    }
+  ],
+  "notes": "Ranked by editors. Raising and cutting a lever count once. Monetary policy and fiscal policy are accepted because players will type them. Jackpot The Corset: https://www.bankofengland.co.uk/quarterly-bulletin/1982/q1/the-supplementary-special-deposits-scheme and https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/1985/developments-in-uk-banking-and-monetary-statistics-since-the-radcliffe-report.pdf . Near-neighbour warnings (raising rates or taxes, quantitative or qualitative easing, demonetisation or debt monetisation) are real separate terms; exact entries win. EDGE_BAND warning accepted: the open list is long and many practitioner terms are too familiar for Dark Pool."
+}

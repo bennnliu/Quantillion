@@ -1,0 +1,983 @@
+{
+  "id": "payment-method",
+  "slot": 3,
+  "text": "Name a way to pay or a payment system.",
+  "label": "Way to pay",
+  "category": "Payments",
+  "scope": "Ways to pay, payment apps, card networks and money rails, old or new.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 110,
+  "strip": {
+    "prefix": ["pay by", "pay with", "paying by", "by", "with"],
+    "suffix": ["payment", "payments"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Payment_system",
+    "https://en.wikipedia.org/wiki/List_of_online_payment_service_providers"
+  ],
+  "answers": [
+    {
+      "display": "Cash",
+      "aliases": [
+        "money",
+        "banknotes",
+        "notes",
+        "coins",
+        "bills",
+        "paper money",
+        "coin",
+        "banknote",
+        "hard cash",
+        "change",
+        "dollar bills",
+        "pound notes",
+        "cash money"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Credit card",
+      "aliases": ["credit", "card", "plastic", "cards", "card payment", "credit cards"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Debit card",
+      "aliases": ["debit", "bank card", "atm card", "debit cards"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cheque",
+      "aliases": ["check", "personal check", "cheques", "check book"],
+      "tier": "consensus"
+    },
+    {
+      "display": "PayPal",
+      "aliases": ["pay pal", "paypal credit"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Apple Pay",
+      "aliases": ["applepay", "apple wallet"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bank transfer",
+      "aliases": [
+        "credit transfer",
+        "transfer",
+        "wire",
+        "wire transfer",
+        "bacs transfer",
+        "eft",
+        "electronic funds transfer",
+        "bank wire",
+        "online transfer",
+        "online bank transfer",
+        "telegraphic transfer",
+        "tt",
+        "bank payment",
+        "bank to bank",
+        "wiring money"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cryptocurrency",
+      "aliases": [
+        "crypto",
+        "bitcoin",
+        "btc",
+        "ethereum",
+        "eth",
+        "stablecoin",
+        "usdt",
+        "usdc",
+        "tether",
+        "dogecoin",
+        "litecoin",
+        "monero",
+        "bitcoin payment"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Google Pay",
+      "aliases": ["googlepay", "gpay", "g pay", "google wallet", "android pay"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Venmo",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Visa",
+      "tier": "offindex",
+      "aliases": ["visa card", "visa debit"]
+    },
+    {
+      "display": "Mastercard",
+      "aliases": ["master card", "mastercard debit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "American Express",
+      "aliases": ["amex"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zelle",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Cash App",
+      "aliases": ["cashapp", "square cash"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alipay",
+      "aliases": ["ali pay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "WeChat Pay",
+      "aliases": ["wechat", "weixin pay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "UPI",
+      "aliases": ["unified payments interface"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Samsung Pay",
+      "aliases": ["samsung wallet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SWIFT",
+      "aliases": ["swift transfer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ACH",
+      "aliases": ["automated clearing house"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Direct debit",
+      "aliases": ["autopay", "auto pay", "auto debit", "ach debit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Contactless",
+      "aliases": ["tap to pay", "tap", "contactless card", "tap and go", "nfc", "paywave", "paypass", "tap card"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Klarna",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Buy now pay later",
+      "aliases": ["bnpl", "pay later", "installments", "instalments", "pay in 3", "pay in 4", "hire purchase"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Money order",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Gift card",
+      "aliases": ["gift voucher", "giftcard", "store voucher", "itunes card"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Western Union",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Pix",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "M-Pesa",
+      "aliases": ["mpesa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Standing order",
+      "aliases": ["recurring", "recurring payment", "subscription"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mobile payment",
+      "aliases": ["mobile", "phone", "mobile wallet", "phone payment", "apple watch", "phone tap", "cell phone"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Barter",
+      "aliases": ["bartering", "swap", "trading goods", "trade goods"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IOU",
+      "tier": "offindex",
+      "aliases": ["i owe you"]
+    },
+    {
+      "display": "Voucher",
+      "aliases": ["coupon", "vouchers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gold",
+      "aliases": ["silver", "precious metals", "gold coins", "gold bars", "silver coins", "bullion"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SEPA",
+      "aliases": ["sepa transfer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BACS",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Revolut",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Wise",
+      "aliases": ["transferwise"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stripe",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Discover",
+      "aliases": ["discover card"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Digital wallet",
+      "aliases": ["e wallet", "ewallet", "wallet", "electronic wallet", "online wallet", "wallets"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Prepaid card",
+      "aliases": ["prepaid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Afterpay",
+      "aliases": ["clearpay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Square",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Traveller's cheque",
+      "aliases": ["travelers check", "travellers cheques", "traveler's checks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cash on delivery",
+      "aliases": ["cod"],
+      "tier": "offindex"
+    },
+    {
+      "display": "QR code",
+      "aliases": ["qr", "scan to pay", "qr payment", "barcode"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Online banking",
+      "aliases": [
+        "internet banking",
+        "net banking",
+        "netbanking",
+        "mobile banking",
+        "open banking",
+        "pay by bank",
+        "pay by bank app"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Store card",
+      "aliases": ["charge card", "store credit card"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fedwire",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "FedNow",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CHAPS",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Faster Payments",
+      "aliases": ["faster payment", "fps", "fps hong kong"],
+      "tier": "edge"
+    },
+    {
+      "display": "CHIPS",
+      "aliases": ["clearing house interbank payments system"],
+      "tier": "edge"
+    },
+    {
+      "display": "TARGET2",
+      "aliases": ["target", "t2", "t2 system"],
+      "tier": "edge"
+    },
+    {
+      "display": "RTP",
+      "aliases": ["real time payments"],
+      "tier": "edge"
+    },
+    {
+      "display": "UnionPay",
+      "aliases": ["union pay", "china unionpay"],
+      "tier": "edge"
+    },
+    {
+      "display": "JCB",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "RuPay",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Diners Club",
+      "aliases": ["diners"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maestro",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "iDEAL",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bancontact",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "BLIK",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Swish",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Vipps",
+      "aliases": ["mobilepay", "vipps mobilepay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bizum",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "TWINT",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Interac",
+      "aliases": ["interac e transfer", "e transfer"],
+      "tier": "edge"
+    },
+    {
+      "display": "BPAY",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "PayID",
+      "aliases": ["pay id", "osko", "npp", "new payments platform"],
+      "tier": "edge"
+    },
+    {
+      "display": "PayNow",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "PromptPay",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Paytm",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "PhonePe",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "GCash",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Paymaya",
+      "aliases": ["maya"],
+      "tier": "edge"
+    },
+    {
+      "display": "GrabPay",
+      "aliases": ["grab pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "KakaoPay",
+      "aliases": ["kakao pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "PayPay",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "LINE Pay",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Shop Pay",
+      "aliases": ["shoppay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Pay",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Affirm",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Skrill",
+      "aliases": ["moneybookers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Payoneer",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "MoneyGram",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Adyen",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Worldpay",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cashier's check",
+      "aliases": [
+        "cashiers cheque",
+        "bank draft",
+        "banker's draft",
+        "bankers draft",
+        "certified check",
+        "demand draft",
+        "draft"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Postal order",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Letter of credit",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bill of exchange",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Promissory note",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lightning Network",
+      "aliases": ["lightning"],
+      "tier": "edge"
+    },
+    {
+      "display": "CBDC",
+      "aliases": [
+        "central bank digital currency",
+        "digital currency",
+        "e cny",
+        "digital yuan",
+        "digital rupee",
+        "digital euro"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Sofort",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Giropay",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wero",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "RTGS",
+      "aliases": ["real time gross settlement"],
+      "tier": "edge"
+    },
+    {
+      "display": "NEFT",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "IMPS",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Food stamps",
+      "aliases": ["snap", "ebt", "wic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Luncheon voucher",
+      "aliases": ["meal voucher"],
+      "tier": "edge"
+    },
+    {
+      "display": "Salary deduction",
+      "aliases": ["payroll deduction"],
+      "tier": "edge"
+    },
+    {
+      "display": "Layaway",
+      "aliases": ["lay by", "layby"],
+      "tier": "edge"
+    },
+    {
+      "display": "On account",
+      "aliases": ["tab", "bar tab", "invoice", "credit account", "slate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cowrie shells",
+      "aliases": ["cowrie", "cowries", "shells", "seashells"],
+      "tier": "edge"
+    },
+    {
+      "display": "Salt",
+      "aliases": ["salt bars"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cattle",
+      "aliases": ["livestock", "cows", "camels", "goats", "sheep"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hawala",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Giro",
+      "aliases": ["bank giro", "giro transfer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Biometric payment",
+      "aliases": [
+        "fingerprint",
+        "palm payment",
+        "face pay",
+        "amazon one",
+        "biometric",
+        "facial recognition",
+        "face id"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Smartwatch payment",
+      "aliases": ["smartwatch", "wearable", "wearables", "garmin pay", "fitbit pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loyalty points",
+      "aliases": ["points", "air miles", "reward points", "rewards", "miles"],
+      "tier": "edge"
+    },
+    {
+      "display": "EFTPOS",
+      "aliases": ["eftpos"],
+      "tier": "edge"
+    },
+    {
+      "display": "Octopus card",
+      "aliases": ["octopus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oyster card",
+      "aliases": ["oyster"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mercado Pago",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Apple Cash",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Remitly",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ripple",
+      "aliases": ["xrp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Apple Card",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Monzo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chime",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Meta Pay",
+      "aliases": ["facebook pay", "facebook messenger pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Direct credit",
+      "aliases": ["direct deposit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Instant payment",
+      "aliases": ["instant transfer", "instant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chip and PIN",
+      "aliases": ["chip", "pin", "insert card"],
+      "tier": "edge"
+    },
+    {
+      "display": "Payment in kind",
+      "aliases": ["in kind", "payment in kind", "labour", "labor", "washing dishes", "working it off"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barclaycard",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Travel card",
+      "aliases": ["travel money card"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coinbase",
+      "aliases": ["coinbase commerce"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shopify Payments",
+      "aliases": ["shopify"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rai stones",
+      "aliases": [
+        "rai",
+        "rai stone",
+        "yap stones",
+        "yap stone money",
+        "stone money",
+        "giant stones",
+        "yap money",
+        "yap stone",
+        "stone coins"
+      ],
+      "tier": "fattail",
+      "fact": "On the island of Yap, a giant stone coin lying on the seabed could still be spent."
+    }
+  ],
+  "tail": [
+    "Wampum",
+    "Squirrel pelts|pelts|furs|beaver pelts",
+    "Tobacco",
+    "Cigarettes",
+    "Tally stick|tally sticks",
+    "Peppercorns|pepper",
+    "Carrier billing|phone bill|sms payment|premium sms",
+    "Zengin|zengin system",
+    "CIPS|cross border interbank payment system",
+    "SPFS",
+    "Mir",
+    "Elo",
+    "Hipercard",
+    "Carte Bancaire|cartes bancaires|cb",
+    "Dankort",
+    "girocard|ec card",
+    "Interlink",
+    "STAR network|star",
+    "NYCE",
+    "Link",
+    "Carnet",
+    "Troy",
+    "Verve",
+    "BharatPe",
+    "BHIM",
+    "MobiKwik",
+    "Freecharge",
+    "Airtel Money",
+    "Orange Money",
+    "MTN MoMo|momo|mtn mobile money",
+    "EcoCash",
+    "bKash",
+    "Nagad",
+    "Easypaisa|easy paisa",
+    "JazzCash",
+    "MoMo Vietnam|momo wallet",
+    "ZaloPay",
+    "DANA",
+    "OVO",
+    "GoPay",
+    "Touch 'n Go|touch n go",
+    "Boost",
+    "TrueMoney",
+    "Suica|pasmo",
+    "Toss",
+    "Naver Pay",
+    "Rakuten Pay",
+    "d barai|d payment",
+    "Merpay",
+    "QQ Wallet|qq pay",
+    "PicPay",
+    "Yape",
+    "Plin",
+    "Nequi",
+    "CoDi",
+    "SPEI",
+    "Transferencias 3.0|modo",
+    "Sinpe Movil|sinpe",
+    "Boleto|boleto bancario",
+    "OXXO",
+    "Konbini",
+    "Multibanco",
+    "MB Way",
+    "Satispay",
+    "PostePay",
+    "Paylib",
+    "Lydia",
+    "Przelewy24|p24",
+    "Trustly",
+    "Tikkie",
+    "EPS",
+    "MyBank",
+    "Paysera",
+    "Yandex Money|yoomoney",
+    "QIWI",
+    "WebMoney",
+    "Perfect Money",
+    "Neteller",
+    "Paysafecard",
+    "ecoPayz",
+    "Paddle",
+    "Braintree",
+    "Checkout.com",
+    "Mollie",
+    "Razorpay",
+    "PayU",
+    "CCAvenue",
+    "2Checkout",
+    "Authorize.net",
+    "BlueSnap",
+    "Dwolla",
+    "Payza",
+    "Flutterwave",
+    "Paystack",
+    "Interswitch",
+    "Opay",
+    "Chipper Cash",
+    "WorldRemit",
+    "Xoom",
+    "Ria",
+    "Sezzle",
+    "Zip|quadpay|zip pay",
+    "Starling",
+    "N26",
+    "Curve",
+    "Click to Pay|visa checkout|masterpass",
+    "FPX",
+    "DuitNow",
+    "NETS",
+    "FAST",
+    "QRIS",
+    "InstaPay|pesonet",
+    "NAPAS",
+    "BAHTNET",
+    "CHATS",
+    "BOJ-NET",
+    "TIPS|target instant payment settlement",
+    "EURO1",
+    "CLS",
+    "Lynx",
+    "NACHA",
+    "BECS",
+    "Bill pay|billpay",
+    "Autogiro",
+    "Magnetic stripe|swipe",
+    "Virtual card",
+    "Fuel card|fleet card",
+    "Cocoa beans|cacao beans|cocoa",
+    "Grain|barley|rice|wheat",
+    "Dried fish|stockfish|dried cod",
+    "Tea bricks|tea brick|tea",
+    "Knife money|spade money",
+    "Scrip|company scrip|tokens|token",
+    "Gems|diamonds|jewels|jewellery|jewelry",
+    "Alcohol|rum|whisky|beer|vodka",
+    "Visa Electron|electron",
+    "Switch|switch card",
+    "Solo|solo card",
+    "Laser card|laser",
+    "Escrow|escrow payment",
+    "BitPay",
+    "Binance Pay",
+    "SumUp",
+    "Zettle|izettle",
+    "Clover",
+    "Toast",
+    "Splitit",
+    "Bolt",
+    "Huawei Pay",
+    "Mi Pay",
+    "T-Money|tmoney",
+    "EZ-Link",
+    "nanaco",
+    "WAON",
+    "Rakuten Edy|edy",
+    "QUICPay",
+    "au PAY",
+    "PayMe|payme by hsbc",
+    "Wave|wave mobile money",
+    "Telebirr",
+    "Fawry",
+    "mada|mada card",
+    "SADAD",
+    "KNET",
+    "STC Pay",
+    "eSewa",
+    "Khalti",
+    "Pago Móvil|pagomovil",
+    "Neosurf",
+    "AstroPay",
+    "MuchBetter",
+    "Jeton",
+    "Payconiq",
+    "MultiSafepay",
+    "E-gold",
+    "Liberty Reserve",
+    "DigiCash|ecash",
+    "Beenz",
+    "Flooz",
+    "Capital One",
+    "Nubank",
+    "Bearer bond|bearer bonds"
+  ],
+  "ambiguous": [
+    {
+      "text": "bank",
+      "answers": ["bank-transfer", "online-banking"]
+    }
+  ],
+  "notes": "Ranked by everyday use. Card networks, apps, processors and bank rails all count. Fat Tail sources: https://en.wikipedia.org/wiki/Rai_stones https://www.npr.org/sections/money/2011/02/15/131934618/The-island-of-stone-money Near-neighbour warnings are distinct real names, so they stay."
+}

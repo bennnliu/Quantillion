@@ -1,0 +1,990 @@
+{
+  "id": "chip-company",
+  "slot": 2,
+  "text": "Name a semiconductor company.",
+  "label": "Chip company",
+  "category": "Technology",
+  "scope": "Chip designers, makers, foundries, packagers and chip-tool firms, past or present.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "semiconductor",
+      "semiconductors",
+      "microelectronics",
+      "technology",
+      "technologies",
+      "electronics",
+      "microsystems",
+      "group",
+      "holdings",
+      "{legal}"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_semiconductor_fabrication_plants",
+    "https://en.wikipedia.org/wiki/Write-only_memory_(joke)",
+    "https://techfak.uni-bielefeld.de/~joern/jargon/write-onlymemory.HTML"
+  ],
+  "answers": [
+    {
+      "display": "Nvidia",
+      "aliases": ["nvda", "nvidea", "invidia", "nividia"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Intel",
+      "aliases": ["intc"],
+      "tier": "consensus"
+    },
+    {
+      "display": "AMD",
+      "aliases": ["advanced micro devices"],
+      "tier": "consensus"
+    },
+    {
+      "display": "TSMC",
+      "aliases": ["taiwan semiconductor", "taiwan semiconductor manufacturing", "tsm", "2330"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Qualcomm",
+      "aliases": ["qcom"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Samsung",
+      "aliases": ["samsung electronics", "samsung semiconductor"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Broadcom",
+      "aliases": ["avgo", "avago"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Micron",
+      "aliases": ["mu", "micron technology", "crucial"],
+      "tier": "crowded"
+    },
+    {
+      "display": "ASML",
+      "tier": "crowded"
+    },
+    {
+      "display": "Arm",
+      "aliases": ["arm holdings"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Texas Instruments",
+      "aliases": ["ti", "txn"],
+      "tier": "crowded"
+    },
+    {
+      "display": "SK Hynix",
+      "aliases": ["hynix", "sk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MediaTek",
+      "tier": "offindex"
+    },
+    {
+      "display": "Applied Materials",
+      "aliases": ["amat"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Marvell",
+      "aliases": ["mrvl"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Analog Devices",
+      "aliases": ["adi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NXP",
+      "aliases": ["nxpi", "nxp semiconductors", "philips semiconductors"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Infineon",
+      "aliases": ["ifx"],
+      "tier": "offindex"
+    },
+    {
+      "display": "STMicroelectronics",
+      "aliases": ["st", "stm", "st micro"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GlobalFoundries",
+      "aliases": ["gfs", "global foundries", "glofo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SMIC",
+      "aliases": ["semiconductor manufacturing international"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sony",
+      "aliases": ["sony semiconductor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Apple",
+      "aliases": ["apple silicon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IBM",
+      "tier": "offindex"
+    },
+    {
+      "display": "Toshiba",
+      "tier": "offindex"
+    },
+    {
+      "display": "Lam Research",
+      "aliases": ["lam", "lrcx"],
+      "tier": "offindex"
+    },
+    {
+      "display": "KLA",
+      "aliases": ["klac", "kla tencor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Renesas",
+      "tier": "offindex"
+    },
+    {
+      "display": "onsemi",
+      "aliases": ["on semi", "on semiconductor", "on", "fairchild onsemi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Google",
+      "aliases": ["alphabet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Motorola",
+      "tier": "offindex"
+    },
+    {
+      "display": "Microchip",
+      "aliases": ["mchp", "microchip technology"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Skyworks",
+      "aliases": ["swks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Qorvo",
+      "aliases": ["qrvo", "rf micro devices", "rfmd", "triquint"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tokyo Electron",
+      "aliases": ["tel", "tel tokyo electron"],
+      "tier": "offindex"
+    },
+    {
+      "display": "UMC",
+      "aliases": ["united microelectronics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kioxia",
+      "aliases": ["toshiba memory"],
+      "tier": "edge"
+    },
+    {
+      "display": "Western Digital",
+      "aliases": ["wdc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SanDisk",
+      "aliases": ["sndk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wolfspeed",
+      "aliases": ["cree"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monolithic Power Systems",
+      "aliases": ["mpwr", "monolithic power", "mps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rohm",
+      "tier": "edge"
+    },
+    {
+      "display": "Nanya",
+      "tier": "edge"
+    },
+    {
+      "display": "Winbond",
+      "tier": "edge"
+    },
+    {
+      "display": "ASE",
+      "aliases": ["ase technology", "advanced semiconductor engineering", "ase group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amkor",
+      "aliases": ["amkr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Synopsys",
+      "aliases": ["snps"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cadence",
+      "aliases": ["cadence design systems", "cdns"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cerebras",
+      "tier": "offindex"
+    },
+    {
+      "display": "Xilinx",
+      "tier": "offindex"
+    },
+    {
+      "display": "Lattice",
+      "aliases": ["lsc", "lattice semiconductor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fairchild",
+      "aliases": ["fairchild semiconductor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nexperia",
+      "tier": "edge"
+    },
+    {
+      "display": "HiSilicon",
+      "tier": "offindex"
+    },
+    {
+      "display": "Teradyne",
+      "aliases": ["ter"],
+      "tier": "edge"
+    },
+    {
+      "display": "Advantest",
+      "tier": "edge"
+    },
+    {
+      "display": "Astera Labs",
+      "aliases": ["alab", "astera"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ampere",
+      "aliases": ["ampere computing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cirrus Logic",
+      "aliases": ["crus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Silicon Labs",
+      "aliases": ["slab", "silicon laboratories"],
+      "tier": "edge"
+    },
+    {
+      "display": "Huawei",
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon",
+      "aliases": ["aws", "annapurna labs", "annapurna"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Meta",
+      "tier": "offindex"
+    },
+    {
+      "display": "Microsoft",
+      "tier": "offindex"
+    },
+    {
+      "display": "Tesla",
+      "tier": "offindex"
+    },
+    {
+      "display": "Fujitsu",
+      "tier": "edge"
+    },
+    {
+      "display": "NEC",
+      "tier": "edge"
+    },
+    {
+      "display": "Mitsubishi Electric",
+      "aliases": ["mitsubishi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Panasonic",
+      "tier": "edge"
+    },
+    {
+      "display": "Hitachi",
+      "tier": "edge"
+    },
+    {
+      "display": "Sharp",
+      "tier": "edge"
+    },
+    {
+      "display": "Philips",
+      "tier": "edge"
+    },
+    {
+      "display": "Siemens",
+      "tier": "edge"
+    },
+    {
+      "display": "Bosch",
+      "tier": "edge"
+    },
+    {
+      "display": "LG",
+      "tier": "edge"
+    },
+    {
+      "display": "Freescale",
+      "tier": "edge"
+    },
+    {
+      "display": "Signetics",
+      "aliases": ["signetics corporation"],
+      "tier": "fattail",
+      "fact": "As a joke it once published a data sheet for a write-only memory, a chip that could never be read."
+    },
+    {
+      "display": "Tower Semiconductor",
+      "aliases": ["tower", "towerjazz", "tsem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yangtze Memory",
+      "aliases": ["ymtc"],
+      "tier": "edge"
+    },
+    {
+      "display": "ChangXin Memory",
+      "aliases": ["cxmt", "changxin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cambricon",
+      "tier": "edge"
+    },
+    {
+      "display": "Realtek",
+      "tier": "edge"
+    },
+    {
+      "display": "Moore Threads",
+      "tier": "edge"
+    },
+    {
+      "display": "SiFive",
+      "tier": "edge"
+    },
+    {
+      "display": "Tenstorrent",
+      "tier": "edge"
+    },
+    {
+      "display": "Graphcore",
+      "tier": "edge"
+    },
+    {
+      "display": "Groq",
+      "tier": "edge"
+    },
+    {
+      "display": "Ambarella",
+      "aliases": ["amba"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vishay",
+      "tier": "edge"
+    },
+    {
+      "display": "Synaptics",
+      "tier": "edge"
+    },
+    {
+      "display": "Rambus",
+      "tier": "edge"
+    },
+    {
+      "display": "Credo",
+      "aliases": ["crdo", "credo technology"],
+      "tier": "edge"
+    },
+    {
+      "display": "Navitas",
+      "tier": "edge"
+    },
+    {
+      "display": "Entegris",
+      "tier": "edge"
+    },
+    {
+      "display": "ASM International",
+      "aliases": ["asm", "asmi"],
+      "tier": "edge"
+    },
+    {
+      "display": "BE Semiconductor",
+      "aliases": ["besi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Disco",
+      "tier": "edge"
+    },
+    {
+      "display": "Lasertec",
+      "tier": "edge"
+    },
+    {
+      "display": "Canon",
+      "tier": "edge"
+    },
+    {
+      "display": "Nikon",
+      "tier": "edge"
+    },
+    {
+      "display": "Soitec",
+      "tier": "edge"
+    },
+    {
+      "display": "Shin-Etsu",
+      "aliases": ["shin etsu chemical"],
+      "tier": "edge"
+    },
+    {
+      "display": "Imagination Technologies",
+      "aliases": ["imagination", "powervr"],
+      "tier": "edge"
+    },
+    {
+      "display": "MIPS",
+      "tier": "edge"
+    },
+    {
+      "display": "Transmeta",
+      "tier": "edge"
+    },
+    {
+      "display": "Cyrix",
+      "tier": "edge"
+    },
+    {
+      "display": "VIA Technologies",
+      "aliases": ["via"],
+      "tier": "edge"
+    },
+    {
+      "display": "3dfx",
+      "aliases": ["3dfx interactive"],
+      "tier": "edge"
+    },
+    {
+      "display": "ATI",
+      "aliases": ["ati technologies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zilog",
+      "tier": "edge"
+    },
+    {
+      "display": "MOS Technology",
+      "tier": "edge"
+    },
+    {
+      "display": "National Semiconductor",
+      "aliases": ["national semi"],
+      "tier": "edge"
+    },
+    {
+      "display": "LSI Logic",
+      "aliases": ["lsi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Atmel",
+      "tier": "edge"
+    },
+    {
+      "display": "Cypress",
+      "aliases": ["cypress semiconductor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maxim",
+      "aliases": ["maxim integrated"],
+      "tier": "edge"
+    },
+    {
+      "display": "Linear Technology",
+      "aliases": ["linear tech", "linear"],
+      "tier": "edge"
+    },
+    {
+      "display": "Altera",
+      "tier": "edge"
+    },
+    {
+      "display": "Mellanox",
+      "tier": "edge"
+    },
+    {
+      "display": "SkyWater",
+      "aliases": ["skyt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coherent",
+      "aliases": ["ii vi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lumentum",
+      "tier": "edge"
+    },
+    {
+      "display": "Mobileye",
+      "tier": "edge"
+    },
+    {
+      "display": "Rapidus",
+      "tier": "edge"
+    },
+    {
+      "display": "Raspberry Pi",
+      "tier": "edge"
+    },
+    {
+      "display": "Shockley Semiconductor",
+      "aliases": ["shockley"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zeiss",
+      "aliases": ["carl zeiss", "zeiss smt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kulicke & Soffa",
+      "aliases": ["k and s", "klic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alibaba",
+      "aliases": ["t-head", "pingtouge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Movidius",
+      "tier": "edge"
+    },
+    {
+      "display": "Habana Labs",
+      "aliases": ["habana"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mentor Graphics",
+      "aliases": ["mentor", "siemens eda"],
+      "tier": "edge"
+    },
+    {
+      "display": "International Rectifier",
+      "tier": "edge"
+    },
+    {
+      "display": "Microsemi",
+      "tier": "edge"
+    },
+    {
+      "display": "Integrated Device Technology",
+      "aliases": ["idt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trumpf",
+      "tier": "edge"
+    },
+    {
+      "display": "Novellus",
+      "tier": "edge"
+    },
+    {
+      "display": "Varian Semiconductor",
+      "aliases": ["varian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aixtron",
+      "tier": "edge"
+    },
+    {
+      "display": "Alpha and Omega Semiconductor",
+      "aliases": ["alpha and omega", "aos", "aosl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hygon",
+      "tier": "edge"
+    },
+    {
+      "display": "Biren",
+      "tier": "edge"
+    },
+    {
+      "display": "Tata Electronics",
+      "aliases": ["tata"],
+      "tier": "edge"
+    },
+    {
+      "display": "SMEE",
+      "aliases": ["shanghai micro electronics equipment", "shanghai micro electronics"],
+      "tier": "edge"
+    },
+    {
+      "display": "FormFactor",
+      "tier": "edge"
+    },
+    {
+      "display": "MKS",
+      "aliases": ["mks instruments"],
+      "tier": "edge"
+    },
+    {
+      "display": "Acorn",
+      "tier": "edge"
+    },
+    {
+      "display": "Rebellions",
+      "tier": "edge"
+    },
+    {
+      "display": "Hanmi Semiconductor",
+      "aliases": ["hanmi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Everspin",
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Hua Hong|hua hong semiconductor|huahong",
+    "Powerchip|psmc",
+    "Vanguard International Semiconductor|vanguard international|vis",
+    "Win Semiconductors|win semi",
+    "Macronix",
+    "Loongson",
+    "Unisoc|spreadtrum",
+    "Tsinghua Unigroup|unigroup",
+    "Novatek",
+    "Himax",
+    "Phison",
+    "Silicon Motion|simo",
+    "GigaDevice",
+    "Will Semiconductor|omnivision",
+    "Nuvoton",
+    "Elan Microelectronics|elan",
+    "Parade Technologies|parade",
+    "Alchip",
+    "Global Unichip|guc",
+    "VeriSilicon",
+    "Rockchip",
+    "Allwinner",
+    "Montage Technology|montage",
+    "MetaX",
+    "Horizon Robotics",
+    "Black Sesame",
+    "Ingenic",
+    "Amlogic",
+    "SambaNova",
+    "Mythic",
+    "Hailo",
+    "Lightmatter",
+    "Ayar Labs",
+    "Etched",
+    "Rivos",
+    "Esperanto",
+    "Untether AI",
+    "Blaize",
+    "Axelera",
+    "SiPearl",
+    "Allegro MicroSystems|allegro|algm",
+    "Diodes Incorporated|diodes|diod",
+    "Littelfuse",
+    "Power Integrations|powi",
+    "MACOM|mtsi|m a com",
+    "Semtech|smtc",
+    "MaxLinear",
+    "SiTime",
+    "Ambiq",
+    "Aehr|aehr test systems",
+    "Axcelis",
+    "Onto Innovation|onto",
+    "Camtek",
+    "Nova|nova measuring",
+    "ASMPT|asm pacific",
+    "Screen Holdings|screen|dainippon screen",
+    "Kokusai Electric|kokusai",
+    "Ulvac",
+    "Naura",
+    "AMEC|advanced micro fabrication equipment",
+    "Siltronic",
+    "GlobalWafers",
+    "Sumco",
+    "Melexis",
+    "u-blox",
+    "Nordic Semiconductor|nordic|nod",
+    "ams OSRAM|ams|osram",
+    "Elmos",
+    "X-Fab",
+    "Semikron|semikron danfoss",
+    "CEVA",
+    "Dialog Semiconductor|dialog",
+    "CSR|cambridge silicon radio",
+    "IQE",
+    "Pragmatic",
+    "Nanosys",
+    "Matrox",
+    "S3|s3 graphics",
+    "Mostek",
+    "Agere",
+    "Intersil",
+    "Cavium",
+    "Inphi",
+    "Solarflare",
+    "Qimonda",
+    "Elpida",
+    "Spansion",
+    "Conexant",
+    "Inmos",
+    "Plessey",
+    "Rockwell",
+    "Harris Semiconductor|harris",
+    "RCA",
+    "Fujifilm",
+    "Kyocera",
+    "Sumitomo Electric",
+    "DB HiTek|dongbu hitek",
+    "Magnachip",
+    "Silterra",
+    "Polar Semiconductor",
+    "Seiko Epson|epson",
+    "Sanken",
+    "Fuji Electric",
+    "Denso",
+    "Murata",
+    "TDK",
+    "Nichia",
+    "Epistar",
+    "Sanan|san an optoelectronics",
+    "Indie Semiconductor|indie",
+    "Impinj",
+    "Ampleon",
+    "Sivers",
+    "Kalray",
+    "Pixelworks",
+    "Zhaoxin",
+    "StarFive",
+    "Newport Wafer Fab|newport",
+    "Lapis",
+    "Socionext",
+    "MegaChips",
+    "SiliconWare|spil",
+    "JCET",
+    "Powertech",
+    "ChipMOS",
+    "Unimicron",
+    "Ibiden",
+    "Cymer",
+    "Ultra Clean|uct",
+    "Photronics",
+    "Cohu",
+    "Ichor",
+    "Veeco",
+    "Brooks Automation|brooks|azenta",
+    "ACM Research|acmr",
+    "Amtech",
+    "Mattson",
+    "Hermes Microvision",
+    "SUSS MicroTec|suss",
+    "EV Group|evg",
+    "Okmetic",
+    "Silvaco",
+    "Empyrean",
+    "Arteris",
+    "Alphawave|alphawave semi",
+    "Faraday",
+    "eMemory",
+    "Andes",
+    "Atomera",
+    "Akoustis",
+    "GSI Technology",
+    "Netlist",
+    "Crossbar",
+    "Weebit Nano|weebit",
+    "BrainChip",
+    "POET Technologies|poet",
+    "Kopin",
+    "IXYS",
+    "Vitesse",
+    "Applied Micro Circuits|amcc|applied micro",
+    "PMC-Sierra",
+    "Silicon Image",
+    "Trident Microsystems|trident",
+    "Tseng Labs|tseng",
+    "Chips and Technologies|chips and tech",
+    "NexGen",
+    "Weitek",
+    "Rendition",
+    "Silicon Integrated Systems|sis",
+    "ALi Corporation",
+    "Genesis Microchip",
+    "Zoran",
+    "Ikanos",
+    "Centillium",
+    "TranSwitch",
+    "Exar",
+    "Supertex",
+    "Micrel",
+    "Dallas Semiconductor|dallas",
+    "Burr-Brown",
+    "Benchmarq",
+    "Unitrode",
+    "Level One Communications",
+    "Actel",
+    "QuickLogic",
+    "Achronix",
+    "General Microelectronics",
+    "Sprague",
+    "Anadigics",
+    "Hittite",
+    "Nuvia",
+    "PA Semi|p a semi",
+    "Nervana",
+    "Tensilica",
+    "Telechips",
+    "LX Semicon|silicon works",
+    "SK Siltron",
+    "Jusung|jusung engineering",
+    "Wonik IPS|wonik",
+    "FuriosaAI|furiosa",
+    "DeepX",
+    "FADU",
+    "Kaynes",
+    "CG Power",
+    "Enflame",
+    "Iluvatar",
+    "Piotech",
+    "Nexchip",
+    "CR Micro|china resources microelectronics",
+    "Silan|hangzhou silan",
+    "Goodix",
+    "Maxscend",
+    "Awinic",
+    "StarPower",
+    "Airoha",
+    "Richtek",
+    "Etron",
+    "ESMT",
+    "PixArt",
+    "Sunplus",
+    "ITE Tech|ite",
+    "ASMedia",
+    "King Yuan Electronics|kyec|king yuan",
+    "Ardentec",
+    "Aspeed",
+    "Episil",
+    "Chroma",
+    "Toppan",
+    "Hoya",
+    "Resonac|showa denko",
+    "JSR",
+    "Tokyo Ohka Kogyo|tok|tokyo ohka",
+    "Ushio",
+    "Ebara",
+    "Preferred Networks",
+    "Oki|oki electric",
+    "Sanyo",
+    "Ricoh",
+    "Yamaha",
+    "Asahi Kasei Microdevices|akm|asahi kasei",
+    "United Monolithic Semiconductors|ums",
+    "Picocom",
+    "Codasip",
+    "Innatera",
+    "SMART Photonics",
+    "Silex|silex microsystems",
+    "Semidynamics",
+    "Openchip",
+    "Black Semiconductor",
+    "ESMC",
+    "Kunlunxin",
+    "D-Matrix|d matrix",
+    "MatX",
+    "Lightelligence",
+    "Celestial AI|celestial",
+    "SiMa.ai|sima ai|sima",
+    "EnCharge",
+    "Wolfson Microelectronics|wolfson",
+    "Icera",
+    "Frontier Silicon",
+    "XMOS",
+    "Semefab",
+    "Paragraf",
+    "Oxford Instruments",
+    "Lynred",
+    "Teledyne e2v|e2v",
+    "Vicor",
+    "Efficient Power Conversion|epc",
+    "GaN Systems",
+    "Innoscience",
+    "Transphorm"
+  ],
+  "ambiguous": [],
+  "notes": "Open list, ranked by name recognition. Big tech firms that design their own chips are accepted because players type them; chip-tool and design-software firms too. NEAR_NEIGHBOURS: Astera Labs and Altera are both listed, so each exact name scores. Fact sources: https://en.wikipedia.org/wiki/Write-only_memory_(joke) and https://techfak.uni-bielefeld.de/~joern/jargon/write-onlymemory.HTML"
+}

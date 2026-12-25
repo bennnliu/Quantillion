@@ -1,0 +1,517 @@
+{
+  "id": "casino-game",
+  "slot": 1,
+  "text": "Name a casino or gambling game.",
+  "label": "Gambling game",
+  "category": "Games",
+  "scope": "Casino games and other ways to bet money: tables, cards, dice, machines, lotteries, racing.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 60,
+  "strip": {
+    "prefix": [],
+    "suffix": ["game", "games"]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Sic_bo", "https://europeangaming.eu/portal/casino-table-games/"],
+  "answers": [
+    {
+      "display": "Blackjack",
+      "aliases": [
+        "21",
+        "twenty one",
+        "black jack",
+        "vingt et un",
+        "pontoon",
+        "blackjack switch",
+        "free bet blackjack",
+        "double exposure"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Roulette",
+      "aliases": [
+        "roulette wheel",
+        "american roulette",
+        "european roulette",
+        "french roulette",
+        "mini roulette",
+        "lightning roulette",
+        "double zero roulette",
+        "electronic roulette"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Poker",
+      "tier": "consensus"
+    },
+    {
+      "display": "Slots",
+      "aliases": [
+        "slot machine",
+        "fruit machine",
+        "one armed bandit",
+        "pokies",
+        "slot",
+        "slot machine games",
+        "puggy",
+        "penny slots",
+        "progressive slots",
+        "megaways",
+        "puggies",
+        "online slots",
+        "video slots",
+        "jackpot slots"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Craps",
+      "tier": "consensus"
+    },
+    {
+      "display": "Baccarat",
+      "aliases": ["punto banco", "chemin de fer", "mini baccarat", "punto", "bac"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Keno",
+      "tier": "crowded"
+    },
+    {
+      "display": "Bingo",
+      "aliases": ["housie", "tombola"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Sic bo",
+      "aliases": ["tai sai", "dai siu", "big and small"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Lottery",
+      "aliases": [
+        "lotto",
+        "national lottery",
+        "powerball",
+        "mega millions",
+        "euromillions",
+        "numbers game",
+        "lotteries",
+        "state lottery",
+        "the lotto",
+        "daily numbers"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Texas hold 'em",
+      "aliases": ["texas holdem", "holdem", "hold em"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sports betting",
+      "aliases": [
+        "sportsbook",
+        "sports book",
+        "football betting",
+        "sports",
+        "bookmaking",
+        "accumulator",
+        "parlay",
+        "golf betting",
+        "football bets",
+        "sport betting",
+        "sports bets",
+        "sports gambling",
+        "esports betting",
+        "in play betting",
+        "boxing",
+        "football",
+        "bookies",
+        "betting",
+        "tennis",
+        "golf",
+        "cricket",
+        "ufc",
+        "f1",
+        "basketball",
+        "soccer"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Horse racing",
+      "aliases": [
+        "horses",
+        "horse betting",
+        "the races",
+        "horseracing",
+        "racing",
+        "trifecta",
+        "exacta",
+        "daily double",
+        "derby",
+        "the horses",
+        "horse race"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Video poker",
+      "aliases": ["electronic poker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Three-card poker",
+      "aliases": ["3 card poker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pai gow poker",
+      "aliases": ["double hand poker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Scratchcards",
+      "aliases": [
+        "scratch card",
+        "scratch off",
+        "scratchie",
+        "scratch ticket",
+        "scratchers",
+        "instant win",
+        "scratchers tickets"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dice",
+      "aliases": ["dice games", "dice roll", "street craps"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coin toss",
+      "aliases": ["heads or tails", "coin flip", "flipping a coin", "coinflip", "coin tossing", "toss a coin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pachinko",
+      "tier": "offindex"
+    },
+    {
+      "display": "Caribbean stud poker",
+      "aliases": ["caribbean stud"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Casino war",
+      "aliases": ["war"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mahjong",
+      "aliases": ["mah jong", "mah-jongg"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Big Six wheel",
+      "aliases": ["wheel of fortune", "money wheel", "big wheel", "big six", "big 6", "big 6 wheel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Greyhound racing",
+      "aliases": ["greyhounds", "dog racing", "dog track", "the dogs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pai gow",
+      "aliases": ["pai gow tiles"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hi-Lo",
+      "aliases": ["higher or lower", "high low", "hilo", "red or black"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fan-tan",
+      "aliases": ["fantan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chuck-a-luck",
+      "aliases": ["chuck a luck", "birdcage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Faro",
+      "aliases": ["pharaoh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Teen patti",
+      "aliases": ["3 patti"],
+      "tier": "edge"
+    },
+    {
+      "display": "Andar Bahar",
+      "tier": "edge"
+    },
+    {
+      "display": "Dragon Tiger",
+      "tier": "edge"
+    },
+    {
+      "display": "Omaha hold 'em",
+      "aliases": ["omaha", "omaha poker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seven-card stud",
+      "aliases": ["stud", "stud poker", "7 card stud"],
+      "tier": "edge"
+    },
+    {
+      "display": "Five-card draw",
+      "aliases": ["draw poker", "5 card draw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Let It Ride",
+      "tier": "edge"
+    },
+    {
+      "display": "Ultimate Texas hold 'em",
+      "tier": "edge"
+    },
+    {
+      "display": "Spanish 21",
+      "tier": "edge"
+    },
+    {
+      "display": "Pachislot",
+      "aliases": ["pachislo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plinko",
+      "tier": "edge"
+    },
+    {
+      "display": "Crash",
+      "aliases": ["aviator", "jetx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spread betting",
+      "tier": "edge"
+    },
+    {
+      "display": "Football pools",
+      "aliases": ["the pools", "pools"],
+      "tier": "edge"
+    },
+    {
+      "display": "Raffle",
+      "aliases": ["50 50 draw", "fifty fifty draw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sweepstake",
+      "aliases": ["sweepstakes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liar's dice",
+      "aliases": ["perudo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mines",
+      "tier": "edge"
+    },
+    {
+      "display": "Two-up",
+      "aliases": ["two up", "swy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Three-card monte",
+      "aliases": ["3 card monte", "find the lady"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shell game",
+      "aliases": ["thimblerig", "cups and balls", "three shell game"],
+      "tier": "edge"
+    },
+    {
+      "display": "Casino holdem",
+      "aliases": ["casino hold em"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jai alai",
+      "aliases": ["pelota"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harness racing",
+      "aliases": ["trotting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rummy",
+      "aliases": ["rummy", "gin rummy", "gin", "indian rummy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bridge",
+      "tier": "edge"
+    },
+    {
+      "display": "Backgammon",
+      "tier": "edge"
+    },
+    {
+      "display": "Dominoes",
+      "tier": "edge"
+    },
+    {
+      "display": "Tote",
+      "aliases": ["pari-mutuel", "parimutuel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fantasy sports",
+      "aliases": ["daily fantasy sports", "fantasy football", "dfs", "draftkings", "fanduel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prediction markets",
+      "aliases": ["prediction market", "polymarket", "kalshi", "political betting", "election betting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coin pusher",
+      "aliases": ["penny falls", "coin pushers", "pusher machine", "tuppenny nudger", "penny pusher"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dreidel",
+      "tier": "edge"
+    },
+    {
+      "display": "Chinese poker",
+      "aliases": ["open face chinese poker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crazy Time",
+      "aliases": ["monopoly live", "dream catcher", "game shows", "live game show"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loot boxes",
+      "aliases": ["loot box", "gacha"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cow patty bingo",
+      "aliases": [
+        "cow chip bingo",
+        "cow pie bingo",
+        "cow plop bingo",
+        "cow poop bingo",
+        "cowpat bingo",
+        "cow pat bingo",
+        "bovine bingo"
+      ],
+      "tier": "fattail",
+      "fact": "Players bet on which square of a marked field a cow will choose to use as a toilet."
+    }
+  ],
+  "tail": [
+    "Red dog|in between|acey deucey",
+    "Brag|three card brag",
+    "Pool",
+    "Crown and Anchor",
+    "Hazard|grand hazard",
+    "Klondike dice",
+    "Under and over seven|over under 7|under over",
+    "Boule",
+    "Trente et quarante|rouge et noir|30 and 40",
+    "Lansquenet",
+    "Basset",
+    "Monte Bank|monte",
+    "Liar's poker",
+    "Banker and broker",
+    "Mississippi stud",
+    "Crazy 4 Poker|four card poker|4 card poker",
+    "High card flush",
+    "Cee-lo|cee lo|four five six",
+    "Mexico",
+    "Bầu cua|bau cua|fish prawn crab|hoo hey how",
+    "Jhandi Munda|langur burja",
+    "Pok deng",
+    "Satta matka|matka",
+    "Keirin",
+    "Cockroach racing",
+    "Camel racing",
+    "Cockfighting",
+    "Cribbage",
+    "Euchre",
+    "Pick 3|pick three",
+    "Pull tabs|break opens",
+    "Binary options",
+    "Razz",
+    "Badugi",
+    "Horse poker|h.o.r.s.e.|mixed game poker",
+    "Biribi|biribissi",
+    "Primero",
+    "Put and Take",
+    "Bolita",
+    "Pigeon racing",
+    "Virtual sports|virtual racing|virtual horse racing",
+    "Bunco",
+    "Ship, captain and crew|ship captain crew",
+    "Farkle",
+    "Left Right Center|lcr|left center right",
+    "Bourré|bourre|booray",
+    "Snooker",
+    "Super Fun 21",
+    "Quiz machine|pub quiz machine|itbox",
+    "Snail racing",
+    "Duck race|rubber duck race",
+    "Penny pitch|pitch and toss|pitching pennies"
+  ],
+  "ambiguous": [
+    {
+      "text": "cards",
+      "answers": ["poker", "blackjack", "baccarat", "rummy"]
+    },
+    {
+      "text": "card",
+      "answers": ["poker", "blackjack", "baccarat", "rummy"]
+    },
+    {
+      "text": "three card",
+      "answers": ["three-card-poker", "three-card-monte", "brag"]
+    },
+    {
+      "text": "3 card",
+      "answers": ["three-card-poker", "three-card-monte", "brag"]
+    },
+    {
+      "text": "jackpot",
+      "answers": ["slots", "lottery", "bingo"]
+    },
+    {
+      "text": "wheel",
+      "answers": ["roulette", "big-six-wheel"]
+    }
+  ],
+  "notes": "Tiers are editors' judgement. Dice and lottery are kept as answers because beginners type them. Jackpot checked: https://modernfarmer.com/2013/08/cow-poop-for-cash-and-prizes/ and https://www.upi.com/Odd_News/2011/08/31/Minnesotans-play-cow-plop-bingo/UPI-83271314814864/"
+}

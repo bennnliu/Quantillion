@@ -1,0 +1,1068 @@
+{
+  "id": "famous-number",
+  "slot": 7,
+  "text": "Name a famous number or constant.",
+  "label": "Famous number",
+  "category": "Numbers",
+  "scope": "Constants from maths and science, and numbers with a name or a story. Digits or words.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 85,
+  "strip": {
+    "prefix": ["number"],
+    "suffix": ["constant", "number"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_mathematical_constants",
+    "https://mathworld.wolfram.com/Constant.html",
+    "https://mathworld.wolfram.com/LegendresConstant.html"
+  ],
+  "answers": [
+    {
+      "display": "Pi",
+      "aliases": [
+        "pie",
+        "3.14",
+        "3.14159",
+        "3.142",
+        "3.1416",
+        "3.141592",
+        "3.1415",
+        "3.14159265",
+        "22/7",
+        "archimedes constant",
+        "circle constant",
+        "3.14159265359",
+        "3.141592653589793",
+        "3.1415926",
+        "3.141592654",
+        "22 over 7"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Euler's number",
+      "aliases": [
+        "e",
+        "2.718",
+        "2.71828",
+        "2.72",
+        "2.71",
+        "euler",
+        "napier's constant",
+        "2.7182",
+        "2.71828182",
+        "2.7",
+        "2.718281828",
+        "2.71828182846"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Golden ratio",
+      "aliases": [
+        "phi",
+        "1.618",
+        "1.61803",
+        "golden mean",
+        "golden section",
+        "1.62",
+        "1.61",
+        "golden",
+        "divine proportion",
+        "1.6180",
+        "1.618033989",
+        "1.61803399",
+        "1.6180339"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Zero",
+      "aliases": ["0", "nought", "nil", "naught"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Infinity",
+      "aliases": ["infinite"],
+      "tier": "consensus"
+    },
+    {
+      "display": "One",
+      "aliases": ["1", "unity"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Imaginary unit",
+      "aliases": [
+        "i",
+        "square root of -1",
+        "sqrt -1",
+        "root -1",
+        "root minus 1",
+        "square root of minus one",
+        "square root of negative one",
+        "imaginary number",
+        "imaginary",
+        "j",
+        "sqrt(-1)"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "42",
+      "aliases": [
+        "forty two",
+        "answer to life the universe and everything",
+        "answer to everything",
+        "meaning of life",
+        "answer to life"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Googol",
+      "aliases": ["10^100", "ten to the hundred", "1e100"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Square root of 2",
+      "aliases": [
+        "root 2",
+        "sqrt 2",
+        "1.414",
+        "1.41421",
+        "root two",
+        "sqrt(2)",
+        "pythagoras constant",
+        "1.41",
+        "square root of two",
+        "sqrt2",
+        "1.414213562",
+        "1.4142",
+        "1.41421356"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Avogadro's number",
+      "aliases": [
+        "avogadro",
+        "6.022e23",
+        "6.022",
+        "6.02",
+        "6.02 x 10^23",
+        "6.022 x 10^23",
+        "mole",
+        "6.02e23",
+        "6.022140857"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "67",
+      "aliases": ["six seven", "sixty seven", "6 7", "6-7"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Speed of light",
+      "aliases": [
+        "c",
+        "299792458",
+        "299,792,458",
+        "3x10^8",
+        "300000000",
+        "light speed",
+        "3e8",
+        "186000",
+        "lightspeed",
+        "speed of light in a vacuum"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Planck's constant",
+      "aliases": ["planck", "h", "6.626", "6.626e-34", "6.63", "6.626x10^-34"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gravitational constant",
+      "aliases": [
+        "gravitational",
+        "big g",
+        "newton's constant",
+        "6.67",
+        "6.674",
+        "6.67e-11",
+        "newton's gravitational constant",
+        "universal gravitational constant",
+        "6.674e-11"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gravitational acceleration",
+      "aliases": [
+        "9.8",
+        "9.81",
+        "little g",
+        "acceleration due to gravity",
+        "standard gravity",
+        "10 m/s2",
+        "9.80665",
+        "small g",
+        "earth's gravity",
+        "gravitational acceleration"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Googolplex",
+      "aliases": ["10^googol"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Graham's number",
+      "aliases": ["graham", "g64"],
+      "tier": "offindex"
+    },
+    {
+      "display": "1729",
+      "aliases": [
+        "taxicab number",
+        "hardy ramanujan",
+        "ramanujan number",
+        "hardy ramanujan number",
+        "taxicab",
+        "ramanujan"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Boltzmann constant",
+      "aliases": ["boltzmann", "kb", "1.38e-23", "1.38", "1.380649e-23"],
+      "tier": "offindex"
+    },
+    {
+      "display": "7",
+      "aliases": ["seven", "lucky seven", "lucky number", "lucky number 7", "lucky 7"],
+      "tier": "offindex"
+    },
+    {
+      "display": "13",
+      "aliases": ["thirteen", "unlucky number", "unlucky thirteen", "baker's dozen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "666",
+      "aliases": ["number of the beast", "six six six", "devil's number", "the beast"],
+      "tier": "offindex"
+    },
+    {
+      "display": "3",
+      "aliases": ["three"],
+      "tier": "offindex"
+    },
+    {
+      "display": "2",
+      "aliases": ["two", "only even prime", "pair"],
+      "tier": "offindex"
+    },
+    {
+      "display": "10",
+      "aliases": ["ten"],
+      "tier": "offindex"
+    },
+    {
+      "display": "12",
+      "aliases": ["twelve", "dozen", "a dozen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "100",
+      "aliases": ["hundred", "one hundred", "a hundred", "century", "100 percent"],
+      "tier": "offindex"
+    },
+    {
+      "display": "1000",
+      "aliases": ["thousand", "one thousand", "a thousand", "grand"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Million",
+      "aliases": ["1000000", "1,000,000", "one million", "a million", "10^6", "1e6"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Billion",
+      "aliases": ["1000000000", "one billion", "a billion", "10^9", "1e9", "1,000,000,000"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trillion",
+      "aliases": ["one trillion", "a trillion", "10^12", "1e12", "1000000000000", "1,000,000,000,000"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tau",
+      "aliases": ["6.28", "6.283", "2pi", "two pi", "6.28318", "2 pi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "360",
+      "aliases": ["three hundred sixty", "three hundred and sixty", "degrees in a circle", "360 degrees"],
+      "tier": "offindex"
+    },
+    {
+      "display": "365",
+      "aliases": ["days in a year", "three hundred sixty five", "365.25", "365 days", "three hundred and sixty five"],
+      "tier": "offindex"
+    },
+    {
+      "display": "007",
+      "aliases": ["double o seven", "double oh seven", "bond number"],
+      "tier": "offindex"
+    },
+    {
+      "display": "911",
+      "aliases": ["nine one one", "9/11"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Absolute zero",
+      "aliases": ["-273.15", "-273", "minus 273", "273.15", "0 kelvin", "zero kelvin", "-459.67"],
+      "tier": "offindex"
+    },
+    {
+      "display": "23",
+      "aliases": ["twenty three", "jordan's number"],
+      "tier": "offindex"
+    },
+    {
+      "display": "69",
+      "aliases": ["sixty nine"],
+      "tier": "offindex"
+    },
+    {
+      "display": "420",
+      "aliases": ["four twenty", "four hundred twenty"],
+      "tier": "offindex"
+    },
+    {
+      "display": "404",
+      "aliases": ["not found", "four oh four", "404 error", "four zero four"],
+      "tier": "offindex"
+    },
+    {
+      "display": "28",
+      "aliases": ["twenty eight"],
+      "tier": "offindex"
+    },
+    {
+      "display": "6",
+      "aliases": ["six", "first perfect number", "smallest perfect number"],
+      "tier": "offindex"
+    },
+    {
+      "display": "4",
+      "aliases": ["four"],
+      "tier": "offindex"
+    },
+    {
+      "display": "5",
+      "aliases": ["five"],
+      "tier": "offindex"
+    },
+    {
+      "display": "8",
+      "aliases": ["eight"],
+      "tier": "offindex"
+    },
+    {
+      "display": "9",
+      "aliases": ["nine"],
+      "tier": "offindex"
+    },
+    {
+      "display": "11",
+      "aliases": ["eleven"],
+      "tier": "offindex"
+    },
+    {
+      "display": "21",
+      "aliases": ["twenty one", "blackjack"],
+      "tier": "offindex"
+    },
+    {
+      "display": "24",
+      "aliases": ["twenty four", "hours in a day"],
+      "tier": "offindex"
+    },
+    {
+      "display": "60",
+      "aliases": ["sixty", "babylonian base"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Half",
+      "aliases": ["one half", "a half", "0.5", "1/2", "one over two", "zero point five", "50 percent", "50 pct"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Score",
+      "aliases": ["20", "twenty"],
+      "tier": "offindex"
+    },
+    {
+      "display": "50",
+      "aliases": ["fifty"],
+      "tier": "offindex"
+    },
+    {
+      "display": "51",
+      "aliases": ["area 51", "fifty one"],
+      "tier": "edge"
+    },
+    {
+      "display": "Euler-Mascheroni constant",
+      "aliases": ["euler mascheroni", "0.577", "0.5772", "0.57721", "mascheroni", "euler gamma", "gamma", "0.57"],
+      "tier": "edge"
+    },
+    {
+      "display": "Square root of 3",
+      "aliases": [
+        "root 3",
+        "sqrt 3",
+        "1.732",
+        "theodorus constant",
+        "root three",
+        "sqrt(3)",
+        "1.73",
+        "square root of three",
+        "1.73205",
+        "1.7320508"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Square root of 5",
+      "aliases": ["root 5", "sqrt 5", "2.236", "root five", "square root of five", "2.23607", "2.23606"],
+      "tier": "edge"
+    },
+    {
+      "display": "Feigenbaum constant",
+      "aliases": ["feigenbaum", "4.669", "4.6692", "feigenbaum delta", "first feigenbaum constant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Apéry's constant",
+      "aliases": ["apery", "1.202", "zeta(3)", "zeta 3", "1.2020569", "zeta of 3"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fine-structure constant",
+      "aliases": ["fine structure", "1/137", "137", "alpha", "0.0073", "one over 137"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gas constant",
+      "aliases": ["r", "8.314", "ideal gas constant", "universal gas constant", "molar gas constant", "8.31"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elementary charge",
+      "aliases": [
+        "electron charge",
+        "1.6e-19",
+        "1.602e-19",
+        "charge of an electron",
+        "1.602",
+        "charge of the electron",
+        "proton charge"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Hubble constant",
+      "aliases": ["hubble", "h0", "hubble's constant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cosmological constant",
+      "aliases": ["lambda", "einstein's constant", "einstein's cosmological constant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Skewes's number",
+      "aliases": ["skewes"],
+      "tier": "edge"
+    },
+    {
+      "display": "TREE(3)",
+      "aliases": ["tree 3", "tree three", "tree"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kaprekar's constant",
+      "aliases": ["kaprekar", "6174"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aleph-null",
+      "aliases": ["aleph null", "aleph naught", "aleph zero", "aleph 0", "countable infinity", "aleph nought", "aleph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Natural log of 2",
+      "aliases": ["ln 2", "0.693", "ln2", "log 2", "natural logarithm of 2", "ln(2)", "0.6931"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reduced Planck constant",
+      "aliases": ["h bar", "hbar", "dirac constant", "dirac's constant", "1.054e-34"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coulomb constant",
+      "aliases": ["coulomb", "8.99e9", "coulomb's constant", "electrostatic constant", "9e9"],
+      "tier": "edge"
+    },
+    {
+      "display": "Faraday constant",
+      "aliases": ["faraday", "96485", "96500"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stefan-Boltzmann constant",
+      "aliases": ["stefan boltzmann", "5.67e-8", "stefan", "5.67"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rydberg constant",
+      "aliases": ["rydberg", "1.097e7"],
+      "tier": "edge"
+    },
+    {
+      "display": "27",
+      "aliases": ["twenty seven", "27 club"],
+      "tier": "edge"
+    },
+    {
+      "display": "64",
+      "aliases": ["sixty four"],
+      "tier": "edge"
+    },
+    {
+      "display": "72",
+      "aliases": ["seventy two", "rule of 72"],
+      "tier": "edge"
+    },
+    {
+      "display": "73",
+      "aliases": ["seventy three", "sheldon's number", "best number"],
+      "tier": "edge"
+    },
+    {
+      "display": "37",
+      "aliases": ["thirty seven"],
+      "tier": "edge"
+    },
+    {
+      "display": "101",
+      "aliases": ["one hundred one", "one oh one", "one hundred and one"],
+      "tier": "edge"
+    },
+    {
+      "display": "144",
+      "aliases": ["gross", "a gross", "one hundred forty four", "one hundred and forty four"],
+      "tier": "edge"
+    },
+    {
+      "display": "153",
+      "aliases": ["one hundred fifty three"],
+      "tier": "edge"
+    },
+    {
+      "display": "220",
+      "aliases": ["two hundred twenty"],
+      "tier": "edge"
+    },
+    {
+      "display": "256",
+      "aliases": ["two hundred fifty six", "two hundred and fifty six"],
+      "tier": "edge"
+    },
+    {
+      "display": "496",
+      "aliases": ["third perfect number"],
+      "tier": "edge"
+    },
+    {
+      "display": "1024",
+      "aliases": ["2^10", "kibi"],
+      "tier": "edge"
+    },
+    {
+      "display": "1089",
+      "aliases": ["ten eighty nine"],
+      "tier": "edge"
+    },
+    {
+      "display": "1337",
+      "aliases": ["leet", "elite"],
+      "tier": "edge"
+    },
+    {
+      "display": "3.4 per million",
+      "aliases": ["six sigma", "3.4", "3.4 defects per million"],
+      "tier": "edge"
+    },
+    {
+      "display": "Third",
+      "aliases": ["0.333", "one third", "a third", "0.33", "1/3", "one over three", "0.3333"],
+      "tier": "edge"
+    },
+    {
+      "display": "1.96",
+      "aliases": ["1.96 standard deviations", "1.959964"],
+      "tier": "edge"
+    },
+    {
+      "display": "0.05",
+      "aliases": ["5 percent", "five percent", "p value of 0.05", "alpha level", "0.05 significance"],
+      "tier": "edge"
+    },
+    {
+      "display": "142857",
+      "aliases": ["cyclic number"],
+      "tier": "edge"
+    },
+    {
+      "display": "2147483647",
+      "aliases": ["2^31-1", "max int", "int max", "maximum integer", "2,147,483,647"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vacuum permittivity",
+      "aliases": [
+        "epsilon naught",
+        "permittivity of free space",
+        "epsilon 0",
+        "8.85e-12",
+        "electric constant",
+        "epsilon zero",
+        "permittivity"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Vacuum permeability",
+      "aliases": ["mu naught", "permeability of free space", "mu 0", "magnetic constant", "mu zero", "permeability"],
+      "tier": "edge"
+    },
+    {
+      "display": "Electron mass",
+      "aliases": ["mass of an electron", "9.11e-31", "mass of the electron"],
+      "tier": "edge"
+    },
+    {
+      "display": "Proton mass",
+      "aliases": ["mass of a proton", "1.67e-27", "mass of the proton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quadrillion",
+      "aliases": ["10^15", "1e15", "one quadrillion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quintillion",
+      "aliases": ["10^18", "1e18", "one quintillion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Champernowne constant",
+      "aliases": ["champernowne", "0.123456789", "0.12345678910"],
+      "tier": "edge"
+    },
+    {
+      "display": "Silver ratio",
+      "aliases": ["2.414", "1+sqrt2", "silver mean", "silver"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plastic number",
+      "aliases": ["plastic ratio", "1.3247", "plastic", "1.324"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ramanujan's constant",
+      "aliases": ["e^(pi sqrt 163)", "262537412640768744"],
+      "tier": "edge"
+    },
+    {
+      "display": "Catalan's constant",
+      "aliases": ["catalan", "0.9159", "0.915965", "0.916"],
+      "tier": "edge"
+    },
+    {
+      "display": "Belphegor's prime",
+      "aliases": ["belphegor", "belphegor number"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brun's constant",
+      "aliases": ["brun", "1.902"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chaitin's constant",
+      "aliases": ["chaitin", "chaitin omega", "halting probability"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rayo's number",
+      "aliases": ["rayo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Myriad",
+      "aliases": ["10000", "ten thousand", "10,000"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lakh",
+      "aliases": ["100000", "one hundred thousand", "hundred thousand", "100,000"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crore",
+      "aliases": ["10000000", "ten million", "10,000,000"],
+      "tier": "edge"
+    },
+    {
+      "display": "88",
+      "aliases": ["eighty eight", "piano keys"],
+      "tier": "edge"
+    },
+    {
+      "display": "180",
+      "aliases": ["one hundred eighty", "one hundred and eighty", "degrees in a triangle"],
+      "tier": "edge"
+    },
+    {
+      "display": "90",
+      "aliases": ["ninety", "right angle"],
+      "tier": "edge"
+    },
+    {
+      "display": "300",
+      "aliases": ["three hundred", "spartans"],
+      "tier": "edge"
+    },
+    {
+      "display": "16",
+      "aliases": ["sixteen"],
+      "tier": "edge"
+    },
+    {
+      "display": "32",
+      "aliases": ["thirty two", "freezing point fahrenheit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Light-year",
+      "aliases": ["9.46e15", "light year", "9.46 trillion km"],
+      "tier": "edge"
+    },
+    {
+      "display": "17",
+      "aliases": ["seventeen"],
+      "tier": "edge"
+    },
+    {
+      "display": "18",
+      "aliases": ["eighteen"],
+      "tier": "edge"
+    },
+    {
+      "display": "22",
+      "aliases": ["twenty two", "catch 22"],
+      "tier": "edge"
+    },
+    {
+      "display": "33",
+      "aliases": ["thirty three"],
+      "tier": "edge"
+    },
+    {
+      "display": "40",
+      "aliases": ["forty", "days and nights in the flood"],
+      "tier": "edge"
+    },
+    {
+      "display": "26",
+      "aliases": ["twenty six", "letters in the alphabet"],
+      "tier": "edge"
+    },
+    {
+      "display": "1984",
+      "aliases": ["nineteen eighty four"],
+      "tier": "offindex"
+    },
+    {
+      "display": "777",
+      "aliases": ["jackpot", "seven seven seven"],
+      "tier": "offindex"
+    },
+    {
+      "display": "99",
+      "aliases": ["ninety nine"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Negative one",
+      "aliases": ["minus one", "minus 1", "negative 1"],
+      "tier": "offindex"
+    },
+    {
+      "display": "52",
+      "aliases": ["fifty two", "weeks in a year", "cards in a deck"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Speed of sound",
+      "aliases": ["343", "343 m/s", "mach 1"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Golden ratio conjugate",
+      "aliases": ["0.618", "0.61803", "golden ratio reciprocal", "61.8 percent"],
+      "tier": "edge"
+    },
+    {
+      "display": "252",
+      "aliases": ["trading days in a year", "two hundred fifty two", "two hundred and fifty two"],
+      "tier": "edge"
+    },
+    {
+      "display": "98.6",
+      "aliases": ["body temperature", "normal body temperature"],
+      "tier": "edge"
+    },
+    {
+      "display": "888",
+      "aliases": ["triple eight", "eight eight eight"],
+      "tier": "edge"
+    },
+    {
+      "display": "999",
+      "aliases": ["nine nine nine", "emergency number"],
+      "tier": "edge"
+    },
+    {
+      "display": "21 million",
+      "aliases": ["21000000", "21,000,000", "bitcoin supply cap"],
+      "tier": "edge"
+    },
+    {
+      "display": "70",
+      "aliases": ["seventy", "rule of 70"],
+      "tier": "edge"
+    },
+    {
+      "display": "46",
+      "aliases": ["forty six", "human chromosomes"],
+      "tier": "edge"
+    },
+    {
+      "display": "1.645",
+      "aliases": ["1.64", "z score for 90 percent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quarter",
+      "aliases": ["1/4", "0.25", "one quarter", "a quarter", "one fourth"],
+      "tier": "edge"
+    },
+    {
+      "display": "314",
+      "aliases": ["three fourteen"],
+      "tier": "edge"
+    },
+    {
+      "display": "1234",
+      "aliases": ["one two three four", "one thousand two hundred thirty four"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sextillion",
+      "aliases": ["10^21", "1e21", "one sextillion"],
+      "tier": "edge"
+    },
+    {
+      "display": "1.21 gigawatts",
+      "aliases": ["1.21"],
+      "tier": "edge"
+    },
+    {
+      "display": "Legendre's constant",
+      "aliases": ["legendre", "1.08366"],
+      "tier": "fattail",
+      "fact": "Legendre put it at about 1.08366. It turned out to be exactly 1."
+    }
+  ],
+  "tail": [
+    "One over e|0.368|0.3679|37 percent rule",
+    "Khinchin's constant|khinchin|2.685|khintchine",
+    "Glaisher-Kinkelin constant|glaisher|kinkelin|glaisher kinkelin|1.282",
+    "Conway's constant|conway|look and say constant|1.30357",
+    "Omega constant|0.567|0.56714",
+    "Gelfond's constant|gelfond|e^pi|e to the pi|23.14",
+    "Gelfond-Schneider constant|gelfond schneider|2^sqrt2|hilbert number|2.665",
+    "Mills' constant|mills|1.306",
+    "Meissel-Mertens constant|mertens|meissel mertens|0.2614",
+    "Twin prime constant|twin prime|0.660",
+    "Landau-Ramanujan constant|landau ramanujan|0.764",
+    "Liouville's constant|liouville|0.110001",
+    "Copeland-Erdős constant|copeland erdos|0.235711",
+    "Erdős-Borwein constant|erdos borwein|1.6066",
+    "Golomb-Dickman constant|golomb dickman|golomb|0.624",
+    "Gauss's constant|0.834|0.8346",
+    "Lemniscate constant|lemniscate|2.622",
+    "Artin's constant|artin|0.3739",
+    "Cahen's constant|cahen|0.643",
+    "Lévy's constant|levy|3.2758",
+    "Laplace limit|0.6627|laplace",
+    "Bernstein's constant|bernstein|0.2801",
+    "Dottie number|dottie|0.739|0.739085",
+    "Viswanath's constant|viswanath|1.1319",
+    "Sierpiński's constant|sierpinski|2.584",
+    "Ramanujan-Soldner constant|soldner|1.4513",
+    "Feigenbaum alpha|second feigenbaum constant|2.5029",
+    "Basel constant|pi squared over 6|1.6449|zeta(2)|pi^2/6|basel",
+    "Wallis's constant|wallis|2.0945",
+    "Niven's constant|niven",
+    "Tribonacci constant|tribonacci|1.839",
+    "Supergolden ratio|1.4655|supergolden",
+    "Bronze ratio|3.3027|bronze mean|bronze",
+    "Backhouse's constant|backhouse",
+    "MRB constant|mrb|0.187859",
+    "Fransén-Robinson constant|fransen robinson|2.8077",
+    "Gompertz constant|gompertz|euler gompertz|0.5963",
+    "Prouhet-Thue-Morse constant|thue morse|0.4124",
+    "Lochs' constant|lochs",
+    "Porter's constant|porter|1.4670",
+    "Universal parabolic constant|parabolic constant|2.2955",
+    "Reciprocal Fibonacci constant|3.3598|reciprocal fibonacci",
+    "Embree-Trefethen constant|embree trefethen|0.70258",
+    "de Bruijn-Newman constant|de bruijn newman",
+    "Hafner-Sarnak-McCurley constant|hafner sarnak mccurley",
+    "Lieb's square ice constant|square ice|lieb|1.5396",
+    "Cube root of 2|delian constant|1.2599|cbrt 2|1.26",
+    "Twelfth root of 2|1.05946|1.0595|semitone ratio|12th root of 2",
+    "Golden angle|137.5|137.5 degrees|137.508",
+    "Kepler-Bouwkamp constant|kepler bouwkamp|polygon inscribing constant",
+    "Minus one twelfth|-1/12|negative one twelfth|minus 1/12",
+    "Loader's number|loader",
+    "Moser's number|moser|steinhaus moser",
+    "Googolplexian|googolduplex",
+    "Centillion|10^303",
+    "Decillion|10^33",
+    "Shannon number|shannon|10^120",
+    "Eddington number|eddington|10^80",
+    "Euler's lucky number 41|41|forty one",
+    "5040|plato's number",
+    "8128|fourth perfect number",
+    "33550336|fifth perfect number",
+    "2520|divisible by one to ten",
+    "65537|largest known fermat prime|fermat prime",
+    "65536|2^16|64k",
+    "255|two hundred fifty five|ff",
+    "127|localhost",
+    "18446744073709551615|wheat and chessboard number|2^64-1|chessboard number|wheat and chessboard",
+    "47176870|busy beaver 5|bb(5)|fifth busy beaver",
+    "2^136279841-1|largest known prime|m136279841|largest prime|biggest prime",
+    "495|kaprekar three digit",
+    "108|one hundred eight|one hundred and eight",
+    "786|seven eight six",
+    "451|fahrenheit 451|four fifty one",
+    "24601|jean valjean|two four six oh one",
+    "8675309|867-5309|jenny's number",
+    "525600|minutes in a year|525,600",
+    "86400|seconds in a day|86,400",
+    "9¾|9 3/4|nine and three quarters|platform nine and three quarters",
+    "221B|221b baker street",
+    "212|boiling point fahrenheit",
+    "Astronomical unit|au|149597870700|93 million miles|1 au",
+    "Chandrasekhar limit|chandrasekhar|1.44 solar masses|1.4 solar masses",
+    "Bohr radius|bohr|5.29e-11",
+    "Planck length|1.616e-35|1.6e-35",
+    "Planck time|5.39e-44",
+    "Planck mass|2.18e-8",
+    "Bohr magneton|9.274e-24",
+    "Neutron mass|mass of a neutron|mass of the neutron",
+    "Atomic mass constant|amu|atomic mass unit|dalton|1.66e-27",
+    "Wien's displacement constant|wien|2.898e-3",
+    "Magnetic flux quantum|flux quantum",
+    "Von Klitzing constant|von klitzing|25812.807|25812",
+    "Josephson constant|josephson",
+    "Solar constant|1361|solar irradiance",
+    "Loschmidt constant|loschmidt",
+    "Standard atmosphere|101325|atmospheric pressure|1 atm",
+    "Dunbar's number|dunbar|150",
+    "Erdős number|erdos",
+    "Bacon number|bacon|six degrees of kevin bacon",
+    "Miller's magic number|7 plus or minus 2|seven plus or minus two|miller's number",
+    "284|two hundred eighty four",
+    "1138|thx 1138",
+    "Three quarters|3/4|0.75|three fourths",
+    "2.576|2.58|z score for 99 percent",
+    "Root 10|square root of 10|sqrt 10|3.162|3.1623",
+    "Aleph-one|aleph one|aleph 1",
+    "Septillion|1e24",
+    "Octillion|10^27|1e27",
+    "Nonillion|10^30|1e30",
+    "Vigintillion|10^63|1e63",
+    "SSCG(3)|sscg 3",
+    "Molar volume of a gas|22.4|molar volume|22.4 litres|22.4 liters",
+    "Proton-electron mass ratio|1836|proton to electron mass ratio",
+    "Planck temperature|1.4e32",
+    "Planck charge",
+    "Parsec|3.26|3.26 light years",
+    "Solar mass|mass of the sun|2e30|1.989e30",
+    "Earth mass|mass of the earth|5.97e24|5.972e24",
+    "206|bones in the human body",
+    "118|number of elements",
+    "111|nelson",
+    "419|four one nine",
+    "5318008|upside down calculator number",
+    "4 8 15 16 23 42|lost numbers|the lost numbers",
+    "The 68-95-99.7 rule|68 95 99.7|99.7|empirical rule",
+    "Natural log of 10|ln 10|2.303|2.3026",
+    "Minus forty|-40|minus 40 degrees"
+  ],
+  "ambiguous": [
+    {
+      "text": "euler's constant",
+      "answers": ["euler-s-number", "euler-mascheroni-constant"]
+    },
+    {
+      "text": "g",
+      "answers": ["gravitational-constant", "gravitational-acceleration"]
+    },
+    {
+      "text": "gravity",
+      "answers": ["gravitational-acceleration", "gravitational-constant"]
+    },
+    {
+      "text": "k",
+      "answers": ["boltzmann-constant", "coulomb-constant"]
+    },
+    {
+      "text": "omega",
+      "answers": ["chaitin-s-constant", "omega-constant"]
+    }
+  ],
+  "notes": "Names the check reports as a typo apart are different real answers; an exact spelling always wins and a typo is only offered, so they are fine. Mathematical constants from the Wikipedia and MathWorld lists, physical constants from physics courses. Whole numbers are in only when they carry a well-known name, use or story. Plain years are left out. Digits given as aliases are the usual roundings. Fat Tail sources: https://mathworld.wolfram.com/LegendresConstant.html and https://en.wikipedia.org/wiki/Legendre%27s_constant Whole numbers with no story of their own (14, 15, 19, 25, 30, 31, 500) are left out."
+}

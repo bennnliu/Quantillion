@@ -1,0 +1,816 @@
+{
+  "id": "git-command",
+  "slot": 6,
+  "text": "Name a Git command or term.",
+  "label": "Git command or term",
+  "category": "Code",
+  "scope": "Git subcommands, everyday Git words and GitHub terms. A leading \"git\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 110,
+  "strip": {
+    "prefix": ["git"],
+    "suffix": ["command"]
+  },
+  "sources": ["https://git-scm.com/docs/git-merge"],
+  "notes": "Near-neighbour warnings are all real pairs of names. Commands come from 'git help -a' of a local Git 2.43 install; terms follow the Git glossary. Stage and index are one answer. Jackpot: octopus merge, https://git-scm.com/docs/git-merge and https://www.oreilly.com/library/view/git-pocket-guide/9781449327507/ch07.html",
+  "answers": [
+    {
+      "display": "commit",
+      "aliases": ["committing", "commit -m", "commit -am", "git commit"],
+      "tier": "consensus"
+    },
+    {
+      "display": "push",
+      "aliases": ["pushing", "push origin main", "push origin", "push --set-upstream", "push -u"],
+      "tier": "consensus"
+    },
+    {
+      "display": "pull",
+      "aliases": ["pulling", "pull --rebase"],
+      "tier": "consensus"
+    },
+    {
+      "display": "clone",
+      "aliases": ["cloning"],
+      "tier": "consensus"
+    },
+    {
+      "display": "branch",
+      "aliases": ["branching", "new branch", "delete branch", "branch -d", "local branch"],
+      "tier": "consensus"
+    },
+    {
+      "display": "merge",
+      "aliases": ["merging", "merge --abort"],
+      "tier": "consensus"
+    },
+    {
+      "display": "add",
+      "aliases": ["git add .", "add all", "add -a", "add -p", "git add"],
+      "tier": "consensus"
+    },
+    {
+      "display": "status",
+      "tier": "consensus"
+    },
+    {
+      "display": "checkout",
+      "tier": "consensus",
+      "aliases": ["checkout -b"]
+    },
+    {
+      "display": "rebase",
+      "aliases": ["rebasing", "rebase --continue", "rebase --onto"],
+      "tier": "consensus"
+    },
+    {
+      "display": "cherry-pick",
+      "tier": "crowded",
+      "aliases": ["cherry picking"]
+    },
+    {
+      "display": "bisect",
+      "tier": "crowded",
+      "aliases": ["bisecting"]
+    },
+    {
+      "display": "reflog",
+      "tier": "crowded"
+    },
+    {
+      "display": "blame",
+      "aliases": ["git blame"],
+      "tier": "crowded"
+    },
+    {
+      "display": "init",
+      "aliases": ["initialize", "initialise"],
+      "tier": "offindex"
+    },
+    {
+      "display": "log",
+      "tier": "offindex",
+      "aliases": ["log --oneline", "log --graph"]
+    },
+    {
+      "display": "diff",
+      "tier": "offindex",
+      "aliases": ["diff --staged", "diff --cached"]
+    },
+    {
+      "display": "fetch",
+      "tier": "offindex"
+    },
+    {
+      "display": "stash",
+      "aliases": ["git stash", "stash list", "stash apply", "stash drop"],
+      "tier": "offindex"
+    },
+    {
+      "display": "reset",
+      "aliases": ["reset --hard", "hard reset", "soft reset", "reset --soft", "mixed reset", "reset --mixed"],
+      "tier": "offindex"
+    },
+    {
+      "display": "revert",
+      "tier": "offindex"
+    },
+    {
+      "display": "tag",
+      "tier": "offindex"
+    },
+    {
+      "display": "remote",
+      "tier": "offindex",
+      "aliases": ["remote add", "remote add origin"]
+    },
+    {
+      "display": "config",
+      "tier": "offindex"
+    },
+    {
+      "display": "switch",
+      "tier": "offindex",
+      "aliases": ["switch -c"]
+    },
+    {
+      "display": "restore",
+      "tier": "offindex",
+      "aliases": ["restore --staged"]
+    },
+    {
+      "display": "show",
+      "tier": "offindex"
+    },
+    {
+      "display": "rm",
+      "aliases": ["remove"],
+      "tier": "offindex"
+    },
+    {
+      "display": "mv",
+      "aliases": ["move"],
+      "tier": "offindex"
+    },
+    {
+      "display": "HEAD",
+      "tier": "offindex"
+    },
+    {
+      "display": "repository",
+      "aliases": ["repo", "local repository", "remote repository"],
+      "tier": "offindex"
+    },
+    {
+      "display": "pull request",
+      "aliases": ["pr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "fork",
+      "tier": "offindex"
+    },
+    {
+      "display": "origin",
+      "tier": "offindex"
+    },
+    {
+      "display": "main",
+      "aliases": ["main branch"],
+      "tier": "offindex"
+    },
+    {
+      "display": "master",
+      "aliases": ["master branch"],
+      "tier": "offindex"
+    },
+    {
+      "display": ".gitignore",
+      "aliases": ["ignore"],
+      "tier": "offindex"
+    },
+    {
+      "display": "conflict",
+      "aliases": ["merge conflict", "conflict resolution", "conflict markers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "staging area",
+      "aliases": ["stage", "staging", "index", "cache", "staged", "staged changes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "squash",
+      "tier": "offindex",
+      "aliases": ["squash merge", "squash and merge"]
+    },
+    {
+      "display": "upstream",
+      "tier": "offindex"
+    },
+    {
+      "display": "amend",
+      "aliases": ["commit amend"],
+      "tier": "offindex"
+    },
+    {
+      "display": "fast-forward",
+      "aliases": ["ff", "fast forward merge"],
+      "tier": "offindex"
+    },
+    {
+      "display": "force push",
+      "aliases": ["push force", "--force", "push -f"],
+      "tier": "offindex"
+    },
+    {
+      "display": "hook",
+      "aliases": ["hooks", "git hooks", "pre-commit", "pre-commit hook", "post-receive"],
+      "tier": "offindex"
+    },
+    {
+      "display": "submodule",
+      "tier": "offindex",
+      "aliases": ["submodule update"]
+    },
+    {
+      "display": "clean",
+      "tier": "edge"
+    },
+    {
+      "display": "grep",
+      "tier": "edge"
+    },
+    {
+      "display": "help",
+      "tier": "edge"
+    },
+    {
+      "display": "gc",
+      "aliases": ["garbage collection", "garbage collect"],
+      "tier": "edge"
+    },
+    {
+      "display": "worktree",
+      "tier": "edge"
+    },
+    {
+      "display": "shortlog",
+      "tier": "edge"
+    },
+    {
+      "display": "describe",
+      "tier": "edge"
+    },
+    {
+      "display": "apply",
+      "tier": "edge"
+    },
+    {
+      "display": "format-patch",
+      "tier": "edge"
+    },
+    {
+      "display": "am",
+      "tier": "edge"
+    },
+    {
+      "display": "archive",
+      "tier": "edge"
+    },
+    {
+      "display": "bundle",
+      "tier": "edge"
+    },
+    {
+      "display": "notes",
+      "tier": "edge"
+    },
+    {
+      "display": "fsck",
+      "tier": "edge"
+    },
+    {
+      "display": "prune",
+      "tier": "edge"
+    },
+    {
+      "display": "filter-branch",
+      "tier": "edge"
+    },
+    {
+      "display": "sparse-checkout",
+      "tier": "edge"
+    },
+    {
+      "display": "mergetool",
+      "tier": "edge"
+    },
+    {
+      "display": "difftool",
+      "tier": "edge"
+    },
+    {
+      "display": "rerere",
+      "tier": "edge"
+    },
+    {
+      "display": "send-email",
+      "tier": "edge"
+    },
+    {
+      "display": "working tree",
+      "aliases": ["working directory", "worktree directory", "workspace", "working copy"],
+      "tier": "edge"
+    },
+    {
+      "display": "hash",
+      "aliases": ["sha", "sha1", "commit hash", "object id", "commit id", "sha 256"],
+      "tier": "edge"
+    },
+    {
+      "display": "blob",
+      "tier": "edge"
+    },
+    {
+      "display": "tree",
+      "tier": "edge"
+    },
+    {
+      "display": "ref",
+      "aliases": ["reference"],
+      "tier": "edge"
+    },
+    {
+      "display": "interactive rebase",
+      "aliases": ["rebase -i"],
+      "tier": "edge"
+    },
+    {
+      "display": "patch",
+      "tier": "edge"
+    },
+    {
+      "display": "hunk",
+      "tier": "edge"
+    },
+    {
+      "display": "LFS",
+      "aliases": ["git lfs", "large file storage"],
+      "tier": "edge"
+    },
+    {
+      "display": "GitHub",
+      "tier": "edge"
+    },
+    {
+      "display": "GitLab",
+      "tier": "edge"
+    },
+    {
+      "display": "Git directory",
+      "aliases": ["dot git", "git folder", "git dir"],
+      "tier": "edge"
+    },
+    {
+      "display": "snapshot",
+      "tier": "edge"
+    },
+    {
+      "display": "history",
+      "tier": "edge"
+    },
+    {
+      "display": "remote tracking branch",
+      "aliases": ["tracking branch", "remote branch", "origin/main"],
+      "tier": "edge"
+    },
+    {
+      "display": "feature branch",
+      "tier": "edge",
+      "aliases": ["topic branch"]
+    },
+    {
+      "display": "tracked",
+      "aliases": ["tracked file"],
+      "tier": "edge"
+    },
+    {
+      "display": "untracked",
+      "aliases": ["untracked file"],
+      "tier": "edge"
+    },
+    {
+      "display": "pickaxe",
+      "tier": "edge"
+    },
+    {
+      "display": "merge request",
+      "aliases": ["mr"],
+      "tier": "edge"
+    },
+    {
+      "display": "bare repository",
+      "aliases": ["bare repo", "bare"],
+      "tier": "edge"
+    },
+    {
+      "display": "Git Bash",
+      "tier": "edge"
+    },
+    {
+      "display": "Detached HEAD",
+      "aliases": ["detached", "detached head state"],
+      "tier": "edge"
+    },
+    {
+      "display": "stash pop",
+      "aliases": ["pop"],
+      "tier": "edge"
+    },
+    {
+      "display": "commit message",
+      "aliases": ["message"],
+      "tier": "edge"
+    },
+    {
+      "display": "revision",
+      "aliases": ["rev"],
+      "tier": "edge"
+    },
+    {
+      "display": "parent",
+      "aliases": ["parent commit"],
+      "tier": "edge"
+    },
+    {
+      "display": "gitk",
+      "tier": "edge"
+    },
+    {
+      "display": "git flow",
+      "tier": "edge"
+    },
+    {
+      "display": "gui",
+      "aliases": ["git gui"],
+      "tier": "edge"
+    },
+    {
+      "display": "root commit",
+      "aliases": ["initial commit", "root"],
+      "tier": "edge"
+    },
+    {
+      "display": "trunk",
+      "tier": "edge"
+    },
+    {
+      "display": "alias",
+      "aliases": ["git alias"],
+      "tier": "edge"
+    },
+    {
+      "display": "merge commit",
+      "tier": "edge"
+    },
+    {
+      "display": "author",
+      "tier": "edge"
+    },
+    {
+      "display": "version",
+      "tier": "edge"
+    },
+    {
+      "display": "object",
+      "aliases": ["git object"],
+      "tier": "edge"
+    },
+    {
+      "display": "replace",
+      "tier": "edge"
+    },
+    {
+      "display": "daemon",
+      "tier": "edge"
+    },
+    {
+      "display": "svn",
+      "aliases": ["git svn"],
+      "tier": "edge"
+    },
+    {
+      "display": "cherry",
+      "tier": "edge"
+    },
+    {
+      "display": "annotated tag",
+      "tier": "edge"
+    },
+    {
+      "display": "three-way merge",
+      "aliases": ["3-way merge"],
+      "tier": "edge"
+    },
+    {
+      "display": "mirror",
+      "tier": "edge"
+    },
+    {
+      "display": "gitconfig",
+      "tier": "edge"
+    },
+    {
+      "display": "gitattributes",
+      "aliases": ["attributes"],
+      "tier": "edge"
+    },
+    {
+      "display": "porcelain",
+      "tier": "edge"
+    },
+    {
+      "display": "plumbing",
+      "tier": "edge"
+    },
+    {
+      "display": "shallow clone",
+      "aliases": ["shallow", "shallow repository"],
+      "tier": "edge"
+    },
+    {
+      "display": "subtree",
+      "aliases": ["subtree merge"],
+      "tier": "edge"
+    },
+    {
+      "display": "GitHub Actions",
+      "aliases": ["actions"],
+      "tier": "edge"
+    },
+    {
+      "display": "issue",
+      "aliases": ["issues"],
+      "tier": "edge"
+    },
+    {
+      "display": "gist",
+      "tier": "edge"
+    },
+    {
+      "display": "release",
+      "tier": "edge"
+    },
+    {
+      "display": "code review",
+      "aliases": ["review"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bitbucket",
+      "tier": "edge"
+    },
+    {
+      "display": "release branch",
+      "tier": "edge"
+    },
+    {
+      "display": "develop",
+      "aliases": ["develop branch"],
+      "tier": "edge"
+    },
+    {
+      "display": "hotfix",
+      "aliases": ["hotfix branch"],
+      "tier": "edge"
+    },
+    {
+      "display": "protected branch",
+      "aliases": ["branch protection"],
+      "tier": "edge"
+    },
+    {
+      "display": "default branch",
+      "tier": "edge"
+    },
+    {
+      "display": "force with lease",
+      "aliases": ["push --force-with-lease"],
+      "tier": "edge"
+    },
+    {
+      "display": "no-ff",
+      "aliases": ["--no-ff", "no fast forward"],
+      "tier": "edge"
+    },
+    {
+      "display": "unstage",
+      "aliases": ["unstaged", "unstaged changes"],
+      "tier": "edge"
+    },
+    {
+      "display": "monorepo",
+      "tier": "edge"
+    },
+    {
+      "display": "GitHub Desktop",
+      "tier": "edge"
+    },
+    {
+      "display": "contributor",
+      "aliases": ["collaborator"],
+      "tier": "edge"
+    },
+    {
+      "display": "octopus",
+      "aliases": ["octopus merge"],
+      "tier": "fattail",
+      "fact": "Git calls a merge of more than two branches at once an octopus."
+    }
+  ],
+  "tail": [
+    "cat-file",
+    "rev-parse",
+    "rev-list",
+    "ls-files",
+    "ls-remote",
+    "ls-tree",
+    "hash-object",
+    "update-index",
+    "update-ref",
+    "write-tree",
+    "read-tree",
+    "commit-tree",
+    "mktree",
+    "mktag",
+    "symbolic-ref",
+    "for-each-ref",
+    "for-each-repo",
+    "show-ref",
+    "show-branch",
+    "show-index",
+    "merge-base",
+    "merge-file",
+    "merge-index",
+    "merge-tree",
+    "name-rev",
+    "diff-tree",
+    "diff-files",
+    "diff-index",
+    "count-objects",
+    "verify-pack",
+    "verify-commit",
+    "verify-tag",
+    "pack-objects",
+    "pack-refs",
+    "pack-redundant",
+    "index-pack",
+    "unpack-objects",
+    "unpack-file",
+    "prune-packed",
+    "repack",
+    "commit-graph",
+    "multi-pack-index|midx",
+    "fast-import",
+    "fast-export",
+    "range-diff",
+    "request-pull",
+    "maintenance",
+    "scalar",
+    "citool",
+    "instaweb",
+    "gitweb",
+    "credential|credential helper|credential manager",
+    "credential-cache",
+    "credential-store",
+    "check-attr",
+    "check-ignore",
+    "check-mailmap",
+    "check-ref-format",
+    "column",
+    "stripspace",
+    "interpret-trailers|trailers",
+    "mailinfo",
+    "mailsplit",
+    "imap-send",
+    "p4|git p4",
+    "cvsimport",
+    "cvsexportcommit",
+    "cvsserver",
+    "quiltimport",
+    "archimport",
+    "annotate",
+    "whatchanged",
+    "bugreport",
+    "diagnose",
+    "var",
+    "checkout-index",
+    "get-tar-commit-id",
+    "fetch-pack",
+    "send-pack",
+    "upload-pack",
+    "receive-pack",
+    "http-backend",
+    "update-server-info",
+    "patch-id",
+    "merge-one-file",
+    "fmt-merge-msg",
+    "sh-setup",
+    "sh-i18n",
+    "backfill",
+    "refs",
+    "replay",
+    "pack|packfile",
+    "commit object",
+    "tag object",
+    "lightweight tag",
+    "orphan branch|orphan",
+    "dangling commit|dangling object|dangling",
+    "partial clone",
+    "refspec",
+    "pathspec",
+    "ancestor",
+    "merge base commit",
+    "tip|branch tip",
+    "DAG|directed acyclic graph",
+    "symref|symbolic reference",
+    "reachable",
+    "unreachable",
+    "dirty|dirty working tree",
+    "clean working tree",
+    "evil merge",
+    "mailmap",
+    "gitmodules",
+    "namespace",
+    "tree-ish",
+    "commit-ish|committish",
+    "committer",
+    "sign-off|signed-off-by",
+    "autostash",
+    "autosquash",
+    "fixup",
+    "reword",
+    "recursive|recursive merge",
+    "ort",
+    "ours",
+    "theirs",
+    "tracking",
+    "pager",
+    "delta|delta compression",
+    "graft",
+    "loose object",
+    "promisor",
+    "last-modified",
+    "SSH key",
+    "personal access token|token",
+    "object database|object store",
+    "gitlink",
+    "gitfile",
+    "superproject",
+    "alternates",
+    "pseudoref",
+    "FETCH_HEAD",
+    "ORIG_HEAD",
+    "MERGE_HEAD",
+    "CHERRY_PICK_HEAD",
+    "tilde",
+    "caret",
+    "thin pack",
+    "unborn branch|unborn",
+    "diffstat",
+    "diff3|zdiff3",
+    "patience|patience diff",
+    "histogram|histogram diff",
+    "Myers|myers diff",
+    "fsmonitor",
+    "skip-worktree",
+    "assume-unchanged",
+    "cruft pack|cruft",
+    "pick",
+    "drop",
+    "edit",
+    "exec",
+    "resolve",
+    "ahead",
+    "behind",
+    "diverged|diverged branches",
+    "linear history",
+    "Sourcetree",
+    "GitKraken",
+    "TortoiseGit",
+    "Gitea",
+    "Gerrit",
+    "lazygit",
+    "tig",
+    "git-annex",
+    "conventional commits",
+    "GitOps",
+    "rename detection",
+    "changeset",
+    "bundle URI|bundle-uri",
+    "refname"
+  ],
+  "ambiguous": []
+}

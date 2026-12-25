@@ -1,0 +1,1638 @@
+{
+  "id": "seaport",
+  "slot": 3,
+  "text": "Name a major seaport.",
+  "label": "Seaport",
+  "category": "Geography",
+  "scope": "Sea or river ports for ocean ships, by port or city name. 'Port of' is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 140,
+  "strip": {
+    "prefix": ["port of", "port", "the port of"],
+    "suffix": ["port", "harbour", "harbor", "docks"]
+  },
+  "sources": [
+    "https://www.wikiwand.com/en/List_of_busiest_ports_by_cargo_tonnage",
+    "https://www.wikiwand.com/en/World's_busiest_container_port",
+    "https://alaskapublic.org/2021/05/27/dutch-harbor-is-nations-top-fishing-port-for-23rd-straight-year"
+  ],
+  "answers": [
+    {
+      "display": "Rotterdam",
+      "aliases": ["europoort"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Shanghai",
+      "aliases": ["yangshan"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Singapore",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Hong Kong",
+      "aliases": ["hk"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Los Angeles",
+      "aliases": ["la", "san pedro"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Antwerp",
+      "aliases": ["antwerp bruges", "antwerpen"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Hamburg",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "New York and New Jersey",
+      "aliases": ["new york", "new jersey", "nyc", "ny nj", "newark"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Shenzhen",
+      "aliases": ["yantian", "shekou", "chiwan"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Jebel Ali",
+      "aliases": ["dubai"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Felixstowe",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Busan",
+      "aliases": ["pusan"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Ningbo-Zhoushan",
+      "aliases": ["ningbo", "zhoushan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Guangzhou",
+      "aliases": ["canton", "nansha"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Qingdao",
+      "aliases": ["tsingtao"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tianjin",
+      "aliases": ["tientsin", "xingang"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Southampton",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Liverpool",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "London",
+      "aliases": ["tilbury", "london gateway"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Marseille",
+      "aliases": ["marseilles", "fos", "fos sur mer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Le Havre",
+      "aliases": ["havre"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Genoa",
+      "aliases": ["genova"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Barcelona",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Valencia",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Piraeus",
+      "aliases": ["athens"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Istanbul",
+      "aliases": ["ambarli"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alexandria",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Port Said",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Mumbai",
+      "aliases": ["bombay", "nhava sheva", "jawaharlal nehru", "jnpt", "jnpa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chennai",
+      "aliases": ["madras"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Colombo",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Tokyo",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Yokohama",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Kobe",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Osaka",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Sydney",
+      "aliases": ["port botany", "sydney harbour"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Melbourne",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Vancouver",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Montreal",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Long Beach",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Houston",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "New Orleans",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Seattle",
+      "aliases": ["tacoma", "seattle tacoma"],
+      "tier": "offindex"
+    },
+    {
+      "display": "San Francisco",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Oakland",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Miami",
+      "aliases": ["port miami"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Boston",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Baltimore",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Savannah",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Rio de Janeiro",
+      "aliases": ["rio", "rio janeiro"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Santos",
+      "aliases": ["sao paulo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buenos Aires",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Cape Town",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Durban",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Mombasa",
+      "tier": "offindex",
+      "aliases": ["kilindini"]
+    },
+    {
+      "display": "Lagos",
+      "aliases": ["apapa", "tin can island", "lekki"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jeddah",
+      "aliases": ["jiddah"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Port Klang",
+      "aliases": ["klang", "kuala lumpur"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kaohsiung",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Bremerhaven",
+      "aliases": ["bremen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Algeciras",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Amsterdam",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Colon",
+      "aliases": ["cristobal", "manzanillo panama"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Panama City",
+      "aliases": ["balboa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dover",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "St Petersburg",
+      "aliases": ["saint petersburg", "leningrad"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vladivostok",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Karachi",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Manila",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Jakarta",
+      "aliases": ["tanjung priok"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ho Chi Minh City",
+      "aliases": ["saigon", "cat lai", "hcmc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Brisbane",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Venice",
+      "aliases": ["venezia"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Naples",
+      "aliases": ["napoli"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lisbon",
+      "aliases": ["lisboa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Copenhagen",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Stockholm",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Odesa",
+      "aliases": ["odessa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Beirut",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Casablanca",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Bangkok",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Havana",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Auckland",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Belfast",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Hull",
+      "aliases": ["immingham", "grimsby", "humber", "kingston upon hull"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bristol",
+      "aliases": ["avonmouth"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Portsmouth",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Dublin",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Xiamen",
+      "aliases": ["amoy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dalian",
+      "aliases": ["port arthur china"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tanjung Pelepas",
+      "aliases": ["ptp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Laem Chabang",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tanger Med",
+      "aliases": ["tangier", "tangiers", "tanger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mundra",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Hai Phong",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cai Mep",
+      "aliases": ["vung tau"],
+      "tier": "edge"
+    },
+    {
+      "display": "Port Hedland",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Newcastle",
+      "aliases": ["newcastle australia", "newcastle upon tyne"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fremantle",
+      "aliases": ["perth"],
+      "tier": "edge"
+    },
+    {
+      "display": "Charleston",
+      "aliases": ["south carolina ports"],
+      "tier": "edge"
+    },
+    {
+      "display": "Norfolk",
+      "aliases": ["port of virginia", "hampton roads", "virginia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Corpus Christi",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "South Louisiana",
+      "aliases": ["port of south louisiana"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prince Rupert",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Halifax",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Gioia Tauro",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Trieste",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Livorno",
+      "aliases": ["leghorn"],
+      "tier": "edge"
+    },
+    {
+      "display": "La Spezia",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sines",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bilbao",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Las Palmas",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Zeebrugge",
+      "aliases": ["bruges"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gdansk",
+      "aliases": ["danzig"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gothenburg",
+      "aliases": ["goteborg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oslo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Helsinki",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tallinn",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Riga",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Klaipeda",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Novorossiysk",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Murmansk",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Constanta",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Haifa",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ashdod",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Salalah",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sohar",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Abu Dhabi",
+      "aliases": ["khalifa", "khalifa port"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hamad",
+      "aliases": ["doha"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dammam",
+      "aliases": ["king abdulaziz port"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aden",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Djibouti",
+      "tier": "edge",
+      "aliases": ["doraleh"]
+    },
+    {
+      "display": "Dar es Salaam",
+      "aliases": ["dar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Port Louis",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Walvis Bay",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Richards Bay",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Abidjan",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tema",
+      "aliases": ["accra"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dakar",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Luanda",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Algiers",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tunis",
+      "aliases": ["rades"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chittagong",
+      "aliases": ["chattogram"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kolkata",
+      "aliases": ["calcutta", "haldia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Visakhapatnam",
+      "aliases": ["vizag"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cochin",
+      "aliases": ["kochi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yangon",
+      "aliases": ["rangoon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Surabaya",
+      "aliases": ["tanjung perak"],
+      "tier": "edge"
+    },
+    {
+      "display": "Incheon",
+      "aliases": ["inchon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gwangyang",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ulsan",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Nagoya",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Callao",
+      "aliases": ["lima"],
+      "tier": "edge"
+    },
+    {
+      "display": "Valparaiso",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Guayaquil",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cartagena",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Veracruz",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Manzanillo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lazaro Cardenas",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kingston",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Montevideo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Belem",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Paranagua",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Itaqui",
+      "aliases": ["sao luis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tubarao",
+      "aliases": ["vitoria"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tauranga",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Darwin",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Adelaide",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Honolulu",
+      "aliases": ["pearl harbor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anchorage",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Glasgow",
+      "aliases": ["clydeport", "greenock"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harwich",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cork",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wellington",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Penang",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Basra",
+      "aliases": ["umm qasr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Muscat",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tripoli",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Freetown",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Maputo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Port Sudan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mogadishu",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Salvador",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rosario",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "San Juan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nassau",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jacksonville",
+      "aliases": ["jaxport"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tampa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mobile",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Philadelphia",
+      "aliases": ["philly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Galveston",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "San Diego",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Portland",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Reykjavik",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aberdeen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sunderland",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Plymouth",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cardiff",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Calais",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dunkirk",
+      "aliases": ["dunkerque"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bordeaux",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brest",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cherbourg",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cadiz",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Malaga",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Porto",
+      "aliases": ["leixoes", "oporto"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bari",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Palermo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Split",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Thessaloniki",
+      "aliases": ["salonika"],
+      "tier": "edge"
+    },
+    {
+      "display": "Izmir",
+      "aliases": ["smyrna", "aliaga"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sevastopol",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nagasaki",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hiroshima",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fukuoka",
+      "aliases": ["hakata"],
+      "tier": "edge"
+    },
+    {
+      "display": "Macau",
+      "aliases": ["macao"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gibraltar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chicago",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Toronto",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cairns",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nice",
+      "aliases": ["nice cote d'azur"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suez",
+      "aliases": ["ain sokhna"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yalta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Galway",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dutch Harbor",
+      "aliases": ["dutch harbour", "unalaska"],
+      "tier": "fattail",
+      "fact": "This Aleutian home of Deadliest Catch topped US fishing ports by weight for more than 20 years running."
+    }
+  ],
+  "tail": [
+    "Rizhao",
+    "Yantai",
+    "Lianyungang",
+    "Yingkou",
+    "Qinhuangdao",
+    "Tangshan|caofeidian|jingtang",
+    "Huanghua",
+    "Zhanjiang",
+    "Beibu Gulf|qinzhou|beihai|fangchenggang",
+    "Fuzhou",
+    "Quanzhou",
+    "Shantou|swatow",
+    "Suzhou|taicang",
+    "Nantong",
+    "Jiangyin",
+    "Taizhou",
+    "Dongguan|humen",
+    "Keelung",
+    "Taichung",
+    "Kitakyushu|moji",
+    "Chiba",
+    "Pyeongtaek",
+    "Dampier",
+    "Hay Point",
+    "Gladstone",
+    "Port Kembla",
+    "Geelong",
+    "Townsville",
+    "Hobart",
+    "Lyttelton|christchurch",
+    "Suva",
+    "Port Moresby",
+    "Lae",
+    "Noumea",
+    "Papeete",
+    "Apra Harbor|guam",
+    "Batangas",
+    "Cebu",
+    "Davao",
+    "Johor|pasir gudang",
+    "Sihanoukville",
+    "Da Nang",
+    "Batam",
+    "Belawan|medan",
+    "Makassar",
+    "Hambantota",
+    "Vizhinjam|trivandrum",
+    "Kandla|deendayal",
+    "Paradip",
+    "Pipavav",
+    "Hazira",
+    "Krishnapatnam",
+    "Tuticorin|thoothukudi",
+    "Mangalore",
+    "Gwadar",
+    "Port Qasim",
+    "Bandar Abbas",
+    "Shuwaikh|kuwait city",
+    "Manama|khalifa bin salman",
+    "Duqm",
+    "Sharjah|khor fakkan",
+    "Fujairah",
+    "Aqaba",
+    "Latakia",
+    "Tartus",
+    "Benghazi",
+    "Misrata",
+    "Oran",
+    "Agadir",
+    "Nouakchott",
+    "Conakry",
+    "Monrovia",
+    "Lome",
+    "Cotonou",
+    "Douala",
+    "Kribi",
+    "Libreville",
+    "Pointe Noire",
+    "Matadi",
+    "Lobito",
+    "Beira",
+    "Nacala",
+    "Toamasina|tamatave",
+    "Berbera",
+    "Gqeberha|port elizabeth|ngqura|coega|nelson mandela bay",
+    "East London",
+    "Saldanha Bay|saldanha",
+    "Zanzibar",
+    "Itajai",
+    "Rio Grande",
+    "Recife|suape",
+    "Fortaleza|pecem",
+    "Itaguai|sepetiba",
+    "Bahia Blanca",
+    "San Antonio|san antonio chile",
+    "Iquique",
+    "Antofagasta",
+    "Buenaventura",
+    "Barranquilla",
+    "La Guaira",
+    "Puerto Cabello",
+    "Georgetown",
+    "Paramaribo",
+    "Santo Domingo|caucedo",
+    "Port au Prince",
+    "Bridgetown",
+    "Port of Spain",
+    "Freeport|grand bahama",
+    "Altamira",
+    "Ensenada",
+    "Puerto Quetzal",
+    "Puerto Limon|limon|moin",
+    "Acajutla",
+    "Corinto",
+    "Port Everglades|fort lauderdale",
+    "Wilmington",
+    "Beaumont",
+    "Port Arthur",
+    "Texas City",
+    "Longview",
+    "Juneau",
+    "Valdez",
+    "Saint John",
+    "Quebec City|quebec",
+    "Churchill",
+    "Thunder Bay",
+    "Duluth",
+    "Aarhus",
+    "Malmo",
+    "Bergen",
+    "Narvik",
+    "Turku",
+    "Kotka|hamina kotka",
+    "Rostock",
+    "Kiel",
+    "Wilhelmshaven",
+    "Lubeck",
+    "Szczecin|stettin",
+    "Gdynia",
+    "Ust-Luga",
+    "Primorsk",
+    "Kaliningrad",
+    "Arkhangelsk|archangel",
+    "Nakhodka|vostochny",
+    "Ventspils",
+    "Dundee",
+    "Leith|edinburgh",
+    "Teesport|teesside|middlesbrough",
+    "Poole",
+    "Milford Haven",
+    "Newport",
+    "Holyhead",
+    "Saint-Nazaire|nantes",
+    "Toulon",
+    "Ghent",
+    "Vlissingen|flushing|north sea port",
+    "Vigo",
+    "A Coruna|la coruna",
+    "Gijon",
+    "Huelva",
+    "Savona|vado ligure",
+    "Ravenna",
+    "Ancona",
+    "Taranto",
+    "Salerno",
+    "Messina",
+    "Cagliari",
+    "Marsaxlokk|valletta|malta freeport",
+    "Limassol",
+    "Rijeka",
+    "Koper",
+    "Durres",
+    "Patras",
+    "Varna",
+    "Burgas",
+    "Mersin",
+    "Izmit|kocaeli",
+    "Chornomorsk",
+    "Batumi",
+    "Poti",
+    "Zhuhai|gaolan",
+    "Haikou|yangpu",
+    "Weihai",
+    "Wenzhou",
+    "Dandong",
+    "Wuhan",
+    "Nanjing",
+    "Niigata",
+    "Shimizu",
+    "Hakodate",
+    "Sendai",
+    "Kawasaki",
+    "Tomakomai",
+    "Kagoshima",
+    "Mokpo",
+    "Pohang",
+    "Yeosu",
+    "Subic Bay|subic",
+    "Iloilo",
+    "Zamboanga",
+    "General Santos",
+    "Palembang",
+    "Semarang",
+    "Dumai",
+    "Balikpapan",
+    "Bintulu",
+    "Kuching",
+    "Kota Kinabalu",
+    "Muara|brunei muara",
+    "Songkhla",
+    "Map Ta Phut",
+    "Quy Nhon",
+    "Nha Trang",
+    "Trincomalee",
+    "Galle",
+    "Male",
+    "Mongla",
+    "Payra",
+    "Sittwe",
+    "Goa|mormugao|marmagao",
+    "Ennore|kamarajar",
+    "Surat",
+    "Pondicherry|puducherry",
+    "Kakinada",
+    "Chabahar",
+    "Bushehr",
+    "Bandar Imam Khomeini",
+    "Jubail",
+    "Yanbu",
+    "Ras Tanura",
+    "Ras Laffan",
+    "Hodeidah|hudaydah|al hudaydah",
+    "Mukalla",
+    "Eilat",
+    "Sidon",
+    "Tyre",
+    "Iskenderun",
+    "Antalya",
+    "Samsun",
+    "Trabzon",
+    "Damietta",
+    "Safaga",
+    "Sfax",
+    "Bizerte",
+    "Annaba",
+    "Bejaia",
+    "Skikda",
+    "Nador",
+    "Mohammedia",
+    "Dakhla",
+    "Banjul",
+    "Bissau",
+    "Praia",
+    "Takoradi|sekondi",
+    "Port Harcourt|onne",
+    "Calabar",
+    "Port Gentil",
+    "Boma",
+    "Namibe",
+    "Luderitz",
+    "Mossel Bay",
+    "Quelimane",
+    "Mtwara",
+    "Tanga",
+    "Lamu",
+    "Kismayo",
+    "Bosaso",
+    "Assab",
+    "Massawa",
+    "Victoria",
+    "Mahajanga",
+    "Acapulco",
+    "Tampico",
+    "Mazatlan",
+    "Progreso",
+    "Puerto Cortes",
+    "Puerto Barrios",
+    "Puntarenas|caldera",
+    "Bluefields",
+    "Belize City",
+    "Willemstad",
+    "Oranjestad",
+    "Maracaibo",
+    "Santa Marta",
+    "Paita",
+    "Ilo",
+    "Matarani",
+    "Arica",
+    "Punta Arenas",
+    "Puerto Montt",
+    "Talcahuano|san vicente|concepcion",
+    "Ushuaia",
+    "Mar del Plata",
+    "Manaus",
+    "Natal",
+    "Porto Alegre",
+    "Santarem",
+    "Vila do Conde",
+    "Sao Francisco do Sul",
+    "Maceio",
+    "Angra dos Reis",
+    "Port Canaveral|canaveral|cape canaveral",
+    "Key West",
+    "Pensacola",
+    "Gulfport",
+    "Pascagoula",
+    "Lake Charles",
+    "Baton Rouge",
+    "Brownsville",
+    "Providence",
+    "New Haven",
+    "Bridgeport",
+    "New London",
+    "New Bedford",
+    "Gloucester",
+    "Albany",
+    "Camden",
+    "Everett",
+    "Stockton",
+    "Sacramento",
+    "Richmond",
+    "Port Hueneme|hueneme",
+    "Hilo",
+    "Cleveland",
+    "Detroit",
+    "Toledo",
+    "Milwaukee",
+    "Skagway",
+    "Ketchikan",
+    "Seward",
+    "Nome",
+    "Hamilton",
+    "Sept-Iles",
+    "St John's|saint johns",
+    "Trois-Rivieres",
+    "Nanaimo",
+    "Esbjerg",
+    "Aalborg",
+    "Helsingborg",
+    "Trelleborg",
+    "Lulea",
+    "Norrkoping",
+    "Stavanger",
+    "Trondheim",
+    "Kristiansand",
+    "Tromso",
+    "Hammerfest",
+    "Oulu",
+    "Rauma",
+    "Hanko",
+    "Parnu",
+    "Liepaja",
+    "Emden",
+    "Cuxhaven",
+    "Swinoujscie",
+    "Rouen",
+    "La Rochelle",
+    "Lorient",
+    "Boulogne|boulogne sur mer",
+    "Dieppe",
+    "Sete",
+    "Saint-Malo",
+    "Ajaccio",
+    "Bastia",
+    "Ostend|oostende",
+    "Moerdijk",
+    "Den Helder",
+    "Ijmuiden",
+    "Hook of Holland|hoek van holland",
+    "Santander",
+    "Alicante",
+    "Almeria",
+    "Castellon",
+    "Tarragona",
+    "Ceuta",
+    "Melilla",
+    "Palma|palma de mallorca|majorca",
+    "Santa Cruz de Tenerife|tenerife",
+    "Ferrol",
+    "Seville|sevilla",
+    "Setubal",
+    "Funchal|madeira",
+    "Ponta Delgada",
+    "Augusta",
+    "Catania",
+    "Brindisi",
+    "Civitavecchia|rome",
+    "Piombino",
+    "Olbia",
+    "Pula",
+    "Ploce",
+    "Dubrovnik",
+    "Bar|antibari",
+    "Vlore",
+    "Igoumenitsa",
+    "Volos",
+    "Heraklion|crete",
+    "Kavala",
+    "Corfu",
+    "Larnaca",
+    "Famagusta",
+    "Mykolaiv",
+    "Kherson",
+    "Mariupol",
+    "Berdyansk",
+    "Kerch",
+    "Tuapse",
+    "Sochi",
+    "Taganrog",
+    "Rostov-on-Don|rostov",
+    "Magadan",
+    "Petropavlovsk-Kamchatsky|petropavlovsk",
+    "Ramsgate",
+    "Folkestone",
+    "Falmouth",
+    "Swansea",
+    "Port Talbot",
+    "Fishguard",
+    "Pembroke",
+    "Heysham",
+    "Barrow|barrow in furness",
+    "Whitby",
+    "Blyth",
+    "Hartlepool",
+    "Tyne|port of tyne|tynemouth",
+    "Grangemouth",
+    "Rosyth",
+    "Invergordon",
+    "Lerwick",
+    "Stornoway",
+    "Oban",
+    "Stranraer|cairnryan",
+    "Larne",
+    "Londonderry|foyle|derry",
+    "Rosslare",
+    "Waterford",
+    "Limerick|shannon foynes|foynes",
+    "Dun Laoghaire",
+    "Ipswich",
+    "Lowestoft",
+    "Great Yarmouth|yarmouth",
+    "Sheerness|medway|chatham",
+    "Shoreham",
+    "Mackay",
+    "Bunbury",
+    "Geraldton",
+    "Esperance",
+    "Broome",
+    "Burnie",
+    "Devonport",
+    "Port Lincoln",
+    "Abbot Point",
+    "Napier",
+    "Nelson",
+    "Dunedin|port chalmers|otago",
+    "Bluff",
+    "Whangarei|marsden point",
+    "New Plymouth",
+    "Timaru",
+    "Apia",
+    "Pago Pago",
+    "Honiara",
+    "Port Vila",
+    "Nukualofa",
+    "Majuro",
+    "Montego Bay",
+    "Charlotte Amalie",
+    "Castries",
+    "Basseterre",
+    "Ponce",
+    "Cienfuegos",
+    "Santiago de Cuba",
+    "Fort-de-France",
+    "Pointe-a-Pitre",
+    "Stanley|port stanley",
+    "Goole",
+    "Peterhead",
+    "Scarborough",
+    "Whitehaven",
+    "Scapa Flow",
+    "Monaco|monte carlo",
+    "Cannes",
+    "Gaza",
+    "Phuket",
+    "Cozumel",
+    "Santa Barbara"
+  ],
+  "ambiguous": [],
+  "notes": "Cities and port names for the busiest cargo and container ports, then well known national and historic harbours. Panama City covers Balboa. 'Newcastle' covers both the Australian and the English port. 'Freeport' means the Bahamas. Fat Tail: https://alaskapublic.org/2021/05/27/dutch-harbor-is-nations-top-fishing-port-for-23rd-straight-year and https://www.ktoo.org/2020/03/05/dutch-harbor-remains-nations-top-fishing-port-for-volume/"
+}

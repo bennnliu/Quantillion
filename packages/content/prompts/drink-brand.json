@@ -1,0 +1,3601 @@
+{
+  "id": "drink-brand",
+  "slot": 1,
+  "text": "Name a brand of drink.",
+  "label": "Drink brand",
+  "category": "Drink",
+  "scope": "Any branded drink: soft, energy, water, juice, tea, coffee, beer, wine or spirits.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 180,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "drink",
+      "drinks",
+      "beer",
+      "lager",
+      "vodka",
+      "gin",
+      "rum",
+      "whisky",
+      "whiskey",
+      "tequila",
+      "water",
+      "juice",
+      "tea",
+      "coffee",
+      "energy",
+      "group",
+      "{legal}"
+    ]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Moxie"],
+  "answers": [
+    {
+      "display": "Coca-Cola",
+      "aliases": [
+        "coke",
+        "coca cola",
+        "coke zero",
+        "diet coke",
+        "coke cola",
+        "coca cola zero",
+        "diet coca cola",
+        "coke light",
+        "coca",
+        "cherry coke",
+        "cherry cola"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pepsi",
+      "aliases": ["pepsi max", "diet pepsi", "pepsi cola", "crystal pepsi"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Fanta",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sprite",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Red Bull",
+      "aliases": ["redbull"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Dr Pepper",
+      "aliases": ["doctor pepper"],
+      "tier": "consensus"
+    },
+    {
+      "display": "7Up",
+      "aliases": ["7 up", "seven up", "7 up free", "7up zero", "diet 7up"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Monster",
+      "aliases": ["white monster"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Mountain Dew",
+      "aliases": ["mtn dew", "mt dew"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Gatorade",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Guinness",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Heineken",
+      "aliases": ["heineken 0.0"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Lipton",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Tango",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Irn-Bru",
+      "aliases": ["irn bru", "iron brew", "ironbru"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Tropicana",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Prime",
+      "aliases": ["prime hydration"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lucozade",
+      "aliases": ["lucozade sport", "lucozade energy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Powerade",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Schweppes",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Canada Dry",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mirinda",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vimto",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ribena",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Capri-Sun",
+      "aliases": ["capri sun", "caprisun"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sunny D",
+      "aliases": ["sunny delight", "sunnyd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oasis",
+      "aliases": ["oasis summer fruits"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Robinsons",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Innocent",
+      "aliases": ["innocent smoothies", "innocent smoothie"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Minute Maid",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ocean Spray",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Evian",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Volvic",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fiji",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Perrier",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "San Pellegrino",
+      "aliases": ["pellegrino"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dasani",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aquafina",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Highland Spring",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buxton",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arizona",
+      "aliases": ["arizona iced tea", "arizona tea"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Snapple",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nescafé",
+      "aliases": ["gold blend"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Starbucks",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "PG Tips",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tetley",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Twinings",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yorkshire Tea",
+      "aliases": ["yorkshire"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Budweiser",
+      "aliases": ["bud", "bud heavy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bud Light",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Corona",
+      "aliases": ["corona extra"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stella Artois",
+      "aliases": ["stella"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Carlsberg",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Carling",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Foster's",
+      "aliases": ["fosters"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Peroni",
+      "aliases": ["Nastro Azzurro", "peroni nastro azzurro"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Smirnoff",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Absolut",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Grey Goose",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jack Daniel's",
+      "aliases": ["jack daniels", "jd", "jack daniel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Johnnie Walker",
+      "aliases": ["johnny walker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jameson",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Baileys",
+      "aliases": ["bailey's"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bacardi",
+      "aliases": ["bacardi breezer", "breezer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Captain Morgan",
+      "aliases": ["captain morgans"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hennessy",
+      "aliases": ["henny", "hennesey"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jägermeister",
+      "aliases": ["jager", "jaeger"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Moët & Chandon",
+      "aliases": ["moet", "moet and chandon", "moet chandon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gordon's",
+      "aliases": ["gordons"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tanqueray",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Malibu",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sierra Mist",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "A&W",
+      "aliases": ["a and w", "a&w root beer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sunkist",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crush",
+      "aliases": ["orange crush"],
+      "tier": "offindex"
+    },
+    {
+      "display": "RC Cola",
+      "aliases": ["rc", "royal crown"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jarritos",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fever-Tree",
+      "aliases": ["fever tree"],
+      "tier": "offindex"
+    },
+    {
+      "display": "J2O",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Appletiser",
+      "aliases": ["appletizer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Orangina",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lilt",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sodastream",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Celsius",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rockstar",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vitaminwater",
+      "aliases": ["vitamin water", "glaceau"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Smartwater",
+      "aliases": ["smart water"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Liquid Death",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Voss",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Naked",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Welch's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Costa",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lavazza",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Illy",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nespresso",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kenco",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Douwe Egberts",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maxwell House",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Folgers",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dunkin'",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yakult",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nesquik",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oatly",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Asahi",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tiger",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Kingfisher",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Modelo",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dos Equis",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coors",
+      "aliases": ["coors light", "coors banquet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Miller",
+      "aliases": ["miller lite", "miller time"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Michelob Ultra",
+      "aliases": ["michelob"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pabst Blue Ribbon",
+      "aliases": ["pbr", "pabst"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Samuel Adams",
+      "aliases": ["sam adams"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Blue Moon",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "BrewDog",
+      "aliases": ["punk ipa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Beck's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amstel",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kronenbourg",
+      "aliases": ["kronenbourg 1664", "1664"],
+      "tier": "offindex"
+    },
+    {
+      "display": "San Miguel",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Birra Moretti",
+      "aliases": ["moretti"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cobra",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kopparberg",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Strongbow",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Magners",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "White Claw",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "WKD",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pimm's",
+      "aliases": ["pimms"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aperol",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Campari",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Martini",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kahlúa",
+      "aliases": ["kahlua"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cointreau",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Southern Comfort",
+      "aliases": ["soco"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fireball",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buckfast",
+      "aliases": ["buckie"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Glenfiddich",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chivas Regal",
+      "aliases": ["chivas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jim Beam",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crown Royal",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tito's",
+      "aliases": ["titos"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bombay Sapphire",
+      "aliases": ["bombay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hendrick's",
+      "aliases": ["hendricks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Patrón",
+      "aliases": ["patron"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jose Cuervo",
+      "aliases": ["cuervo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Courvoisier",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dom Pérignon",
+      "aliases": ["dom perignon", "dom p"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Veuve Clicquot",
+      "aliases": ["veuve"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bulmers",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Swiss Miss",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Twisted Tea",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Starry",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bolthouse Farms",
+      "aliases": ["bolthouse"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Madrí",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Milo",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mug",
+      "aliases": ["mug root beer"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Barq's",
+      "aliases": ["barqs root beer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fresca",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tab",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Inca Kola",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Thums Up",
+      "aliases": ["thumbs up"],
+      "tier": "edge"
+    },
+    {
+      "display": "Faygo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jones",
+      "aliases": ["jones soda"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fentimans",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Britvic",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rubicon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Barr",
+      "aliases": ["barrs", "ag barr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Olipop",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Poppi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "LaCroix",
+      "aliases": ["la croix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bubly",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Boost",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "5-hour Energy",
+      "aliases": ["5 hour energy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ghost",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bang",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "BodyArmor",
+      "aliases": ["body armor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Poland Spring",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nestlé Pure Life",
+      "aliases": ["pure life"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vittel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Topo Chico",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Del Valle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Del Monte",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "V8",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pure Leaf",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fuze Tea",
+      "aliases": ["fuze"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nestea",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tim Hortons",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yoo-hoo",
+      "aliases": ["yoohoo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ovaltine",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Horlicks",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Alpro",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tsingtao",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sapporo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kirin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Singha",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chang",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Pacifico",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Busch",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sierra Nevada",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hoegaarden",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Leffe",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Grolsch",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Estrella Damm",
+      "aliases": ["estrella"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tennent's",
+      "aliases": ["tennents"],
+      "tier": "edge"
+    },
+    {
+      "display": "John Smith's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "London Pride",
+      "aliases": ["fullers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thatchers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Truly",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Smirnoff Ice",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tia Maria",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Disaronno",
+      "aliases": ["amaretto disaronno"],
+      "tier": "edge"
+    },
+    {
+      "display": "Glenlivet",
+      "aliases": ["the glenlivet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Macallan",
+      "aliases": ["the macallan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Famous Grouse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bell's",
+      "aliases": ["bells"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maker's Mark",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bulleit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wild Turkey",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ciroc",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Belvedere",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stolichnaya",
+      "aliases": ["stoli"],
+      "tier": "edge"
+    },
+    {
+      "display": "Skyy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ketel One",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Beefeater",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Havana Club",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kraken",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Don Julio",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Casamigos",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rémy Martin",
+      "aliases": ["remy martin", "remy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Martell",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bollinger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cristal",
+      "aliases": ["louis roederer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yellow Tail",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Barefoot",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gallo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hardys",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jacob's Creek",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ramune",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Calpis",
+      "aliases": ["calpico"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pocari Sweat",
+      "aliases": ["pocari"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suntory",
+      "aliases": ["boss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nongfu Spring",
+      "aliases": ["nongfu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maaza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Guaraná Antarctica",
+      "aliases": ["antarctica", "guarana"],
+      "tier": "edge"
+    },
+    {
+      "display": "Supermalt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bundaberg",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "R. White's",
+      "aliases": ["r whites"],
+      "tier": "edge"
+    },
+    {
+      "display": "Panda Pops",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Um Bongo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kia-Ora",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Five Alive",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hi-C",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kool-Aid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tang",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Crystal Light",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hawaiian Punch",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Country Time",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Barry's",
+      "aliases": ["barrys tea"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dilmah",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Old Speckled Hen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Newcastle Brown Ale",
+      "aliases": ["newcastle brown", "newkie brown"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boddingtons",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Greene King",
+      "aliases": ["Abbot Ale"],
+      "tier": "edge"
+    },
+    {
+      "display": "Doom Bar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Murphy's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Harp",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Skol",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brahma",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Presidente",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Red Stripe",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tusker",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Efes",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tyskie",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pilsner Urquell",
+      "aliases": ["urquell"],
+      "tier": "edge"
+    },
+    {
+      "display": "Budvar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Staropramen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Paulaner",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Erdinger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Franziskaner",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Duvel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chimay",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Victoria Bitter",
+      "aliases": ["vb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Molson",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Labatt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Moosehead",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yuengling",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Natural Light",
+      "aliases": ["natty light"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lagunitas",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rekorderlig",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mike's Hard Lemonade",
+      "aliases": ["mikes hard"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hooch",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pernod",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ricard",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Grand Marnier",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chambord",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Amarula",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Drambuie",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chartreuse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Midori",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Archers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Laphroaig",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lagavulin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Talisker",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Glenmorangie",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ballantine's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dewar's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "J&B",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bushmills",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tullamore Dew",
+      "aliases": ["tullamore"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buffalo Trace",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Woodford Reserve",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Four Roses",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pappy Van Winkle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Canadian Club",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nikka",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yamazaki",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hibiki",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kweichow Moutai",
+      "aliases": ["moutai", "maotai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jinro",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Plymouth",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sailor Jerry",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Finlandia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Svedka",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "New Amsterdam",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "818",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Teremana",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Taittinger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mumm",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Krug",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Casillero del Diablo",
+      "aliases": ["casillero"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oyster Bay",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mateus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Black Tower",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lambrini",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Echo Falls",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vita Coco",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Old Jamaica",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cawston Press",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Belvoir",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bottlegreen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Shloer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Odwalla",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Honest Tea",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gold Peak",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brisk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Peace Tea",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tazo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stash",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yogi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pukka",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Teavana",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brooke Bond",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Taj Mahal",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bournvita",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Frijj",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yazoo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fairlife",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Almond Breeze",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Silk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Califia Farms",
+      "aliases": ["califia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Planet Oat",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Community Coffee",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Green Mountain",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Keurig",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tassimo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Carte Noire",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Café Bustelo",
+      "aliases": ["bustelo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Black Rifle Coffee",
+      "aliases": ["black rifle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seattle's Best",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Icelandic Glacial",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ice Mountain",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Zephyrhills",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brecon Carreg",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Strathmore",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ballygowan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Core",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "LIFEWTR",
+      "aliases": ["life water"],
+      "tier": "edge"
+    },
+    {
+      "display": "Propel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hint",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bai",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Up",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pedialyte",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Liquid I.V.",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aquarius",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Alani Nu",
+      "aliases": ["alani"],
+      "tier": "edge"
+    },
+    {
+      "display": "C4",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "G Fuel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ZOA",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Full Throttle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "V",
+      "aliases": ["v energy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carabao",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sting",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Surge",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jolt",
+      "aliases": ["jolt cola"],
+      "tier": "edge"
+    },
+    {
+      "display": "Squirt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mello Yello",
+      "aliases": ["mellow yellow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mr Pibb",
+      "aliases": ["pibb", "pibb xtra"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vernors",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Clearly Canadian",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dr Brown's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Seagram's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jumex",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kinley",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Campa Cola",
+      "aliases": ["campa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sarsi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "100Plus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yeo's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pokka",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Teh Botol",
+      "aliases": ["teh botol sosro"],
+      "tier": "edge"
+    },
+    {
+      "display": "C2",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Spezi",
+      "aliases": ["paulaner spezi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zamzam",
+      "aliases": ["zamzam cola"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barbican",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Camden Hells",
+      "aliases": ["camden town", "camden"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beavertown",
+      "aliases": ["neck oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Holsten",
+      "aliases": ["holsten pils"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tuborg",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Löwenbräu",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Spaten",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Augustiner",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hofbräu",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Affligem",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Grimbergen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lindemans",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tripel Karmeliet",
+      "aliases": ["karmeliet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kozel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bintang",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Beerlao",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Leo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Saigon Beer",
+      "aliases": ["bia saigon", "saigon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Red Horse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Taiwan Beer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bira 91",
+      "aliases": ["bira"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tecate",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Victoria",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Negra Modelo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aguila",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Imperial",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Savanna",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hunter's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Carling Black Label",
+      "aliases": ["black label"],
+      "tier": "edge"
+    },
+    {
+      "display": "James Boag's",
+      "aliases": ["boags"],
+      "tier": "edge"
+    },
+    {
+      "display": "Schlitz",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Old Milwaukee",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hamm's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lone Star",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Shiner Bock",
+      "aliases": ["shiner"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leinenkugel's",
+      "aliases": ["leinenkugel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brooklyn Brewery",
+      "aliases": ["brooklyn lager", "brooklyn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Athletic Brewing",
+      "aliases": ["athletic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zima",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Four Loko",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Spitfire",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bishop's Finger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Adnams",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Badger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Theakston",
+      "aliases": ["old peculier"],
+      "tier": "edge"
+    },
+    {
+      "display": "Black Sheep",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brains",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bombardier",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Courage",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "McEwan's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Innis & Gunn",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Belhaven",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aspall",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Scrumpy Jack",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Blackthorn",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Woodpecker",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Babycham",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MD 20/20",
+      "aliases": ["mad dog 2020", "mad dog"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dragon Soop",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Metaxa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Becherovka",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Luxardo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Galliano",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Molinari",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cinzano",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dubonnet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lillet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Noilly Prat",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Licor 43",
+      "aliases": ["cuarenta y tres"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harveys Bristol Cream",
+      "aliases": ["harveys"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tio Pepe",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cockburn's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bols",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "De Kuyper",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hpnotiq",
+      "aliases": ["hypnotiq"],
+      "tier": "edge"
+    },
+    {
+      "display": "Goldschläger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aftershock",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tequila Rose",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "RumChata",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Carolans",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cutty Sark",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Whyte & Mackay",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Haig Club",
+      "aliases": ["haig"],
+      "tier": "edge"
+    },
+    {
+      "display": "Springbank",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Caol Ila",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jura",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Singleton",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Teeling",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Powers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Evan Williams",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Elijah Craig",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Basil Hayden",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Blanton's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Eagle Rare",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Angel's Envy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Penderyn",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Reyka",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Crystal Head",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Beluga",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Eristoff",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Glen's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chase",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Botanist",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Roku",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Edinburgh Gin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Malfy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gin Mare",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Silent Pool",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bulldog",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Seedlip",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lamb's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pusser's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gosling's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brugal",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dead Man's Fingers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bumbu",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cachaça 51",
+      "aliases": ["51"],
+      "tier": "edge"
+    },
+    {
+      "display": "Angostura",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Malört",
+      "aliases": ["jeppsons malort"],
+      "tier": "edge"
+    },
+    {
+      "display": "1800",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Herradura",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "El Jimador",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hornitos",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cincoro",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Robert Mondavi",
+      "aliases": ["mondavi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beringer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sutter Home",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Franzia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Apothic",
+      "aliases": ["apothic red"],
+      "tier": "edge"
+    },
+    {
+      "display": "Josh",
+      "aliases": ["josh cellars"],
+      "tier": "edge"
+    },
+    {
+      "display": "Opus One",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Château Lafite",
+      "aliases": ["lafite", "lafite rothschild"],
+      "tier": "edge"
+    },
+    {
+      "display": "Château Margaux",
+      "aliases": ["margaux"],
+      "tier": "edge"
+    },
+    {
+      "display": "Château Latour",
+      "aliases": ["latour"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mouton Rothschild",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pétrus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Château d'Yquem",
+      "aliases": ["yquem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Romanée-Conti",
+      "aliases": ["drc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sassicaia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Antinori",
+      "aliases": ["tignanello"],
+      "tier": "edge"
+    },
+    {
+      "display": "Campo Viejo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Codorníu",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "La Marca",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Whispering Angel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wolf Blass",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "McGuigan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trivento",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kumala",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Black Box",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Carlo Rossi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Boone's Farm",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Manischewitz",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pol Roger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Perrier-Jouët",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ruinart",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nyetimber",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chapel Down",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chandon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "André",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cook's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gekkeikan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "GT's Kombucha",
+      "aliases": ["gts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sparkling Ice",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Huel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ensure",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Moxie",
+      "aliases": [],
+      "tier": "fattail",
+      "fact": "This old New England soda lent its name to an everyday English word for nerve and pluck."
+    },
+    {
+      "display": "Snow",
+      "aliases": [],
+      "noFuzzy": true
+    },
+    {
+      "display": "Sol",
+      "aliases": [],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Big Red",
+    "Cheerwine",
+    "Tizer",
+    "Relentless",
+    "Emerge",
+    "Reign",
+    "NOS",
+    "AMP",
+    "Badoit",
+    "Acqua Panna",
+    "Simply Orange|simply|simply lemonade",
+    "Typhoo",
+    "Clipper",
+    "Teapigs",
+    "Lanson",
+    "Freixenet",
+    "Blossom Hill",
+    "Ito En|oi ocha",
+    "Wonda",
+    "Vitasoy|Vita",
+    "Wong Lo Kat",
+    "Wahaha",
+    "Kangshifu|master kong",
+    "Frooti",
+    "Appy Fizz|appy",
+    "Slice",
+    "Limca",
+    "Bisleri",
+    "Rooh Afza",
+    "Paper Boat",
+    "Ayran",
+    "Uludag",
+    "Almdudler",
+    "Rivella",
+    "Club-Mate|club mate",
+    "Fritz-Kola|fritz",
+    "Afri-Cola",
+    "Bionade",
+    "Kofola",
+    "Cockta",
+    "Julmust",
+    "Kvass",
+    "Chinotto",
+    "Crodino",
+    "Brio",
+    "Kinnie",
+    "Manzanita Sol",
+    "Postobón",
+    "Ting",
+    "Malta",
+    "Vitamalt",
+    "Stoney",
+    "Solo",
+    "L&P",
+    "Ben Shaws",
+    "Calypso",
+    "Quosh",
+    "Sunpride",
+    "Princes",
+    "Juicy Juice",
+    "Mio",
+    "Stewart's",
+    "Virgil's",
+    "Reed's",
+    "Zevia",
+    "Spindrift",
+    "Waterloo",
+    "Polar",
+    "Deer Park",
+    "Arrowhead",
+    "Ozarka",
+    "Crystal Geyser",
+    "Essentia",
+    "Mountain Valley",
+    "Gerolsteiner",
+    "Apollinaris",
+    "Ferrarelle",
+    "San Benedetto",
+    "Levissima",
+    "Jana",
+    "Jamnica",
+    "Harrogate Spring|harrogate",
+    "Abbey Well",
+    "Trip",
+    "Dash",
+    "Vit Hit",
+    "Purdey's",
+    "Aqua Libra",
+    "Red Rose",
+    "Lyons",
+    "Celestial Seasonings",
+    "Bigelow",
+    "Harney",
+    "Whittard",
+    "Taylors",
+    "Mariage Frères",
+    "Kusmi",
+    "TWG",
+    "Red Label",
+    "Wagh Bakri",
+    "Ahmad",
+    "Jacobs",
+    "Tchibo",
+    "Segafredo",
+    "Kimbo",
+    "Peet's",
+    "Death Wish",
+    "Union",
+    "Percol",
+    "Cafédirect",
+    "Bru",
+    "Chock full o'Nuts",
+    "Sanka",
+    "Yeti",
+    "Bass",
+    "Worthington's",
+    "Tetley's",
+    "Hobgoblin",
+    "Marston's",
+    "Timothy Taylor's",
+    "Beamish",
+    "Kilkenny",
+    "Smithwick's",
+    "Quilmes",
+    "Cusqueña",
+    "Polar Cerveza",
+    "Carib",
+    "Banks",
+    "Castle",
+    "Star",
+    "Club",
+    "Baltika",
+    "Żywiec",
+    "Lech",
+    "Ottakringer",
+    "Stiegl",
+    "Weihenstephaner",
+    "Krombacher",
+    "Bitburger",
+    "Warsteiner",
+    "Veltins",
+    "Jever",
+    "Orval",
+    "Westmalle",
+    "La Chouffe",
+    "Delirium",
+    "Jupiler",
+    "Maes",
+    "Bavaria",
+    "Mythos",
+    "Super Bock",
+    "Sagres",
+    "Mahou",
+    "Alhambra",
+    "Cruzcampo",
+    "Ichnusa",
+    "XXXX",
+    "Tooheys",
+    "Coopers",
+    "Carlton",
+    "Speight's",
+    "Steinlager",
+    "Rolling Rock",
+    "Keystone",
+    "Goose Island",
+    "Stone",
+    "Dogfish Head",
+    "New Belgium",
+    "Angry Orchard",
+    "Henry Westons|westons",
+    "Frosty Jack's",
+    "High Noon",
+    "VK",
+    "Pastis 51",
+    "Villa Massa|limoncello villa massa",
+    "Frangelico",
+    "Sheridan's",
+    "Benedictine",
+    "Fernet-Branca|fernet",
+    "Cynar",
+    "St-Germain",
+    "Passoa",
+    "Sourz",
+    "Ardbeg",
+    "Balvenie",
+    "Dalmore",
+    "Highland Park",
+    "Oban",
+    "Bowmore",
+    "Aberlour",
+    "Monkey Shoulder",
+    "Teacher's",
+    "Grant's",
+    "Redbreast",
+    "Proper Twelve",
+    "Knob Creek",
+    "Kavalan",
+    "Amrut",
+    "Old Monk",
+    "McDowell's",
+    "Royal Stag",
+    "Officer's Choice",
+    "Wuliangye",
+    "Chum Churum",
+    "Gilbey's",
+    "Sipsmith",
+    "Whitley Neill",
+    "Monkey 47",
+    "Empress",
+    "Aviation",
+    "Mount Gay",
+    "Appleton Estate",
+    "Wray & Nephew",
+    "Diplomatico",
+    "Zacapa",
+    "Pyrat",
+    "Au Vodka",
+    "Russian Standard",
+    "Chopin",
+    "Żubrówka",
+    "Olmeca",
+    "Sierra",
+    "Espolòn",
+    "Clase Azul",
+    "Sauza",
+    "Del Maguey",
+    "Pierre Ferrand",
+    "Camus",
+    "Laurent-Perrier",
+    "Piper-Heidsieck",
+    "Armand de Brignac|ace of spades",
+    "Concha y Toro",
+    "Penfolds",
+    "Villa Maria",
+    "Cloudy Bay",
+    "19 Crimes",
+    "Blue Nun",
+    "I Heart",
+    "Kylie Minogue Wines|kylie minogue",
+    "Contrex",
+    "Spa",
+    "Shasta",
+    "Granini",
+    "Tymbark",
+    "Hite",
+    "Cass",
+    "Harbin",
+    "Orion",
+    "Great Northern",
+    "Tui",
+    "Myers's",
+    "Cazadores",
+    "Warninks|warninks advocaat",
+    "Dalston's",
+    "Radnor",
+    "Pago",
+    "Rauch",
+    "Cappy",
+    "Hohes C",
+    "Valensina",
+    "Vita Cola",
+    "Sinalco",
+    "Mezzo Mix",
+    "Fristi",
+    "Chocomel|cecemel",
+    "Teisseire",
+    "Gini",
+    "Banga",
+    "Trocadero",
+    "Pommac",
+    "Festis",
+    "Zingo",
+    "Loka",
+    "Faxe Kondi",
+    "Cocio",
+    "Jaffa",
+    "Battery",
+    "Oshee",
+    "Cola Turka",
+    "Mecca-Cola",
+    "Bonaqua",
+    "Milkis",
+    "Chilsung Cider|chilsung",
+    "Bacchus-F|bacchus",
+    "Binggrae|binggrae banana milk",
+    "Mitsuya Cider",
+    "CC Lemon",
+    "Qoo",
+    "DyDo",
+    "Georgia",
+    "Oronamin C",
+    "Ayataka",
+    "Iyemon",
+    "Jianlibao",
+    "Genki Forest",
+    "Jiaduobao|jdb",
+    "HeySong",
+    "F&N",
+    "Kickapoo Joy Juice|kickapoo",
+    "Royal Tru-Orange|royal",
+    "Zest-O",
+    "Gold Spot",
+    "Bigi",
+    "La Casera",
+    "Sparletta",
+    "Liqui Fruit",
+    "Ceres",
+    "Oros",
+    "Keri",
+    "Kirks",
+    "Golden Circle",
+    "Cottee's",
+    "Passiona",
+    "Mount Franklin",
+    "Bickford's",
+    "Farmers Union Iced Coffee|farmers union",
+    "Dare",
+    "Sidral Mundet",
+    "Peñafiel",
+    "Boing!",
+    "Sangría Señorial",
+    "Colombiana",
+    "Big Cola|kola real",
+    "Guaraná Jesus",
+    "Kuat",
+    "Sumol",
+    "Compal",
+    "Kas",
+    "Egils Appelsín",
+    "IBC",
+    "Dad's",
+    "Cactus Cooler",
+    "Ale-8-One|ale 8",
+    "Sun Drop",
+    "Boylan",
+    "Sprecher",
+    "Nehi",
+    "Grapette",
+    "Hires",
+    "Stumptown",
+    "Eight O'Clock Coffee|eight o'clock",
+    "Caribou Coffee|caribou",
+    "La Colombe",
+    "Numi",
+    "The Republic of Tea",
+    "Rude Health",
+    "Minor Figures",
+    "Cristaline",
+    "Chaudfontaine",
+    "Bar-le-Duc",
+    "Ramlösa",
+    "Borjomi",
+    "Narzan",
+    "Ashbeck",
+    "Hildon",
+    "Belu",
+    "Tŷ Nant",
+    "Deep RiverRock",
+    "Waiakea",
+    "Eternal",
+    "Electrolit",
+    "LMNT",
+    "Nuun",
+    "Isostar",
+    "Rip It",
+    "XS",
+    "Guayakí|yerba mate guayaki",
+    "Mother",
+    "Burn",
+    "Krating Daeng",
+    "M-150",
+    "Lipovitan",
+    "Hell",
+    "Krušovice",
+    "Gambrinus",
+    "Bernard",
+    "Oranjeboom",
+    "Ayinger",
+    "Schöfferhofer",
+    "Radeberger",
+    "Berliner Kindl",
+    "Astra",
+    "Flensburger",
+    "Früh",
+    "Gaffel",
+    "Kwak",
+    "Rochefort",
+    "Westvleteren",
+    "Vedett",
+    "La Trappe",
+    "Brugse Zot",
+    "Mikkeller",
+    "Ringnes",
+    "Lapin Kulta",
+    "Karhu",
+    "Mariestads",
+    "Pripps",
+    "Falcon",
+    "Okocim",
+    "Perła",
+    "Żubr",
+    "Ursus",
+    "Timișoreana",
+    "Ciuc",
+    "Kamenitza",
+    "Zagorka",
+    "Ožujsko",
+    "Karlovačko",
+    "Laško",
+    "Jelen",
+    "Nikšićko",
+    "Obolon",
+    "Chernigivske",
+    "Goldstar",
+    "Maccabee",
+    "Almaza",
+    "Taybeh",
+    "Casablanca",
+    "33 Export",
+    "Primus",
+    "Nile Special",
+    "Serengeti",
+    "Kilimanjaro",
+    "Windhoek",
+    "Angkor",
+    "333",
+    "Bia Hanoi|hanoi beer",
+    "Kloud",
+    "OB",
+    "Yanjing",
+    "Hitachino Nest|hitachino",
+    "Yebisu",
+    "Haywards 5000|haywards",
+    "Kalyani Black Label|kalyani",
+    "Lion",
+    "Bohemia",
+    "Indio",
+    "Club Colombia",
+    "Pilsen",
+    "Toña",
+    "Balboa",
+    "Itaipava",
+    "Kunstmann",
+    "Escudo",
+    "Patagonia",
+    "Emu",
+    "Cascade",
+    "Little Creatures",
+    "Stone & Wood",
+    "Balter",
+    "Swan",
+    "Monteith's",
+    "Stroh's",
+    "Genesee",
+    "Narragansett",
+    "Rainier",
+    "Olympia",
+    "Iron City",
+    "Founders",
+    "Ballast Point",
+    "SweetWater",
+    "Harpoon",
+    "Deschutes",
+    "Elysian",
+    "Oskar Blues|dales pale ale",
+    "3 Floyds|three floyds",
+    "Russian River|pliny the elder",
+    "Tree House",
+    "Trillium",
+    "Cutwater",
+    "Nütrl",
+    "Surfside",
+    "Happy Dad",
+    "Shepherd Neame",
+    "Wainwright",
+    "Thwaites",
+    "St Austell|tribute|proper job",
+    "Deuchars IPA|deuchars",
+    "Hofmeister",
+    "Kestrel",
+    "Stowford Press",
+    "Merrydown",
+    "White Lightning",
+    "Asbach",
+    "Unicum|zwack",
+    "Underberg",
+    "Gammel Dansk",
+    "Linie",
+    "Aalborg",
+    "Brennivín",
+    "Ouzo 12",
+    "Yeni Rakı|yeni raki",
+    "Strega",
+    "Averna",
+    "Montenegro|amaro montenegro",
+    "Dolin",
+    "Carpano|antica formula",
+    "Suze",
+    "Sandeman",
+    "Graham's",
+    "Dow's",
+    "Warre's",
+    "Croft",
+    "Alizé",
+    "Rumple Minze",
+    "Corky's",
+    "Tuaca",
+    "VAT 69",
+    "Black & White",
+    "White Horse",
+    "William Lawson's",
+    "Passport",
+    "100 Pipers",
+    "Old Pulteney",
+    "Auchentoshan",
+    "Bruichladdich|octomore",
+    "Bunnahabhain",
+    "Kilchoman",
+    "Arran",
+    "Tomatin",
+    "Glen Grant",
+    "Glen Moray",
+    "Cardhu",
+    "Cragganmore",
+    "Mortlach",
+    "Glenfarclas",
+    "Edradour",
+    "Tobermory",
+    "Compass Box",
+    "Paddy",
+    "Writers' Tears",
+    "Green Spot",
+    "Midleton",
+    "Booker's",
+    "Old Forester",
+    "W. L. Weller|weller",
+    "E. H. Taylor",
+    "Michter's",
+    "Heaven Hill",
+    "Old Crow",
+    "Early Times",
+    "Canadian Mist",
+    "Black Velvet",
+    "Forty Creek",
+    "Hakushu",
+    "Toki",
+    "Paul John",
+    "Effen",
+    "Pinnacle",
+    "Three Olives",
+    "Burnett's",
+    "Popov",
+    "Vladivar",
+    "Moskovskaya",
+    "Nemiroff",
+    "Wyborowa",
+    "Luksusowa",
+    "Sobieski",
+    "42 Below",
+    "Deep Eddy",
+    "Haku",
+    "JJ Whitley",
+    "Opihr",
+    "Brockmans",
+    "Warner's",
+    "Citadelle",
+    "Greenall's",
+    "Four Pillars",
+    "Larios",
+    "Hayman's",
+    "Tarquin's",
+    "Caorunn",
+    "Broker's",
+    "Boodles",
+    "Martin Miller's",
+    "Wood's",
+    "Flor de Caña",
+    "Barceló",
+    "Don Q",
+    "Cruzan",
+    "Tanduay",
+    "Velho Barreiro",
+    "Pitú",
+    "El Dorado",
+    "Ron Abuelo",
+    "Planteray|plantation",
+    "Milagro",
+    "Avión",
+    "Casa Noble",
+    "Fortaleza",
+    "Ocho",
+    "Corralejo",
+    "Kendall-Jackson",
+    "Caymus",
+    "Screaming Eagle",
+    "Mouton Cadet",
+    "Haut-Brion",
+    "Cheval Blanc",
+    "Ornellaia",
+    "Gaja",
+    "Ruffino",
+    "Santa Margherita",
+    "Riunite",
+    "Cavit",
+    "Torres",
+    "Vega Sicilia",
+    "Faustino",
+    "Marqués de Riscal",
+    "Marqués de Cáceres",
+    "Mionetto",
+    "Bottega",
+    "Louis Jadot",
+    "Georges Duboeuf",
+    "Chapoutier",
+    "Guigal",
+    "Chateau Musar|musar",
+    "Rosemount",
+    "Trapiche",
+    "Catena",
+    "Santa Rita",
+    "Errazuriz",
+    "Cono Sur",
+    "Isla Negra",
+    "KWV",
+    "Nederburg",
+    "Arniston Bay",
+    "First Cape",
+    "Stowells",
+    "Thunderbird",
+    "Night Train",
+    "Arbor Mist",
+    "Sula",
+    "Changyu",
+    "Nicolas Feuillatte",
+    "Canard-Duchêne",
+    "Deutz",
+    "Gosset",
+    "Pommery",
+    "Korbel",
+    "Hakutsuru",
+    "Ozeki",
+    "Dassai",
+    "Choya",
+    "Luzhou Laojiao",
+    "Jiangxiaobai",
+    "Yanghe",
+    "Fenjiu",
+    "Anchor Steam|anchor|anchor brewing"
+  ],
+  "ambiguous": [],
+  "notes": "Open list covering soft drinks and alcohol. Line extensions such as Diet Coke count as the parent brand. NEAR_NEIGHBOURS warnings are distinct real brands. Jackpot fact: https://en.wikipedia.org/wiki/Moxie and https://www.merriam-webster.com/dictionary/moxie."
+}

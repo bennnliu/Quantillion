@@ -1,0 +1,734 @@
+{
+  "id": "network-protocol",
+  "slot": 6,
+  "text": "Name an internet or network protocol.",
+  "label": "Network protocol",
+  "category": "Code",
+  "scope": "Protocols and networking standards at any layer, including Wi-Fi and Bluetooth.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 120,
+  "strip": {
+    "prefix": [],
+    "suffix": ["protocol"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
+    "https://en.wikipedia.org/wiki/IP_over_Avian_Carriers",
+    "https://www.rfc-editor.org/rfc/rfc1149"
+  ],
+  "answers": [
+    {
+      "display": "HTTP",
+      "tier": "consensus",
+      "aliases": ["hypertext transfer protocol", "HTTP/1.1", "HTTP 1.0"]
+    },
+    {
+      "display": "TCP",
+      "tier": "consensus",
+      "aliases": ["transmission control protocol", "transmission control"]
+    },
+    {
+      "display": "FTP",
+      "tier": "consensus",
+      "aliases": ["file transfer protocol", "file transfer"]
+    },
+    {
+      "display": "HTTPS",
+      "tier": "consensus",
+      "aliases": ["hypertext transfer protocol secure", "http secure"]
+    },
+    {
+      "display": "IP",
+      "tier": "consensus",
+      "aliases": ["internet protocol", "IPv4", "IPv6", "IP address", "IP version 6", "IP version 4", "internet"]
+    },
+    {
+      "display": "SMTP",
+      "tier": "consensus",
+      "aliases": ["simple mail transfer protocol"]
+    },
+    {
+      "display": "UDP",
+      "tier": "consensus",
+      "aliases": ["user datagram protocol"]
+    },
+    {
+      "display": "DNS",
+      "tier": "consensus",
+      "aliases": ["domain name system", "domain name service", "domain name server"]
+    },
+    {
+      "display": "TCP/IP",
+      "tier": "consensus",
+      "aliases": ["TCP IP"]
+    },
+    {
+      "display": "SSH",
+      "tier": "crowded",
+      "aliases": ["secure shell"]
+    },
+    {
+      "display": "DHCP",
+      "tier": "crowded",
+      "aliases": ["dynamic host configuration protocol", "DHCPv6"]
+    },
+    {
+      "display": "Wi-Fi",
+      "tier": "crowded",
+      "aliases": ["wifi", "802.11", "IEEE 802.11", "WLAN", "wireless LAN", "Wi-Fi 6", "Wi-Fi 7", "802.11ax", "wireless"]
+    },
+    {
+      "display": "Ethernet",
+      "tier": "crowded",
+      "aliases": ["802.3", "IEEE 802.3"]
+    },
+    {
+      "display": "IMAP",
+      "tier": "offindex",
+      "aliases": ["internet message access protocol"]
+    },
+    {
+      "display": "POP3",
+      "tier": "offindex",
+      "aliases": ["POP", "post office protocol"]
+    },
+    {
+      "display": "SSL",
+      "tier": "offindex",
+      "aliases": ["secure sockets layer"]
+    },
+    {
+      "display": "TLS",
+      "tier": "offindex",
+      "aliases": ["transport layer security", "SSL/TLS", "TLS/SSL"]
+    },
+    {
+      "display": "Telnet",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Bluetooth",
+      "tier": "offindex",
+      "aliases": ["BLE", "bluetooth low energy", "802.15.1"]
+    },
+    {
+      "display": "SNMP",
+      "tier": "offindex",
+      "aliases": ["simple network management protocol"]
+    },
+    {
+      "display": "ICMP",
+      "tier": "offindex",
+      "aliases": ["internet control message protocol", "ping"]
+    },
+    {
+      "display": "ARP",
+      "tier": "offindex",
+      "aliases": ["address resolution protocol"]
+    },
+    {
+      "display": "SFTP",
+      "tier": "offindex",
+      "aliases": ["SSH file transfer protocol", "secure FTP", "secure file transfer protocol"]
+    },
+    {
+      "display": "WebSocket",
+      "tier": "offindex",
+      "aliases": ["web socket", "websockets", "wss", "WS"]
+    },
+    {
+      "display": "VoIP",
+      "tier": "offindex",
+      "aliases": ["voice over IP"]
+    },
+    {
+      "display": "VPN",
+      "tier": "offindex",
+      "aliases": ["virtual private network"]
+    },
+    {
+      "display": "BGP",
+      "tier": "offindex",
+      "aliases": ["border gateway protocol"]
+    },
+    {
+      "display": "NTP",
+      "tier": "offindex",
+      "aliases": ["network time protocol"]
+    },
+    {
+      "display": "NAT",
+      "tier": "offindex",
+      "aliases": ["network address translation"]
+    },
+    {
+      "display": "OSPF",
+      "tier": "edge",
+      "aliases": ["open shortest path first", "OSPFv3"]
+    },
+    {
+      "display": "RIP",
+      "tier": "edge",
+      "aliases": ["routing information protocol", "RIPv2"]
+    },
+    {
+      "display": "IPsec",
+      "tier": "edge",
+      "aliases": ["IP security"]
+    },
+    {
+      "display": "LDAP",
+      "tier": "edge",
+      "aliases": ["lightweight directory access protocol"]
+    },
+    {
+      "display": "SMB",
+      "tier": "edge",
+      "aliases": ["server message block", "CIFS", "samba"]
+    },
+    {
+      "display": "RDP",
+      "tier": "edge",
+      "aliases": ["remote desktop protocol"]
+    },
+    {
+      "display": "SIP",
+      "tier": "edge",
+      "aliases": ["session initiation protocol"]
+    },
+    {
+      "display": "MQTT",
+      "tier": "edge",
+      "aliases": ["MQ telemetry transport"]
+    },
+    {
+      "display": "QUIC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "HTTP/2",
+      "tier": "edge",
+      "aliases": ["h2"]
+    },
+    {
+      "display": "HTTP/3",
+      "tier": "edge",
+      "aliases": ["h3"]
+    },
+    {
+      "display": "WebRTC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "NFS",
+      "tier": "edge",
+      "aliases": ["network file system"]
+    },
+    {
+      "display": "IRC",
+      "tier": "edge",
+      "aliases": ["internet relay chat"]
+    },
+    {
+      "display": "XMPP",
+      "tier": "edge",
+      "aliases": ["jabber"]
+    },
+    {
+      "display": "RTP",
+      "tier": "edge",
+      "aliases": ["real-time transport protocol"]
+    },
+    {
+      "display": "RTSP",
+      "tier": "edge",
+      "aliases": ["real time streaming protocol"]
+    },
+    {
+      "display": "TFTP",
+      "tier": "edge",
+      "aliases": ["trivial file transfer protocol"]
+    },
+    {
+      "display": "FTPS",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "MAC",
+      "tier": "edge",
+      "aliases": ["media access control"]
+    },
+    {
+      "display": "PPP",
+      "tier": "edge",
+      "aliases": ["point to point protocol"]
+    },
+    {
+      "display": "L2TP",
+      "tier": "edge",
+      "aliases": ["layer 2 tunneling protocol"]
+    },
+    {
+      "display": "PPTP",
+      "tier": "edge",
+      "aliases": ["point to point tunneling protocol"]
+    },
+    {
+      "display": "OpenVPN",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "WireGuard",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kerberos",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "RADIUS",
+      "tier": "edge",
+      "aliases": ["remote authentication dial-in user service"]
+    },
+    {
+      "display": "OAuth",
+      "tier": "edge",
+      "aliases": ["OAuth 2.0", "OAuth2"]
+    },
+    {
+      "display": "gRPC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "SOAP",
+      "tier": "edge",
+      "aliases": ["simple object access protocol"]
+    },
+    {
+      "display": "STP",
+      "tier": "edge",
+      "aliases": ["spanning tree protocol", "spanning tree"]
+    },
+    {
+      "display": "VLAN",
+      "tier": "edge",
+      "aliases": ["802.1Q"]
+    },
+    {
+      "display": "MPLS",
+      "tier": "edge",
+      "aliases": ["multiprotocol label switching"]
+    },
+    {
+      "display": "Zigbee",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "NFC",
+      "tier": "edge",
+      "aliases": ["near field communication"]
+    },
+    {
+      "display": "USB",
+      "tier": "edge",
+      "aliases": ["universal serial bus", "usb-c"]
+    },
+    {
+      "display": "5G",
+      "tier": "edge",
+      "aliases": ["5G NR", "fifth generation"]
+    },
+    {
+      "display": "LTE",
+      "tier": "edge",
+      "aliases": ["4G"]
+    },
+    {
+      "display": "3G",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "BitTorrent",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "WPA",
+      "tier": "edge",
+      "aliases": ["WPA2", "WPA3"]
+    },
+    {
+      "display": "ISDN",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "DSL",
+      "tier": "edge",
+      "aliases": ["ADSL", "VDSL"]
+    },
+    {
+      "display": "Gopher",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "GSM",
+      "tier": "edge",
+      "aliases": ["2G"]
+    },
+    {
+      "display": "SCP",
+      "tier": "edge",
+      "aliases": ["secure copy"]
+    },
+    {
+      "display": "SAML",
+      "tier": "edge",
+      "aliases": ["security assertion markup language"]
+    },
+    {
+      "display": "RPC",
+      "tier": "edge",
+      "aliases": ["remote procedure call"]
+    },
+    {
+      "display": "REST",
+      "tier": "edge",
+      "aliases": ["REST API", "RESTful"]
+    },
+    {
+      "display": "Signal protocol",
+      "tier": "edge",
+      "aliases": ["signal"]
+    },
+    {
+      "display": "FIX",
+      "tier": "edge",
+      "aliases": ["financial information exchange", "FIX protocol"]
+    },
+    {
+      "display": "PTP",
+      "tier": "edge",
+      "aliases": ["precision time protocol", "IEEE 1588"]
+    },
+    {
+      "display": "VNC",
+      "tier": "edge",
+      "aliases": ["RFB", "remote framebuffer"]
+    },
+    {
+      "display": "SMS",
+      "tier": "edge",
+      "aliases": ["short message service"]
+    },
+    {
+      "display": "RSS",
+      "tier": "edge",
+      "aliases": ["really simple syndication"]
+    },
+    {
+      "display": "RFID",
+      "tier": "edge",
+      "aliases": ["radio frequency identification"]
+    },
+    {
+      "display": "Bitcoin",
+      "tier": "edge",
+      "aliases": ["bitcoin protocol"]
+    },
+    {
+      "display": "AirPlay",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "IPoAC",
+      "tier": "fattail",
+      "aliases": ["IP over avian carriers", "avian carriers", "carrier pigeon", "RFC 1149"],
+      "fact": "An April Fools standard from 1990 for sending internet data by pigeon, later tried with real birds."
+    }
+  ],
+  "tail": [
+    "HTCPCP|hyper text coffee pot control protocol|coffee pot",
+    "SCTP|stream control transmission protocol",
+    "DCCP|datagram congestion control protocol",
+    "IGMP|internet group management protocol",
+    "NDP|neighbor discovery|neighbour discovery|neighbor discovery protocol",
+    "SLAAC",
+    "RARP|reverse ARP",
+    "BOOTP|bootstrap protocol",
+    "EIGRP|enhanced interior gateway routing protocol",
+    "IGRP",
+    "IS-IS|intermediate system to intermediate system",
+    "HSRP|hot standby router protocol",
+    "VRRP|virtual router redundancy protocol",
+    "GLBP",
+    "LLDP|link layer discovery protocol",
+    "CDP|cisco discovery protocol",
+    "LACP|link aggregation",
+    "VTP|vlan trunking protocol",
+    "DTP|dynamic trunking protocol",
+    "RSTP|rapid spanning tree",
+    "VXLAN",
+    "GRE|generic routing encapsulation",
+    "PPPoE",
+    "HDLC|high level data link control",
+    "SLIP|serial line internet protocol",
+    "Frame Relay",
+    "ATM|asynchronous transfer mode",
+    "X.25",
+    "Token Ring",
+    "FDDI",
+    "SNA|systems network architecture",
+    "IPX|IPX/SPX",
+    "SPX",
+    "AppleTalk",
+    "NetBIOS",
+    "NetBEUI",
+    "LocalTalk",
+    "ARCnet",
+    "NNTP|network news transfer protocol|usenet",
+    "Finger",
+    "WHOIS",
+    "Gemini",
+    "RSVP|resource reservation protocol",
+    "RTCP",
+    "SDP|session description protocol",
+    "H.323",
+    "MGCP",
+    "SRTP",
+    "SRT|secure reliable transport",
+    "RTMP|real time messaging protocol",
+    "HLS|HTTP live streaming",
+    "MPEG-DASH|DASH",
+    "AMQP|advanced message queuing protocol",
+    "STOMP",
+    "CoAP|constrained application protocol",
+    "Modbus",
+    "BACnet",
+    "DNP3",
+    "OPC UA",
+    "CAN bus|CAN|controller area network|CAN bus protocol",
+    "Profinet",
+    "EtherCAT",
+    "LoRaWAN|LoRa",
+    "Z-Wave",
+    "Thread",
+    "Matter",
+    "6LoWPAN",
+    "GPRS",
+    "CDMA",
+    "WiMAX|802.16",
+    "IrDA|infrared",
+    "RS-232|serial",
+    "RS-485",
+    "WebDAV",
+    "rsync",
+    "AFP|apple filing protocol",
+    "iSCSI",
+    "Fibre Channel|fiber channel|FCoE",
+    "SOCKS",
+    "UPnP|universal plug and play",
+    "SSDP|simple service discovery protocol",
+    "mDNS|multicast DNS|bonjour|zeroconf",
+    "DNSSEC",
+    "DNS over HTTPS|DoH",
+    "DNS over TLS|DoT",
+    "TACACS|TACACS+",
+    "OpenID Connect|OIDC|openid",
+    "EAP|extensible authentication protocol",
+    "CHAP",
+    "PAP",
+    "WEP",
+    "802.1X|dot1x|EAPoL",
+    "IKE|internet key exchange|IKEv2",
+    "S/MIME",
+    "PGP|pretty good privacy",
+    "MIME",
+    "ActivityPub",
+    "Matrix",
+    "IPFS",
+    "Syslog",
+    "NetFlow",
+    "TR-069|CWMP",
+    "SMPP",
+    "JSON-RPC",
+    "GraphQL",
+    "SS7|signaling system 7",
+    "Diameter",
+    "CSMA/CD",
+    "CSMA/CA",
+    "PoE|power over ethernet",
+    "DOCSIS",
+    "SPDY",
+    "WAP|wireless application protocol",
+    "MIDI",
+    "Zmodem|xmodem|ymodem",
+    "Kermit",
+    "ITCH|nasdaq ITCH",
+    "OUCH|nasdaq OUCH",
+    "FAST|FIX adapted for streaming",
+    "SBE|simple binary encoding",
+    "STUN",
+    "TURN",
+    "ICE|interactive connectivity establishment",
+    "IMAPS",
+    "SMTPS",
+    "JMAP",
+    "MAPI",
+    "Exchange ActiveSync|activesync",
+    "CalDAV",
+    "CardDAV",
+    "Server-sent events|SSE",
+    "WebTransport",
+    "WebSub",
+    "WinRM|windows remote management",
+    "X11|X window system",
+    "rlogin",
+    "rsh|remote shell",
+    "Mosh|mobile shell",
+    "Echo",
+    "Discard",
+    "Daytime",
+    "Chargen|character generator protocol",
+    "QOTD|quote of the day",
+    "UUCP|unix to unix copy",
+    "WAIS",
+    "Archie",
+    "Token Bus",
+    "DECnet",
+    "Banyan VINES|VINES",
+    "XNS|xerox network systems",
+    "NCP|network control protocol|netware core protocol",
+    "CLNP",
+    "X.400",
+    "X.500",
+    "LLC|logical link control",
+    "LLMNR",
+    "WPS|wifi protected setup",
+    "PAgP|port aggregation protocol",
+    "OpenFlow",
+    "NETCONF",
+    "RESTCONF",
+    "sFlow",
+    "IPFIX",
+    "MACsec",
+    "SPF|sender policy framework",
+    "DKIM|domainkeys identified mail",
+    "DMARC",
+    "DNS over QUIC|DoQ",
+    "Dynamic DNS|DDNS",
+    "Multipath TCP|MPTCP",
+    "UDP-Lite",
+    "DDS|data distribution service",
+    "ZeroMQ|ZMTP",
+    "Thrift",
+    "XML-RPC",
+    "CORBA|IIOP",
+    "AX.25",
+    "APRS",
+    "ALOHA|ALOHAnet",
+    "NMEA 0183|NMEA|NMEA 2000",
+    "ADS-B",
+    "ARINC 429",
+    "DMX512|DMX",
+    "Art-Net",
+    "OSC|open sound control",
+    "AVB|audio video bridging",
+    "Dante",
+    "Wake-on-LAN|WoL",
+    "ANT|ANT+",
+    "UWB|ultra wideband",
+    "Li-Fi",
+    "MMS|multimedia messaging service",
+    "RCS|rich communication services",
+    "VoLTE",
+    "SCCP",
+    "UMTS",
+    "HSPA|HSPA+|HSDPA",
+    "EDGE",
+    "SONET|SDH",
+    "InfiniBand",
+    "RDMA|RoCE|iWARP",
+    "NVMe over Fabrics|NVMe-oF",
+    "ATA over Ethernet",
+    "I2C",
+    "SPI|serial peripheral interface",
+    "UART",
+    "1-Wire",
+    "LIN bus|LIN|local interconnect network",
+    "FlexRay",
+    "HART",
+    "Profibus",
+    "DeviceNet",
+    "EtherNet/IP",
+    "CANopen",
+    "KNX",
+    "DALI",
+    "X10",
+    "Insteon",
+    "Sigfox",
+    "NB-IoT|narrowband IoT",
+    "MSTP|multiple spanning tree",
+    "BFD|bidirectional forwarding detection",
+    "PIM|protocol independent multicast",
+    "EGP|exterior gateway protocol",
+    "LDP|label distribution protocol",
+    "Segment Routing",
+    "NVGRE",
+    "Geneve",
+    "6to4",
+    "Teredo",
+    "SSTP|secure socket tunneling protocol",
+    "Shadowsocks",
+    "Tor|onion routing",
+    "AT Protocol|atproto",
+    "Nostr",
+    "Gnutella",
+    "eDonkey|ed2k",
+    "DLNA",
+    "Miracast",
+    "Google Cast|chromecast",
+    "AirDrop",
+    "PEAP",
+    "LEAP",
+    "NTLM",
+    "OCSP|online certificate status protocol",
+    "ACME|automatic certificate management environment",
+    "CMIP",
+    "TRILL",
+    "ESP|encapsulating security payload",
+    "AH|authentication header",
+    "Raft",
+    "Gossip|gossip protocol",
+    "IEEE 802.15.4|802.15.4",
+    "RMON",
+    "DICOM",
+    "HL7",
+    "MLLP",
+    "OCPP",
+    "ISO 8583",
+    "Model Context Protocol|MCP",
+    "Agent2Agent|A2A",
+    "SLP|service location protocol",
+    "CARP|common address redundancy protocol",
+    "Babel",
+    "BATMAN",
+    "AODV",
+    "OLSR"
+  ],
+  "notes": "Jackpot: https://en.wikipedia.org/wiki/IP_over_Avian_Carriers and https://www.rfc-editor.org/rfc/rfc1149 (field test: https://spectrum.ieee.org/pigeonbased-feathernet-still-wingsdown-fastest-way-of-transferring-lots-of-data). Wired and wireless standards are accepted because players will type them. HTTP and HTTPS are separate answers. CSMA/CD and CSMA/CA are two different real methods, so that warning is expected.",
+  "ambiguous": []
+}

@@ -1,0 +1,1048 @@
+{
+  "id": "crop",
+  "slot": 1,
+  "text": "Name a crop that farmers grow.",
+  "label": "Crop",
+  "category": "Farming",
+  "scope": "Anything farmers grow to harvest: grain, veg, fruit, nuts, fibre, spice and more. No livestock.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 140,
+  "strip": {
+    "prefix": [],
+    "suffix": ["crop", "crops", "plant", "plants", "tree", "trees"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Crop",
+    "https://www.fao.org/economic/the-statistics-division-ess/methodology/methodology-systems/crops-statistics-concepts-definitions-and-classifications/en/"
+  ],
+  "answers": [
+    {
+      "display": "Wheat",
+      "aliases": ["durum wheat", "durum", "winter wheat", "spring wheat", "bread wheat"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Corn",
+      "aliases": [
+        "maize",
+        "sweetcorn",
+        "sweet corn",
+        "popcorn",
+        "baby corn",
+        "corn on the cob",
+        "silage corn",
+        "maize corn"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Rice",
+      "aliases": ["paddy", "basmati rice", "basmati", "jasmine rice"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Potato",
+      "aliases": ["potatoes", "spuds", "spud", "seed potatoes", "taters"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Barley",
+      "aliases": ["malting barley"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tomato",
+      "aliases": ["tomatoes", "cherry tomatoes", "plum tomatoes"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Carrot",
+      "tier": "consensus"
+    },
+    {
+      "display": "Soybean",
+      "aliases": ["soy", "soya", "soya bean", "soy bean", "edamame"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Cotton",
+      "tier": "crowded"
+    },
+    {
+      "display": "Oats",
+      "aliases": ["oat"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Sugar cane",
+      "aliases": ["cane", "sugarcane"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Coffee",
+      "aliases": ["coffee beans", "arabica", "robusta", "coffee bean"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Rye",
+      "tier": "crowded"
+    },
+    {
+      "display": "Sorghum",
+      "aliases": ["milo", "jowar"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Cassava",
+      "aliases": ["manioc", "yuca", "tapioca"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Onion",
+      "aliases": ["red onion", "white onion"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Apple",
+      "aliases": ["cooking apple", "cider apples", "bramley apples"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Banana",
+      "tier": "offindex"
+    },
+    {
+      "display": "Grape",
+      "aliases": ["grapes", "vines", "grapevine", "wine grapes", "sultanas", "raisins"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sugar beet",
+      "aliases": ["beet sugar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rapeseed",
+      "aliases": ["canola", "oilseed rape", "rape"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sunflower",
+      "aliases": ["sunflower seeds"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tea",
+      "tier": "offindex"
+    },
+    {
+      "display": "Cocoa",
+      "aliases": ["cacao", "cocoa beans"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tobacco",
+      "tier": "offindex"
+    },
+    {
+      "display": "Millet",
+      "aliases": ["pearl millet", "finger millet", "foxtail millet", "bajra", "ragi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quinoa",
+      "tier": "offindex"
+    },
+    {
+      "display": "Cabbage",
+      "tier": "offindex"
+    },
+    {
+      "display": "Lettuce",
+      "aliases": ["iceberg lettuce", "romaine lettuce", "cos lettuce"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pea",
+      "aliases": ["peas", "garden peas", "field peas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bean",
+      "aliases": [
+        "beans",
+        "green beans",
+        "french beans",
+        "kidney beans",
+        "runner beans",
+        "haricot beans",
+        "navy beans",
+        "pinto beans",
+        "black beans",
+        "borlotti beans",
+        "cannellini beans",
+        "baked beans",
+        "string beans",
+        "green bean",
+        "runner bean",
+        "kidney bean",
+        "french bean",
+        "dwarf beans",
+        "haricot"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Orange",
+      "aliases": ["blood orange"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Strawberry",
+      "tier": "offindex"
+    },
+    {
+      "display": "Peanut",
+      "aliases": ["groundnut", "monkey nuts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sweet potato",
+      "tier": "offindex"
+    },
+    {
+      "display": "Pumpkin",
+      "tier": "offindex"
+    },
+    {
+      "display": "Hemp",
+      "aliases": ["industrial hemp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Olive",
+      "aliases": ["olive oil"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oil palm",
+      "aliases": ["palm", "palm oil", "african oil palm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rubber",
+      "aliases": ["latex"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lentil",
+      "aliases": ["dal", "daal", "masoor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alfalfa",
+      "aliases": ["lucerne"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Broccoli",
+      "aliases": ["calabrese", "tenderstem broccoli", "broccolini"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cucumber",
+      "aliases": ["gherkin", "pickles"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Garlic",
+      "tier": "offindex"
+    },
+    {
+      "display": "Spinach",
+      "tier": "offindex"
+    },
+    {
+      "display": "Coconut",
+      "tier": "offindex"
+    },
+    {
+      "display": "Mango",
+      "tier": "offindex"
+    },
+    {
+      "display": "Pineapple",
+      "tier": "offindex"
+    },
+    {
+      "display": "Pear",
+      "tier": "offindex"
+    },
+    {
+      "display": "Peach",
+      "tier": "offindex"
+    },
+    {
+      "display": "Cherry",
+      "tier": "offindex"
+    },
+    {
+      "display": "Lemon",
+      "tier": "offindex"
+    },
+    {
+      "display": "Watermelon",
+      "aliases": ["water melon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cauliflower",
+      "aliases": ["romanesco"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mushroom",
+      "aliases": ["button mushroom", "oyster mushroom", "shiitake", "fungi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buckwheat",
+      "tier": "edge"
+    },
+    {
+      "display": "Triticale",
+      "tier": "edge"
+    },
+    {
+      "display": "Spelt",
+      "tier": "edge"
+    },
+    {
+      "display": "Teff",
+      "aliases": ["tef"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amaranth",
+      "tier": "edge"
+    },
+    {
+      "display": "Chickpea",
+      "aliases": ["chick pea", "garbanzo", "garbanzo beans", "gram"],
+      "tier": "edge"
+    },
+    {
+      "display": "Broad bean",
+      "aliases": ["fava bean", "faba bean", "fava"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mung bean",
+      "aliases": ["moong"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flax",
+      "aliases": ["linseed", "flaxseed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jute",
+      "tier": "edge"
+    },
+    {
+      "display": "Sesame",
+      "aliases": ["sesame seeds", "til"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mustard",
+      "aliases": ["mustard seed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Safflower",
+      "tier": "edge"
+    },
+    {
+      "display": "Avocado",
+      "tier": "edge"
+    },
+    {
+      "display": "Plum",
+      "tier": "edge"
+    },
+    {
+      "display": "Lime",
+      "tier": "edge"
+    },
+    {
+      "display": "Grapefruit",
+      "tier": "edge"
+    },
+    {
+      "display": "Melon",
+      "aliases": ["cantaloupe", "honeydew", "muskmelon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kiwi",
+      "aliases": ["kiwi fruit", "kiwifruit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Papaya",
+      "aliases": ["pawpaw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Apricot",
+      "tier": "edge"
+    },
+    {
+      "display": "Fig",
+      "tier": "edge"
+    },
+    {
+      "display": "Date",
+      "aliases": ["date palm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Raspberry",
+      "tier": "edge"
+    },
+    {
+      "display": "Blueberry",
+      "tier": "edge"
+    },
+    {
+      "display": "Blackberry",
+      "aliases": ["bramble"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cranberry",
+      "tier": "edge"
+    },
+    {
+      "display": "Brussels sprouts",
+      "aliases": ["sprouts", "brussel sprouts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kale",
+      "aliases": ["cavolo nero", "curly kale"],
+      "tier": "edge"
+    },
+    {
+      "display": "Celery",
+      "tier": "edge"
+    },
+    {
+      "display": "Leek",
+      "tier": "edge"
+    },
+    {
+      "display": "Asparagus",
+      "tier": "edge"
+    },
+    {
+      "display": "Aubergine",
+      "aliases": ["eggplant", "brinjal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Courgette",
+      "aliases": ["zucchini", "marrow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Squash",
+      "aliases": ["butternut squash", "acorn squash", "spaghetti squash", "butternut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turnip",
+      "tier": "edge"
+    },
+    {
+      "display": "Swede",
+      "aliases": ["rutabaga"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parsnip",
+      "tier": "edge"
+    },
+    {
+      "display": "Radish",
+      "aliases": ["daikon", "mooli"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beetroot",
+      "aliases": ["beet", "beets", "red beet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yam",
+      "tier": "edge"
+    },
+    {
+      "display": "Taro",
+      "aliases": ["cocoyam", "dasheen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plantain",
+      "tier": "edge"
+    },
+    {
+      "display": "Bell pepper",
+      "aliases": ["capsicum", "sweet pepper"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chilli pepper",
+      "aliases": [
+        "chili",
+        "chilli",
+        "chillies",
+        "chilies",
+        "chilli peppers",
+        "chili pepper",
+        "jalapeno",
+        "habanero",
+        "cayenne pepper",
+        "paprika"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Black pepper",
+      "aliases": ["peppercorn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ginger",
+      "tier": "edge"
+    },
+    {
+      "display": "Turmeric",
+      "tier": "edge"
+    },
+    {
+      "display": "Vanilla",
+      "tier": "edge"
+    },
+    {
+      "display": "Cinnamon",
+      "aliases": ["cassia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Saffron",
+      "tier": "edge"
+    },
+    {
+      "display": "Hops",
+      "aliases": ["hop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cannabis",
+      "aliases": ["marijuana", "weed", "pot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Poppy",
+      "aliases": ["opium", "opium poppy", "poppy seeds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Almond",
+      "tier": "edge"
+    },
+    {
+      "display": "Walnut",
+      "tier": "edge"
+    },
+    {
+      "display": "Cashew",
+      "aliases": ["cashew nut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hazelnut",
+      "aliases": ["filbert", "cobnut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pistachio",
+      "tier": "edge"
+    },
+    {
+      "display": "Sugar maple",
+      "aliases": ["maple", "maple syrup"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clover",
+      "aliases": ["white clover", "red clover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lavender",
+      "tier": "edge"
+    },
+    {
+      "display": "Pecan",
+      "tier": "edge"
+    },
+    {
+      "display": "Macadamia",
+      "tier": "edge"
+    },
+    {
+      "display": "Brazil nut",
+      "tier": "edge"
+    },
+    {
+      "display": "Chestnut",
+      "tier": "edge"
+    },
+    {
+      "display": "Clementine",
+      "aliases": ["clementines"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tangerine",
+      "aliases": ["mandarin", "satsuma", "naartjie"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nectarine",
+      "tier": "edge"
+    },
+    {
+      "display": "Pomegranate",
+      "tier": "edge"
+    },
+    {
+      "display": "Guava",
+      "tier": "edge"
+    },
+    {
+      "display": "Lychee",
+      "aliases": ["litchi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Passion fruit",
+      "aliases": ["passionfruit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dragon fruit",
+      "aliases": ["pitaya"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gooseberry",
+      "tier": "edge"
+    },
+    {
+      "display": "Currant",
+      "aliases": ["blackcurrant", "redcurrant", "black currant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rhubarb",
+      "tier": "edge"
+    },
+    {
+      "display": "Artichoke",
+      "aliases": ["globe artichoke"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fennel",
+      "tier": "edge"
+    },
+    {
+      "display": "Rocket",
+      "aliases": ["arugula"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bok choy",
+      "aliases": ["pak choi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spring onion",
+      "aliases": ["scallion", "green onion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Okra",
+      "aliases": ["ladies fingers", "lady finger", "bhindi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coriander",
+      "aliases": ["cilantro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parsley",
+      "tier": "edge"
+    },
+    {
+      "display": "Basil",
+      "tier": "edge"
+    },
+    {
+      "display": "Mint",
+      "aliases": ["peppermint", "spearmint"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thyme",
+      "tier": "edge"
+    },
+    {
+      "display": "Rosemary",
+      "tier": "edge"
+    },
+    {
+      "display": "Sage",
+      "tier": "edge"
+    },
+    {
+      "display": "Aloe vera",
+      "aliases": ["aloe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bamboo",
+      "aliases": ["bamboo shoots"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hay",
+      "aliases": ["grass", "silage", "forage", "pasture", "haylage", "fodder"],
+      "tier": "edge"
+    },
+    {
+      "display": "Agave",
+      "aliases": ["blue agave", "tequila agave"],
+      "tier": "edge"
+    },
+    {
+      "display": "Christmas trees",
+      "aliases": ["christmas tree"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tulip",
+      "aliases": ["tulips"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flowers",
+      "aliases": ["cut flowers", "flower"],
+      "tier": "edge"
+    },
+    {
+      "display": "Butter bean",
+      "aliases": ["lima bean", "lima beans"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adzuki bean",
+      "aliases": ["azuki bean", "aduki bean", "red bean"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seaweed",
+      "aliases": ["kelp", "nori", "kombu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rose",
+      "aliases": ["roses"],
+      "tier": "edge"
+    },
+    {
+      "display": "Timber",
+      "aliases": ["lumber", "wood", "pine", "eucalyptus", "poplar", "forestry", "trees"],
+      "tier": "edge"
+    },
+    {
+      "display": "Luffa",
+      "aliases": ["loofah", "loofa", "luffa sponge", "loofah sponge"],
+      "tier": "fattail",
+      "fact": "This gourd is dried into the bath sponge that many people assume came from the sea."
+    }
+  ],
+  "tail": [
+    "Pine nut",
+    "Areca nut|betel nut|arecanut",
+    "Kola nut|cola nut",
+    "Jackfruit",
+    "Durian",
+    "Breadfruit",
+    "Persimmon|sharon fruit",
+    "Quince",
+    "Mulberry",
+    "Elderberry",
+    "Goji berry|goji|wolfberry",
+    "Açaí|acai berry",
+    "Jerusalem artichoke|sunchoke",
+    "Chicory|radicchio|witloof",
+    "Endive|escarole|frisee",
+    "Chard|swiss chard|silverbeet",
+    "Watercress",
+    "Cress",
+    "Collard greens|collards",
+    "Chinese cabbage|napa cabbage",
+    "Kohlrabi",
+    "Horseradish",
+    "Wasabi",
+    "Celeriac",
+    "Shallot",
+    "Chives",
+    "Gourd|bottle gourd",
+    "Bitter melon|bitter gourd|karela|ampalaya",
+    "Chayote|choko",
+    "Snap pea|sugar snap|mangetout|snow pea",
+    "Pigeon pea|toor|arhar",
+    "Cowpea|black eyed peas|black eyed beans",
+    "Black gram|urad",
+    "Lupin|lupine",
+    "Vetch",
+    "Guar|cluster bean",
+    "Fenugreek|methi",
+    "Cumin",
+    "Cardamom",
+    "Clove",
+    "Nutmeg|mace",
+    "Anise|aniseed",
+    "Caraway",
+    "Dill",
+    "Oregano",
+    "Lemongrass",
+    "Liquorice|licorice",
+    "Ginseng",
+    "Stevia",
+    "Coca",
+    "Khat|qat",
+    "Betel leaf|paan",
+    "Yerba mate|mate",
+    "Kava",
+    "Indigo",
+    "Sisal",
+    "Kenaf",
+    "Ramie",
+    "Abacá|manila hemp",
+    "Kapok",
+    "Cork|cork oak",
+    "Willow",
+    "Miscanthus|elephant grass",
+    "Switchgrass",
+    "Ryegrass|rye grass",
+    "Timothy|timothy grass",
+    "Fodder beet|mangel|mangold",
+    "Turf|sod",
+    "Fonio",
+    "Einkorn",
+    "Emmer|farro",
+    "Kamut|khorasan wheat",
+    "Wild rice",
+    "Camelina",
+    "Canary seed|canaryseed",
+    "Jojoba",
+    "Castor bean|castor",
+    "Jatropha",
+    "Tung",
+    "Shea",
+    "Argan",
+    "Sago|sago palm",
+    "Arrowroot",
+    "Oca",
+    "Ulluco",
+    "Yacón|yacon",
+    "Mashua",
+    "Maca",
+    "Konjac",
+    "Lotus root|lotus",
+    "Water chestnut|singhara",
+    "Tiger nut|chufa",
+    "Chia",
+    "Sugar palm",
+    "Prickly pear|cactus pear|nopal|cactus",
+    "Carob",
+    "Tamarind",
+    "Longan",
+    "Rambutan",
+    "Mangosteen",
+    "Starfruit|carambola",
+    "Soursop",
+    "Cherimoya|custard apple",
+    "Loquat",
+    "Kumquat",
+    "Pomelo",
+    "Citron",
+    "Damson|damson plum",
+    "Greengage",
+    "Teasel",
+    "Winged bean",
+    "Moth bean",
+    "Yardlong bean|snake bean",
+    "Bambara groundnut|bambara bean",
+    "Horse gram",
+    "Hyacinth bean|lablab",
+    "Grass pea",
+    "Velvet bean",
+    "Sunn hemp",
+    "Samphire",
+    "Salsify",
+    "Jicama",
+    "Tomatillo",
+    "Malanga|yautia",
+    "Celtuce",
+    "Sorrel",
+    "Tarragon",
+    "Bay leaf|bay|bay laurel",
+    "Chervil",
+    "Marjoram",
+    "Lovage",
+    "Borage",
+    "Evening primrose",
+    "Chamomile|camomile",
+    "Echinacea",
+    "Star anise",
+    "Allspice|pimento",
+    "Sichuan pepper|szechuan pepper",
+    "Curry leaf|curry leaves",
+    "Galangal",
+    "Moringa|drumstick",
+    "Neem",
+    "Perilla|shiso",
+    "Hibiscus|roselle|rosella",
+    "Rooibos",
+    "Henna",
+    "Madder",
+    "Woad",
+    "Pyrethrum",
+    "Cardoon",
+    "Purslane",
+    "Nettle",
+    "Dandelion",
+    "Mizuna",
+    "Choy sum",
+    "Water spinach|morning glory|kangkong",
+    "Nigella|black cumin|black seed",
+    "Boysenberry",
+    "Loganberry",
+    "Tayberry",
+    "Cloudberry",
+    "Bilberry",
+    "Lingonberry",
+    "Aronia|chokeberry",
+    "Sea buckthorn",
+    "Noni",
+    "Ackee",
+    "Sapodilla",
+    "Salak|snake fruit",
+    "Jujube|chinese date",
+    "Medlar",
+    "Sloe|blackthorn",
+    "Yuzu",
+    "Bergamot",
+    "Calamondin|calamansi",
+    "Finger lime",
+    "Feijoa",
+    "Acerola",
+    "Amla|indian gooseberry",
+    "Jamun",
+    "Monkfruit|monk fruit|luo han guo",
+    "Ugli fruit|tangelo",
+    "Baobab",
+    "Mamey sapote|mamey",
+    "Kiwano|horned melon",
+    "Candlenut",
+    "Sudan grass|sudangrass",
+    "Napier grass",
+    "Bermuda grass",
+    "Fescue|tall fescue",
+    "Orchard grass|cocksfoot",
+    "Sainfoin",
+    "Bird's-foot trefoil|birdsfoot trefoil|trefoil",
+    "Job's tears|coix",
+    "Niger seed|nyjer|noog",
+    "Crambe",
+    "Phacelia",
+    "Guayule",
+    "Gum arabic|acacia",
+    "Cinchona|quinine",
+    "Truffle",
+    "Enset|false banana",
+    "Duckweed",
+    "Spirulina|algae",
+    "Daffodil",
+    "Vetiver",
+    "Patchouli",
+    "Jasmine",
+    "Ylang-ylang",
+    "Lemon balm",
+    "Lemon verbena",
+    "Milk thistle",
+    "Valerian",
+    "Ashwagandha",
+    "St John's wort"
+  ],
+  "ambiguous": [
+    {
+      "text": "pepper",
+      "answers": ["bell-pepper", "chilli-pepper", "black-pepper"]
+    },
+    {
+      "text": "sugar",
+      "answers": ["sugar-cane", "sugar-beet"]
+    },
+    {
+      "text": "nuts",
+      "answers": ["peanut", "almond", "walnut", "cashew"]
+    },
+    {
+      "text": "nut",
+      "answers": ["peanut", "almond", "walnut", "cashew"]
+    },
+    {
+      "text": "berries",
+      "answers": ["strawberry", "raspberry", "blueberry", "blackberry"]
+    },
+    {
+      "text": "berry",
+      "answers": ["strawberry", "raspberry", "blueberry", "blackberry"]
+    },
+    {
+      "text": "citrus",
+      "answers": ["orange", "lemon", "lime", "grapefruit"]
+    },
+    {
+      "text": "herbs",
+      "answers": ["basil", "mint", "parsley", "coriander"]
+    },
+    {
+      "text": "herb",
+      "answers": ["basil", "mint", "parsley", "coriander"]
+    }
+  ],
+  "notes": "Tiers are editors' judgement. Green, kidney and runner beans count once as bean; broad, mung, soy and castor beans are separate crops. Generic words such as grain, fruit and vegetable are left out. Sunflower and safflower, and clover and clove, are different real crops, so each scores as typed. Jackpot checked: https://www.saveur.com/luffa-gourd-exfoliating-vegetable and https://www.aol.com/articles/luffas-dont-come-ocean-visit-172750069.html"
+}

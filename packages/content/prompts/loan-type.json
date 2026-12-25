@@ -1,0 +1,608 @@
+{
+  "id": "loan-type",
+  "slot": 3,
+  "text": "Name a type of loan.",
+  "label": "Loan type",
+  "category": "Lending",
+  "scope": "Kinds of loan or borrowing, by purpose, structure or slang. \"Loan\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 90,
+  "strip": {
+    "prefix": [],
+    "suffix": ["loan", "loans", "lending"]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Loan", "https://www.consumerfinance.gov/consumer-tools/"],
+  "answers": [
+    {
+      "display": "Mortgage",
+      "aliases": [
+        "home",
+        "house",
+        "home mortgage",
+        "property",
+        "housing",
+        "home purchase",
+        "residential mortgage",
+        "mortgage loan"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Student loan",
+      "aliases": ["student", "education", "college", "tuition", "university", "school"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Auto loan",
+      "aliases": ["auto", "car", "vehicle", "car finance", "truck", "used car"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Personal loan",
+      "aliases": ["personal", "consumer", "unsecured personal"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Payday loan",
+      "aliases": ["payday", "pay day", "cash loan", "cash advance loan"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Business loan",
+      "aliases": ["business", "commercial", "small business", "startup", "sme", "company", "corporate"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Home equity loan",
+      "aliases": ["home equity", "equity loan", "equity", "second home equity"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Secured loan",
+      "aliases": ["secured", "collateralised", "collateralized"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Unsecured loan",
+      "aliases": ["unsecured", "signature loan", "signature"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Bridge loan",
+      "aliases": ["bridge", "bridging", "bridging loan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Home equity line of credit",
+      "aliases": ["heloc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Line of credit",
+      "aliases": [
+        "credit line",
+        "revolving credit",
+        "revolver",
+        "revolving",
+        "loc",
+        "line of credit loan",
+        "revolving loan"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Construction loan",
+      "aliases": ["construction", "self build", "building"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Consolidation loan",
+      "aliases": ["consolidation", "debt consolidation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Margin loan",
+      "aliases": ["margin", "margin lending"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pawn loan",
+      "aliases": ["pawn", "pawnbroker", "pawnshop", "pawn shop"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fixed-rate loan",
+      "aliases": ["fixed rate", "fixed", "fixed rate mortgage", "fixed interest"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Variable-rate loan",
+      "aliases": [
+        "variable rate",
+        "variable",
+        "floating rate",
+        "adjustable rate",
+        "adjustable rate mortgage",
+        "arm",
+        "tracker mortgage",
+        "tracker",
+        "variable interest",
+        "floating"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Interest-only loan",
+      "aliases": ["interest only", "interest only mortgage"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Balloon loan",
+      "aliases": ["balloon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reverse mortgage",
+      "aliases": ["reverse", "equity release", "lifetime mortgage", "home reversion"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit card",
+      "aliases": ["credit card loan", "credit card debt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Microloan",
+      "aliases": ["micro", "microfinance", "microcredit", "micro credit", "micro lending"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Syndicated loan",
+      "aliases": ["syndicated", "syndicate", "syndicated lending"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Term loan",
+      "aliases": ["term", "tl"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Peer-to-peer loan",
+      "aliases": ["peer to peer", "p2p", "peer lending", "peer to peer lending", "crowdfunded"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Installment loan",
+      "aliases": ["installment", "instalment"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Subprime loan",
+      "aliases": ["subprime", "sub prime", "subprime mortgage", "near prime"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Overdraft",
+      "aliases": ["bank overdraft"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SBA loan",
+      "aliases": ["sba", "small business administration", "sba 7a"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FHA loan",
+      "aliases": ["fha"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VA loan",
+      "aliases": ["va", "veterans", "military"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Title loan",
+      "aliases": ["title", "car title", "logbook loan", "logbook", "car title loan", "auto title"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Refinance loan",
+      "aliases": ["refinance", "refinancing", "refi", "remortgage"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buy-to-let mortgage",
+      "aliases": ["buy to let", "btl", "investment property", "landlord", "rental property"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hire purchase",
+      "aliases": ["hp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buy now pay later",
+      "aliases": ["bnpl", "klarna", "pay later", "afterpay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Short-term loan",
+      "aliases": ["short term"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Long-term loan",
+      "aliases": ["long term"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank loan",
+      "aliases": ["bank"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Home improvement loan",
+      "aliases": ["home improvement", "renovation", "improvement", "home repair"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NINJA loan",
+      "aliases": ["ninja", "no income no job no assets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liar loan",
+      "aliases": ["liar", "stated income"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mezzanine loan",
+      "aliases": ["mezzanine", "mezz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leveraged loan",
+      "aliases": ["leveraged", "lbo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Second mortgage",
+      "aliases": ["second lien", "second charge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jumbo loan",
+      "aliases": ["jumbo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Conventional loan",
+      "aliases": ["conventional", "conforming"],
+      "tier": "edge"
+    },
+    {
+      "display": "USDA loan",
+      "aliases": ["usda", "rural"],
+      "tier": "edge"
+    },
+    {
+      "display": "Guarantor loan",
+      "aliases": ["guarantor", "cosigned"],
+      "tier": "edge"
+    },
+    {
+      "display": "Recourse loan",
+      "aliases": ["recourse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Non-recourse loan",
+      "aliases": ["non recourse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Senior loan",
+      "aliases": ["senior", "senior debt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Subordinated loan",
+      "aliases": ["subordinated", "junior", "subordinated debt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Demand loan",
+      "aliases": ["demand", "call loan", "call", "callable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amortising loan",
+      "aliases": ["amortizing", "amortising", "amortized", "amortised"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bullet loan",
+      "aliases": ["bullet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lombard loan",
+      "aliases": ["lombard", "securities based", "securities backed", "sbl", "pledged asset"],
+      "tier": "edge"
+    },
+    {
+      "display": "Securities loan",
+      "aliases": ["securities lending", "stock loan", "stock lending"],
+      "tier": "edge"
+    },
+    {
+      "display": "Agricultural loan",
+      "aliases": ["farm", "agricultural", "agriculture", "crop", "livestock", "cattle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Equipment loan",
+      "aliases": ["equipment", "asset finance", "asset based", "asset backed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Invoice financing",
+      "aliases": ["invoice", "invoice finance", "factoring", "invoice factoring"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lease financing",
+      "aliases": ["lease", "leasing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trade finance",
+      "aliases": ["trade", "trade credit", "letter of credit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Merchant cash advance",
+      "aliases": ["merchant", "mca", "cash advance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sovereign loan",
+      "aliases": ["sovereign", "government loan", "imf", "imf loan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Intercompany loan",
+      "aliases": ["intercompany", "inter company", "shareholder loan", "director loan", "directors"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interbank loan",
+      "aliases": ["interbank", "overnight"],
+      "tier": "edge"
+    },
+    {
+      "display": "Emergency loan",
+      "aliases": ["emergency", "hardship", "disaster loan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Medical loan",
+      "aliases": ["medical", "surgery"],
+      "tier": "edge"
+    },
+    {
+      "display": "Holiday loan",
+      "aliases": ["holiday", "vacation", "travel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wedding loan",
+      "aliases": ["wedding"],
+      "tier": "edge"
+    },
+    {
+      "display": "Green loan",
+      "aliases": ["green", "solar", "sustainability linked"],
+      "tier": "edge"
+    },
+    {
+      "display": "Open-end loan",
+      "aliases": ["open end", "open ended"],
+      "tier": "edge"
+    },
+    {
+      "display": "Closed-end loan",
+      "aliases": ["closed end", "closed ended"],
+      "tier": "edge"
+    },
+    {
+      "display": "Forgivable loan",
+      "aliases": ["forgivable", "ppp", "paycheck protection"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shark loan",
+      "aliases": ["loan shark", "shark", "loanshark", "illegal loan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hard money loan",
+      "aliases": ["hard money"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boat loan",
+      "aliases": ["boat", "marine", "yacht"],
+      "tier": "edge"
+    },
+    {
+      "display": "Motorcycle loan",
+      "aliases": ["motorcycle", "motorbike", "bike"],
+      "tier": "edge"
+    },
+    {
+      "display": "Land loan",
+      "aliases": ["land", "lot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Offset mortgage",
+      "aliases": ["offset"],
+      "tier": "edge"
+    },
+    {
+      "display": "First-time buyer mortgage",
+      "aliases": ["first time buyer", "first home"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commercial mortgage",
+      "aliases": ["commercial real estate", "cre"],
+      "tier": "edge"
+    },
+    {
+      "display": "Working capital loan",
+      "aliases": ["working capital", "inventory"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crypto-backed loan",
+      "aliases": ["crypto", "bitcoin", "crypto backed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flash loan",
+      "aliases": ["flash"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit union loan",
+      "aliases": ["credit union"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bad credit loan",
+      "aliases": ["bad credit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Instant loan",
+      "aliases": ["instant", "online", "quick", "fast"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash-out refinance",
+      "aliases": ["cash out", "cash out refinance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interest-free loan",
+      "aliases": ["interest free", "0 percent", "zero interest", "0% loan", "0%"],
+      "tier": "edge"
+    },
+    {
+      "display": "Non-performing loan",
+      "aliases": ["npl", "non performing", "bad debt", "bad loan", "bad"],
+      "tier": "edge"
+    },
+    {
+      "display": "Joint loan",
+      "aliases": ["joint", "joint mortgage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parmesan loan",
+      "aliases": ["parmesan", "cheese", "parmigiano", "parmigiano reggiano", "cheese backed", "parmesan cheese"],
+      "tier": "fattail",
+      "fact": "Italian bank Credem accepts wheels of Parmesan as collateral and ages them in its own warehouses."
+    }
+  ],
+  "tail": [
+    "DSCR loan|dscr",
+    "Soft loan|soft|concessional|concessionary",
+    "Friendly loan|family|friend|family and friends",
+    "Employer loan|employer|employee|staff",
+    "401(k) loan|401k|401 k|pension loan|pension",
+    "Life insurance policy loan|policy|life insurance",
+    "RV loan|rv|caravan",
+    "Aircraft loan|aircraft|aviation",
+    "Wraparound mortgage|wraparound|wrap",
+    "Purchase-money mortgage|purchase money|seller financing|vendor finance|owner financing",
+    "Shared appreciation mortgage|shared appreciation|shared equity",
+    "Repayment mortgage|repayment|capital and interest|capital repayment",
+    "Endowment mortgage|endowment",
+    "Discount mortgage|discounted rate",
+    "Graduated payment mortgage|graduated payment|graduated",
+    "Negative amortisation loan|negative amortization|negative amortisation|option arm",
+    "Piggyback loan|piggyback|80 10 10",
+    "Alt-A loan|alt a",
+    "Debtor-in-possession loan|dip|debtor in possession",
+    "Acquisition loan|acquisition",
+    "Project finance loan|project|project finance",
+    "Warehouse loan|warehouse",
+    "Let-to-buy mortgage|let to buy",
+    "Unitranche loan|unitranche",
+    "Covenant-lite loan|cov lite|covenant lite",
+    "PIK loan|pik|payment in kind",
+    "Delayed draw term loan|delayed draw|ddtl",
+    "Term loan B|tlb",
+    "Swingline loan|swingline|swing line",
+    "Gold loan|gold|jewellery|jewel",
+    "Art-backed loan|art",
+    "Tax refund loan|refund anticipation|tax refund|ral",
+    "Salary advance|salary|paycheck advance|wage advance|earned wage",
+    "Doorstep loan|doorstep|home credit|home collected",
+    "Credit builder loan|credit builder",
+    "No credit check loan|no credit check",
+    "Point-of-sale loan|point of sale|pos|store credit|retail",
+    "Furniture loan|furniture",
+    "Solidarity loan|group lending|group",
+    "Character loan|character",
+    "Dental loan|dental|cosmetic surgery",
+    "Adoption loan|adoption",
+    "Funeral loan|funeral",
+    "Moving loan|moving|relocation",
+    "Bounce Back Loan|bounce back|bbls|covid",
+    "Assumable mortgage|assumable",
+    "Blanket loan|blanket",
+    "Portfolio loan|portfolio",
+    "Balance transfer|balance transfer loan",
+    "Cash credit",
+    "Repo loan|repo|repurchase",
+    "Zero-coupon loan|zero coupon",
+    "Term loan A|tla",
+    "Parent PLUS loan|parent plus|plus loan",
+    "Stafford loan|stafford|direct subsidized|federal student loan",
+    "Perkins loan|perkins",
+    "Franchise loan|franchise",
+    "Lawsuit loan|lawsuit|legal|pre settlement",
+    "Probate loan|probate|inheritance|inheritance advance",
+    "Mobile home loan|mobile home|manufactured home",
+    "Zombie loan|zombie",
+    "Predatory loan|predatory",
+    "Club loan|club deal|club",
+    "Bilateral loan|bilateral",
+    "Parallel loan|back to back|parallel",
+    "Participation loan|participation",
+    "203(k) loan|203k|rehab loan|rehab",
+    "Floor plan loan|floor plan|floorplan",
+    "Islamic mortgage|islamic|sharia|murabaha|ijara|halal",
+    "IVF loan|ivf|fertility",
+    "Tax loan|tax",
+    "Divorce loan|divorce",
+    "Car repair loan|car repair",
+    "Phone loan|phone|mobile phone",
+    "Export loan|export|export credit",
+    "Development loan|development|world bank loan",
+    "Nonconforming loan|non conforming",
+    "Fix and flip loan|fix and flip",
+    "Stretched senior loan|stretch senior",
+    "100% mortgage|no deposit mortgage|100 percent mortgage|100 mortgage",
+    "Low-doc loan|low doc|no doc|low documentation",
+    "Vacation home loan|second home|holiday home"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by consumer-finance frequency. Fixed and adjustable rate mortgages count as rate types. \"Credit card\" counts as borrowing. Fat Tail sources: https://www.library.hbs.edu/working-knowledge/a-bank-that-takes-parmesan-as-collateral-the-cheese-stands-a-loan https://www.ctvnews.ca/world/article/inside-italys-secret-cheese-bank-where-parmigiano-reggiano-becomes-financial-gold/ Near-neighbour warnings are distinct real names, so they stay."
+}

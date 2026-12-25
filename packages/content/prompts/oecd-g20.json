@@ -1,0 +1,215 @@
+{
+  "id": "oecd-g20",
+  "slot": 3,
+  "text": "Name a country in the G20 or the OECD.",
+  "label": "G20 or OECD country",
+  "category": "World",
+  "scope": "The 38 OECD members and the 19 G20 countries. The EU and African Union are not countries.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 46,
+  "strip": {
+    "prefix": [],
+    "suffix": []
+  },
+  "sources": ["https://stats-data.com/en/oecd-countries-list/", "https://www.dfat.gov.au/trade/organisations/g20"],
+  "answers": [
+    {
+      "display": "United States",
+      "aliases": ["usa", "us", "america", "united states of america", "the states", "united states america"],
+      "tier": "consensus"
+    },
+    {
+      "display": "United Kingdom",
+      "aliases": [
+        "uk",
+        "britain",
+        "great britain",
+        "england",
+        "scotland",
+        "wales",
+        "northern ireland",
+        "gb",
+        "united kingdom of great britain and northern ireland"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "China",
+      "aliases": ["prc", "peoples republic of china", "mainland china"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Japan",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Germany",
+      "aliases": ["deutschland", "federal republic of germany"],
+      "tier": "consensus"
+    },
+    {
+      "display": "France",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "India",
+      "tier": "consensus",
+      "aliases": ["bharat"]
+    },
+    {
+      "display": "Canada",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Italy",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Russia",
+      "aliases": ["russian federation"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Brazil",
+      "aliases": ["brasil"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Australia",
+      "tier": "offindex",
+      "aliases": ["aus"]
+    },
+    {
+      "display": "Mexico",
+      "tier": "offindex",
+      "aliases": ["united mexican states"]
+    },
+    {
+      "display": "South Korea",
+      "aliases": ["korea", "republic of korea", "s korea"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Saudi Arabia",
+      "aliases": ["saudi", "ksa", "kingdom of saudi arabia"],
+      "tier": "offindex"
+    },
+    {
+      "display": "South Africa",
+      "aliases": ["rsa", "republic of south africa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Indonesia",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Argentina",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Turkey",
+      "aliases": ["turkiye"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spain",
+      "tier": "offindex",
+      "aliases": ["espana"]
+    },
+    {
+      "display": "Switzerland",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Netherlands",
+      "aliases": ["holland", "netherland", "the netherlands"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sweden",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Norway",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Ireland",
+      "tier": "offindex",
+      "aliases": ["republic of ireland", "eire"]
+    },
+    {
+      "display": "New Zealand",
+      "aliases": ["nz", "aotearoa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Belgium",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Denmark",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Poland",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Greece",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Portugal",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Austria",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Finland",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Costa Rica",
+      "tier": "fattail",
+      "fact": "Costa Rica joined the club in 2021 and has had no army since 1948.",
+      "aliases": []
+    }
+  ],
+  "tail": [
+    "Czechia|czech republic|czech|the czech republic",
+    "Hungary",
+    "Iceland",
+    "Luxembourg|luxemburg",
+    "Chile",
+    "Colombia",
+    "Estonia",
+    "Latvia",
+    "Lithuania",
+    "Slovakia|slovak republic",
+    "Slovenia",
+    "Israel"
+  ],
+  "ambiguous": [],
+  "notes": "38 OECD members (Costa Rica the newest; accession of others not completed by 30 Nov 2026) plus 8 G20 countries outside the OECD: Argentina, Brazil, China, India, Indonesia, Russia, Saudi Arabia, South Africa. South Africa is still a member although not invited to the 2026 summit; guest Poland is an OECD member anyway. Total 46. Fat Tail fact: https://en.wikipedia.org/wiki/Article_12_of_the_Constitution_of_Costa_Rica and https://www.oecd.org/en/about/news/press-releases/2021/05/oecd-welcomes-costa-rica-as-its-38th-member.html Warnings are fine: a closed list of well-known countries has many Off-Index; Ireland and Iceland are both real answers."
+}

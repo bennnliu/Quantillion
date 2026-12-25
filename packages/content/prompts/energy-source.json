@@ -1,0 +1,468 @@
+{
+  "id": "energy-source",
+  "slot": 3,
+  "text": "Name a fuel or source of energy.",
+  "label": "Fuel or energy source",
+  "category": "Energy",
+  "scope": "Fuels, power sources and ways of getting energy, old or new. Grades and blends count.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 80,
+  "strip": {
+    "prefix": [],
+    "suffix": ["power", "energy", "fuel"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_energy_resources",
+    "https://www.eia.gov/kids/what-is-energy/sources-of-energy.php"
+  ],
+  "answers": [
+    {
+      "display": "Oil",
+      "aliases": ["crude oil", "crude", "petroleum", "fossil oil"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Coal",
+      "aliases": ["black coal"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Natural gas",
+      "aliases": ["gas", "natgas", "methane gas"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Solar",
+      "aliases": [
+        "sun",
+        "sunlight",
+        "solar panels",
+        "solar panel",
+        "sunshine",
+        "photovoltaic",
+        "photovoltaics",
+        "pv",
+        "solar pv",
+        "solar farm",
+        "the sun",
+        "solar cells",
+        "solar cell"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Wind",
+      "aliases": ["wind turbines", "wind turbine", "wind farm", "windmill", "offshore wind", "onshore wind"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Nuclear",
+      "aliases": [
+        "atomic",
+        "fission",
+        "nuclear fission",
+        "atom",
+        "atomic energy",
+        "nuclear reactor",
+        "small modular reactor"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Hydroelectric",
+      "aliases": [
+        "hydro",
+        "hydroelectricity",
+        "hydropower",
+        "water",
+        "dam",
+        "hydroelectric dam",
+        "pumped storage",
+        "pumped hydro",
+        "dams",
+        "hydro dam",
+        "water wheel",
+        "river",
+        "rivers",
+        "moving water"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Petrol",
+      "aliases": [
+        "gasoline",
+        "unleaded",
+        "unleaded petrol",
+        "leaded petrol",
+        "premium unleaded",
+        "regular unleaded",
+        "super unleaded",
+        "petroleum spirit",
+        "e5",
+        "petrol e5"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Diesel",
+      "aliases": ["gas oil", "derv", "red diesel"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Wood",
+      "aliases": ["firewood", "logs", "timber", "sticks", "wood burning", "trees", "kindling"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Geothermal",
+      "aliases": ["geothermal heat", "hot springs", "volcano", "volcanic", "magma", "lava"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Hydrogen",
+      "aliases": ["green hydrogen", "h2", "blue hydrogen", "grey hydrogen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tidal",
+      "aliases": ["tide", "tides", "marine current", "ocean current", "tidal stream", "tidal barrage"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Biomass",
+      "tier": "offindex",
+      "aliases": ["energy crops", "plant matter"]
+    },
+    {
+      "display": "Biofuel",
+      "aliases": ["biofuels"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Uranium",
+      "tier": "offindex",
+      "aliases": ["enriched uranium", "uranium 235", "yellowcake"]
+    },
+    {
+      "display": "Fossil fuels",
+      "aliases": ["fossil", "fossil fuel", "non renewable"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kerosene",
+      "aliases": ["paraffin", "kerosine", "lamp oil"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Propane",
+      "tier": "offindex",
+      "aliases": ["calor gas"]
+    },
+    {
+      "display": "Butane",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Ethanol",
+      "aliases": ["bioethanol", "alcohol"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Methane",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Charcoal",
+      "tier": "offindex",
+      "aliases": ["briquettes", "charcoal briquettes"]
+    },
+    {
+      "display": "Wave",
+      "aliases": ["waves", "wave energy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "LPG",
+      "aliases": ["liquefied petroleum gas", "autogas", "bottled gas", "calor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Electricity",
+      "aliases": ["electric", "battery", "batteries", "lithium battery", "lithium ion", "lithium ion battery"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Biogas",
+      "aliases": ["biomethane", "sewage gas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Peat",
+      "aliases": ["turf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jet fuel",
+      "aliases": ["aviation fuel", "jet", "jet a", "jet a1"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fusion",
+      "aliases": ["nuclear fusion", "cold fusion"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dung",
+      "aliases": [
+        "manure",
+        "cow dung",
+        "animal waste",
+        "cow manure",
+        "poo",
+        "cow poo",
+        "poop",
+        "cow poop",
+        "faeces",
+        "feces"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Steam",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Renewables",
+      "aliases": ["renewable", "renewable energy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fire",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Food",
+      "aliases": ["calories", "sugar", "glucose", "carbohydrates"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Biodiesel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "LNG",
+      "aliases": ["liquefied natural gas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Methanol",
+      "aliases": ["wood alcohol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plutonium",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Thorium",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Fuel oil",
+      "aliases": ["heating oil", "bunker fuel", "bunker oil", "marine fuel", "marine diesel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shale gas",
+      "aliases": ["fracked gas", "fracking"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shale oil",
+      "aliases": ["oil shale", "tight oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coke",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lignite",
+      "aliases": ["brown coal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anthracite",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ammonia",
+      "aliases": ["green ammonia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fuel cell",
+      "aliases": ["fuel cells"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tar sands",
+      "aliases": ["oil sands", "bitumen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wood pellets",
+      "aliases": ["pellets", "wood chips", "sawdust", "woodchip"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vegetable oil",
+      "aliases": [
+        "cooking oil",
+        "used cooking oil",
+        "chip fat",
+        "waste vegetable oil",
+        "palm oil",
+        "rapeseed oil",
+        "canola oil",
+        "sunflower oil",
+        "soybean oil",
+        "peanut oil",
+        "olive oil"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Whale oil",
+      "aliases": ["blubber"],
+      "tier": "edge"
+    },
+    {
+      "display": "Municipal waste",
+      "aliases": ["waste", "rubbish", "garbage", "trash", "waste to energy", "refuse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rocket fuel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Muscle power",
+      "aliases": ["human power", "muscles", "animal power", "manpower", "horse", "horses", "oxen", "human"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kinetic",
+      "aliases": ["kinetic energy", "movement", "motion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heat",
+      "aliases": ["thermal", "thermal energy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coffee grounds",
+      "aliases": ["coffee", "used coffee grounds", "coffee oil"],
+      "tier": "fattail",
+      "fact": "In 2017 some London buses ran on fuel made with oil from used coffee grounds."
+    }
+  ],
+  "tail": [
+    "Ethane",
+    "Acetylene",
+    "Compressed natural gas|cng",
+    "Syngas|synthesis gas|synthetic gas",
+    "Town gas|coal gas|producer gas",
+    "Bagasse|sugarcane",
+    "Straw",
+    "Landfill gas",
+    "Algae|algae fuel|algal fuel|seaweed|kelp",
+    "Food waste|organic waste",
+    "Sustainable aviation fuel|saf",
+    "Synthetic fuel|e-fuel|synfuel",
+    "Hydrazine",
+    "Antimatter",
+    "Gravity|potential energy",
+    "Piezoelectricity|piezoelectric",
+    "Osmotic power|salinity gradient|blue energy",
+    "Ocean thermal|otec|ocean thermal energy conversion",
+    "Concentrated solar|csp|solar thermal",
+    "Deuterium",
+    "Tritium",
+    "Wood gas",
+    "Gasohol|e10|e85",
+    "Compressed air",
+    "Flywheel",
+    "Hydrocarbon gas liquids|ngl|natural gas liquids",
+    "Naphtha",
+    "Petroleum coke|petcoke",
+    "Natural hydrogen|white hydrogen|gold hydrogen",
+    "Coal seam gas|coalbed methane|csg",
+    "Animal fat|tallow|lard|fat",
+    "Dimethyl ether|dme",
+    "Methane hydrate|methane clathrate|gas hydrate",
+    "RP-1",
+    "Black liquor",
+    "Lightning",
+    "Tyres|tires|tyre derived fuel",
+    "Bituminous coal|coking coal|thermal coal|metallurgical coal|steam coal",
+    "Avgas|aviation gasoline",
+    "Renewable diesel|hvo|hydrotreated vegetable oil",
+    "Wax|candle wax|candles|candle|paraffin wax",
+    "Nitromethane|nitro",
+    "Mixed oxide fuel|mox",
+    "Helium-3",
+    "Butanol|biobutanol",
+    "White gas|coleman fuel|camping gas|white spirit",
+    "Methylated spirits|meths|denatured alcohol",
+    "Camphene|turpentine",
+    "Water gas",
+    "Miscanthus|elephant grass|switchgrass",
+    "Rice husks|husks|nut shells|coconut shells|olive stones|olive pits",
+    "Corn|maize|corn stover",
+    "Space-based solar power|space solar",
+    "Static electricity|static",
+    "Magnetism|magnet|magnets|magnetic",
+    "Clockwork|spring|springs|elastic",
+    "Chemical energy|chemical",
+    "Thermoelectric|thermoelectricity",
+    "Radioisotope generator|rtg|radioisotope thermoelectric generator|radioactive decay|radiation",
+    "Heat pump|air source heat pump|ground source heat pump|waste heat",
+    "Combined heat and power|chp|cogeneration",
+    "Hydrogen peroxide",
+    "Isobutane",
+    "Benzene|benzol",
+    "Gunpowder|black powder",
+    "Paper|cardboard|newspaper",
+    "Sewage sludge|sewage|human waste",
+    "Hemp|hemp oil"
+  ],
+  "ambiguous": [
+    {
+      "text": "ocean",
+      "answers": ["tidal", "wave", "ocean-thermal"]
+    },
+    {
+      "text": "sea",
+      "answers": ["tidal", "wave", "ocean-thermal"]
+    },
+    {
+      "text": "marine",
+      "answers": ["tidal", "wave", "ocean-thermal"]
+    }
+  ],
+  "notes": "Ranked by how readily players would say each. Carriers such as electricity, batteries and fuel cells are accepted to be generous. Fat Tail fact: https://www.ucl.ac.uk/news/headlines/2017/nov/london-buses-full-beans-new-biofuel and https://weforum.org/stories/2017/11/these-london-buses-are-being-fuelled-by-coffee-beans Near-neighbour warnings are two real, different answers each."
+}

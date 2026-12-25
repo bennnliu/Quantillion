@@ -1,0 +1,1249 @@
+{
+  "id": "telecom-company",
+  "slot": 2,
+  "text": "Name a phone, internet or cable company.",
+  "label": "Phone or cable firm",
+  "category": "Telecoms",
+  "scope": "Phone, mobile, broadband, cable and satellite TV firms, and phone or network gear makers.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 130,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "telecom",
+      "telecommunications",
+      "communications",
+      "mobile",
+      "wireless",
+      "cellular",
+      "broadband",
+      "fiber",
+      "fibre",
+      "media",
+      "group",
+      "holdings",
+      "{legal}"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_mobile_network_operators",
+    "https://www.kcom.com/about-us/history/",
+    "https://www.localgov.co.uk/Hulls-cream-coloured-phone-boxes-awarded-listed-status/55736"
+  ],
+  "answers": [
+    {
+      "display": "AT&T",
+      "aliases": ["at and t", "att", "cingular wireless att", "american telephone and telegraph", "directv att"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Verizon",
+      "aliases": ["vz", "verizon wireless", "verizon fios", "fios", "verizon communications"],
+      "tier": "consensus"
+    },
+    {
+      "display": "T-Mobile",
+      "aliases": ["tmobile", "tmus", "metro by t mobile", "one2one", "t mobile us", "voicestream"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Comcast",
+      "aliases": ["xfinity", "cmcsa", "comcast xfinity"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Vodafone",
+      "aliases": ["vod"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sprint",
+      "tier": "consensus"
+    },
+    {
+      "display": "BT",
+      "aliases": ["british telecom", "british telecommunications", "bt group"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Orange",
+      "aliases": ["Orange Business", "everything everywhere orange", "france telecom", "wanadoo"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Spectrum",
+      "aliases": ["charter", "charter communications", "chtr", "charter spectrum"],
+      "tier": "consensus"
+    },
+    {
+      "display": "China Mobile",
+      "tier": "crowded"
+    },
+    {
+      "display": "Virgin Media",
+      "aliases": ["virgin", "virgin mobile", "virgin media o2"],
+      "tier": "crowded"
+    },
+    {
+      "display": "O2",
+      "aliases": ["cellnet", "bt cellnet", "telefonica uk"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Deutsche Telekom",
+      "aliases": ["telekom", "dte", "german telekom"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Nokia",
+      "aliases": ["nokia bell labs"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Cox",
+      "aliases": ["cox cable", "cox communications"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Sky",
+      "aliases": ["sky broadband", "sky tv", "Sky Mobile", "Sky Italia", "sky uk", "bskyb", "now tv"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Telefónica",
+      "aliases": ["movistar", "telefonica"],
+      "tier": "offindex"
+    },
+    {
+      "display": "EE",
+      "aliases": ["everything everywhere"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Three",
+      "aliases": ["3", "three uk", "3 mobile", "Three Ireland", "hutchison", "drei"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TalkTalk",
+      "aliases": ["talk talk", "talktalk group"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rogers",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bell",
+      "aliases": ["bell canada", "bce", "ma bell", "bell system", "bell mobility", "american bell"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Telus",
+      "tier": "offindex"
+    },
+    {
+      "display": "Lumen",
+      "aliases": ["centurylink", "level 3", "quantum fiber"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Frontier",
+      "tier": "offindex"
+    },
+    {
+      "display": "Optimum",
+      "aliases": ["altice", "altice usa", "cablevision", "suddenlink altice"],
+      "tier": "offindex"
+    },
+    {
+      "display": "US Cellular",
+      "aliases": ["uscellular"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cricket",
+      "tier": "offindex"
+    },
+    {
+      "display": "Boost",
+      "tier": "offindex"
+    },
+    {
+      "display": "Mint Mobile",
+      "aliases": ["mint"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Starlink",
+      "tier": "offindex"
+    },
+    {
+      "display": "Google Fiber",
+      "aliases": ["google", "google fi", "pixel", "google pixel", "google voice"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Telstra",
+      "tier": "offindex"
+    },
+    {
+      "display": "Optus",
+      "tier": "offindex"
+    },
+    {
+      "display": "Airtel",
+      "aliases": ["bharti airtel", "bharti", "Airtel Africa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jio",
+      "aliases": ["reliance jio"],
+      "tier": "offindex"
+    },
+    {
+      "display": "China Telecom",
+      "tier": "offindex"
+    },
+    {
+      "display": "China Unicom",
+      "tier": "offindex"
+    },
+    {
+      "display": "América Móvil",
+      "aliases": ["america movil", "amx"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NTT",
+      "aliases": ["ntt docomo", "docomo", "nippon telegraph and telephone"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SoftBank",
+      "tier": "offindex"
+    },
+    {
+      "display": "Huawei",
+      "tier": "offindex"
+    },
+    {
+      "display": "Apple",
+      "aliases": ["iphone"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Samsung",
+      "tier": "offindex"
+    },
+    {
+      "display": "Motorola",
+      "tier": "offindex"
+    },
+    {
+      "display": "Ericsson",
+      "tier": "offindex"
+    },
+    {
+      "display": "Cisco",
+      "tier": "offindex"
+    },
+    {
+      "display": "MTN",
+      "tier": "offindex"
+    },
+    {
+      "display": "Etisalat",
+      "aliases": ["e&", "e and"],
+      "tier": "edge"
+    },
+    {
+      "display": "Telenor",
+      "tier": "offindex"
+    },
+    {
+      "display": "Telia",
+      "aliases": ["teliasonera"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swisscom",
+      "tier": "offindex"
+    },
+    {
+      "display": "KPN",
+      "tier": "offindex"
+    },
+    {
+      "display": "Proximus",
+      "aliases": ["belgacom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Telecom Italia",
+      "aliases": ["tim", "telecom italia mobile"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Iliad",
+      "aliases": ["free", "free mobile"],
+      "tier": "edge"
+    },
+    {
+      "display": "SFR",
+      "tier": "edge"
+    },
+    {
+      "display": "Bouygues Telecom",
+      "aliases": ["bouygues"],
+      "tier": "edge"
+    },
+    {
+      "display": "MásMóvil",
+      "aliases": ["masmovil", "masorange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liberty Global",
+      "tier": "edge"
+    },
+    {
+      "display": "Time Warner Cable",
+      "aliases": ["twc", "time warner"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cingular",
+      "tier": "edge"
+    },
+    {
+      "display": "Nextel",
+      "tier": "offindex"
+    },
+    {
+      "display": "MCI",
+      "aliases": ["mci worldcom"],
+      "tier": "edge"
+    },
+    {
+      "display": "WorldCom",
+      "tier": "offindex"
+    },
+    {
+      "display": "Nortel",
+      "tier": "offindex"
+    },
+    {
+      "display": "Lucent",
+      "aliases": ["alcatel lucent"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alcatel",
+      "tier": "edge"
+    },
+    {
+      "display": "DirecTV",
+      "aliases": ["direct tv"],
+      "tier": "offindex"
+    },
+    {
+      "display": "EchoStar",
+      "aliases": ["dish", "dish network"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ZTE",
+      "tier": "offindex"
+    },
+    {
+      "display": "BlackBerry",
+      "aliases": ["rim"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Turkcell",
+      "tier": "edge"
+    },
+    {
+      "display": "Safaricom",
+      "aliases": ["mpesa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Telmex",
+      "tier": "edge"
+    },
+    {
+      "display": "Claro",
+      "tier": "edge"
+    },
+    {
+      "display": "Singtel",
+      "aliases": ["singapore telecom"],
+      "tier": "offindex"
+    },
+    {
+      "display": "KDDI",
+      "aliases": ["au"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spark",
+      "aliases": ["telecom new zealand"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eircom",
+      "aliases": ["eir"],
+      "tier": "edge"
+    },
+    {
+      "display": "giffgaff",
+      "tier": "offindex"
+    },
+    {
+      "display": "Videotron",
+      "tier": "edge"
+    },
+    {
+      "display": "Ziggo",
+      "aliases": ["vodafoneziggo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Telenet",
+      "tier": "edge"
+    },
+    {
+      "display": "UPC",
+      "tier": "edge"
+    },
+    {
+      "display": "Kabel Deutschland",
+      "tier": "edge"
+    },
+    {
+      "display": "Telekom Austria",
+      "aliases": ["a1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plus",
+      "aliases": ["polkomtel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Play",
+      "tier": "edge"
+    },
+    {
+      "display": "MTS",
+      "tier": "edge"
+    },
+    {
+      "display": "MegaFon",
+      "tier": "edge"
+    },
+    {
+      "display": "Beeline",
+      "aliases": ["veon", "vimpelcom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Türk Telekom",
+      "aliases": ["turk telekom"],
+      "tier": "edge"
+    },
+    {
+      "display": "KCOM",
+      "aliases": ["kingston communications", "kcom group", "hull telephone", "kc"],
+      "tier": "fattail",
+      "fact": "Hull ran its own telephone company, so its phone boxes are cream instead of red."
+    },
+    {
+      "display": "Zain",
+      "tier": "edge"
+    },
+    {
+      "display": "Ooredoo",
+      "aliases": ["qtel"],
+      "tier": "edge"
+    },
+    {
+      "display": "STC",
+      "aliases": ["saudi telecom"],
+      "tier": "edge"
+    },
+    {
+      "display": "du",
+      "tier": "edge"
+    },
+    {
+      "display": "Vodacom",
+      "tier": "edge"
+    },
+    {
+      "display": "Telkom",
+      "tier": "edge"
+    },
+    {
+      "display": "Tigo",
+      "aliases": ["millicom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Telcel",
+      "tier": "edge"
+    },
+    {
+      "display": "Rakuten Mobile",
+      "aliases": ["rakuten"],
+      "tier": "edge"
+    },
+    {
+      "display": "SK Telecom",
+      "aliases": ["skt"],
+      "tier": "edge"
+    },
+    {
+      "display": "KT",
+      "aliases": ["korea telecom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Viettel",
+      "tier": "edge"
+    },
+    {
+      "display": "PLDT",
+      "tier": "edge"
+    },
+    {
+      "display": "Globe",
+      "tier": "edge"
+    },
+    {
+      "display": "TPG",
+      "aliases": ["tpg telecom"],
+      "tier": "edge"
+    },
+    {
+      "display": "BSNL",
+      "tier": "edge"
+    },
+    {
+      "display": "Plusnet",
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperoptic",
+      "tier": "edge"
+    },
+    {
+      "display": "Openreach",
+      "tier": "edge"
+    },
+    {
+      "display": "Tesco Mobile",
+      "aliases": ["tesco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lebara",
+      "tier": "edge"
+    },
+    {
+      "display": "Lycamobile",
+      "aliases": ["lyca"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smarty",
+      "tier": "edge"
+    },
+    {
+      "display": "Voxi",
+      "tier": "edge"
+    },
+    {
+      "display": "Cable & Wireless",
+      "aliases": ["cable and wireless", "cable wireless"],
+      "tier": "edge"
+    },
+    {
+      "display": "NTL",
+      "tier": "edge"
+    },
+    {
+      "display": "Shaw",
+      "tier": "edge"
+    },
+    {
+      "display": "Freedom Mobile",
+      "aliases": ["freedom", "wind mobile"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fido",
+      "tier": "edge"
+    },
+    {
+      "display": "Koodo",
+      "tier": "edge"
+    },
+    {
+      "display": "Mediacom",
+      "tier": "edge"
+    },
+    {
+      "display": "Windstream",
+      "aliases": ["kinetic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Consumer Cellular",
+      "tier": "edge"
+    },
+    {
+      "display": "TracFone",
+      "aliases": ["straight talk", "tracphone", "total wireless", "simple mobile", "net10"],
+      "tier": "edge"
+    },
+    {
+      "display": "MetroPCS",
+      "aliases": ["metro pcs", "metro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Qwest",
+      "tier": "edge"
+    },
+    {
+      "display": "BellSouth",
+      "tier": "edge"
+    },
+    {
+      "display": "GTE",
+      "tier": "edge"
+    },
+    {
+      "display": "Siemens",
+      "tier": "edge"
+    },
+    {
+      "display": "Xiaomi",
+      "tier": "edge"
+    },
+    {
+      "display": "Oppo",
+      "tier": "edge"
+    },
+    {
+      "display": "OnePlus",
+      "tier": "edge"
+    },
+    {
+      "display": "Sony Ericsson",
+      "tier": "edge"
+    },
+    {
+      "display": "HTC",
+      "tier": "edge"
+    },
+    {
+      "display": "LG",
+      "tier": "edge"
+    },
+    {
+      "display": "Juniper",
+      "tier": "edge"
+    },
+    {
+      "display": "Corning",
+      "tier": "edge"
+    },
+    {
+      "display": "Foxtel",
+      "tier": "edge"
+    },
+    {
+      "display": "Canal+",
+      "aliases": ["canal plus"],
+      "tier": "edge"
+    },
+    {
+      "display": "HughesNet",
+      "aliases": ["hughes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Viasat",
+      "tier": "edge"
+    },
+    {
+      "display": "Iridium",
+      "tier": "edge"
+    },
+    {
+      "display": "AOL",
+      "tier": "edge"
+    },
+    {
+      "display": "Colt",
+      "tier": "edge"
+    },
+    {
+      "display": "Tele2",
+      "tier": "edge"
+    },
+    {
+      "display": "Digicel",
+      "aliases": ["digicell"],
+      "tier": "edge"
+    },
+    {
+      "display": "Partner Communications",
+      "aliases": ["orange israel"],
+      "tier": "edge"
+    },
+    {
+      "display": "C Spire",
+      "aliases": ["cspire", "cellular south"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carphone Warehouse",
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Leo",
+      "aliases": ["project kuiper", "kuiper"],
+      "tier": "edge"
+    },
+    {
+      "display": "Netgear",
+      "tier": "edge"
+    },
+    {
+      "display": "TP-Link",
+      "aliases": ["tp link"],
+      "tier": "edge"
+    },
+    {
+      "display": "Linksys",
+      "tier": "edge"
+    },
+    {
+      "display": "Ubiquiti",
+      "aliases": ["ubiquiti networks", "unifi network"],
+      "tier": "edge"
+    },
+    {
+      "display": "D-Link",
+      "aliases": ["d link"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vonage",
+      "tier": "edge"
+    },
+    {
+      "display": "Skype",
+      "tier": "edge"
+    },
+    {
+      "display": "Sony",
+      "tier": "edge"
+    },
+    {
+      "display": "Honor",
+      "tier": "edge"
+    },
+    {
+      "display": "Nothing",
+      "tier": "edge"
+    },
+    {
+      "display": "Realme",
+      "tier": "edge"
+    },
+    {
+      "display": "Palm",
+      "tier": "edge"
+    },
+    {
+      "display": "Fairphone",
+      "tier": "edge"
+    },
+    {
+      "display": "Cincinnati Bell",
+      "aliases": ["altafiber"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sparklight",
+      "aliases": ["cable one"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ziply",
+      "aliases": ["ziply fiber"],
+      "tier": "edge"
+    },
+    {
+      "display": "GCI",
+      "tier": "edge"
+    },
+    {
+      "display": "Hawaiian Telcom",
+      "tier": "edge"
+    },
+    {
+      "display": "Breezeline",
+      "aliases": ["atlantic broadband"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brightspeed",
+      "tier": "edge"
+    },
+    {
+      "display": "Metronet",
+      "tier": "edge"
+    },
+    {
+      "display": "Trump Mobile",
+      "tier": "edge"
+    },
+    {
+      "display": "US Mobile",
+      "tier": "edge"
+    },
+    {
+      "display": "iD Mobile",
+      "tier": "edge"
+    },
+    {
+      "display": "Utility Warehouse",
+      "tier": "edge"
+    },
+    {
+      "display": "Gigaclear",
+      "tier": "edge"
+    },
+    {
+      "display": "YouFibre",
+      "tier": "edge"
+    },
+    {
+      "display": "Odido",
+      "tier": "edge"
+    },
+    {
+      "display": "1&1",
+      "aliases": ["1und1", "1 and 1", "1 and 1 drillisch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yoigo",
+      "tier": "edge"
+    },
+    {
+      "display": "Jazztel",
+      "tier": "edge"
+    },
+    {
+      "display": "Sling",
+      "aliases": ["sling tv"],
+      "tier": "edge"
+    },
+    {
+      "display": "Public Mobile",
+      "tier": "edge"
+    },
+    {
+      "display": "Virgin Plus",
+      "tier": "edge"
+    },
+    {
+      "display": "Belong",
+      "tier": "edge"
+    },
+    {
+      "display": "Amaysim",
+      "tier": "edge"
+    },
+    {
+      "display": "Dodo",
+      "tier": "edge"
+    },
+    {
+      "display": "Mobily",
+      "tier": "edge"
+    },
+    {
+      "display": "Smart Communications",
+      "aliases": ["smart"],
+      "tier": "edge"
+    },
+    {
+      "display": "MobiFone",
+      "tier": "edge"
+    },
+    {
+      "display": "VNPT",
+      "aliases": ["vinaphone"],
+      "tier": "edge"
+    },
+    {
+      "display": "Telekom Malaysia",
+      "aliases": ["unifi", "tm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Banglalink",
+      "tier": "edge"
+    },
+    {
+      "display": "Dialog",
+      "aliases": ["dialog axiata"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reliance Communications",
+      "aliases": ["rcom", "reliance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aircel",
+      "tier": "edge"
+    },
+    {
+      "display": "Tata Docomo",
+      "aliases": ["tata"],
+      "tier": "edge"
+    },
+    {
+      "display": "Telecom Egypt",
+      "aliases": ["we"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unitel",
+      "tier": "edge"
+    },
+    {
+      "display": "9mobile",
+      "aliases": ["9 mobile"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rain",
+      "tier": "edge"
+    },
+    {
+      "display": "Tiscali",
+      "tier": "edge"
+    },
+    {
+      "display": "Freeserve",
+      "tier": "edge"
+    },
+    {
+      "display": "Hutch",
+      "tier": "edge"
+    },
+    {
+      "display": "NetZero",
+      "aliases": ["net zero"],
+      "tier": "edge"
+    },
+    {
+      "display": "MagicJack",
+      "aliases": ["magic jack"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tello",
+      "tier": "edge"
+    },
+    {
+      "display": "Lively",
+      "aliases": ["jitterbug", "greatcall"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Cell C",
+    "Globacom|glo",
+    "Econet",
+    "Orascom|mobinil",
+    "Vivo",
+    "Oi",
+    "Entel",
+    "LG U+|lg uplus|lg u plus",
+    "StarHub",
+    "M1",
+    "Maxis",
+    "CelcomDigi|celcom",
+    "Axiata",
+    "Telkomsel",
+    "Telkom Indonesia",
+    "Indosat",
+    "XL Axiata|xl",
+    "AIS",
+    "True|true corporation",
+    "Chunghwa Telecom|chunghwa",
+    "Taiwan Mobile",
+    "HKT|pccw",
+    "SmarTone",
+    "One NZ",
+    "2degrees",
+    "iiNet",
+    "Aussie Broadband",
+    "NBN|nbn co",
+    "Vodafone Idea|vi|idea|vodafone india",
+    "MTNL",
+    "Jazz",
+    "PTCL",
+    "Grameenphone",
+    "Robi",
+    "Community Fibre",
+    "CityFibre",
+    "Zen Internet|zen",
+    "Shell Energy Broadband",
+    "Telewest",
+    "Mercury",
+    "SaskTel",
+    "Cogeco",
+    "Eastlink",
+    "WOW|wide open west",
+    "RCN",
+    "Astound",
+    "Suddenlink",
+    "Adelphia",
+    "TCI",
+    "Consolidated Communications",
+    "TDS|telephone and data systems",
+    "Visible",
+    "Ting",
+    "Alltel",
+    "Global Crossing",
+    "Ameritech",
+    "Bell Atlantic",
+    "NYNEX",
+    "Pacific Bell|pacbell|pacific telesis",
+    "Southwestern Bell|sbc",
+    "US West",
+    "Western Electric",
+    "Arista",
+    "Ciena",
+    "CommScope",
+    "MultiChoice|dstv",
+    "Globalstar",
+    "Inmarsat",
+    "SES",
+    "Eutelsat|oneweb",
+    "Intelsat",
+    "EarthLink",
+    "Zayo",
+    "Cogent",
+    "GTT",
+    "Sunrise",
+    "Salt",
+    "Yettel",
+    "Cosmote|ote",
+    "Wind",
+    "Fastweb",
+    "MEO",
+    "NOS",
+    "Digi Communications|digi|rcs and rds",
+    "TDC|yousee|nuuday",
+    "Elisa",
+    "DNA",
+    "Síminn|siminn",
+    "Cyta",
+    "PT Portugal Telecom|portugal telecom",
+    "Netia",
+    "Magenta",
+    "Liberty Latin America",
+    "Flow",
+    "Personal",
+    "Antel",
+    "ETB",
+    "CANTV",
+    "ETECSA",
+    "Irancell",
+    "Cellcom",
+    "Bezeq",
+    "Ethio Telecom",
+    "Maroc Telecom",
+    "Kyivstar",
+    "lifecell",
+    "Rostelecom",
+    "Tecno",
+    "Infinix",
+    "Kyocera",
+    "Sagem",
+    "Panasonic",
+    "Ooma",
+    "Eero",
+    "Extreme Networks|extreme",
+    "F5|f5 networks",
+    "Aruba",
+    "3Com",
+    "Adtran",
+    "Infinera",
+    "Tellabs",
+    "Juno",
+    "CompuServe",
+    "Prodigy",
+    "Road Runner",
+    "Buckeye Broadband|buckeye",
+    "Armstrong",
+    "Blue Ridge",
+    "Midco",
+    "Sonic",
+    "Starry",
+    "Rise Broadband",
+    "Grande",
+    "Wave",
+    "Allo",
+    "EPB",
+    "Red Pocket",
+    "Ultra Mobile",
+    "PureTalk|pure talk",
+    "Patriot Mobile",
+    "Helium Mobile|helium",
+    "Republic Wireless",
+    "Page Plus",
+    "H2O Wireless",
+    "Gen Mobile",
+    "Truphone",
+    "Onestream",
+    "BRSK",
+    "Toob",
+    "Bulldog",
+    "Pipex",
+    "Demon Internet|demon",
+    "Post Office Broadband|post office",
+    "John Lewis Broadband|john lewis",
+    "Direct Save Telecom",
+    "Spusu",
+    "Asda Mobile|asda",
+    "1pMobile",
+    "Talkmobile",
+    "Ionica",
+    "48",
+    "GoMo",
+    "Digiweb",
+    "Meteor",
+    "Imagine",
+    "Exetel",
+    "Superloop",
+    "Vocus",
+    "Primus",
+    "Slingshot",
+    "Orcon",
+    "Skinny",
+    "Chatr",
+    "Lucky Mobile|lucky",
+    "TekSavvy",
+    "Xplore|xplornet",
+    "Distributel",
+    "Northwestel",
+    "Fizz",
+    "Allstream",
+    "E-Plus|eplus",
+    "Congstar",
+    "Freenet|mobilcom debitel|mobilcom",
+    "Unitymedia",
+    "Aldi Talk|aldi",
+    "ONO",
+    "Euskaltel",
+    "Pepephone",
+    "Simyo",
+    "Numericable",
+    "Sosh",
+    "Telfort",
+    "XS4ALL",
+    "Hollandsnieuwe",
+    "Mobistar",
+    "Base",
+    "Comviq",
+    "Com Hem",
+    "Bredband2",
+    "Ice",
+    "Cyfrowy Polsat|polsat",
+    "Magyar Telekom",
+    "Hrvatski Telekom",
+    "Vivacom",
+    "Telekom Srbija",
+    "Yota",
+    "Turknet",
+    "Hot",
+    "Pelephone",
+    "Golan Telecom|golan",
+    "Omantel",
+    "Batelco|beyon",
+    "Umniah",
+    "Asiacell",
+    "Korek",
+    "Djezzy",
+    "Mobilis",
+    "Inwi",
+    "Movicel",
+    "Africell",
+    "Telecel",
+    "Halotel",
+    "Smile",
+    "Hormuud",
+    "Sudatel",
+    "NetOne",
+    "Liquid Intelligent Technologies|liquid|liquid telecom",
+    "WOM",
+    "Embratel",
+    "Algar",
+    "Iusacell",
+    "Izzi",
+    "Totalplay",
+    "Megacable",
+    "Telecom Argentina",
+    "Avantel",
+    "SLT-Mobitel|slt|mobitel|sri lanka telecom",
+    "Teletalk",
+    "Ncell",
+    "Nepal Telecom|ntc",
+    "ACT Fibernet|act",
+    "Hathway",
+    "Uninor",
+    "Dito",
+    "Sun Cellular|sun",
+    "Converge|converge ict",
+    "U Mobile",
+    "Metfone",
+    "MPT",
+    "Mytel",
+    "Far EasTone|fetnet|fet",
+    "China Broadnet",
+    "CSL",
+    "DTAC",
+    "3BB",
+    "J:COM|jcom",
+    "IIJ|internet initiative japan",
+    "Willcom",
+    "Mobicom",
+    "Telecom Fiji",
+    "Beltelecom",
+    "Moldtelecom",
+    "Kcell",
+    "Kazakhtelecom",
+    "Azercell",
+    "Magti",
+    "Ucom"
+  ],
+  "ambiguous": [],
+  "notes": "Open list, ranked by name recognition. Phone and network gear makers count because players read 'phone company' that way. Fact sources: https://www.kcom.com/about-us/history/ and https://www.localgov.co.uk/Hulls-cream-coloured-phone-boxes-awarded-listed-status/55736"
+}

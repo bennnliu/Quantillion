@@ -1,0 +1,1193 @@
+{
+  "id": "crypto-platform",
+  "slot": 2,
+  "text": "Name a crypto exchange, wallet or company.",
+  "label": "Crypto platform",
+  "category": "Crypto",
+  "scope": "Exchanges, wallets, apps, miners and other crypto firms, past or present. Not coins.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 120,
+  "strip": {
+    "prefix": [],
+    "suffix": ["exchange", "wallet", "global", "crypto", "app", "holdings", "group", "{legal}"]
+  },
+  "sources": [
+    "https://blog.blockstream.com/en-announcing-blockstream-satellite/",
+    "https://www.nerdwallet.com/investing/best/crypto-exchanges-platforms"
+  ],
+  "answers": [
+    {
+      "display": "Binance",
+      "aliases": ["bnb exchange", "binance us", "binanceus"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Coinbase",
+      "aliases": ["coin base", "coinbase pro", "gdax", "Coinbase Wallet", "base app"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Kraken",
+      "aliases": ["krakken"],
+      "tier": "consensus"
+    },
+    {
+      "display": "MetaMask",
+      "aliases": ["meta mask"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Crypto.com",
+      "aliases": ["crypto com", "cryptocom"],
+      "tier": "consensus"
+    },
+    {
+      "display": "FTX",
+      "aliases": ["ftx us"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Gemini",
+      "aliases": ["gemini exchange"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Ledger",
+      "aliases": ["ledger live", "ledger nano", "ledger wallet"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Bybit",
+      "aliases": ["by bit"],
+      "tier": "crowded"
+    },
+    {
+      "display": "KuCoin",
+      "aliases": ["ku coin", "cucoin"],
+      "tier": "crowded"
+    },
+    {
+      "display": "OKX",
+      "aliases": ["okex", "ok ex", "ok coin", "okcoin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trust Wallet",
+      "aliases": ["trustwallet", "trust"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bitfinex",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bitstamp",
+      "tier": "offindex"
+    },
+    {
+      "display": "Robinhood",
+      "aliases": ["robin hood"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trezor",
+      "aliases": ["satoshilabs", "satoshi labs", "trezor one"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Phantom",
+      "aliases": ["phantom wallet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Uniswap",
+      "aliases": ["uni swap"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mt. Gox",
+      "aliases": ["mtgox", "mount gox"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gate.io",
+      "aliases": ["gate io", "gateio", "gate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "HTX",
+      "aliases": ["huobi", "houbi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bitget",
+      "aliases": ["bit get", "bitget wallet", "bitkeep"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MEXC",
+      "aliases": ["mxc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "eToro",
+      "aliases": ["e toro"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tether",
+      "tier": "offindex"
+    },
+    {
+      "display": "Circle",
+      "tier": "offindex"
+    },
+    {
+      "display": "PayPal",
+      "aliases": ["pay pal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cash App",
+      "aliases": ["cashapp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Revolut",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bitmain",
+      "aliases": ["antminer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Exodus",
+      "tier": "offindex"
+    },
+    {
+      "display": "Celsius",
+      "aliases": ["celsius network"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BlockFi",
+      "aliases": ["block fi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MicroStrategy",
+      "aliases": ["strategy", "micro strategy", "mstr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PancakeSwap",
+      "aliases": ["pancake swap"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Upbit",
+      "aliases": ["up bit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bithumb",
+      "tier": "edge"
+    },
+    {
+      "display": "Coincheck",
+      "aliases": ["coin check"],
+      "tier": "edge"
+    },
+    {
+      "display": "BitMEX",
+      "aliases": ["bit mex"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Poloniex",
+      "aliases": ["polo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bittrex",
+      "tier": "offindex"
+    },
+    {
+      "display": "Deribit",
+      "tier": "edge"
+    },
+    {
+      "display": "Bitpanda",
+      "aliases": ["bit panda"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bitvavo",
+      "tier": "edge"
+    },
+    {
+      "display": "Bitso",
+      "tier": "edge"
+    },
+    {
+      "display": "CoinDCX",
+      "aliases": ["coin dcx"],
+      "tier": "edge"
+    },
+    {
+      "display": "WazirX",
+      "aliases": ["wazir x"],
+      "tier": "edge"
+    },
+    {
+      "display": "BitFlyer",
+      "aliases": ["bit flyer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bitpay",
+      "aliases": ["bit pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blockchain.com",
+      "aliases": ["blockchain.info", "blockchain com"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Electrum",
+      "tier": "edge"
+    },
+    {
+      "display": "Ripple",
+      "aliases": ["ripple labs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Grayscale",
+      "aliases": ["grayscale investments"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Galaxy Digital",
+      "aliases": ["galaxy", "galaxy research"],
+      "tier": "edge"
+    },
+    {
+      "display": "MARA Holdings",
+      "aliases": ["marathon digital", "mara", "marathon", "marathon digital holdings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Riot Platforms",
+      "aliases": ["riot", "riot blockchain"],
+      "tier": "edge"
+    },
+    {
+      "display": "Core Scientific",
+      "tier": "edge"
+    },
+    {
+      "display": "Chainalysis",
+      "aliases": ["chain analysis"],
+      "tier": "edge"
+    },
+    {
+      "display": "OpenSea",
+      "aliases": ["open sea"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Consensys",
+      "tier": "edge"
+    },
+    {
+      "display": "SafePal",
+      "aliases": ["safe pal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exmo",
+      "tier": "edge"
+    },
+    {
+      "display": "CEX.IO",
+      "aliases": ["cex io", "cex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paxos",
+      "tier": "edge"
+    },
+    {
+      "display": "Voyager Digital",
+      "aliases": ["voyager"],
+      "tier": "edge"
+    },
+    {
+      "display": "Three Arrows Capital",
+      "aliases": ["3ac", "three arrows"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alameda Research",
+      "aliases": ["alameda"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Terraform Labs",
+      "aliases": ["terraform"],
+      "tier": "edge"
+    },
+    {
+      "display": "QuadrigaCX",
+      "aliases": ["quadriga"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cryptopia",
+      "tier": "edge"
+    },
+    {
+      "display": "ShapeShift",
+      "aliases": ["shape shift"],
+      "tier": "edge"
+    },
+    {
+      "display": "LocalBitcoins",
+      "aliases": ["local bitcoins"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paxful",
+      "tier": "edge"
+    },
+    {
+      "display": "NiceHash",
+      "aliases": ["nice hash"],
+      "tier": "edge"
+    },
+    {
+      "display": "CoinMarketCap",
+      "aliases": ["coin market cap", "cmc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CoinGecko",
+      "aliases": ["coin gecko"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SushiSwap",
+      "aliases": ["sushi swap", "sushi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Curve",
+      "aliases": ["curve finance"],
+      "tier": "edge"
+    },
+    {
+      "display": "dYdX",
+      "tier": "edge"
+    },
+    {
+      "display": "1inch",
+      "aliases": ["one inch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jupiter",
+      "tier": "edge"
+    },
+    {
+      "display": "Raydium",
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperliquid",
+      "aliases": ["hyper liquid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aave",
+      "tier": "edge"
+    },
+    {
+      "display": "BitGo",
+      "aliases": ["bit go"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fireblocks",
+      "aliases": ["fire blocks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anchorage Digital",
+      "aliases": ["anchorage", "anchorage digital bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bullish",
+      "tier": "edge"
+    },
+    {
+      "display": "Nexo",
+      "tier": "edge"
+    },
+    {
+      "display": "SwissBorg",
+      "aliases": ["swiss borg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coinspot",
+      "aliases": ["coin spot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swyftx",
+      "tier": "edge"
+    },
+    {
+      "display": "Independent Reserve",
+      "tier": "edge"
+    },
+    {
+      "display": "CoinJar",
+      "aliases": ["coin jar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Luno",
+      "tier": "edge"
+    },
+    {
+      "display": "VALR",
+      "tier": "edge"
+    },
+    {
+      "display": "Yellow Card",
+      "tier": "edge"
+    },
+    {
+      "display": "BtcTurk",
+      "aliases": ["btc turk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paribu",
+      "tier": "edge"
+    },
+    {
+      "display": "Nobitex",
+      "tier": "edge"
+    },
+    {
+      "display": "Korbit",
+      "tier": "edge"
+    },
+    {
+      "display": "Coinone",
+      "aliases": ["coin one"],
+      "tier": "edge"
+    },
+    {
+      "display": "GMO Coin",
+      "tier": "edge"
+    },
+    {
+      "display": "Canaan",
+      "aliases": ["avalon miner"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foundry",
+      "aliases": ["foundry usa"],
+      "tier": "edge"
+    },
+    {
+      "display": "AntPool",
+      "aliases": ["ant pool"],
+      "tier": "edge"
+    },
+    {
+      "display": "F2Pool",
+      "aliases": ["f2 pool"],
+      "tier": "edge"
+    },
+    {
+      "display": "MoonPay",
+      "aliases": ["moon pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Strike",
+      "aliases": ["strike app", "zap"],
+      "tier": "edge"
+    },
+    {
+      "display": "River",
+      "aliases": ["river financial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swan Bitcoin",
+      "aliases": ["swan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Backpack",
+      "tier": "edge"
+    },
+    {
+      "display": "Rabby",
+      "tier": "edge"
+    },
+    {
+      "display": "Keystone",
+      "aliases": ["keystone wallet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coldcard",
+      "aliases": ["cold card", "coinkite"],
+      "tier": "edge"
+    },
+    {
+      "display": "BlueWallet",
+      "aliases": ["blue wallet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wasabi",
+      "aliases": ["wasabi wallet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sparrow",
+      "aliases": ["sparrow wallet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rainbow",
+      "aliases": ["rainbow wallet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Solflare",
+      "tier": "edge"
+    },
+    {
+      "display": "Keplr",
+      "tier": "edge"
+    },
+    {
+      "display": "MyEtherWallet",
+      "aliases": ["mew"],
+      "tier": "edge"
+    },
+    {
+      "display": "Atomic Wallet",
+      "aliases": ["atomic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Argent",
+      "aliases": ["ready wallet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Safe",
+      "aliases": ["gnosis safe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blockstream",
+      "aliases": ["blockstream satellite", "blockstream jade"],
+      "tier": "fattail",
+      "fact": "Blockstream broadcasts the whole Bitcoin blockchain down to Earth by satellite, no internet needed."
+    },
+    {
+      "display": "Bitcoin.com",
+      "aliases": ["bitcoin com"],
+      "tier": "edge"
+    },
+    {
+      "display": "BTC-e",
+      "aliases": ["btce"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hut 8",
+      "aliases": ["hut eight"],
+      "tier": "edge"
+    },
+    {
+      "display": "CleanSpark",
+      "aliases": ["clean spark"],
+      "tier": "edge"
+    },
+    {
+      "display": "Iris Energy",
+      "aliases": ["iren"],
+      "tier": "edge"
+    },
+    {
+      "display": "Genesis",
+      "aliases": ["genesis trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pantera Capital",
+      "aliases": ["pantera"],
+      "tier": "edge"
+    },
+    {
+      "display": "Digital Currency Group",
+      "aliases": ["dcg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wintermute",
+      "tier": "edge"
+    },
+    {
+      "display": "Etherscan",
+      "tier": "edge"
+    },
+    {
+      "display": "CoinDesk",
+      "aliases": ["coin desk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cointelegraph",
+      "aliases": ["coin telegraph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chainlink Labs",
+      "tier": "edge"
+    },
+    {
+      "display": "Yuga Labs",
+      "tier": "edge"
+    },
+    {
+      "display": "Magic Eden",
+      "tier": "edge"
+    },
+    {
+      "display": "Lido",
+      "tier": "edge"
+    },
+    {
+      "display": "MakerDAO",
+      "aliases": ["maker", "sky protocol", "sky"],
+      "tier": "edge"
+    },
+    {
+      "display": "Compound",
+      "tier": "edge"
+    },
+    {
+      "display": "TradeHill",
+      "tier": "edge"
+    },
+    {
+      "display": "Abra",
+      "tier": "edge"
+    },
+    {
+      "display": "Bakkt",
+      "tier": "edge"
+    },
+    {
+      "display": "Bancor",
+      "tier": "edge"
+    },
+    {
+      "display": "Venmo",
+      "tier": "offindex"
+    },
+    {
+      "display": "Block",
+      "aliases": ["square"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polymarket",
+      "tier": "offindex"
+    },
+    {
+      "display": "Pump.fun",
+      "aliases": ["pump fun"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Webull",
+      "tier": "offindex"
+    },
+    {
+      "display": "BitConnect",
+      "aliases": ["bit connect"],
+      "tier": "offindex"
+    },
+    {
+      "display": "OneCoin",
+      "aliases": ["one coin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kalshi",
+      "tier": "edge"
+    },
+    {
+      "display": "Plus500",
+      "aliases": ["plus 500"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stripe",
+      "tier": "edge"
+    },
+    {
+      "display": "World",
+      "aliases": ["worldcoin", "tools for humanity", "world app"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fidelity Digital Assets",
+      "aliases": ["fidelity", "fidelity crypto"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bitwise",
+      "tier": "edge"
+    },
+    {
+      "display": "Metaplanet",
+      "tier": "edge"
+    },
+    {
+      "display": "BitMine Immersion",
+      "aliases": ["bitmine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arkham",
+      "aliases": ["arkham intelligence"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dexscreener",
+      "aliases": ["dex screener"],
+      "tier": "edge"
+    },
+    {
+      "display": "DefiLlama",
+      "aliases": ["defi llama"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tornado Cash",
+      "tier": "edge"
+    },
+    {
+      "display": "Samourai Wallet",
+      "aliases": ["samourai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bitcoin Magazine",
+      "tier": "edge"
+    },
+    {
+      "display": "Decrypt",
+      "tier": "edge"
+    },
+    {
+      "display": "CertiK",
+      "tier": "edge"
+    },
+    {
+      "display": "Slush Pool",
+      "aliases": ["braiins", "braiins pool"],
+      "tier": "edge"
+    },
+    {
+      "display": "EigenLayer",
+      "aliases": ["eigen labs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Synthetix",
+      "tier": "edge"
+    },
+    {
+      "display": "Yearn",
+      "aliases": ["yearn finance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ethena",
+      "tier": "edge"
+    },
+    {
+      "display": "Pendle",
+      "tier": "edge"
+    },
+    {
+      "display": "Axie Infinity",
+      "aliases": ["axie"],
+      "tier": "edge"
+    },
+    {
+      "display": "SoFi",
+      "tier": "edge"
+    },
+    {
+      "display": "Interactive Brokers",
+      "aliases": ["ibkr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trade Republic",
+      "tier": "edge"
+    },
+    {
+      "display": "Bitfury",
+      "tier": "edge"
+    },
+    {
+      "display": "Block.one",
+      "aliases": ["blockone"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ethereum Foundation",
+      "tier": "edge"
+    },
+    {
+      "display": "Cardano Foundation",
+      "tier": "edge"
+    },
+    {
+      "display": "Coin Cloud",
+      "tier": "edge"
+    },
+    {
+      "display": "CoinFlip",
+      "aliases": ["coin flip"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "LBank",
+    "Bitcoin Depot",
+    "TronLink|tron link",
+    "Ronin Wallet|ronin",
+    "CoinEx|coin ex",
+    "BingX|bing x",
+    "BitMart|bit mart",
+    "Phemex",
+    "WhiteBIT|white bit",
+    "XT.com|xt",
+    "AscendEX|bitmax",
+    "Toobit",
+    "Bitrue",
+    "ProBit|probit global",
+    "Coinw|coin w",
+    "DigiFinex",
+    "BigONE|big one",
+    "Zaif",
+    "Liquid|quoine",
+    "BTCC|btc china",
+    "Coinsquare",
+    "Newton",
+    "Bitbuy|bit buy",
+    "NDAX",
+    "Shakepay|shake pay",
+    "CoinSmart",
+    "Mercado Bitcoin",
+    "Foxbit",
+    "Buenbit",
+    "Ripio",
+    "Lemon|lemon cash",
+    "Belo",
+    "Bitkub",
+    "Indodax",
+    "Tokocrypto",
+    "Coins.ph|coins ph",
+    "PDAX",
+    "Coinhako",
+    "ZebPay|zeb pay",
+    "CoinSwitch|coin switch|coinswitch kuber",
+    "Mudrex",
+    "Giottus",
+    "Rain",
+    "BitOasis|bit oasis",
+    "Coinmama|coin mama",
+    "Changelly",
+    "ChangeNOW|change now",
+    "SimpleSwap|simple swap",
+    "Bisq",
+    "Hodl Hodl",
+    "Bitrefill",
+    "Purse.io|purse",
+    "CoinCorner|coin corner",
+    "Relai",
+    "Pocket Bitcoin",
+    "21Shares|21 shares",
+    "CoinShares|coin shares",
+    "Bitfarms",
+    "TeraWulf|tera wulf",
+    "Cipher Mining|cipher",
+    "HIVE Digital|hive",
+    "Bitdeer",
+    "BlockTower",
+    "Amber Group|amber",
+    "Cumberland",
+    "B2C2",
+    "GSR",
+    "Jump Crypto",
+    "Elliptic",
+    "TRM Labs|trm",
+    "CipherTrace",
+    "Nansen",
+    "Glassnode",
+    "Messari",
+    "Dune|dune analytics",
+    "Alchemy",
+    "Infura",
+    "Solana Labs",
+    "Polygon Labs",
+    "Dapper Labs",
+    "Animoca Brands|animoca",
+    "Sky Mavis",
+    "Blur",
+    "Rarible",
+    "GMX",
+    "Balancer",
+    "Orca",
+    "Aerodrome",
+    "ThorSwap|thorchain",
+    "Compass Mining",
+    "Butterfly Labs",
+    "BitInstant",
+    "Bitcoinica",
+    "Cobo",
+    "imToken|im token",
+    "TokenPocket|token pocket",
+    "OneKey|one key",
+    "Ellipal",
+    "NGRAVE",
+    "Tangem",
+    "BitBox|shift crypto",
+    "Foundation Devices|passport wallet",
+    "Jaxx",
+    "Mycelium",
+    "Armory",
+    "Breadwallet|brd",
+    "Edge",
+    "Guarda",
+    "Coinomi",
+    "Zengo",
+    "Math Wallet",
+    "Braavos",
+    "Temple",
+    "Yoroi",
+    "Daedalus",
+    "Nami",
+    "Lace",
+    "Unisat",
+    "Leather|hiro wallet",
+    "Xverse",
+    "Muun",
+    "Phoenix",
+    "Wallet of Satoshi",
+    "Zeus",
+    "Copper",
+    "Komainu",
+    "Zodia",
+    "Hex Trust",
+    "BitOoda",
+    "Prime Trust",
+    "Silvergate",
+    "Anchor",
+    "Vauld",
+    "Hodlnaut",
+    "Babel Finance",
+    "Salt|salt lending",
+    "Unchained|unchained capital",
+    "Ledn",
+    "YouHodler|you hodler",
+    "Uphold",
+    "Wirex",
+    "Nuri|bitwala",
+    "Figure",
+    "Securitize",
+    "NYDIG",
+    "EDX Markets|edx",
+    "ErisX",
+    "LedgerX",
+    "Bitnomial",
+    "Coinfloor",
+    "CoinMetro|coin metro",
+    "Bit2Me",
+    "Bitonic",
+    "BL3P",
+    "The Rock Trading",
+    "Young Platform",
+    "Zonda|bitbay",
+    "Kanga",
+    "CoinField",
+    "AAX",
+    "Hotbit",
+    "Cobinhood",
+    "Coinexchange",
+    "Yobit|yo bit",
+    "HitBTC|hit btc",
+    "EtherDelta|ether delta",
+    "IDEX",
+    "Kyber|kyberswap",
+    "0x|zero x",
+    "Loopring",
+    "Genesis Mining",
+    "Argo Blockchain|argo",
+    "Northern Data",
+    "SharpLink|sharplink gaming",
+    "Bitcoin Suisse",
+    "Sygnum",
+    "AMINA Bank|amina|seba|seba bank",
+    "MicroBT|whatsminer",
+    "Ebang",
+    "KnCMiner|knc",
+    "ViaBTC",
+    "Luxor",
+    "Poolin",
+    "BTC.com",
+    "Koinly",
+    "CoinTracker|coin tracker",
+    "CoinLedger",
+    "OpenZeppelin",
+    "LayerZero|layerzero labs",
+    "Ava Labs",
+    "Offchain Labs|arbitrum",
+    "Dfinity",
+    "Parity Technologies|parity",
+    "Protocol Labs",
+    "Mysten Labs",
+    "Aptos Labs",
+    "Input Output|iohk|iog",
+    "R3",
+    "Paradigm",
+    "Polychain|polychain capital",
+    "Multicoin Capital|multicoin",
+    "a16z Crypto|a16z|andreessen horowitz",
+    "Osmosis",
+    "Meteora",
+    "Drift",
+    "Lighter",
+    "Aster",
+    "Morpho",
+    "Frax|frax finance",
+    "Ramp|ramp network",
+    "Transak",
+    "Cryptsy",
+    "Mintpal",
+    "FalconX|falcon x",
+    "Hidden Road",
+    "Talos",
+    "Flowdesk",
+    "Keyrock",
+    "Matrixport",
+    "HashKey",
+    "OSL",
+    "Bitazza",
+    "GOPAX",
+    "Bitbank",
+    "Rakuten Wallet",
+    "SBI VC Trade|sbi",
+    "Coin Metrics",
+    "DEXTools",
+    "Blockworks",
+    "Fold",
+    "Lolli",
+    "Frontier Wallet",
+    "Nifty Gateway",
+    "SuperRare",
+    "LooksRare",
+    "Paymium",
+    "Bitwage",
+    "Coinstar",
+    "OpenNode",
+    "Lightning Labs",
+    "Casa|casa wallet",
+    "Specter",
+    "Nunchuk",
+    "Green Wallet|blockstream green",
+    "Aqua Wallet",
+    "Rocket Pool",
+    "Maple Finance|maple",
+    "Zapper",
+    "Zerion",
+    "DeBank",
+    "Bitcoin IRA",
+    "Cred",
+    "Zipmex",
+    "Thodex",
+    "Africrypt",
+    "Mirror Trading International|mti",
+    "Bitclub Network|bitclub",
+    "HashFlare|hash flare",
+    "Coinlist|coin list",
+    "Kinesis",
+    "Blockfolio",
+    "CoinStats|coin stats",
+    "Delta",
+    "CoinTracking",
+    "Ondo Finance|ondo",
+    "Eligius",
+    "GHash.IO|ghash|ghash io",
+    "Taho|tally ho",
+    "Bitski",
+    "Enkrypt",
+    "Talisman",
+    "Subwallet",
+    "Pera Wallet|pera",
+    "Petra Wallet",
+    "Suiet",
+    "Slush|sui wallet",
+    "WOO X|woo",
+    "Biconomy",
+    "Pionex",
+    "Bitunix",
+    "WEEX",
+    "Blofin",
+    "Coinstore",
+    "Deepcoin",
+    "Coinsbit",
+    "Tapbit",
+    "Bitexen",
+    "Icrypex",
+    "CoinTR",
+    "Bitlo",
+    "Bitci",
+    "Wallex",
+    "Exir",
+    "Coinhouse",
+    "SatoshiTango",
+    "Bitcoin Well",
+    "Bull Bitcoin",
+    "Coinberry",
+    "Netcoins",
+    "Wealthsimple|wealth simple"
+  ],
+  "ambiguous": [],
+  "notes": "Open list from editors' knowledge; tiers follow fame. Coins and chains are left to other prompts; DEXs count as exchanges. Fat Tail sources: https://blog.blockstream.com/en-announcing-blockstream-satellite/ and https://www.satellitetoday.com/newspace/2017/08/16/blockstream-unveils-bitcoin-broadcast-service-space/ Near-neighbour warnings are distinct real firms whose exact forms all match."
+}

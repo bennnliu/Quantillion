@@ -1,0 +1,1165 @@
+{
+  "id": "bond-term",
+  "slot": 4,
+  "text": "Name a term from the bond market.",
+  "label": "Bond market term",
+  "category": "Bonds",
+  "scope": "Bond features, types, yields, risks, ratings, trades and market slang all count.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": ["bond", "bonds"]
+  },
+  "sources": [
+    "https://www.schwab.com/fixed-income/glossary",
+    "https://fidelity.com/glossary/fixed-income",
+    "https://en.wikipedia.org/wiki/Coupon_(finance)"
+  ],
+  "answers": [
+    {
+      "display": "Yield",
+      "aliases": ["bond yield", "yields", "interest yield"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Coupon",
+      "aliases": ["coupon rate", "coupon payment", "bond coupon"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Maturity",
+      "aliases": [
+        "maturity date",
+        "date of maturity",
+        "bond maturity",
+        "term to maturity",
+        "time to maturity",
+        "years to maturity",
+        "tenor",
+        "term"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Interest rate",
+      "aliases": ["interest", "rates", "interest payment", "rate"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Default",
+      "aliases": ["defaulting", "bond default", "defaulted", "defaults"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Treasury",
+      "aliases": [
+        "treasuries",
+        "treasury bond",
+        "t-bond",
+        "treasury bonds",
+        "us treasury",
+        "ust",
+        "government securities"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Junk bond",
+      "aliases": ["junk", "high yield", "high yield bond", "hy", "speculative grade"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Credit rating",
+      "aliases": ["rating", "bond rating", "ratings", "credit score"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Duration",
+      "aliases": ["bond duration"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Yield curve",
+      "aliases": ["curve", "term structure", "term structure of interest rates"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Yield to maturity",
+      "aliases": ["ytm", "redemption yield", "gross redemption yield"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Convexity",
+      "aliases": ["bond convexity"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Federal Reserve",
+      "aliases": ["fed", "the fed", "central bank"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bond",
+      "aliases": ["bonds"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IOU",
+      "aliases": ["i owe you"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Principal",
+      "aliases": ["principal amount"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Face value",
+      "aliases": ["par value", "par", "nominal value", "nominal", "face amount", "face", "at par"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Government bond",
+      "aliases": [
+        "govt bond",
+        "sovereign bond",
+        "govvies",
+        "sovereign",
+        "sovereign debt",
+        "government debt",
+        "government",
+        "govt"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Corporate bond",
+      "aliases": ["corporate", "corporates", "corporate debt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Municipal bond",
+      "aliases": ["muni", "munis", "municipal", "muni bond"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Investment grade",
+      "aliases": ["ig", "investment grade bond"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AAA",
+      "aliases": ["triple a", "aaa rating", "aaa rated", "aaa bond"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Issuer",
+      "aliases": ["bond issuer", "borrower"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bondholder",
+      "aliases": ["lender", "creditor", "bond investor", "investor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Callable bond",
+      "aliases": ["callable", "call provision", "call feature", "call option", "redeemable bond", "call"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zero-coupon bond",
+      "aliases": ["zero coupon", "zero", "zeros", "zeroes", "zcb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Convertible bond",
+      "aliases": ["convertible", "convert", "converts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Treasury bill",
+      "aliases": ["t-bill", "bills", "treasury bills", "bill"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Treasury note",
+      "aliases": ["t-note", "treasury notes", "note", "notes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Inverted yield curve",
+      "aliases": ["inversion", "yield curve inversion", "curve inversion", "inverted curve", "inverted"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit spread",
+      "aliases": ["spread", "yield spread", "bond spread", "spreads", "corporate spread"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Basis point",
+      "aliases": ["bp", "bps", "bips", "basis points"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fixed income",
+      "aliases": ["fixed income security", "fixed interest", "income"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit risk",
+      "aliases": ["default risk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Interest rate risk",
+      "aliases": ["rate risk", "duration risk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Current yield",
+      "aliases": ["running yield", "flat yield", "income yield"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Discount",
+      "aliases": ["discount bond", "below par", "trading at a discount"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Premium",
+      "aliases": ["above par", "trading at a premium", "bond premium"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Collateral",
+      "aliases": ["collateralized", "collateralised"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gilt",
+      "aliases": ["gilts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bund",
+      "aliases": ["bunds", "german bund"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Accrued interest",
+      "aliases": ["accrued", "interest accrued"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Price",
+      "aliases": ["bond price", "bond prices"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Auction",
+      "aliases": ["bond auction", "treasury auction"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Inflation-linked bond",
+      "aliases": [
+        "tips",
+        "inflation-linked",
+        "linker",
+        "linkers",
+        "index-linked",
+        "index-linked gilt",
+        "inflation protected"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Inflation risk",
+      "aliases": ["inflation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bond fund",
+      "aliases": ["bond etf", "bond mutual fund"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Debt",
+      "aliases": ["bonded debt", "debt security", "debt securities", "debt instrument"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Loan",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fixed rate",
+      "aliases": ["fixed rate bond", "fixed coupon", "fixed"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Green bond",
+      "aliases": ["green"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Savings bond",
+      "aliases": ["savings bonds", "us savings bond", "series i bond", "i bond", "ee bond"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BBB",
+      "aliases": ["triple b", "bbb rated", "baa", "bbb rating"],
+      "tier": "edge"
+    },
+    {
+      "display": "AA",
+      "aliases": ["double a", "aa rated", "aa rating"],
+      "tier": "edge"
+    },
+    {
+      "display": "Two-year",
+      "aliases": ["2-year", "2 year treasury", "2yr", "2 year note"],
+      "tier": "edge"
+    },
+    {
+      "display": "Five-year",
+      "aliases": ["5-year", "5 year treasury", "5yr", "5 year note"],
+      "tier": "edge"
+    },
+    {
+      "display": "Semi-annual coupon",
+      "aliases": ["semiannual"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bid-ask spread",
+      "aliases": ["bid-offer spread"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bid",
+      "aliases": ["bid price"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ask",
+      "aliases": ["offer", "ask price", "asked price"],
+      "tier": "edge"
+    },
+    {
+      "display": "Secured bond",
+      "aliases": ["secured", "secured debt"],
+      "tier": "edge"
+    },
+    {
+      "display": "SOFR",
+      "aliases": ["secured overnight financing rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "LIBOR",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fannie Mae",
+      "aliases": ["fnma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Freddie Mac",
+      "aliases": ["fhlmc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ginnie Mae",
+      "aliases": ["gnma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Call date",
+      "aliases": ["first call date", "next call date"],
+      "tier": "edge"
+    },
+    {
+      "display": "Call price",
+      "aliases": ["call premium", "redemption price"],
+      "tier": "edge"
+    },
+    {
+      "display": "Discount rate",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Present value",
+      "aliases": ["pv", "net present value", "discounted cash flow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sustainability bond",
+      "aliases": ["sustainable bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leverage",
+      "aliases": ["leveraged"],
+      "tier": "edge"
+    },
+    {
+      "display": "Normal yield curve",
+      "aliases": ["upward sloping yield curve", "positive yield curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit",
+      "aliases": ["creditworthiness", "credit quality"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hedge",
+      "aliases": ["hedging"],
+      "tier": "edge"
+    },
+    {
+      "display": "Certificate of deposit",
+      "aliases": ["cd", "cds of deposit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coverage ratio",
+      "aliases": ["interest coverage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Floating-rate note",
+      "aliases": ["floater", "frn", "floating rate", "floating", "floating rate bond", "variable rate bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Subordinated debt",
+      "aliases": ["subordinated", "junior debt", "sub debt", "junior", "subordinated bond", "subordination"],
+      "tier": "edge"
+    },
+    {
+      "display": "Senior debt",
+      "aliases": ["senior", "senior bond", "seniority", "senior unsecured"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unsecured bond",
+      "aliases": ["unsecured"],
+      "tier": "edge"
+    },
+    {
+      "display": "Debenture",
+      "aliases": ["debentures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indenture",
+      "aliases": ["bond indenture", "trust indenture", "trust deed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Covenant",
+      "aliases": ["bond covenant", "covenants", "debt covenant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fallen angel",
+      "aliases": ["fallen angels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rising star",
+      "aliases": ["rising stars"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bond vigilantes",
+      "aliases": ["vigilante", "vigilantes", "bond vigilante"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yield to call",
+      "aliases": ["ytc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yield to worst",
+      "aliases": ["ytw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sinking fund",
+      "aliases": ["sinker", "sinking fund provision"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bond ladder",
+      "aliases": ["laddering", "ladder", "bond laddering"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bearer bond",
+      "aliases": ["bearer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Registered bond",
+      "aliases": ["registered"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eurobond",
+      "aliases": ["eurobonds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit default swap",
+      "aliases": ["cds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Refinancing",
+      "aliases": ["refunding", "refinance", "refi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reinvestment risk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Redemption",
+      "aliases": ["redeem", "early redemption"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clean price",
+      "aliases": ["clean", "flat price"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dirty price",
+      "aliases": ["dirty", "full price", "invoice price"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mortgage-backed security",
+      "aliases": ["mbs", "mortgage backed securities"],
+      "tier": "edge"
+    },
+    {
+      "display": "Asset-backed security",
+      "aliases": ["abs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Puttable bond",
+      "aliases": ["putable", "puttable", "put bond", "put provision", "putable bond", "put"],
+      "tier": "edge"
+    },
+    {
+      "display": "Perpetual bond",
+      "aliases": ["perpetual", "perp", "perpetuity", "consol", "consols"],
+      "tier": "edge"
+    },
+    {
+      "display": "Primary market",
+      "aliases": ["new issue", "new issue market", "primary"],
+      "tier": "edge"
+    },
+    {
+      "display": "Secondary market",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rating agency",
+      "aliases": ["credit rating agency", "ratings agency"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moody's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Standard & Poor's",
+      "aliases": ["s&p", "s&p global", "s&p global ratings", "s and p"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fitch",
+      "aliases": ["fitch ratings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Downgrade",
+      "aliases": ["rating downgrade", "downgraded"],
+      "tier": "edge"
+    },
+    {
+      "display": "Upgrade",
+      "aliases": ["rating upgrade", "upgraded"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quantitative easing",
+      "aliases": ["qe", "bond buying", "bond buying programme"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quantitative tightening",
+      "aliases": ["qt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tax-exempt",
+      "aliases": ["tax free", "tax exempt bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "On-the-run",
+      "aliases": ["on the run treasury"],
+      "tier": "edge"
+    },
+    {
+      "display": "Repo",
+      "aliases": ["repurchase agreement", "repo market"],
+      "tier": "edge"
+    },
+    {
+      "display": "Haircut",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Modified duration",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Macaulay duration",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Real yield",
+      "aliases": ["real interest rate", "real rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Risk-free rate",
+      "aliases": ["risk free"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bond market",
+      "aliases": ["debt market", "credit market", "bond trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Underwriter",
+      "aliases": ["underwriting", "bookrunner", "lead manager"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bond trader",
+      "aliases": ["bond dealer", "primary dealer", "dealer", "broker", "bond broker", "trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liquidity risk",
+      "aliases": ["liquidity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Call risk",
+      "tier": "edge"
+    },
+    {
+      "display": "Flight to quality",
+      "aliases": ["flight to safety", "safe haven"],
+      "tier": "edge"
+    },
+    {
+      "display": "Taper tantrum",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Distressed debt",
+      "aliases": ["distressed", "distressed bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Restructuring",
+      "aliases": ["debt restructuring"],
+      "tier": "edge"
+    },
+    {
+      "display": "Agency bond",
+      "aliases": ["agency", "agencies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Catastrophe bond",
+      "aliases": ["cat bond", "catastrophe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Covered bond",
+      "aliases": ["pfandbrief", "covered"],
+      "tier": "edge"
+    },
+    {
+      "display": "CoCo",
+      "aliases": ["contingent convertible", "coco bond", "at1", "additional tier 1"],
+      "tier": "edge"
+    },
+    {
+      "display": "War bond",
+      "aliases": ["liberty bond", "war bonds"],
+      "tier": "edge"
+    },
+    {
+      "display": "General obligation bond",
+      "aliases": ["go bond", "general obligation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Revenue bond",
+      "aliases": ["revenue"],
+      "tier": "edge"
+    },
+    {
+      "display": "Benchmark",
+      "aliases": ["benchmark bond", "benchmark yield"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ten-year",
+      "aliases": ["10-year", "10 year treasury", "10y", "ten year treasury", "10 year yield", "10yr", "tens"],
+      "tier": "edge"
+    },
+    {
+      "display": "Long bond",
+      "aliases": ["30-year", "30 year treasury", "thirty year", "30y", "30yr", "30 year bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bond future",
+      "aliases": ["treasury futures", "bond futures", "futures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Samurai bond",
+      "aliases": ["samurai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yankee bond",
+      "aliases": ["yankee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Panda bond",
+      "aliases": ["panda"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bowie bond",
+      "aliases": ["celebrity bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "JGB",
+      "aliases": ["japanese government bond", "jgbs"],
+      "tier": "edge"
+    },
+    {
+      "display": "BTP",
+      "aliases": ["btps"],
+      "tier": "edge"
+    },
+    {
+      "display": "OAT",
+      "aliases": ["oats"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brady bond",
+      "aliases": ["brady"],
+      "tier": "edge"
+    },
+    {
+      "display": "Debt ceiling",
+      "aliases": ["debt limit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Preferred stock",
+      "aliases": ["hybrid", "hybrid security", "hybrid bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commercial paper",
+      "aliases": ["cp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Risk premium",
+      "aliases": ["credit risk premium", "default premium"],
+      "tier": "edge"
+    },
+    {
+      "display": "Negative yield",
+      "aliases": ["negative yielding debt", "negative yielding bond", "negative yields"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sovereign default",
+      "aliases": ["sovereign risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prepayment risk",
+      "aliases": ["prepayment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Return",
+      "aliases": ["rate of return", "roi", "return on investment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hold to maturity",
+      "aliases": ["held to maturity", "buy and hold"],
+      "tier": "edge"
+    },
+    {
+      "display": "Repayment",
+      "aliases": ["principal repayment", "repay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Borrowing",
+      "aliases": ["borrow", "lending", "lend"],
+      "tier": "edge"
+    },
+    {
+      "display": "Capital gain",
+      "aliases": ["capital gains", "capital gains tax"],
+      "tier": "edge"
+    },
+    {
+      "display": "Capital loss",
+      "aliases": ["capital losses"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rate cut",
+      "aliases": ["rate cuts", "interest rate cut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rate hike",
+      "aliases": ["rate hikes", "interest rate hike"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monetary policy",
+      "aliases": ["fomc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Money market",
+      "aliases": ["money market fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Long-term bond",
+      "aliases": ["long term", "long-dated bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Short-term bond",
+      "aliases": ["short term", "short-dated bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Single A",
+      "aliases": ["a rated"],
+      "tier": "edge"
+    },
+    {
+      "display": "BB",
+      "aliases": ["double b", "bb rated", "bb rating"],
+      "tier": "edge"
+    },
+    {
+      "display": "CCC",
+      "aliases": ["triple c", "ccc rated", "ccc rating"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inverse relationship",
+      "aliases": ["inverse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bond certificate",
+      "aliases": ["certificate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sell-off",
+      "aliases": ["bond selloff", "selloff"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rally",
+      "aliases": ["bond rally"],
+      "tier": "edge"
+    },
+    {
+      "display": "Talon",
+      "aliases": ["bond talon"],
+      "tier": "fattail",
+      "fact": "When a paper bond ran out of coupons, its owner tore off the talon and swapped it for a fresh sheet of them."
+    }
+  ],
+  "tail": [
+    "Medium-term note|mtn",
+    "Weighted average life|average life|wal",
+    "Extension risk",
+    "Trading flat|flat trading",
+    "Phantom income|phantom interest",
+    "Maturity wall|wall of maturities",
+    "Rollover risk|rollover",
+    "Widowmaker trade|widow maker",
+    "Supranational bond|supranational|supras|world bank bond",
+    "Leveraged loan|syndicated loan|leveraged loans",
+    "Letter of credit",
+    "Investor put|death put|survivor's option",
+    "Escrowed to maturity|escrowed bond|etm",
+    "Loan participation note",
+    "Humped yield curve|humped curve|hump",
+    "Parallel shift",
+    "Duration times spread|dts",
+    "Interest rate swap|irs",
+    "Tender offer|bond buyback|debt buyback",
+    "Off-the-run|off the run treasury",
+    "Cheapest to deliver|ctd",
+    "Conversion factor",
+    "Z-spread|zero volatility spread",
+    "Option-adjusted spread|oas",
+    "G-spread|nominal spread",
+    "I-spread|interpolated spread",
+    "Asset swap spread|asw|asset swap",
+    "TED spread|ted",
+    "Swap spread",
+    "DV01|pv01|dollar value of a basis point|price value of a basis point|pvbp|bpv",
+    "Key rate duration|partial duration",
+    "Effective duration",
+    "Spread duration",
+    "Dollar duration",
+    "Negative convexity",
+    "Pull to par|roll to par",
+    "Roll-down|roll down the curve|riding the yield curve|riding the curve|roll down return",
+    "Bull steepener|bull steepening",
+    "Bear steepener|bear steepening",
+    "Bull flattener|bull flattening",
+    "Bear flattener|bear flattening",
+    "Steepener|steepening|steep curve|curve steepener|steep",
+    "Flattener|flattening|flat curve|flat yield curve|curve flattener",
+    "Butterfly trade|butterfly|yield curve butterfly",
+    "Barbell|barbell strategy|bond barbell",
+    "Bullet|bullet bond|bullet strategy|bullet maturity",
+    "Immunisation|immunization|portfolio immunization",
+    "When-issued|wi|when issued trading",
+    "Bid-to-cover ratio|bid to cover|btc ratio|cover ratio",
+    "Auction tail",
+    "Stop-out yield|high yield at auction|stop out rate",
+    "Dutch auction|single price auction",
+    "Competitive bid|competitive bidding|competitive tender",
+    "Non-competitive bid|noncompetitive tender",
+    "Reopening|tap issue|tap|reopened",
+    "Tranche|tranches",
+    "Strips|treasury strips|strip bond|stripping|coupon stripping|stripped bond|stripped",
+    "Coupon clipping|clipping coupons|coupon clipper|clip coupons",
+    "Make-whole call|make whole",
+    "Call protection|non-call|non-call period|noncallable",
+    "Bond insurance|monoline|monoline insurer|insured bond",
+    "Credit enhancement",
+    "Recovery rate|recovery",
+    "Loss given default|lgd",
+    "Probability of default|pd",
+    "Cross-default|cross default clause",
+    "Negative pledge|negative pledge clause",
+    "Pari passu",
+    "Collective action clause|cac",
+    "Technical default",
+    "Selective default",
+    "Grace period",
+    "Event of default|default event",
+    "Payment in kind|pik|pik bond|pik note|toggle note",
+    "Step-up bond|step up|step up coupon",
+    "Pre-refunded bond|prerefunded|advance refunding",
+    "Defeasance|defeased",
+    "Bond trustee|trustee",
+    "Bond counsel",
+    "Official statement|bond prospectus|prospectus|offering memorandum",
+    "Rule 144A|144a",
+    "CUSIP|cusip number",
+    "ISIN",
+    "Day count|day count convention|30/360|actual/actual|act/act|act/360",
+    "Coupon date|payment date|interest payment date",
+    "Record date",
+    "Settlement date|settlement|t+1",
+    "Amortising bond|amortizing|amortization|amortisation|amortizing bond|amortising",
+    "Accretion|accreted value|accretion of discount",
+    "Original issue discount|oid",
+    "Market discount",
+    "Bond equivalent yield|bey",
+    "Taxable equivalent yield|tax equivalent yield|tey",
+    "Nominal yield",
+    "Breakeven inflation rate|breakeven|breakeven rate|breakevens|break even inflation",
+    "Term premium|maturity premium",
+    "Forward rate|forward",
+    "Spot rate|spot curve|zero curve|spot",
+    "Par curve|par yield|par yield curve",
+    "Bootstrapping",
+    "Yield curve control|ycc",
+    "Operation Twist|twist",
+    "Greenspan's conundrum|greenspan conundrum|bond conundrum|conundrum",
+    "Special repo|on special|special|specialness",
+    "Reverse repo|reverse repurchase agreement|rrp",
+    "Fails to deliver|settlement fail|fail to deliver",
+    "Basis trade|treasury basis trade|cash futures basis|basis",
+    "Carry|carry and roll|carry trade|bond carry",
+    "Rich|rich bond|trading rich",
+    "Cheap|cheap bond|trading cheap",
+    "Crossover credit|crossover|split rating|split rated",
+    "Private placement|privately placed bond",
+    "Shelf registration",
+    "Syndicate|syndication|syndicated",
+    "Greenium|green premium",
+    "Masala bond|masala",
+    "Bulldog bond|bulldog",
+    "Kangaroo bond|kangaroo",
+    "Maple bond|maple",
+    "Dim sum bond|dim sum",
+    "Uridashi|uridashi bond",
+    "Century bond|100 year bond|century",
+    "Baby bond|baby",
+    "Serial bond|serial",
+    "Term bond",
+    "Build America Bond|bab|build america bonds",
+    "Bond anticipation note|ban",
+    "Tax anticipation note|tan",
+    "Warrant bond|bond with warrants|cum warrant",
+    "Exchangeable bond|exchangeable",
+    "Extendible bond|extendable bond|extendible",
+    "Dual currency bond|dual currency",
+    "Inverse floater",
+    "Structured note",
+    "Collateralised debt obligation|cdo|collateralized debt obligation",
+    "Collateralised loan obligation|clo|collateralized loan obligation",
+    "Sukuk|islamic bond",
+    "Bobl|bobls",
+    "Schatz|schatze",
+    "Bond index|bloomberg aggregate|the agg|agg|barclays aggregate|bond market index",
+    "MOVE index|bond vix",
+    "Bond king",
+    "Bond swap|bond swapping",
+    "Bond switch|debt exchange|exchange offer",
+    "Odd lot",
+    "Round lot",
+    "Matrix pricing",
+    "Evaluated price",
+    "TRACE",
+    "Holding period return|total return",
+    "Yield pickup|reach for yield|reaching for yield|search for yield",
+    "Coupon reset|reset date",
+    "Interest rate cap|cap",
+    "Interest rate floor|floor",
+    "Collar",
+    "Debt service|debt servicing|debt service coverage ratio|dscr",
+    "Deferred coupon bond|deferred interest bond|deferred interest",
+    "Mortgage bond|first mortgage bond",
+    "Equipment trust certificate|etc",
+    "Guaranteed bond|guaranteed",
+    "Conversion price|conversion premium",
+    "Conversion ratio",
+    "Issue price|offer price|offering price",
+    "Issue date|dated date|date of issue",
+    "Book-entry|book entry bond",
+    "Outright monetary transactions|omt",
+    "Spread product",
+    "Widening|spread widening|widen",
+    "Tightening|spread tightening|spread compression|tighten",
+    "Crowding out",
+    "Death spiral convertible|death spiral",
+    "Target maturity ETF|defined maturity etf|target maturity fund",
+    "Cum coupon|cum interest",
+    "Ex-coupon|ex interest",
+    "Credit watch|negative outlook|rating outlook|rating watch",
+    "Bond conversion|forced conversion",
+    "Tick|32nds|thirty-seconds|32nd",
+    "Handle",
+    "Portfolio trade|portfolio trading",
+    "All-in yield",
+    "Social bond",
+    "Tombstone|tombstone ad",
+    "Duration matching|cash flow matching|asset liability matching|liability matching",
+    "Bondholder committee|creditors committee|ad hoc group|creditor committee",
+    "Vulture fund|vulture investor|holdout creditor|holdout",
+    "B rating|single b|b rated",
+    "D rating|d rated",
+    "Taxable bond|taxable|tax",
+    "Lien|pledge",
+    "Euribor",
+    "SONIA",
+    "Bono|bonos|spanish government bond",
+    "Weighted average maturity|wam",
+    "Conditional prepayment rate|cpr",
+    "Collateralised mortgage obligation|cmo|collateralized mortgage obligation",
+    "Negative carry",
+    "Mezzanine debt|mezzanine",
+    "Tier 2 bond|tier 2|tier two",
+    "TLAC|total loss-absorbing capacity",
+    "Bail-in|bail-in bond",
+    "Blue bond",
+    "Transition bond",
+    "Pandemic bond",
+    "Climate bond",
+    "Schuldschein",
+    "TreasuryDirect",
+    "Matador bond|matador",
+    "Arirang bond|arirang",
+    "Formosa bond|formosa",
+    "Kauri bond|kauri",
+    "Duration gap",
+    "Dollar price|cash price",
+    "2s10s|twos tens|2s10s spread|2-10 spread",
+    "Yield to put|ytp",
+    "Credit event"
+  ],
+  "ambiguous": [
+    {
+      "text": "swap",
+      "answers": ["interest-rate-swap", "credit-default-swap", "bond-swap"]
+    }
+  ],
+  "notes": "Head ranked by how early a term appears in beginner glossaries. Common bond types count because beginners will name them. Opposites are separate answers (premium and discount, clean and dirty price, on and off the run). Fat tail sources: https://en.wikipedia.org/wiki/Coupon_(finance) and https://invezz.com/definitions/talon Near-neighbour warnings are accepted: each pair is two real answers, and an exact name always wins over a typo."
+}

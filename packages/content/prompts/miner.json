@@ -1,0 +1,1351 @@
+{
+  "id": "miner",
+  "slot": 2,
+  "text": "Name a mining or metals company.",
+  "label": "Mining or metals firm",
+  "category": "Materials",
+  "scope": "Miners, smelters, steel and aluminium makers, metal traders and royalty firms, past or present.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "mining",
+      "mines",
+      "minerals",
+      "metals",
+      "steel",
+      "resources",
+      "gold",
+      "group",
+      "holdings",
+      "corporation",
+      "company",
+      "{legal}"
+    ]
+  },
+  "sources": ["https://mining.com/top-50-biggest-mining-companies", "https://en.wikipedia.org/wiki/Poseidon_bubble"],
+  "answers": [
+    {
+      "display": "Rio Tinto",
+      "aliases": ["rio", "rtz", "rio tinto zinc"],
+      "tier": "consensus"
+    },
+    {
+      "display": "BHP",
+      "aliases": ["bhp billiton", "billiton", "broken hill proprietary"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Glencore",
+      "aliases": ["glencore xstrata"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Vale",
+      "aliases": ["cvrd"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Anglo American",
+      "aliases": ["anglo"],
+      "tier": "consensus"
+    },
+    {
+      "display": "De Beers",
+      "aliases": ["debeers"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Barrick",
+      "aliases": ["barrick gold", "abx"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Freeport-McMoRan",
+      "aliases": ["freeport", "fcx", "freeport mcmoran"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Newmont",
+      "aliases": ["nem"],
+      "tier": "crowded"
+    },
+    {
+      "display": "ArcelorMittal",
+      "aliases": ["arcelor mittal", "mittal", "arcelor", "mittal steel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tata Steel",
+      "aliases": ["tata"],
+      "tier": "offindex"
+    },
+    {
+      "display": "US Steel",
+      "aliases": ["united states steel", "uss", "u s steel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nucor",
+      "aliases": ["nue"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alcoa",
+      "tier": "offindex"
+    },
+    {
+      "display": "Rusal",
+      "tier": "offindex"
+    },
+    {
+      "display": "Nornickel",
+      "aliases": ["norilsk nickel", "norilsk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Codelco",
+      "tier": "offindex"
+    },
+    {
+      "display": "Antofagasta",
+      "tier": "offindex"
+    },
+    {
+      "display": "Teck",
+      "aliases": ["teck cominco", "cominco"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fortescue",
+      "aliases": ["fmg", "fortescue metals"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Agnico Eagle",
+      "aliases": ["agnico"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kinross",
+      "tier": "offindex"
+    },
+    {
+      "display": "AngloGold Ashanti",
+      "aliases": ["anglogold", "ashanti"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gold Fields",
+      "aliases": ["goldfields"],
+      "tier": "offindex"
+    },
+    {
+      "display": "First Quantum",
+      "tier": "offindex"
+    },
+    {
+      "display": "Southern Copper",
+      "tier": "offindex"
+    },
+    {
+      "display": "Zijin",
+      "tier": "offindex"
+    },
+    {
+      "display": "Lithium Americas",
+      "tier": "offindex"
+    },
+    {
+      "display": "Albemarle",
+      "aliases": ["alb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SQM",
+      "tier": "offindex"
+    },
+    {
+      "display": "Vedanta",
+      "aliases": ["sterlite"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polyus",
+      "tier": "offindex"
+    },
+    {
+      "display": "Xstrata",
+      "tier": "offindex"
+    },
+    {
+      "display": "Alrosa",
+      "tier": "offindex"
+    },
+    {
+      "display": "Baowu",
+      "aliases": ["baosteel", "china baowu"],
+      "tier": "offindex"
+    },
+    {
+      "display": "POSCO",
+      "tier": "offindex"
+    },
+    {
+      "display": "Nippon Steel",
+      "aliases": ["nippon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ThyssenKrupp",
+      "aliases": ["thyssen", "krupp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cleveland-Cliffs",
+      "aliases": ["cleveland cliffs", "cliffs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wheaton Precious Metals",
+      "aliases": ["wheaton", "silver wheaton"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Franco-Nevada",
+      "aliases": ["franco nevada"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lundin",
+      "aliases": ["lundin mining"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ivanhoe",
+      "aliases": ["ivanhoe mines"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kazatomprom",
+      "tier": "offindex"
+    },
+    {
+      "display": "Cameco",
+      "aliases": ["ccj"],
+      "tier": "offindex"
+    },
+    {
+      "display": "South32",
+      "aliases": ["south 32"],
+      "tier": "edge"
+    },
+    {
+      "display": "Newcrest",
+      "tier": "offindex"
+    },
+    {
+      "display": "Northern Star",
+      "tier": "edge"
+    },
+    {
+      "display": "Evolution",
+      "tier": "edge"
+    },
+    {
+      "display": "Lynas",
+      "aliases": ["lynas rare earths"],
+      "tier": "edge"
+    },
+    {
+      "display": "MP Materials",
+      "tier": "offindex"
+    },
+    {
+      "display": "Pilbara Minerals",
+      "aliases": ["pls", "pilgangoora"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mineral Resources",
+      "aliases": ["minres"],
+      "tier": "edge"
+    },
+    {
+      "display": "IGO",
+      "tier": "edge"
+    },
+    {
+      "display": "Iluka",
+      "tier": "edge"
+    },
+    {
+      "display": "Sibanye-Stillwater",
+      "aliases": ["sibanye", "stillwater"],
+      "tier": "edge"
+    },
+    {
+      "display": "Impala Platinum",
+      "aliases": ["implats", "impala"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anglo American Platinum",
+      "aliases": ["amplats", "valterra"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harmony",
+      "tier": "edge"
+    },
+    {
+      "display": "Kumba Iron Ore",
+      "aliases": ["kumba"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exxaro",
+      "tier": "edge"
+    },
+    {
+      "display": "Assore",
+      "tier": "edge"
+    },
+    {
+      "display": "African Rainbow Minerals",
+      "aliases": ["arm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Petra Diamonds",
+      "aliases": ["petra"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gem Diamonds",
+      "tier": "edge"
+    },
+    {
+      "display": "Endeavour",
+      "aliases": ["endeavour mining"],
+      "tier": "edge"
+    },
+    {
+      "display": "B2Gold",
+      "aliases": ["b2 gold"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yamana",
+      "tier": "edge"
+    },
+    {
+      "display": "Goldcorp",
+      "tier": "edge"
+    },
+    {
+      "display": "Randgold",
+      "tier": "edge"
+    },
+    {
+      "display": "Alamos",
+      "tier": "edge"
+    },
+    {
+      "display": "Pan American Silver",
+      "tier": "edge"
+    },
+    {
+      "display": "Hecla",
+      "tier": "edge"
+    },
+    {
+      "display": "Coeur",
+      "tier": "edge"
+    },
+    {
+      "display": "Fresnillo",
+      "tier": "edge"
+    },
+    {
+      "display": "Hochschild",
+      "tier": "edge"
+    },
+    {
+      "display": "Grupo Mexico",
+      "tier": "edge"
+    },
+    {
+      "display": "Penoles",
+      "aliases": ["industrias penoles"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buenaventura",
+      "tier": "edge"
+    },
+    {
+      "display": "CMOC",
+      "aliases": ["china molybdenum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shenhua",
+      "aliases": ["china shenhua"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ganfeng",
+      "tier": "edge"
+    },
+    {
+      "display": "Tianqi",
+      "tier": "edge"
+    },
+    {
+      "display": "Chalco",
+      "aliases": ["aluminium corporation of china", "chinalco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jiangxi Copper",
+      "tier": "edge"
+    },
+    {
+      "display": "MMG",
+      "tier": "edge"
+    },
+    {
+      "display": "Amman",
+      "tier": "edge"
+    },
+    {
+      "display": "Antam",
+      "aliases": ["aneka tambang"],
+      "tier": "edge"
+    },
+    {
+      "display": "Merdeka",
+      "tier": "edge"
+    },
+    {
+      "display": "KGHM",
+      "tier": "edge"
+    },
+    {
+      "display": "Boliden",
+      "tier": "edge"
+    },
+    {
+      "display": "LKAB",
+      "tier": "edge"
+    },
+    {
+      "display": "Norsk Hydro",
+      "aliases": ["hydro"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Century Aluminum",
+      "aliases": ["century"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kaiser Aluminum",
+      "aliases": ["kaiser"],
+      "tier": "edge"
+    },
+    {
+      "display": "Constellium",
+      "tier": "edge"
+    },
+    {
+      "display": "Novelis",
+      "tier": "edge"
+    },
+    {
+      "display": "Hindalco",
+      "tier": "edge"
+    },
+    {
+      "display": "Hindustan Zinc",
+      "tier": "edge"
+    },
+    {
+      "display": "Coal India",
+      "tier": "offindex"
+    },
+    {
+      "display": "NMDC",
+      "tier": "edge"
+    },
+    {
+      "display": "JSW Steel",
+      "aliases": ["jsw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jindal",
+      "aliases": ["jindal steel"],
+      "tier": "edge"
+    },
+    {
+      "display": "SAIL",
+      "aliases": ["steel authority of india"],
+      "tier": "edge"
+    },
+    {
+      "display": "Severstal",
+      "tier": "edge"
+    },
+    {
+      "display": "NLMK",
+      "tier": "edge"
+    },
+    {
+      "display": "MMK",
+      "aliases": ["magnitogorsk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Evraz",
+      "tier": "edge"
+    },
+    {
+      "display": "Metalloinvest",
+      "tier": "edge"
+    },
+    {
+      "display": "Navoi",
+      "aliases": ["nmmc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ma'aden",
+      "aliases": ["maaden"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peabody",
+      "tier": "offindex"
+    },
+    {
+      "display": "Arch",
+      "aliases": ["arch coal"],
+      "tier": "edge"
+    },
+    {
+      "display": "CONSOL",
+      "aliases": ["core natural resources"],
+      "tier": "edge"
+    },
+    {
+      "display": "Whitehaven",
+      "tier": "edge"
+    },
+    {
+      "display": "Yancoal",
+      "tier": "edge"
+    },
+    {
+      "display": "Adaro",
+      "tier": "edge"
+    },
+    {
+      "display": "Bumi",
+      "tier": "edge"
+    },
+    {
+      "display": "Sumitomo Metal Mining",
+      "aliases": ["sumitomo metal", "sumitomo"],
+      "tier": "edge"
+    },
+    {
+      "display": "JFE",
+      "tier": "edge"
+    },
+    {
+      "display": "Kobe Steel",
+      "aliases": ["kobelco", "kobe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyundai Steel",
+      "tier": "edge"
+    },
+    {
+      "display": "China Steel",
+      "tier": "edge"
+    },
+    {
+      "display": "Gerdau",
+      "tier": "edge"
+    },
+    {
+      "display": "CSN",
+      "tier": "edge"
+    },
+    {
+      "display": "Usiminas",
+      "tier": "edge"
+    },
+    {
+      "display": "Ternium",
+      "tier": "edge"
+    },
+    {
+      "display": "Steel Dynamics",
+      "tier": "edge"
+    },
+    {
+      "display": "Commercial Metals",
+      "aliases": ["cmc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Allegheny",
+      "aliases": ["ati"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carpenter",
+      "tier": "edge"
+    },
+    {
+      "display": "Reliance Steel",
+      "aliases": ["reliance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aurubis",
+      "tier": "edge"
+    },
+    {
+      "display": "Umicore",
+      "tier": "edge"
+    },
+    {
+      "display": "Nyrstar",
+      "tier": "edge"
+    },
+    {
+      "display": "Korea Zinc",
+      "tier": "edge"
+    },
+    {
+      "display": "Royal Gold",
+      "tier": "edge"
+    },
+    {
+      "display": "Sandstorm",
+      "tier": "edge"
+    },
+    {
+      "display": "Osisko",
+      "aliases": ["or royalties", "osisko gold royalties"],
+      "tier": "edge"
+    },
+    {
+      "display": "Triple Flag",
+      "tier": "edge"
+    },
+    {
+      "display": "Turquoise Hill",
+      "tier": "edge"
+    },
+    {
+      "display": "Sherritt",
+      "tier": "edge"
+    },
+    {
+      "display": "Inco",
+      "tier": "edge"
+    },
+    {
+      "display": "Falconbridge",
+      "tier": "edge"
+    },
+    {
+      "display": "Noranda",
+      "tier": "edge"
+    },
+    {
+      "display": "Alcan",
+      "aliases": ["rio tinto alcan"],
+      "tier": "edge"
+    },
+    {
+      "display": "British Steel",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bethlehem Steel",
+      "aliases": ["bethlehem"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Carnegie Steel",
+      "aliases": ["carnegie"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Poseidon",
+      "aliases": ["poseidon nickel", "poseidon nl"],
+      "tier": "fattail",
+      "fact": "Poseidon shares leapt from 80 cents to 280 Australian dollars in months after a 1969 nickel find."
+    },
+    {
+      "display": "Gencor",
+      "noFuzzy": true
+    },
+    {
+      "display": "Polymetal",
+      "aliases": ["solidcore"],
+      "tier": "edge"
+    },
+    {
+      "display": "Iamgold",
+      "tier": "edge"
+    },
+    {
+      "display": "Eldorado",
+      "tier": "edge"
+    },
+    {
+      "display": "Arcadium",
+      "aliases": ["livent", "allkem", "orocobre"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eramet",
+      "tier": "edge"
+    },
+    {
+      "display": "NexGen",
+      "tier": "edge"
+    },
+    {
+      "display": "Paladin",
+      "tier": "edge"
+    },
+    {
+      "display": "Orano",
+      "aliases": ["areva"],
+      "tier": "edge"
+    },
+    {
+      "display": "Northam",
+      "tier": "edge"
+    },
+    {
+      "display": "Lonmin",
+      "tier": "edge"
+    },
+    {
+      "display": "Voestalpine",
+      "aliases": ["voest"],
+      "tier": "edge"
+    },
+    {
+      "display": "Salzgitter",
+      "tier": "edge"
+    },
+    {
+      "display": "SSAB",
+      "tier": "edge"
+    },
+    {
+      "display": "Outokumpu",
+      "tier": "edge"
+    },
+    {
+      "display": "Liberty Steel",
+      "aliases": ["liberty", "gfg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Corus",
+      "tier": "edge"
+    },
+    {
+      "display": "AK Steel",
+      "aliases": ["ak"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shandong Gold",
+      "tier": "edge"
+    },
+    {
+      "display": "Tsingshan",
+      "tier": "edge"
+    },
+    {
+      "display": "Emirates Global Aluminium",
+      "aliases": ["ega"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marc Rich",
+      "tier": "edge"
+    },
+    {
+      "display": "Phelps Dodge",
+      "tier": "edge"
+    },
+    {
+      "display": "Anaconda",
+      "tier": "edge"
+    },
+    {
+      "display": "Asarco",
+      "tier": "edge"
+    },
+    {
+      "display": "Placer Dome",
+      "aliases": ["placer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Homestake",
+      "tier": "edge"
+    },
+    {
+      "display": "Western Mining Corporation",
+      "aliases": ["wmc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lonrho",
+      "tier": "edge"
+    },
+    {
+      "display": "Oxiana",
+      "aliases": ["oz minerals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reynolds",
+      "aliases": ["reynolds metals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mosaic",
+      "tier": "offindex"
+    },
+    {
+      "display": "Nutrien",
+      "aliases": ["potashcorp", "potash corporation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BlueScope",
+      "aliases": ["bluescope steel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trafigura",
+      "tier": "edge"
+    },
+    {
+      "display": "Hancock Prospecting",
+      "aliases": ["hancock", "roy hill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bre-X",
+      "aliases": ["brex"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Metals Company",
+      "aliases": ["tmc", "deepgreen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Uralkali",
+      "tier": "edge"
+    },
+    {
+      "display": "Belaruskali",
+      "tier": "edge"
+    },
+    {
+      "display": "K+S",
+      "aliases": ["k and s"],
+      "tier": "edge"
+    },
+    {
+      "display": "ICL",
+      "aliases": ["israel chemicals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Massey Energy",
+      "aliases": ["massey"],
+      "tier": "edge"
+    },
+    {
+      "display": "Murray Energy",
+      "aliases": ["murray"],
+      "tier": "edge"
+    },
+    {
+      "display": "National Coal Board",
+      "aliases": ["british coal", "ncb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Johnson Matthey",
+      "aliases": ["jm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heraeus",
+      "tier": "edge"
+    },
+    {
+      "display": "Arconic",
+      "tier": "edge"
+    },
+    {
+      "display": "Tenaris",
+      "tier": "edge"
+    },
+    {
+      "display": "Vallourec",
+      "tier": "edge"
+    },
+    {
+      "display": "Mannesmann",
+      "tier": "edge"
+    },
+    {
+      "display": "Gemfields",
+      "tier": "edge"
+    },
+    {
+      "display": "USA Rare Earth",
+      "tier": "edge"
+    },
+    {
+      "display": "KoBold Metals",
+      "aliases": ["kobold"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kirkland Lake",
+      "aliases": ["kirkland lake gold"],
+      "tier": "edge"
+    },
+    {
+      "display": "McEwen",
+      "aliases": ["mcewen mining"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hoa Phat",
+      "tier": "edge"
+    },
+    {
+      "display": "Krakatau Steel",
+      "aliases": ["krakatau"],
+      "tier": "edge"
+    },
+    {
+      "display": "Greatland Gold",
+      "aliases": ["greatland"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vulcan Materials",
+      "tier": "edge"
+    },
+    {
+      "display": "Martin Marietta",
+      "tier": "edge"
+    },
+    {
+      "display": "LTV",
+      "aliases": ["ltv steel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inland Steel",
+      "aliases": ["inland"],
+      "tier": "edge"
+    },
+    {
+      "display": "Metallgesellschaft",
+      "tier": "edge"
+    },
+    {
+      "display": "Engelhard",
+      "tier": "edge"
+    },
+    {
+      "display": "PAMP",
+      "tier": "edge"
+    },
+    {
+      "display": "Perth Mint",
+      "tier": "edge"
+    },
+    {
+      "display": "Cornish Lithium",
+      "tier": "edge"
+    },
+    {
+      "display": "Zimplats",
+      "tier": "edge"
+    },
+    {
+      "display": "Namdeb",
+      "tier": "edge"
+    },
+    {
+      "display": "Alliance Resource",
+      "aliases": ["alliance resource partners"],
+      "tier": "edge"
+    },
+    {
+      "display": "Compass Minerals",
+      "aliases": ["compass"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Ero Copper",
+    "Capstone|capstone copper",
+    "Hudbay",
+    "Taseko",
+    "Copper Mountain",
+    "Sandfire",
+    "29Metals|29 metals",
+    "Nevada Copper",
+    "Solaris",
+    "Filo",
+    "NGEx",
+    "Los Andes",
+    "Zambia Consolidated Copper Mines|zccm",
+    "Konkola|kcm",
+    "Mopani",
+    "Gecamines",
+    "ENRC|eurasian resources group|erg",
+    "Kazzinc",
+    "Kazakhmys|kaz minerals",
+    "UMMC",
+    "Petropavlovsk",
+    "Nordgold",
+    "Highland Gold",
+    "Centamin",
+    "Resolute",
+    "Perseus",
+    "West African Resources",
+    "Fortuna|fortuna silver",
+    "First Majestic",
+    "Endeavour Silver",
+    "MAG Silver",
+    "SilverCrest",
+    "Aya",
+    "Gatos Silver",
+    "Americas Gold and Silver",
+    "Hycroft",
+    "Equinox",
+    "Calibre",
+    "SSR Mining|ssr|silver standard",
+    "Centerra",
+    "OceanaGold|oceana",
+    "New Gold",
+    "Torex",
+    "Lundin Gold",
+    "Dundee Precious Metals|dpm",
+    "K92",
+    "Orla",
+    "Skeena",
+    "Seabridge",
+    "NovaGold|nova gold",
+    "Perpetua",
+    "St Barbara",
+    "Regis",
+    "Ramelius",
+    "Westgold",
+    "Gold Road",
+    "Silver Lake",
+    "Bellevue",
+    "De Grey",
+    "Emerald",
+    "Vulcan",
+    "Liontown",
+    "Core Lithium",
+    "Sayona",
+    "Piedmont",
+    "Sigma Lithium",
+    "Standard Lithium",
+    "Syrah",
+    "Talon",
+    "Nickel Asia",
+    "Nickel Industries",
+    "Western Areas",
+    "Mincor",
+    "Panoramic",
+    "Jupiter",
+    "OM Holdings",
+    "Imerys",
+    "Nouveau Monde",
+    "Energy Fuels",
+    "Denison",
+    "Uranium Energy|uec",
+    "Boss",
+    "Deep Yellow",
+    "Rossing",
+    "Debswana",
+    "Lucara",
+    "Mountain Province",
+    "Dominion Diamond",
+    "Sierra Rutile",
+    "Base Resources",
+    "Kenmare",
+    "Tronox",
+    "Richards Bay Minerals",
+    "Royal Bafokeng|rbplat",
+    "Tharisa",
+    "Sylvania",
+    "Jubilee",
+    "Merafe",
+    "Samancor",
+    "Afrimat",
+    "Thungela",
+    "Seriti",
+    "DRDGold|drd",
+    "Pan African Resources|pan african",
+    "Caledonia",
+    "Shanta",
+    "Acacia",
+    "Banro",
+    "Atlas Iron|atlas",
+    "Mount Gibson",
+    "Grange",
+    "Champion Iron|champion",
+    "Labrador Iron Ore|lioric",
+    "Ferrexpo",
+    "Metinvest",
+    "Samarco",
+    "MRN",
+    "CBMM",
+    "Nexa",
+    "Volcan",
+    "Minsur",
+    "Antamina",
+    "Cerrejon",
+    "Drummond",
+    "Alpha Metallurgical|alpha",
+    "Warrior Met Coal|warrior",
+    "Ramaco",
+    "Coronado",
+    "Stanmore",
+    "New Hope",
+    "Banpu",
+    "Bukit Asam",
+    "Indika",
+    "Sasol Mining",
+    "Siberian Coal Energy|suek",
+    "Mechel",
+    "Raspadskaya",
+    "TMK",
+    "Erdemir",
+    "Isdemir",
+    "Acerinox",
+    "Aperam",
+    "Algoma",
+    "Stelco",
+    "Dofasco",
+    "Republic Steel",
+    "Timken Steel|metallus",
+    "Schnitzer|radius",
+    "Sims Metal|sims",
+    "Worthington",
+    "Olympic Steel",
+    "Ryerson",
+    "Sanyo Special Steel",
+    "Mitsubishi Materials",
+    "Mitsui Mining|mitsui kinzoku",
+    "Dowa",
+    "Furukawa",
+    "Sinosteel",
+    "Ansteel|angang",
+    "HBIS|hesteel",
+    "Shagang",
+    "Shougang",
+    "Valin",
+    "Maanshan|magang",
+    "China Hongqiao|hongqiao",
+    "Tongling",
+    "Zhaojin",
+    "China Northern Rare Earth",
+    "Huayou|huayou cobalt",
+    "Harita|trimegah bangun",
+    "NALCO|national aluminium",
+    "Hindustan Copper",
+    "MOIL",
+    "Alba|aluminium bahrain",
+    "Press Metal",
+    "Alumina",
+    "Gerald|gerald metals",
+    "IXM",
+    "Concord Resources",
+    "Kennecott",
+    "Cyprus Amax|amax",
+    "North Limited",
+    "Normandy",
+    "Consolidated Gold Fields",
+    "Pasminco",
+    "Zinifex",
+    "Comalco",
+    "Pechiney",
+    "Algroup|alusuisse",
+    "Metaleurop",
+    "Stora Kopparberg|falun mine",
+    "Hudson Bay Mining and Smelting",
+    "Traxys",
+    "Hoesch",
+    "Hanwa",
+    "US Antimony|united states antimony",
+    "Trilogy Metals|trilogy",
+    "Nevada Gold Mines",
+    "Contango|contango ore",
+    "Comstock",
+    "Idaho Strategic",
+    "Dakota Gold|dakota",
+    "i-80 Gold",
+    "Integra",
+    "Sunshine Mining|sunshine",
+    "Vizsla Silver|vizsla",
+    "Discovery Silver|discovery",
+    "Silvercorp",
+    "Avino",
+    "Aris Mining|aris",
+    "Collective Mining|collective",
+    "G Mining Ventures|g mining",
+    "Artemis Gold|artemis",
+    "Allied Gold|allied",
+    "Wesdome",
+    "Detour Gold|detour",
+    "Pretium|pretivm",
+    "Richmont",
+    "Lake Shore Gold",
+    "Capricorn Metals|capricorn",
+    "Genesis Minerals|genesis",
+    "Red 5|vault minerals",
+    "Catalyst Metals|catalyst",
+    "Pantoro",
+    "Ora Banda",
+    "Tietto",
+    "WA1",
+    "Chalice",
+    "Arafura",
+    "Hastings",
+    "Atalaya",
+    "Central Asia Metals",
+    "Anglo Asian",
+    "Hummingbird",
+    "Rainbow Rare Earths",
+    "Pensana",
+    "Cornish Metals",
+    "Global Atomic",
+    "Bannerman",
+    "Ur-Energy",
+    "enCore Energy|encore",
+    "Fission Uranium|fission",
+    "Metalla",
+    "Gold Royalty",
+    "EMX Royalty|emx",
+    "Altius",
+    "Foresight Energy",
+    "NACCO",
+    "Westmoreland",
+    "Cloud Peak",
+    "UK Coal",
+    "Big River Steel",
+    "Jones & Laughlin|jones and laughlin steel",
+    "Wheeling-Pittsburgh",
+    "National Steel",
+    "Weirton Steel|weirton",
+    "Youngstown Sheet and Tube|youngstown",
+    "Celsa",
+    "Ilva|riva|acciaierie d'italia",
+    "Arvedi",
+    "Dillinger",
+    "Saarstahl",
+    "Feralpi",
+    "Sidenor",
+    "Arrium|onesteel",
+    "InfraBuild",
+    "Essar Steel|essar",
+    "Bhushan Steel|bhushan",
+    "Vizag Steel|rinl",
+    "Jindal Stainless",
+    "Nisshin Steel|nisshin",
+    "SeAH",
+    "Dongkuk",
+    "Interpipe",
+    "Alro",
+    "Trimet",
+    "Elkem",
+    "Rand Refinery",
+    "Singareni|singareni collieries",
+    "Rand Mines",
+    "Randfontein",
+    "Stornoway Diamond|stornoway",
+    "Firestone Diamonds|firestone",
+    "Nautilus Minerals",
+    "Ivanhoe Electric",
+    "Arizona Sonoran",
+    "Foran",
+    "Faraday Copper|faraday",
+    "Marimaca",
+    "SolGold",
+    "Intrepid Potash|intrepid",
+    "Nevsun",
+    "Equinox Minerals",
+    "Aurelia",
+    "Aeris",
+    "Develop Global|develop",
+    "Metals X",
+    "Doe Run",
+    "Magma Copper",
+    "Inspiration Copper",
+    "Climax Molybdenum|climax",
+    "Molycorp",
+    "Thompson Creek",
+    "General Moly",
+    "Tahoe Resources|tahoe",
+    "Golden Star",
+    "Teranga",
+    "Semafo",
+    "Roxgold",
+    "Asanko|galiano",
+    "African Barrick",
+    "Avocet",
+    "Aquarius Platinum",
+    "Platinum Group Metals",
+    "Sino Gold",
+    "Zhongjin Gold|china national gold",
+    "China Coal",
+    "Yankuang|yanzhou coal|yanzhou",
+    "Shaanxi Coal",
+    "Jinchuan",
+    "China Rare Earth",
+    "Xiamen Tungsten",
+    "Almonty|almonty industries",
+    "Alphamin",
+    "Yunnan Tin",
+    "Malaysia Smelting Corporation",
+    "PT Timah|timah",
+    "Freeport Indonesia"
+  ],
+  "ambiguous": [],
+  "notes": "Open list from editors' knowledge, majors checked against the mining.com top 50 article. Fat Tail sources: https://en.wikipedia.org/wiki/Poseidon_bubble and https://www.firstlinks.com.au/fifty-years-ago-poseidon-made-todays-waaax-look-waned Near-neighbour warnings are distinct real firms whose exact forms all match."
+}

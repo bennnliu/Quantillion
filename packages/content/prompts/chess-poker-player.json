@@ -1,0 +1,953 @@
+{
+  "id": "chess-poker-player",
+  "slot": 5,
+  "text": "Name a chess or poker champion.",
+  "label": "Chess or poker champion",
+  "category": "People",
+  "scope": "Chess or poker players who have won a world, national or major tournament title.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 130,
+  "strip": {
+    "prefix": [],
+    "suffix": []
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_World_Chess_Championships",
+    "https://en.wikipedia.org/wiki/Women%27s_World_Chess_Championship",
+    "https://en.wikipedia.org/wiki/World_Series_of_Poker_Main_Event"
+  ],
+  "answers": [
+    {
+      "display": "Magnus Carlsen",
+      "aliases": ["carlsen", "magnus", "magnus carlson"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Garry Kasparov",
+      "aliases": ["kasparov", "gary kasparov", "garry"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bobby Fischer",
+      "aliases": ["fischer", "robert fischer"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Phil Ivey",
+      "aliases": ["ivey"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Daniel Negreanu",
+      "aliases": ["negreanu", "kid poker"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Anatoly Karpov",
+      "aliases": ["karpov"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Phil Hellmuth",
+      "aliases": ["hellmuth", "poker brat", "phil helmuth", "helmuth"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Chris Moneymaker",
+      "aliases": ["moneymaker"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Viswanathan Anand",
+      "aliases": ["anand", "vishy anand", "vishy", "vishwanathan anand"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Doyle Brunson",
+      "aliases": ["brunson", "texas dolly"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Gukesh Dommaraju",
+      "aliases": ["gukesh", "d gukesh", "dommaraju"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Paul Morphy",
+      "aliases": ["morphy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hikaru Nakamura",
+      "aliases": ["nakamura", "hikaru"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Judit Polgar",
+      "aliases": ["judit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Boris Spassky",
+      "aliases": ["spassky"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mikhail Tal",
+      "aliases": ["tal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "José Raúl Capablanca",
+      "aliases": ["capablanca"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vladimir Kramnik",
+      "aliases": ["kramnik"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Emanuel Lasker",
+      "aliases": ["lasker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alexander Alekhine",
+      "aliases": ["alekhine"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fabiano Caruana",
+      "aliases": ["caruana", "fabiano"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ding Liren",
+      "aliases": ["ding", "liren ding"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stu Ungar",
+      "aliases": ["ungar", "stuey ungar", "stu unger"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Johnny Chan",
+      "aliases": ["chan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Antonio Esfandiari",
+      "aliases": ["esfandiari"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vanessa Selbst",
+      "aliases": ["selbst"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mikhail Botvinnik",
+      "aliases": ["botvinnik"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wilhelm Steinitz",
+      "aliases": ["steinitz"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tigran Petrosian",
+      "aliases": ["petrosian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alireza Firouzja",
+      "aliases": ["firouzja", "alireza"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ian Nepomniachtchi",
+      "aliases": ["nepomniachtchi", "nepo", "nepomniachi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Levon Aronian",
+      "aliases": ["aronian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Javokhir Sindarov",
+      "aliases": ["sindarov"],
+      "tier": "offindex"
+    },
+    {
+      "display": "R Praggnanandhaa",
+      "aliases": ["praggnanandhaa", "pragg", "praggnananda", "rameshbabu praggnanandhaa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Susan Polgar",
+      "aliases": ["susan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hou Yifan",
+      "aliases": ["hou", "yifan hou"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hans Niemann",
+      "aliases": ["niemann"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wesley So",
+      "tier": "offindex"
+    },
+    {
+      "display": "Arjun Erigaisi",
+      "aliases": ["erigaisi", "arjun"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Anish Giri",
+      "aliases": ["giri"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amarillo Slim",
+      "aliases": ["thomas preston", "slim preston"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chris Ferguson",
+      "aliases": ["jesus ferguson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Annie Duke",
+      "aliases": ["duke"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Erik Seidel",
+      "aliases": ["seidel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jennifer Tilly",
+      "aliases": ["tilly"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vasily Smyslov",
+      "aliases": ["smyslov"],
+      "tier": "edge"
+    },
+    {
+      "display": "Max Euwe",
+      "aliases": ["euwe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Viktor Korchnoi",
+      "aliases": ["korchnoi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Veselin Topalov",
+      "aliases": ["topalov"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ju Wenjun",
+      "aliases": ["wenjun ju"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vera Menchik",
+      "aliases": ["menchik"],
+      "tier": "edge"
+    },
+    {
+      "display": "Koneru Humpy",
+      "aliases": ["humpy", "humpy koneru"],
+      "tier": "edge"
+    },
+    {
+      "display": "Divya Deshmukh",
+      "aliases": ["deshmukh", "divya"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anna Muzychuk",
+      "tier": "edge"
+    },
+    {
+      "display": "Sergey Karjakin",
+      "aliases": ["karjakin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alexander Grischuk",
+      "aliases": ["grischuk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boris Gelfand",
+      "aliases": ["gelfand"],
+      "tier": "edge"
+    },
+    {
+      "display": "David Bronstein",
+      "aliases": ["bronstein"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bent Larsen",
+      "aliases": ["larsen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Patrik Antonius",
+      "aliases": ["antonius"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gus Hansen",
+      "aliases": ["hansen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Johnny Moss",
+      "aliases": ["moss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scotty Nguyen",
+      "aliases": ["scotty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Joe Hachem",
+      "aliases": ["hachem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Phil Laak",
+      "aliases": ["laak", "unabomber"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liv Boeree",
+      "aliases": ["boeree"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maria Konnikova",
+      "aliases": ["konnikova"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jason Koon",
+      "aliases": ["koon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Justin Bonomo",
+      "aliases": ["bonomo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bryn Kenney",
+      "aliases": ["kenney"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stephen Chidwick",
+      "aliases": ["chidwick"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fedor Holz",
+      "aliases": ["holz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Michael Mizrachi",
+      "aliases": ["grinder", "the grinder"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nona Gaprindashvili",
+      "aliases": ["gaprindashvili", "nona"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maia Chiburdanidze",
+      "aliases": ["chiburdanidze"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alexandra Kosteniuk",
+      "aliases": ["kosteniuk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adolf Anderssen",
+      "aliases": ["anderssen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Howard Staunton",
+      "aliases": ["staunton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nodirbek Abdusattorov",
+      "aliases": ["abdusattorov", "nodirbek"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vincent Keymer",
+      "aliases": ["keymer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maxime Vachier-Lagrave",
+      "aliases": ["mvl", "vachier lagrave", "maxime"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shakhriyar Mamedyarov",
+      "aliases": ["mamedyarov", "shakh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vassily Ivanchuk",
+      "aliases": ["ivanchuk", "vasyl ivanchuk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Michael Adams",
+      "aliases": ["mickey adams"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nigel Short",
+      "tier": "edge"
+    },
+    {
+      "display": "Samuel Reshevsky",
+      "aliases": ["reshevsky"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paul Keres",
+      "aliases": ["keres"],
+      "tier": "edge"
+    },
+    {
+      "display": "Miguel Najdorf",
+      "aliases": ["najdorf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aron Nimzowitsch",
+      "aliases": ["nimzowitsch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gata Kamsky",
+      "aliases": ["kamsky"],
+      "tier": "edge"
+    },
+    {
+      "display": "Joshua Waitzkin",
+      "aliases": ["waitzkin", "josh waitzkin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alexandra Botez",
+      "aliases": ["botez"],
+      "tier": "edge"
+    },
+    {
+      "display": "Daniel Naroditsky",
+      "aliases": ["naroditsky", "danya"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vaishali Rameshbabu",
+      "aliases": ["vaishali", "r vaishali"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dan Harrington",
+      "aliases": ["harrington"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jamie Gold",
+      "tier": "edge"
+    },
+    {
+      "display": "Joe Cada",
+      "aliases": ["cada"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jonathan Duhamel",
+      "aliases": ["duhamel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lucas Jumalon",
+      "aliases": ["jumalon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mike Matusow",
+      "aliases": ["matusow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Howard Lederer",
+      "aliases": ["lederer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mike Sexton",
+      "aliases": ["sexton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chip Reese",
+      "aliases": ["reese", "david reese"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shaun Deeb",
+      "tier": "edge"
+    },
+    {
+      "display": "Phil Galfond",
+      "aliases": ["galfond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elky",
+      "aliases": ["bertrand grospellier", "grospellier"],
+      "tier": "edge"
+    },
+    {
+      "display": "Victoria Coren Mitchell",
+      "aliases": ["victoria coren", "vicky coren", "coren mitchell"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dave Ulliott",
+      "aliases": ["devilfish", "david ulliott"],
+      "tier": "edge"
+    },
+    {
+      "display": "Daniel Cates",
+      "aliases": ["jungleman", "dan cates", "cates"],
+      "tier": "edge"
+    },
+    {
+      "display": "Viktor Blom",
+      "aliases": ["isildur1", "blom"],
+      "tier": "edge"
+    },
+    {
+      "display": "François-André Philidor",
+      "aliases": ["philidor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vidit Gujrathi",
+      "aliases": ["vidit", "vidit santosh gujrathi", "gujrathi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Richárd Rapport",
+      "aliases": ["rapport"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wei Yi",
+      "tier": "edge"
+    },
+    {
+      "display": "Doug Polk",
+      "aliases": ["polk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jason Mercier",
+      "aliases": ["mercier"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dan Smith",
+      "tier": "edge"
+    },
+    {
+      "display": "Nick Schulman",
+      "aliases": ["schulman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ben Affleck",
+      "aliases": ["affleck"],
+      "tier": "edge"
+    },
+    {
+      "display": "David Sklansky",
+      "aliases": ["sklansky"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ted Forrest",
+      "aliases": ["forrest"],
+      "tier": "edge"
+    },
+    {
+      "display": "Layne Flack",
+      "aliases": ["flack"],
+      "tier": "edge"
+    },
+    {
+      "display": "J. C. Tran",
+      "tier": "edge"
+    },
+    {
+      "display": "Todd Brunson",
+      "tier": "edge"
+    },
+    {
+      "display": "Annette Obrestad",
+      "aliases": ["obrestad"],
+      "tier": "edge"
+    },
+    {
+      "display": "Darren Elias",
+      "aliases": ["elias"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mir Sultan Khan",
+      "aliases": ["sultan khan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mikhail Chigorin",
+      "aliases": ["chigorin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tony Miles",
+      "tier": "edge"
+    },
+    {
+      "display": "Lê Quang Liêm",
+      "aliases": ["quang liem", "liem quang le"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sofia Polgar",
+      "aliases": ["sophia polgar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Daniil Dubov",
+      "aliases": ["dubov"],
+      "tier": "edge"
+    },
+    {
+      "display": "Joseph Blackburne",
+      "aliases": ["blackburne"],
+      "tier": "edge"
+    },
+    {
+      "display": "Larry Evans",
+      "tier": "edge"
+    },
+    {
+      "display": "Greg Raymer",
+      "aliases": ["raymer", "fossilman", "gregory raymer"],
+      "tier": "fattail",
+      "fact": "He guarded his cards with fossils on his way to winning the 2004 World Series of Poker Main Event."
+    }
+  ],
+  "tail": [
+    "Lyudmila Rudenko|rudenko",
+    "Elisaveta Bykova|bykova",
+    "Olga Rubtsova|rubtsova",
+    "Xie Jun",
+    "Zhu Chen",
+    "Antoaneta Stefanova|stefanova",
+    "Xu Yuhua",
+    "Anna Ushenina|ushenina",
+    "Mariya Muzychuk|muzychuk mariya|maria muzychuk",
+    "Tan Zhongyi",
+    "Lei Tingjie",
+    "Alexander Khalifman|khalifman",
+    "Ruslan Ponomariov|ponomariov",
+    "Rustam Kasimdzhanov|kasimdzhanov",
+    "Johannes Zukertort|zukertort",
+    "Jan-Krzysztof Duda|duda",
+    "Teimour Radjabov|radjabov",
+    "Peter Svidler|svidler",
+    "Peter Leko|leko",
+    "Jan Timman|timman",
+    "Reuben Fine|fine",
+    "Yuri Averbakh|averbakh",
+    "Efim Geller|geller",
+    "Leonid Stein",
+    "Lev Polugaevsky|polugaevsky",
+    "Svetozar Gligorić|gligoric",
+    "Akiba Rubinstein|rubinstein",
+    "Siegbert Tarrasch|tarrasch",
+    "Harry Pillsbury|pillsbury",
+    "Frank Marshall",
+    "Richard Réti|reti",
+    "Savielly Tartakower|tartakower",
+    "Alexei Shirov|shirov",
+    "Leinier Domínguez|dominguez",
+    "Sam Shankland|shankland",
+    "Ray Robson|robson",
+    "Yasser Seirawan|seirawan",
+    "Pia Cramling",
+    "Irina Krush|krush",
+    "Jennifer Shahade|shahade",
+    "Alexandra Goryachkina|goryachkina",
+    "Harika Dronavalli|harika",
+    "Nihal Sarin|nihal",
+    "Puggy Pearson|walter pearson",
+    "Sailor Roberts|brian roberts",
+    "Bobby Baldwin|baldwin",
+    "Hal Fowler|fowler",
+    "Jack Straus|straus|treetop straus",
+    "Tom McEvoy|mcevoy",
+    "Jack Keller|keller",
+    "Bill Smith",
+    "Berry Johnston|johnston",
+    "Mansour Matloubi|matloubi",
+    "Brad Daugherty|daugherty",
+    "Hamid Dastmalchi|dastmalchi",
+    "Jim Bechtel|bechtel",
+    "Russ Hamilton",
+    "Huck Seed|seed",
+    "Noel Furlong|furlong",
+    "Carlos Mortensen|mortensen|juan carlos mortensen",
+    "Robert Varkonyi|varkonyi",
+    "Jerry Yang",
+    "Peter Eastgate|eastgate",
+    "Pius Heinz|heinz",
+    "Greg Merson|merson",
+    "Ryan Riess|riess",
+    "Martin Jacobson|jacobson",
+    "Joe McKeehen|mckeehen",
+    "Qui Nguyen",
+    "Scott Blumstein|blumstein",
+    "John Cynn|cynn",
+    "Hossein Ensan|ensan",
+    "Damian Salas|salas",
+    "Koray Aldemir|aldemir",
+    "Espen Jørstad|jorstad|espen jorstad",
+    "Daniel Weinman|weinman",
+    "Jonathan Tamayo|tamayo",
+    "Men Nguyen",
+    "Phil Gordon",
+    "Barry Greenstein|greenstein",
+    "Jennifer Harman|harman",
+    "T. J. Cloutier|cloutier|tj cloutier",
+    "Sam Farha|farha|sammy farha",
+    "Scott Seiver|seiver",
+    "Brian Rast|rast",
+    "Michael Addamo|addamo",
+    "Allen Cunningham|cunningham",
+    "John Juanda|juanda",
+    "Gavin Smith",
+    "Kathy Liebert|liebert",
+    "Kristen Foxen|kristen bicknell",
+    "Alex Foxen",
+    "Adrián Mateos|mateos|adrian mateos",
+    "Isaac Haxton|haxton|ike haxton",
+    "David Peters",
+    "Sam Trickett|trickett",
+    "Dan Colman|colman",
+    "Ben Lamb",
+    "Jorden van Foreest|van foreest",
+    "Volodar Murzin|murzin",
+    "Vladislav Artemiev|artemiev",
+    "Dmitry Andreikin|andreikin",
+    "Yu Yangyi|yangyi",
+    "Wang Hao",
+    "Bu Xiangzhi|xiangzhi",
+    "Ye Jiangchuan",
+    "Jeffery Xiong",
+    "Awonder Liang",
+    "Larry Christiansen|christiansen",
+    "Walter Browne",
+    "Lubomir Kavalek|kavalek",
+    "Arthur Bisguier|bisguier",
+    "Robert Byrne",
+    "Arnold Denker|denker",
+    "Nick de Firmian|de firmian",
+    "Joel Benjamin",
+    "Patrick Wolff",
+    "Alexander Shabalov|shabalov",
+    "Carissa Yip|yip",
+    "Anna Zatonskih|zatonskih",
+    "Nazi Paikidze|paikidze",
+    "Jonathan Penrose|penrose",
+    "Luke McShane|mcshane",
+    "Gawain Jones",
+    "David Howell",
+    "Jon Speelman|speelman",
+    "John Nunn|nunn",
+    "Murray Chandler",
+    "Raymond Keene|keene",
+    "Henry Atkins",
+    "C. H. O'D. Alexander|hugh alexander|conel hugh o'donel alexander",
+    "Harry Golombek|golombek",
+    "Stuart Conquest",
+    "Julian Hodgson",
+    "Jovanka Houska|houska",
+    "Kateryna Lagno|lagno",
+    "Valentina Gunina|gunina",
+    "Nana Dzagnidze|dzagnidze",
+    "Bibisara Assaubayeva|assaubayeva|bibisara",
+    "Zhansaya Abdumalik|abdumalik",
+    "Tania Sachdev|sachdev",
+    "Elisabeth Pähtz|pahtz|elisabeth paehtz",
+    "Zhao Xue",
+    "Louis-Charles de La Bourdonnais|la bourdonnais|labourdonnais",
+    "Dawid Janowski|janowski",
+    "Carl Schlechter|schlechter",
+    "Géza Maróczy|maroczy",
+    "Efim Bogoljubov|bogoljubov|bogoljubow",
+    "Salo Flohr|flohr",
+    "Rudolf Spielmann|spielmann",
+    "Milan Vidmar|vidmar",
+    "Amos Burn",
+    "Andor Lilienthal|lilienthal",
+    "Alexander Kotov|kotov",
+    "Mark Taimanov|taimanov",
+    "Lajos Portisch|portisch",
+    "Vlastimil Hort|hort",
+    "Ljubomir Ljubojević|ljubojevic",
+    "Ulf Andersson",
+    "Robert Hübner|hubner|robert huebner",
+    "Wolfgang Unzicker|unzicker",
+    "László Szabó",
+    "Luděk Pachman|pachman",
+    "Borislav Ivkov|ivkov",
+    "Friðrik Ólafsson|fridrik olafsson",
+    "Alexander Beliavsky|beliavsky",
+    "Artur Yusupov|yusupov",
+    "Valery Salov|salov",
+    "Evgeny Bareev|bareev",
+    "Alexander Morozevich|morozevich",
+    "Dmitry Jakovenko|jakovenko",
+    "Evgeny Tomashevsky|tomashevsky",
+    "Nikita Vitiugov|vitiugov",
+    "Étienne Bacrot|bacrot",
+    "Laurent Fressinet|fressinet",
+    "Joël Lautier|lautier",
+    "Kevin Spraggett|spraggett",
+    "Viktor Bologan|bologan",
+    "David Navara|navara",
+    "Radosław Wojtaszek|wojtaszek",
+    "Arkadij Naiditsch|naiditsch",
+    "Loek van Wely|van wely",
+    "Ivan Sokolov",
+    "Simen Agdestein|agdestein",
+    "Peter Heine Nielsen",
+    "Eugenio Torre",
+    "Henrique Mecking|mecking",
+    "Julio Granda|granda",
+    "Pentala Harikrishna|harikrishna",
+    "Krishnan Sasikiran|sasikiran",
+    "Dibyendu Barua|barua",
+    "Pravin Thipsay|thipsay",
+    "Aravindh Chithambaram|aravindh",
+    "Abhijeet Gupta",
+    "Steve O'Dwyer|o'dwyer",
+    "Dominik Nitsche|nitsche",
+    "Christoph Vogelsang|vogelsang",
+    "Ole Schemion|schemion",
+    "Timothy Adams|tim adams",
+    "Sam Greenwood",
+    "Nick Petrangelo|petrangelo",
+    "Jake Schindler",
+    "Chance Kornuth|kornuth",
+    "David Chiu",
+    "Freddy Deeb",
+    "Eli Elezra|elezra",
+    "Billy Baxter",
+    "Dewey Tomko|tomko",
+    "Barbara Enright|enright",
+    "Linda Johnson",
+    "Cyndy Violette|violette",
+    "Loni Hui|loni harwood",
+    "Andrew Robl|robl",
+    "Chino Rheem|rheem",
+    "Jonathan Little",
+    "Robert Mizrachi",
+    "Martin Kabrhel|kabrhel",
+    "Roberto Romanello|romanello",
+    "Neil Channing|channing",
+    "Barny Boatman|boatman",
+    "Surinder Sunar|sunar",
+    "Max Pescatori|pescatori",
+    "Davidi Kitai|kitai",
+    "Jake Cody",
+    "Niall Farrell",
+    "Roland de Wolfe|de wolfe",
+    "Mohsin Charania|charania",
+    "Elton Tsang|tsang",
+    "George Danzer|danzer",
+    "Anthony Zinno|zinno",
+    "Josh Arieh|arieh",
+    "Daniel Alaei|alaei",
+    "John Hennigan|hennigan|johnny world",
+    "Frank Kassela|kassela",
+    "Ben Yu",
+    "Gabe Kaplan|kaplan",
+    "Bill Chen"
+  ],
+  "ambiguous": [
+    {
+      "text": "Muzychuk",
+      "answers": ["anna-muzychuk", "mariya-muzychuk"]
+    },
+    {
+      "text": "Nguyen",
+      "answers": ["scotty-nguyen", "qui-nguyen", "men-nguyen"]
+    },
+    {
+      "text": "Polgar",
+      "answers": ["judit-polgar", "susan-polgar", "sofia-polgar"]
+    },
+    {
+      "text": "Adams",
+      "answers": ["michael-adams", "timothy-adams"]
+    },
+    {
+      "text": "Deeb",
+      "answers": ["shaun-deeb", "freddy-deeb"]
+    },
+    {
+      "text": "Mizrachi",
+      "answers": ["michael-mizrachi", "robert-mizrachi"]
+    }
+  ],
+  "notes": "World champions of both chess sexes and FIDE split titles, every poker Main Event winner, then well known title holders. Sindarov won the world title in December 2026, after asOf; counted as a major title winner anyway. Tom Dwan left out: no tournament title found. The Adams and Addamo warning is fine: two different players. Fat tail sources: https://en.wikipedia.org/wiki/Greg_Raymer and https://www.pokernews.com/news/2026/06/greg-raymer-running-deep-in-wsop-super-seniors-51651.htm . Main Event winners were checked to 2026 (Lucas Jumalon) and chess world champions to December 2026 (Sindarov)."
+}

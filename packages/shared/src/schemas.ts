@@ -57,7 +57,7 @@ export const PromptFileSchema = z
     slot: z.number().int().min(1).max(7),
     text: z
       .string()
-      .regex(/^Name (a|an|one|something) .+\.$/)
+      .regex(/^Name (a|an|one|something|someone) .+\.$/)
       .max(90),
     label: z.string().min(2).max(28),
     category: z.string().min(2).max(24),

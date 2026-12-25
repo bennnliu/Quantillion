@@ -1,0 +1,2451 @@
+{
+  "id": "unicorn",
+  "slot": 2,
+  "text": "Name a startup that became worth a billion dollars.",
+  "label": "Unicorn startup",
+  "category": "Startups",
+  "scope": "Any company that began as a startup and reached $1bn in value: private, listed, sold or failed.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 200,
+  "strip": {
+    "prefix": [],
+    "suffix": ["technologies", "technology", "labs", "app", "inc.", "{legal}"]
+  },
+  "sources": [
+    "https://techcrunch.com/2026/07/05/almost-40-new-unicorns-have-been-minted-so-far-this-year-here-they-are/",
+    "https://pitchbook.brightspotcdn.com/b0/04/9f6348114a9eac1042ce298e72f7/q1-2026-global-unicorn-tracker.pdf",
+    "https://www.cbinsights.com/research/industries/page/14"
+  ],
+  "answers": [
+    {
+      "display": "Uber",
+      "tier": "consensus",
+      "aliases": ["Uber Eats", "ubereats"]
+    },
+    {
+      "display": "Airbnb",
+      "aliases": ["air bnb"],
+      "tier": "consensus"
+    },
+    {
+      "display": "SpaceX",
+      "aliases": ["space x", "space exploration technologies"],
+      "tier": "consensus"
+    },
+    {
+      "display": "OpenAI",
+      "aliases": ["open ai", "chatgpt"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Facebook",
+      "aliases": ["meta", "fb", "meta platforms"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Google",
+      "aliases": ["alphabet"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Stripe",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "ByteDance",
+      "aliases": ["byte dance", "tiktok", "tik tok"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Snapchat",
+      "aliases": ["snap", "snap inc"],
+      "tier": "consensus"
+    },
+    {
+      "display": "WeWork",
+      "aliases": ["we work", "the we company"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Theranos",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Anthropic",
+      "aliases": ["claude"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Canva",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Revolut",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "FTX",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Amazon",
+      "aliases": ["amazon.com"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Apple",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Microsoft",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Netflix",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Twitter",
+      "aliases": ["x"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Instagram",
+      "aliases": ["insta", "ig"],
+      "tier": "offindex"
+    },
+    {
+      "display": "WhatsApp",
+      "aliases": ["whats app"],
+      "tier": "offindex"
+    },
+    {
+      "display": "YouTube",
+      "aliases": ["you tube"],
+      "tier": "offindex"
+    },
+    {
+      "display": "LinkedIn",
+      "aliases": ["linked in"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tesla",
+      "aliases": ["tesla motors"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PayPal",
+      "aliases": ["pay pal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spotify",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Slack",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Zoom",
+      "aliases": ["zoom video"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pinterest",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Reddit",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Discord",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Lyft",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "DoorDash",
+      "aliases": ["door dash"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Instacart",
+      "aliases": ["maplebear"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Robinhood",
+      "aliases": ["robin hood"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coinbase",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Binance",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Klarna",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Shein",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Temu",
+      "aliases": ["pinduoduo", "pdd", "pdd holdings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Didi",
+      "aliases": ["didi chuxing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Grab",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Shopify",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Figma",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Databricks",
+      "aliases": ["data bricks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Palantir",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Epic Games",
+      "aliases": ["epic", "fortnite", "epic game"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Duolingo",
+      "aliases": ["duo lingo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Notion",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Dropbox",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Twitch",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Roblox",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Juul",
+      "aliases": ["juul labs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Peloton",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Deliveroo",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Xiaomi",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Alibaba",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Tencent",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Twilio",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Snowflake",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Waymo",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "xAI",
+      "aliases": ["x ai", "grok"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Perplexity",
+      "aliases": ["perplexity ai"],
+      "tier": "offindex"
+    },
+    {
+      "display": "DeepSeek",
+      "aliases": ["deep seek"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mistral AI",
+      "aliases": ["mistral"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Groupon",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Zynga",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Monzo",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Wise",
+      "aliases": ["transferwise"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chime",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Plaid",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Brex",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Ramp",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Deel",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Scale AI",
+      "aliases": ["scale", "scaleai"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rivian",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Anduril",
+      "aliases": ["anduril industries"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cursor",
+      "aliases": ["anysphere"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Midjourney",
+      "aliases": ["mid journey"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hugging Face",
+      "aliases": ["huggingface"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Neuralink",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "The Boring Company",
+      "aliases": ["boring company"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quibi",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Kraken",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "OnlyFans",
+      "aliases": ["only fans"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Telegram",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Skype",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Salesforce",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "eBay",
+      "aliases": ["e bay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nvidia",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Square",
+      "aliases": ["block"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nubank",
+      "aliases": ["nu"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vinted",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "ElevenLabs",
+      "aliases": ["eleven labs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arm",
+      "aliases": ["arm holdings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "DeepMind",
+      "aliases": ["deep mind"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Atlassian",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "GitHub",
+      "aliases": ["git hub"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cloudflare",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Blue Origin",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Rocket Lab",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "DraftKings",
+      "aliases": ["draft kings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Moderna",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Yelp",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Zillow",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "GoPro",
+      "aliases": ["go pro"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fitbit",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Unity",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Yahoo",
+      "aliases": ["yahoo!"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tinder",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bumble",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Etsy",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wayfair",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Strava",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Box",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Ola",
+      "aliases": ["ola cabs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paytm",
+      "aliases": ["one97"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zomato",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Swiggy",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Byju's",
+      "aliases": ["byjus"],
+      "tier": "edge"
+    },
+    {
+      "display": "OYO",
+      "aliases": ["oyo rooms"],
+      "tier": "edge"
+    },
+    {
+      "display": "Meesho",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Razorpay",
+      "aliases": ["razor pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zerodha",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CRED",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "PhonePe",
+      "aliases": ["phone pe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nykaa",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lenskart",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Dream11",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Zepto",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ather Energy",
+      "aliases": ["ather"],
+      "tier": "edge"
+    },
+    {
+      "display": "PolicyBazaar",
+      "aliases": ["policy bazaar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Freshworks",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Zoho",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Gojek",
+      "aliases": ["go jek"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tokopedia",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sea",
+      "aliases": ["sea limited", "shopee", "garena"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Lazada",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kakao",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Coupang",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Meituan",
+      "aliases": ["meituan dianping"],
+      "tier": "edge"
+    },
+    {
+      "display": "JD.com",
+      "aliases": ["jd", "jingdong"],
+      "tier": "edge"
+    },
+    {
+      "display": "Baidu",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ant Group",
+      "aliases": ["ant financial", "alipay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kuaishou",
+      "aliases": ["kwai"],
+      "tier": "edge"
+    },
+    {
+      "display": "DJI",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Xiaohongshu",
+      "aliases": ["rednote", "red note", "little red book"],
+      "tier": "edge"
+    },
+    {
+      "display": "NIO",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "XPeng",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Li Auto",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Moonshot AI",
+      "aliases": ["moonshot", "kimi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zhipu",
+      "aliases": ["zhipu ai", "z.ai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unitree",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bitmain",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "SenseTime",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ofo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Luckin Coffee",
+      "aliases": ["luckin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rappi",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mercado Libre",
+      "aliases": ["mercadolibre"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flutterwave",
+      "aliases": ["flutter wave"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jumia",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Careem",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Talabat",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Northvolt",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "N26",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Trade Republic",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Celonis",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Personio",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "FlixBus",
+      "aliases": ["flix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Delivery Hero",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "HelloFresh",
+      "aliases": ["hello fresh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zalando",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Getir",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Gorillas",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Glovo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cabify",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "BlaBlaCar",
+      "aliases": ["bla bla car"],
+      "tier": "edge"
+    },
+    {
+      "display": "Doctolib",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Back Market",
+      "aliases": ["backmarket"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bolt",
+      "aliases": ["taxify"],
+      "tier": "edge"
+    },
+    {
+      "display": "Skyscanner",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Checkout.com",
+      "aliases": ["checkout"],
+      "tier": "edge"
+    },
+    {
+      "display": "Starling Bank",
+      "aliases": ["starling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Darktrace",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Improbable",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Gymshark",
+      "aliases": ["gym shark"],
+      "tier": "edge"
+    },
+    {
+      "display": "BrewDog",
+      "aliases": ["brew dog"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cazoo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Babylon Health",
+      "aliases": ["babylon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Synthesia",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Workday",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "UiPath",
+      "aliases": ["ui path"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grammarly",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Calendly",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Airtable",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Miro",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Asana",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Monday.com",
+      "aliases": ["monday"],
+      "tier": "edge"
+    },
+    {
+      "display": "GitLab",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "HashiCorp",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "MongoDB",
+      "aliases": ["mongo db"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elastic",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Confluent",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Datadog",
+      "aliases": ["data dog"],
+      "tier": "edge"
+    },
+    {
+      "display": "CrowdStrike",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Okta",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "DocuSign",
+      "aliases": ["docu sign"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zscaler",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wiz",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "1Password",
+      "aliases": ["one password"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vercel",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Supabase",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Replit",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lovable",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cohere",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Harvey",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sierra",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Figure AI",
+      "aliases": ["figure"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cerebras",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Groq",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CoreWeave",
+      "aliases": ["core weave"],
+      "tier": "edge"
+    },
+    {
+      "display": "Runway",
+      "aliases": ["runway ml"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suno",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Helsing",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Boom Supersonic",
+      "aliases": ["boom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Joby Aviation",
+      "aliases": ["joby"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zipline",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cruise",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Zoox",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lucid Motors",
+      "aliases": ["lucid"],
+      "tier": "edge"
+    },
+    {
+      "display": "Faraday Future",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Nikola",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bird",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Lime",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Gopuff",
+      "aliases": ["go puff"],
+      "tier": "edge"
+    },
+    {
+      "display": "Postmates",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Whatnot",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "StockX",
+      "aliases": ["stock x"],
+      "tier": "edge"
+    },
+    {
+      "display": "GOAT",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Fanatics",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "FanDuel",
+      "aliases": ["fan duel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kalshi",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Polymarket",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "OpenSea",
+      "aliases": ["open sea"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ripple",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Circle",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Chainalysis",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ledger",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "BlockFi",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Celsius",
+      "aliases": ["celsius network"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gemini",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "OKX",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bybit",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "SoFi",
+      "aliases": ["social finance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Affirm",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Afterpay",
+      "aliases": ["after pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Toast",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Gusto",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Rippling",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Carta",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mercury",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Remitly",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Oscar Health",
+      "aliases": ["oscar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ro",
+      "aliases": ["roman"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Hims & Hers",
+      "aliases": ["hims", "hims and hers"],
+      "tier": "edge"
+    },
+    {
+      "display": "23andMe",
+      "aliases": ["23 and me"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zocdoc",
+      "aliases": ["zoc doc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Impossible Foods",
+      "aliases": ["impossible"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beyond Meat",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Oatly",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Allbirds",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Warby Parker",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Casper",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Glossier",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Skims",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Harry's",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Dollar Shave Club",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Honest Company",
+      "aliases": ["the honest company"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sweetgreen",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Vice",
+      "aliases": ["vice media"],
+      "tier": "edge"
+    },
+    {
+      "display": "BuzzFeed",
+      "aliases": ["buzz feed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Patreon",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Substack",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cameo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Clubhouse",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Quora",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tumblr",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Vimeo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "GoFundMe",
+      "aliases": ["go fund me"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eventbrite",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tripadvisor",
+      "aliases": ["trip advisor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hopper",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "GetYourGuide",
+      "aliases": ["get your guide"],
+      "tier": "edge"
+    },
+    {
+      "display": "Klook",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Traveloka",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Opendoor",
+      "aliases": ["open door"],
+      "tier": "edge"
+    },
+    {
+      "display": "Compass",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Redfin",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Flexport",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Samsara",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Nothing",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Oura",
+      "aliases": ["oura ring"],
+      "tier": "edge"
+    },
+    {
+      "display": "Whoop",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Jawbone",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Magic Leap",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Oculus",
+      "aliases": ["oculus vr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Niantic",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Riot Games",
+      "aliases": ["riot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mojang",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "King",
+      "aliases": ["king digital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Supercell",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Rovio",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Automattic",
+      "aliases": ["wordpress", "wordpress.com"],
+      "tier": "edge"
+    },
+    {
+      "display": "Squarespace",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wix",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mailchimp",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Surveymonkey",
+      "aliases": ["survey monkey"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hootsuite",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Waze",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mobileye",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ring",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Nest",
+      "aliases": ["nest labs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Evernote",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Postman",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Redis",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Zapier",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Adyen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Octopus Energy",
+      "aliases": ["octopus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Depop",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Farfetch",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wolt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yuga Labs",
+      "aliases": ["bored ape"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flipkart",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Intercom",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Character.AI",
+      "aliases": ["character ai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Safe Superintelligence",
+      "aliases": ["ssi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thinking Machines Lab",
+      "aliases": ["thinking machines"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aurora",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "HubSpot",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Zendesk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ServiceNow",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Splunk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Docker",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chewy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stitch Fix",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rent the Runway",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Poshmark",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Blue Apron",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Grindr",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Calm",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Headspace",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Noom",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stability AI",
+      "aliases": ["stable diffusion", "stability"],
+      "tier": "edge"
+    },
+    {
+      "display": "Genentech",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lemonade",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fiverr",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Payoneer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "eToro",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "SentinelOne",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Xero",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Razer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lightspeed",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wealthsimple",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trustpilot",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Deezer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lilium",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vestiaire Collective",
+      "aliases": ["vestiaire"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kahoot",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "AOL",
+      "aliases": ["america online"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zappos",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kayak",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Beats",
+      "aliases": ["beats electronics", "beats by dre"],
+      "tier": "edge"
+    },
+    {
+      "display": "MasterClass",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Coursera",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Udemy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Quizlet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "StubHub",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "SeatGeek",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Glassdoor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nextdoor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ola Electric",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lambda",
+      "aliases": ["lambda labs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mercor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "OpenEvidence",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Commonwealth Fusion",
+      "aliases": ["commonwealth fusion systems"],
+      "tier": "edge"
+    },
+    {
+      "display": "Redwood Materials",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trendyol",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bending Spoons",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "GCash",
+      "aliases": ["mynt"],
+      "tier": "edge"
+    },
+    {
+      "display": "dLocal",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Blinkit",
+      "aliases": ["grofers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Just Eat",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Upstart",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rumble",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Liquid Death",
+      "tier": "fattail",
+      "fact": "It reached a 1.4 billion dollar value in 2024 by selling water in tallboy cans.",
+      "aliases": []
+    }
+  ],
+  "tail": [
+    "Zenefits",
+    "Good Technology",
+    "Fab",
+    "Gilt|gilt groupe",
+    "LivingSocial|living social",
+    "Pure Storage",
+    "Nutanix",
+    "AppDynamics",
+    "Sunrun",
+    "Domo",
+    "MuleSoft",
+    "Qualtrics",
+    "Sprinklr",
+    "InsideSales|xant",
+    "Lookout",
+    "Tanium",
+    "Cylance",
+    "Illumio",
+    "Netskope",
+    "Rubrik",
+    "Cohesity",
+    "Arctic Wolf",
+    "Snorkel AI",
+    "Weights & Biases|weights and biases|wandb",
+    "Together AI",
+    "Modal",
+    "Harness",
+    "Kong",
+    "Sourcegraph",
+    "dbt Labs|dbt",
+    "Fivetran",
+    "Starburst",
+    "ClickHouse|click house",
+    "Neo4j",
+    "Cockroach Labs|cockroachdb",
+    "Sentry",
+    "LaunchDarkly",
+    "Temporal",
+    "Pendo",
+    "Amplitude",
+    "Mixpanel",
+    "Segment",
+    "Braze",
+    "Attentive",
+    "Gong",
+    "Outreach",
+    "Salesloft",
+    "Clari",
+    "Highspot",
+    "Seismic",
+    "Icertis",
+    "Ironclad",
+    "Clio",
+    "ServiceTitan|service titan",
+    "Procore",
+    "Benchling",
+    "Veeva",
+    "Lattice",
+    "Culture Amp",
+    "Hopin",
+    "Loom",
+    "Lucid Software|lucidchart",
+    "ClickUp|click up",
+    "Coda",
+    "Retool",
+    "Contentful",
+    "Algolia",
+    "Dataiku",
+    "DataRobot",
+    "H2O.ai|h2o",
+    "Anyscale",
+    "LangChain",
+    "Writer",
+    "Jasper",
+    "Poolside",
+    "Magic",
+    "Reflection AI",
+    "World Labs",
+    "Sakana AI|sakana",
+    "Black Forest Labs",
+    "DeepL|deepl translate",
+    "Mirakl",
+    "Qonto",
+    "Pennylane",
+    "Alan",
+    "Exotec",
+    "Picnic",
+    "Messagebird|bird.com",
+    "Mollie",
+    "Tractable",
+    "Multiverse",
+    "Marshmallow",
+    "Zopa",
+    "Zego",
+    "Moonpay|moon pay",
+    "Copper",
+    "Lendable",
+    "Ovo|ovo energy",
+    "Paddle",
+    "Quantexa",
+    "SumUp|sum up",
+    "Thought Machine",
+    "Kry",
+    "Aiven",
+    "Pipedrive",
+    "Veriff",
+    "InPost",
+    "DocPlanner",
+    "Infobip",
+    "Rimac",
+    "Outfit7",
+    "Nord Security|nordvpn",
+    "Ankorstore",
+    "Kaspi",
+    "Instabase",
+    "Urban Company",
+    "ShareChat",
+    "Unacademy",
+    "Udaan",
+    "Delhivery",
+    "Cars24",
+    "Spinny",
+    "Groww",
+    "Upstox",
+    "Pine Labs",
+    "Slice",
+    "Physics Wallah|physicswallah",
+    "MPL|mobile premier league",
+    "Games24x7",
+    "BharatPe",
+    "OfBusiness",
+    "Licious",
+    "boAt",
+    "Mamaearth",
+    "Rapido",
+    "BlackBuck",
+    "InMobi",
+    "Glance",
+    "Snapdeal",
+    "Quikr",
+    "Hike",
+    "Kredivo",
+    "Akulaku",
+    "Bukalapak",
+    "J&T Express",
+    "Ninja Van",
+    "Carsome",
+    "Carro",
+    "Moglix",
+    "VNG",
+    "MoMo",
+    "Sky Mavis|axie infinity",
+    "Animoca Brands",
+    "Airwallex",
+    "SafetyCulture|safety culture",
+    "Zetwerk",
+    "Dunamu",
+    "Yanolja",
+    "Kurly",
+    "Musinsa",
+    "Karrot|daangn",
+    "Krafton",
+    "Ximalaya",
+    "Zuoyebang",
+    "Yuanfudao",
+    "VIPKid",
+    "Horizon Robotics",
+    "Pony.ai",
+    "WeRide",
+    "AgiBot",
+    "Galbot",
+    "StepFun",
+    "01.AI",
+    "Baichuan",
+    "Yitu",
+    "CloudWalk",
+    "Royole",
+    "UBTech",
+    "WeDoctor",
+    "Meicai",
+    "Xingsheng",
+    "GoTo",
+    "Toss|viva republica",
+    "Mercari",
+    "Preferred Networks",
+    "SmartNews",
+    "Ele.me",
+    "Lu.com|lufax",
+    "MiniMax",
+    "Megvii|face++",
+    "Manbang",
+    "Lalamove|huolala",
+    "Cainiao",
+    "Mobike",
+    "Kavak",
+    "Bitso",
+    "Clip",
+    "iFood",
+    "99|99 taxis",
+    "Gympass|wellhub",
+    "QuintoAndar|quinto andar",
+    "OPay",
+    "Andela",
+    "Tabby",
+    "Tamara",
+    "H2 Green Steel|stegra",
+    "Contentsquare|content square",
+    "Zoopla",
+    "OakNorth|oak north",
+    "Graphcore",
+    "Wayve",
+    "Snyk",
+    "Glean",
+    "Cognition|devin",
+    "Physical Intelligence",
+    "Skild AI|skild",
+    "Shield AI",
+    "Relativity Space",
+    "Astranis",
+    "Argo AI",
+    "Nuro",
+    "Turo",
+    "Getaround",
+    "Thumbtack",
+    "Faire",
+    "Sorare",
+    "Alchemy",
+    "Dapper Labs|dapper",
+    "Consensys",
+    "Marqeta",
+    "Navan|tripactions",
+    "Clover Health",
+    "Devoted Health|devoted",
+    "Tempus",
+    "Ginkgo Bioworks|ginkgo",
+    "Rothy's",
+    "Sonder",
+    "Houzz",
+    "Katerra",
+    "Convoy",
+    "Kaseya",
+    "Webflow",
+    "New Relic",
+    "The RealReal",
+    "ThredUp",
+    "Grail",
+    "Illumina",
+    "Inflection AI|inflection",
+    "Adept|adept ai",
+    "Sesame",
+    "Abridge",
+    "Hippocratic AI",
+    "Decagon",
+    "Crusoe",
+    "Fireworks AI|fireworks",
+    "Baseten",
+    "Turing",
+    "fal|fal.ai",
+    "Applied Intuition",
+    "Saronic",
+    "Epirus",
+    "Castelion",
+    "Helion|helion energy",
+    "X-energy",
+    "Form Energy",
+    "Sierra Space",
+    "Firefly Aerospace|firefly",
+    "Planet Labs|planet",
+    "Axiom Space",
+    "Ualá",
+    "Nuvemshop",
+    "Loft",
+    "Creditas",
+    "EBANX",
+    "Wildlife Studios",
+    "VTEX",
+    "Chipper Cash",
+    "Wave",
+    "Interswitch",
+    "Moniepoint",
+    "TymeBank|tyme",
+    "MNT-Halan",
+    "Swvl",
+    "Kitopi",
+    "Noon",
+    "Dream Games",
+    "Peak Games",
+    "Hepsiburada",
+    "Insider",
+    "Gett",
+    "ironSource",
+    "Taboola",
+    "Outbrain",
+    "Cato Networks|cato",
+    "Cybereason",
+    "Orca Security|orca",
+    "Armis",
+    "Transmit Security",
+    "Melio",
+    "Rapyd",
+    "Nexthink",
+    "SonarSource|sonar",
+    "Scandit",
+    "Acronis",
+    "Bitpanda",
+    "GoStudent",
+    "Flink",
+    "Auto1|auto1 group",
+    "About You",
+    "Mambu",
+    "Solarisbank|solaris",
+    "wefox",
+    "Scalable Capital",
+    "Sennder",
+    "Forto",
+    "Enpal",
+    "1Komma5|1komma5grad",
+    "Isar Aerospace",
+    "Volocopter",
+    "Parloa",
+    "Quantum Systems",
+    "n8n",
+    "Voodoo",
+    "Swile",
+    "PayFit",
+    "Spendesk",
+    "Ivalua",
+    "OVHcloud|ovh",
+    "ManoMano",
+    "Bunq",
+    "Mews",
+    "Remote",
+    "Framer",
+    "Odoo",
+    "Collibra",
+    "Deliverect",
+    "Team.blue",
+    "Pleo",
+    "Lunar",
+    "Tradeshift",
+    "Sitecore",
+    "Oda",
+    "Cognite",
+    "AutoStore",
+    "Gelato",
+    "iZettle|zettle",
+    "Epidemic Sound",
+    "Voi",
+    "Einride",
+    "Legora",
+    "Relex|relex solutions",
+    "IQM",
+    "Satispay",
+    "Scalapay",
+    "Fever",
+    "TravelPerk|perk",
+    "Factorial",
+    "Jobandtalent",
+    "Feedzai",
+    "OutSystems",
+    "Talkdesk",
+    "Sword Health",
+    "Tekever",
+    "Anchorage Digital|anchorage",
+    "Viva Wallet|viva",
+    "PeopleCert",
+    "Productboard",
+    "Rohlik",
+    "Allegro",
+    "Payhawk",
+    "Preply",
+    "People.ai",
+    "Creatio",
+    "airSlate",
+    "Employment Hero",
+    "Go1",
+    "Linktree",
+    "Immutable",
+    "Halter",
+    "Deputy",
+    "ApplyBoard",
+    "Clearco|clearbanc",
+    "Nuvei",
+    "PatSnap",
+    "Trax",
+    "Advance Intelligence",
+    "DANA",
+    "Xendit",
+    "Voyager Innovations",
+    "LINE MAN Wongnai|line man",
+    "Flash Express",
+    "Ascend Money",
+    "BigBasket",
+    "PharmEasy",
+    "Cult.fit|curefit",
+    "Acko",
+    "Digit Insurance|digit|go digit",
+    "Livspace",
+    "NoBroker",
+    "Porter",
+    "Rebel Foods",
+    "Purplle",
+    "Dailyhunt|verse innovation",
+    "CoinDCX",
+    "CoinSwitch",
+    "Polygon",
+    "Chargebee",
+    "BrowserStack",
+    "Druva",
+    "Fractal Analytics|fractal",
+    "Mu Sigma",
+    "Apna",
+    "Eruditus",
+    "upGrad",
+    "Vedantu",
+    "LEAD School|lead",
+    "Infra.Market",
+    "XpressBees",
+    "Shiprocket",
+    "ElasticRun",
+    "Open Financial",
+    "Oxyzo",
+    "Yubi|credavenue",
+    "BillDesk",
+    "CarDekho",
+    "Droom",
+    "Juspay",
+    "Perfios",
+    "Netradyne",
+    "Money View",
+    "Course Hero",
+    "Guild|guild education",
+    "Handshake",
+    "ZipRecruiter",
+    "Vivid Seats",
+    "Rec Room",
+    "Scopely",
+    "FirstCry"
+  ],
+  "ambiguous": [],
+  "notes": "Proxy: press fame and valuation. Fat Tail fact: https://www.bloomberg.com/news/articles/2024-03-11/liquid-death-is-valued-at-1-4-billion-in-new-financing-round and https://en.wikipedia.org/wiki/Liquid_Death . Listed former startups count, as players will type them. Left out: firms never clearly valued at $1bn (Vine, Juicero, BeReal, Humane, Venmo, Napster, Myspace). EDGE_BAND: slightly above the band because so many startups are well known to enthusiasts. Uber Eats was never a separate startup and is an alias of Uber."
+}

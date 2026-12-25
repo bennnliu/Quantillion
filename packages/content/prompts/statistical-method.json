@@ -1,0 +1,1102 @@
+{
+  "id": "statistical-method",
+  "slot": 7,
+  "text": "Name a statistical method or technique.",
+  "label": "Statistical method",
+  "category": "Statistics",
+  "scope": "Ways to collect, model, test, forecast or show data. \"Test\", \"method\", \"analysis\" optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 140,
+  "strip": {
+    "prefix": [],
+    "suffix": ["method", "analysis", "technique", "test", "testing", "model", "modelling", "modeling", "estimation"]
+  },
+  "sources": [
+    "https://itl.nist.gov/div898/handbook/dtoc.htm",
+    "https://itl.nist.gov/div898/handbook/eda/eda_d.htm",
+    "https://link.springer.com/referenceworkentry/10.1007/978-3-642-04898-2_171"
+  ],
+  "answers": [
+    {
+      "display": "Descriptive statistics",
+      "aliases": [
+        "descriptive",
+        "summary statistics",
+        "mean",
+        "median",
+        "mode",
+        "average",
+        "averages",
+        "standard deviation",
+        "variance",
+        "central tendency",
+        "measures of central tendency",
+        "mean median mode",
+        "range",
+        "percentile",
+        "percentiles",
+        "quartiles"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Linear regression",
+      "aliases": [
+        "simple linear regression",
+        "line of best fit",
+        "best fit",
+        "linear",
+        "best fit line",
+        "trend line",
+        "simple regression"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Regression analysis",
+      "aliases": ["regression", "regressions"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Hypothesis testing",
+      "aliases": [
+        "hypothesis test",
+        "significance testing",
+        "null hypothesis",
+        "hypothesis",
+        "statistical significance",
+        "null hypothesis testing",
+        "p value",
+        "p-values"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "t-test",
+      "aliases": ["student's t-test", "t", "students t", "student", "two sample t-test", "paired t-test"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Analysis of variance",
+      "aliases": ["anova", "one way anova", "two way anova"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Logistic regression",
+      "aliases": ["logistic", "logit", "logit regression", "logit model"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Correlation",
+      "aliases": ["correlation analysis", "pearson correlation", "pearson", "pearson's correlation"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sampling",
+      "aliases": [
+        "sample survey",
+        "survey sampling",
+        "surveys",
+        "survey",
+        "polling",
+        "poll",
+        "questionnaire",
+        "interviews",
+        "interview"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Chi-squared test",
+      "aliases": ["chi squared", "chi square", "chi-square", "chi2", "chi square test"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Monte Carlo simulation",
+      "aliases": ["monte carlo", "simulation", "monte carlo method"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Bayesian inference",
+      "aliases": ["bayesian", "bayes", "bayesian statistics", "bayesian analysis", "bayes theorem"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Bootstrapping",
+      "aliases": ["bootstrap", "bootstrap resampling"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Principal component analysis",
+      "aliases": ["pca", "principal components", "principal component"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Multiple regression",
+      "aliases": [
+        "multiple linear regression",
+        "multivariate regression",
+        "multivariable regression",
+        "multilinear regression"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Least squares",
+      "aliases": ["ordinary least squares", "ols", "method of least squares", "least squares regression"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maximum likelihood estimation",
+      "aliases": ["mle", "maximum likelihood", "max likelihood"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Time series analysis",
+      "aliases": ["time series", "time series forecasting"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Factor analysis",
+      "aliases": ["factor", "exploratory factor analysis", "efa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cluster analysis",
+      "aliases": ["clustering", "cluster"],
+      "tier": "offindex"
+    },
+    {
+      "display": "k-means clustering",
+      "aliases": ["k means", "kmeans"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Confidence interval",
+      "aliases": [
+        "confidence intervals",
+        "interval estimation",
+        "interval estimate",
+        "margin of error",
+        "standard error"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Random sampling",
+      "aliases": ["simple random sampling", "srs", "random sample"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stratified sampling",
+      "aliases": ["stratified random sampling", "stratified", "stratification"],
+      "tier": "offindex"
+    },
+    {
+      "display": "A/B testing",
+      "aliases": ["ab test", "split testing", "split test", "a/b test"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cross-validation",
+      "aliases": ["cross validation", "k-fold cross validation", "k fold", "cv"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Randomized controlled trial",
+      "aliases": ["rct", "randomised controlled trial", "randomized trial", "controlled trial", "clinical trial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Data visualization",
+      "aliases": [
+        "data visualisation",
+        "graphing",
+        "charting",
+        "charts",
+        "graph",
+        "chart",
+        "plotting",
+        "graphs",
+        "infographic"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Inferential statistics",
+      "aliases": ["inferential", "statistical inference", "inference"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Z-test",
+      "aliases": ["z"],
+      "tier": "offindex"
+    },
+    {
+      "display": "F-test",
+      "aliases": ["f"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polynomial regression",
+      "aliases": ["polynomial", "quadratic regression"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Curve fitting",
+      "aliases": ["curve fit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Histogram",
+      "aliases": ["histograms"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Scatter plot",
+      "aliases": ["scatterplot", "scatter graph", "scatter", "scatter diagram", "scatter chart"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Box plot",
+      "aliases": ["boxplot", "box and whisker plot", "box and whisker", "box plots", "box and whiskers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Meta-analysis",
+      "aliases": ["meta"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Forecasting",
+      "aliases": ["forecast", "prediction", "predictive modelling", "predictive analytics", "predictive modeling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ARIMA",
+      "aliases": ["autoregressive integrated moving average", "box jenkins", "box-jenkins"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Moving average",
+      "aliases": ["rolling average", "moving averages", "moving average smoothing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Decision tree",
+      "aliases": [
+        "decision trees",
+        "cart",
+        "classification tree",
+        "classification and regression tree",
+        "regression tree"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Random forest",
+      "aliases": ["random forests"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Machine learning",
+      "aliases": ["ml", "statistical learning"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ridge regression",
+      "aliases": ["ridge", "tikhonov regularization"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lasso regression",
+      "aliases": ["lasso"],
+      "tier": "edge"
+    },
+    {
+      "display": "Poisson regression",
+      "aliases": ["poisson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nonlinear regression",
+      "aliases": ["non linear regression", "non-linear", "nonlinear least squares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stepwise regression",
+      "aliases": ["stepwise", "forward selection", "backward elimination", "stepwise selection"],
+      "tier": "edge"
+    },
+    {
+      "display": "Generalized linear model",
+      "aliases": ["glm", "generalised linear model", "general linear model"],
+      "tier": "edge"
+    },
+    {
+      "display": "Survival analysis",
+      "aliases": ["survival", "time to event analysis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kaplan-Meier estimator",
+      "aliases": ["kaplan meier", "kaplan meier curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Markov chain Monte Carlo",
+      "aliases": ["mcmc", "markov chain"],
+      "tier": "edge"
+    },
+    {
+      "display": "Linear discriminant analysis",
+      "aliases": ["lda", "discriminant analysis", "discriminant", "discriminant function analysis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Analysis of covariance",
+      "aliases": ["ancova"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multivariate analysis of variance",
+      "aliases": ["manova"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multivariate analysis",
+      "aliases": ["multivariate", "multivariate statistics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exponential smoothing",
+      "aliases": ["exponential", "simple exponential smoothing", "ewma", "exponentially weighted moving average"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kernel density estimation",
+      "aliases": ["kde", "kernel density"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mann-Whitney U test",
+      "aliases": ["mann whitney", "mann whitney u", "wilcoxon rank sum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wilcoxon signed-rank test",
+      "aliases": ["wilcoxon", "signed rank", "wilcoxon signed rank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kruskal-Wallis test",
+      "aliases": ["kruskal wallis", "kruskal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kolmogorov-Smirnov test",
+      "aliases": ["kolmogorov smirnov", "ks", "k-s test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shapiro-Wilk test",
+      "aliases": ["shapiro wilk", "shapiro", "normality test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fisher's exact test",
+      "aliases": ["fisher's exact", "fisher", "fishers exact"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rank correlation",
+      "aliases": [
+        "spearman",
+        "spearman's rank",
+        "spearman correlation",
+        "spearman rank correlation",
+        "kendall",
+        "kendall tau"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Propensity score matching",
+      "aliases": ["propensity score", "psm", "matching"],
+      "tier": "edge"
+    },
+    {
+      "display": "Difference-in-differences",
+      "aliases": ["difference in differences", "diff in diff", "did"],
+      "tier": "edge"
+    },
+    {
+      "display": "Instrumental variables",
+      "aliases": ["instrumental variable", "iv", "two stage least squares", "2sls", "iv regression"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regression discontinuity",
+      "aliases": ["regression discontinuity design", "rdd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Structural equation modelling",
+      "aliases": [
+        "sem",
+        "structural equation modeling",
+        "structural equation",
+        "path analysis",
+        "structural equation model"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Mixed-effects model",
+      "aliases": [
+        "mixed effects",
+        "multilevel modelling",
+        "hierarchical linear model",
+        "random effects",
+        "mixed model",
+        "multilevel model",
+        "hlm",
+        "hierarchical model"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Panel data analysis",
+      "aliases": [
+        "panel data",
+        "fixed effects",
+        "panel regression",
+        "longitudinal analysis",
+        "longitudinal data analysis"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Hierarchical clustering",
+      "aliases": ["agglomerative clustering", "dendrogram"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cluster sampling",
+      "aliases": ["area sampling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Systematic sampling",
+      "aliases": ["systematic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Convenience sampling",
+      "aliases": ["opportunity sampling", "convenience", "convenience sample"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quota sampling",
+      "aliases": ["quota"],
+      "tier": "edge"
+    },
+    {
+      "display": "Snowball sampling",
+      "aliases": ["snowball", "chain referral sampling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Resampling",
+      "aliases": ["re-sampling", "subsampling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jackknife",
+      "aliases": ["jackknife resampling", "jack knife"],
+      "tier": "edge"
+    },
+    {
+      "display": "Permutation test",
+      "aliases": ["randomization test", "permutation", "randomisation test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Method of moments",
+      "aliases": ["moments", "moment matching"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expectation-maximization",
+      "aliases": ["em algorithm", "em", "expectation maximization", "expectation maximisation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dimensionality reduction",
+      "aliases": ["dimension reduction"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multidimensional scaling",
+      "aliases": ["mds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Correspondence analysis",
+      "aliases": ["correspondence"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canonical correlation analysis",
+      "aliases": ["cca", "canonical correlation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Conjoint analysis",
+      "aliases": ["conjoint"],
+      "tier": "edge"
+    },
+    {
+      "display": "Outlier detection",
+      "aliases": ["anomaly detection", "outlier removal", "outliers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Standardization",
+      "aliases": ["normalisation", "normalization", "standardisation", "z-score", "z score", "scaling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interpolation",
+      "aliases": ["linear interpolation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Extrapolation",
+      "tier": "edge"
+    },
+    {
+      "display": "Imputation",
+      "aliases": ["multiple imputation", "missing data imputation", "mean imputation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Experimental design",
+      "aliases": [
+        "design of experiments",
+        "doe",
+        "randomization",
+        "randomisation",
+        "experiment",
+        "experiments",
+        "controlled experiment"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Factorial design",
+      "aliases": ["factorial experiment", "full factorial", "factorial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Power analysis",
+      "aliases": ["power", "sample size calculation", "statistical power"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exploratory data analysis",
+      "aliases": ["eda", "exploratory analysis", "exploratory"],
+      "tier": "edge"
+    },
+    {
+      "display": "Data mining",
+      "tier": "edge"
+    },
+    {
+      "display": "Quantile regression",
+      "aliases": ["quantile", "median regression"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robust regression",
+      "aliases": ["robust", "robust statistics", "m-estimation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cox regression",
+      "aliases": ["cox proportional hazards", "cox", "cox model", "proportional hazards model"],
+      "tier": "edge"
+    },
+    {
+      "display": "Probit model",
+      "aliases": ["probit", "probit regression"],
+      "tier": "edge"
+    },
+    {
+      "display": "Control chart",
+      "aliases": ["control charts", "shewhart chart", "statistical process control", "spc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Six Sigma",
+      "aliases": ["dmaic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cointegration",
+      "aliases": ["engle granger", "johansen test", "johansen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vector autoregression",
+      "aliases": ["var"],
+      "tier": "edge"
+    },
+    {
+      "display": "GARCH",
+      "aliases": ["arch", "garch model"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seasonal adjustment",
+      "aliases": ["deseasonalizing", "seasonal decomposition", "time series decomposition", "stl", "decomposition"],
+      "tier": "edge"
+    },
+    {
+      "display": "Autoregression",
+      "aliases": ["ar model", "autoregressive model", "autoregressive", "ar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tukey's HSD",
+      "aliases": ["tukey", "tukey test", "post hoc test", "honestly significant difference", "post hoc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bonferroni correction",
+      "aliases": ["bonferroni"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sensitivity analysis",
+      "aliases": ["sensitivity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bar chart",
+      "aliases": ["bar graph", "bar charts", "column chart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pie chart",
+      "aliases": ["pie", "pie charts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Line graph",
+      "aliases": ["line chart", "line plot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stem-and-leaf plot",
+      "aliases": ["stem and leaf", "stem and leaf diagram", "stemplot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Q-Q plot",
+      "aliases": ["qq plot", "quantile quantile plot", "normal probability plot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heat map",
+      "aliases": ["heatmap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frequency distribution",
+      "aliases": ["frequency table", "tally", "tally chart", "frequency"],
+      "tier": "edge"
+    },
+    {
+      "display": "Contingency table",
+      "aliases": ["cross tabulation", "crosstab", "cross tab", "two way table", "crosstabs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Census",
+      "tier": "edge"
+    },
+    {
+      "display": "Observational study",
+      "aliases": ["cohort study", "case control study", "observation", "cohort analysis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Neural network",
+      "aliases": ["neural networks", "deep learning"],
+      "tier": "edge"
+    },
+    {
+      "display": "Support vector machine",
+      "aliases": ["svm", "support vector"],
+      "tier": "edge"
+    },
+    {
+      "display": "k-nearest neighbours",
+      "aliases": ["knn", "k nearest neighbors", "nearest neighbour"],
+      "tier": "edge"
+    },
+    {
+      "display": "Naive Bayes",
+      "aliases": ["naive bayes classifier"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trend analysis",
+      "aliases": ["trend", "trend estimation", "trends"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Backtesting",
+      "aliases": ["backtest", "back testing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Welch's t-test",
+      "aliases": ["welch", "welch t"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jarque-Bera test",
+      "aliases": ["jarque bera"],
+      "tier": "edge"
+    },
+    {
+      "display": "Durbin-Watson test",
+      "aliases": ["durbin watson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hausman test",
+      "aliases": ["hausman", "durbin wu hausman"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chow test",
+      "aliases": ["chow"],
+      "tier": "edge"
+    },
+    {
+      "display": "White test",
+      "aliases": ["white"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bartlett's test",
+      "aliases": ["bartlett"],
+      "tier": "edge"
+    },
+    {
+      "display": "Breusch-Pagan test",
+      "aliases": ["breusch pagan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ljung-Box test",
+      "aliases": ["ljung box", "box pierce"],
+      "tier": "edge"
+    },
+    {
+      "display": "Focus group",
+      "aliases": ["focus groups"],
+      "tier": "edge"
+    },
+    {
+      "display": "Double-blind trial",
+      "aliases": ["double blind", "blinding", "single blind"],
+      "tier": "edge"
+    },
+    {
+      "display": "Data collection",
+      "aliases": ["collecting data"],
+      "tier": "edge"
+    },
+    {
+      "display": "Data cleaning",
+      "aliases": ["data cleansing", "data wrangling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scenario analysis",
+      "aliases": ["stress testing", "stress test", "scenario"],
+      "tier": "edge"
+    },
+    {
+      "display": "Value at risk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Feature selection",
+      "aliases": ["variable selection", "feature engineering"],
+      "tier": "edge"
+    },
+    {
+      "display": "Qualitative analysis",
+      "aliases": ["qualitative", "thematic analysis", "content analysis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quantitative analysis",
+      "aliases": ["quantitative", "quantitative research"],
+      "tier": "edge"
+    },
+    {
+      "display": "Text mining",
+      "aliases": ["sentiment analysis", "natural language processing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Supervised learning",
+      "aliases": ["classification"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unsupervised learning",
+      "aliases": ["unsupervised"],
+      "tier": "edge"
+    },
+    {
+      "display": "Area chart",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Treemap",
+      "aliases": ["tree map"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frequency polygon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gradient descent",
+      "aliases": ["stochastic gradient descent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matched pairs design",
+      "aliases": ["matched pairs", "matched pair"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chernoff faces",
+      "aliases": ["chernoff", "chernoff face"],
+      "tier": "fattail",
+      "fact": "It draws each row of data as a cartoon face, with numbers setting things like the nose, eyes and smile."
+    }
+  ],
+  "tail": [
+    "Elastic net|elastic net regression",
+    "Bayesian regression|bayesian linear regression",
+    "Partial least squares|pls|pls regression|projection to latent structures",
+    "Principal component regression|pcr|principal components regression",
+    "Multinomial logistic regression|multinomial|softmax regression|multinomial regression",
+    "Ordinal regression|ordered logit|ordinal logistic regression|ordered probit",
+    "Negative binomial regression|negative binomial",
+    "Zero-inflated model|zero inflated|zero inflated poisson",
+    "Tobit model|tobit|censored regression",
+    "Heckman correction|heckman|heckit|heckman selection",
+    "Generalized additive model|gam|generalised additive model",
+    "Generalized least squares|gls|generalised least squares",
+    "Weighted least squares|wls|weighted regression",
+    "Generalized method of moments|gmm|generalised method of moments",
+    "Generalized estimating equations|gee",
+    "Seemingly unrelated regressions|sur",
+    "Local regression|loess|lowess|local polynomial regression",
+    "Spline regression|splines|spline smoothing|smoothing spline",
+    "Kernel regression|nadaraya watson|kernel smoothing",
+    "Isotonic regression|isotonic",
+    "Segmented regression|piecewise regression|breakpoint analysis",
+    "Deming regression|total least squares|errors in variables",
+    "Theil-Sen estimator|theil sen",
+    "Least absolute deviations|lad",
+    "Beta regression",
+    "Gaussian process regression|gaussian process",
+    "Kriging|geostatistics",
+    "Response surface methodology|response surface|rsm",
+    "Latin hypercube sampling|latin hypercube",
+    "Latin square design|latin square",
+    "Randomized block design|block design|blocking|randomised block design",
+    "Split-plot design|split plot",
+    "Crossover study|crossover design|crossover trial",
+    "Taguchi methods|taguchi",
+    "Importance sampling",
+    "Rejection sampling|acceptance rejection",
+    "Gibbs sampling|gibbs sampler|gibbs",
+    "Metropolis-Hastings algorithm|metropolis hastings|metropolis",
+    "Hamiltonian Monte Carlo|hmc|hybrid monte carlo",
+    "Variational inference|variational bayes",
+    "Approximate Bayesian computation|abc",
+    "Empirical Bayes",
+    "Particle filter|sequential monte carlo",
+    "Kalman filter|kalman",
+    "Hidden Markov model|hmm|hidden markov",
+    "Bayesian network|bayes net|belief network",
+    "Sequential analysis|sequential testing|sequential probability ratio test|sprt",
+    "Adaptive sampling",
+    "Multistage sampling|multi stage sampling",
+    "Purposive sampling|judgmental sampling|judgement sampling|purposive",
+    "Reservoir sampling|reservoir",
+    "Capture-recapture|mark and recapture|capture recapture|mark recapture|capture mark recapture",
+    "Acceptance sampling",
+    "Respondent-driven sampling|rds",
+    "Oversampling|smote|undersampling",
+    "Independent component analysis|ica",
+    "Confirmatory factor analysis|cfa",
+    "Latent class analysis|lca|latent profile analysis",
+    "Latent Dirichlet allocation|topic modelling|topic modeling",
+    "Item response theory|irt|rasch model|rasch",
+    "Procrustes analysis|procrustes",
+    "Quadratic discriminant analysis|qda",
+    "t-SNE|tsne",
+    "UMAP",
+    "Spectral analysis|spectral density estimation|periodogram|fourier analysis",
+    "Wavelet analysis|wavelets",
+    "Spatial analysis|spatial statistics|spatial autocorrelation",
+    "Network analysis|social network analysis",
+    "Holt-Winters method|holt winters|triple exponential smoothing|holt",
+    "State space model|state space",
+    "Error correction model|ecm|vecm",
+    "Granger causality|granger",
+    "Augmented Dickey-Fuller test|adf|dickey fuller|unit root test|unit root",
+    "Change point detection|changepoint|change point analysis|change point",
+    "CUSUM|cumulative sum",
+    "Event study|event study methodology",
+    "Intervention analysis|interrupted time series",
+    "Synthetic control|synthetic control method",
+    "Mediation analysis|mediation",
+    "Causal inference|causal analysis|do-calculus",
+    "Inverse probability weighting|ipw|iptw",
+    "Double machine learning|double ml",
+    "Shrinkage|james stein estimator|james stein",
+    "Regularization|regularisation|penalized regression",
+    "Model selection|aic|bic|akaike information criterion",
+    "Bayesian model averaging|model averaging",
+    "Bagging|bootstrap aggregating",
+    "Boosting|gradient boosting|xgboost|adaboost",
+    "DBSCAN",
+    "Gaussian mixture model|mixture model|mixture modelling",
+    "Minimax estimation|minimax",
+    "Maximum a posteriori estimation|map|maximum a posteriori",
+    "Box-Cox transformation|box cox|power transform",
+    "Log transformation|log transform|data transformation|transformation",
+    "Fisher transformation|fisher z",
+    "Delta method|delta",
+    "Winsorizing|winsorization|winsorising|winsorisation",
+    "Trimming|truncation",
+    "Benjamini-Hochberg procedure|benjamini hochberg|false discovery rate|fdr",
+    "Holm-Bonferroni method|holm|holm bonferroni",
+    "Scheffé's method|scheffe",
+    "Dunnett's test|dunnett",
+    "Likelihood-ratio test|likelihood ratio|lrt",
+    "Wald test|wald",
+    "Score test|lagrange multiplier test",
+    "McNemar's test|mcnemar",
+    "Friedman test|friedman",
+    "Levene's test|levene",
+    "Log-rank test|log rank",
+    "Anderson-Darling test|anderson darling",
+    "Binomial test|binomial",
+    "Sign test|sign",
+    "Grubbs's test|grubbs",
+    "Runs test|runs",
+    "Goodness of fit|goodness of fit test",
+    "Equivalence testing|tost|non inferiority test",
+    "Repeated measures ANOVA|repeated measures",
+    "MANCOVA|multivariate analysis of covariance",
+    "Residual analysis|residual plot|residuals",
+    "Bland-Altman plot|bland altman|tukey mean difference plot",
+    "Violin plot|violin",
+    "Forest plot",
+    "Funnel plot",
+    "Biplot",
+    "Mosaic plot|marimekko chart|marimekko",
+    "Scree plot|scree",
+    "Correlogram|autocorrelation plot|acf plot",
+    "Pareto chart|pareto|pareto analysis",
+    "Run chart",
+    "Ogive|cumulative frequency graph|cumulative frequency curve",
+    "Dot plot|dotplot",
+    "Bubble chart|bubble plot",
+    "Radar chart|spider chart",
+    "Pictogram|pictograph",
+    "Venn diagram|venn",
+    "Median polish",
+    "Data smoothing|smoothing",
+    "Extreme value analysis|extreme value theory|peaks over threshold|block maxima",
+    "Copula modelling|copula|copulas",
+    "Reliability analysis|weibull analysis|failure analysis",
+    "ROC analysis|roc curve|roc",
+    "Inter-rater reliability|cohen's kappa|kappa",
+    "Delphi method|delphi",
+    "Uplift modelling|uplift",
+    "Association rule learning|market basket analysis|apriori|association rules",
+    "Conformal prediction|conformal",
+    "Fiducial inference|fiducial",
+    "Nonparametric statistics|non parametric test|nonparametric|non parametric",
+    "Parametric statistics|parametric test|parametric",
+    "Point estimation|point estimate|estimation",
+    "Small area estimation|small area",
+    "Poststratification|post stratification|mrp|raking",
+    "KPSS test|kpss",
+    "Phillips-Perron test|phillips perron",
+    "Breusch-Godfrey test|breusch godfrey",
+    "Cochran's Q test|cochran's q|cochran",
+    "Brown-Forsythe test|brown forsythe",
+    "G-test|g",
+    "Barnard's test|barnard",
+    "Mantel-Haenszel test|mantel haenszel|cochran mantel haenszel",
+    "Jonckheere test|jonckheere|jonckheere terpstra",
+    "Hosmer-Lemeshow test|hosmer lemeshow",
+    "Newman-Keuls method|newman keuls|student newman keuls",
+    "Dunn's test|dunn",
+    "Duncan's multiple range test|duncan",
+    "Fisher's least significant difference|least significant difference|fisher's lsd|lsd",
+    "Games-Howell test|games howell",
+    "Lilliefors test|lilliefors",
+    "D'Agostino's K-squared test|d'agostino|dagostino pearson",
+    "Cramér-von Mises test|cramer von mises",
+    "Mood's median test|mood's median|median test",
+    "Ramsey RESET test|ramsey reset|reset",
+    "Dixon's Q test|dixon|dixon's q",
+    "Page's trend test|page's trend",
+    "Kuiper's test|kuiper",
+    "Mann-Kendall test|mann kendall",
+    "Nemenyi test|nemenyi",
+    "Gage R&R|gage repeatability and reproducibility|measurement systems analysis",
+    "Theta method|theta",
+    "Croston's method|croston",
+    "Prophet",
+    "Nowcasting",
+    "Naive forecast|naive method|naive",
+    "Self-organizing map|kohonen map|self organising map",
+    "Autoencoder",
+    "Quasi-Monte Carlo|sobol sequence|low discrepancy sequence",
+    "Benford's law analysis|benford|benford's law",
+    "Triangulation",
+    "Waterfall chart",
+    "Swarm plot|beeswarm plot|strip plot",
+    "Gantt chart|gantt",
+    "RFM analysis|rfm",
+    "Bayesian optimization|bayesian optimisation",
+    "Non-negative matrix factorization|nmf|nnmf",
+    "Diebold-Mariano test|diebold mariano",
+    "Engle's ARCH test|arch lm"
+  ],
+  "ambiguous": [],
+  "notes": "Names the check reports as a typo apart are different real answers; an exact spelling always wins and a typo is only offered, so they are fine. Regression, testing, sampling, resampling, multivariate, time series, Bayesian, causal and graphical methods. The best-known tests count because a test is a method; the rarer ones belong to the statistical test prompt. Beginners type mean, median or standard deviation: these count together, once, as descriptive statistics. Fat Tail sources: https://link.springer.com/referenceworkentry/10.1007/978-3-642-04898-2_171 and https://en.wikipedia.org/wiki/Chernoff_face Named tests are in as methods because \"test\" is a method and players will type them."
+}

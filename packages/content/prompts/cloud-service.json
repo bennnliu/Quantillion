@@ -1,0 +1,1507 @@
+{
+  "id": "cloud-service",
+  "slot": 6,
+  "text": "Name a cloud service from Amazon, Microsoft or Google.",
+  "label": "Cloud service",
+  "category": "Code",
+  "scope": "AWS, Azure and Google Cloud services, their online apps, and the platforms; retired ones count.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 220,
+  "strip": {
+    "prefix": ["amazon", "aws", "microsoft", "azure", "google", "gcp"],
+    "suffix": ["service", "services"]
+  },
+  "sources": [
+    "https://docs.cloud.google.com/docs/product-list?hl=en",
+    "https://aws.amazon.com/blogs/aws/category/aws-snowmobile",
+    "https://www.cnbc.com/2024/04/17/aws-stops-selling-snowmobile-truck-for-cloud-migrations.html"
+  ],
+  "answers": [
+    {
+      "display": "Amazon S3",
+      "aliases": ["simple storage service", "S3", "s3 bucket", "s3 buckets"],
+      "tier": "consensus"
+    },
+    {
+      "display": "AWS Lambda",
+      "aliases": ["lambda function", "lambda functions", "Lambda"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Amazon EC2",
+      "aliases": ["elastic compute cloud", "EC2"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Amazon Web Services",
+      "aliases": ["AWS"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Microsoft Azure",
+      "aliases": ["Azure"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Google Cloud",
+      "aliases": ["GCP", "Google Cloud Platform"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Google Drive",
+      "aliases": ["GDrive", "drive"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Microsoft OneDrive",
+      "aliases": ["OneDrive", "sky drive", "skydrive"],
+      "tier": "consensus"
+    },
+    {
+      "display": "BigQuery",
+      "aliases": ["big query"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Amazon RDS",
+      "aliases": ["relational database service", "RDS"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Amazon DynamoDB",
+      "aliases": ["dynamo", "dynamo db"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Compute Engine",
+      "aliases": ["GCE", "google compute engine"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Azure Functions",
+      "tier": "crowded"
+    },
+    {
+      "display": "Cloud Storage",
+      "aliases": ["GCS", "google cloud storage"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Amazon CloudFront",
+      "aliases": ["cloud front"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon SageMaker",
+      "aliases": ["sage maker", "sagemaker ai"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon Redshift",
+      "aliases": ["red shift"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon VPC",
+      "aliases": ["virtual private cloud", "VPC", "google cloud vpc", "cloud vpc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon SQS",
+      "aliases": ["simple queue service", "SQS"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon SNS",
+      "aliases": ["simple notification service", "SNS"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon Route 53",
+      "aliases": ["route53"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AWS IAM",
+      "aliases": ["IAM", "identity and access management"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon CloudWatch",
+      "aliases": ["cloud watch", "cloudwatch logs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon EKS",
+      "aliases": ["elastic kubernetes", "EKS", "eks anywhere"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon ECS",
+      "aliases": ["elastic container", "ECS", "ecs anywhere"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AWS Fargate",
+      "aliases": ["Fargate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon Bedrock",
+      "aliases": ["Bedrock", "agentcore", "bedrock agentcore"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon Aurora",
+      "aliases": ["Aurora", "aurora dsql"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AWS CloudFormation",
+      "aliases": ["cloud formation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Azure DevOps",
+      "aliases": ["DevOps"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Azure Virtual Machines",
+      "aliases": ["azure vm", "azure vms", "virtual machines", "vm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Azure Blob Storage",
+      "aliases": ["blob", "blob storage"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Azure SQL Database",
+      "aliases": ["azure sql", "sql database", "sql azure"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Azure Cosmos DB",
+      "aliases": ["cosmos", "cosmosdb", "documentdb azure"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Microsoft Entra ID",
+      "aliases": ["entra", "azure ad", "azure active directory", "aad", "Entra ID", "active directory"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Azure Kubernetes Service",
+      "aliases": ["AKS", "Kubernetes Service"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Azure App Service",
+      "aliases": ["app services", "web apps", "App Service"],
+      "tier": "offindex"
+    },
+    {
+      "display": "App Engine",
+      "aliases": ["gae"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cloud Run",
+      "tier": "offindex"
+    },
+    {
+      "display": "Google Kubernetes Engine",
+      "aliases": ["GKE", "kubernetes engine"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cloud Functions",
+      "aliases": ["google cloud functions", "cloud run functions", "gcf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Firebase",
+      "tier": "offindex"
+    },
+    {
+      "display": "Gmail",
+      "aliases": ["google mail"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Google Docs",
+      "aliases": ["docs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Microsoft 365",
+      "aliases": ["office 365", "o365", "m365", "365", "word online", "excel online"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vertex AI",
+      "aliases": ["vertex", "gemini enterprise agent platform", "agent platform"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon EBS",
+      "aliases": ["elastic block store", "EBS"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Elastic Beanstalk",
+      "aliases": ["beanstalk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon API Gateway",
+      "aliases": ["aws api gateway", "API Gateway"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Power BI",
+      "tier": "offindex"
+    },
+    {
+      "display": "Microsoft Teams",
+      "aliases": ["teams"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SharePoint",
+      "aliases": ["sharepoint online"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pub/Sub",
+      "aliases": ["pubsub", "cloud pubsub"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spanner",
+      "aliases": ["cloud spanner"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Google Photos",
+      "aliases": ["photos"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Google Sheets",
+      "aliases": ["sheets"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Google Meet",
+      "aliases": ["meet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Google Workspace",
+      "aliases": ["g suite", "gsuite", "Workspace"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Colab",
+      "aliases": ["google colab", "colaboratory", "colab enterprise"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GitHub",
+      "aliases": ["github.com"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Outlook",
+      "aliases": ["outlook.com", "hotmail"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Google Calendar",
+      "aliases": ["calendar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Google Slides",
+      "aliases": ["slides"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Google Forms",
+      "aliases": ["forms"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Microsoft Copilot",
+      "aliases": ["copilot"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gemini",
+      "aliases": ["google gemini", "gemini enterprise"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Prime Video",
+      "aliases": ["amazon prime video", "prime", "amazon prime"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Google Analytics",
+      "aliases": ["Analytics"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cloud Translation",
+      "aliases": ["translation api", "google translate", "translate", "google translator"],
+      "tier": "offindex"
+    },
+    {
+      "display": "YouTube",
+      "tier": "offindex"
+    },
+    {
+      "display": "Google Maps",
+      "aliases": ["maps", "google maps platform"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amazon ElastiCache",
+      "aliases": ["elasticache"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Kinesis",
+      "aliases": ["Kinesis"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Glue",
+      "aliases": ["Glue"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Athena",
+      "aliases": ["Athena"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon EMR",
+      "aliases": ["elastic mapreduce", "elastic map reduce", "EMR"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Step Functions",
+      "aliases": ["step functions"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon EventBridge",
+      "aliases": ["event bridge", "cloudwatch events"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Cognito",
+      "aliases": ["Cognito"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS CloudTrail",
+      "aliases": ["cloud trail"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon EFS",
+      "aliases": ["elastic file system", "EFS"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon S3 Glacier",
+      "aliases": ["glacier", "s3 glacier"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Amplify",
+      "aliases": ["Amplify"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Lightsail",
+      "aliases": ["light sail"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon ECR",
+      "aliases": ["elastic container registry", "ECR"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Secrets Manager",
+      "aliases": ["Secrets Manager"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS KMS",
+      "aliases": ["kms", "key management service"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Snowball",
+      "aliases": ["Snowball", "snowball edge", "snow family"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Rekognition",
+      "aliases": ["rekognition"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Lex",
+      "aliases": ["Lex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Polly",
+      "aliases": ["Polly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon SES",
+      "aliases": ["simple email service", "SES"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS CodePipeline",
+      "aliases": ["code pipeline"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS CDK",
+      "aliases": ["cloud development kit", "CDK"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elastic Load Balancing",
+      "aliases": ["ELB", "elastic load balancer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Q",
+      "aliases": [
+        "amazon q developer",
+        "q developer",
+        "codewhisperer",
+        "amazon codewhisperer",
+        "Q",
+        "q business",
+        "amazon q business"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon OpenSearch Service",
+      "aliases": ["opensearch", "elasticsearch service", "OpenSearch Service"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Synapse Analytics",
+      "aliases": ["synapse", "Synapse Analytics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Data Factory",
+      "aliases": ["data factory", "adf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Key Vault",
+      "aliases": ["key vault"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Monitor",
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Service Bus",
+      "aliases": ["service bus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Logic Apps",
+      "aliases": ["logic apps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Microsoft Fabric",
+      "aliases": ["fabric"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure OpenAI",
+      "aliases": ["azure openai service"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Cognitive Services",
+      "aliases": ["cognitive services", "azure ai services", "ai services", "foundry tools"],
+      "tier": "edge"
+    },
+    {
+      "display": "Microsoft Foundry",
+      "aliases": ["azure ai foundry", "ai foundry", "foundry", "azure ai studio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Databricks",
+      "aliases": ["databricks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud SQL",
+      "tier": "edge"
+    },
+    {
+      "display": "Bigtable",
+      "aliases": ["big table", "cloud bigtable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Firestore",
+      "aliases": ["cloud firestore"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dataflow",
+      "aliases": ["cloud dataflow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dataproc",
+      "aliases": ["cloud dataproc", "managed service for apache spark"],
+      "tier": "edge"
+    },
+    {
+      "display": "Looker",
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Connect",
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon WorkSpaces",
+      "aliases": ["workspaces"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Batch",
+      "aliases": ["azure batch", "cloud batch", "google batch", "Batch"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Outposts",
+      "aliases": ["outposts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Pipelines",
+      "aliases": ["Pipelines"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Container Apps",
+      "aliases": ["container apps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Container Instances",
+      "aliases": ["aci", "container instances"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Virtual Network",
+      "aliases": ["vnet", "virtual network"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Front Door",
+      "aliases": ["front door"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Sentinel",
+      "aliases": ["sentinel", "microsoft sentinel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud Build",
+      "tier": "edge"
+    },
+    {
+      "display": "Artifact Registry",
+      "aliases": ["container registry google", "gcr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud CDN",
+      "tier": "edge"
+    },
+    {
+      "display": "Azure CDN",
+      "aliases": ["azure content delivery network"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud DNS",
+      "tier": "edge"
+    },
+    {
+      "display": "Azure DNS",
+      "tier": "edge"
+    },
+    {
+      "display": "Xbox Cloud Gaming",
+      "aliases": ["xcloud", "xbox cloud", "xbox game pass", "game pass"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stadia",
+      "aliases": ["google stadia"],
+      "tier": "edge"
+    },
+    {
+      "display": "GitHub Copilot",
+      "tier": "edge"
+    },
+    {
+      "display": "Google Chat",
+      "aliases": ["Chat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Google Keep",
+      "aliases": ["keep"],
+      "tier": "edge"
+    },
+    {
+      "display": "Google One",
+      "aliases": ["One"],
+      "tier": "edge"
+    },
+    {
+      "display": "Google Sites",
+      "aliases": ["sites"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dynamics 365",
+      "aliases": ["dynamics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exchange Online",
+      "aliases": ["exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Power Apps",
+      "aliases": ["powerapps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Power Automate",
+      "aliases": ["microsoft flow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Data Studio",
+      "aliases": ["looker studio", "google data studio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud Shell",
+      "aliases": ["cloudshell", "aws cloudshell", "azure cloud shell"],
+      "tier": "edge"
+    },
+    {
+      "display": "Microsoft Defender for Cloud",
+      "aliases": ["defender for cloud", "azure security center", "microsoft defender"],
+      "tier": "edge"
+    },
+    {
+      "display": "Microsoft Intune",
+      "aliases": ["intune"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon QuickSight",
+      "aliases": ["quicksight", "quick sight", "amazon quick", "quick suite"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon GuardDuty",
+      "aliases": ["guard duty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Mechanical Turk",
+      "aliases": ["mechanical turk", "mturk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Translate",
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Transcribe",
+      "aliases": ["transcribe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Textract",
+      "aliases": ["textract"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS CodeBuild",
+      "aliases": ["code build"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS CodeCommit",
+      "aliases": ["code commit"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS CodeDeploy",
+      "aliases": ["code deploy"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Cloud9",
+      "aliases": ["cloud 9"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Systems Manager",
+      "aliases": ["SSM", "systems manager"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS WAF",
+      "aliases": ["web application firewall", "WAF"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Shield",
+      "aliases": ["Shield"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Config",
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Organizations",
+      "aliases": ["organizations"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Backup",
+      "aliases": ["backup", "azure backup"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Neptune",
+      "aliases": ["neptune"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon DocumentDB",
+      "aliases": ["documentdb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon FSx",
+      "aliases": ["fsx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon MSK",
+      "aliases": ["managed streaming for kafka", "managed streaming for apache kafka", "MSK"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Data Firehose",
+      "aliases": ["firehose", "kinesis firehose", "kinesis data firehose", "Data Firehose"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS IoT Core",
+      "aliases": ["IoT Core", "aws iot", "iot"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS App Runner",
+      "aliases": ["app runner"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon GameLift",
+      "aliases": ["game lift"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Machine Learning",
+      "aliases": ["azure ml", "Machine Learning"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Event Hubs",
+      "aliases": ["event hubs", "event hub"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Event Grid",
+      "aliases": ["event grid"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Load Balancer",
+      "aliases": ["load balancer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Resource Manager",
+      "aliases": ["arm templates", "Resource Manager"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure AI Search",
+      "aliases": ["ai search", "azure search", "cognitive search"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Files",
+      "aliases": ["Files"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Data Lake Storage",
+      "aliases": ["data lake", "azure data lake", "Data Lake Storage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Repos",
+      "aliases": ["Repos"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Boards",
+      "aliases": ["Boards"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Policy",
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Firewall",
+      "aliases": ["Firewall"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Automation",
+      "aliases": ["Automation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure IoT Hub",
+      "aliases": ["iot hub"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Container Registry",
+      "aliases": ["acr", "Container Registry"],
+      "tier": "edge"
+    },
+    {
+      "display": "Application Insights",
+      "aliases": ["app insights"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Arc",
+      "aliases": ["arc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Stack",
+      "aliases": ["azure stack hci", "azure local"],
+      "tier": "edge"
+    },
+    {
+      "display": "Memorystore",
+      "aliases": ["cloud memorystore"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud Monitoring",
+      "aliases": ["stackdriver", "google cloud observability"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud Logging",
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud Scheduler",
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud Tasks",
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud Composer",
+      "aliases": ["composer", "managed service for apache airflow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dialogflow",
+      "aliases": ["dialogflow cx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Apigee",
+      "tier": "edge"
+    },
+    {
+      "display": "Anthos",
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud Armor",
+      "tier": "edge"
+    },
+    {
+      "display": "AutoML",
+      "aliases": ["cloud automl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud TPU",
+      "aliases": ["tpu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud Vision",
+      "aliases": ["vision api", "cloud vision api"],
+      "tier": "edge"
+    },
+    {
+      "display": "Speech-to-Text",
+      "aliases": ["speech to text"],
+      "tier": "edge"
+    },
+    {
+      "display": "Text-to-Speech",
+      "aliases": ["text to speech"],
+      "tier": "edge"
+    },
+    {
+      "display": "reCAPTCHA",
+      "aliases": ["recaptcha enterprise"],
+      "tier": "edge"
+    },
+    {
+      "display": "Google Earth Engine",
+      "aliases": ["earth engine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Datastore",
+      "aliases": ["cloud datastore"],
+      "tier": "edge"
+    },
+    {
+      "display": "Secret Manager",
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud IAM",
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Virtual Desktop",
+      "aliases": ["windows virtual desktop", "avd", "Virtual Desktop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Microsoft Purview",
+      "aliases": ["purview", "azure purview"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Auto Scaling",
+      "aliases": ["autoscaling", "ec2 auto scaling"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Certificate Manager",
+      "aliases": ["ACM", "Certificate Manager"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS X-Ray",
+      "aliases": ["xray"],
+      "tier": "edge"
+    },
+    {
+      "display": "AlloyDB",
+      "aliases": ["alloy db"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Marketplace",
+      "aliases": ["Marketplace"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bing",
+      "tier": "edge"
+    },
+    {
+      "display": "Skype",
+      "tier": "edge"
+    },
+    {
+      "display": "Microsoft OneNote",
+      "aliases": ["OneNote"],
+      "tier": "edge"
+    },
+    {
+      "display": "Google Classroom",
+      "aliases": ["Classroom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Google Play",
+      "aliases": ["play store"],
+      "tier": "edge"
+    },
+    {
+      "display": "YouTube Music",
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Music",
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Alexa",
+      "aliases": ["alexa"],
+      "tier": "edge"
+    },
+    {
+      "display": "NotebookLM",
+      "tier": "edge"
+    },
+    {
+      "display": "Audible",
+      "tier": "edge"
+    },
+    {
+      "display": "Twitch",
+      "tier": "edge"
+    },
+    {
+      "display": "LinkedIn",
+      "tier": "edge"
+    },
+    {
+      "display": "GitHub Actions",
+      "tier": "edge"
+    },
+    {
+      "display": "GitHub Codespaces",
+      "aliases": ["codespaces", "visual studio codespaces"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure Cost Management",
+      "aliases": ["cost management"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azure DevTest Labs",
+      "aliases": ["devtest labs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Copilot Studio",
+      "aliases": ["power virtual agents"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS VPN",
+      "aliases": ["site to site vpn", "client vpn", "aws client vpn"],
+      "tier": "edge"
+    },
+    {
+      "display": "AWS SAM",
+      "aliases": ["serverless application model", "SAM"],
+      "tier": "edge"
+    },
+    {
+      "display": "Firebase Studio",
+      "tier": "edge"
+    },
+    {
+      "display": "Google Search",
+      "tier": "edge"
+    },
+    {
+      "display": "AWS Snowmobile",
+      "aliases": ["snowmobile"],
+      "tier": "fattail",
+      "fact": "Amazon once sent a truck hauling a 45-foot shipping container to carry data to its cloud."
+    }
+  ],
+  "tail": [
+    "Amazon Inspector|aws inspector|Inspector",
+    "Amazon Macie|macie",
+    "AWS Security Hub|security hub",
+    "AWS Control Tower|control tower",
+    "AWS Trusted Advisor|trusted advisor",
+    "AWS Direct Connect|direct connect",
+    "AWS Transit Gateway|transit gateway",
+    "AWS PrivateLink|private link|privatelink",
+    "Amazon MQ|MQ",
+    "AWS Lake Formation|lake formation",
+    "Amazon Keyspaces|keyspaces",
+    "Amazon Timestream|timestream",
+    "Amazon QLDB|quantum ledger database|QLDB",
+    "Amazon MemoryDB|memory db",
+    "AWS Storage Gateway|storage gateway",
+    "AWS Transfer Family|transfer family",
+    "AWS DataSync|datasync",
+    "AWS Database Migration Service|DMS|database migration|Database Migration Service",
+    "AWS Application Migration Service|MGN|Application Migration Service",
+    "AWS Elastic Disaster Recovery|elastic disaster recovery",
+    "AWS Snowcone|snowcone",
+    "AWS Wavelength|wavelength",
+    "AWS Local Zones|local zones",
+    "AWS Ground Station|ground station",
+    "Amazon Braket|braket",
+    "AWS IoT Greengrass|greengrass|IoT Greengrass",
+    "Amazon Comprehend|comprehend",
+    "Amazon Kendra|kendra",
+    "Amazon Personalize|Personalize",
+    "Amazon Forecast",
+    "Amazon Fraud Detector|fraud detector",
+    "Amazon CodeGuru|codeguru|code guru",
+    "Kiro",
+    "Amazon Nova|nova",
+    "AWS CodeArtifact|code artifact",
+    "AWS AppSync|app sync",
+    "Amazon AppFlow|app flow",
+    "Amazon Managed Workflows for Apache Airflow|MWAA|managed airflow|Managed Workflows for Apache Airflow",
+    "Amazon Pinpoint|pinpoint|end user messaging|aws end user messaging",
+    "Amazon Chime|chime",
+    "Amazon WorkMail|work mail",
+    "Amazon WorkDocs|work docs",
+    "Amazon AppStream|appstream",
+    "AWS Elemental MediaConvert|mediaconvert|elemental|Elemental MediaConvert",
+    "Amazon IVS|interactive video service|IVS",
+    "Amazon Lumberyard|lumberyard",
+    "Amazon Sumerian|sumerian",
+    "AWS RoboMaker|robomaker",
+    "AWS DeepRacer|deepracer",
+    "AWS DeepLens|deeplens",
+    "Amazon Honeycode|honeycode",
+    "AWS Elastic Transcoder|elastic transcoder",
+    "Amazon SimpleDB|simple db",
+    "Amazon SWF|simple workflow|SWF",
+    "AWS Data Pipeline|data pipeline",
+    "AWS OpsWorks|opsworks",
+    "AWS Proton|proton",
+    "Amazon Managed Grafana|managed grafana",
+    "Amazon Managed Service for Prometheus|managed prometheus|Managed Service for Prometheus",
+    "AWS Cost Explorer|cost explorer",
+    "AWS Budgets|Budgets",
+    "Amazon Augmented AI|A2I|Augmented AI",
+    "AWS HealthLake|healthlake",
+    "Amazon Location Service|location service",
+    "Amazon Security Lake|security lake",
+    "AWS CloudHSM|cloud hsm",
+    "AWS Directory Service|directory service",
+    "AWS IAM Identity Center|identity center|aws sso|IAM Identity Center",
+    "AWS Global Accelerator|global accelerator",
+    "AWS App Mesh|app mesh",
+    "AWS Cloud Map|cloud map",
+    "AWS Image Builder|image builder",
+    "Amazon Elastic Inference|elastic inference",
+    "AWS Clean Rooms|clean rooms",
+    "AWS Data Exchange|data exchange",
+    "Amazon DataZone|datazone",
+    "AWS Supply Chain|Supply Chain",
+    "Amazon Verified Permissions|verified permissions",
+    "AWS Audit Manager|Audit Manager",
+    "AWS Resilience Hub|resilience hub",
+    "Amazon DevOps Guru|devops guru",
+    "AWS Fault Injection Service|fault injection simulator|fis|Fault Injection Service",
+    "Amazon Lookout|Lookout",
+    "AWS Panorama|panorama",
+    "Amazon Photos",
+    "Amazon Drive|amazon cloud drive",
+    "Azure Table Storage|table storage",
+    "Azure Queue Storage|queue storage",
+    "Azure Managed Disks|managed disks|disk storage",
+    "Azure Application Gateway|application gateway|azure app gateway|app gateway",
+    "Azure Traffic Manager|traffic manager",
+    "Azure ExpressRoute|express route",
+    "Azure VPN Gateway|vpn gateway",
+    "Azure Bastion|bastion",
+    "Azure DDoS Protection|DDoS Protection",
+    "Azure Lighthouse|lighthouse",
+    "Azure Advisor|Advisor",
+    "Azure Site Recovery|site recovery",
+    "Azure Migrate|Migrate",
+    "Azure Database for PostgreSQL|azure postgres|azure postgresql|Database for PostgreSQL",
+    "Azure Database for MySQL|azure mysql|Database for MySQL",
+    "Azure Database for MariaDB|azure mariadb|Database for MariaDB",
+    "Azure SQL Managed Instance|sql managed instance|managed instance",
+    "Azure Cache for Redis|azure redis|azure redis cache|azure managed redis|Cache for Redis",
+    "Azure HorizonDB|horizondb",
+    "Azure API Management|api management|apim",
+    "Azure Stream Analytics|stream analytics",
+    "Azure Data Explorer|data explorer|adx",
+    "Azure HDInsight|hdinsight",
+    "Azure Analysis Services|analysis services",
+    "Azure Bot Service|bot service|bot framework",
+    "Azure Speech|azure ai speech|speech service|Speech",
+    "Azure AI Vision|computer vision|azure vision|AI Vision",
+    "Azure Document Intelligence|document intelligence|form recognizer",
+    "Azure IoT Central|iot central",
+    "Azure IoT Edge|iot edge",
+    "Azure Sphere|Sphere",
+    "Azure Digital Twins|digital twins",
+    "Azure Maps",
+    "Azure SignalR Service|signalr|SignalR Service",
+    "Azure Communication Services|communication services",
+    "Azure Notification Hubs|notification hubs",
+    "Azure Static Web Apps|static web apps",
+    "Azure Spring Apps|spring apps",
+    "Azure Service Fabric|service fabric",
+    "Azure Red Hat OpenShift|openshift|Red Hat OpenShift",
+    "Azure VMware Solution|VMware Solution",
+    "Azure VM Scale Sets|scale sets|vmss|VM Scale Sets|azure virtual machine scale sets|virtual machine scale sets",
+    "Azure Artifacts|Artifacts",
+    "Azure Test Plans|Test Plans",
+    "Azure Quantum|Quantum",
+    "Azure Orbital|Orbital",
+    "Log Analytics|azure log analytics",
+    "Power Platform",
+    "Windows 365|cloud pc",
+    "Filestore|cloud filestore",
+    "Persistent Disk|persistent disks",
+    "Cloud Load Balancing|google load balancer",
+    "Cloud NAT",
+    "Cloud Interconnect",
+    "Cloud VPN",
+    "Cloud Router",
+    "Cloud KMS|google kms|google cloud kms",
+    "Security Command Center",
+    "Google SecOps|chronicle|SecOps",
+    "Cloud Trace",
+    "Cloud Profiler",
+    "Error Reporting",
+    "Cloud Code",
+    "Cloud Deploy",
+    "Cloud Workflows|workflows",
+    "Eventarc",
+    "Cloud Workstations",
+    "Cloud Source Repositories",
+    "Cloud Data Fusion|data fusion",
+    "Datastream",
+    "Dataform",
+    "Dataplex|knowledge catalog",
+    "BigLake|lakehouse",
+    "Dataprep",
+    "Analytics Hub",
+    "Natural Language API|cloud natural language",
+    "Video Intelligence API|video intelligence",
+    "Document AI|docai",
+    "Deep Learning VM",
+    "Vertex AI Search",
+    "VMware Engine",
+    "Transcoder API",
+    "Media CDN",
+    "Cloud Domains",
+    "Cloud IDS",
+    "Network Connectivity Center",
+    "Cloud Service Mesh|traffic director|service mesh",
+    "Binary Authorization",
+    "Identity Platform",
+    "Identity-Aware Proxy|IAP",
+    "Cloud Asset Inventory",
+    "Storage Transfer Service",
+    "Transfer Appliance",
+    "Cloud Healthcare API|healthcare api",
+    "Cloud Billing",
+    "Google Vault|vault",
+    "Cloud IoT Core|google iot core",
+    "AWS Elemental MediaLive|medialive|Elemental MediaLive",
+    "AWS Elemental MediaPackage|mediapackage|Elemental MediaPackage",
+    "Amazon Monitron|monitron",
+    "Amazon Detective|detective",
+    "AWS Artifact",
+    "AWS Network Firewall|network firewall",
+    "AWS Firewall Manager|firewall manager",
+    "AWS Resource Access Manager|RAM|resource access manager",
+    "AWS Service Catalog|service catalog",
+    "AWS License Manager|license manager",
+    "AWS Compute Optimizer|compute optimizer",
+    "AWS Well-Architected Tool|well architected tool",
+    "AWS Health Dashboard|aws health",
+    "AWS Device Farm|device farm",
+    "AWS AppConfig|appconfig",
+    "AWS Copilot CLI|aws copilot",
+    "AWS ParallelCluster|parallelcluster",
+    "Red Hat OpenShift Service on AWS|ROSA",
+    "Amazon Managed Blockchain|managed blockchain",
+    "DynamoDB Accelerator|DAX",
+    "Amazon VPC Lattice|vpc lattice",
+    "Amazon CloudSearch|cloudsearch",
+    "AWS CodeStar|codestar",
+    "AWS App Studio|app studio",
+    "PartyRock",
+    "AWS Transform|mainframe modernization|aws mainframe modernization",
+    "AWS HealthOmics|healthomics|amazon omics",
+    "AWS SimSpace Weaver|simspace weaver",
+    "AWS IoT TwinMaker|iot twinmaker",
+    "AWS IoT SiteWise|iot sitewise",
+    "AWS IoT Analytics|iot analytics",
+    "AWS IoT Events|iot events",
+    "FreeRTOS",
+    "Amazon FinSpace|finspace",
+    "AWS Payment Cryptography|payment cryptography",
+    "AWS Private 5G|private 5g",
+    "Amazon Elastic VMware Service|elastic vmware service|EVS",
+    "VMware Cloud on AWS",
+    "AWS Deadline Cloud|deadline cloud",
+    "AWS Entity Resolution|entity resolution",
+    "AWS re:Post",
+    "Amazon Nova Act|nova act",
+    "Amazon CodeCatalyst|codecatalyst",
+    "Savings Plans",
+    "AWS Resource Explorer|resource explorer",
+    "NAT Gateway|azure nat gateway",
+    "Amazon Machine Image|AMI|deep learning ami",
+    "Alexa for Business",
+    "AWS IQ",
+    "Amazon Pay",
+    "Kindle|amazon kindle",
+    "Azure NetApp Files|netapp files",
+    "Azure Load Testing|load testing",
+    "Azure Chaos Studio|chaos studio",
+    "Microsoft Dev Box|dev box",
+    "Azure Lab Services|lab services",
+    "Azure Media Services|media services",
+    "Azure Confidential Ledger|confidential ledger",
+    "Azure Dedicated HSM|dedicated hsm",
+    "Azure Blueprints|blueprints",
+    "Azure Attestation|attestation",
+    "Azure Virtual WAN|virtual wan",
+    "Azure Network Watcher|network watcher",
+    "Azure Translator|translator",
+    "Language Understanding|LUIS",
+    "QnA Maker",
+    "Azure AI Content Safety|content safety",
+    "Azure Video Indexer|video indexer",
+    "Azure Personalizer|Personalizer",
+    "Azure Anomaly Detector|anomaly detector",
+    "Azure Metrics Advisor|metrics advisor",
+    "Azure Face|face api",
+    "Azure Remote Rendering|remote rendering",
+    "Azure Spatial Anchors|spatial anchors",
+    "Azure Time Series Insights|time series insights",
+    "Azure Data Share|data share",
+    "Azure Data Catalog|data catalog",
+    "Azure Elastic SAN|elastic san",
+    "Azure CycleCloud|cyclecloud",
+    "Azure HPC Cache|hpc cache",
+    "Azure Relay|relay",
+    "Azure App Configuration|app configuration",
+    "Azure Web PubSub|web pubsub",
+    "Azure Fluid Relay|fluid relay",
+    "Microsoft Viva|viva",
+    "Viva Engage|yammer",
+    "Microsoft Planner|planner",
+    "Microsoft Stream|stream",
+    "Microsoft Sway|sway",
+    "Microsoft To Do|to do",
+    "Microsoft Loop|loop",
+    "Power Pages",
+    "Dataverse",
+    "PlayFab",
+    "Vertex AI Agent Builder|agent builder",
+    "Cloud Endpoints",
+    "Cloud Debugger",
+    "VPC Service Controls",
+    "Recommender|recommendations ai",
+    "Contact Center AI|ccai",
+    "Migrate to Virtual Machines|migrate to vms",
+    "Backup and DR Service|backup and dr",
+    "Bare Metal Solution",
+    "Cloud Talent Solution|talent solution",
+    "Live Stream API",
+    "Video Stitcher API|video stitcher",
+    "Immersive Stream",
+    "Assured Workloads",
+    "BeyondCorp|chrome enterprise premium|beyondcorp enterprise",
+    "Certificate Authority Service",
+    "Sensitive Data Protection|cloud dlp|dlp",
+    "VirusTotal",
+    "Mandiant",
+    "Parallelstore",
+    "Managed Lustre",
+    "Hyperdisk",
+    "Local SSD",
+    "Google Distributed Cloud",
+    "App Hub",
+    "Config Connector",
+    "AppSheet",
+    "Imagen",
+    "Veo",
+    "Gemini Code Assist|code assist|duet ai",
+    "Google Agentspace|agentspace",
+    "Google Domains",
+    "Google Pay|google wallet",
+    "Google Fit",
+    "Google Tasks|tasks",
+    "Google Contacts|contacts",
+    "Jules",
+    "Google Antigravity|antigravity"
+  ],
+  "ambiguous": [
+    { "text": "functions", "answers": ["azure-functions", "cloud-functions"] },
+    { "text": "function", "answers": ["azure-functions", "cloud-functions"] },
+    { "text": "storage", "answers": ["cloud-storage", "azure-blob-storage", "amazon-s3"] },
+    { "text": "kubernetes", "answers": ["google-kubernetes-engine", "azure-kubernetes-service", "amazon-eks"] },
+    { "text": "sql", "answers": ["azure-sql-database", "cloud-sql", "amazon-rds"] },
+    { "text": "cdn", "answers": ["amazon-cloudfront", "azure-cdn", "cloud-cdn"] },
+    { "text": "dns", "answers": ["amazon-route-53", "azure-dns", "cloud-dns"] },
+    { "text": "monitor", "answers": ["azure-monitor", "amazon-cloudwatch", "cloud-monitoring"] },
+    { "text": "k8s", "answers": ["google-kubernetes-engine", "azure-kubernetes-service", "amazon-eks"] },
+    { "text": "monitoring", "answers": ["azure-monitor", "amazon-cloudwatch", "cloud-monitoring"] },
+    { "text": "search", "answers": ["google-search", "azure-ai-search"] },
+    { "text": "pay", "answers": ["google-pay", "amazon-pay"] }
+  ],
+  "notes": "Near-neighbour warnings are short product codes; typo offers need confirmation. Same-named services of two vendors (Batch, Cloud Shell, Backup) count once. Ranked by editors' judgement. Google list checked against the product list page, including 2026 renames; AWS and Azure from knowledge. Vendor names are optional. Jackpot sources: https://www.cnbc.com/2024/04/17/aws-stops-selling-snowmobile-truck-for-cloud-migrations.html and https://www.infoworld.com/article/3715400/aws-snowmobile-drives-into-the-sunset.html"
+}

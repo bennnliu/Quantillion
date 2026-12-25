@@ -1,0 +1,1464 @@
+{
+  "id": "startup-term",
+  "slot": 4,
+  "text": "Name a piece of startup or venture capital jargon.",
+  "label": "Startup jargon",
+  "category": "Startups",
+  "scope": "Words and phrases that founders, startup teams and venture investors use.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 120,
+  "strip": {
+    "prefix": ["startup"],
+    "suffix": ["funding", "round", "financing", "investor", "investors", "startup", "company"]
+  },
+  "sources": [
+    "https://www.embroker.com/blog/startup-venture-capital-terms/",
+    "https://pitchbook.com/blog/private-equity-and-venture-capital-glossary",
+    "https://www.nngroup.com/articles/wizard-of-oz/"
+  ],
+  "answers": [
+    {
+      "display": "Unicorn",
+      "aliases": ["unicorns"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Seed round",
+      "aliases": [
+        "seed",
+        "seed funding",
+        "seed stage",
+        "seed capital",
+        "seed money",
+        "seed investment",
+        "series seed",
+        "seed fund"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Angel investor",
+      "aliases": ["angel", "angels", "angel investing", "business angel", "angel investment"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Series A",
+      "aliases": [],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "Pivot",
+      "aliases": ["pivoting"],
+      "tier": "consensus"
+    },
+    {
+      "display": "MVP",
+      "aliases": ["minimum viable product", "minimal viable product"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Burn rate",
+      "aliases": ["burn", "cash burn", "burning cash", "net burn", "gross burn"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pitch deck",
+      "aliases": ["deck", "slide deck"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Venture capital",
+      "aliases": [
+        "vc",
+        "venture capitalist",
+        "venture",
+        "vcs",
+        "vc funding",
+        "venture capitalists",
+        "venture fund",
+        "vc fund",
+        "vc firm",
+        "venture capital firm"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bootstrapping",
+      "aliases": ["bootstrap", "bootstrapped", "self funded", "self funding", "bootstrapper", "bootstrappers"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Runway",
+      "aliases": ["cash runway"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Product-market fit",
+      "aliases": ["pmf", "product market fit", "market fit"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Term sheet",
+      "aliases": ["termsheet"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Disruption",
+      "aliases": ["disrupt", "disruptive", "disruptive innovation", "disruptor", "disrupting"],
+      "tier": "crowded"
+    },
+    {
+      "display": "IPO",
+      "aliases": ["initial public offering", "going public", "go public"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Valuation",
+      "aliases": ["valuations"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Equity",
+      "aliases": ["shares", "ownership"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Incubator",
+      "aliases": ["incubators", "incubation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Accelerator",
+      "aliases": ["accelerators", "accelerator program", "techstars", "accelerator programme"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pitch",
+      "aliases": [
+        "elevator pitch",
+        "pitching",
+        "elevator speech",
+        "investor pitch",
+        "pitch competition",
+        "pitch contest"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Series B",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Series C",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Pre-seed",
+      "aliases": ["preseed", "pre seed round"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Founder",
+      "aliases": ["founders", "co-founder", "cofounder", "cofounders", "co founders", "technical cofounder"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Scale",
+      "aliases": ["scaling", "scale up", "scaleup", "scalable", "scalability", "scaling up"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Churn",
+      "aliases": ["churn rate", "customer churn", "attrition rate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cap table",
+      "aliases": ["capitalization table", "captable"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dilution",
+      "aliases": ["diluted", "diluting"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Down round",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Series D",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Funding round",
+      "aliases": [
+        "round",
+        "fundraising",
+        "raise",
+        "raising",
+        "funding",
+        "raising money",
+        "raising capital",
+        "fundraise",
+        "raising a round",
+        "investment round"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lean startup",
+      "aliases": ["lean", "lean methodology"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Growth hacking",
+      "aliases": ["growth hacker", "growth hack", "growth hacks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fail fast",
+      "aliases": ["fail fast fail often", "fail early"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Move fast and break things",
+      "aliases": ["move fast", "break things"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crowdfunding",
+      "aliases": ["crowd funding", "kickstarter", "equity crowdfunding"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Acquisition",
+      "aliases": [
+        "acquired",
+        "merger",
+        "m&a",
+        "getting acquired",
+        "buyout",
+        "sold",
+        "acquisitions",
+        "acquirer",
+        "exit by acquisition"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stock options",
+      "aliases": ["options", "esop", "employee stock options", "equity options"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vesting",
+      "aliases": ["vest", "vested", "vesting schedule"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Decacorn",
+      "aliases": ["decacorns"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SaaS",
+      "aliases": ["software as a service"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Customer acquisition cost",
+      "aliases": ["cac", "acquisition cost"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lifetime value",
+      "aliases": ["ltv", "customer lifetime value", "clv", "cltv"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Annual recurring revenue",
+      "aliases": ["arr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hustle",
+      "aliases": [
+        "hustling",
+        "hustle culture",
+        "side hustle",
+        "grind",
+        "grindset",
+        "rise and grind",
+        "work hard play hard"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stealth mode",
+      "aliases": ["stealth", "stealth startup", "in stealth"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Beta",
+      "aliases": [
+        "beta test",
+        "beta testing",
+        "beta version",
+        "public beta",
+        "beta launch",
+        "beta users",
+        "closed beta"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hockey stick",
+      "aliases": ["hockey stick growth", "hockey stick curve"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Convertible note",
+      "aliases": ["convertible notes", "convertible debt", "convertible", "convertible loan", "convertible loan note"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SAFE",
+      "aliases": ["simple agreement for future equity", "safe note", "safes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Agile",
+      "aliases": ["agile development", "sprint", "scrum", "sprints", "kanban", "backlog", "user story"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Iterate",
+      "aliases": ["iteration", "iterating", "iterative"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Business model",
+      "aliases": ["business plan", "business model canvas", "lean canvas", "revenue model"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Due diligence",
+      "aliases": ["dd", "diligence"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ecosystem",
+      "aliases": ["startup ecosystem"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Silicon Valley",
+      "aliases": ["sand hill road"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Entrepreneur",
+      "aliases": ["entrepreneurship", "serial entrepreneur"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Traction",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Y Combinator",
+      "aliases": ["yc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "KPI",
+      "aliases": ["key performance indicator", "kpis", "metrics", "metric"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Freemium",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "TAM",
+      "aliases": ["total addressable market", "market size", "addressable market"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Innovation",
+      "aliases": ["innovate", "innovative"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Proof of concept",
+      "aliases": ["poc", "prototype", "prototyping", "pilot", "pilot programme", "pilot program"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Early adopter",
+      "aliases": ["early adopters"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Go-to-market",
+      "aliases": ["gtm", "go to market strategy", "go to market"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Startup",
+      "aliases": ["start-up", "startups"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Exit",
+      "aliases": ["exit strategy", "liquidity event", "exits", "exit plan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zombie",
+      "aliases": ["zombie startup", "zombies", "walking dead"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moat",
+      "aliases": ["defensibility", "moats", "competitive moat", "defensible", "competitive advantage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blitzscaling",
+      "aliases": ["blitz scaling", "blitzscale"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ramen profitable",
+      "aliases": ["ramen profitability", "ramen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Acqui-hire",
+      "aliases": ["acquihire", "acqui hiring", "acquihiring", "reverse acquihire"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liquidation preference",
+      "aliases": ["liquidation preferences", "liq pref", "1x liquidation preference", "liquidation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anti-dilution",
+      "aliases": [
+        "antidilution",
+        "anti dilution protection",
+        "full ratchet",
+        "weighted average anti dilution",
+        "ratchet"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Pro rata",
+      "aliases": ["pro rata rights", "pro-rata", "pro rata right", "follow on rights"],
+      "tier": "edge"
+    },
+    {
+      "display": "Drag-along rights",
+      "aliases": ["drag along", "drag-along"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tag-along rights",
+      "aliases": ["tag along", "co-sale right", "tag-along"],
+      "tier": "edge"
+    },
+    {
+      "display": "Right of first refusal",
+      "aliases": ["rofr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Limited partner",
+      "aliases": ["lp", "limited partners", "lps"],
+      "tier": "edge"
+    },
+    {
+      "display": "General partner",
+      "aliases": ["gp", "general partners", "gps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carried interest",
+      "aliases": ["carry", "carried"],
+      "tier": "edge"
+    },
+    {
+      "display": "Management fee",
+      "aliases": ["two and twenty", "2 and 20", "management fees"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dry powder",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lead investor",
+      "aliases": ["lead", "leading the round"],
+      "tier": "edge"
+    },
+    {
+      "display": "Follow-on investment",
+      "aliases": ["follow on", "follow on funding", "follow-on"],
+      "tier": "edge"
+    },
+    {
+      "display": "Syndicate",
+      "aliases": ["syndication", "angel syndicate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Founder mode",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Series E",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Series F",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Bridge round",
+      "aliases": ["bridge", "bridge financing", "bridge loan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pre-money valuation",
+      "aliases": ["pre money", "pre-money"],
+      "tier": "edge"
+    },
+    {
+      "display": "Post-money valuation",
+      "aliases": ["post money", "post-money"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flat round",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Up round",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Venture debt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Oversubscribed",
+      "aliases": ["oversubscribed round"],
+      "tier": "edge"
+    },
+    {
+      "display": "Friends and family",
+      "aliases": ["friends family and fools", "fff", "friends and family round", "love money"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cliff",
+      "aliases": ["one year cliff", "vesting cliff", "1 year cliff"],
+      "tier": "edge"
+    },
+    {
+      "display": "Option pool",
+      "aliases": ["esop pool", "employee option pool", "option pool shuffle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sweat equity",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Monthly recurring revenue",
+      "aliases": ["mrr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Retention",
+      "aliases": ["customer retention", "retention rate", "user retention"],
+      "tier": "edge"
+    },
+    {
+      "display": "Run rate",
+      "aliases": ["revenue run rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unit economics",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gross merchandise value",
+      "aliases": ["gmv"],
+      "tier": "edge"
+    },
+    {
+      "display": "Active users",
+      "aliases": ["dau", "mau", "monthly active users", "active users", "dau/mau", "wau", "daily active users"],
+      "tier": "edge"
+    },
+    {
+      "display": "Net promoter score",
+      "aliases": ["nps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Conversion rate",
+      "aliases": ["conversion", "conversions", "cro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Average revenue per user",
+      "aliases": ["arpu", "arpa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rule of 40",
+      "aliases": ["rule of forty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Payback period",
+      "aliases": ["cac payback", "payback"],
+      "tier": "edge"
+    },
+    {
+      "display": "Virality",
+      "aliases": ["viral", "viral loop", "viral growth", "k-factor", "viral coefficient", "going viral", "growth loop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Network effect",
+      "aliases": ["network effects", "metcalfe's law"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flywheel",
+      "aliases": ["flywheel effect"],
+      "tier": "edge"
+    },
+    {
+      "display": "Growth",
+      "aliases": ["hypergrowth", "growth stage", "growth at all costs", "hyper growth", "growth mindset"],
+      "tier": "edge"
+    },
+    {
+      "display": "Product-led growth",
+      "aliases": ["plg"],
+      "tier": "edge"
+    },
+    {
+      "display": "A/B testing",
+      "aliases": ["ab test", "split testing", "a/b test", "split test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Landing page",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lead generation",
+      "aliases": ["leads", "lead gen", "sales funnel", "funnel", "sales pipeline", "pipeline"],
+      "tier": "edge"
+    },
+    {
+      "display": "B2B",
+      "aliases": ["business to business"],
+      "tier": "edge"
+    },
+    {
+      "display": "B2C",
+      "aliases": ["business to consumer"],
+      "tier": "edge"
+    },
+    {
+      "display": "D2C",
+      "aliases": ["dtc", "direct to consumer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Platform",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Low-hanging fruit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "10x",
+      "aliases": ["10x engineer", "ten x", "10x better", "10x growth", "10xer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rocket ship",
+      "aliases": ["rocketship"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moonshot",
+      "aliases": ["moon shot", "moonshots"],
+      "tier": "edge"
+    },
+    {
+      "display": "North star metric",
+      "aliases": ["north star", "nsm"],
+      "tier": "edge"
+    },
+    {
+      "display": "OKR",
+      "aliases": ["okrs", "objectives and key results"],
+      "tier": "edge"
+    },
+    {
+      "display": "First mover advantage",
+      "aliases": ["first mover", "first-mover advantage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pain point",
+      "aliases": [
+        "pain points",
+        "problem solution fit",
+        "painkiller not vitamin",
+        "painkiller",
+        "vitamin",
+        "problem",
+        "solving a problem"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Value proposition",
+      "aliases": ["value prop", "unique value proposition", "unique selling point", "usp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tech stack",
+      "aliases": ["stack", "full stack"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fintech",
+      "aliases": ["fin tech"],
+      "tier": "edge"
+    },
+    {
+      "display": "Deep tech",
+      "aliases": ["deeptech"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hackathon",
+      "aliases": ["hackathons"],
+      "tier": "edge"
+    },
+    {
+      "display": "Demo day",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cohort",
+      "aliases": ["cohort analysis", "batch", "cohorts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Open source",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dogfooding",
+      "aliases": ["dogfood", "eat your own dog food", "eating your own dog food"],
+      "tier": "edge"
+    },
+    {
+      "display": "Technical debt",
+      "aliases": ["tech debt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ideation",
+      "aliases": ["idea", "brainstorming", "ideas", "startup idea"],
+      "tier": "edge"
+    },
+    {
+      "display": "Series G",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Series H",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Preferred stock",
+      "aliases": ["preferred shares", "preference shares", "preferred"],
+      "tier": "edge"
+    },
+    {
+      "display": "Common stock",
+      "aliases": ["common shares", "ordinary shares"],
+      "tier": "edge"
+    },
+    {
+      "display": "Board seat",
+      "aliases": ["board", "board of directors", "board member", "board observer"],
+      "tier": "edge"
+    },
+    {
+      "display": "SPAC",
+      "aliases": ["reverse merger", "blank check", "blank check company"],
+      "tier": "edge"
+    },
+    {
+      "display": "Family office",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Exit multiple",
+      "aliases": ["revenue multiple", "multiples"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vaporware",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fake it till you make it",
+      "aliases": ["fake it til you make it", "fake it until you make it"],
+      "tier": "edge"
+    },
+    {
+      "display": "Garage startup",
+      "aliases": ["garage", "started in a garage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coworking space",
+      "aliases": ["coworking", "co-working", "co working", "wework"],
+      "tier": "edge"
+    },
+    {
+      "display": "Micro-SaaS",
+      "aliases": ["micro saas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vibe coding",
+      "aliases": ["vibe coded"],
+      "tier": "edge"
+    },
+    {
+      "display": "Valley of death",
+      "aliases": ["death valley curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "AI wrapper",
+      "aliases": ["wrapper", "gpt wrapper", "chatgpt wrapper", "wrapper startup"],
+      "tier": "edge"
+    },
+    {
+      "display": "Revenue",
+      "aliases": ["pre-revenue", "prerevenue", "recurring revenue"],
+      "tier": "edge"
+    },
+    {
+      "display": "Investor",
+      "aliases": ["investors", "investing", "accredited investor", "strategic investor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Synergy",
+      "aliases": ["synergies", "synergize"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market share",
+      "aliases": ["market penetration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Private equity",
+      "aliases": ["pe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gross margin",
+      "aliases": ["margins", "profit margin"],
+      "tier": "edge"
+    },
+    {
+      "display": "CEO",
+      "aliases": ["c-suite", "chief executive officer", "chief executive", "founder ceo"],
+      "tier": "edge"
+    },
+    {
+      "display": "User acquisition",
+      "aliases": ["customer acquisition", "growth marketing"],
+      "tier": "edge"
+    },
+    {
+      "display": "AI",
+      "aliases": ["artificial intelligence"],
+      "tier": "edge"
+    },
+    {
+      "display": "Subscription model",
+      "aliases": ["subscription"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash flow",
+      "aliases": ["cash flow positive", "cash"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paradigm shift",
+      "aliases": ["game changer", "game changing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alpha test",
+      "aliases": ["alpha testing", "alpha version", "alpha"],
+      "tier": "edge"
+    },
+    {
+      "display": "Launch",
+      "aliases": ["soft launch", "product launch", "product hunt", "launching"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shark tank",
+      "aliases": ["dragons' den"],
+      "tier": "edge"
+    },
+    {
+      "display": "Early stage",
+      "aliases": ["early-stage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Portfolio company",
+      "aliases": ["portfolio", "portco", "portfolio companies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Non-disclosure agreement",
+      "aliases": ["nda"],
+      "tier": "edge"
+    },
+    {
+      "display": "Intellectual property",
+      "aliases": ["ip", "patent", "patents"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mentor",
+      "aliases": ["mentorship", "mentors"],
+      "tier": "edge"
+    },
+    {
+      "display": "Break even",
+      "aliases": ["breakeven", "profitability", "profitable", "path to profitability"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smart money",
+      "aliases": ["value add investor", "smart capital", "value-add"],
+      "tier": "edge"
+    },
+    {
+      "display": "Layoffs",
+      "aliases": ["rif", "reduction in force", "layoff"],
+      "tier": "edge"
+    },
+    {
+      "display": "FOMO",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Thought leader",
+      "aliases": ["thought leadership"],
+      "tier": "edge"
+    },
+    {
+      "display": "Web3",
+      "aliases": ["blockchain", "crypto"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monetization",
+      "aliases": ["monetize", "monetisation", "monetise", "monetizing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Network",
+      "aliases": ["networking"],
+      "tier": "edge"
+    },
+    {
+      "display": "Remote work",
+      "aliases": ["remote first", "distributed team", "work from home"],
+      "tier": "edge"
+    },
+    {
+      "display": "User base",
+      "aliases": ["users", "customer base", "user"],
+      "tier": "edge"
+    },
+    {
+      "display": "Customer",
+      "aliases": ["customers", "client"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leverage",
+      "aliases": ["leveraging"],
+      "tier": "edge"
+    },
+    {
+      "display": "Profit",
+      "aliases": ["profits"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wizard of Oz MVP",
+      "aliases": ["wizard of oz", "wizard of oz test", "wizard of oz testing", "wizard of oz prototype"],
+      "tier": "fattail",
+      "fact": "Users believe the product is automatic, while a person behind the curtain secretly does all the work by hand."
+    },
+    {
+      "display": "Milestone",
+      "aliases": ["milestones", "milestone based funding"],
+      "tier": "edge"
+    },
+    {
+      "display": "Letter of intent",
+      "aliases": ["loi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Growth equity",
+      "aliases": ["late stage", "late stage funding"],
+      "tier": "edge"
+    },
+    {
+      "display": "Roadmap",
+      "aliases": ["product roadmap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Culture fit",
+      "aliases": ["company culture", "culture deck"],
+      "tier": "edge"
+    },
+    {
+      "display": "API",
+      "aliases": ["api first"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud",
+      "aliases": ["cloud native", "paas", "iaas"],
+      "tier": "edge"
+    },
+    {
+      "display": "User experience",
+      "aliases": ["ux", "ui"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bleeding edge",
+      "aliases": ["cutting edge", "bleeding-edge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Side project",
+      "aliases": ["passion project"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spin-off",
+      "aliases": ["spinoff", "carve-out"],
+      "tier": "edge"
+    },
+    {
+      "display": "CTO",
+      "aliases": ["chief technology officer", "technical founder"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Product",
+      "aliases": ["product development", "product manager", "product owner"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Marketplace",
+      "aliases": ["two sided marketplace", "two-sided market"],
+      "tier": "edge"
+    },
+    {
+      "display": "COO",
+      "aliases": ["chief operating officer", "cfo", "chief financial officer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sales",
+      "aliases": ["sales team", "marketing", "sales and marketing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Competition",
+      "aliases": ["competitor", "competitors", "competitive landscape"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vision",
+      "aliases": ["mission", "mission statement", "vision statement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Burnout",
+      "aliases": ["founder burnout"],
+      "tier": "edge"
+    },
+    {
+      "display": "App",
+      "aliases": ["mobile app", "apps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tech",
+      "aliases": ["technology", "tech startup", "software", "big tech"],
+      "tier": "edge"
+    },
+    {
+      "display": "No-code",
+      "aliases": ["low code"],
+      "tier": "edge"
+    },
+    {
+      "display": "AI agent",
+      "aliases": ["agentic", "ai agents", "agentic ai", "agents"],
+      "tier": "edge"
+    },
+    {
+      "display": "Onboarding",
+      "aliases": ["user onboarding"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bandwidth",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Circle back",
+      "aliases": ["touch base"],
+      "tier": "edge"
+    },
+    {
+      "display": "Deep dive",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "SEO",
+      "aliases": ["search engine optimization", "sem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gig economy",
+      "aliases": ["sharing economy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brand",
+      "aliases": ["branding", "personal brand"],
+      "tier": "edge"
+    },
+    {
+      "display": "Biotech",
+      "aliases": ["life sciences"],
+      "tier": "edge"
+    },
+    {
+      "display": "Risk",
+      "aliases": ["risk taking", "risk capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Series I",
+      "aliases": [],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Strike price|exercise price",
+    "Return on investment|roi|return",
+    "Post-mortem|retrospective|retro",
+    "Hyperscaler|hyperscalers|hyperscale",
+    "Climate tech|cleantech|greentech",
+    "Foundation model|foundation models|llm|large language model",
+    "Hectocorn|super unicorn",
+    "Minotaur",
+    "Unicorpse|fallen unicorn|undercorn",
+    "Tranche|tranches|tranched",
+    "Valuation cap|cap",
+    "Conversion discount|note discount|discount",
+    "Most favoured nation|mfn|most favored nation|mfn clause",
+    "Participating preferred|participation|participation rights|participation cap",
+    "Double dip",
+    "Pay to play|pay-to-play",
+    "Cram down|cramdown|washout|washout round|wash out round",
+    "Party round",
+    "Tourist investor|tourist investors|tourist vc",
+    "Spray and pray",
+    "Power law|power law returns",
+    "Fund returner|return the fund",
+    "J curve|j-curve",
+    "Vintage year|vintage|fund vintage",
+    "Capital call|drawdown|capital calls",
+    "Deal flow|dealflow|deal sourcing",
+    "Warm intro|warm introduction|intro",
+    "Double opt-in intro|double opt in",
+    "Fund of funds",
+    "Evergreen fund",
+    "Opportunity fund|continuity fund",
+    "Scout|vc scout|scout fund|scout program",
+    "Entrepreneur in residence|eir",
+    "Venture studio|startup studio|venture builder|company builder",
+    "Rolling fund",
+    "Special purpose vehicle|spv",
+    "Non-dilutive funding|non dilutive|non dilutive capital|grants|grant",
+    "Revenue-based financing|rbf|revenue based",
+    "Mezzanine|mezzanine financing|mezz",
+    "Roll-up|rollup|roll up",
+    "Recapitalization|recap",
+    "Reverse vesting|founder vesting",
+    "Acceleration|single trigger|double trigger|double trigger acceleration|accelerated vesting",
+    "409A valuation|409a",
+    "83(b) election|83b|83b election",
+    "Restricted stock units|rsu|rsus|restricted stock",
+    "Phantom stock|phantom shares|phantom equity",
+    "Founder shares|founders stock|founder stock|founders shares",
+    "Good leaver and bad leaver|good leaver|bad leaver",
+    "Golden handcuffs",
+    "Key man clause|key person clause|key person insurance|key person",
+    "No-shop clause|no shop|exclusivity",
+    "Protective provisions|veto rights|investor rights agreement",
+    "Information rights",
+    "Data room|virtual data room",
+    "Memorandum of understanding|mou",
+    "Fully diluted|fully diluted shares",
+    "Waterfall|exit waterfall|liquidation waterfall",
+    "Earn-out|earnout",
+    "Clawback",
+    "Qualified financing|priced round|equity round",
+    "Rolling close|first close|final close",
+    "Pre-emptive round|preemptive round|preempt",
+    "Dual-class shares|supervoting shares|super voting shares|dual class",
+    "Internal round|inside round|insider round",
+    "SAM|serviceable addressable market|serviceable available market",
+    "Ideal customer profile|icp|customer persona|buyer persona|persona",
+    "Beachhead|beachhead market|niche|niche market",
+    "Crossing the chasm|chasm|the chasm",
+    "Land and expand",
+    "Upsell|upselling|cross sell|cross-sell|expansion revenue",
+    "Annual contract value|acv|tcv|total contract value|contracted arr|carr",
+    "Magic number|saas magic number",
+    "Logo churn",
+    "Bookings|billings",
+    "Take rate",
+    "Contribution margin",
+    "Default alive or default dead|default dead|default alive",
+    "Smoke test|fake door test|fake door",
+    "Concierge MVP|concierge|concierge test",
+    "Minimum lovable product|mlp|minimum marketable product",
+    "Build-measure-learn|build measure learn|validated learning",
+    "Customer discovery|customer development|get out of the building|customer interviews",
+    "Jobs to be done|jtbd",
+    "Do things that don't scale|do things that dont scale|things that don't scale",
+    "Vanity metric|vanity metrics",
+    "Pirate metrics|aarrr",
+    "Trough of sorrow",
+    "Founder-market fit|founder market fit",
+    "Founder-led sales|founder led sales",
+    "996|nine nine six",
+    "Sunsetting|sunset|shut down|wind down|winding down",
+    "Blue ocean|blue ocean strategy",
+    "Zero to one",
+    "Contrarian",
+    "Platform risk",
+    "Ship it|shipping|ship|ship fast",
+    "Feature creep|scope creep",
+    "War chest",
+    "Wantrepreneur|wantrepreneurs",
+    "Techbro|tech bro|tech bros",
+    "Girlboss|girl boss",
+    "Chief everything officer|wearing many hats|many hats",
+    "Two-pizza team|two pizza rule|two pizza team",
+    "All-hands|all hands meeting",
+    "OPM|other people's money",
+    "Zero-interest-rate phenomenon|zirp",
+    "AI-native|ai native|ai first",
+    "Forward deployed engineer|fde",
+    "White label|white-label",
+    "PayPal mafia|mafia",
+    "Hacker house|hacker houses",
+    "Lifestyle business",
+    "Picks and shovels",
+    "X for Y|uber for x|uber for|airbnb for x",
+    "Secret sauce",
+    "Idea maze",
+    "Signalling risk|signaling risk|signalling|signaling",
+    "Super pro rata",
+    "Tech transfer|spinout|spin-out|university spinout",
+    "Dumb money",
+    "Vulture capital|vulture capitalist",
+    "Advisory shares|advisor|advisory board|advisor shares",
+    "Build in public|building in public",
+    "Bus factor",
+    "Micro VC|micro venture capital|solo gp|solo capitalist|emerging manager",
+    "Delaware C corp|c-corp|c corp|incorporation|delaware flip",
+    "Qualified small business stock|qsbs",
+    "MOIC|multiple on invested capital",
+    "Venture partner",
+    "Deadpool",
+    "Structured round|dirty term sheet|structure",
+    "Edtech|education technology",
+    "Healthtech|medtech|health tech",
+    "Proptech",
+    "Indie hacker|solopreneur|indie hacking|solo founder",
+    "Standup|daily standup|stand up meeting",
+    "Negative churn|net negative churn",
+    "Cold email|cold outreach|cold call",
+    "Gamification",
+    "Compounding|compound growth|month over month growth|mom growth|month on month growth",
+    "Stickiness|sticky",
+    "Dragon|dragons",
+    "Centaur",
+    "Soonicorn",
+    "Cockroach|cockroach startup",
+    "Zebra|zebras",
+    "Camel",
+    "Gazelle|gazelles",
+    "Burn multiple",
+    "Extension round|extension",
+    "Super angel",
+    "Secondary sale|secondary|secondaries|founder liquidity|tender offer|secondary market",
+    "Vertical SaaS|verticals|vertical",
+    "Net revenue retention|nrr|ndr|net dollar retention",
+    "Fast follower|second mover advantage|fast followers",
+    "Corporate venture capital|cvc",
+    "Mega round|megaround|mega-round",
+    "LTV/CAC|ltv to cac|ltv cac ratio|cac to ltv",
+    "Internal rate of return|irr",
+    "Institutional investor",
+    "Zombie fund",
+    "Private investment in public equity|pipe",
+    "Venture growth",
+    "Warrant|warrants",
+    "Underwriting|underwriter",
+    "Offer letter",
+    "SOM|serviceable obtainable market",
+    "Red ocean",
+    "Venture associate|associate|vc associate|analyst",
+    "Principal",
+    "TVPI|total value to paid in",
+    "DPI|distributions to paid in",
+    "Gigacorn",
+    "Hurdle rate|preferred return|hurdle",
+    "Limited partnership agreement|lpa",
+    "GP commit|gp commitment",
+    "Private placement memorandum|ppm|reg d|regulation d",
+    "Direct listing",
+    "ROAS|return on ad spend",
+    "CTA|call to action",
+    "Founders' agreement|founder agreement|shareholder agreement|shareholders agreement|operating agreement",
+    "Voting rights",
+    "B Corp|benefit corporation|public benefit corporation",
+    "B2B2C",
+    "Peer-to-peer|p2p",
+    "100x|hundred bagger|100 bagger",
+    "Power user|power users|superuser",
+    "Design partner|design partners",
+    "White space",
+    "Category creation|category creator|category king",
+    "Wedge|wedge product",
+    "Inflection point",
+    "Why now",
+    "Tarpit idea",
+    "Mom test",
+    "Hair on fire problem|hair on fire",
+    "Overfunded|overcapitalized",
+    "Founder dating|cofounder dating|co-founder matching",
+    "Anchor investor|cornerstone investor",
+    "Check size|cheque size|ticket size",
+    "Kingmaking",
+    "GPU poor|gpu rich",
+    "Cracked engineer|cracked",
+    "High agency",
+    "Seed-strapping",
+    "One-person unicorn|solo unicorn",
+    "Compute|inference costs|tokens",
+    "Circular financing",
+    "Patient capital",
+    "Impact investing|social enterprise|impact investor",
+    "Agtech|agritech",
+    "Insurtech",
+    "Legaltech",
+    "Reverse trial",
+    "Founding engineer|first hire|founding team|early employee"
+  ],
+  "ambiguous": [
+    {
+      "text": "series",
+      "answers": ["series-a", "series-b", "series-c"]
+    }
+  ],
+  "notes": "Head ranked by how often a term opens beginner glossaries. Each lettered funding round is an answer of its own, as each is a separate deal, and never offered for a typo of another. Other near neighbours are different real terms. Fat tail: https://www.nngroup.com/articles/wizard-of-oz/ and https://agilepainrelief.com/glossary/wizard-of-oz/ The list was compared with the glossaries in sources; much of the tail rests on editors' own knowledge of the field."
+}

@@ -1,0 +1,1107 @@
+{
+  "id": "matrix-type",
+  "slot": 7,
+  "text": "Name a type of matrix or a matrix operation.",
+  "label": "Matrix type or operation",
+  "category": "Linear algebra",
+  "scope": "Kinds of matrix, operations, factorisations and matrix properties. \"Matrix\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 120,
+  "strip": {
+    "prefix": ["matrix"],
+    "suffix": ["matrix", "matrices", "decomposition", "factorization", "factorisation", "operation", "of a matrix"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_named_matrices",
+    "https://en.wikipedia.org/wiki/Bohemian_matrices"
+  ],
+  "ambiguous": [
+    {
+      "text": "Jordan",
+      "answers": ["jordan-normal-form", "jordan-block"]
+    }
+  ],
+  "notes": "Business matrices such as the risk, RACI and Eisenhower matrix count, because the question does not rule them out. Fat Tail fact: https://en.wikipedia.org/wiki/Bohemian_matrices and https://blogs.mathworks.com/cleve/2019/06/24/bohemian-matrices-in-the-matlab-gallery/",
+  "answers": [
+    {
+      "display": "Identity matrix",
+      "aliases": ["identity", "unit matrix", "eye", "unit"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Inverse matrix",
+      "aliases": ["inverse", "matrix inverse", "inversion", "matrix inversion", "inverting"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Determinant",
+      "aliases": ["det", "finding the determinant"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Transpose",
+      "aliases": ["transposition", "matrix transpose", "transposed matrix", "transposing"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Square matrix",
+      "aliases": ["square", "n by n", "2x2", "3x3", "2 by 2", "3 by 3", "2x2 matrix", "3x3 matrix", "4x4", "4 by 4"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Diagonal matrix",
+      "aliases": ["diagonal"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Matrix multiplication",
+      "aliases": ["multiplication", "matrix product", "multiply", "matmul", "multiplying", "product"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Symmetric matrix",
+      "aliases": ["symmetric", "symmetrical"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Triangular matrix",
+      "aliases": ["triangular"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Matrix addition",
+      "aliases": ["addition", "add", "sum", "adding", "matrix sum"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Zero matrix",
+      "aliases": ["null matrix", "null", "zero"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Orthogonal matrix",
+      "aliases": ["orthogonal"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Inner product",
+      "aliases": ["dot product", "scalar product"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Upper triangular matrix",
+      "aliases": ["upper triangular"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lower triangular matrix",
+      "aliases": ["lower triangular"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Matrix subtraction",
+      "aliases": ["subtraction", "subtract", "subtracting", "difference"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Scalar multiplication",
+      "aliases": ["multiply by a scalar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Row matrix",
+      "aliases": ["row vector", "row"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Column matrix",
+      "aliases": ["column vector", "column", "vector"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rectangular matrix",
+      "aliases": [
+        "rectangular",
+        "non square matrix",
+        "2x3",
+        "3x2",
+        "m by n",
+        "m x n",
+        "2 by 3",
+        "tall matrix",
+        "wide matrix"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Singular matrix",
+      "aliases": ["singular", "non invertible matrix", "noninvertible", "degenerate matrix"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Invertible matrix",
+      "aliases": ["invertible", "nonsingular matrix", "non singular", "regular matrix"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sparse matrix",
+      "aliases": ["sparse"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dense matrix",
+      "aliases": ["dense", "full matrix"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Covariance matrix",
+      "aliases": ["covariance", "variance covariance matrix", "dispersion matrix", "cov"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Correlation matrix",
+      "aliases": ["correlation", "corr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stochastic matrix",
+      "aliases": [
+        "stochastic",
+        "transition matrix",
+        "markov matrix",
+        "probability matrix",
+        "markov",
+        "transition",
+        "markov transition matrix"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Adjacency matrix",
+      "aliases": ["adjacency"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hermitian matrix",
+      "aliases": ["hermitian", "self adjoint matrix", "self adjoint"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Unitary matrix",
+      "aliases": ["unitary"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Skew-symmetric matrix",
+      "aliases": ["skew symmetric", "antisymmetric matrix", "antisymmetric", "skew"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Positive-definite matrix",
+      "aliases": ["positive definite", "pd matrix", "spd", "symmetric positive definite"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rotation matrix",
+      "aliases": ["rotation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Transformation matrix",
+      "aliases": ["transformation", "linear transformation", "transform matrix"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jacobian matrix",
+      "aliases": ["jacobian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hessian matrix",
+      "aliases": ["hessian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Confusion matrix",
+      "aliases": ["confusion", "error matrix"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Augmented matrix",
+      "aliases": ["augmented"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Permutation matrix",
+      "aliases": ["permutation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trace",
+      "aliases": ["matrix trace", "tr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rank",
+      "aliases": ["matrix rank"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Eigenvalue decomposition",
+      "aliases": [
+        "eigendecomposition",
+        "eigenvalue",
+        "eigenvalues",
+        "eigenvectors",
+        "eigenvector",
+        "evd",
+        "spectral decomposition",
+        "eigen"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Singular value decomposition",
+      "aliases": ["svd", "singular values"],
+      "tier": "offindex"
+    },
+    {
+      "display": "LU decomposition",
+      "aliases": ["lu", "lu factorization", "lup decomposition", "lower upper"],
+      "tier": "offindex"
+    },
+    {
+      "display": "QR decomposition",
+      "aliases": ["qr", "qr factorization"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cholesky decomposition",
+      "aliases": ["cholesky", "cholesky factorization"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gaussian elimination",
+      "aliases": [
+        "row reduction",
+        "gauss jordan elimination",
+        "gauss jordan",
+        "gauss elimination",
+        "elimination",
+        "gaussian",
+        "row reducing"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Row operations",
+      "aliases": [
+        "row operation",
+        "elementary row operations",
+        "row swap",
+        "row swapping",
+        "elementary operations",
+        "swapping rows"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Row echelon form",
+      "aliases": ["echelon matrix", "row echelon", "echelon", "ref", "echelon form"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reduced row echelon form",
+      "aliases": ["rref", "reduced row echelon", "reduced echelon form"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Diagonalization",
+      "aliases": ["diagonalisation", "diagonalize", "diagonalise", "diagonalizing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Matrix division",
+      "aliases": ["division"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Matrix exponentiation",
+      "aliases": ["matrix power", "power", "matrix squaring", "exponentiation", "powers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Matrix exponential",
+      "aliases": ["exponential", "expm", "exponent"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Scalar matrix",
+      "aliases": ["scalar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Payoff matrix",
+      "aliases": ["payoff", "game matrix"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Risk matrix",
+      "aliases": ["risk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Matrix decomposition",
+      "aliases": ["decomposition", "factorization", "factorisation", "matrix factorization", "matrix factorisation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dimension of a matrix",
+      "aliases": ["order of a matrix", "size of a matrix", "dimension", "dimensions", "order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Solving a linear system",
+      "aliases": [
+        "solving linear equations",
+        "system of linear equations",
+        "solving simultaneous equations",
+        "linear equations",
+        "linear system",
+        "simultaneous equations"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "BCG matrix",
+      "aliases": ["growth share matrix", "bcg", "boston matrix", "boston consulting group matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "SWOT matrix",
+      "aliases": ["swot", "swot analysis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ansoff matrix",
+      "aliases": ["ansoff"],
+      "tier": "edge"
+    },
+    {
+      "display": "Similarity matrix",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vandermonde matrix",
+      "aliases": ["vandermonde"],
+      "tier": "edge"
+    },
+    {
+      "display": "Toeplitz matrix",
+      "aliases": ["toeplitz", "diagonal constant matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hankel matrix",
+      "aliases": ["hankel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hilbert matrix",
+      "aliases": ["hilbert"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hadamard matrix",
+      "aliases": ["hadamard"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hadamard product",
+      "aliases": ["elementwise product", "element wise multiplication", "schur product"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kronecker product",
+      "aliases": ["kronecker", "tensor product"],
+      "tier": "edge"
+    },
+    {
+      "display": "Circulant matrix",
+      "aliases": ["circulant", "circular matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Block matrix",
+      "aliases": ["block", "partitioned matrix", "partitioned"],
+      "tier": "edge"
+    },
+    {
+      "display": "Block diagonal matrix",
+      "aliases": ["block diagonal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Band matrix",
+      "aliases": ["banded matrix", "banded", "band"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tridiagonal matrix",
+      "aliases": ["tridiagonal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bidiagonal matrix",
+      "aliases": ["bidiagonal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diagonalizable matrix",
+      "aliases": ["diagonalizable", "diagonalisable matrix", "diagonalisable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Idempotent matrix",
+      "aliases": ["idempotent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nilpotent matrix",
+      "aliases": ["nilpotent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Involutory matrix",
+      "aliases": ["involutory", "involutary", "involution"],
+      "tier": "edge"
+    },
+    {
+      "display": "Projection matrix",
+      "aliases": ["projection", "orthogonal projection"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hat matrix",
+      "aliases": ["hat", "influence matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Normal matrix",
+      "aliases": ["normal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Positive semidefinite matrix",
+      "aliases": ["positive semi definite", "psd", "nonnegative definite matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Negative definite matrix",
+      "aliases": ["negative definite"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indefinite matrix",
+      "aliases": ["indefinite"],
+      "tier": "edge"
+    },
+    {
+      "display": "Doubly stochastic matrix",
+      "aliases": ["doubly stochastic", "bistochastic matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Laplacian matrix",
+      "aliases": ["laplacian", "graph laplacian", "kirchhoff matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Incidence matrix",
+      "aliases": ["incidence"],
+      "tier": "edge"
+    },
+    {
+      "display": "Degree matrix",
+      "aliases": ["degree"],
+      "tier": "edge"
+    },
+    {
+      "display": "Distance matrix",
+      "aliases": ["distance", "euclidean distance matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gram matrix",
+      "aliases": ["gram", "gramian", "gramian matrix", "kernel matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Companion matrix",
+      "aliases": ["companion", "frobenius companion matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elementary matrix",
+      "aliases": ["elementary", "elimination matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adjugate matrix",
+      "aliases": ["adjugate", "adjoint matrix", "classical adjoint", "adjoint", "adj"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cofactor matrix",
+      "aliases": ["cofactor", "matrix of cofactors", "cofactors"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minor",
+      "aliases": ["matrix of minors", "minors", "first minor", "principal minor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cofactor expansion",
+      "aliases": ["laplace expansion", "expansion by minors"],
+      "tier": "edge"
+    },
+    {
+      "display": "Conjugate transpose",
+      "aliases": ["hermitian transpose", "hermitian conjugate", "dagger", "hermitian adjoint"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pseudoinverse",
+      "aliases": ["moore penrose inverse", "moore penrose", "generalized inverse", "pinv", "generalised inverse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pauli matrices",
+      "aliases": ["pauli matrix", "pauli"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matrix of ones",
+      "aliases": ["ones matrix", "all ones matrix", "ones"],
+      "tier": "edge"
+    },
+    {
+      "display": "Binary matrix",
+      "aliases": [
+        "logical matrix",
+        "boolean matrix",
+        "0 1 matrix",
+        "binary",
+        "boolean",
+        "logical",
+        "relation matrix",
+        "zero one matrix"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Random matrix",
+      "aliases": ["random"],
+      "tier": "edge"
+    },
+    {
+      "display": "Real matrix",
+      "aliases": ["real"],
+      "tier": "edge"
+    },
+    {
+      "display": "Complex matrix",
+      "aliases": ["complex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Integer matrix",
+      "aliases": ["integer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Design matrix",
+      "aliases": ["design", "model matrix", "regressor matrix", "data matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fisher information matrix",
+      "aliases": ["information matrix", "fisher information", "fisher"],
+      "tier": "edge"
+    },
+    {
+      "display": "Precision matrix",
+      "aliases": ["precision", "concentration matrix", "inverse covariance matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coefficient matrix",
+      "aliases": ["coefficient", "coefficients"],
+      "tier": "edge"
+    },
+    {
+      "display": "Change of basis matrix",
+      "aliases": ["change of basis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Householder matrix",
+      "aliases": ["householder", "householder reflection", "householder transformation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Givens rotation",
+      "aliases": ["givens", "givens matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reflection matrix",
+      "aliases": ["reflection"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shear matrix",
+      "aliases": ["shear", "shear transformation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scaling matrix",
+      "aliases": ["scale matrix", "scaling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Translation matrix",
+      "aliases": ["translation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Defective matrix",
+      "aliases": ["defective"],
+      "tier": "edge"
+    },
+    {
+      "display": "Symplectic matrix",
+      "aliases": ["symplectic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Similar matrix",
+      "aliases": ["similar", "similarity transformation", "similar matrices", "similarity transform"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hessenberg matrix",
+      "aliases": ["hessenberg", "upper hessenberg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jordan normal form",
+      "aliases": ["jordan canonical form", "jordan form", "jordan decomposition", "jordan matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Schur decomposition",
+      "aliases": ["schur", "schur form"],
+      "tier": "edge"
+    },
+    {
+      "display": "Polar decomposition",
+      "aliases": ["polar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Non-negative matrix factorization",
+      "aliases": ["nmf", "non negative matrix factorisation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matrix norm",
+      "aliases": ["norm", "frobenius norm", "spectral norm", "norms"],
+      "tier": "edge"
+    },
+    {
+      "display": "Null space",
+      "aliases": ["kernel", "nullity", "null space of a matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Column space",
+      "aliases": ["range of a matrix", "image of a matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Row space",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Strassen algorithm",
+      "aliases": ["strassen", "strassen multiplication"],
+      "tier": "edge"
+    },
+    {
+      "display": "Characteristic polynomial",
+      "aliases": ["characteristic equation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cross product",
+      "aliases": ["vector product"],
+      "tier": "edge"
+    },
+    {
+      "display": "Outer product",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cramer's rule",
+      "aliases": ["cramer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Density matrix",
+      "aliases": ["density"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pivoting",
+      "aliases": ["partial pivoting", "pivot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vectorization",
+      "aliases": ["vec", "vectorisation", "flatten", "flattening"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matrix square root",
+      "aliases": ["square root", "sqrtm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Condition number",
+      "aliases": ["conditioning"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cayley-Hamilton theorem",
+      "aliases": ["cayley hamilton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Principal component analysis",
+      "aliases": ["pca"],
+      "tier": "edge"
+    },
+    {
+      "display": "Attention matrix",
+      "aliases": ["attention"],
+      "tier": "edge"
+    },
+    {
+      "display": "Weight matrix",
+      "aliases": ["weight", "weights"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diagonally dominant matrix",
+      "aliases": ["diagonally dominant", "diagonal dominance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Decision matrix",
+      "aliases": ["pugh matrix", "decision"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eisenhower matrix",
+      "aliases": ["eisenhower"],
+      "tier": "edge"
+    },
+    {
+      "display": "RACI matrix",
+      "aliases": ["raci", "responsibility assignment matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Magic square",
+      "aliases": ["magic matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Z-matrix",
+      "aliases": ["z"],
+      "noFuzzy": true
+    },
+    {
+      "display": "M-matrix",
+      "aliases": ["m"],
+      "noFuzzy": true
+    },
+    {
+      "display": "P-matrix",
+      "aliases": ["p"],
+      "noFuzzy": true
+    },
+    {
+      "display": "S-matrix",
+      "aliases": ["scattering matrix", "s", "scattering"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Linear independence",
+      "aliases": ["linearly independent", "linear dependence"],
+      "tier": "edge"
+    },
+    {
+      "display": "Linear combination",
+      "aliases": ["span", "linear span"],
+      "tier": "edge"
+    },
+    {
+      "display": "Affine transformation matrix",
+      "aliases": ["affine", "affine transformation"],
+      "tier": "edge"
+    },
+    {
+      "display": "GE-McKinsey matrix",
+      "aliases": ["ge mckinsey", "mckinsey matrix", "ge matrix", "nine box matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Skills matrix",
+      "aliases": ["skill matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Priority matrix",
+      "aliases": ["prioritization matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Traceability matrix",
+      "aliases": ["requirements traceability matrix", "rtm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Block triangular matrix",
+      "aliases": ["block triangular"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rank-one matrix",
+      "aliases": ["rank 1 matrix", "rank one"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pairwise comparison matrix",
+      "aliases": ["comparison matrix", "pairwise comparison"],
+      "tier": "edge"
+    },
+    {
+      "display": "Embedding matrix",
+      "aliases": ["embedding"],
+      "tier": "edge"
+    },
+    {
+      "display": "Negative of a matrix",
+      "aliases": ["negation", "additive inverse", "negative"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jacobi method",
+      "aliases": ["jacobi", "jacobi iteration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gauss-Seidel method",
+      "aliases": ["gauss seidel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bohemian matrix",
+      "aliases": ["bohemian", "bohemians"],
+      "tier": "fattail",
+      "fact": "No artists here: the name plays on \"bounded height\", a cap on the size of the whole numbers inside."
+    }
+  ],
+  "tail": [
+    "Jordan block",
+    "Schur complement",
+    "LDL decomposition|ldl|ldlt|ldu|ldl factorization",
+    "Dirac matrices|gamma matrices|dirac matrix|dirac",
+    "Cauchy matrix|cauchy",
+    "Pascal matrix|pascal",
+    "Unimodular matrix|unimodular",
+    "Matrix logarithm|logarithm|log of a matrix|logm",
+    "Complex conjugate|conjugate|conjugation",
+    "Reshape|reshaping",
+    "Matrix equality|equality",
+    "Hollow matrix|hollow",
+    "Skew-Hermitian matrix|anti hermitian matrix|skew hermitian|antihermitian",
+    "Anti-diagonal matrix|antidiagonal",
+    "Exchange matrix|reversal matrix|exchange|backward identity",
+    "Shift matrix|shift",
+    "Commutation matrix|commutation",
+    "Duplication matrix|duplication",
+    "Lehmer matrix|lehmer",
+    "Redheffer matrix|redheffer",
+    "Alternant matrix|alternant",
+    "Alternating sign matrix|alternating sign|asm",
+    "Arrowhead matrix|arrowhead|arrow matrix",
+    "Bisymmetric matrix|bisymmetric",
+    "Centrosymmetric matrix|centrosymmetric",
+    "Persymmetric matrix|persymmetric",
+    "Block tridiagonal matrix|block tridiagonal",
+    "Conference matrix|conference|c matrix",
+    "Compound matrix|compound",
+    "Copositive matrix|copositive",
+    "Fourier matrix|dft matrix|discrete fourier transform matrix|fourier|dft|fourier",
+    "Frobenius matrix|gauss transformation matrix",
+    "GCD matrix|gcd",
+    "Generalized permutation matrix|monomial matrix|monomial|generalised permutation matrix",
+    "Metzler matrix|metzler",
+    "Moore matrix|moore",
+    "Nonnegative matrix|nonnegative",
+    "Positive matrix|positive",
+    "Negative semidefinite matrix|negative semidefinite",
+    "Parisi matrix|parisi",
+    "Pentadiagonal matrix|pentadiagonal",
+    "Polynomial matrix|polynomial",
+    "Quaternionic matrix|quaternion matrix|quaternionic",
+    "Sign matrix|sign",
+    "Signature matrix|signature",
+    "Single-entry matrix|matrix unit|single entry",
+    "Skyline matrix|skyline|variable band matrix",
+    "Totally positive matrix|totally positive",
+    "Totally unimodular matrix|totally unimodular|tum",
+    "Walsh matrix|walsh",
+    "Hurwitz matrix|hurwitz|stability matrix|stable matrix",
+    "Stieltjes matrix|stieltjes",
+    "Weighing matrix|weighing",
+    "Convergent matrix|convergent",
+    "Derogatory matrix|derogatory",
+    "Unipotent matrix|unipotent",
+    "EP matrix|range hermitian matrix|ep",
+    "Isometric matrix|isometry|partial isometry|semi orthogonal matrix",
+    "Congruent matrix|congruence|matrix congruence|congruent",
+    "Bézout matrix|bezout|bezoutian",
+    "Cartan matrix|cartan",
+    "Coxeter matrix|coxeter",
+    "Generator matrix|generator",
+    "Parity-check matrix|parity check|check matrix",
+    "Moment matrix|moment",
+    "Pick matrix|pick",
+    "Seifert matrix|seifert",
+    "Sylvester matrix|sylvester|resultant matrix",
+    "Centering matrix|centering|centring matrix|centring",
+    "Orthostochastic matrix|orthostochastic",
+    "Unistochastic matrix|unistochastic",
+    "Substochastic matrix|substochastic",
+    "Bernoulli matrix|bernoulli",
+    "Biadjacency matrix|biadjacency",
+    "Edmonds matrix|edmonds",
+    "Tutte matrix|tutte",
+    "Seidel adjacency matrix|seidel",
+    "Modularity matrix|modularity",
+    "CKM matrix|ckm|cabibbo kobayashi maskawa matrix|cabibbo kobayashi maskawa",
+    "PMNS matrix|pmns|neutrino mixing matrix",
+    "Gell-Mann matrices|gell mann matrix|gell mann",
+    "Hamiltonian matrix|hamiltonian",
+    "Overlap matrix|overlap",
+    "State transition matrix|state transition",
+    "Fundamental matrix|fundamental",
+    "Essential matrix|essential",
+    "Camera matrix|camera projection matrix|camera",
+    "Substitution matrix|substitution|blosum|pam matrix",
+    "Leslie matrix|leslie|population projection matrix",
+    "Wilson matrix|wilson",
+    "Supnick matrix|supnick",
+    "Rosser matrix|rosser",
+    "Wilkinson matrix|wilkinson",
+    "Hermite matrix|hermite normal form|hermite",
+    "Smith normal form|smith",
+    "Rational canonical form|frobenius normal form|frobenius",
+    "Monge matrix|monge",
+    "Carleman matrix|carleman|jabotinsky matrix",
+    "Mueller matrix|mueller",
+    "Jones matrix|jones",
+    "Stiffness matrix|stiffness",
+    "Mass matrix|mass",
+    "Admittance matrix|y matrix|ybus|admittance",
+    "Impedance matrix|impedance|z parameters",
+    "Denavit-Hartenberg matrix|denavit hartenberg|dh matrix",
+    "Leontief matrix|input output matrix|leontief inverse|leontief|technology matrix",
+    "Wishart matrix|wishart",
+    "Rate matrix|q matrix|infinitesimal generator matrix|transition rate matrix|intensity matrix",
+    "Google matrix|google|pagerank matrix",
+    "Hilbert-Schmidt inner product|frobenius inner product",
+    "Loading matrix|factor loading matrix|loadings",
+    "Low-rank matrix|low rank|low rank approximation",
+    "Full-rank matrix|full rank",
+    "Ill-conditioned matrix|ill conditioned",
+    "Irreducible matrix|irreducible",
+    "Primitive matrix|primitive",
+    "Reducible matrix|reducible",
+    "Periodic matrix|periodic",
+    "Orthonormal matrix|orthonormal",
+    "Special orthogonal matrix|special orthogonal",
+    "Strictly triangular matrix|strictly upper triangular matrix|strictly triangular",
+    "Unitriangular matrix|unit triangular matrix|unitriangular",
+    "Quasi-triangular matrix|quasi triangular",
+    "Submatrix|principal submatrix",
+    "Permanent|matrix permanent",
+    "Pfaffian",
+    "Immanant",
+    "Direct sum",
+    "Kronecker sum",
+    "Khatri-Rao product|khatri rao",
+    "Commutator|lie bracket",
+    "Matrix convolution|convolution",
+    "Matrix concatenation|concatenation|concatenate|stacking|appending",
+    "Matrix calculus|matrix derivative|matrix differentiation",
+    "Matrix completion|completion",
+    "Gram-Schmidt process|gram schmidt|gram schmidt orthogonalization",
+    "Power iteration|power method",
+    "Sherman-Morrison formula|sherman morrison|woodbury|woodbury matrix identity|woodbury formula",
+    "Back substitution|backward substitution|forward substitution",
+    "Spectral radius",
+    "RQ decomposition|rq",
+    "QZ decomposition|qz|generalized schur decomposition",
+    "CUR decomposition|cur",
+    "Interpolative decomposition|interpolative",
+    "Takagi factorization|takagi|autonne takagi",
+    "Sinkhorn normal form|sinkhorn|dad decomposition",
+    "Cayley transform|cayley",
+    "Inertia matrix|moment of inertia matrix|inertia tensor",
+    "Minimal polynomial",
+    "Matrix chain multiplication|matrix chain",
+    "Cracovian",
+    "Hasse-Witt matrix|hasse witt",
+    "Raven's progressive matrices|raven matrices|ravens matrices",
+    "Kraljic matrix|kraljic",
+    "Document-term matrix|term document matrix",
+    "Homography matrix|homography",
+    "Lanczos algorithm|lanczos",
+    "Arnoldi iteration|arnoldi",
+    "Krylov subspace|krylov",
+    "Wronskian matrix|wronskian",
+    "Slater matrix|slater determinant|slater",
+    "Traceless matrix|traceless|trace free matrix",
+    "Butson-type Hadamard matrix|butson",
+    "Commuting matrices|commuting",
+    "Matrix equivalence|equivalent matrix|equivalent matrices",
+    "Orthogonal diagonalization|orthogonal diagonalisation",
+    "Stoichiometric matrix|stoichiometry matrix|stoichiometric",
+    "Dissimilarity matrix|dissimilarity",
+    "Affinity matrix|affinity",
+    "Origin-destination matrix|origin destination|trip matrix",
+    "Tournament matrix|tournament",
+    "Skew-circulant matrix|skew circulant",
+    "Matrix sign function"
+  ]
+}

@@ -19,7 +19,7 @@ import {
   type ScoringTierId,
 } from '@quantillion/shared';
 import { expandPrompt } from './expand';
-import { PEOPLE_PROMPTS, plannedPrompt } from './plan';
+import { COUNTRY_NAME_PROMPTS, PEOPLE_PROMPTS, plannedPrompt } from './plan';
 import { COMMON_SURNAMES } from './surnames';
 
 /** error: the check fails. warn: look at it. note: harmless, for information. */
@@ -277,7 +277,9 @@ const FAMOUS: readonly ScoringTierId[] = ['consensus', 'crowded', 'offindex'];
 function checkBareWords(prompt: PromptData, add: Add): void {
   const people = PEOPLE_PROMPTS.has(prompt.id);
   const companies = prompt.strip.suffix.some((s) => s.trim() === '{legal}');
-  const countries = 2 * prompt.answers.filter((a) => isCountryKey(normalize(a.display))).length > prompt.answers.length;
+  const countries =
+    COUNTRY_NAME_PROMPTS.has(prompt.id) ||
+    2 * prompt.answers.filter((a) => isCountryKey(normalize(a.display))).length > prompt.answers.length;
   for (const a of prompt.answers) {
     const display = normalize(a.display);
     for (const alias of a.aliases) {

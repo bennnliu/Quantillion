@@ -1,0 +1,1470 @@
+{
+  "id": "chinese-company",
+  "slot": 2,
+  "text": "Name a Chinese company.",
+  "label": "Chinese company",
+  "category": "World",
+  "scope": "From mainland China, Hong Kong or Macau, listed or not. Apps and brands count. Not Taiwan.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 140,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "group",
+      "holdings",
+      "holding",
+      "{legal}",
+      "motors",
+      "motor",
+      "auto",
+      "technology",
+      "technologies",
+      "corporation"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Zhang_Xiaoquan",
+    "https://en.wikipedia.org/wiki/List_of_largest_Chinese_companies"
+  ],
+  "answers": [
+    {
+      "display": "Alibaba",
+      "aliases": [
+        "baba",
+        "aliexpress",
+        "taobao",
+        "tmall",
+        "alibaba cloud",
+        "qwen",
+        "dingtalk",
+        "freshippo",
+        "hema",
+        "1688",
+        "fliggy",
+        "amap",
+        "autonavi",
+        "ucweb",
+        "uc browser"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tencent",
+      "aliases": ["wechat", "weixin", "tencent holdings", "qq", "qq music"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Huawei",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "BYD",
+      "aliases": ["byd auto", "byd company", "build your dreams", "denza", "yangwang"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Xiaomi",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "ByteDance",
+      "aliases": ["tiktok", "tik tok", "douyin", "byte dance", "capcut", "doubao", "toutiao", "lark", "dongchedi"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Baidu",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Temu",
+      "aliases": ["pdd", "pinduoduo", "pdd holdings"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Shein",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Lenovo",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "JD.com",
+      "aliases": ["jd", "jingdong"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Haier",
+      "aliases": ["haier smart home", "casarte"],
+      "tier": "crowded"
+    },
+    {
+      "display": "DJI",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "CATL",
+      "aliases": ["contemporary amperex"],
+      "tier": "crowded"
+    },
+    {
+      "display": "TCL",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Hisense",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "DeepSeek",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "ICBC",
+      "aliases": ["industrial and commercial bank of china"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Geely",
+      "tier": "offindex",
+      "aliases": ["geely auto", "geely volvo"]
+    },
+    {
+      "display": "NIO",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Xpeng",
+      "aliases": ["xiaopeng"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Li Auto",
+      "aliases": ["lixiang"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Great Wall Motor",
+      "aliases": ["great wall", "gwm", "haval"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chery",
+      "aliases": ["omoda", "jaecoo", "exeed"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SAIC",
+      "aliases": ["saic motor", "maxus", "roewe"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MG",
+      "aliases": ["mg motor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oppo",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Vivo",
+      "tier": "offindex",
+      "aliases": ["iQOO"]
+    },
+    {
+      "display": "OnePlus",
+      "aliases": ["one plus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ZTE",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Honor",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Anker",
+      "aliases": ["eufy", "soundcore"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ant Group",
+      "aliases": ["alipay", "ant financial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sinopec",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "PetroChina",
+      "aliases": ["cnpc", "china national petroleum"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank of China",
+      "aliases": ["boc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "China Construction Bank",
+      "aliases": ["ccb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Agricultural Bank of China",
+      "aliases": ["abc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "China Mobile",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Ping An",
+      "tier": "offindex",
+      "aliases": ["ping an insurance"]
+    },
+    {
+      "display": "Kweichow Moutai",
+      "aliases": ["moutai", "maotai"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tsingtao",
+      "aliases": ["tsingtao brewery"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Meituan",
+      "tier": "offindex",
+      "aliases": ["dianping", "mobike"]
+    },
+    {
+      "display": "NetEase",
+      "tier": "offindex",
+      "aliases": ["netease games"]
+    },
+    {
+      "display": "Didi",
+      "aliases": ["didi chuxing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Weibo",
+      "aliases": ["sina weibo", "sina"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kuaishou",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Pop Mart",
+      "aliases": ["popmart", "labubu"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trip.com",
+      "aliases": ["trip com", "ctrip", "qunar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Evergrande",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "SMIC",
+      "aliases": ["semiconductor manufacturing international"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Midea",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Gree",
+      "aliases": ["gree electric"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Air China",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "State Grid",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "COSCO",
+      "aliases": ["cosco shipping"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bilibili",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Xiaohongshu",
+      "aliases": ["rednote", "red note", "little red book"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mixue",
+      "aliases": ["mixue bingcheng"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Luckin Coffee",
+      "aliases": ["luckin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Miniso",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Unitree",
+      "aliases": ["unitree robotics"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Moonshot AI",
+      "aliases": ["moonshot", "kimi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cathay Pacific",
+      "aliases": ["cathay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Anta",
+      "aliases": ["anta sports"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hikvision",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Roborock",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "miHoYo",
+      "aliases": ["hoyoverse", "genshin", "genshin impact"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bambu Lab",
+      "aliases": ["bambu"],
+      "tier": "offindex"
+    },
+    {
+      "display": "China Life",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "China Merchants Bank",
+      "aliases": ["cmb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Communications",
+      "aliases": ["bocom"],
+      "tier": "edge"
+    },
+    {
+      "display": "China Telecom",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "China Unicom",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CNOOC",
+      "aliases": ["china national offshore oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "China Shenhua",
+      "aliases": ["shenhua"],
+      "tier": "edge"
+    },
+    {
+      "display": "COFCO",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Sinochem",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "ChemChina",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CRRC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "COMAC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "China State Construction",
+      "aliases": ["cscec"],
+      "tier": "edge"
+    },
+    {
+      "display": "China Railway Group",
+      "aliases": ["china railway"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minmetals",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Norinco",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "AVIC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "China Southern Airlines",
+      "aliases": ["china southern"],
+      "tier": "edge"
+    },
+    {
+      "display": "China Eastern Airlines",
+      "aliases": ["china eastern"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hainan Airlines",
+      "aliases": ["hna"],
+      "tier": "edge"
+    },
+    {
+      "display": "CITIC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "AIA",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Vanke",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Country Garden",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wanda",
+      "aliases": ["dalian wanda"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fosun",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sunac",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wahaha",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Nongfu Spring",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mengniu",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Yili",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wuliangye",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Li-Ning",
+      "aliases": ["li ning"],
+      "tier": "edge"
+    },
+    {
+      "display": "Haidilao",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CK Hutchison",
+      "aliases": ["hutchison", "cheung kong", "ck asset", "hutchison whampoa", "ck hutchison holdings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jardine Matheson",
+      "aliases": ["jardines"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swire",
+      "aliases": ["swire pacific", "swire group"],
+      "tier": "edge"
+    },
+    {
+      "display": "MTR",
+      "aliases": ["mtr corporation"],
+      "tier": "edge"
+    },
+    {
+      "display": "HKEX",
+      "aliases": ["hong kong exchanges"],
+      "tier": "edge"
+    },
+    {
+      "display": "CLP",
+      "aliases": ["china light and power"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sun Hung Kai Properties",
+      "aliases": ["sun hung kai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chow Tai Fook",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "iFlytek",
+      "tier": "edge",
+      "aliases": ["iflytek spark"]
+    },
+    {
+      "display": "SenseTime",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Megvii",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Dahua",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Inspur",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sugon",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cambricon",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "YMTC",
+      "aliases": ["yangtze memory"],
+      "tier": "edge"
+    },
+    {
+      "display": "CXMT",
+      "aliases": ["changxin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zhipu",
+      "aliases": ["z.ai", "zhipu ai"],
+      "tier": "edge"
+    },
+    {
+      "display": "MiniMax",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Baichuan",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "01.AI",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Zeekr",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Leapmotor",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wuling",
+      "aliases": ["sgmw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Changan",
+      "tier": "edge",
+      "aliases": ["deepal"]
+    },
+    {
+      "display": "Dongfeng",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "FAW",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "GAC",
+      "aliases": ["gac aion", "aion"],
+      "tier": "edge"
+    },
+    {
+      "display": "BAIC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Hongqi",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Foton",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Yutong",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sany",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "XCMG",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Zoomlion",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ecovacs",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Insta360",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Realme",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tecno",
+      "aliases": ["transsion", "infinix", "itel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hytera",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "TP-Link",
+      "aliases": ["tplink"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lilith Games",
+      "aliases": ["lilith"],
+      "tier": "edge"
+    },
+    {
+      "display": "Game Science",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Perfect World",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "iQiyi",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Youku",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Zhihu",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Qihoo 360",
+      "aliases": ["qihoo", "360"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kingsoft",
+      "aliases": ["wps", "wps office"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ele.me",
+      "aliases": ["eleme"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cainiao",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "SF Express",
+      "aliases": ["shunfeng", "sf"],
+      "tier": "edge"
+    },
+    {
+      "display": "ZTO Express",
+      "aliases": ["zto"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zijin Mining",
+      "aliases": ["zijin"],
+      "tier": "edge"
+    },
+    {
+      "display": "LONGi",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Trina Solar",
+      "aliases": ["trina"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jinko Solar",
+      "aliases": ["jinko"],
+      "tier": "edge"
+    },
+    {
+      "display": "CALB",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Gotion",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Baowu",
+      "aliases": ["baosteel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chalco",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lao Gan Ma",
+      "aliases": ["laoganma"],
+      "tier": "edge"
+    },
+    {
+      "display": "White Rabbit",
+      "aliases": ["guan sheng yuan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tong Ren Tang",
+      "aliases": ["tongrentang"],
+      "tier": "edge"
+    },
+    {
+      "display": "BGI",
+      "aliases": ["beijing genomics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hang Seng Bank",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Melco",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Techtronic",
+      "aliases": ["tti"],
+      "tier": "edge"
+    },
+    {
+      "display": "VTech",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vitasoy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lee Kum Kee",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dreame",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hesai",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pony.ai",
+      "aliases": ["pony"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suning",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "HiSilicon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BOE",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "China Three Gorges",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "China Post",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "UnionPay",
+      "aliases": ["china unionpay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yadea",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Segway Ninebot",
+      "aliases": ["ninebot", "segway"],
+      "tier": "edge"
+    },
+    {
+      "display": "CFMoto",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Manus",
+      "aliases": ["manus ai", "butterfly effect"],
+      "tier": "edge"
+    },
+    {
+      "display": "Insilico Medicine",
+      "aliases": ["insilico"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lynk & Co",
+      "aliases": ["lynk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moore Threads",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Biren",
+      "aliases": ["biren technology"],
+      "tier": "edge"
+    },
+    {
+      "display": "New Oriental",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tencent Music",
+      "aliases": ["kugou"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ecoflow",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Creality",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ugreen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazfit",
+      "aliases": ["zepp health", "zepp", "huami"],
+      "tier": "edge"
+    },
+    {
+      "display": "Watsons",
+      "aliases": ["a s watson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Xinhua",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "CCTV",
+      "aliases": ["china central television"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hong Kong Airlines",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tineco",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Baseus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Futu",
+      "aliases": ["moomoo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sinovac",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Zhang Xiaoquan",
+      "tier": "fattail",
+      "fact": "This firm has been known for its Hangzhou scissors since 1628, when the Ming dynasty still ruled.",
+      "aliases": []
+    }
+  ],
+  "tail": [
+    "China Railway Construction|crcc",
+    "China Communications Construction|cccc",
+    "China Southern Power Grid",
+    "China Energy",
+    "China Coal",
+    "China General Nuclear|cgn",
+    "Hengli",
+    "Jiangxi Copper",
+    "Weiqiao|china hongqiao|hongqiao",
+    "Muyuan",
+    "Bank of Ningbo",
+    "Bank of Beijing",
+    "Bank of Jiangsu",
+    "Bank of Shanghai",
+    "China Tower",
+    "China Reinsurance",
+    "East Money",
+    "Guotai Junan",
+    "Daqin Railway",
+    "Neusoft",
+    "Wanglaoji",
+    "Feiyue",
+    "Wuxi AppTec",
+    "WuXi Biologics",
+    "BeiGene|beone",
+    "Hengrui|jiangsu hengrui",
+    "Sinopharm",
+    "CSPC",
+    "Sino Biopharm",
+    "Mindray",
+    "China Resources",
+    "China Merchants Group",
+    "Poly Developments|poly group",
+    "Longfor",
+    "China Overseas Land",
+    "Greenland",
+    "Kaisa",
+    "Shimao",
+    "Agile",
+    "Power Assets",
+    "Hong Kong and China Gas|towngas",
+    "Bank of East Asia",
+    "Dah Sing",
+    "Link REIT",
+    "Wharf",
+    "Henderson Land",
+    "New World Development",
+    "Hongkong Land",
+    "Galaxy Entertainment",
+    "Sands China",
+    "SJM",
+    "PCCW",
+    "HKBN",
+    "TVB",
+    "Shaw Brothers",
+    "Want Want",
+    "Tingyi|master kong",
+    "Bosideng",
+    "Peak Sport|peak",
+    "Xtep",
+    "361 Degrees",
+    "Semir",
+    "Metersbonwe",
+    "Urban Revivo",
+    "Heytea",
+    "Chagee",
+    "Cotti Coffee|cotti",
+    "Molly Tea",
+    "Haitian|foshan haitian",
+    "Luzhou Laojiao",
+    "Shanxi Fenjiu|fenjiu",
+    "Snow Beer|china resources beer",
+    "Yanjing",
+    "Harbin Brewery",
+    "Shuanghui|wh group",
+    "New Hope",
+    "Three Squirrels",
+    "Bright Dairy",
+    "Sanyuan",
+    "Robam",
+    "Galanz",
+    "Changhong",
+    "Skyworth",
+    "Konka",
+    "Aux",
+    "Supor",
+    "Joyoung",
+    "Narwal",
+    "WeRide",
+    "Horizon Robotics",
+    "EHang",
+    "UBTech",
+    "AgiBot",
+    "Sogou",
+    "Sohu",
+    "Douyu",
+    "Huya",
+    "Momo|hello group",
+    "Tantan",
+    "Meitu",
+    "Vipshop",
+    "Gome",
+    "Dangdang",
+    "Yum China",
+    "Autohome",
+    "KE Holdings|beike",
+    "Full Truck Alliance",
+    "Kingdee",
+    "Yonyou",
+    "ThunderSoft",
+    "Unisoc",
+    "GigaDevice",
+    "Will Semiconductor|omnivision|omnivision integrated",
+    "Hua Hong",
+    "NAURA",
+    "AMEC",
+    "Luxshare",
+    "GoerTek",
+    "Sunny Optical",
+    "Lens Technology",
+    "Goldwind",
+    "Envision",
+    "Sungrow",
+    "Tongwei",
+    "GCL",
+    "JA Solar",
+    "EVE Energy",
+    "Huayou Cobalt",
+    "Ganfeng Lithium|ganfeng",
+    "Tianqi Lithium|tianqi",
+    "CMOC|china molybdenum",
+    "China Northern Rare Earth",
+    "Shandong Gold",
+    "Angang|ansteel",
+    "HBIS",
+    "Shagang",
+    "Anhui Conch|conch cement",
+    "Wanhua Chemical",
+    "China Yangtze Power",
+    "China Huaneng",
+    "China Datang",
+    "CICC",
+    "CITIC Securities",
+    "Haitong",
+    "Huatai",
+    "WeBank",
+    "Lufax",
+    "China Pacific Insurance",
+    "PICC",
+    "Industrial Bank",
+    "Minsheng Bank",
+    "SPD Bank|shanghai pudong development bank",
+    "China Everbright",
+    "Huaxia Bank",
+    "Postal Savings Bank",
+    "Weichai|weichai power",
+    "King Long",
+    "Seres|aito",
+    "Avatr",
+    "Voyah",
+    "Jetour",
+    "Neta|hozon",
+    "Niu",
+    "Loncin",
+    "Zongshen",
+    "Lifan",
+    "Sinotruk",
+    "Shacman",
+    "Zhongtong",
+    "Govee",
+    "Reolink",
+    "Ezviz",
+    "Imou",
+    "Xgimi",
+    "Tuya",
+    "Ulanzi",
+    "Anycubic",
+    "Elegoo",
+    "Viltrox",
+    "Zero Zero Robotics|hoverair",
+    "Sigenergy",
+    "Deye",
+    "Sichuan Airlines",
+    "Xiamen Airlines|xiamenair",
+    "Shenzhen Airlines",
+    "Juneyao Airlines|juneyao air|juneyao",
+    "Spring Airlines",
+    "Hygon",
+    "MetaX",
+    "Enflame",
+    "Loongson",
+    "StepFun",
+    "Innolight|zhongji innolight",
+    "Eoptolink",
+    "Foxconn Industrial Internet",
+    "Wingtech",
+    "Longsys",
+    "Montage Technology|montage",
+    "Genki Forest|chi forest",
+    "Eastroc",
+    "Florasis",
+    "Perfect Diary|yatsen",
+    "Proya",
+    "Jala",
+    "Bloomage",
+    "Laopu Gold|laopu",
+    "Lao Feng Xiang",
+    "Bestore",
+    "Yanghe",
+    "Changyu",
+    "Gujing",
+    "Jiannanchun",
+    "Langjiu",
+    "Chow Sang Sang",
+    "Luk Fook",
+    "Giordano",
+    "Bossini",
+    "Cafe de Coral",
+    "Maxim's|maxims caterers",
+    "Fairwood",
+    "Wellcome",
+    "ParknShop",
+    "Hang Lung",
+    "Sino Land",
+    "HKT",
+    "Hysan",
+    "Kerry Properties",
+    "Shun Tak",
+    "Cheung Kong Infrastructure|cki",
+    "K. Wah",
+    "Emperor Group",
+    "Great Wall Wine",
+    "Bona Film",
+    "Huayi Brothers",
+    "Beijing Enlight",
+    "Kuro Games",
+    "Papergames",
+    "Hypergryph",
+    "Moonton",
+    "FunPlus",
+    "IGG",
+    "37 Interactive|37 games",
+    "Century Games",
+    "Sangfor",
+    "YTO Express|yto",
+    "Yunda",
+    "STO Express|sto",
+    "Best Inc|best express",
+    "J&T Express",
+    "Anbang",
+    "Zhongzhi",
+    "Taikang",
+    "New China Life",
+    "China Taiping|taiping",
+    "Erke",
+    "Belle|belle international",
+    "Innovent",
+    "Akeso",
+    "Zai Lab",
+    "Hutchmed",
+    "Junshi",
+    "CanSino",
+    "Fosun Pharma",
+    "Yunnan Baiyao",
+    "Pien Tze Huang",
+    "Tuhu",
+    "Boss Zhipin|kanzhun",
+    "TAL Education",
+    "Gaotu",
+    "Tiger Brokers|up fintech",
+    "Noah Holdings",
+    "Lexin",
+    "Qifu",
+    "Lalamove",
+    "GoGoX|gogovan",
+    "Animoca Brands|animoca",
+    "Ofo",
+    "Tongcheng Travel|tongcheng",
+    "Tuniu",
+    "Shanghai Electric",
+    "Dongfang Electric",
+    "Harbin Electric",
+    "China Aerospace|casc",
+    "CASIC",
+    "CETC",
+    "China Satellite Network|guowang",
+    "LandSpace",
+    "Galactic Energy",
+    "Deep Blue Aerospace",
+    "CSSC|china state shipbuilding",
+    "Genertec",
+    "PowerChina",
+    "Gezhouba",
+    "China National Building Material|cnbm",
+    "China Tobacco",
+    "Tsinghua Unigroup",
+    "Tongfang",
+    "Hasee",
+    "Meizu",
+    "Gionee",
+    "Coolpad",
+    "LeEco|letv",
+    "Smartisan",
+    "Nubia|redmagic",
+    "FiiO",
+    "Moondrop",
+    "HiBy",
+    "Edifier",
+    "Rapoo",
+    "Redragon",
+    "Keychron",
+    "8BitDo",
+    "Royal Kludge",
+    "Topping",
+    "Sonoff|itead",
+    "Aqara",
+    "Yeelight",
+    "Ninestar",
+    "Pantum",
+    "Mammotion",
+    "UISEE",
+    "Momenta",
+    "DeepRoute",
+    "QCraft",
+    "Fourier Intelligence|fourier",
+    "Galbot",
+    "Deep Robotics",
+    "Dobot",
+    "Estun",
+    "Inovance",
+    "SVOLT",
+    "Farasis",
+    "Sunwoda",
+    "REPT Battero",
+    "Ningbo Joyson|joyson",
+    "Fuyao Glass|fuyao",
+    "Linglong Tire|linglong",
+    "Sailun",
+    "Minth",
+    "Tianneng",
+    "Chaowei",
+    "Human Horizons|hiphi",
+    "WM Motor|weltmeister",
+    "Aiways",
+    "JAC Motors|jac",
+    "Brilliance Auto|brilliance",
+    "Haima",
+    "Benda",
+    "QJMotor|qianjiang",
+    "Kayo",
+    "Giant Biogene",
+    "Naixue|nayuki",
+    "Guming|good me",
+    "ChaPanda",
+    "Xibei",
+    "Xiabuxiabu",
+    "Quanjude",
+    "Dicos",
+    "Wallace",
+    "Tastien",
+    "Yonghui",
+    "RT-Mart|sun art",
+    "Wumart",
+    "Bubugao",
+    "Pang Dong Lai",
+    "KK Group",
+    "JNBY",
+    "Icicle",
+    "Youngor",
+    "Heilan Home|hla",
+    "Septwolves",
+    "Fuanna",
+    "Luolai",
+    "Kuka Home",
+    "Man Wah",
+    "Oppein",
+    "Suofeiya",
+    "Red Star Macalline",
+    "Fotile",
+    "Vatti",
+    "Little Swan",
+    "Hangzhou Great Star|great star",
+    "Hellobike",
+    "Klook",
+    "China State Railway|china state railway group"
+  ],
+  "ambiguous": [],
+  "notes": "Open list: large mainland and Hong Kong firms, apps and consumer brands. Taiwanese firms such as Foxconn and TSMC are out. MG is a British marque now owned and built by SAIC and is accepted. Shein is run from Singapore but was founded in China. Temu counts through its owner PDD. Volvo is Swedish and out. Fat Tail sources: https://en.wikipedia.org/wiki/Zhang_Xiaoquan https://regional.chinadaily.com.cn/ezhejiang/2019-06/18/c_556081.htm Macau casino firms count. iQOO is a Vivo brand and an alias. Apps wholly owned by a listed answer are aliases, except Ele.me, Cainiao and Youku, which are firms of their own."
+}

@@ -1,0 +1,904 @@
+{
+  "id": "cryptography",
+  "slot": 6,
+  "text": "Name a cipher, hash or term from cryptography.",
+  "label": "Cryptography term",
+  "category": "Code",
+  "scope": "Ciphers, hashes, protocols, attacks, ideas and machines from cryptography.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 100,
+  "strip": {
+    "prefix": [],
+    "suffix": ["cipher", "encryption", "algorithm", "hash", "function", "cryptography", "attack", "machine"]
+  },
+  "sources": [
+    "https://www.cloudflare.com/learning/ssl/lava-lamp-encryption",
+    "https://blog.cloudflare.com/randomness-101-lavarand-in-production"
+  ],
+  "answers": [
+    {
+      "display": "Caesar cipher",
+      "tier": "consensus",
+      "aliases": ["caesar", "shift cipher", "caesar shift"]
+    },
+    {
+      "display": "RSA",
+      "tier": "consensus",
+      "aliases": ["rivest shamir adleman"]
+    },
+    {
+      "display": "AES",
+      "tier": "consensus",
+      "aliases": [
+        "advanced encryption standard",
+        "rijndael",
+        "aes-256",
+        "aes256",
+        "aes-128",
+        "aes encryption",
+        "aes-192"
+      ]
+    },
+    {
+      "display": "SHA-256",
+      "tier": "consensus",
+      "aliases": ["sha256", "sha2", "sha-2", "sha-512", "sha", "sha-384", "sha256 hash"]
+    },
+    {
+      "display": "Public key",
+      "tier": "consensus",
+      "aliases": [
+        "public-key cryptography",
+        "key pair",
+        "asymmetric",
+        "asymmetric encryption",
+        "asymmetric key",
+        "public key encryption",
+        "public and private key"
+      ]
+    },
+    {
+      "display": "MD5",
+      "tier": "consensus",
+      "aliases": ["message digest"]
+    },
+    {
+      "display": "Enigma",
+      "tier": "consensus",
+      "aliases": ["enigma code", "german enigma"]
+    },
+    {
+      "display": "Vigenère cipher",
+      "tier": "crowded",
+      "aliases": ["vigenere"]
+    },
+    {
+      "display": "Private key",
+      "tier": "crowded",
+      "aliases": ["secret key"]
+    },
+    {
+      "display": "One-time pad",
+      "tier": "crowded",
+      "aliases": ["otp", "vernam", "vernam cipher"]
+    },
+    {
+      "display": "SHA-1",
+      "tier": "crowded",
+      "aliases": ["sha1", "secure hash algorithm"]
+    },
+    {
+      "display": "ROT13",
+      "tier": "offindex",
+      "aliases": ["rot 13"]
+    },
+    {
+      "display": "Hash",
+      "tier": "offindex",
+      "aliases": ["hashing", "hash function", "cryptographic hash", "digest", "checksum", "hashes", "hash code"]
+    },
+    {
+      "display": "Key",
+      "tier": "offindex",
+      "aliases": ["cryptographic key", "encryption key", "keys"]
+    },
+    {
+      "display": "Encryption",
+      "tier": "offindex",
+      "aliases": ["encrypt", "encipher"]
+    },
+    {
+      "display": "Decryption",
+      "tier": "offindex",
+      "aliases": ["decrypt", "decipher", "decode", "decoding", "decoder"]
+    },
+    {
+      "display": "Plaintext",
+      "tier": "offindex",
+      "aliases": ["plain text", "cleartext"]
+    },
+    {
+      "display": "Ciphertext",
+      "tier": "offindex",
+      "aliases": ["cipher text"]
+    },
+    {
+      "display": "Salt",
+      "tier": "offindex",
+      "aliases": ["salting"]
+    },
+    {
+      "display": "Digital signature",
+      "tier": "offindex",
+      "aliases": ["signature", "signing", "digital signatures", "electronic signature"]
+    },
+    {
+      "display": "DES",
+      "tier": "offindex",
+      "aliases": ["data encryption standard"]
+    },
+    {
+      "display": "Triple DES",
+      "tier": "offindex",
+      "aliases": ["3des", "tdes", "triple data encryption standard"]
+    },
+    {
+      "display": "Diffie-Hellman",
+      "tier": "offindex",
+      "aliases": ["diffie hellman key exchange", "dh", "key exchange", "dhe"]
+    },
+    {
+      "display": "Elliptic curve cryptography",
+      "tier": "offindex",
+      "aliases": ["ecc", "elliptic curve", "elliptic curves", "elliptic curve cryptosystem"]
+    },
+    {
+      "display": "Symmetric encryption",
+      "tier": "offindex",
+      "aliases": ["symmetric", "symmetric key"]
+    },
+    {
+      "display": "End-to-end encryption",
+      "tier": "offindex",
+      "aliases": ["e2ee", "e2e", "end to end"]
+    },
+    {
+      "display": "SSL",
+      "tier": "offindex",
+      "aliases": ["secure sockets layer"]
+    },
+    {
+      "display": "TLS",
+      "tier": "offindex",
+      "aliases": ["transport layer security", "https"]
+    },
+    {
+      "display": "PGP",
+      "tier": "offindex",
+      "aliases": ["pretty good privacy", "gpg", "openpgp"]
+    },
+    {
+      "display": "Certificate",
+      "tier": "offindex",
+      "aliases": ["digital certificate", "ssl certificate", "x.509", "certificates"]
+    },
+    {
+      "display": "Substitution cipher",
+      "tier": "offindex",
+      "aliases": ["substitution", "monoalphabetic"]
+    },
+    {
+      "display": "Transposition cipher",
+      "tier": "offindex",
+      "aliases": ["transposition"]
+    },
+    {
+      "display": "Playfair cipher",
+      "tier": "offindex",
+      "aliases": ["playfair"]
+    },
+    {
+      "display": "Morse code",
+      "tier": "offindex",
+      "aliases": ["morse"]
+    },
+    {
+      "display": "Bcrypt",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Blowfish",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Brute force",
+      "tier": "offindex",
+      "aliases": ["brute force search"]
+    },
+    {
+      "display": "Frequency analysis",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Zero-knowledge proof",
+      "tier": "offindex",
+      "aliases": ["zkp", "zero knowledge", "zk proof", "zk-snark", "zksnark"]
+    },
+    {
+      "display": "Man-in-the-middle",
+      "tier": "offindex",
+      "aliases": ["mitm", "man in the middle"]
+    },
+    {
+      "display": "Nonce",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Block cipher",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Stream cipher",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Cryptanalysis",
+      "tier": "offindex",
+      "aliases": ["code breaking", "codebreaking", "cryptoanalysis"]
+    },
+    {
+      "display": "Steganography",
+      "tier": "offindex",
+      "aliases": ["stego"]
+    },
+    {
+      "display": "Blockchain",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Password",
+      "tier": "offindex",
+      "aliases": ["passphrase", "passwords", "password hashing"]
+    },
+    {
+      "display": "Cipher",
+      "tier": "offindex",
+      "aliases": ["cypher", "ciphers"]
+    },
+    {
+      "display": "Code",
+      "tier": "offindex",
+      "aliases": ["secret code", "codes"]
+    },
+    {
+      "display": "SHA-3",
+      "tier": "edge",
+      "aliases": ["sha3", "keccak"]
+    },
+    {
+      "display": "Twofish",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "RC4",
+      "tier": "edge",
+      "aliases": ["arc4"]
+    },
+    {
+      "display": "ChaCha20",
+      "tier": "edge",
+      "aliases": ["chacha"]
+    },
+    {
+      "display": "ECDSA",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "DSA",
+      "tier": "edge",
+      "aliases": ["digital signature algorithm"]
+    },
+    {
+      "display": "HMAC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "MAC",
+      "tier": "edge",
+      "aliases": ["message authentication code"]
+    },
+    {
+      "display": "Argon2",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Scrypt",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Merkle tree",
+      "tier": "edge",
+      "aliases": ["hash tree"]
+    },
+    {
+      "display": "Rainbow table",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Collision",
+      "tier": "edge",
+      "aliases": ["hash collision", "collision resistance"]
+    },
+    {
+      "display": "Birthday attack",
+      "tier": "edge",
+      "aliases": ["birthday paradox"]
+    },
+    {
+      "display": "Side-channel attack",
+      "tier": "edge",
+      "aliases": ["side channel", "timing attack"]
+    },
+    {
+      "display": "Replay attack",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Padding",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Initialization vector",
+      "tier": "edge",
+      "aliases": ["iv"]
+    },
+    {
+      "display": "CBC",
+      "tier": "edge",
+      "aliases": ["cipher block chaining"]
+    },
+    {
+      "display": "ECB",
+      "tier": "edge",
+      "aliases": ["electronic codebook"]
+    },
+    {
+      "display": "Forward secrecy",
+      "tier": "edge",
+      "aliases": ["perfect forward secrecy", "pfs"]
+    },
+    {
+      "display": "Homomorphic encryption",
+      "tier": "edge",
+      "aliases": ["fully homomorphic encryption", "fhe"]
+    },
+    {
+      "display": "Post-quantum cryptography",
+      "tier": "edge",
+      "aliases": ["post quantum", "quantum resistant", "quantum safe"]
+    },
+    {
+      "display": "Quantum key distribution",
+      "tier": "edge",
+      "aliases": ["qkd", "quantum cryptography", "bb84", "quantum", "quantum encryption"]
+    },
+    {
+      "display": "Shor's algorithm",
+      "tier": "edge",
+      "aliases": ["shor"]
+    },
+    {
+      "display": "Kerckhoffs's principle",
+      "tier": "edge",
+      "aliases": ["kerckhoffs principle", "kerckhoffs"]
+    },
+    {
+      "display": "Public key infrastructure",
+      "tier": "edge",
+      "aliases": ["pki"]
+    },
+    {
+      "display": "Certificate authority",
+      "tier": "edge",
+      "aliases": ["ca"]
+    },
+    {
+      "display": "Random number generator",
+      "tier": "edge",
+      "aliases": ["rng", "csprng", "prng", "randomness", "random numbers", "random", "random number"]
+    },
+    {
+      "display": "Entropy",
+      "tier": "edge",
+      "aliases": ["shannon entropy"]
+    },
+    {
+      "display": "Prime numbers",
+      "tier": "edge",
+      "aliases": ["prime", "primes", "prime factorisation", "prime factorization", "factoring"]
+    },
+    {
+      "display": "Modular arithmetic",
+      "tier": "edge",
+      "aliases": ["modulo", "mod"]
+    },
+    {
+      "display": "XOR",
+      "tier": "edge",
+      "aliases": ["exclusive or"]
+    },
+    {
+      "display": "Atbash",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Scytale",
+      "tier": "edge",
+      "aliases": ["skytale"]
+    },
+    {
+      "display": "Pigpen cipher",
+      "tier": "edge",
+      "aliases": ["pigpen", "freemason cipher", "masonic cipher"]
+    },
+    {
+      "display": "Rail fence cipher",
+      "tier": "edge",
+      "aliases": ["rail fence", "zigzag cipher"]
+    },
+    {
+      "display": "Book cipher",
+      "tier": "edge",
+      "aliases": ["ottendorf"]
+    },
+    {
+      "display": "Polyalphabetic cipher",
+      "tier": "edge",
+      "aliases": ["polyalphabetic"]
+    },
+    {
+      "display": "Bombe",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Colossus",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kryptos",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Voynich manuscript",
+      "tier": "edge",
+      "aliases": ["voynich"]
+    },
+    {
+      "display": "Zodiac cipher",
+      "tier": "edge",
+      "aliases": ["zodiac", "zodiac killer", "zodiac killer cipher"]
+    },
+    {
+      "display": "Encoding",
+      "tier": "edge",
+      "aliases": ["encode"]
+    },
+    {
+      "display": "MD4",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bletchley Park",
+      "tier": "edge",
+      "aliases": ["bletchley"]
+    },
+    {
+      "display": "Navajo code",
+      "tier": "edge",
+      "aliases": ["code talkers", "navajo code talkers"]
+    },
+    {
+      "display": "Codebook",
+      "tier": "edge",
+      "aliases": ["code book"]
+    },
+    {
+      "display": "Authentication",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Multi-factor authentication",
+      "tier": "edge",
+      "aliases": ["mfa", "2fa", "two factor authentication"]
+    },
+    {
+      "display": "Proof of work",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "SSH",
+      "tier": "edge",
+      "aliases": ["secure shell"]
+    },
+    {
+      "display": "Base64",
+      "tier": "edge",
+      "aliases": ["base 64"]
+    },
+    {
+      "display": "Backdoor",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Alice and Bob",
+      "tier": "edge",
+      "aliases": ["alice", "bob"]
+    },
+    {
+      "display": "Seed phrase",
+      "tier": "edge",
+      "aliases": ["recovery phrase", "mnemonic", "bip39"]
+    },
+    {
+      "display": "Baconian cipher",
+      "tier": "edge",
+      "aliases": ["bacon", "bacon's cipher", "bacon cipher", "francis bacon cipher"]
+    },
+    {
+      "display": "Dictionary attack",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Session key",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Key length",
+      "tier": "edge",
+      "aliases": ["key size", "key strength"]
+    },
+    {
+      "display": "ECDH",
+      "tier": "edge",
+      "aliases": ["elliptic curve diffie hellman", "ecdhe"]
+    },
+    {
+      "display": "Rotor machine",
+      "tier": "edge",
+      "aliases": ["rotor", "rotors"]
+    },
+    {
+      "display": "VPN",
+      "tier": "edge",
+      "aliases": ["virtual private network"]
+    },
+    {
+      "display": "Quantum computing",
+      "tier": "edge",
+      "aliases": ["quantum computer"]
+    },
+    {
+      "display": "WPA2",
+      "tier": "edge",
+      "aliases": ["wpa", "wpa3"]
+    },
+    {
+      "display": "Shared secret",
+      "tier": "edge",
+      "aliases": ["shared key", "pre-shared key", "psk"]
+    },
+    {
+      "display": "Invisible ink",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cryptogram",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Integrity",
+      "tier": "edge",
+      "aliases": ["data integrity"]
+    },
+    {
+      "display": "Confidentiality",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Keyword cipher",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lavarand",
+      "tier": "fattail",
+      "aliases": ["lava lamps", "lava lamp"],
+      "fact": "Cloudflare films a wall of lava lamps and uses the shifting blobs to help make secret keys."
+    }
+  ],
+  "tail": [
+    "Ed25519|eddsa|curve25519|x25519",
+    "PBKDF2",
+    "Key derivation function|kdf|key stretching",
+    "GCM|galois counter mode|aes-gcm",
+    "Discrete logarithm|discrete log|discrete logs|discrete log problem",
+    "Trapdoor function|one way function|trapdoor|one-way function",
+    "Affine cipher|affine",
+    "Hill cipher|hill",
+    "Beaufort cipher",
+    "Bifid cipher|bifid",
+    "Polybius square|polybius",
+    "ADFGVX cipher|adfgvx|adfgx",
+    "Lorenz cipher|lorenz|tunny",
+    "Purple",
+    "Beale ciphers|beale",
+    "Serpent",
+    "Camellia",
+    "IDEA|international data encryption algorithm",
+    "CAST|cast-128",
+    "RC5",
+    "RC6",
+    "Skipjack|clipper chip",
+    "SM4",
+    "Threefish",
+    "Salsa20",
+    "Poly1305",
+    "SipHash",
+    "MD2",
+    "NTLM",
+    "Tiger",
+    "Streebog",
+    "Skein",
+    "Grain",
+    "Trivium",
+    "A5/1|a5",
+    "Solitaire cipher|solitaire|pontifex",
+    "Four-square cipher",
+    "Two-square cipher|double playfair",
+    "Autokey cipher|autokey",
+    "Running key cipher",
+    "Great Cipher",
+    "Dorabella cipher|dorabella",
+    "Copiale cipher",
+    "Jefferson disk|jefferson wheel",
+    "Alberti cipher|alberti disk|cipher disk",
+    "M-209",
+    "SIGABA",
+    "Typex",
+    "Venona|venona project",
+    "Ultra",
+    "Zimmermann telegram",
+    "NTRU",
+    "McEliece",
+    "SPHINCS+|slh-dsa|sphincs",
+    "Falcon",
+    "Schnorr signature|schnorr",
+    "BLS signature|bls",
+    "Blind signature",
+    "Ring signature",
+    "Commitment scheme",
+    "Oblivious transfer",
+    "Secure enclave|hardware security module|hsm",
+    "Key escrow",
+    "Key schedule",
+    "Avalanche effect",
+    "Differential cryptanalysis",
+    "Linear cryptanalysis",
+    "Known-plaintext attack|known plaintext",
+    "Chosen-plaintext attack|chosen plaintext",
+    "Meet-in-the-middle|meet in the middle",
+    "Padding oracle|padding oracle",
+    "Downgrade attack",
+    "Heartbleed",
+    "Crib",
+    "Null cipher",
+    "Web of trust",
+    "Perfect secrecy",
+    "Semantic security",
+    "Verifiable delay function|vdf",
+    "Authenticated encryption|aead",
+    "Envelope encryption",
+    "Crypto-shredding",
+    "Scrambling|obfuscation",
+    "Secret sharing|shamir's secret sharing|shamir secret sharing",
+    "Multi-party computation|mpc|secure multiparty computation",
+    "Multisignature|multisig",
+    "Signal protocol|signal|double ratchet",
+    "Kerberos",
+    "Confusion and diffusion|confusion|diffusion",
+    "Feistel network|feistel cipher|feistel",
+    "S-box|substitution box",
+    "CRC32|crc",
+    "RIPEMD|ripemd-160",
+    "Whirlpool",
+    "BLAKE|blake2|blake3",
+    "ElGamal",
+    "Paillier",
+    "Kyber|ml-kem|crystals-kyber",
+    "Dilithium|ml-dsa",
+    "Lattice cryptography|lattice based cryptography|lattice",
+    "Cryptex",
+    "Nihilist cipher|nihilist",
+    "Trifid cipher|trifid",
+    "Columnar transposition|columnar",
+    "Route cipher",
+    "Porta cipher|porta",
+    "Chaocipher",
+    "VIC cipher|vic",
+    "Straddling checkerboard",
+    "Homophonic substitution|homophonic|homophonic cipher",
+    "Plugboard",
+    "Kasiski examination|kasiski|kasiski test",
+    "Index of coincidence",
+    "Friedman test",
+    "Gronsfeld cipher|gronsfeld",
+    "Tap code|knock code",
+    "Digital watermark|watermark|watermarking",
+    "Cicada 3301|cicada",
+    "JN-25",
+    "Lucifer",
+    "GOST|magma",
+    "Kuznyechik",
+    "RC2",
+    "ARIA",
+    "SEED",
+    "LEA",
+    "TEA|tiny encryption algorithm",
+    "XTEA",
+    "Simon",
+    "Speck",
+    "KASUMI",
+    "FEAL",
+    "MARS",
+    "PRESENT",
+    "Ascon",
+    "Rabbit",
+    "HC-128",
+    "CTR|counter mode",
+    "CFB|cipher feedback",
+    "OFB|output feedback",
+    "XTS",
+    "CCM",
+    "SIV",
+    "OCB",
+    "SHA-0",
+    "HAVAL",
+    "SM2",
+    "SM3",
+    "LM hash",
+    "Rabin cryptosystem|rabin",
+    "Merkle-Hellman|merkle hellman knapsack|knapsack",
+    "Goldwasser-Micali",
+    "Cramer-Shoup",
+    "Pairing-based cryptography|pairing|bilinear pairing",
+    "Identity-based encryption|ibe",
+    "Attribute-based encryption|abe",
+    "Functional encryption",
+    "Proxy re-encryption",
+    "Threshold signature|threshold cryptography|tss",
+    "Group signature",
+    "Learning with errors|lwe|ring lwe",
+    "Isogeny|sike|supersingular isogeny",
+    "Grover's algorithm|grover",
+    "Number field sieve|general number field sieve|gnfs",
+    "Quadratic sieve",
+    "Pollard's rho|pollard rho",
+    "Baby-step giant-step",
+    "Index calculus",
+    "Chinese remainder theorem|crt",
+    "Euler's totient|totient|totient function|phi function",
+    "Fermat's little theorem",
+    "Miller-Rabin|miller rabin test|primality test",
+    "Finite field|galois field",
+    "secp256k1",
+    "P-256|secp256r1",
+    "HKDF",
+    "TOTP|time-based one-time password|hotp|one-time password",
+    "SRP|secure remote password",
+    "PAKE",
+    "Off-the-record messaging|otr",
+    "JWT|json web token",
+    "IPsec",
+    "WireGuard",
+    "WEP",
+    "S/MIME",
+    "VeraCrypt|truecrypt",
+    "BitLocker",
+    "FileVault",
+    "OpenSSL",
+    "Tor|onion routing",
+    "Length extension attack|length extension",
+    "Power analysis|differential power analysis|dpa",
+    "Fault injection|fault attack|glitching",
+    "Cold boot attack|cold boot",
+    "Evil maid attack|evil maid",
+    "Related-key attack",
+    "Slide attack",
+    "Boomerang attack",
+    "Biclique attack",
+    "BEAST",
+    "POODLE",
+    "CRIME",
+    "DROWN",
+    "Logjam",
+    "KRACK",
+    "FREAK",
+    "Bleichenbacher's attack|bleichenbacher",
+    "Rubber-hose cryptanalysis|rubber hose",
+    "Preimage attack|preimage|preimage resistance",
+    "Key rotation",
+    "Master key",
+    "Ephemeral key",
+    "Keystream",
+    "Pepper",
+    "Linear-feedback shift register|lfsr",
+    "Substitution-permutation network|spn",
+    "Random oracle",
+    "Non-repudiation",
+    "zk-STARK|stark|starks",
+    "Bulletproofs",
+    "Garbled circuit|garbled circuits",
+    "Private set intersection|psi",
+    "Mix network|mixnet",
+    "Trusted platform module|tpm",
+    "Smart card",
+    "Dual EC DRBG|dual ec",
+    "Fortuna",
+    "Yarrow",
+    "Hybrid encryption|hybrid cryptosystem",
+    "Cipher suite",
+    "OAEP|optimal asymmetric encryption padding",
+    "PKCS",
+    "Permutation",
+    "Deniable encryption",
+    "Disk encryption|full disk encryption",
+    "File encryption",
+    "Certificate pinning",
+    "Codebreaker|cryptanalyst",
+    "Differential privacy",
+    "Hash chain",
+    "Format-preserving encryption|fpe",
+    "White-box cryptography|white box",
+    "Ciphertext stealing",
+    "Convergent encryption",
+    "Cypherpunk|cypherpunks",
+    "EFAIL",
+    "Lucky Thirteen|lucky 13",
+    "ROCA",
+    "Sponge construction|sponge function|sponge",
+    "Merkle-Damgård|merkle damgard construction",
+    "Davies-Meyer",
+    "Noise protocol|noise"
+  ],
+  "ambiguous": [],
+  "notes": "Open list. Ciphers, hashes, protocols, attacks, concepts and historic machines. Cryptocurrency coins are left out. Fat Tail sources: https://www.cloudflare.com/learning/ssl/lava-lamp-encryption and https://blog.cloudflare.com/randomness-101-lavarand-in-production Block cipher and book cipher are different things, hence the near-neighbour warning."
+}

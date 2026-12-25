@@ -1,0 +1,889 @@
+{
+  "id": "property-type",
+  "slot": 3,
+  "text": "Name a type of property or building.",
+  "label": "Property or building",
+  "category": "Property",
+  "scope": "Homes, commercial and public buildings, and kinds of property in an estate agent's sense.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": ["building", "property"]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Building_types"],
+  "answers": [
+    {
+      "display": "House",
+      "aliases": ["home", "detached house", "detached", "single family home", "single family house", "family home"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Apartment",
+      "aliases": [
+        "flat",
+        "apartment building",
+        "apartment block",
+        "block of flats",
+        "apartment complex",
+        "condo",
+        "condominium"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bungalow",
+      "tier": "consensus",
+      "aliases": ["Detached bungalow", "chalet bungalow"]
+    },
+    {
+      "display": "Office",
+      "aliases": ["office building", "office block", "offices", "office space", "office tower", "office park"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Skyscraper",
+      "aliases": ["tower", "high rise", "tower block"],
+      "tier": "consensus"
+    },
+    {
+      "display": "School",
+      "tier": "consensus",
+      "aliases": ["primary school", "high school", "secondary school", "elementary school", "boarding school"]
+    },
+    {
+      "display": "Hospital",
+      "tier": "consensus",
+      "aliases": ["infirmary"]
+    },
+    {
+      "display": "Church",
+      "tier": "consensus",
+      "aliases": ["kirk"]
+    },
+    {
+      "display": "Shop",
+      "aliases": [
+        "store",
+        "retail",
+        "retail unit",
+        "retail space",
+        "retail store",
+        "high street shop",
+        "boutique",
+        "convenience store",
+        "corner shop"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Warehouse",
+      "tier": "consensus",
+      "aliases": ["distribution centre", "distribution center", "logistics centre", "fulfilment centre"]
+    },
+    {
+      "display": "Mansion",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Cottage",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Castle",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Villa",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Hotel",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Factory",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Semi-detached house",
+      "aliases": ["semi", "semi detached", "semi detached home"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Terraced house",
+      "aliases": ["terrace", "terraced", "row house", "terrace house", "row home", "terraced home"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Townhouse",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maisonette",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Studio",
+      "aliases": ["studio flat", "studio apartment"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Penthouse",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Duplex",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Farm",
+      "aliases": ["farmhouse"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Barn",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Bank",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Library",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Museum",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Shopping centre",
+      "aliases": ["shopping center", "mall", "shopping mall"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Supermarket",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Restaurant",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Pub",
+      "aliases": ["bar", "tavern", "public house"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cabin",
+      "aliases": ["log cabin", "log house", "ski lodge"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Garage",
+      "tier": "offindex",
+      "aliases": ["lock up"]
+    },
+    {
+      "display": "Shed",
+      "tier": "offindex",
+      "aliases": ["garden shed"]
+    },
+    {
+      "display": "Stadium",
+      "aliases": ["arena"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Prison",
+      "aliases": ["jail", "penitentiary"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cathedral",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Temple",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Mosque",
+      "tier": "offindex",
+      "aliases": ["masjid"]
+    },
+    {
+      "display": "University",
+      "aliases": ["college"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Commercial property",
+      "aliases": ["commercial", "commercial building", "commercial real estate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Residential property",
+      "aliases": ["residential", "residential building", "dwelling", "residence", "residential real estate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Industrial property",
+      "aliases": [
+        "industrial",
+        "industrial unit",
+        "industrial building",
+        "industrial estate",
+        "industrial real estate"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lighthouse",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Palace",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Loft",
+      "aliases": ["loft apartment"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Igloo",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Tent",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Caravan",
+      "aliases": ["trailer", "static caravan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mobile home",
+      "aliases": ["park home", "manufactured home", "trailer home"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Houseboat",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Treehouse",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hut",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Land",
+      "aliases": ["plot", "building plot", "vacant land"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Police station",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Fire station",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Post office",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Airport",
+      "aliases": ["terminal", "airport terminal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Train station",
+      "aliases": ["railway station", "station"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cinema",
+      "aliases": ["movie theater", "movie theatre"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Theatre",
+      "aliases": ["theater"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gym",
+      "aliases": ["leisure centre", "sports centre", "fitness centre"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Casino",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Cafe",
+      "aliases": ["coffee shop"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Care home",
+      "aliases": ["nursing home", "retirement home"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Car park",
+      "aliases": ["parking garage", "parking lot", "multi storey car park"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buy to let",
+      "aliases": ["rental property", "investment property", "rental", "rental home"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Holiday home",
+      "aliases": ["second home", "vacation home"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hostel",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Motel",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Pyramid",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Chalet",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ranch",
+      "aliases": ["ranch house"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mews house",
+      "aliases": ["mews"],
+      "tier": "edge"
+    },
+    {
+      "display": "End of terrace",
+      "aliases": ["end terrace"],
+      "tier": "edge"
+    },
+    {
+      "display": "Council house",
+      "aliases": ["social housing", "public housing", "council flat", "housing association", "council estate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tenement",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Manor house",
+      "aliases": ["manor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stately home",
+      "aliases": ["country house", "country estate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chateau",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Synagogue",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Chapel",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Monastery",
+      "aliases": ["abbey", "convent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Town hall",
+      "aliases": ["city hall"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nursery",
+      "aliases": ["daycare", "kindergarten", "preschool", "creche"],
+      "tier": "edge"
+    },
+    {
+      "display": "Retail park",
+      "aliases": ["strip mall"],
+      "tier": "edge"
+    },
+    {
+      "display": "Data centre",
+      "aliases": ["data center"],
+      "tier": "edge"
+    },
+    {
+      "display": "Self storage",
+      "aliases": ["storage unit", "storage", "storage facility"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mixed use",
+      "aliases": ["mixed use property"],
+      "tier": "edge"
+    },
+    {
+      "display": "Courthouse",
+      "aliases": ["court", "courts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inn",
+      "aliases": ["guest house", "bed and breakfast", "b&b"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mill",
+      "aliases": ["windmill", "watermill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fort",
+      "aliases": ["fortress"],
+      "tier": "edge"
+    },
+    {
+      "display": "Resort",
+      "aliases": ["holiday resort"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stable",
+      "aliases": ["stables"],
+      "tier": "edge"
+    },
+    {
+      "display": "Conservatory",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Greenhouse",
+      "aliases": ["glasshouse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bunker",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aquarium",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gallery",
+      "aliases": ["art gallery"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dormitory",
+      "aliases": ["dorm", "student halls", "halls of residence", "student accommodation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barracks",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lodge",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Granny flat",
+      "aliases": ["annexe", "annex", "accessory dwelling", "adu", "in law suite"],
+      "tier": "edge"
+    },
+    {
+      "display": "Triplex",
+      "aliases": ["fourplex", "quadruplex", "quadplex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shack",
+      "aliases": ["shanty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Community centre",
+      "aliases": ["community center", "village hall"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clinic",
+      "aliases": [
+        "surgery",
+        "doctors surgery",
+        "medical centre",
+        "health centre",
+        "dentist",
+        "doctors office",
+        "gp surgery"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Laboratory",
+      "aliases": ["lab"],
+      "tier": "edge"
+    },
+    {
+      "display": "Petrol station",
+      "aliases": ["gas station", "service station", "filling station"],
+      "tier": "edge"
+    },
+    {
+      "display": "Workshop",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brewery",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Power station",
+      "aliases": ["power plant", "nuclear power plant", "nuclear power station"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monument",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Market",
+      "aliases": ["market hall"],
+      "tier": "edge"
+    },
+    {
+      "display": "Department store",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Theme park",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Freehold",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Listed building",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "New build",
+      "aliases": ["off plan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leasehold",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Multifamily",
+      "aliases": ["multi family home", "multi family house", "multi family housing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Embassy",
+      "aliases": ["consulate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zoo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nightclub",
+      "aliases": ["club"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bakery",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Swimming pool",
+      "aliases": ["pool", "leisure pool"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pharmacy",
+      "aliases": ["chemist", "drugstore"],
+      "tier": "edge"
+    },
+    {
+      "display": "Government building",
+      "aliases": ["parliament", "public building"],
+      "tier": "edge"
+    },
+    {
+      "display": "Period property",
+      "aliases": [
+        "victorian house",
+        "georgian house",
+        "tudor house",
+        "edwardian house",
+        "victorian",
+        "edwardian",
+        "tudor",
+        "period home"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Serviced apartment",
+      "aliases": ["aparthotel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tiny house",
+      "aliases": ["tiny home"],
+      "tier": "edge"
+    },
+    {
+      "display": "Folly",
+      "tier": "fattail",
+      "fact": "Scotland has a garden folly topped by a huge stone pineapple, built to impress.",
+      "aliases": []
+    }
+  ],
+  "tail": [
+    "Gazebo",
+    "Pavilion",
+    "Kiosk",
+    "Silo",
+    "Hangar",
+    "Observatory",
+    "Planetarium",
+    "Concert hall|opera house",
+    "Orphanage",
+    "Almshouse|almshouses",
+    "Gatehouse",
+    "Coach house|carriage house",
+    "Bedsit|bedsitter|room",
+    "HMO|house in multiple occupation|shared house",
+    "Co-op|housing cooperative",
+    "Link detached house|link detached",
+    "Brownstone",
+    "Shophouse",
+    "Longhouse",
+    "Yurt|ger",
+    "Teepee|tipi|wigwam",
+    "Adobe house|adobe",
+    "Hacienda",
+    "Dacha",
+    "Riad",
+    "Bothy",
+    "Croft|crofter's cottage",
+    "Outhouse|outbuilding",
+    "Summer house",
+    "Boathouse",
+    "Clubhouse",
+    "Showroom",
+    "Winery|vineyard",
+    "Distillery",
+    "Abattoir|slaughterhouse",
+    "Morgue|mortuary",
+    "Crematorium",
+    "Mausoleum|tomb|burial chamber",
+    "Shrine",
+    "Dovecote",
+    "Ziggurat",
+    "Pagoda",
+    "Minaret",
+    "Bell tower|campanile|steeple",
+    "Water tower",
+    "Ice house",
+    "Pillbox",
+    "Citadel",
+    "Coworking space|coworking|serviced office",
+    "Business park",
+    "Arcade",
+    "Drive through|drive thru|takeaway",
+    "Golf course",
+    "Timeshare",
+    "Split level home|split level",
+    "Chattel house",
+    "Courtyard house",
+    "Big box store|big box",
+    "Bus station|bus depot",
+    "Metro station|subway station|tube station",
+    "Shipyard|dockyard",
+    "Spaceport",
+    "Arsenal|armoury|armory",
+    "Blockhouse",
+    "Archive",
+    "Barn conversion",
+    "Agricultural land|farmland",
+    "Salon|hairdresser|barber shop|barbers",
+    "Butcher|butchers shop",
+    "Veterinary clinic|vet",
+    "Place of worship|religious building",
+    "Retirement village|retirement community",
+    "Gated community",
+    "Housing estate|estate|subdivision",
+    "Eco house|passive house|eco home",
+    "Container home|shipping container home",
+    "Prefab|modular home|prefabricated house|kit house",
+    "A-frame house|a frame",
+    "Colonial house|colonial",
+    "Craftsman house|craftsman",
+    "Cape Cod house|cape cod",
+    "Queenslander",
+    "Thatched cottage",
+    "Basement flat|basement|garden flat|basement apartment",
+    "Ground floor flat",
+    "Hospice",
+    "Asylum",
+    "Sanatorium",
+    "Public toilet|toilet|toilet block",
+    "Oast house",
+    "Cowshed|byre",
+    "Chicken coop|henhouse",
+    "Kennels|kennel",
+    "Granary",
+    "Smallholding|homestead",
+    "Plantation",
+    "Equestrian property|equestrian",
+    "Development site|brownfield|building site",
+    "Cold storage|cold store",
+    "Science park|research park",
+    "Convention centre|convention center|conference centre|conference center|exhibition centre|exhibition hall",
+    "Bowling alley",
+    "Ice rink",
+    "Velodrome",
+    "Amphitheatre|amphitheater|colosseum",
+    "Racecourse|racetrack",
+    "Marina",
+    "Spa",
+    "Sauna",
+    "Bathhouse",
+    "Stilt house",
+    "Cave house|cave",
+    "Earthship|earth house",
+    "Geodesic dome|dome",
+    "Trullo",
+    "Finca",
+    "Gite",
+    "Pied-a-terre",
+    "Hanok",
+    "Minka|machiya",
+    "Kasbah",
+    "Caravanserai",
+    "Haveli",
+    "Tulou",
+    "Rondavel|roundhouse",
+    "Broch",
+    "Keep",
+    "Watchtower",
+    "Gurdwara",
+    "Basilica",
+    "Priory",
+    "Rectory|vicarage|parsonage",
+    "Crypt",
+    "Stupa",
+    "Cemetery",
+    "Mint",
+    "Betting shop|bookmaker",
+    "Launderette|laundromat",
+    "Car dealership|dealership",
+    "Car wash",
+    "Ferry terminal",
+    "Signal box",
+    "Control tower",
+    "Refinery|oil refinery",
+    "Foundry",
+    "Sawmill",
+    "Steelworks|steel mill",
+    "Homeless shelter|shelter",
+    "Studio lot|film studio|tv studio",
+    "Bus shelter|bus stop",
+    "Ruins",
+    "Observation tower",
+    "Beach house|beach hut|beach home",
+    "Caravan park|trailer park|holiday park",
+    "Luxury home|luxury"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by how readily players would say each. Estate agent senses (land, buy to let, freehold) are accepted. Fat Tail fact: https://en.wikipedia.org/wiki/Dunmore_Pineapple and https://www.landmarktrust.org.uk/properties/pineapple Near-neighbour warnings (hotel and hostel and the like) are different real answers."
+}

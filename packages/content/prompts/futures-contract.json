@@ -1,0 +1,853 @@
+{
+  "id": "futures-contract",
+  "slot": 3,
+  "text": "Name a futures contract.",
+  "label": "Futures contract",
+  "category": "Derivatives",
+  "scope": "Any exchange-traded future, past or present, by contract, ticker or underlying.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 130,
+  "strip": {
+    "prefix": ["cme", "cbot", "nymex", "comex", "ice", "eurex", "lme", "sgx", "mcx", "shfe", "euronext"],
+    "suffix": ["futures", "future", "contract", "contracts", "futures contract", "futures contracts"]
+  },
+  "sources": [
+    "https://cmegroup.com/trading/products",
+    "https://www.cmegroup.com/articles/2026/introduction-to-interest-rates-products.html",
+    "https://en.wikipedia.org/wiki/List_of_traded_commodities",
+    "https://en.wikipedia.org/wiki/Onion_Futures_Act"
+  ],
+  "answers": [
+    {
+      "display": "E-mini S&P 500",
+      "aliases": [
+        "ES",
+        "/ES",
+        "E-mini",
+        "emini",
+        "S&P 500",
+        "S&P",
+        "SP500",
+        "SPX",
+        "MES",
+        "micro e-mini",
+        "micro e-mini S&P 500",
+        "e-mini S&P",
+        "S&P 500 mini",
+        "sp",
+        "big s&p",
+        "micro ES"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "WTI crude oil",
+      "aliases": [
+        "crude oil",
+        "oil",
+        "crude",
+        "WTI",
+        "CL",
+        "light sweet crude",
+        "MCL",
+        "micro crude",
+        "West Texas Intermediate",
+        "mini crude",
+        "QM",
+        "US crude",
+        "american crude",
+        "petroleum"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Gold",
+      "aliases": ["GC", "MGC", "micro gold", "XAU", "100 oz gold", "mini gold", "1-ounce gold", "1OZ"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Corn",
+      "aliases": ["ZC", "maize"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Wheat",
+      "aliases": ["ZW", "SRW wheat", "Chicago wheat", "wheat futures CBOT", "soft red winter wheat"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Brent crude oil",
+      "aliases": ["Brent", "Brent oil", "Brent crude"],
+      "tier": "crowded"
+    },
+    {
+      "display": "E-mini Nasdaq-100",
+      "aliases": ["NQ", "MNQ", "Nasdaq", "Nasdaq 100", "micro Nasdaq", "e-mini Nasdaq", "US100", "NDX"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Silver",
+      "aliases": ["SI", "XAG", "Silver mini", "SIL", "micro silver"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Natural gas",
+      "aliases": ["natgas", "nat gas", "NG", "Henry Hub", "mini natural gas", "micro natural gas", "QG"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Soybeans",
+      "aliases": ["soybean", "beans", "soy", "ZS", "soya beans"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coffee",
+      "aliases": ["arabica coffee", "arabica", "coffee C", "KC", "coffee arabica", "coffee beans"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Copper",
+      "aliases": ["HG", "Dr Copper", "Micro copper", "MHG", "high grade copper"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Orange juice",
+      "aliases": ["OJ", "FCOJ", "frozen concentrated orange juice", "frozen orange juice", "frozen OJ", "orange"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pork bellies",
+      "aliases": ["pork belly", "bacon", "bellies", "frozen pork bellies"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lean hogs",
+      "aliases": ["hogs", "HE", "lean hog", "live hogs", "pork", "pigs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Live cattle",
+      "aliases": ["cattle", "LE", "beef", "fat cattle", "cows"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sugar",
+      "aliases": ["sugar No. 11", "raw sugar", "SB"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cocoa",
+      "aliases": ["CC", "cacao"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cotton",
+      "aliases": ["CT", "cotton No. 2"],
+      "tier": "offindex"
+    },
+    {
+      "display": "E-mini Dow",
+      "aliases": [
+        "YM",
+        "MYM",
+        "Dow",
+        "Dow Jones",
+        "DJIA",
+        "Dow Jones Industrial Average",
+        "micro Dow",
+        "Dow 30",
+        "US30"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bitcoin",
+      "aliases": ["BTC", "MBT", "micro Bitcoin", "bitcoin friday", "nano bitcoin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "US Treasury bond",
+      "aliases": [
+        "T-bond",
+        "Treasury bond",
+        "30-year Treasury bond",
+        "30-year bond",
+        "ZB",
+        "long bond",
+        "US bond",
+        "classic bond"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "10-year Treasury note",
+      "aliases": ["10-year note", "ZN", "10-year Treasury", "ten year", "10-year", "TY"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VIX",
+      "aliases": ["VX", "volatility index", "CBOE VIX", "fear index"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Eurodollar",
+      "aliases": ["eurodollars", "GE"],
+      "tier": "offindex"
+    },
+    {
+      "display": "E-mini Russell 2000",
+      "aliases": ["RTY", "M2K", "Russell 2000", "Russell"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Euro FX",
+      "aliases": ["euro", "6E", "EUR/USD", "EURUSD", "M6E"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Platinum",
+      "aliases": ["PL"],
+      "tier": "offindex"
+    },
+    {
+      "display": "RBOB gasoline",
+      "aliases": ["RBOB", "gasoline", "petrol", "RB", "gasoline RBOB", "unleaded gasoline", "gasolene"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ethereum",
+      "aliases": ["ether", "ETH", "micro ether", "micro ethereum"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Japanese yen",
+      "aliases": ["yen", "6J"],
+      "tier": "offindex"
+    },
+    {
+      "display": "British pound",
+      "aliases": ["pound", "sterling", "6B", "GBP"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aluminium",
+      "aliases": ["aluminum"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Palladium",
+      "aliases": ["PA"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heating oil",
+      "aliases": ["HO", "ULSD", "NY Harbor ULSD", "diesel ULSD", "home heating oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gasoil",
+      "aliases": ["ICE gasoil", "low sulphur gasoil", "diesel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Solana",
+      "aliases": ["SOL", "micro solana"],
+      "tier": "edge"
+    },
+    {
+      "display": "XRP",
+      "aliases": ["ripple"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oats",
+      "aliases": ["ZO"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rough rice",
+      "aliases": ["rice", "ZR"],
+      "tier": "edge"
+    },
+    {
+      "display": "Soybean oil",
+      "aliases": ["bean oil", "ZL"],
+      "tier": "edge"
+    },
+    {
+      "display": "Soybean meal",
+      "aliases": ["soymeal", "ZM"],
+      "tier": "edge"
+    },
+    {
+      "display": "Feeder cattle",
+      "aliases": ["GF", "feeders"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lumber",
+      "aliases": ["LBR", "LBS", "timber"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robusta coffee",
+      "aliases": ["robusta"],
+      "tier": "edge"
+    },
+    {
+      "display": "2-year Treasury note",
+      "aliases": ["2-year note", "ZT", "2-year Treasury", "2-year"],
+      "tier": "edge"
+    },
+    {
+      "display": "5-year Treasury note",
+      "aliases": ["5-year note", "ZF", "5-year Treasury", "5-year"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ultra bond",
+      "aliases": ["Ultra T-bond", "UB"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ultra 10-year note",
+      "aliases": ["TN", "ultra ten"],
+      "tier": "edge"
+    },
+    {
+      "display": "30-day Fed funds",
+      "aliases": ["Fed funds", "federal funds", "ZQ"],
+      "tier": "edge"
+    },
+    {
+      "display": "SOFR",
+      "aliases": ["3-month SOFR", "SR3", "SR1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Euribor",
+      "aliases": ["3-month Euribor"],
+      "tier": "edge"
+    },
+    {
+      "display": "SONIA",
+      "aliases": ["3-month SONIA"],
+      "tier": "edge"
+    },
+    {
+      "display": "Euro-Bund",
+      "aliases": ["Bund", "German bund", "FGBL"],
+      "tier": "edge"
+    },
+    {
+      "display": "Long gilt",
+      "aliases": ["gilt", "gilts", "UK gilt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Japanese government bond",
+      "aliases": ["JGB", "JGBs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nikkei 225",
+      "aliases": ["Nikkei", "NKD", "mini Nikkei", "japan 225"],
+      "tier": "edge"
+    },
+    {
+      "display": "FTSE 100",
+      "aliases": ["FTSE", "footsie", "uk 100"],
+      "tier": "edge"
+    },
+    {
+      "display": "DAX",
+      "aliases": ["FDAX", "mini DAX", "micro DAX", "germany 40"],
+      "tier": "edge"
+    },
+    {
+      "display": "Euro Stoxx 50",
+      "aliases": ["Stoxx", "FESX", "Eurostoxx 50", "stoxx 50"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hang Seng",
+      "aliases": ["HSI", "Hang Seng Index", "mini Hang Seng"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swiss franc",
+      "aliases": ["franc", "6S", "CHF"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canadian dollar",
+      "aliases": ["loonie", "6C", "CAD"],
+      "tier": "edge"
+    },
+    {
+      "display": "Australian dollar",
+      "aliases": ["aussie", "6A", "AUD"],
+      "tier": "edge"
+    },
+    {
+      "display": "US Dollar Index",
+      "aliases": ["DXY", "DX", "dollar index"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dutch TTF gas",
+      "aliases": ["TTF", "Dutch gas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nickel",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Zinc",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Iron ore",
+      "aliases": ["FEF"],
+      "tier": "edge"
+    },
+    {
+      "display": "Milk",
+      "aliases": ["Class III milk", "DC", "class 3 milk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Uranium",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ethanol",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lead",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Steel",
+      "aliases": ["hot-rolled coil", "HRC steel", "HRC"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rubber",
+      "aliases": ["natural rubber", "TSR20", "RSS3"],
+      "tier": "edge"
+    },
+    {
+      "display": "Palm oil",
+      "aliases": ["crude palm oil", "FCPO"],
+      "tier": "edge"
+    },
+    {
+      "display": "Potatoes",
+      "aliases": ["potato", "Maine potatoes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eggs",
+      "aliases": ["egg", "egg futures", "shell eggs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coal",
+      "aliases": ["thermal coal", "Newcastle coal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Electricity",
+      "aliases": ["power"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carbon emissions",
+      "aliases": ["carbon", "EUA", "emissions", "carbon allowances", "EU allowances", "carbon credits"],
+      "tier": "edge"
+    },
+    {
+      "display": "Water",
+      "aliases": ["Nasdaq Veles California Water"],
+      "tier": "edge"
+    },
+    {
+      "display": "Weather",
+      "aliases": ["temperature", "HDD", "CDD", "heating degree days"],
+      "tier": "edge"
+    },
+    {
+      "display": "Single stock",
+      "aliases": ["single stock futures", "stock futures", "equity futures"],
+      "tier": "edge"
+    },
+    {
+      "display": "CAC 40",
+      "aliases": ["CAC"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nifty 50",
+      "aliases": ["Nifty"],
+      "tier": "edge"
+    },
+    {
+      "display": "S&P TSX 60",
+      "aliases": ["SXF"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mexican peso",
+      "aliases": ["peso", "6M"],
+      "tier": "edge"
+    },
+    {
+      "display": "New Zealand dollar",
+      "aliases": ["kiwi", "6N"],
+      "tier": "edge"
+    },
+    {
+      "display": "T-bill",
+      "aliases": ["Treasury bill", "13-week T-bill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dogecoin",
+      "aliases": ["DOGE"],
+      "tier": "edge"
+    },
+    {
+      "display": "Onion",
+      "aliases": ["onions", "onion futures"],
+      "tier": "fattail",
+      "fact": "A 1958 United States law banned trading in onion futures after traders cornered the market."
+    }
+  ],
+  "tail": [
+    "Tin",
+    "Cobalt",
+    "Lithium|lithium carbonate|lithium hydroxide",
+    "Steel rebar|rebar",
+    "Scrap steel",
+    "Stainless steel",
+    "Alumina",
+    "Molybdenum",
+    "Silicon metal|industrial silicon",
+    "Polysilicon",
+    "Manganese|silicomanganese",
+    "Ferrosilicon",
+    "Canola|rapeseed",
+    "Rapeseed oil",
+    "Rapeseed meal",
+    "Sunflower oil|sunflower seeds",
+    "Milling wheat|Euronext wheat|Paris wheat",
+    "KC wheat|hard red winter wheat|Kansas wheat|KE",
+    "Minneapolis wheat|spring wheat|MWE",
+    "Barley",
+    "Malting barley",
+    "Sorghum",
+    "White maize",
+    "Black pepper|pepper",
+    "Cardamom",
+    "Turmeric",
+    "Cumin|jeera",
+    "Coriander|dhaniya",
+    "Guar|guar gum|guar seed",
+    "Castor seed|castor oil",
+    "Mentha oil",
+    "Jute",
+    "Cotton yarn|yarn",
+    "Wool|greasy wool",
+    "Silk|raw silk",
+    "Red beans|azuki beans|adzuki beans",
+    "Mung beans",
+    "Butter",
+    "Cheese",
+    "Nonfat dry milk|skimmed milk powder|milk powder",
+    "Whole milk powder",
+    "Whey|dry whey",
+    "Apples|apple",
+    "Jujube|red dates",
+    "Peanuts|peanut|groundnut",
+    "Salmon",
+    "Shrimp|frozen shrimp|prawns",
+    "Broiler chickens|broilers|chicken",
+    "Coking coal",
+    "Coke",
+    "Fuel oil",
+    "Bitumen|asphalt",
+    "Jet fuel|jet kerosene|kerosene",
+    "Propane|LPG",
+    "Ethylene",
+    "Methanol",
+    "PTA|purified terephthalic acid",
+    "PVC",
+    "Polyethylene|LLDPE",
+    "Polypropylene",
+    "Plywood",
+    "Wood pulp|pulp|paper pulp",
+    "Glass",
+    "Soda ash",
+    "Urea|fertilizer|fertiliser",
+    "Dubai crude|Dubai oil",
+    "Oman crude|Oman oil",
+    "Shanghai crude|INE crude",
+    "Murban crude|Murban",
+    "LNG|JKM|Japan Korea Marker",
+    "UK natural gas|NBP gas",
+    "German power|German electricity",
+    "Freight|forward freight agreement|Baltic Dry|Baltic freight|FFA",
+    "Container freight|container shipping",
+    "Hurricane",
+    "Snowfall|snow",
+    "Rainfall",
+    "Housing|house price|Case-Shiller",
+    "Inflation|CPI",
+    "GDP",
+    "Election|presidential election",
+    "Dividend|dividend futures",
+    "Variance|variance futures",
+    "S&P GSCI|commodity index|GSCI",
+    "Bloomberg Commodity Index",
+    "IBEX 35|IBEX",
+    "FTSE MIB|MIB",
+    "AEX",
+    "SMI|Swiss Market Index",
+    "OMXS30|OMX",
+    "TOPIX|Mini TOPIX",
+    "KOSPI 200|KOSPI",
+    "Bank Nifty",
+    "Sensex",
+    "FTSE China A50|China A50|A50",
+    "CSI 300",
+    "H-shares|HSCEI",
+    "Hang Seng Tech",
+    "Taiwan index|TAIEX",
+    "MSCI Emerging Markets|MSCI",
+    "MSCI EAFE",
+    "S&P ASX 200|SPI 200|SPI",
+    "Bovespa|Ibovespa|WIN",
+    "E-mini S&P MidCap 400|midcap 400",
+    "FTSE 250",
+    "Brazilian real|real",
+    "South African rand|rand",
+    "Offshore renminbi|yuan|renminbi|CNH",
+    "Indian rupee|rupee",
+    "Russian ruble|ruble|rouble",
+    "Swedish krona",
+    "Norwegian krone",
+    "Euro-Bobl|Bobl|FGBM",
+    "Euro-Schatz|Schatz|FGBS",
+    "Euro-Buxl|Buxl",
+    "Euro-OAT|OAT|French bond",
+    "Euro-BTP|BTP|Italian bond",
+    "Australian 10-year bond|Aussie bond|XM",
+    "Australian 3-year bond|YT",
+    "Canadian government bond|CGB",
+    "Korea Treasury Bond|KTB",
+    "China government bond",
+    "Bank bill|90-day bank bill|BAB",
+    "Euroyen|Tibor",
+    "Euribor swap note|swap futures|interest rate swap futures",
+    "TIIE",
+    "DI rate|DI",
+    "Euroswiss|SARON",
+    "ESTR|euro short-term rate",
+    "Municipal bond|muni bond index",
+    "GNMA|Ginnie Mae",
+    "White sugar|sugar No. 5|refined sugar",
+    "Pork cutout",
+    "Litecoin|LTC",
+    "Cardano|ADA",
+    "Chainlink|LINK",
+    "Stellar|XLM",
+    "Avalanche|AVAX",
+    "Shiba Inu|SHIB",
+    "Polkadot|DOT",
+    "Bitcoin Cash|BCH",
+    "Sui",
+    "Short sterling|three-month sterling",
+    "Class IV milk",
+    "Flaxseed|flax|linseed",
+    "Rye",
+    "Lard",
+    "Cottonseed oil",
+    "Hides|cattle hides",
+    "Chickpeas|chickpea|chana|chana dal",
+    "Red chilli|chilli|chili|chilli pepper",
+    "Diamonds|diamond",
+    "Timber logs|logs",
+    "Caustic soda",
+    "Paraxylene|PX",
+    "Polyester staple fibre|short fibre|short fiber",
+    "Styrene|styrene monomer",
+    "Ethylene glycol|MEG|monoethylene glycol",
+    "Butadiene rubber|synthetic rubber",
+    "Naphtha",
+    "Wire rod",
+    "PET resin|bottle chips",
+    "Euro/pound|EUR/GBP",
+    "EUR/JPY",
+    "Euro/Swiss franc|EUR/CHF",
+    "Polish zloty|zloty",
+    "Czech koruna|koruna",
+    "Hungarian forint|forint",
+    "Israeli shekel|shekel",
+    "Korean won|won",
+    "Turkish lira|lira",
+    "Singapore dollar",
+    "Deutsche mark|D-mark|German mark|deutschmark",
+    "MDAX",
+    "TecDAX",
+    "STOXX Europe 600|Stoxx 600",
+    "WIG20",
+    "ATX",
+    "BEL 20",
+    "PSI 20|PSI",
+    "FTSE/JSE Top 40|JSE Top 40|ALSI|South Africa 40",
+    "Straits Times Index|STI|MSCI Singapore",
+    "FTSE Bursa Malaysia KLCI|KLCI",
+    "SET50",
+    "CSI 500",
+    "CSI 1000",
+    "SSE 50",
+    "JPX-Nikkei 400",
+    "Russell 1000",
+    "S&P sector futures|sector futures|select sector futures",
+    "NYSE FANG+|FANG|FANG+",
+    "Value Line|Value Line index",
+    "NYSE Composite",
+    "VSTOXX",
+    "3-year Treasury note|3-year note|3-year Treasury|Z3N",
+    "20-year Treasury bond|20-year Treasury|20-year bond",
+    "Euro-Bono|Bono|Spanish bond"
+  ],
+  "ambiguous": [
+    {
+      "text": "treasury",
+      "answers": ["us-treasury-bond", "10-year-treasury-note", "5-year-treasury-note", "2-year-treasury-note"]
+    },
+    {
+      "text": "t-note",
+      "answers": ["10-year-treasury-note", "5-year-treasury-note", "2-year-treasury-note"]
+    },
+    {
+      "text": "index",
+      "answers": ["e-mini-s-and-p-500", "e-mini-nasdaq-100", "e-mini-dow", "e-mini-russell-2000"]
+    },
+    {
+      "text": "stock index",
+      "answers": ["e-mini-s-and-p-500", "e-mini-nasdaq-100", "e-mini-dow", "e-mini-russell-2000"]
+    },
+    {
+      "text": "currency",
+      "answers": ["euro-fx", "japanese-yen", "british-pound", "swiss-franc"]
+    },
+    {
+      "text": "interest rate",
+      "answers": ["sofr", "30-day-fed-funds", "eurodollar", "10-year-treasury-note"]
+    },
+    {
+      "text": "bond",
+      "answers": ["us-treasury-bond", "euro-bund", "long-gilt", "japanese-government-bond"]
+    },
+    {
+      "text": "metal",
+      "answers": ["gold", "silver", "copper", "platinum"]
+    },
+    {
+      "text": "grain",
+      "answers": ["corn", "wheat", "soybeans", "oats"]
+    },
+    {
+      "text": "us treasury",
+      "answers": ["us-treasury-bond", "10-year-treasury-note", "5-year-treasury-note", "2-year-treasury-note"]
+    },
+    {
+      "text": "gas",
+      "answers": ["natural-gas", "rbob-gasoline"]
+    },
+    {
+      "text": "crypto",
+      "answers": ["bitcoin", "ethereum", "solana", "xrp"]
+    },
+    {
+      "text": "cryptocurrency",
+      "answers": ["bitcoin", "ethereum", "solana", "xrp"]
+    },
+    {
+      "text": "energy",
+      "answers": ["wti-crude-oil", "brent-crude-oil", "natural-gas", "heating-oil"]
+    },
+    {
+      "text": "softs",
+      "answers": ["coffee", "cocoa", "sugar", "cotton"]
+    },
+    {
+      "text": "soft",
+      "answers": ["coffee", "cocoa", "sugar", "cotton"]
+    },
+    {
+      "text": "livestock",
+      "answers": ["live-cattle", "lean-hogs", "feeder-cattle"]
+    },
+    {
+      "text": "meat",
+      "answers": ["live-cattle", "lean-hogs", "feeder-cattle"]
+    },
+    {
+      "text": "dollar",
+      "answers": ["us-dollar-index", "canadian-dollar", "australian-dollar"]
+    },
+    {
+      "text": "commodity",
+      "answers": ["wti-crude-oil", "gold", "corn", "natural-gas"]
+    },
+    {
+      "text": "commodities",
+      "answers": ["wti-crude-oil", "gold", "corn", "natural-gas"]
+    },
+    {
+      "text": "equity index",
+      "answers": ["e-mini-s-and-p-500", "e-mini-nasdaq-100", "e-mini-dow"]
+    },
+    {
+      "text": "equity",
+      "answers": ["e-mini-s-and-p-500", "e-mini-nasdaq-100", "e-mini-dow"]
+    },
+    {
+      "text": "mini",
+      "answers": ["e-mini-s-and-p-500", "e-mini-nasdaq-100", "e-mini-dow"]
+    },
+    {
+      "text": "forex",
+      "answers": ["euro-fx", "japanese-yen", "british-pound"]
+    },
+    {
+      "text": "fx",
+      "answers": ["euro-fx", "japanese-yen", "british-pound"]
+    },
+    {
+      "text": "note",
+      "answers": ["10-year-treasury-note", "5-year-treasury-note", "2-year-treasury-note"]
+    },
+    {
+      "text": "treasury note",
+      "answers": ["10-year-treasury-note", "5-year-treasury-note", "2-year-treasury-note"]
+    },
+    {
+      "text": "us treasury note",
+      "answers": ["10-year-treasury-note", "5-year-treasury-note", "2-year-treasury-note"]
+    }
+  ],
+  "notes": "Ranked by trading fame. Each separately listed contract or underlying is one answer; micro and mini sizes count with it, ticker included. Box office futures are out: approved in 2010 but banned before trading. Overlaps the commodity prompt (slot 1) heavily, so the two should not share a sheet. Fat tail sources: https://en.wikipedia.org/wiki/Onion_Futures_Act and https://law.justia.com/codes/us/1998/title7/chap1/sec13-1/"
+}

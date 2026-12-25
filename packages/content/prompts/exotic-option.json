@@ -1,0 +1,664 @@
+{
+  "id": "exotic-option",
+  "slot": 7,
+  "text": "Name a kind of option contract.",
+  "label": "Kind of option",
+  "category": "Derivatives",
+  "scope": "By exercise, payoff, underlying or expiry. Strategies (straddle) and moneyness do not count.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 80,
+  "strip": {
+    "prefix": [],
+    "suffix": ["option", "options", "option contract", "options contract", "style option", "style options", "style"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Exotic_option",
+    "https://handwiki.org/wiki/Finance:Option_style",
+    "https://users.ox.ac.uk/~ofrcinfo/pages_mfpapers/1999mf15.htm"
+  ],
+  "answers": [
+    {
+      "display": "Call option",
+      "aliases": ["calls", "call", "buy option", "long call", "short call", "call contract"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Put option",
+      "aliases": ["puts", "put", "sell option", "long put", "short put", "put contract"],
+      "tier": "consensus"
+    },
+    {
+      "display": "American option",
+      "aliases": ["american", "american style", "american call", "american put"],
+      "tier": "consensus"
+    },
+    {
+      "display": "European option",
+      "aliases": ["european", "european style", "european call", "european put"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Asian option",
+      "aliases": [
+        "average option",
+        "average price option",
+        "average rate option",
+        "average price",
+        "average rate",
+        "average",
+        "asian",
+        "asian average"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Barrier option",
+      "aliases": ["knock in knock out option", "barrier", "knock in knock out"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Binary option",
+      "aliases": [
+        "digital option",
+        "digital",
+        "all or nothing option",
+        "all or nothing",
+        "cash or nothing option",
+        "fixed return option",
+        "cash or nothing",
+        "binary",
+        "event contract",
+        "digitals",
+        "binaries"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bermudan",
+      "aliases": ["bermuda option", "mid atlantic option", "bermudian"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Lookback option",
+      "aliases": ["look back", "hindsight option", "hindsight"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Stock option",
+      "aliases": [
+        "equity option",
+        "share option",
+        "single stock option",
+        "equity",
+        "stock",
+        "single name option",
+        "shares",
+        "equities",
+        "stocks"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Index option",
+      "aliases": [
+        "stock index option",
+        "spx option",
+        "spx",
+        "nifty option",
+        "nifty",
+        "index",
+        "s and p 500 option",
+        "indices",
+        "nasdaq option",
+        "sensex option",
+        "ndx option",
+        "bank nifty",
+        "s&p option"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Currency option",
+      "aliases": [
+        "fx option",
+        "forex option",
+        "foreign exchange option",
+        "fx",
+        "forex",
+        "currency",
+        "usd option",
+        "currencies",
+        "foreign currency option"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vanilla option",
+      "aliases": ["plain vanilla option", "plain vanilla", "standard option", "vanilla", "plain", "standard"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Exotic option",
+      "aliases": ["exotic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Swaption",
+      "aliases": ["swap option", "option on a swap", "swaptions", "european swaption"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Employee stock option",
+      "aliases": [
+        "eso",
+        "incentive stock option",
+        "iso",
+        "executive stock option",
+        "nonqualified stock option",
+        "nso",
+        "employee option",
+        "employee share option",
+        "employee",
+        "employee stock",
+        "stock option grant",
+        "executive option",
+        "isos"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Commodity option",
+      "aliases": [
+        "oil option",
+        "gold option",
+        "crude oil option",
+        "commodity",
+        "natural gas option",
+        "oil",
+        "agricultural option",
+        "wheat option",
+        "corn option",
+        "commodities"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Futures option",
+      "aliases": ["option on futures", "options on futures", "futures", "future", "options on future"],
+      "tier": "offindex"
+    },
+    {
+      "display": "LEAPS",
+      "aliases": [
+        "leap",
+        "long term option",
+        "long dated option",
+        "long term equity anticipation securities",
+        "long term",
+        "long term options"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zero-day option",
+      "aliases": [
+        "0dte",
+        "zero dte",
+        "0 dte",
+        "same day option",
+        "zero days to expiration",
+        "daily option",
+        "zero day",
+        "zero",
+        "daily",
+        "0dtes",
+        "odte",
+        "1dte"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Weekly option",
+      "aliases": ["weeklys", "weeklies", "weekly"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Knock-out option",
+      "aliases": ["knock out", "knockout", "ko option"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Knock-in option",
+      "aliases": ["knock in", "ki option"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Interest rate option",
+      "aliases": ["interest rate", "rates option", "ir option"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Real option",
+      "aliases": ["real", "capital budgeting option"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Compound option",
+      "aliases": [
+        "option on an option",
+        "split fee option",
+        "call on a call",
+        "call on a put",
+        "compound",
+        "put on a put",
+        "put on a call"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Chooser option",
+      "aliases": ["as you like it option", "as you like it", "you choose option", "chooser"],
+      "tier": "edge"
+    },
+    {
+      "display": "Basket option",
+      "aliases": ["basket"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multi-asset option",
+      "aliases": ["multi asset"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rainbow option",
+      "aliases": ["worst of option", "best of option", "worst of", "best of", "rainbow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quanto option",
+      "aliases": ["quantity adjusting option", "quantity adjusted option", "quanto", "quantos"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spread option",
+      "aliases": ["spread"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cliquet option",
+      "aliases": ["ratchet option", "ratchet", "cliquet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parisian option",
+      "aliases": ["parisian barrier option", "parisian"],
+      "tier": "edge"
+    },
+    {
+      "display": "One-touch option",
+      "aliases": ["one touch", "touch option", "touch"],
+      "tier": "edge"
+    },
+    {
+      "display": "No-touch option",
+      "aliases": ["no touch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Double barrier option",
+      "aliases": ["double barrier", "double knock out", "double knock in"],
+      "tier": "edge"
+    },
+    {
+      "display": "Double no-touch option",
+      "aliases": ["double no touch", "dnt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Up-and-out option",
+      "aliases": ["up and out", "uo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Up-and-in option",
+      "aliases": ["up and in"],
+      "tier": "edge"
+    },
+    {
+      "display": "Down-and-out option",
+      "aliases": ["down and out"],
+      "tier": "edge"
+    },
+    {
+      "display": "Down-and-in option",
+      "aliases": ["down and in"],
+      "tier": "edge"
+    },
+    {
+      "display": "Caplet",
+      "aliases": ["interest rate cap", "cap", "caps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Floorlet",
+      "aliases": ["interest rate floor", "floor", "floors"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shout option",
+      "aliases": ["shout"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exchange option",
+      "aliases": [
+        "margrabe option",
+        "asset exchange option",
+        "outperformance option",
+        "outperformance",
+        "exchange one asset for another",
+        "margrabe",
+        "exchange",
+        "asset exchange"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Forward start option",
+      "aliases": ["forward starting option", "forward start"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bond option",
+      "aliases": ["option on a bond", "treasury option", "bond", "fixed income option"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crypto option",
+      "aliases": [
+        "bitcoin option",
+        "btc option",
+        "ether option",
+        "cryptocurrency option",
+        "crypto",
+        "ethereum option",
+        "eth option",
+        "bitcoin"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "VIX option",
+      "aliases": ["volatility option", "volatility index option", "vix", "volatility"],
+      "tier": "edge"
+    },
+    {
+      "display": "ETF option",
+      "aliases": ["spy option", "exchange traded fund option", "etf", "qqq option", "spy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exchange-traded option",
+      "aliases": ["listed option", "listed", "eto", "exchange listed option", "exchange-traded"],
+      "tier": "edge"
+    },
+    {
+      "display": "OTC option",
+      "aliases": ["over the counter option", "over the counter", "dealer option", "otc"],
+      "tier": "edge"
+    },
+    {
+      "display": "FLEX option",
+      "aliases": ["flexible exchange option", "flex"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Mini option",
+      "aliases": ["mini options", "mini"],
+      "tier": "edge"
+    },
+    {
+      "display": "Warrant",
+      "aliases": ["stock warrant", "covered warrant", "warrants", "turbo warrant", "turbo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swing option",
+      "aliases": ["take and pay option", "energy swing option", "swing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monthly option",
+      "aliases": ["standard monthly option", "monthlies", "monthly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quarterly option",
+      "aliases": ["quarterlys", "quarterlies", "quarterly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Naked option",
+      "aliases": ["uncovered option", "uncovered", "naked", "naked call", "naked put", "uncovered call"],
+      "tier": "edge"
+    },
+    {
+      "display": "Covered option",
+      "aliases": ["covered", "covered call", "covered put", "covered call option"],
+      "tier": "edge"
+    },
+    {
+      "display": "Perpetual option",
+      "aliases": [
+        "expirationless option",
+        "xpo",
+        "non expiring option",
+        "perpetual",
+        "everlasting option",
+        "everlasting"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Gap option",
+      "aliases": ["gap"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Cash-settled option",
+      "aliases": ["cash settled"],
+      "tier": "edge"
+    },
+    {
+      "display": "Physically settled option",
+      "aliases": ["physical settlement option", "physically settled", "physical delivery option"],
+      "tier": "edge"
+    },
+    {
+      "display": "Embedded option",
+      "aliases": [
+        "issuer call",
+        "call provision",
+        "embedded call",
+        "callable",
+        "embedded",
+        "callable bond",
+        "callable bond option",
+        "putable bond option"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Path-dependent option",
+      "aliases": ["path dependent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Asset-or-nothing option",
+      "aliases": ["asset or nothing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit default swaption",
+      "aliases": ["cds option", "credit option", "cds swaption", "credit default option"],
+      "tier": "edge"
+    },
+    {
+      "display": "Russian option",
+      "aliases": ["russian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Weather option",
+      "aliases": ["weather derivative option", "temperature option", "weather"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dividend option",
+      "aliases": ["dividend"],
+      "tier": "edge"
+    },
+    {
+      "display": "Autocallable option",
+      "aliases": ["autocall", "autocallable", "auto callable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Convertible bond option",
+      "aliases": ["conversion option", "conversion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lease option",
+      "aliases": ["option to buy", "property option", "real estate option", "land option", "lease"],
+      "tier": "edge"
+    },
+    {
+      "display": "Electricity option",
+      "aliases": ["power market option", "electricity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Passport option",
+      "aliases": ["passport"],
+      "tier": "fattail",
+      "fact": "A passport option pays you the profits of a trading account and leaves its seller to cover the losses."
+    },
+    {
+      "display": "Boston option",
+      "aliases": ["break forward", "boston"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Double one-touch option",
+      "aliases": ["double touch option", "double one touch", "double touch"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Step option",
+      "aliases": ["step"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Minimum option",
+      "aliases": ["min option", "option on the minimum", "call on min", "minimum of two assets", "minimum"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Cumulative Parisian option",
+      "aliases": ["parasian option", "parasian"],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Mountain range option|mountain option",
+    "Double option|put and call option|double",
+    "Canary option|canary",
+    "Evergreen option|evergreen",
+    "Israeli option|game option|cancellable option|game|israeli",
+    "Himalayan option|himalaya|himalaya option|himalayan",
+    "Everest option|everest",
+    "Atlas option|atlas",
+    "Altiplano option|altiplano",
+    "Annapurna option|annapurna",
+    "Napoleon option|napoleon",
+    "Deferred premium option|deferred payment option|deferred premium",
+    "Ladder option|step lock ladder|ladder",
+    "Range option|range",
+    "Range accrual option|corridor option|range accrual|corridor",
+    "Composite option|compo option|cross option|compo|composite",
+    "Low exercise price option|lepo|zero strike option|zero strike",
+    "Capped option|capped call|capped style|capped",
+    "Installment option|instalment option|pay as you go option|continuous installment|installment",
+    "Contingent premium option|pay later option|pay later|cash on delivery option|contingent premium",
+    "Power option|polynomial option|power|squared option",
+    "Reverse barrier option|reverse knock out|reverse knock in",
+    "Partial barrier option|window barrier option|window option|partial barrier",
+    "Extendible option|extendable option|writer extendible option|holder extendible option|extendible",
+    "Reset option|strike reset option|reset",
+    "Reload option|reload",
+    "Two-asset correlation option|correlation option|two asset correlation",
+    "Spark spread option|spark spread",
+    "Crack spread option|crack spread",
+    "Calendar spread option|cso",
+    "Inflation option|inflation cap|inflation floor|inflation",
+    "Interest rate collar",
+    "Variance option|option on variance|variance",
+    "Constant maturity swap option|cms option|cms cap|cms spread option",
+    "Payer swaption|payer",
+    "Receiver swaption|receiver",
+    "Bermudan swaption",
+    "Mid-curve option|mid curve|midcurve",
+    "Eurodollar option|eurodollar",
+    "SOFR option|sofr",
+    "Serial option|serial",
+    "Short-dated new crop option|sdnc|short dated option",
+    "Accumulator|accumulator option|knock out discount accumulator",
+    "Target redemption forward option|target redemption|tarf|tarn",
+    "Geometric Asian option|geometric average option|geometric average",
+    "Average strike option|floating strike asian option|asian tail|average strike",
+    "Maximum option|option on the maximum|max option|call on max|maximum of two assets|maximum",
+    "Fixed-strike lookback option|fixed strike lookback",
+    "Floating-strike lookback option|floating strike lookback",
+    "Exploding option|exploding",
+    "Supershare option|supershare",
+    "Prepayment option|mortgage prepayment option|prepayment",
+    "Abandonment option|option to abandon|abandon|abandonment",
+    "Expansion option|option to expand|growth option|expansion",
+    "Deferral option|option to defer|option to wait|option to delay|timing option|option to delay investment|waiting option|deferral",
+    "Switching option|option to switch|switching",
+    "Timer option|mileage option|timer",
+    "Synthetic option|synthetic call|synthetic put|synthetic",
+    "Fade-in option|fade in|fade in fade out option",
+    "Greenshoe option|greenshoe|over allotment option|overallotment",
+    "Quality option|cheapest to deliver option|delivery option|quality",
+    "Wildcard option|wild card option|wildcard",
+    "Ratio option|relative performance option|ratio",
+    "Adjusted option|non standard option|nonstandard option|adjusted",
+    "Discrete barrier option|discretely monitored barrier option",
+    "Catastrophe option|catastrophe",
+    "Freight option|forward freight option|freight",
+    "Inverse option|inverse",
+    "Credit spread option|credit spread",
+    "Yield curve option|curve option|steepener option",
+    "Non-deliverable option|ndo",
+    "Callable bull/bear contract|cbbc|bull bear contract",
+    "Mortgage option|mbs option|mbs",
+    "Edokko option|edokko",
+    "Soft barrier option|soft barrier",
+    "AM-settled option|am settled",
+    "PM-settled option|pm settled",
+    "Performance stock option|performance option|premium priced option|performance"
+  ],
+  "ambiguous": [
+    {
+      "text": "bermuda",
+      "answers": ["bermudan", "bermudan-swaption"]
+    }
+  ],
+  "notes": "Ranked by textbook and market use (judgement). Corporate and real options count because they are standard kinds in textbooks. Fat Tail fact: https://users.ox.ac.uk/~ofrcinfo/pages_mfpapers/1999mf15.htm and https://www.globalcapital.com/article/k64zfltjs9ch/passport-options Near-neighbour warnings are fine: the pairs are short or look-alike names, both valid, and exact text always wins."
+}

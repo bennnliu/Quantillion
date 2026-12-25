@@ -1,0 +1,734 @@
+{
+  "id": "statistic",
+  "slot": 7,
+  "text": "Name a statistic that describes data.",
+  "label": "Descriptive statistic",
+  "category": "Statistics",
+  "scope": "Numbers computed from data: averages, spread, shape, ranks, association, inequality, tests.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 110,
+  "strip": {
+    "prefix": ["sample", "population"],
+    "suffix": ["statistic", "coefficient"]
+  },
+  "sources": [
+    "https://www.jmp.com/en/statistics-knowledge-portal/exploratory-data-analysis/descriptive-statistics",
+    "https://en.wikipedia.org/wiki/Hoover_index",
+    "https://corporatefinanceinstitute.com/resources/economics/hoover-index"
+  ],
+  "answers": [
+    {
+      "display": "Mean",
+      "aliases": [
+        "average",
+        "arithmetic mean",
+        "avg",
+        "x bar",
+        "xbar",
+        "mean average",
+        "sample mean",
+        "population mean",
+        "mu"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Median",
+      "aliases": [
+        "middle value",
+        "med",
+        "middle number",
+        "50th percentile",
+        "second quartile",
+        "2nd quartile",
+        "mid value",
+        "median income",
+        "median household income"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Mode",
+      "aliases": ["most common value", "modal value", "most frequent value", "modal"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Range",
+      "aliases": ["spread", "max minus min"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Standard deviation",
+      "aliases": ["std", "stdev", "sd", "sigma", "std dev", "st dev", "standard dev", "s.d.", "volatility", "vol"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Variance",
+      "aliases": ["var", "sample variance", "sigma squared", "s squared"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Correlation coefficient",
+      "aliases": [
+        "pearson correlation",
+        "correlation",
+        "pearson",
+        "pearson's r",
+        "r",
+        "pearson correlation coefficient",
+        "corr",
+        "r value",
+        "correl"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Interquartile range",
+      "aliases": ["iqr", "inter quartile range", "midspread", "h spread"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Skewness",
+      "aliases": ["skew"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Kurtosis",
+      "aliases": ["excess kurtosis", "kurt"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Minimum",
+      "aliases": ["min", "lowest value", "smallest value", "lowest", "minimum value"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maximum",
+      "aliases": ["max", "highest value", "largest value", "highest", "maximum value"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Percentile",
+      "aliases": ["percentiles", "centile"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quartile",
+      "aliases": ["quartiles"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Covariance",
+      "aliases": ["cov", "covar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Z-score",
+      "aliases": ["z score", "standard score", "z", "zscore", "z value", "standardized score", "z test", "z statistic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "R-squared",
+      "aliases": ["r squared", "coefficient of determination", "r2", "r^2", "r square"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Standard error",
+      "aliases": ["se", "standard error of the mean", "sem", "std error"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Frequency",
+      "aliases": ["count of occurrences", "absolute frequency"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Count",
+      "aliases": ["n", "sample size", "number of observations", "observations", "size"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sum",
+      "aliases": ["total", "sum of values"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Percentage",
+      "aliases": ["percent", "per cent", "percentages"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Proportion",
+      "aliases": ["sample proportion", "fraction"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Weighted average",
+      "aliases": ["weighted mean", "weighted"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Geometric mean",
+      "aliases": ["geomean", "geometric average", "geometric"],
+      "tier": "offindex"
+    },
+    {
+      "display": "p-value",
+      "aliases": ["p", "probability value", "p val", "significance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coefficient of variation",
+      "aliases": ["cv", "relative standard deviation", "rsd", "coefficient of variance", "variation coefficient"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Confidence interval",
+      "aliases": ["ci", "95% confidence interval", "confidence"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quantile",
+      "aliases": ["quantiles"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gini coefficient",
+      "aliases": ["gini", "gini index"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Expected value",
+      "aliases": ["expectation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quintile",
+      "aliases": ["quintiles"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Harmonic mean",
+      "aliases": ["harmonic", "harmonic average"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trimmed mean",
+      "aliases": ["truncated mean", "trimmed average", "trimmed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Root mean square",
+      "aliases": ["rms", "root mean squared", "quadratic mean"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean absolute deviation",
+      "aliases": ["average deviation", "average absolute deviation", "mean deviation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Median absolute deviation",
+      "aliases": ["median deviation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lower quartile",
+      "aliases": ["first quartile", "q1", "25th percentile", "quartile 1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Upper quartile",
+      "aliases": ["third quartile", "q3", "75th percentile", "quartile 3"],
+      "tier": "edge"
+    },
+    {
+      "display": "Decile",
+      "aliases": ["deciles"],
+      "tier": "edge"
+    },
+    {
+      "display": "Five-number summary",
+      "aliases": ["five number summary", "5 number summary", "summary statistics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spearman's rho",
+      "aliases": [
+        "spearman",
+        "spearman correlation",
+        "spearman rank correlation",
+        "rank correlation",
+        "spearman's rank"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Kendall's tau",
+      "aliases": ["kendall", "kendall tau", "kendall rank correlation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Midrange",
+      "aliases": ["mid range"],
+      "tier": "edge"
+    },
+    {
+      "display": "t-statistic",
+      "aliases": ["t", "t test", "t stat", "t value", "t score", "student's t"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chi-squared statistic",
+      "aliases": ["chi squared test", "chi square test", "chi squared", "chi square", "chi2", "chi-square", "chi"],
+      "tier": "edge"
+    },
+    {
+      "display": "F-statistic",
+      "aliases": ["f", "f test", "f stat", "f value", "f ratio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Relative frequency",
+      "aliases": ["frequency percentage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cumulative frequency",
+      "aliases": ["cumulative total", "running total"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rate",
+      "aliases": ["rate per 1000"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ratio",
+      "tier": "edge"
+    },
+    {
+      "display": "Rank",
+      "aliases": ["ranking", "percentile rank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Margin of error",
+      "aliases": ["moe", "error margin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean squared error",
+      "aliases": ["mse", "mean square error"],
+      "tier": "edge"
+    },
+    {
+      "display": "Root mean squared error",
+      "aliases": ["rmse", "root mean square error"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean absolute error",
+      "aliases": ["mae"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean absolute percentage error",
+      "aliases": ["mape"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sum of squares",
+      "aliases": ["ss", "total sum of squares", "sum of squared deviations"],
+      "tier": "edge"
+    },
+    {
+      "display": "Residual",
+      "aliases": ["residuals", "residual error"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moving average",
+      "aliases": ["rolling mean", "rolling average", "running mean", "running average", "sma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Autocorrelation",
+      "aliases": ["serial correlation", "acf", "autocorrelation coefficient"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regression coefficient",
+      "aliases": ["slope", "beta", "regression slope", "gradient"],
+      "tier": "edge"
+    },
+    {
+      "display": "Intercept",
+      "aliases": ["y intercept", "regression intercept", "constant term"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adjusted R-squared",
+      "aliases": ["adjusted r squared", "adjusted r2"],
+      "tier": "edge"
+    },
+    {
+      "display": "Odds ratio",
+      "aliases": ["odds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Relative risk",
+      "aliases": ["risk ratio", "rr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moment",
+      "aliases": ["moments", "central moment", "sample moment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Growth rate",
+      "aliases": ["percentage change", "percent change"],
+      "tier": "edge"
+    },
+    {
+      "display": "Index number",
+      "aliases": ["price index"],
+      "tier": "edge"
+    },
+    {
+      "display": "Entropy",
+      "aliases": ["shannon entropy", "information entropy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Degrees of freedom",
+      "aliases": ["df", "dof"],
+      "tier": "edge"
+    },
+    {
+      "display": "Effect size",
+      "aliases": ["cohen's d", "cohen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Semivariance",
+      "aliases": ["downside variance", "semi variance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Semideviation",
+      "aliases": ["downside deviation", "semi deviation", "lower semideviation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prevalence",
+      "tier": "edge"
+    },
+    {
+      "display": "Density",
+      "aliases": ["population density"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grouped mean",
+      "aliases": ["estimated mean", "mean of grouped data"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sharpe ratio",
+      "aliases": ["sharpe"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Accuracy",
+      "aliases": ["classification accuracy", "error rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sensitivity",
+      "aliases": ["recall", "true positive rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Specificity",
+      "aliases": ["true negative rate", "false positive rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "F1 score",
+      "aliases": ["f1", "f score", "f measure"],
+      "tier": "edge"
+    },
+    {
+      "display": "AUC",
+      "aliases": ["area under the curve", "auroc", "roc auc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean difference",
+      "aliases": ["difference in means", "difference of means"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mortality rate",
+      "aliases": ["death rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Compound annual growth rate",
+      "aliases": ["cagr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Percentage error",
+      "aliases": ["percent error", "relative error", "absolute error"],
+      "tier": "edge"
+    },
+    {
+      "display": "Statistical power",
+      "aliases": ["power"],
+      "tier": "edge"
+    },
+    {
+      "display": "Critical value",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bias",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Value at risk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sortino ratio",
+      "aliases": ["sortino"],
+      "tier": "edge"
+    },
+    {
+      "display": "Information ratio",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Maximum drawdown",
+      "aliases": ["max drawdown", "drawdown"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tracking error",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Life expectancy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cumulative sum",
+      "aliases": ["cusum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robin Hood index",
+      "aliases": ["robin hood", "hoover index", "hoover", "schutz index", "pietra ratio", "pietra", "schutz"],
+      "tier": "fattail",
+      "fact": "It is the share of all income you would have to take from the rich and give to the poor to make everyone equal."
+    },
+    {
+      "display": "Geometric median",
+      "aliases": ["spatial median"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Percentile range",
+      "aliases": ["10-90 range"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Yule's Q",
+      "aliases": ["yule"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Yule's Y",
+      "aliases": ["coefficient of colligation", "colligation"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Tail index",
+      "aliases": ["hill estimator"],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Winsorized mean|winsorised mean|winsorized",
+    "Interquartile mean|iqm|midmean",
+    "Trimean|tukey's trimean",
+    "Midhinge|mid hinge",
+    "Hodges-Lehmann estimator|hodges lehmann",
+    "Medoid",
+    "Centroid|centre of mass|center of mass|mean center",
+    "Power mean|generalized mean|holder mean|generalised mean",
+    "Logarithmic mean|log mean",
+    "Lehmer mean|contraharmonic mean",
+    "Circular mean|mean direction",
+    "Pooled variance|pooled standard deviation",
+    "Geometric standard deviation",
+    "Index of dispersion|variance to mean ratio|fano factor|fano|dispersion index|vmr",
+    "Quartile deviation|semi-interquartile range|semi interquartile range",
+    "Quartile coefficient of dispersion|quartile dispersion",
+    "Mean absolute difference|gini mean difference",
+    "Relative mean difference",
+    "Studentized range|q statistic",
+    "Interdecile range|idr",
+    "Qn estimator|qn|rousseeuw croux",
+    "Sn estimator|sn",
+    "Biweight midvariance|biweight",
+    "L-moment|l moments|l-moments",
+    "L-skewness|l skewness",
+    "L-kurtosis|l kurtosis",
+    "Medcouple",
+    "Bowley skewness|quartile skewness|yule's coefficient|bowley",
+    "Pearson's skewness|mode skewness|pearson skewness|median skewness",
+    "Coskewness|co-skewness",
+    "Cokurtosis|co-kurtosis",
+    "Signal-to-noise ratio|snr|signal to noise",
+    "Generalized variance|generalised variance",
+    "Mahalanobis distance|mahalanobis",
+    "Cook's distance|cook",
+    "Leverage|hat value",
+    "DFFITS",
+    "DFBETAS|dfbeta",
+    "Studentized residual|studentised residual|standardized residual",
+    "Partial correlation",
+    "Multiple correlation|multiple r",
+    "Canonical correlation",
+    "Intraclass correlation|icc",
+    "Point-biserial correlation|point biserial",
+    "Biserial correlation|biserial",
+    "Tetrachoric correlation|tetrachoric",
+    "Polychoric correlation|polychoric",
+    "Phi coefficient|phi|matthews correlation|mcc|mean square contingency",
+    "Cramér's V|cramer|cramers v",
+    "Contingency coefficient|pearson's c",
+    "Tschuprow's T|tschuprow",
+    "Goodman-Kruskal gamma|goodman and kruskal's gamma|goodman kruskal|gamma",
+    "Goodman-Kruskal lambda|lambda",
+    "Somers' D|somers",
+    "Theil's U|uncertainty coefficient",
+    "Distance correlation|dcor",
+    "Cross-correlation|cross correlation|ccf",
+    "Concordance correlation|lin's concordance|ccc",
+    "Chatterjee's xi|chatterjee",
+    "Mutual information",
+    "Cohen's kappa|kappa",
+    "Fleiss' kappa|fleiss",
+    "Krippendorff's alpha|krippendorff",
+    "Cronbach's alpha|cronbach|coefficient alpha",
+    "Kendall's W|coefficient of concordance|concordance",
+    "Eta squared|eta",
+    "Omega squared|omega",
+    "Hedges' g|hedges",
+    "Glass's delta|glass",
+    "Cliff's delta|cliff",
+    "Hazard ratio|hr",
+    "Likelihood ratio|likelihood ratio",
+    "Number needed to treat|nnt",
+    "Risk difference|absolute risk reduction",
+    "Log-likelihood|log likelihood|likelihood",
+    "Akaike information criterion|aic|akaike",
+    "Bayesian information criterion|bic|schwarz criterion",
+    "Mallows's Cp|mallows|cp",
+    "Durbin-Watson statistic|durbin watson",
+    "Kolmogorov-Smirnov statistic|kolmogorov smirnov|ks|ks statistic",
+    "Mann-Whitney U|mann whitney|u statistic",
+    "Wilcoxon W|wilcoxon|signed rank statistic",
+    "Jarque-Bera statistic|jarque bera",
+    "Hopkins statistic|hopkins",
+    "Silhouette score|silhouette|silhouette coefficient",
+    "Theil index|theil",
+    "Atkinson index|atkinson",
+    "Palma ratio|palma",
+    "20:20 ratio|20 20 ratio|quintile share ratio",
+    "Herfindahl-Hirschman index|hhi|herfindahl|simpson's index of concentration",
+    "Simpson index|simpson diversity|gini simpson",
+    "Tercile|terciles|tertile",
+    "Stanine",
+    "Sten score|sten",
+    "Moran's I|moran",
+    "Geary's C|geary",
+    "Hurst exponent|hurst",
+    "Design effect|deff",
+    "Variance inflation factor|vif",
+    "Crude rate|incidence rate|incidence",
+    "Standardized mortality ratio|smr",
+    "Location quotient",
+    "Allan variance|allan deviation",
+    "Mean squared displacement|msd",
+    "Partial autocorrelation|pacf",
+    "Order statistic|order statistics",
+    "Percentage point difference|percentage point",
+    "Symmetric mean absolute percentage error|smape",
+    "Mean absolute scaled error|mase",
+    "Mean bias error|mean error|mean signed error",
+    "Total variation distance",
+    "Effective sample size|ess",
+    "Number of missing values|missing values|null count",
+    "Unique values|distinct count|cardinality|number of unique values",
+    "Precision|positive predictive value|ppv",
+    "Birth rate|fertility rate|crude birth rate",
+    "Bayes factor",
+    "Brier score|brier",
+    "Log loss|cross entropy|cross entropy loss",
+    "Kullback-Leibler divergence|kl divergence|relative entropy",
+    "Gini impurity",
+    "Jaccard index|jaccard|jaccard similarity",
+    "Cosine similarity",
+    "Euclidean distance",
+    "Ljung-Box Q|ljung box",
+    "Anderson-Darling statistic|anderson darling",
+    "Shapiro-Wilk W|shapiro wilk|shapiro",
+    "Kruskal-Wallis H|kruskal wallis|h statistic",
+    "Augmented Dickey-Fuller statistic|dickey fuller|adf|augmented dickey fuller",
+    "Wald statistic|wald",
+    "Breusch-Pagan statistic|breusch pagan",
+    "Hotelling's T-squared|hotelling",
+    "Wilks's lambda|wilks",
+    "Friedman statistic|friedman",
+    "Cochran's Q|cochran",
+    "I-squared|higgins i squared",
+    "C-statistic|harrell's c|concordance index|c index",
+    "E-value",
+    "False discovery rate|fdr",
+    "Attributable risk",
+    "Youden's J|youden|youden index",
+    "Perplexity",
+    "h-index",
+    "Predicted residual sum of squares|press statistic"
+  ],
+  "ambiguous": [
+    {
+      "text": "MAD",
+      "answers": ["mean-absolute-deviation", "median-absolute-deviation"]
+    },
+    {
+      "text": "absolute deviation",
+      "answers": ["mean-absolute-deviation", "median-absolute-deviation"]
+    },
+    {
+      "text": "deviation",
+      "answers": ["standard-deviation", "mean-absolute-deviation", "median-absolute-deviation"]
+    }
+  ],
+  "notes": "Names the check reports as a typo apart are different real answers; an exact spelling always wins and a typo is only offered, so they are fine. A number worked out from a data set, whether it sums the data up or feeds a test. Charts and distributions are left out. Beginners say average, so it is an alias of mean. MAD is used for both the mean and the median version and asks which is meant. Sampling words alone (bias, outlier) are not statistics. Fat Tail sources: https://corporatefinanceinstitute.com/resources/economics/hoover-index and https://en.wikipedia.org/wiki/Hoover_index Ratios worked out from return data (Sharpe, Sortino) and classifier scores count as statistics."
+}

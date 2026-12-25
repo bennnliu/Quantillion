@@ -1,0 +1,2998 @@
+{
+  "id": "retail-chain",
+  "slot": 1,
+  "text": "Name a shop or supermarket chain.",
+  "label": "Shop chain",
+  "category": "Retail",
+  "scope": "Any retailer, past or present, in shops or online: food, fashion, DIY, chemists. Any country.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 200,
+  "strip": {
+    "prefix": [],
+    "suffix": ["supermarket", "supermarkets", "stores", "store", "group", "{legal}"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Piggly_Wiggly",
+    "https://www.actionnews5.com/2025/09/06/this-day-history-piggly-wiggly-opens-1916-revolutionizing-grocery-shopping/"
+  ],
+  "answers": [
+    {
+      "display": "Walmart",
+      "aliases": ["wal mart", "wal-mart", "walmart supercenter", "wmt"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tesco",
+      "aliases": ["tesco express", "tesco extra"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Costco",
+      "aliases": ["costco wholesale"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Target",
+      "aliases": ["tgt"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Aldi",
+      "aliases": ["aldi sud", "aldi nord"],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "Lidl",
+      "aliases": ["lidle"],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "Carrefour",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Sainsbury's",
+      "aliases": ["sainsburys", "sainsbury", "j sainsbury", "sainsbury's local"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Asda",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Kroger",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Amazon",
+      "aliases": ["amazon fresh", "amazon go"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Trader Joe's",
+      "aliases": ["trader joe", "tj", "tjs"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Whole Foods",
+      "aliases": ["whole foods market", "wholefoods"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Marks & Spencer",
+      "aliases": ["m&s", "marks and spencer", "marks and sparks", "m and s", "marks", "marks n spencer", "m&s food"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Waitrose",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "7-Eleven",
+      "aliases": ["seven eleven", "7 eleven", "7/11", "seven 11"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Morrisons",
+      "aliases": ["wm morrison"],
+      "tier": "crowded"
+    },
+    {
+      "display": "IKEA",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Auchan",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sam's Club",
+      "aliases": ["sams"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Home Depot",
+      "aliases": ["the home depot", "hd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lowe's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Best Buy",
+      "aliases": ["bbuy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Walgreens",
+      "aliases": ["walgreen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CVS",
+      "aliases": ["cvs pharmacy", "cvs health"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Publix",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Safeway",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "H-E-B",
+      "aliases": ["heb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Albertsons",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Meijer",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wegmans",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dollar General",
+      "aliases": ["dg"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dollar Tree",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Family Dollar",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Macy's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nordstrom",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kohl's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "JCPenney",
+      "aliases": ["jc penney", "j c penney"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sears",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kmart",
+      "aliases": ["k mart"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Toys R Us",
+      "aliases": ["toys r us", "toysrus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Woolworths",
+      "aliases": ["woolworth", "woolies"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coles",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spar",
+      "aliases": ["eurospar", "interspar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Iceland",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Co-op",
+      "aliases": ["coop", "co op food", "the co operative food"],
+      "tier": "offindex"
+    },
+    {
+      "display": "B&Q",
+      "aliases": ["b and q"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Argos",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Boots",
+      "aliases": ["boots the chemist"],
+      "tier": "offindex"
+    },
+    {
+      "display": "John Lewis",
+      "aliases": ["john lewis and partners", "john lewis & partners"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Primark",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Next",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "H&M",
+      "aliases": ["h and m", "hennes", "hennes and mauritz", "hennes & mauritz", "hm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zara",
+      "aliases": ["zara home"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Uniqlo",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Decathlon",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Leclerc",
+      "aliases": ["e leclerc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Intermarché",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rewe",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Edeka",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kaufland",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Penny",
+      "aliases": ["penny markt"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Netto",
+      "aliases": ["netto marken discount"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Metro",
+      "aliases": ["metro ag", "metro cash and carry"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mercadona",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Loblaws",
+      "aliases": ["loblaw"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Canadian Tire",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Winn-Dixie",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Food Lion",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Giant Food",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "BJ's Wholesale Club",
+      "aliases": ["bjs", "bj's", "bjs wholesale"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ross",
+      "aliases": ["ross dress for less"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "TJ Maxx",
+      "aliases": ["tk maxx", "tjmaxx", "tkmaxx", "tj max", "tk max"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Marshalls",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Big Lots",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Poundland",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Staples",
+      "aliases": ["staples uk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Office Depot",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "RadioShack",
+      "aliases": ["radio shack"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GameStop",
+      "aliases": ["gme"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Currys",
+      "aliases": ["currys pc world", "pc world"],
+      "tier": "offindex"
+    },
+    {
+      "display": "WHSmith",
+      "aliases": ["wh smith"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Debenhams",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "BHS",
+      "aliases": ["british home stores"],
+      "tier": "offindex"
+    },
+    {
+      "display": "House of Fraser",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Harrods",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Selfridges",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Apple Store",
+      "aliases": ["apple"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Albert Heijn",
+      "aliases": ["ah"],
+      "tier": "offindex"
+    },
+    {
+      "display": "El Corte Inglés",
+      "aliases": ["corte ingles"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shoprite",
+      "aliases": ["shop rite"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bunnings",
+      "aliases": ["bunnings warehouse"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hudson's Bay",
+      "aliases": ["the bay", "hbc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FamilyMart",
+      "aliases": ["family mart"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MUJI",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "B&M",
+      "aliases": ["b and m", "b&m bargains"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Home Bargains",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wilko",
+      "aliases": ["wilkinson", "wilkinsons"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Superdrug",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Holland & Barrett",
+      "aliases": ["holland and barrett"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Halfords",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wickes",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Homebase",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Matalan",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ocado",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rite Aid",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Menards",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ace Hardware",
+      "aliases": ["ace"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AutoZone",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "PetSmart",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Petco",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pets at Home",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Michaels",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hobby Lobby",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bed Bath & Beyond",
+      "aliases": ["bed bath and beyond", "bbby"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Barnes & Noble",
+      "aliases": ["barnes and noble", "b&n"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Waterstones",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Blockbuster",
+      "aliases": ["blockbuster video"],
+      "tier": "offindex"
+    },
+    {
+      "display": "HMV",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dick's Sporting Goods",
+      "aliases": ["dicks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Foot Locker",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "JD Sports",
+      "aliases": ["jd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sports Direct",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Claire's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sephora",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "The Body Shop",
+      "aliases": ["body shop"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lush",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Saks Fifth Avenue",
+      "aliases": ["saks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Neiman Marcus",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bloomingdale's",
+      "aliases": ["bloomies"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Five Below",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Circle K",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wawa",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Topshop",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Game",
+      "aliases": ["game store"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gap",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Old Navy",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Victoria's Secret",
+      "aliases": ["vs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bath & Body Works",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Urban Outfitters",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Forever 21",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "American Eagle",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Abercrombie & Fitch",
+      "aliases": ["abercrombie"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hollister",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "HomeGoods",
+      "aliases": ["homesense"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wayfair",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "ASOS",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Habitat",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Specsavers",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Clarks",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Superdry",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mango",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Games Workshop",
+      "aliases": ["warhammer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lululemon",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "eBay",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shein",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Topman",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dreams",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "DFS",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nike",
+      "aliases": ["nike store"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Adidas",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vans",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Levi's",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Louis Vuitton",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gucci",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Swarovski",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Microsoft Store",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ahold Delhaize",
+      "aliases": ["ahold"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jumbo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Delhaize",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Colruyt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Migros",
+      "aliases": ["migros turk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coop Switzerland",
+      "aliases": ["coop schweiz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Billa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Esselunga",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Conad",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Eurospin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dia",
+      "aliases": ["dia supermarkets"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Eroski",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pingo Doce",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Continente",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Biedronka",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Żabka",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dino",
+      "aliases": ["dino polska"],
+      "tier": "edge"
+    },
+    {
+      "display": "Magnit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pyaterochka",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BIM",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Checkers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pick n Pay",
+      "aliases": ["pick and pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Woolworths South Africa",
+      "aliases": ["woolies sa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Countdown",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "New World",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pak'nSave",
+      "aliases": ["pak n save", "paknsave"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foodstuffs",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "IGA",
+      "aliases": ["iga supermarket"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harris Farm",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "JB Hi-Fi",
+      "aliases": ["jb hifi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harvey Norman",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Myer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "David Jones",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Big W",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Officeworks",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sobeys",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Metro Inc",
+      "aliases": ["metro canada"],
+      "tier": "edge"
+    },
+    {
+      "display": "No Frills",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Shoppers Drug Mart",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dollarama",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Soriana",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chedraui",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Oxxo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pão de Açúcar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Assaí",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cencosud",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Falabella",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Don Quijote",
+      "aliases": ["donki", "don don donki"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aeon",
+      "aliases": ["jusco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ito-Yokado",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lawson",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Daiso",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lotte Mart",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "E-Mart",
+      "aliases": ["emart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Big C",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lotus's",
+      "aliases": ["tesco lotus", "lotus"],
+      "tier": "edge"
+    },
+    {
+      "display": "FairPrice",
+      "aliases": ["ntuc", "ntuc fairprice"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cold Storage",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ParknShop",
+      "aliases": ["park n shop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wellcome",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Watsons",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mannings",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Reliance Retail",
+      "aliases": ["reliance fresh", "reliance smart"],
+      "tier": "edge"
+    },
+    {
+      "display": "DMart",
+      "aliases": ["d mart", "avenue supermarts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Big Bazaar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lulu",
+      "aliases": ["lulu hypermarket"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spinneys",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dunnes Stores",
+      "aliases": ["dunnes"],
+      "tier": "edge"
+    },
+    {
+      "display": "SuperValu",
+      "aliases": ["super value"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Range",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Savers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Screwfix",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dunelm",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "TJ Hughes",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fortnum & Mason",
+      "aliases": ["fortnums", "fortnum and mason"],
+      "tier": "edge"
+    },
+    {
+      "display": "Duane Reade",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tractor Supply",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Harbor Freight",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "O'Reilly Auto Parts",
+      "aliases": ["oreillys", "o'reilly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Advance Auto Parts",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Joann",
+      "aliases": ["joanns", "jo ann fabrics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Borders",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "REI",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cabela's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bass Pro Shops",
+      "aliases": ["bass pro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ulta",
+      "aliases": ["ulta beauty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dillard's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Belk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Burlington",
+      "aliases": ["burlington coat factory"],
+      "tier": "edge"
+    },
+    {
+      "display": "99 Cents Only",
+      "aliases": ["99 cent store"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sheetz",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Buc-ee's",
+      "aliases": ["bucees"],
+      "tier": "edge"
+    },
+    {
+      "display": "Casey's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "QuikTrip",
+      "aliases": ["qt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Costcutter",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nisa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Booths",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Farmfoods",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Londis",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Budgens",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Somerfield",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kwik Save",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stop & Shop",
+      "aliases": ["stop and shop", "stop n shop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hy-Vee",
+      "aliases": ["hyvee"],
+      "tier": "edge"
+    },
+    {
+      "display": "WinCo Foods",
+      "aliases": ["winco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sprouts Farmers Market",
+      "aliases": ["sprouts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harris Teeter",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ralphs",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vons",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jewel-Osco",
+      "aliases": ["jewel", "osco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Acme Markets",
+      "aliases": ["acme"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hannaford",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fred Meyer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Erewhon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Grocery Outlet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Save-A-Lot",
+      "aliases": ["save a lot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market Basket",
+      "aliases": ["demoulas"],
+      "tier": "edge"
+    },
+    {
+      "display": "H Mart",
+      "aliases": ["hmart"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kwik Trip",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Speedway",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Zellers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Real Canadian Superstore",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ICA",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Monoprix",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Casino",
+      "aliases": ["géant casino"],
+      "tier": "edge"
+    },
+    {
+      "display": "Action",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "HEMA",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tiger",
+      "aliases": ["flying tiger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Galeries Lafayette",
+      "aliases": ["lafayette"],
+      "tier": "edge"
+    },
+    {
+      "display": "Printemps",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "KaDeWe",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "C&A",
+      "aliases": ["c and a"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peacocks",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "New Look",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "River Island",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Littlewoods",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Comet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dixons",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MFI",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ratners",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mothercare",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Thorntons",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Clintons",
+      "aliases": ["clinton cards"],
+      "tier": "edge"
+    },
+    {
+      "display": "Card Factory",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Works",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Smyths",
+      "aliases": ["smyths toys"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hamleys",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Liverpool",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Clicks",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Shufersal",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Giant Eagle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Giant Hypermarket",
+      "aliases": ["giant singapore", "giant malaysia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hot Topic",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Anthropologie",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Banana Republic",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "J.Crew",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aeropostale",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Williams Sonoma",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pottery Barn",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Crate & Barrel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "West Elm",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pier 1",
+      "aliases": ["pier one", "pier 1 imports"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ashley Furniture",
+      "aliases": ["ashley"],
+      "tier": "edge"
+    },
+    {
+      "display": "Payless",
+      "aliases": ["payless shoesource"],
+      "tier": "edge"
+    },
+    {
+      "display": "DSW",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Famous Footwear",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Finish Line",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Champs Sports",
+      "aliases": ["champs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Academy Sports",
+      "aliases": ["academy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sports Authority",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Circuit City",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "CompUSA",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fry's Electronics",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Micro Center",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tower Records",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Virgin Megastores",
+      "aliases": ["virgin megastore"],
+      "tier": "edge"
+    },
+    {
+      "display": "KB Toys",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "FAO Schwarz",
+      "aliases": ["fao"],
+      "tier": "edge"
+    },
+    {
+      "display": "Build-A-Bear",
+      "aliases": ["build a bear workshop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lego Store",
+      "aliases": ["lego"],
+      "tier": "edge"
+    },
+    {
+      "display": "Disney Store",
+      "aliases": ["disney"],
+      "tier": "edge"
+    },
+    {
+      "display": "Party City",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Spirit Halloween",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ollie's",
+      "aliases": ["ollies bargain outlet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lord & Taylor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Barneys",
+      "aliases": ["barneys new york"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bergdorf Goodman",
+      "aliases": ["bergdorf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Montgomery Ward",
+      "aliases": ["montgomery wards"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marshall Field's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "A&P",
+      "aliases": ["great atlantic and pacific"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pathmark",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lucky",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Smart & Final",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Foodland",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cumberland Farms",
+      "aliases": ["cumbys"],
+      "tier": "edge"
+    },
+    {
+      "display": "RaceTrac",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Love's",
+      "aliases": ["loves travel stops"],
+      "tier": "edge"
+    },
+    {
+      "display": "ampm",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Couche-Tard",
+      "aliases": ["alimentation couche tard"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rona",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Home Hardware",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sport Chek",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Winners",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Indigo",
+      "aliases": ["chapters"],
+      "tier": "edge"
+    },
+    {
+      "display": "Giant Tiger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Holt Renfrew",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jean Coutu",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "London Drugs",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "T&T Supermarket",
+      "aliases": ["t&t"],
+      "tier": "edge"
+    },
+    {
+      "display": "MediaMarkt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Saturn",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Douglas",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "dm",
+      "aliases": ["dm drogerie markt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rossmann",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Obi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hornbach",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bauhaus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fnac",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Darty",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Leroy Merlin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Castorama",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kruidvat",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bijenkorf",
+      "aliases": ["de bijenkorf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jysk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Systembolaget",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pepco",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hypercor",
+      "aliases": ["hipercor"],
+      "tier": "edge"
+    },
+    {
+      "display": "CeX",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash Converters",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Carphone Warehouse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Phones 4u",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Maplin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tandy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jessops",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vision Express",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Timpson",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Oliver Bonas",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cath Kidston",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Laura Ashley",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Carpetright",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Burton",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dorothy Perkins",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Miss Selfridge",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Our Price",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Toolstation",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ryman",
+      "aliases": ["rymans"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robert Dyas",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lakeland",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hobbycraft",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pandora",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "H Samuel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ernest Jones",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Poundstretcher",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Poundworld",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "99p Stores",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Harvey Nichols",
+      "aliases": ["harvey nics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liberty",
+      "aliases": ["liberty london"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fenwick",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "One Stop",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "McColl's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Majestic",
+      "aliases": ["majestic wine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oddbins",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Booker",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lloyds Pharmacy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Schuh",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Office",
+      "aliases": ["office shoes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cotton On",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rebel",
+      "aliases": ["rebel sport"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dan Murphy's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BWS",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chemist Warehouse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Priceline",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dick Smith",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mitre 10",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "EB Games",
+      "aliases": ["electronics boutique"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Warehouse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Good Guys",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Miniso",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nitori",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bic Camera",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Isetan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mitsukoshi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Takashimaya",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sheng Siong",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Olive Young",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Shinsegae",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Homeplus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pep",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Edgars",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sodimac",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Coppel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Elektra",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Easons",
+      "aliases": ["eason"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brown Thomas",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Arnotts",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Monsoon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Accessorize",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Reiss",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "AllSaints",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Boohoo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jack Wills",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bershka",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pull & Bear",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Zumiez",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "PacSun",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Skechers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Timberland",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The North Face",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Patagonia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ann Summers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Travis Perkins",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jewson",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Flannels",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aritzia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Roots",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MEC",
+      "aliases": ["mountain equipment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rent-A-Center",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aaron's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tom Thumb",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Coach",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Converse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dr. Martens",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hugo Boss",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ralph Lauren",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Burberry",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tommy Hilfiger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Calvin Klein",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Crocs",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Piggly Wiggly",
+      "aliases": [],
+      "tier": "fattail",
+      "fact": "In 1916 this Memphis grocer let shoppers fetch their own goods from the shelves, a novelty at the time."
+    }
+  ],
+  "tail": [
+    "Jungle Jim's|jungle jims international market|jungle jim's international market|jungle jims",
+    "Heron Foods",
+    "Centra",
+    "Hofer",
+    "Denner",
+    "Stater Bros",
+    "Fresh Market|the fresh market",
+    "Shaw's",
+    "Price Chopper",
+    "Tops Markets|tops friendly markets",
+    "Weis Markets|weis",
+    "Kinney Drugs",
+    "King Soopers",
+    "Smith's Food and Drug|smiths food",
+    "Fry's Food",
+    "Food 4 Less",
+    "Ingles",
+    "Lowes Foods",
+    "Brookshire's|brookshires",
+    "Schnucks",
+    "Dierbergs",
+    "Raley's",
+    "Bashas'",
+    "Gelson's",
+    "Stew Leonard's",
+    "Zabar's",
+    "Uwajimaya",
+    "99 Ranch Market|99 ranch|ranch 99",
+    "Mitsuwa",
+    "Cub Foods|cub",
+    "Festival Foods",
+    "Royal Farms",
+    "Eaton's",
+    "Woodward's",
+    "FreshCo",
+    "Food Basics",
+    "Save-On-Foods|save on foods",
+    "Farm Boy",
+    "Provigo",
+    "Maxi",
+    "IKI",
+    "Maxima",
+    "Rimi",
+    "Prisma",
+    "K-Market|k citymarket|kesko",
+    "S-Market",
+    "Hemköp",
+    "Willys",
+    "Rema 1000|rema",
+    "Kiwi",
+    "Meny",
+    "Føtex",
+    "Bilka",
+    "Irma",
+    "Bónus",
+    "Superquinn",
+    "Quinnsworth",
+    "Franprix",
+    "Cora",
+    "Système U|super u|hyper u",
+    "Picard",
+    "Real|real hypermarket",
+    "Norma",
+    "Globus",
+    "tegut",
+    "Kaiser's Tengelmann|tengelmann|kaisers",
+    "Plus",
+    "Dirk|dirk van den broek",
+    "Vomar",
+    "Hoogvliet",
+    "Sklavenitis",
+    "AB Vassilopoulos",
+    "Mega Image",
+    "Profi",
+    "Konzum",
+    "Mercator",
+    "CBA",
+    "Konsum",
+    "Lenta",
+    "Perekrestok",
+    "ATB",
+    "Silpo",
+    "Migrolino",
+    "Volg",
+    "Manor",
+    "Coin",
+    "La Rinascente|rinascente",
+    "Le Bon Marché",
+    "Galeria Kaufhof|kaufhof|galeria",
+    "Karstadt",
+    "Paperchase",
+    "The Entertainer",
+    "Jack's",
+    "Pavilions",
+    "Unimarc",
+    "Coto",
+    "La Anónima",
+    "Éxito|exito",
+    "Plaza Vea",
+    "Wong",
+    "Carulla",
+    "Palacio de Hierro",
+    "Bodega Aurrera|aurrera",
+    "Superama",
+    "Comercial Mexicana",
+    "Americanas|lojas americanas",
+    "Magazine Luiza|magalu",
+    "Casas Bahia",
+    "Extra",
+    "Seiyu",
+    "Maruetsu",
+    "Life Corporation",
+    "Uny",
+    "Ministop|mini stop",
+    "Hi-Life",
+    "RT-Mart|rt mart",
+    "Yonghui",
+    "Vanguard|china resources vanguard",
+    "Hema Fresh|freshippo",
+    "Suning",
+    "Gome",
+    "Alfamart",
+    "Indomaret",
+    "Hypermart",
+    "Puregold",
+    "SM Store|sm",
+    "Robinsons",
+    "Mydin",
+    "Tops Thailand",
+    "Makro",
+    "Croma",
+    "More|more supermarket",
+    "Spencer's",
+    "Panda|panda retail",
+    "Almaya",
+    "Union Coop",
+    "Naivas",
+    "Nakumatt",
+    "Dis-Chem|dischem",
+    "Mr Price|mr price home",
+    "Rami Levy",
+    "Super-Pharm|super pharm",
+    "Footasylum",
+    "Harveys",
+    "ScS",
+    "Principles",
+    "Wallis",
+    "Austin Reed",
+    "Athena",
+    "Tie Rack",
+    "Sock Shop",
+    "Past Times",
+    "Focus DIY",
+    "Do It All",
+    "Texas Homecare",
+    "Great Mills",
+    "Allied Carpets",
+    "Courts",
+    "Radio Rentals",
+    "Rumbelows",
+    "Fine Fare",
+    "Gateway",
+    "The Perfume Shop",
+    "The Fragrance Shop",
+    "Beaverbrooks",
+    "Goldsmiths",
+    "Warren James",
+    "One Below",
+    "Beales",
+    "Jenners",
+    "Best-One",
+    "Bargain Booze",
+    "Threshers",
+    "Bestway",
+    "Planet Organic",
+    "The Food Warehouse",
+    "Topps Tiles",
+    "Evans Cycles",
+    "Go Outdoors",
+    "Blacks",
+    "Millets",
+    "Cotswold Outdoor",
+    "Mountain Warehouse",
+    "Trespass",
+    "Moss Bros|moss",
+    "Hobbs",
+    "Joules",
+    "FatFace",
+    "White Stuff",
+    "Seasalt",
+    "Crew Clothing",
+    "The White Company",
+    "Hotel Chocolat",
+    "Sofology",
+    "Bensons for Beds",
+    "Furniture Village",
+    "Heal's",
+    "Mamas & Papas",
+    "Early Learning Centre|elc",
+    "Woolco",
+    "Filene's",
+    "Gimbels",
+    "Mervyn's",
+    "Zayre",
+    "Ames",
+    "Caldor",
+    "Grand Union",
+    "King Kullen",
+    "Waldbaum's",
+    "Bi-Lo",
+    "Vallarta",
+    "Cardenas",
+    "Fiesta Mart",
+    "Northgate Market",
+    "Price Rite",
+    "Key Food",
+    "Gristedes",
+    "D'Agostino",
+    "Fairway",
+    "C-Town",
+    "Maverik",
+    "GetGo",
+    "Rutter's",
+    "Kum & Go",
+    "Stewart's Shops",
+    "Tuesday Morning",
+    "Kirkland's",
+    "At Home",
+    "Big 5 Sporting Goods|big 5",
+    "Modell's",
+    "FYE",
+    "Sam Goody",
+    "Newbury Comics",
+    "Half Price Books",
+    "Books-A-Million|bam",
+    "Sherwin-Williams",
+    "True Value",
+    "Lumber Liquidators",
+    "84 Lumber",
+    "Total Wine|total wine and more",
+    "BevMo",
+    "GNC",
+    "Vitamin Shoppe",
+    "Sally Beauty",
+    "Yankee Candle",
+    "Things Remembered",
+    "Brookstone",
+    "Sharper Image",
+    "Spencer Gifts",
+    "Journeys",
+    "Torrid",
+    "Lane Bryant",
+    "Ann Taylor",
+    "Express",
+    "The Limited",
+    "Charlotte Russe",
+    "Wet Seal",
+    "Rue21",
+    "Men's Wearhouse",
+    "Brooks Brothers",
+    "Jos. A. Bank",
+    "Kay Jewelers|kay",
+    "Zales",
+    "Jared",
+    "The RealReal",
+    "Tiffany|tiffany & co",
+    "Restoration Hardware|rh",
+    "Room & Board",
+    "Container Store",
+    "Rooms To Go",
+    "Mattress Firm",
+    "Raymour & Flanigan",
+    "Conn's",
+    "hhgregg",
+    "P.C. Richard",
+    "Service Merchandise",
+    "Bon-Ton",
+    "Von Maur",
+    "Boscov's",
+    "Simons",
+    "Longo's",
+    "Fortinos",
+    "Zehrs",
+    "Your Independent Grocer",
+    "Lawtons",
+    "Peavey Mart",
+    "Princess Auto",
+    "SAQ",
+    "LCBO",
+    "Müller",
+    "Toom",
+    "TEDi",
+    "KiK",
+    "Takko",
+    "Ernsting's Family",
+    "Fressnapf",
+    "Deichmann",
+    "Breuninger",
+    "Globetrotter",
+    "Thalia",
+    "Hugendubel",
+    "Butlers",
+    "Boulanger",
+    "Conforama",
+    "Brico Dépôt",
+    "Bricomarché",
+    "Bricorama",
+    "Kiabi",
+    "La Halle",
+    "Etam",
+    "Yves Rocher",
+    "Marionnaud",
+    "Nocibé",
+    "La Redoute",
+    "Cultura",
+    "Truffaut",
+    "Jardiland",
+    "Maisons du Monde",
+    "Gifi",
+    "Grand Frais",
+    "Biocoop",
+    "Naturalia",
+    "Blokker",
+    "Etos",
+    "Gamma",
+    "Praxis",
+    "Karwei",
+    "V&D|vroom en dreesmann",
+    "Xenos",
+    "Zeeman",
+    "Wibra",
+    "Coolblue",
+    "Brico",
+    "Clas Ohlson",
+    "Elgiganten",
+    "Elkjøp",
+    "Vinmonopolet",
+    "Alko",
+    "Stockmann",
+    "Magasin du Nord|magasin",
+    "Søstrene Grene|sostrene grene",
+    "Normal",
+    "Matas",
+    "Lagerhaus",
+    "Åhléns",
+    "Tokmanni",
+    "Verkkokauppa",
+    "Empik",
+    "Stokrotka",
+    "Lewiatan",
+    "Media Expert",
+    "Alza",
+    "Datart",
+    "Worten",
+    "Minipreço",
+    "Consum",
+    "Caprabo",
+    "Bonpreu",
+    "Alcampo",
+    "Ahorramas",
+    "Alimerka",
+    "Primaprix",
+    "Druni",
+    "Tezenis",
+    "OVS",
+    "Upim",
+    "Pam",
+    "Iper",
+    "Bennet",
+    "Unieuro",
+    "Euronics",
+    "Tigotà",
+    "Kotsovolos",
+    "A101",
+    "Şok|sok market",
+    "CarrefourSA",
+    "Teknosa",
+    "LC Waikiki",
+    "M.Video",
+    "Detsky Mir",
+    "Eldorado",
+    "O'Key",
+    "Wildberries",
+    "Ozon",
+    "Rozetka",
+    "Best & Less",
+    "The Reject Shop",
+    "Spotlight",
+    "Supercheap Auto",
+    "Repco",
+    "Dymocks",
+    "Smiggle",
+    "Noel Leeming",
+    "Briscoes",
+    "Four Square",
+    "Kathmandu",
+    "Shoppers Stop",
+    "Pantaloons",
+    "Westside",
+    "Lifestyle",
+    "Max Fashion",
+    "Vishal Mega Mart",
+    "Star Bazaar",
+    "Nature's Basket",
+    "Reliance Digital",
+    "Vijay Sales",
+    "Zudio",
+    "Blinkit",
+    "BigBasket",
+    "Flipkart",
+    "Guardian",
+    "Daimaru",
+    "Tokyu Hands|hands",
+    "Loft",
+    "Yodobashi Camera|yodobashi",
+    "Yamada Denki",
+    "Matsumoto Kiyoshi",
+    "Welcia",
+    "Summit",
+    "York Benimaru",
+    "GS25",
+    "CU",
+    "Hyundai Department Store",
+    "Lotte Department Store",
+    "JD.com",
+    "PX Mart",
+    "Robinson Department Store|robinson",
+    "Central",
+    "Ramayana",
+    "Matahari",
+    "Transmart",
+    "Mercury Drug",
+    "Bách Hóa Xanh",
+    "WinMart|vinmart",
+    "Truworths",
+    "Foschini",
+    "Ackermans",
+    "Massmart",
+    "Builders Warehouse",
+    "Food Lover's Market",
+    "Quickmart",
+    "Choppies",
+    "Ripley",
+    "Tottus",
+    "Ara",
+    "Oechsle",
+    "Renner",
+    "Riachuelo",
+    "Marisa",
+    "Atacadão",
+    "Farmatodo",
+    "Suburbia",
+    "Sanborns",
+    "La Comer",
+    "Danube",
+    "Tamimi",
+    "Al Othaim|othaim",
+    "Choithrams",
+    "Seoudi",
+    "Hyper One",
+    "Yochananof",
+    "Fox Home",
+    "Bonmarché",
+    "KIKO Milano|kiko",
+    "Pick 'n Save",
+    "Mariano's",
+    "Randalls",
+    "Carrs",
+    "END.|end clothing"
+  ],
+  "ambiguous": [
+    {
+      "text": "giant",
+      "answers": ["giant-food", "giant-eagle", "giant-hypermarket"]
+    },
+    {
+      "text": "smiths",
+      "answers": ["whsmith", "smith-s-food-and-drug"]
+    },
+    {
+      "text": "penneys",
+      "answers": ["jcpenney", "primark"]
+    },
+    {
+      "text": "superstore",
+      "answers": ["real-canadian-superstore", "asda"]
+    }
+  ],
+  "notes": "Open list. Includes closed, renamed and online chains. Jackpot fact: https://en.wikipedia.org/wiki/Piggly_Wiggly and https://www.actionnews5.com/2025/09/06/this-day-history-piggly-wiggly-opens-1916-revolutionizing-grocery-shopping/. Bare \"giant\", \"smiths\" and \"penneys\" ask, as several chains use them. Couche-Tard is listed because it is also a shop name in Quebec. NEAR_NEIGHBOURS warnings are distinct real chains."
+}

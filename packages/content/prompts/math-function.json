@@ -1,0 +1,978 @@
+{
+  "id": "math-function",
+  "slot": 7,
+  "text": "Name a mathematical function.",
+  "label": "Mathematical function",
+  "category": "Mathematics",
+  "scope": "Named functions and kinds of function, not operations like addition. \"Function\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": ["function", "functions"]
+  },
+  "sources": [
+    "https://reference.wolfram.com/language/guide/SpecialFunctions.html",
+    "https://reference.wolfram.com/language/guide/ElementaryFunctions.html",
+    "https://en.wikipedia.org/wiki/Thomae%27s_function"
+  ],
+  "answers": [
+    {
+      "display": "Sine",
+      "aliases": ["sin", "sin x", "sine wave"],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "Cosine",
+      "aliases": ["cos", "cosign", "cos x"],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "Tangent",
+      "aliases": ["tan", "tan x"],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "Logarithm",
+      "aliases": ["log", "log x", "logarithmic", "logs"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Exponential",
+      "aliases": [
+        "a^x",
+        "2^x",
+        "exponential growth",
+        "exponential decay",
+        "exp",
+        "e^x",
+        "e to the x",
+        "exp x",
+        "natural exponential",
+        "exponent",
+        "10^x",
+        "growth",
+        "decay"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Linear function",
+      "aliases": ["linear", "linear equation", "straight line", "y=mx+b", "y=mx+c", "first degree"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Quadratic function",
+      "aliases": [
+        "quadratic",
+        "quadratic equation",
+        "x^2",
+        "x squared",
+        "square",
+        "squaring",
+        "parabola",
+        "parabolic",
+        "second degree",
+        "squared",
+        "x²"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Gamma function",
+      "aliases": ["gamma", "euler gamma"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Riemann zeta function",
+      "aliases": ["zeta", "riemann zeta", "riemann"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Factorial",
+      "aliases": ["n!", "n factorial", "factorials", "x factorial"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Square root",
+      "aliases": ["sqrt", "root", "root x", "root function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Absolute value",
+      "aliases": ["abs", "modulus", "abs value", "mod x"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polynomial",
+      "aliases": ["polynomial function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Natural logarithm",
+      "aliases": ["ln", "ln x", "natural log", "log base e"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cubic function",
+      "aliases": ["cubic", "cubic equation", "x^3", "x cubed", "cube", "cubing", "third degree", "cubed"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hyperbolic sine",
+      "aliases": ["sinh", "sinh x", "hyperbolic sin"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Hyperbolic cosine",
+      "aliases": ["cosh", "cosh x", "hyperbolic cos"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Hyperbolic tangent",
+      "aliases": ["tanh", "tanh x", "hyperbolic tan"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Secant",
+      "aliases": ["sec", "sec x"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Cosecant",
+      "aliases": ["csc", "cosec", "csc x"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Cotangent",
+      "aliases": ["cot", "cotan", "cot x"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Arcsine",
+      "aliases": ["arcsin", "inverse sine", "asin", "sin inverse", "inverse sin", "sin^-1"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Arccosine",
+      "aliases": ["arccos", "inverse cosine", "acos", "cos inverse", "inverse cos", "cos^-1"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Arctangent",
+      "aliases": ["arctan", "inverse tangent", "atan", "tan inverse", "inverse tan", "tan^-1"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Constant function",
+      "aliases": ["constant"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Identity function",
+      "aliases": ["identity", "y=x", "f(x)=x"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Inverse function",
+      "aliases": ["inverse", "inverse of a function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trigonometric function",
+      "aliases": ["trig", "trigonometric", "circular function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Step function",
+      "aliases": ["step", "staircase function", "piecewise constant"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Heaviside step function",
+      "aliases": ["heaviside", "unit step"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dirac delta",
+      "aliases": ["dirac", "delta", "delta function", "impulse", "unit impulse", "dirac delta function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sigmoid",
+      "aliases": ["sigmoid function", "s curve"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Logistic function",
+      "aliases": ["logistic", "logistic curve", "expit", "inverse logit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Floor function",
+      "aliases": ["floor", "greatest integer", "integer part", "round down"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ceiling function",
+      "aliases": ["ceiling", "ceil", "least integer", "round up"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Power function",
+      "aliases": ["power", "x^n", "monomial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rational function",
+      "aliases": ["rational", "ratio of polynomials"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Piecewise function",
+      "aliases": ["piecewise", "piecewise linear"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reciprocal function",
+      "aliases": ["reciprocal", "1/x", "one over x", "multiplicative inverse", "hyperbola"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Even function",
+      "aliases": ["even"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Odd function",
+      "aliases": ["odd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Periodic function",
+      "aliases": ["periodic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Continuous function",
+      "aliases": ["continuous"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maximum",
+      "aliases": ["max", "max function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Minimum",
+      "aliases": ["min", "min function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hyperbolic function",
+      "aliases": ["hyperbolic", "hyperbolic trig"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Gaussian function",
+      "aliases": ["gaussian", "bell curve", "gauss", "normal curve"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sign function",
+      "aliases": ["sign", "signum", "sgn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rectified linear unit",
+      "aliases": ["relu", "ramp", "ramp function", "rectifier", "positive part"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Probability density function",
+      "aliases": ["pdf", "density", "probability density"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cumulative distribution function",
+      "aliases": ["cdf", "distribution function", "cumulative distribution", "cumulative"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Beta function",
+      "aliases": ["beta", "euler beta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Error function",
+      "aliases": ["erf", "gauss error function"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Bessel function",
+      "aliases": ["bessel", "bessel function of the first kind", "bessel j", "cylinder function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dirichlet function",
+      "aliases": ["dirichlet", "indicator of the rationals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Weierstrass function",
+      "aliases": ["weierstrass", "nowhere differentiable function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Euler's totient function",
+      "aliases": ["totient", "phi function", "euler phi", "euler totient", "euler's phi", "phi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lambert W function",
+      "aliases": ["lambert", "lambert w", "product log", "omega function", "product logarithm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Möbius function",
+      "aliases": ["mobius", "moebius", "mu function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prime-counting function",
+      "aliases": ["prime counting", "pi function", "pi(x)", "pi x"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ackermann function",
+      "aliases": ["ackermann"],
+      "tier": "edge"
+    },
+    {
+      "display": "Softmax",
+      "aliases": ["soft max", "normalized exponential", "softmax function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indicator function",
+      "aliases": ["indicator", "characteristic function of a set"],
+      "tier": "edge"
+    },
+    {
+      "display": "Characteristic function",
+      "aliases": ["characteristic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Modulo",
+      "aliases": ["mod", "remainder", "modulo operation", "modular"],
+      "tier": "edge"
+    },
+    {
+      "display": "Logarithmic integral",
+      "aliases": ["li", "log integral", "li x"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Green's function",
+      "aliases": ["green", "greens function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Legendre polynomial",
+      "aliases": ["legendre", "legendre polynomials", "legendre function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hermite polynomial",
+      "aliases": ["hermite", "hermite polynomials", "hermite function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chebyshev polynomial",
+      "aliases": ["chebyshev", "chebyshev polynomials", "chebyshev function of the first kind"],
+      "tier": "edge"
+    },
+    {
+      "display": "Laguerre polynomial",
+      "aliases": ["laguerre", "laguerre polynomials", "laguerre function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hypergeometric function",
+      "aliases": ["hypergeometric", "gauss hypergeometric", "2f1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Airy function",
+      "aliases": ["airy", "airy ai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Digamma function",
+      "aliases": ["digamma", "psi function", "psi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Logit",
+      "aliases": ["logit function", "log odds"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Softplus",
+      "aliases": ["soft plus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cube root",
+      "aliases": ["cbrt", "cubic root"],
+      "tier": "edge"
+    },
+    {
+      "display": "Common logarithm",
+      "aliases": ["log10", "log base 10", "base 10 log"],
+      "tier": "edge"
+    },
+    {
+      "display": "Binary logarithm",
+      "aliases": ["log2", "log base 2", "base 2 log", "lg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sinc function",
+      "aliases": ["sinc", "cardinal sine", "sinc function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wave function",
+      "aliases": ["wavefunction", "wave"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moment-generating function",
+      "aliases": ["mgf", "moment generating"],
+      "tier": "edge"
+    },
+    {
+      "display": "Generating function",
+      "aliases": ["generating", "ordinary generating function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Likelihood function",
+      "aliases": ["likelihood"],
+      "tier": "edge"
+    },
+    {
+      "display": "Objective function",
+      "aliases": ["objective", "cost function", "loss function", "loss", "cost"],
+      "tier": "edge"
+    },
+    {
+      "display": "Utility function",
+      "aliases": ["utility"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hash function",
+      "aliases": ["hash"],
+      "tier": "edge"
+    },
+    {
+      "display": "Injective function",
+      "aliases": ["injective", "injection", "one to one", "one-to-one"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Surjective function",
+      "aliases": ["surjective", "surjection", "onto"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Bijective function",
+      "aliases": ["bijective", "bijection", "one-to-one correspondence"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Implicit function",
+      "aliases": ["implicit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Convex function",
+      "aliases": ["convex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Concave function",
+      "aliases": ["concave"],
+      "tier": "edge"
+    },
+    {
+      "display": "Increasing function",
+      "aliases": ["increasing", "strictly increasing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Decreasing function",
+      "aliases": ["decreasing", "strictly decreasing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monotonic function",
+      "aliases": ["monotonic", "monotone"],
+      "tier": "edge"
+    },
+    {
+      "display": "Differentiable function",
+      "aliases": ["differentiable", "smooth"],
+      "tier": "edge"
+    },
+    {
+      "display": "Composite function",
+      "aliases": ["composite", "composition", "composed function", "function of a function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Recursive function",
+      "aliases": ["recursive"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quartic function",
+      "aliases": ["quartic", "x^4", "fourth degree", "biquadratic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elliptic function",
+      "aliases": ["elliptic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Divisor function",
+      "aliases": ["divisor", "sigma function", "sum of divisors", "number of divisors"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cantor function",
+      "aliases": ["cantor", "devil's staircase", "devils staircase", "cantor lebesgue"],
+      "tier": "edge"
+    },
+    {
+      "display": "Partition function",
+      "aliases": ["partition", "partitions of n"],
+      "tier": "edge"
+    },
+    {
+      "display": "Greatest common divisor",
+      "aliases": ["gcd", "hcf", "highest common factor", "greatest common factor", "gcf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Least common multiple",
+      "aliases": ["lcm", "lowest common multiple"],
+      "tier": "edge"
+    },
+    {
+      "display": "Binomial coefficient",
+      "aliases": ["n choose k", "choose", "combination", "combinations", "ncr", "binomial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boolean function",
+      "aliases": ["boolean", "logic function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dirichlet eta function",
+      "aliases": ["eta", "alternating zeta", "dirichlet eta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Busy beaver function",
+      "aliases": ["busy beaver"],
+      "tier": "edge"
+    },
+    {
+      "display": "Many-to-one function",
+      "aliases": ["many to one"],
+      "tier": "edge"
+    },
+    {
+      "display": "Normal CDF",
+      "aliases": [
+        "normal cumulative distribution",
+        "cumulative normal",
+        "standard normal cdf",
+        "normal distribution function"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Explicit function",
+      "aliases": ["explicit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Discontinuous function",
+      "aliases": ["discontinuous"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nonlinear function",
+      "aliases": ["nonlinear", "non linear"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inverse trigonometric function",
+      "aliases": ["inverse trig", "inverse trigonometric", "arc function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Activation function",
+      "aliases": ["activation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Payoff function",
+      "aliases": ["payoff"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kernel function",
+      "aliases": ["kernel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Distance function",
+      "aliases": ["distance", "metric"],
+      "tier": "edge"
+    },
+    {
+      "display": "Complex function",
+      "aliases": ["complex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Real-valued function",
+      "aliases": ["real function", "real valued", "real"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thomae's function",
+      "aliases": [
+        "thomae",
+        "popcorn",
+        "popcorn function",
+        "raindrop function",
+        "raindrop",
+        "stars over babylon",
+        "riemann's popcorn function"
+      ],
+      "tier": "fattail",
+      "fact": "Its dots look like popping corn, and it is continuous at every irrational number but at no rational one."
+    },
+    {
+      "display": "Complementary error function",
+      "aliases": ["erfc", "complementary error"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Imaginary error function",
+      "aliases": ["erfi", "imaginary error"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Inverse error function",
+      "aliases": ["erfinv", "inverse erf"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Haversine",
+      "aliases": ["hav", "hav x", "haversine function"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Versine",
+      "aliases": ["versin", "vers", "versed sine"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Coversine",
+      "aliases": ["coversin", "coversed sine"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Exsecant",
+      "aliases": ["exsec", "external secant"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Hyperbolic secant",
+      "aliases": ["sech", "sech x", "hyperbolic sec"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Hyperbolic cosecant",
+      "aliases": ["csch", "cosech", "hyperbolic csc", "hyperbolic cosec"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Hyperbolic cotangent",
+      "aliases": ["coth", "coth x", "hyperbolic cot"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Inverse hyperbolic sine",
+      "aliases": ["arsinh", "arcsinh", "asinh"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Inverse hyperbolic cosine",
+      "aliases": ["arcosh", "arccosh", "acosh"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Inverse hyperbolic tangent",
+      "aliases": ["artanh", "arctanh", "atanh"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Arcsecant",
+      "aliases": ["arcsec", "inverse secant", "asec"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Arccosecant",
+      "aliases": ["arccsc", "arccosec", "inverse cosecant", "acsc"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Arccotangent",
+      "aliases": ["arccot", "inverse cotangent", "acot"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Dilogarithm",
+      "aliases": ["dilog", "spence", "spence's function"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Neumann function",
+      "aliases": ["neumann", "bessel function of the second kind", "weber function", "bessel y"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Hankel function",
+      "aliases": ["hankel", "bessel function of the third kind"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Multiplicative function",
+      "aliases": ["multiplicative"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Additive function",
+      "aliases": ["additive"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Integrable function",
+      "aliases": ["integrable"],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Two-argument arctangent|atan2|arctan2",
+    "Gudermannian function|gudermannian|gd",
+    "Exponential integral|ei|ei x",
+    "Trigonometric integral|sine integral|cosine integral|si|si x|trigonometric integrals",
+    "Fresnel integral|fresnel|fresnel function|fresnel integrals",
+    "Dawson function|dawson|dawson integral|dawson's integral",
+    "Voigt function|voigt|voigt profile",
+    "Trigamma function|trigamma",
+    "Polygamma function|polygamma",
+    "Incomplete gamma function|incomplete gamma|upper incomplete gamma|lower incomplete gamma|regularized gamma",
+    "Log-gamma function|log gamma|gammaln|lgamma",
+    "Incomplete beta function|incomplete beta|regularized incomplete beta",
+    "Barnes G-function|barnes|barnes g|g function",
+    "Double factorial|semifactorial",
+    "Superfactorial|super factorial",
+    "Subfactorial|derangement function|derangements",
+    "Primorial|primorial function",
+    "Falling factorial",
+    "Hyperfactorial|hyper factorial",
+    "Hurwitz zeta function|hurwitz|hurwitz zeta",
+    "Riemann xi function|xi|riemann xi",
+    "Polylogarithm|polylog|li_s",
+    "Lerch transcendent|lerch|lerch phi",
+    "Dirichlet beta function|dirichlet beta|catalan beta",
+    "Dirichlet L-function|l-function|dirichlet l",
+    "Dedekind zeta function|dedekind zeta",
+    "Dedekind eta function|dedekind eta|dedekind",
+    "Riemann-Siegel theta function|riemann siegel|riemann siegel z|riemann siegel theta",
+    "Theta function|theta|jacobi theta|elliptic theta",
+    "Weierstrass elliptic function|weierstrass p|weierstrass elliptic",
+    "Jacobi elliptic function|jacobi elliptic|jacobi|sn",
+    "Lemniscate elliptic function|lemniscate function|lemniscate sine",
+    "Elliptic integral|complete elliptic integral|elliptic integral of the first kind",
+    "Modular lambda function|modular lambda",
+    "j-invariant|klein j|j function|klein's j invariant",
+    "Modular form|modular forms|modular function",
+    "Automorphic function|automorphic|automorphic form",
+    "Liouville function|liouville|liouville lambda",
+    "Mertens function|mertens",
+    "Von Mangoldt function|mangoldt|von mangoldt",
+    "Chebyshev function|chebyshev psi|chebyshev theta",
+    "Carmichael function|carmichael|reduced totient",
+    "Jordan's totient function|jordan totient|jordan's totient",
+    "Dedekind psi function|dedekind psi",
+    "Kronecker delta|kronecker",
+    "Prime omega function|number of prime factors|prime omega",
+    "Radical of an integer|radical|rad",
+    "Modified Bessel function|modified bessel|bessel i|bessel k",
+    "Spherical Bessel function|spherical bessel",
+    "Kelvin function|kelvin|ber|bei",
+    "Struve function|struve",
+    "Scorer's function|scorer",
+    "Mathieu function|mathieu",
+    "Parabolic cylinder function|parabolic cylinder",
+    "Whittaker function|whittaker",
+    "Confluent hypergeometric function|kummer|kummer's function|confluent hypergeometric|tricomi",
+    "Generalized hypergeometric function|generalised hypergeometric|generalized hypergeometric|pfq",
+    "Meijer G-function|meijer|meijer g",
+    "Fox H-function|fox h",
+    "Appell function|appell|appell series",
+    "Heun function|heun",
+    "Mittag-Leffler function|mittag leffler",
+    "Coulomb wave function|coulomb wave|coulomb",
+    "Spherical harmonics|spherical harmonic",
+    "Associated Legendre function|associated legendre|associated legendre polynomial",
+    "Gegenbauer polynomial|gegenbauer|ultraspherical polynomial",
+    "Jacobi polynomial|jacobi polynomials",
+    "Bernoulli polynomial|bernoulli polynomials",
+    "Zernike polynomial|zernike|zernike polynomials",
+    "Bernstein polynomial|bernstein|bernstein polynomials",
+    "Minkowski question mark function|question mark function|minkowski|question mark",
+    "Takagi function|takagi|blancmange|blancmange function|blancmange curve",
+    "Conway base 13 function|conway base 13|base 13|base 13 function",
+    "Smooth step|smoothstep",
+    "Triangle wave|triangle function|triangular function|tent function|hat function",
+    "Square wave|square wave function",
+    "Sawtooth wave|sawtooth|sawtooth function",
+    "Rectangular function|rectangle function|rect|boxcar|boxcar function|pulse function",
+    "Dirac comb|sha function|shah function|impulse train",
+    "Fractional part|frac|fractional part function",
+    "Nearest integer function|round|rounding|nint",
+    "Tetration|tetration function|power tower",
+    "Collatz function|collatz",
+    "Sum-of-digits function|digit sum|sum of digits",
+    "Ackermann inverse|inverse ackermann",
+    "McCarthy 91 function|mccarthy 91",
+    "Bump function|bump|test function",
+    "Mollifier|mollifier function",
+    "Window function|window|hann function",
+    "Radial basis function|rbf|radial basis",
+    "Gompertz function|gompertz|gompertz curve",
+    "Lorentzian function|lorentzian|lorentz function",
+    "Brillouin function|brillouin",
+    "Langevin function|langevin",
+    "Hill function|hill",
+    "Rosenbrock function|rosenbrock|banana function|rosenbrock banana",
+    "Rastrigin function|rastrigin",
+    "Himmelblau's function|himmelblau",
+    "Lyapunov function|lyapunov",
+    "Hamiltonian|hamiltonian function",
+    "Lagrangian|lagrangian function",
+    "Transfer function|transfer",
+    "Autocorrelation function|autocorrelation|acf",
+    "Survival function|survival|reliability function",
+    "Hazard function|hazard|hazard rate",
+    "Quantile function|quantile|inverse cdf|percent point function|ppf",
+    "Probability mass function|pmf|probability mass",
+    "Probit|probit function",
+    "Copula|copula function",
+    "Holomorphic function|holomorphic|analytic|analytic function|complex differentiable",
+    "Meromorphic function|meromorphic",
+    "Entire function|entire",
+    "Harmonic function|harmonic",
+    "Homogeneous function|homogeneous",
+    "Transcendental function|transcendental",
+    "Algebraic function|algebraic",
+    "Affine function|affine",
+    "Lipschitz function|lipschitz|lipschitz continuous",
+    "Measurable function|measurable",
+    "Bounded function|bounded",
+    "Vector-valued function|vector valued|vector function",
+    "Parametric function|parametric",
+    "Multivariable function|multivariate function|multivariable",
+    "Quintic function|quintic|x^5|fifth degree",
+    "Spline|spline function|cubic spline|b-spline",
+    "Walsh function|walsh",
+    "Haar wavelet|haar|haar function|wavelet",
+    "Volterra's function|volterra",
+    "Norm|norm function|euclidean norm|vector norm",
+    "Determinant|det|determinant function",
+    "Swish function|swish|silu",
+    "Synchrotron function|synchrotron",
+    "Debye function|debye",
+    "Clausen function|clausen",
+    "Anger function|anger",
+    "Owen's T function|owen's t|owen t",
+    "Marcum Q-function|marcum q|marcum",
+    "Q-function|q function",
+    "Buchstab function|buchstab",
+    "Dickman function|dickman|dickman de bruijn",
+    "Bring radical|ultraradical",
+    "Leaky ReLU|leaky rectified linear unit|parametric relu",
+    "GELU|gaussian error linear unit",
+    "Exponential linear unit|elu|selu",
+    "LogSumExp|log sum exp|smooth maximum",
+    "Ramanujan tau function|ramanujan tau|tau",
+    "Ramanujan theta function|ramanujan theta",
+    "Symmetric function|symmetric",
+    "Arithmetic function|arithmetic|number theoretic function",
+    "Multivalued function|multivalued|multi valued",
+    "Potential function|potential",
+    "Weight function|weight|weighting function",
+    "Penalty function|penalty",
+    "Production function|cobb douglas",
+    "Sextic function|sextic|x^6|sixth degree",
+    "Möbius transformation|mobius transformation|linear fractional transformation",
+    "Huber loss|huber",
+    "Hinge loss|hinge",
+    "Subharmonic function|subharmonic",
+    "Submodular function|submodular",
+    "Quasiconvex function|quasiconvex",
+    "Schwartz function|schwartz",
+    "Simple function",
+    "Elementary function|elementary",
+    "Special function|special",
+    "Legendre chi function|legendre chi",
+    "Strictly monotonic function|strictly monotonic",
+    "Rising factorial|pochhammer|pochhammer symbol"
+  ],
+  "ambiguous": [],
+  "notes": "Names the check reports as a typo apart are different real answers; an exact spelling always wins and a typo is only offered, so they are fine. Special functions taken from the Wolfram guide, the rest from school and university courses. Kinds of function (linear, even, continuous) count because beginners say them. Curves, operators (derivative, integral) and spreadsheet functions such as SUM or VLOOKUP are left out. Look-alike pairs (sinh and sin, erf and erfc) are different functions and have fuzzy matching off. Fat Tail sources: https://en.wikipedia.org/wiki/Thomae%27s_function and https://arxiv.org/html/2510.20832v1"
+}

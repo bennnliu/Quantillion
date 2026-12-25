@@ -1,0 +1,250 @@
+{
+  "id": "us-president",
+  "slot": 5,
+  "text": "Name a US president.",
+  "label": "US president",
+  "category": "People",
+  "scope": "Anyone who has served as US president. For a shared surname, add a first name or initial.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 45,
+  "strip": {
+    "prefix": [],
+    "suffix": []
+  },
+  "sources": ["https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States"],
+  "answers": [
+    {
+      "display": "George Washington",
+      "aliases": ["washington"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Abraham Lincoln",
+      "aliases": ["lincoln", "abe lincoln", "honest abe", "abe"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Donald Trump",
+      "aliases": ["trump", "donald j trump", "donald john trump", "the donald", "djt"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Barack Obama",
+      "aliases": ["obama", "barack hussein obama", "barack"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Joe Biden",
+      "aliases": ["biden", "joseph biden", "joseph r biden"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Thomas Jefferson",
+      "aliases": ["jefferson"],
+      "tier": "consensus"
+    },
+    {
+      "display": "John F. Kennedy",
+      "aliases": ["kennedy", "jfk", "john kennedy", "jack kennedy", "john fitzgerald kennedy", "j f kennedy"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Theodore Roosevelt",
+      "aliases": ["teddy roosevelt", "teddy", "theodore", "t r", "teddy r"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Franklin D. Roosevelt",
+      "aliases": ["fdr", "franklin roosevelt", "franklin delano roosevelt", "f d roosevelt"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Ronald Reagan",
+      "aliases": ["reagan", "ronnie reagan"],
+      "tier": "crowded"
+    },
+    {
+      "display": "George W. Bush",
+      "aliases": [
+        "george bush jr",
+        "bush jr",
+        "george walker bush",
+        "dubya",
+        "bush 43",
+        "bush junior",
+        "george bush junior",
+        "w bush",
+        "gwb",
+        "bush the younger"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "John Adams",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bill Clinton",
+      "aliases": ["clinton", "william clinton", "william jefferson clinton", "slick willie", "bubba"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Richard Nixon",
+      "aliases": ["nixon", "dick nixon", "richard milhous nixon", "tricky dick"],
+      "tier": "offindex"
+    },
+    {
+      "display": "George H. W. Bush",
+      "aliases": [
+        "george bush sr",
+        "bush sr",
+        "george herbert walker bush",
+        "bush 41",
+        "bush senior",
+        "george bush senior",
+        "hw bush",
+        "ghwb",
+        "bush the elder"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dwight D. Eisenhower",
+      "aliases": ["eisenhower", "ike", "dwight eisenhower", "general eisenhower"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jimmy Carter",
+      "aliases": ["carter", "james carter"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Harry S. Truman",
+      "aliases": ["truman", "harry truman"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ulysses S. Grant",
+      "aliases": ["grant", "ulysses grant", "general grant"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Andrew Jackson",
+      "aliases": ["jackson", "old hickory"],
+      "tier": "offindex"
+    },
+    {
+      "display": "James Madison",
+      "aliases": ["madison"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gerald Ford",
+      "aliases": ["ford", "gerry ford"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Woodrow Wilson",
+      "aliases": ["wilson", "thomas woodrow wilson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zachary Taylor",
+      "aliases": ["taylor", "old rough and ready"],
+      "tier": "offindex"
+    },
+    {
+      "display": "James Monroe",
+      "aliases": ["monroe"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rutherford B. Hayes",
+      "aliases": ["hayes", "rutherford hayes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Herbert Hoover",
+      "aliases": ["hoover"],
+      "tier": "edge"
+    },
+    {
+      "display": "John Quincy Adams",
+      "aliases": ["jq adams", "quincy adams", "jqa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lyndon B. Johnson",
+      "aliases": ["lbj", "lyndon johnson", "lyndon baines johnson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Calvin Coolidge",
+      "aliases": ["coolidge", "silent cal"],
+      "tier": "edge"
+    },
+    {
+      "display": "William Howard Taft",
+      "aliases": ["taft", "william taft"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grover Cleveland",
+      "aliases": ["cleveland", "stephen grover cleveland"],
+      "tier": "edge"
+    },
+    {
+      "display": "James Garfield",
+      "aliases": ["garfield", "james a garfield", "james abram garfield", "president garfield"],
+      "tier": "fattail",
+      "fact": "In 1876, while still a congressman, he published his own proof of the Pythagorean theorem."
+    },
+    {
+      "display": "Andrew Johnson"
+    },
+    {
+      "display": "William McKinley",
+      "aliases": ["mckinley"]
+    }
+  ],
+  "tail": [
+    "Benjamin Harrison",
+    "William Henry Harrison|william harrison|tippecanoe",
+    "John Tyler|tyler",
+    "James K. Polk|polk|james polk",
+    "Millard Fillmore|fillmore",
+    "Franklin Pierce|pierce",
+    "Martin Van Buren|van buren",
+    "James Buchanan|buchanan",
+    "Chester A. Arthur|chester arthur|arthur",
+    "Warren G. Harding|harding|warren harding"
+  ],
+  "ambiguous": [
+    {
+      "text": "Adams",
+      "answers": ["john-adams", "john-quincy-adams"]
+    },
+    {
+      "text": "Johnson",
+      "answers": ["lyndon-b-johnson", "andrew-johnson"]
+    },
+    {
+      "text": "Bush",
+      "answers": ["george-w-bush", "george-h-w-bush"]
+    },
+    {
+      "text": "George Bush",
+      "answers": ["george-w-bush", "george-h-w-bush"]
+    },
+    {
+      "text": "Roosevelt",
+      "answers": ["franklin-d-roosevelt", "theodore-roosevelt"]
+    },
+    {
+      "text": "Harrison",
+      "answers": ["benjamin-harrison", "william-henry-harrison"]
+    }
+  ],
+  "notes": "Checked against the 47 presidencies and 45 people on the list page. Ford, Wilson, Taylor and Hayes sit in Off-Index so that the surname alone can score. The near-neighbour warning on the two Bushes is fine: both are right answers and bare forms ask which. The Off-Index band warning is fine: with 45 household-level names most are well known. Fat tail sources: https://www.scientificamerican.com/blog/observations/presidential-pythagorean-proof/ and https://en.wikipedia.org/wiki/Garfield%27s_proof_of_the_Pythagorean_theorem ."
+}

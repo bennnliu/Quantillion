@@ -1,0 +1,1046 @@
+{
+  "id": "private-equity-firm",
+  "slot": 2,
+  "text": "Name a private equity firm.",
+  "label": "Private equity firm",
+  "category": "Buy side",
+  "scope": "Firms that run buyout, growth, private debt or secondaries funds. Firms, not founders.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 120,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "capital",
+      "partners",
+      "capital partners",
+      "group",
+      "management",
+      "equity",
+      "private equity",
+      "equity partners",
+      "capital management",
+      "holdings",
+      "investments",
+      "{legal}"
+    ]
+  },
+  "sources": [
+    "https://www.privateequityinternational.com/private-equity/content_types/pei-300/",
+    "https://www.private-banking-magazin.de/pei-300-kkr-blackstone-eqt-private-equity-355-billionen-dollar-das/?page=9",
+    "https://altss.com/rankings/largest-private-equity-firms"
+  ],
+  "answers": [
+    {
+      "display": "Blackstone",
+      "aliases": ["black stone", "blackstone group"],
+      "tier": "consensus"
+    },
+    {
+      "display": "KKR",
+      "aliases": ["kohlberg kravis roberts", "kohlberg kravis"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Carlyle",
+      "aliases": ["carlyle group"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bain Capital",
+      "aliases": ["bain", "bain capital private equity"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Apollo",
+      "aliases": ["apollo global management", "apollo global"],
+      "tier": "consensus"
+    },
+    {
+      "display": "TPG",
+      "aliases": ["texas pacific group", "tpg capital", "tpg growth"],
+      "tier": "crowded"
+    },
+    {
+      "display": "EQT",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Cerberus",
+      "aliases": ["cerberus capital management"],
+      "tier": "crowded"
+    },
+    {
+      "display": "3G Capital",
+      "aliases": ["3g"],
+      "tier": "crowded"
+    },
+    {
+      "display": "CVC",
+      "aliases": ["cvc capital partners"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Advent International",
+      "aliases": ["advent"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Warburg Pincus",
+      "aliases": ["warburg"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Thoma Bravo",
+      "aliases": ["thomabravo", "thoma"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vista Equity Partners",
+      "aliases": ["vista"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Silver Lake",
+      "aliases": ["silverlake"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Permira",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Brookfield",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Ares Management",
+      "aliases": ["ares"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Apax",
+      "aliases": ["apax partners"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Blue Owl",
+      "aliases": ["blue owl capital"],
+      "tier": "offindex"
+    },
+    {
+      "display": "General Atlantic",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Hellman & Friedman",
+      "aliases": ["hellman and friedman", "h&f", "hellman", "hellman friedman"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BlackRock",
+      "aliases": ["hps", "hps investment partners"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Goldman Sachs",
+      "aliases": ["goldman", "goldman sachs alternatives"],
+      "tier": "offindex"
+    },
+    {
+      "display": "KPS Capital",
+      "aliases": ["kps"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sycamore Partners",
+      "aliases": ["sycamore"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SoftBank",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "3i",
+      "aliases": ["three i"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Leonard Green",
+      "aliases": ["leonard green and partners", "lgp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cinven",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Ardian",
+      "tier": "offindex",
+      "aliases": ["axa private equity"]
+    },
+    {
+      "display": "Insight Partners",
+      "aliases": ["insight"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oaktree",
+      "aliases": ["oaktree capital"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Thomas H. Lee",
+      "aliases": ["thl", "thomas h lee partners", "thl partners"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Clayton Dubilier & Rice",
+      "aliases": ["cd&r", "cdr", "clayton dubilier and rice", "clayton dubilier"],
+      "tier": "edge"
+    },
+    {
+      "display": "BC Partners",
+      "tier": "edge",
+      "aliases": ["bc"]
+    },
+    {
+      "display": "PAI Partners",
+      "aliases": ["pai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bridgepoint",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Partners Group",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Francisco Partners",
+      "aliases": ["francisco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Welsh Carson",
+      "aliases": ["welsh carson anderson and stowe", "wcas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Providence Equity",
+      "aliases": ["providence"],
+      "tier": "edge"
+    },
+    {
+      "display": "Onex",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Summit Partners",
+      "aliases": ["summit"],
+      "tier": "edge"
+    },
+    {
+      "display": "TA Associates",
+      "aliases": ["ta"],
+      "tier": "edge"
+    },
+    {
+      "display": "GTCR",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Madison Dearborn",
+      "aliases": ["mdp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stone Point",
+      "aliases": ["stone point capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "New Mountain Capital",
+      "aliases": ["new mountain"],
+      "tier": "edge"
+    },
+    {
+      "display": "Genstar",
+      "aliases": ["genstar capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "L Catterton",
+      "aliases": ["catterton", "lcatterton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Roark Capital",
+      "aliases": ["roark"],
+      "tier": "edge"
+    },
+    {
+      "display": "Veritas Capital",
+      "aliases": ["veritas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Platinum Equity",
+      "aliases": ["platinum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Golden Gate Capital",
+      "aliases": ["golden gate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sun Capital",
+      "aliases": ["sun capital partners"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lone Star",
+      "aliases": ["lone star funds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fortress",
+      "aliases": ["fortress investment group"],
+      "tier": "edge"
+    },
+    {
+      "display": "HarbourVest",
+      "aliases": ["harbor vest", "harbourvest partners"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lexington Partners",
+      "aliases": ["lexington"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coller Capital",
+      "aliases": ["coller"],
+      "tier": "edge"
+    },
+    {
+      "display": "AlpInvest",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pantheon",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Hamilton Lane",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "StepStone",
+      "aliases": ["step stone"],
+      "tier": "edge"
+    },
+    {
+      "display": "Neuberger Berman",
+      "aliases": ["neuberger", "nb private equity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nordic Capital",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Triton",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Terra Firma",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Actis",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Hillhouse",
+      "tier": "edge",
+      "aliases": ["hillhouse capital"]
+    },
+    {
+      "display": "PAG",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "MBK Partners",
+      "aliases": ["mbk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Affinity Equity Partners",
+      "aliases": ["affinity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Baring PE Asia",
+      "aliases": ["bpea", "baring private equity asia", "bpea eqt", "baring"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kohlberg & Company",
+      "aliases": ["kohlberg"],
+      "tier": "edge"
+    },
+    {
+      "display": "H.I.G. Capital",
+      "aliases": ["hig", "hig capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clearlake",
+      "aliases": ["clearlake capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Berkshire Partners",
+      "tier": "edge",
+      "aliases": ["berkshire"]
+    },
+    {
+      "display": "Searchlight Capital",
+      "aliases": ["searchlight"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stonepeak",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Global Infrastructure Partners",
+      "aliases": ["gip"],
+      "tier": "edge"
+    },
+    {
+      "display": "I Squared Capital",
+      "aliases": ["i squared"],
+      "tier": "edge"
+    },
+    {
+      "display": "Energy Capital Partners",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Macquarie",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Antin",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Morgan Stanley",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "JPMorgan",
+      "aliases": ["jp morgan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Intermediate Capital Group",
+      "aliases": ["icg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Astorg",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Eurazeo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wendel",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Electra",
+      "aliases": ["electra private equity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tikehau",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Vitruvian",
+      "aliases": ["vitruvian partners"],
+      "tier": "edge"
+    },
+    {
+      "display": "ChrysCapital",
+      "aliases": ["chrys capital", "chryscap"],
+      "tier": "edge"
+    },
+    {
+      "display": "BGH Capital",
+      "aliases": ["bgh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mubadala",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Investcorp",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Abraaj",
+      "aliases": ["abraaj group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Accel-KKR",
+      "aliases": ["accel kkr"],
+      "tier": "edge"
+    },
+    {
+      "display": "CCMP",
+      "aliases": ["ccmp capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Centerbridge",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ripplewood",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "TowerBrook",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "American Securities",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Montagu",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Charterhouse",
+      "aliases": ["charterhouse capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Audax",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Charlesbank",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "One Equity Partners",
+      "aliases": ["one equity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gores Group",
+      "aliases": ["gores"],
+      "tier": "edge"
+    },
+    {
+      "display": "First Reserve",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Riverstone",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Inflexion",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Livingbridge",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Altor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Investindustrial",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sixth Street",
+      "aliases": ["sixth street partners"],
+      "tier": "edge"
+    },
+    {
+      "display": "Golub Capital",
+      "aliases": ["golub"],
+      "tier": "edge"
+    },
+    {
+      "display": "JAB",
+      "aliases": ["jab holding"],
+      "tier": "edge"
+    },
+    {
+      "display": "J.C. Flowers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "RedBird Capital",
+      "aliases": ["redbird"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arctos",
+      "aliases": ["arctos partners"],
+      "tier": "edge"
+    },
+    {
+      "display": "Starwood Capital",
+      "aliases": ["starwood"],
+      "tier": "edge"
+    },
+    {
+      "display": "Colony Capital",
+      "aliases": ["digitalbridge"],
+      "tier": "edge"
+    },
+    {
+      "display": "WL Ross",
+      "aliases": ["wilbur ross"],
+      "tier": "edge"
+    },
+    {
+      "display": "TDR Capital",
+      "aliases": ["tdr"],
+      "tier": "edge"
+    },
+    {
+      "display": "CapVest",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Adams Street Partners",
+      "aliases": ["adams street"],
+      "tier": "edge"
+    },
+    {
+      "display": "Greybull Capital",
+      "aliases": ["greybull"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crescent Capital",
+      "aliases": ["crescent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Advantage Partners",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hg",
+      "aliases": ["hg capital", "hgcapital", "mercury private equity"],
+      "tier": "fattail",
+      "fact": "Its name is the chemical symbol for mercury, a nod to its old life as Mercury Private Equity."
+    }
+  ],
+  "tail": [
+    "ABRY Partners|abry",
+    "Alpine Investors|alpine",
+    "Altaris",
+    "Angeles Equity",
+    "Atlantic Street",
+    "BDT & MSD|bdt|msd partners|bdt and msd",
+    "Blum Capital|blum",
+    "Brentwood Associates|brentwood",
+    "Brera",
+    "Castle Harlan",
+    "CenterOak",
+    "CI Capital",
+    "Comvest",
+    "Cortec",
+    "Crestview|crestview partners",
+    "CIVC",
+    "Diversis",
+    "Endeavour Capital",
+    "FFL|friedman fleischer and lowe",
+    "Flexpoint Ford|flexpoint",
+    "Frazier Healthcare|frazier",
+    "FTV Capital|ftv",
+    "GI Partners",
+    "Great Hill Partners|great hill",
+    "Gridiron",
+    "Highlander Partners",
+    "Huron Capital",
+    "Insignia",
+    "Irving Place Capital|irving place",
+    "J.F. Lehman|jf lehman",
+    "JMI Equity|jmi",
+    "K1|k1 investment management",
+    "Kayne Anderson",
+    "KSL Capital|ksl",
+    "LLR Partners|llr",
+    "Littlejohn",
+    "Mainsail",
+    "MidOcean",
+    "Monomoy",
+    "Morgenthaler",
+    "Nautic",
+    "Norwest",
+    "Oak Hill|oak hill capital",
+    "Palladium",
+    "Parthenon|parthenon capital",
+    "Peak Rock",
+    "Riverside|the riverside company",
+    "Rhône Group|rhone",
+    "Shamrock Capital|shamrock",
+    "Shore Capital",
+    "Spectrum Equity|spectrum",
+    "Sterling Partners",
+    "TSG Consumer|tsg",
+    "Trilantic",
+    "Turn/River|turn river",
+    "Vestar",
+    "VSS|veronis suhler stevenson",
+    "Water Street",
+    "Waud",
+    "Webster Equity",
+    "WindRose",
+    "Wynnchurch",
+    "Yellow Wood",
+    "ZMC",
+    "Thompson Street",
+    "Sentinel Capital|sentinel",
+    "Mason Wells",
+    "Pritzker Private Capital|pritzker",
+    "Ridgemont",
+    "SkyKnight",
+    "Levine Leichtman|llcp",
+    "Gryphon Investors|gryphon",
+    "Freeman Spogli",
+    "Cressey",
+    "Linden|linden capital",
+    "Nexus Capital",
+    "Northleaf",
+    "Novacap",
+    "Birch Hill",
+    "Clairvest",
+    "Imperial Capital",
+    "August Equity",
+    "Bowmark",
+    "Phoenix Equity",
+    "Dunedin",
+    "LDC|lloyds development capital",
+    "Graphite Capital",
+    "Horizon Capital|Lyceum|lyceum capital",
+    "Sovereign Capital",
+    "Rutland Partners",
+    "Endless",
+    "OpCapita",
+    "Mayfair Equity",
+    "Silverfleet",
+    "Argos Wityu|argos",
+    "Seven2|apax france|apax partners france",
+    "Andera",
+    "Naxicap",
+    "Qualium",
+    "Gimv",
+    "Parcom",
+    "Egeria",
+    "Axcel",
+    "Polaris Private Equity",
+    "Adelis",
+    "Segulah",
+    "Ratos",
+    "Vaaka",
+    "Armira",
+    "Quadriga",
+    "Emeram",
+    "Ufenau",
+    "Invision",
+    "Motion Equity",
+    "MCH",
+    "Portobello",
+    "ProA",
+    "Nazca",
+    "Magnum",
+    "L-GAM",
+    "Xenon",
+    "Wise Equity",
+    "21 Invest",
+    "Ambienta",
+    "Doughty Hanson",
+    "Candover",
+    "CDH Investments|cdh",
+    "Primavera|primavera capital",
+    "Forstmann Little|forstmann",
+    "Jordan Company|the jordan company",
+    "Siris|siris capital",
+    "Marlin Equity|marlin",
+    "Kelso|kelso and company",
+    "Aurora Capital|aurora",
+    "AEA Investors|aea",
+    "Court Square",
+    "Olympus Partners|olympus",
+    "Harvest Partners",
+    "Lindsay Goldberg",
+    "Wind Point",
+    "Odyssey Investment Partners|odyssey",
+    "Atlas Holdings|atlas",
+    "One Rock",
+    "Trive",
+    "Arlington Capital",
+    "EnCap",
+    "Quantum Energy Partners",
+    "ArcLight",
+    "IK Partners|ik|industri kapital|ik investment partners|ik investment",
+    "Waterland|waterland pe",
+    "ECI Partners|eci",
+    "Exponent",
+    "Alchemy Partners|alchemy",
+    "Duke Street",
+    "Equistone",
+    "Verdane",
+    "FSN Capital|fsn",
+    "Summa Equity|summa",
+    "Clessidra",
+    "Keensight",
+    "Oakley Capital|oakley",
+    "Deutsche Beteiligungs|dbag",
+    "Capvis",
+    "Mid Europa|mid europa partners",
+    "Abris",
+    "Enterprise Investors",
+    "Kedaara",
+    "Multiples",
+    "True North",
+    "Everstone",
+    "Pacific Equity Partners|pep",
+    "Quadrant",
+    "Allegro",
+    "Anchorage Capital",
+    "Japan Industrial Partners|jip",
+    "Unison Capital",
+    "Longreach",
+    "FountainVest",
+    "Boyu|boyu capital",
+    "DCP|dcp capital",
+    "Hony Capital|hony",
+    "Patria|patria investments",
+    "Vinci Partners",
+    "GP Investments",
+    "Ethos",
+    "Helios|helios investment partners",
+    "Gulf Capital",
+    "FIMI",
+    "Fortissimo",
+    "American Industrial Partners|aip",
+    "American Capital",
+    "Aurelius",
+    "Mutares",
+    "OpenGate Capital|opengate",
+    "Centre Partners",
+    "Trivest",
+    "Castlelake",
+    "Marblegate",
+    "Monarch Alternative Capital|monarch",
+    "Wafra",
+    "Crestline",
+    "Capital Dynamics",
+    "Schroders Capital",
+    "Unigestion",
+    "LBO France",
+    "Sagard",
+    "Bpifrance",
+    "Montefiore Investment|montefiore",
+    "G Square",
+    "Synova",
+    "Apiary Capital|apiary",
+    "Palatine",
+    "NorthEdge",
+    "YFM",
+    "BGF|business growth fund",
+    "Bridges Fund Management|bridges",
+    "Epiris",
+    "Apposite",
+    "CBPE",
+    "Better Capital",
+    "Hilco",
+    "Rcapital",
+    "Stirling Square",
+    "Ergon Capital|ergon|apheon",
+    "Cobepa",
+    "Valedo",
+    "Norvestor",
+    "HitecVision",
+    "CapMan",
+    "Sponsor Capital",
+    "Maj Invest",
+    "Deutsche Private Equity|dpe",
+    "Afinum",
+    "Paragon Partners|paragon",
+    "Halder",
+    "Odewald",
+    "Nord Holding",
+    "NB Renaissance",
+    "Bonomi",
+    "Alto Partners",
+    "F2i",
+    "Fondo Strategico Italiano|fsi",
+    "Corpfin",
+    "Miura",
+    "Sherpa Capital",
+    "Abac",
+    "Explorer Investments",
+    "ARX Equity|arx",
+    "Genesis Capital",
+    "Innova Capital|innova",
+    "Value4Capital",
+    "Turkven",
+    "Actera",
+    "Baring Vostok",
+    "New Horizon",
+    "Citic Capital|trustar|trustar capital",
+    "Ocean Link",
+    "Centurium",
+    "HOPU|hopu investments",
+    "Navis Capital|navis",
+    "Northstar Group|northstar",
+    "Creador",
+    "Saratoga Capital",
+    "WestBridge",
+    "Gaja Capital|gaja",
+    "ICICI Venture",
+    "Jadwa",
+    "Amethis",
+    "Development Partners International|dpi",
+    "Adenia",
+    "Brait",
+    "Southern Cross Group|southern cross",
+    "Victoria Capital Partners",
+    "Linzor",
+    "Nexxus Capital|nexxus",
+    "CHAMP Private Equity|champ",
+    "Archer Capital",
+    "Next Capital",
+    "Mercury Capital",
+    "Five V Capital|five v",
+    "Direct Capital",
+    "Integral",
+    "Polaris Capital",
+    "J-Star",
+    "IMM Private Equity|imm|imm pe",
+    "STIC Investments|stic",
+    "Hahn & Company|hahn",
+    "VIG Partners",
+    "Glenwood",
+    "JKL Partners|jkl",
+    "Kinderhook",
+    "Kainos",
+    "Incline Equity|incline",
+    "Arsenal Capital|arsenal",
+    "Lee Equity",
+    "Lovell Minnick",
+    "Lightyear Capital|lightyear",
+    "Aquiline",
+    "Corsair Capital|corsair",
+    "Reverence Capital",
+    "Warren Equity",
+    "Tailwind Capital",
+    "Solamere",
+    "Staple Street",
+    "Sterling Group",
+    "Industrial Growth Partners",
+    "Sorenson Capital",
+    "Swander Pace",
+    "Wingate Partners",
+    "Hicks Muse|hicks muse tate and furst",
+    "Bruckmann Rosser",
+    "Fenway Partners",
+    "Behrman Capital",
+    "Quad-C",
+    "Harbour Group",
+    "MSouth",
+    "Trinity Hunt",
+    "Tower Arch",
+    "Tritium Partners",
+    "Vance Street",
+    "Vector Capital",
+    "Symphony Technology Group|stg|symphony technology",
+    "Marathon Asset Management",
+    "Bencis",
+    "Avedon",
+    "H2 Equity Partners",
+    "NPM Capital",
+    "Rivean Capital|rivean|gilde|gilde buy out",
+    "Main Capital",
+    "Procuritas",
+    "Litorina",
+    "Accent Equity",
+    "Trill Impact",
+    "Priveq",
+    "Investor Growth Capital"
+  ],
+  "ambiguous": [],
+  "notes": "Proxy: fundraising size and press fame. Fat Tail fact: https://www.ipe.com/mercury-private-equity-becomes-hgcapital/4016.article and https://www.buyoutsinsider.com/mercury-pe-becomes-hgcapital/ . Diversified managers with large private equity arms are accepted. NEAR_NEIGHBOURS warnings: both spellings are real firms and exact text wins, H.I.G. included. Berkshire Hathaway buys companies with its own money and runs no funds, so it is out; a bare \"berkshire\" means Berkshire Partners. Sovereign and pension funds are out."
+}

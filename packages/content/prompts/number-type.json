@@ -1,0 +1,906 @@
+{
+  "id": "number-type",
+  "slot": 7,
+  "text": "Name a kind of number.",
+  "label": "Kind of number",
+  "category": "Mathematics",
+  "scope": "Types named in maths, science or computing. \"Number\" is optional. No phone or serial numbers.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 120,
+  "strip": {
+    "prefix": [],
+    "suffix": ["number", "numbers", "integer", "integers"]
+  },
+  "sources": [
+    "https://www.daviddarling.info/encyclopedia/N/numbers_types.html",
+    "https://en.wikipedia.org/wiki/Smith_number",
+    "https://www.proofwiki.org/wiki/Definition:Smith_Number/Historical_Note"
+  ],
+  "answers": [
+    {
+      "display": "Prime number",
+      "aliases": ["primes", "prime", "prime numbers"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Even number",
+      "aliases": ["evens", "even"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Odd number",
+      "aliases": ["odds", "odd"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Whole number",
+      "aliases": ["wholes", "non negative integer", "nonnegative integer", "whole"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Integer",
+      "aliases": ["integers"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Natural number",
+      "aliases": ["counting number", "counting", "naturals", "natural"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Rational number",
+      "aliases": ["rationals", "rational"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Irrational number",
+      "aliases": ["irrationals", "irrational"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Real number",
+      "aliases": ["reals", "real"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Imaginary number",
+      "aliases": ["purely imaginary number", "imaginary"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Complex number",
+      "aliases": ["complex"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Perfect number",
+      "aliases": ["perfect"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Fibonacci number",
+      "aliases": ["fibonacci sequence", "fib", "fibonacci"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Negative number",
+      "aliases": ["negative integer", "minus number", "negative"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Positive number",
+      "aliases": ["positive integer", "positive"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fraction",
+      "aliases": ["fractional number", "vulgar fraction", "common fraction", "simple fraction", "fractions"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Decimal",
+      "aliases": [
+        "decimal number",
+        "decimal fraction",
+        "base ten",
+        "base 10",
+        "denary",
+        "decimals",
+        "decimal point number",
+        "base-10 number"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Square number",
+      "aliases": ["perfect square", "squared number", "squares", "square", "perfect squares", "n squared"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cube number",
+      "aliases": ["cubic number", "perfect cube", "cubed number", "cubes", "cube"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Triangular number",
+      "aliases": ["triangle number", "triangle", "triangular", "triangular numbers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Composite number",
+      "aliases": ["non prime", "compound number", "composite"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Transcendental number",
+      "aliases": ["transcendental"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Binary number",
+      "aliases": ["base two", "base 2", "binary digit", "bit", "binary", "bits", "binary code"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cardinal number",
+      "aliases": ["cardinals", "cardinal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ordinal number",
+      "aliases": ["ordinals", "ordinal", "ordinal numbers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Roman numeral",
+      "aliases": ["roman number", "roman", "roman numerals"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mixed number",
+      "aliases": ["mixed fraction", "mixed numeral", "mixed"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Random number",
+      "aliases": ["pseudorandom number", "rng", "random"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Algebraic number",
+      "aliases": ["algebraic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Floating-point number",
+      "aliases": ["float", "floating point", "double", "double precision", "floats"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Percentage",
+      "aliases": ["percent", "per cent", "percentages"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hexadecimal number",
+      "aliases": ["hex", "base 16", "hexadecimal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Infinite number",
+      "aliases": ["infinity", "transfinite number", "transfinite", "infinite", "infinities"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mersenne prime",
+      "aliases": ["mersenne number", "mersenne", "mersenne primes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Twin prime",
+      "aliases": ["twin primes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Improper fraction",
+      "aliases": ["top heavy fraction", "improper", "top heavy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Surd",
+      "aliases": ["radical", "surds"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Factorial",
+      "aliases": ["factorial number", "factorials"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zero",
+      "aliases": ["0", "nought"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Atomic number",
+      "aliases": ["atomic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Happy number",
+      "aliases": ["happy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lucky number",
+      "aliases": ["lucky"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Amicable number",
+      "aliases": ["amicable pair", "amicable numbers", "amicable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Abundant number",
+      "aliases": ["excessive number", "abundant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Deficient number",
+      "aliases": ["defective number", "deficient"],
+      "tier": "edge"
+    },
+    {
+      "display": "Palindromic number",
+      "aliases": ["palindrome", "numeral palindrome", "palindromes", "palindromic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Surreal number",
+      "aliases": ["surreal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperreal number",
+      "aliases": ["hyperreal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quaternion",
+      "aliases": ["quaternions", "hamilton number"],
+      "tier": "edge"
+    },
+    {
+      "display": "Octonion",
+      "aliases": ["octonions", "cayley number", "octaves"],
+      "tier": "edge"
+    },
+    {
+      "display": "p-adic number",
+      "aliases": ["p adic", "padic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Catalan number",
+      "aliases": ["catalan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bernoulli number",
+      "aliases": ["bernoulli"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fermat number",
+      "aliases": ["fermat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carmichael number",
+      "aliases": ["carmichael"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vampire number",
+      "aliases": ["vampire"],
+      "tier": "edge"
+    },
+    {
+      "display": "Narcissistic number",
+      "aliases": ["armstrong number", "armstrong", "pluperfect digital invariant", "plus perfect", "narcissistic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coprime",
+      "aliases": ["relatively prime", "coprime number", "co prime"],
+      "tier": "edge"
+    },
+    {
+      "display": "Proper fraction",
+      "aliases": ["proper"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unit fraction",
+      "aliases": ["egyptian fraction"],
+      "tier": "edge"
+    },
+    {
+      "display": "Repeating decimal",
+      "aliases": [
+        "recurring decimal",
+        "recurring number",
+        "repeating number",
+        "recurring",
+        "repeating",
+        "recurring decimals"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Terminating decimal",
+      "aliases": ["finite decimal", "terminating"],
+      "tier": "edge"
+    },
+    {
+      "display": "Power of two",
+      "aliases": ["power of 2", "powers of 2"],
+      "tier": "edge"
+    },
+    {
+      "display": "Octal number",
+      "aliases": ["base 8", "base eight", "octal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arabic numeral",
+      "aliases": ["hindu arabic numeral", "arabic number"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rounded number",
+      "aliases": ["round number", "round", "rounded", "rounding"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dimensionless number",
+      "aliases": ["pure number", "unitless number", "dimensionless"],
+      "tier": "edge"
+    },
+    {
+      "display": "Constructible number",
+      "aliases": ["constructible"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infinitesimal",
+      "aliases": ["infinitesimal number"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quantum number",
+      "aliases": ["quantum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Finite number",
+      "aliases": ["finite"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multiple",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pentagonal number",
+      "aliases": ["pentagonal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hexagonal number",
+      "aliases": ["hexagonal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tetrahedral number",
+      "aliases": ["triangular pyramidal number", "tetrahedral"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sophie Germain prime",
+      "aliases": ["germain prime", "sophie germain"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bell number",
+      "aliases": ["bell"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stirling number",
+      "aliases": ["stirling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lucas number",
+      "aliases": ["lucas"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Large number",
+      "aliases": ["huge number", "big number", "large", "big"],
+      "tier": "edge"
+    },
+    {
+      "display": "Consecutive number",
+      "aliases": ["consecutive", "consecutive integers", "successive number"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reciprocal",
+      "aliases": ["multiplicative inverse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Semiprime",
+      "aliases": ["semi prime", "biprime"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cyclic number",
+      "aliases": ["cyclic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fixed-point number",
+      "aliases": ["fixed point"],
+      "tier": "edge"
+    },
+    {
+      "display": "Signed number",
+      "aliases": ["signed int", "int", "signed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unsigned number",
+      "aliases": ["unsigned int", "unsigned"],
+      "tier": "edge"
+    },
+    {
+      "display": "Directed number",
+      "aliases": ["directed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nominal number",
+      "aliases": ["nominal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smooth number",
+      "aliases": ["smooth"],
+      "noFuzzy": true,
+      "tier": "edge"
+    },
+    {
+      "display": "Repdigit",
+      "aliases": ["rep digit", "monodigit"],
+      "noFuzzy": true,
+      "tier": "edge"
+    },
+    {
+      "display": "Polygonal number",
+      "aliases": ["polygonal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pyramidal number",
+      "aliases": ["square pyramidal number", "pyramidal", "pyramid number", "pyramid"],
+      "tier": "edge"
+    },
+    {
+      "display": "Euler number",
+      "aliases": ["euler"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harmonic number",
+      "aliases": ["harmonic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cousin prime",
+      "aliases": ["cousin primes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Illegal prime",
+      "aliases": ["illegal number", "illegal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Normal number",
+      "aliases": ["absolutely normal number", "normal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gaussian integer",
+      "aliases": ["gaussian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Taxicab number",
+      "aliases": [
+        "hardy ramanujan number",
+        "cabtaxi number",
+        "taxi cab number",
+        "taxicab",
+        "ramanujan number",
+        "hardy ramanujan",
+        "ramanujan"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Continued fraction",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ternary number",
+      "aliases": ["base 3", "ternary"],
+      "tier": "edge"
+    },
+    {
+      "display": "NaN",
+      "aliases": ["not a number"],
+      "tier": "edge"
+    },
+    {
+      "display": "Magic number",
+      "aliases": ["magic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pseudoprime",
+      "aliases": ["pseudo prime", "strong pseudoprime", "fermat pseudoprime"],
+      "tier": "edge"
+    },
+    {
+      "display": "Friendly number",
+      "aliases": ["friendly", "friendly pair"],
+      "tier": "edge"
+    },
+    {
+      "display": "Factor",
+      "aliases": ["divisor", "prime factor", "factors"],
+      "tier": "edge"
+    },
+    {
+      "display": "Digit",
+      "aliases": [
+        "digits",
+        "single digit",
+        "single-digit number",
+        "double digit number",
+        "two digit number",
+        "3 digit number",
+        "three digit number"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Square root",
+      "aliases": ["root", "square roots"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exponent",
+      "aliases": ["power", "index number", "powers", "exponents"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ratio",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Constant",
+      "aliases": ["constants", "mathematical constant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scientific notation",
+      "aliases": ["standard form", "e notation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mass number",
+      "aliases": ["nucleon number"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pythagorean triple",
+      "aliases": ["pythagorean triples", "pythagorean number", "pythagorean"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mach number",
+      "aliases": ["mach"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reynolds number",
+      "aliases": ["reynolds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Long integer",
+      "aliases": ["long", "long int"],
+      "tier": "edge"
+    },
+    {
+      "display": "Byte",
+      "aliases": ["bytes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Small number",
+      "aliases": ["tiny number", "small"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cube root",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Smith number",
+      "aliases": ["smith"],
+      "tier": "fattail",
+      "fact": "Smith numbers are named after a mathematician's brother-in-law, whose phone number 493-7775 was one."
+    },
+    {
+      "display": "Evil number",
+      "aliases": ["evil"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Rough number",
+      "aliases": ["rough"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Heptagonal number",
+      "aliases": ["heptagonal"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Sexy prime",
+      "aliases": ["sexy primes", "sexy number", "sexy"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Betti number",
+      "aliases": ["betti"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Hodge number",
+      "aliases": ["hodge"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Superreal number",
+      "aliases": ["superreal"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Beth number",
+      "aliases": ["beth"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Factorion",
+      "aliases": ["factorions"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Ore number",
+      "aliases": ["harmonic divisor number", "ore"],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Weird number|weird",
+    "Odious number|odious",
+    "Untouchable number|untouchable",
+    "Polite number|polite",
+    "Harshad number|niven number|niven|harshad",
+    "Kaprekar number|kaprekar",
+    "Automorphic number|automorphic",
+    "Sociable number|sociable numbers|sociable",
+    "Semiperfect number|pseudoperfect number|semiperfect",
+    "Quasiperfect number|quasiperfect",
+    "Almost perfect number",
+    "Multiply perfect number|multiperfect number|multiply perfect",
+    "Superperfect number|superperfect",
+    "Hyperperfect number|hyperperfect",
+    "Sublime number|sublime",
+    "Practical number|panarithmic number|practical",
+    "Powerful number|squareful number|powerful",
+    "Achilles number|achilles",
+    "Highly composite number|anti prime|antiprime",
+    "Superabundant number|superabundant",
+    "Colossally abundant number",
+    "Square-free number|squarefree|square free",
+    "Cube-free number|cubefree",
+    "Pandigital number|pandigital",
+    "Repunit|rep unit",
+    "Undulating number|undulating",
+    "Emirp|emirps",
+    "Pronic number|oblong number|rectangular number|heteromecic number|pronic",
+    "Figurate number|figural number|figurate",
+    "Centered polygonal number|centred number|centered number",
+    "Star number|star",
+    "Octagonal number|octagonal",
+    "Pell number|pell",
+    "Perrin number|perrin",
+    "Padovan number|padovan",
+    "Jacobsthal number|jacobsthal",
+    "Tribonacci number|tribonacci",
+    "Motzkin number|motzkin",
+    "Eulerian number|eulerian",
+    "Cullen number|cullen",
+    "Woodall number|woodall",
+    "Proth number|proth",
+    "Sierpiński number|sierpiński",
+    "Riesel number|riesel",
+    "Wieferich prime",
+    "Wilson prime",
+    "Wall-Sun-Sun prime|wall sun sun",
+    "Safe prime|safe",
+    "Regular prime",
+    "Gaussian prime",
+    "Circular prime",
+    "Truncatable prime|right truncatable prime|left truncatable prime",
+    "Palindromic prime|palprime",
+    "Factorial prime",
+    "Primorial|primorial number",
+    "Superprime|super prime|prime indexed prime",
+    "Primary pseudoperfect number",
+    "Giuga number|giuga",
+    "Ramsey number|ramsey",
+    "Chern number|chern",
+    "Winding number|winding",
+    "Chromatic number|chromatic",
+    "Liouville number|liouville",
+    "Computable number|recursive number|computable",
+    "Eisenstein integer|eisenstein",
+    "Algebraic integer",
+    "Quadratic irrational|quadratic surd",
+    "Dyadic rational|dyadic fraction|dyadic number|dyadic",
+    "Split-complex number|hyperbolic number|perplex number|split complex",
+    "Dual number|dual",
+    "Hypercomplex number|hypercomplex",
+    "Bicomplex number|tessarine|bicomplex",
+    "Sedenion|sedenions",
+    "Biquaternion|biquaternions",
+    "Supernatural number|steinitz number|supernatural",
+    "Aleph number|aleph",
+    "Lychrel number|lychrel",
+    "Keith number|repfigit|keith",
+    "Self number|colombian number|devlali number|self",
+    "Münchhausen number|munchausen number|perfect digit to digit invariant|münchhausen",
+    "Friedman number|friedman",
+    "Dudeney number|dudeney",
+    "Ulam number|ulam",
+    "Frugal number|economical number|frugal",
+    "Equidigital number|equidigital",
+    "Extravagant number|wasteful number|extravagant",
+    "Hoax number|hoax",
+    "Moran number|moran",
+    "Zeisel number|zeisel",
+    "Fuzzy number|fuzzy",
+    "Definable number|definable",
+    "Plastic number|plastic ratio|plastic",
+    "Leyland number|leyland",
+    "Thabit number|321 number|thabit",
+    "Refactorable number|tau number|refactorable",
+    "Idoneal number|suitable number|convenient number|idoneal",
+    "Congruent number|congruent",
+    "Markov number|markoff number|markov",
+    "Heegner number|heegner",
+    "Betrothed number|quasi amicable number|betrothed numbers|quasi amicable|betrothed",
+    "Perfect power",
+    "Sexagesimal number|base 60|sexagesimal|sexagesimals",
+    "Duodecimal number|dozenal|base 12|duodecimal",
+    "Vigesimal number|base 20|vigesimal",
+    "Interesting number|interesting",
+    "Ludic number|ludic",
+    "Fortunate number|fortunate",
+    "Wedderburn-Etherington number|wedderburn-etherington",
+    "Delannoy number|delannoy",
+    "Narayana number|narayana",
+    "Schröder number|schröder",
+    "Genocchi number|genocchi",
+    "Pisot number|pisot vijayaraghavan number|pv number|pisot",
+    "Salem number|salem",
+    "Denormal number|subnormal number|subnormal|denormal",
+    "Bignum|arbitrary precision integer|bigint",
+    "Blum integer|blum",
+    "Decagonal number|decagonal",
+    "Nonagonal number|enneagonal number|nonagonal",
+    "Primeval number|primeval",
+    "Additive prime",
+    "Balanced prime",
+    "Primitive abundant number",
+    "Almost prime",
+    "Knödel number|knödel",
+    "Sphenic number|sphenic",
+    "Apocalyptic number|apocalyptic",
+    "Solitary number|solitary",
+    "Probable prime",
+    "Titanic prime",
+    "Chen prime",
+    "Pythagorean prime",
+    "Fibonacci prime",
+    "Fermat prime",
+    "Pierpont prime|pierpont",
+    "Strong prime",
+    "Unique prime",
+    "Cuban prime",
+    "Eisenstein prime",
+    "Prime quadruplet|prime quadruplets",
+    "Prime triplet|prime triplets",
+    "Newman-Shanks-Williams number|nsw number|nsw",
+    "Kynea number|kynea",
+    "Carol number|carol",
+    "Cake number|cake",
+    "Lazy caterer number|central polygonal number|lazy caterer",
+    "Stella octangula number|stella octangula",
+    "Størmer number|stormer",
+    "Sylvester number|sylvester",
+    "Parasitic number|parasitic",
+    "Trimorphic number|trimorphic",
+    "Cyclops number|cyclops",
+    "Strobogrammatic number|strobogrammatic",
+    "Tetranacci number|tetranacci",
+    "Gaussian rational",
+    "Hurwitz quaternion|hurwitz",
+    "Noncototient",
+    "Nontotient",
+    "Ruth-Aaron pair|ruth aaron number|ruth aaron",
+    "Euclid number|euclid",
+    "Octahedral number|octahedral",
+    "Dodecahedral number|dodecahedral",
+    "Icosahedral number|icosahedral",
+    "Gnomonic number|gnomonic",
+    "Highly cototient number|highly cototient",
+    "Highly totient number|highly totient",
+    "Balanced ternary",
+    "Froude number|froude",
+    "Prandtl number|prandtl",
+    "Nusselt number|nusselt",
+    "Wavenumber|wave",
+    "Oxidation number|oxidation",
+    "Coordination number|coordination",
+    "Baryon number|baryon",
+    "Lepton number|lepton",
+    "Rayleigh number|rayleigh",
+    "Extended real number|extended real",
+    "Complex conjugate|conjugate"
+  ],
+  "ambiguous": [
+    {
+      "text": "pi",
+      "answers": ["irrational-number", "transcendental-number"]
+    }
+  ],
+  "notes": "Ranked by school and popular use (judgement). Single numbers such as pi belong to another prompt and are left out. Fat Tail fact: https://en.wikipedia.org/wiki/Smith_number and https://www.proofwiki.org/wiki/Definition:Smith_Number/Historical_Note"
+}

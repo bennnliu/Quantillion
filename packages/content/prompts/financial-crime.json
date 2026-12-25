@@ -1,0 +1,1278 @@
+{
+  "id": "financial-crime",
+  "slot": 4,
+  "text": "Name a type of financial crime or scam.",
+  "label": "Financial crime or scam",
+  "category": "Crime",
+  "scope": "Kinds of fraud, theft, market abuse, cybercrime for money, cons and swindles, old or new.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 100,
+  "strip": {
+    "prefix": ["financial"],
+    "suffix": [
+      "scam",
+      "scams",
+      "fraud",
+      "scheme",
+      "schemes",
+      "crime",
+      "crimes",
+      "con",
+      "trick",
+      "swindle",
+      "swindling",
+      "racket"
+    ]
+  },
+  "sources": [
+    "https://commerce.alaska.gov/web/dbs/FinancialFraud/SchemesDefinitions",
+    "https://www.consumerfinance.gov/ask-cfpb/what-are-some-common-types-of-fraud-and-scams-en-2092/",
+    "https://thereader.mitpress.mit.edu/a-brief-history-of-the-internets-favorite-scam/",
+    "https://en.wikipedia.org/wiki/Spanish_Prisoner"
+  ],
+  "answers": [
+    {
+      "display": "Ponzi scheme",
+      "aliases": ["ponzi", "ponzi schemes", "madoff scheme"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pyramid scheme",
+      "aliases": [
+        "pyramid",
+        "pyramid selling",
+        "pyramid schemes",
+        "mlm",
+        "multi level marketing",
+        "multilevel marketing",
+        "mlm scam"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Insider trading",
+      "aliases": ["insider dealing", "insider", "insider trade"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Money laundering",
+      "aliases": ["laundering", "laundering money"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tax evasion",
+      "aliases": [
+        "tax fraud",
+        "evading taxes",
+        "tax evading",
+        "not paying taxes",
+        "tax dodging",
+        "false tax return",
+        "tax cheating",
+        "unpaid taxes",
+        "tax dodge"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Embezzlement",
+      "aliases": ["embezzling", "embezzle", "embezzler"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Identity theft",
+      "aliases": [
+        "identity fraud",
+        "id theft",
+        "stolen identity",
+        "stealing identity",
+        "id fraud",
+        "false identity",
+        "fake id",
+        "fake identity",
+        "identity stealing",
+        "impersonating someone",
+        "medical identity theft",
+        "child identity theft",
+        "fake passport"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Credit card fraud",
+      "aliases": ["credit card theft", "credit card scam", "stolen credit card", "credit fraud"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Phishing",
+      "aliases": [
+        "phishing scam",
+        "phishing email",
+        "email scam",
+        "fake emails",
+        "email fraud",
+        "phishing emails",
+        "email phishing",
+        "scam emails",
+        "scam email",
+        "spam",
+        "spam email",
+        "email scams",
+        "phishing link",
+        "phishing links",
+        "spoof email"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Pump and dump",
+      "aliases": ["pump & dump", "p&d", "pump and dump scheme", "pump n dump", "crypto pump and dump"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Rug pull",
+      "aliases": ["rugpull", "crypto rug pull", "rug pulling"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Nigerian prince scam",
+      "aliases": [
+        "nigerian prince",
+        "419 scam",
+        "419",
+        "advance fee fraud",
+        "advance fee",
+        "nigerian scam",
+        "advance fee scam",
+        "advanced fee",
+        "nigerian letter scam",
+        "nigerian letter",
+        "419 fraud",
+        "yahoo yahoo"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Fraud",
+      "aliases": [
+        "scam",
+        "scamming",
+        "deception",
+        "con",
+        "swindle",
+        "defrauding",
+        "con artist",
+        "cheating",
+        "white collar crime",
+        "financial fraud",
+        "lying",
+        "scams",
+        "rip off",
+        "swindling"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wire fraud",
+      "aliases": ["wire transfer fraud", "bank transfer scam", "money transfer scam", "wire scam"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bribery",
+      "aliases": ["bribe", "bribes", "bribing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Counterfeiting",
+      "aliases": [
+        "counterfeit money",
+        "fake money",
+        "counterfeit",
+        "counterfeit currency",
+        "printing money",
+        "forged banknotes",
+        "forging money",
+        "fake bills",
+        "counterfeit notes",
+        "fake notes"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Forgery",
+      "aliases": ["forging", "forged signature", "forged documents", "document forgery"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Theft",
+      "aliases": ["stealing", "larceny", "petty theft", "grand theft", "grand larceny", "stolen goods", "steal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Robbery",
+      "aliases": [
+        "bank robbery",
+        "armed robbery",
+        "bank heist",
+        "heist",
+        "robbing a bank",
+        "mugging",
+        "bank robbing",
+        "train robbery",
+        "jewel heist",
+        "highway robbery",
+        "bank job",
+        "looting"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Extortion",
+      "aliases": ["protection racket", "shakedown", "extorting"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Blackmail",
+      "aliases": ["blackmailing", "webcam blackmail"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Insurance fraud",
+      "aliases": ["insurance scam", "fake insurance claim"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Romance scam",
+      "aliases": [
+        "romance",
+        "catfishing",
+        "dating scam",
+        "love scam",
+        "sweetheart scam",
+        "romance fraud",
+        "online dating scam",
+        "catfish",
+        "military romance scam",
+        "sugar daddy scam",
+        "sugar baby scam"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Accounting fraud",
+      "aliases": [
+        "cooking the books",
+        "book cooking",
+        "false accounting",
+        "accounting scandal",
+        "fake accounting",
+        "creative accounting",
+        "financial statement fraud",
+        "falsifying accounts",
+        "accounting",
+        "falsifying records",
+        "fraudulent accounting",
+        "cook the books"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Market manipulation",
+      "aliases": [
+        "stock manipulation",
+        "market rigging",
+        "stock market manipulation",
+        "price manipulation",
+        "market abuse",
+        "manipulating the market",
+        "manipulate the market"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Securities fraud",
+      "aliases": [
+        "stock fraud",
+        "investment fraud",
+        "investment scam",
+        "stock scam",
+        "fake investment",
+        "investor fraud",
+        "share scam",
+        "lying to investors",
+        "misleading investors",
+        "hedge fund fraud",
+        "unregistered securities",
+        "fake ipo",
+        "pre-ipo scam",
+        "investment scams",
+        "hedge fund scam"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mortgage fraud",
+      "aliases": ["mortgage scam"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank fraud",
+      "aliases": ["bank scam"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cheque fraud",
+      "aliases": [
+        "check fraud",
+        "bad check",
+        "bounced check",
+        "bad cheques",
+        "fake check",
+        "fake cheque",
+        "check scam",
+        "writing bad checks",
+        "hot checks",
+        "fake check scam",
+        "deposit fraud",
+        "mobile deposit fraud"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ransomware",
+      "aliases": ["ransomware attack", "ransom ware"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hacking",
+      "aliases": ["hack", "hacker", "cyber attack", "cyber theft"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crypto scam",
+      "aliases": [
+        "crypto fraud",
+        "cryptocurrency scam",
+        "bitcoin scam",
+        "cryptocurrency fraud",
+        "fake crypto",
+        "bitcoin fraud",
+        "fake coin",
+        "shitcoin",
+        "fake cryptocurrency"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Corruption",
+      "aliases": ["corrupt", "graft", "public corruption"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Racketeering",
+      "aliases": ["rico", "organized crime", "organised crime"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pig butchering",
+      "aliases": ["pig butchering scam", "sha zhu pan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tech support scam",
+      "aliases": [
+        "tech support",
+        "microsoft scam",
+        "computer virus scam",
+        "technical support scam",
+        "fake tech support",
+        "it support scam",
+        "call center scam",
+        "call centre scam",
+        "scareware",
+        "fake antivirus",
+        "pop up scam"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lottery scam",
+      "aliases": [
+        "prize scam",
+        "sweepstakes scam",
+        "fake lottery",
+        "you've won",
+        "lottery fraud",
+        "prize draw scam",
+        "sweepstakes fraud",
+        "rigged lottery",
+        "lottery rigging"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Front running",
+      "aliases": ["front-running", "frontrunning"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Price fixing",
+      "aliases": ["cartel", "price-fixing", "price rigging"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spoofing",
+      "aliases": ["spoof"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gift card scam",
+      "aliases": ["gift card fraud", "gift card draining"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Skimming",
+      "aliases": [
+        "card skimming",
+        "atm skimming",
+        "skimmer",
+        "atm fraud",
+        "card skimmer",
+        "atm scam",
+        "credit card skimming"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Smishing",
+      "aliases": ["text scam", "text message scam", "sms scam", "sms phishing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cybercrime",
+      "aliases": [
+        "cyber fraud",
+        "internet fraud",
+        "online fraud",
+        "internet scam",
+        "internet crime",
+        "computer crime",
+        "computer fraud"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vishing",
+      "aliases": [
+        "voice phishing",
+        "phone fraud",
+        "telephone fraud",
+        "telephone scam",
+        "scam call",
+        "scam calls",
+        "phone scamming"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Grandparent scam",
+      "aliases": [
+        "grandparents scam",
+        "hi mum",
+        "hi mum scam",
+        "hi mom scam",
+        "family emergency scam",
+        "grandma scam",
+        "grandparent"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Debit card fraud",
+      "aliases": ["debit card scam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Welfare fraud",
+      "aliases": [
+        "benefit fraud",
+        "benefits fraud",
+        "food stamp fraud",
+        "social security fraud",
+        "unemployment fraud",
+        "benefit cheating",
+        "disability fraud",
+        "snap fraud"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Healthcare fraud",
+      "aliases": [
+        "medicare fraud",
+        "medicaid fraud",
+        "health care fraud",
+        "medical fraud",
+        "health insurance fraud",
+        "medical billing fraud",
+        "medical scam"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Charity scam",
+      "aliases": ["fake charity", "charity fraud", "fake gofundme", "disaster fraud", "donation scam", "gofundme scam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Employment scam",
+      "aliases": [
+        "job scam",
+        "fake job",
+        "work from home scam",
+        "job offer scam",
+        "employment fraud",
+        "fake job offer",
+        "task scam",
+        "recruitment scam",
+        "reshipping scam"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Rental scam",
+      "aliases": [
+        "fake rental",
+        "rent scam",
+        "apartment scam",
+        "fake landlord",
+        "rental fraud",
+        "airbnb scam",
+        "holiday let scam"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Real estate fraud",
+      "aliases": [
+        "property fraud",
+        "house stealing",
+        "deed fraud",
+        "title fraud",
+        "home title theft",
+        "title theft",
+        "real estate scam",
+        "property scam",
+        "deed theft",
+        "land fraud",
+        "land scam",
+        "land banking"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Payroll fraud",
+      "aliases": ["ghost employee", "ghost employees", "timesheet fraud", "ghost worker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Invoice fraud",
+      "aliases": [
+        "fake invoice",
+        "billing fraud",
+        "false billing",
+        "overbilling",
+        "false invoicing",
+        "false invoice",
+        "fake invoices",
+        "bogus invoice",
+        "bogus invoices"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Expense fraud",
+      "aliases": [
+        "expense account fraud",
+        "false expenses",
+        "fiddling expenses",
+        "expense report fraud",
+        "padding expenses",
+        "fake receipts"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Business email compromise",
+      "aliases": ["bec", "email compromise", "whaling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Government impersonation",
+      "aliases": [
+        "irs scam",
+        "fake irs",
+        "tax scam",
+        "hmrc scam",
+        "irs phone scam",
+        "irs impersonation",
+        "irs imposter",
+        "fake tax collector"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Impostor scam",
+      "aliases": [
+        "imposter scam",
+        "impersonator",
+        "imposter",
+        "impostor",
+        "impersonating",
+        "impersonation",
+        "impersonation scam",
+        "impersonation fraud",
+        "amazon scam",
+        "fake amazon call",
+        "walmart scam",
+        "netflix scam"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Online shopping scam",
+      "aliases": [
+        "non delivery scam",
+        "fake website",
+        "ebay scam",
+        "online shopping fraud",
+        "fake store",
+        "marketplace scam",
+        "facebook marketplace scam",
+        "craigslist scam",
+        "shopping scam",
+        "fake online store",
+        "non payment",
+        "purchase scam",
+        "fake shop",
+        "craigslist"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Account takeover",
+      "aliases": [
+        "account hacking",
+        "stolen passwords",
+        "account takeover fraud",
+        "ato",
+        "password theft",
+        "credential stuffing",
+        "brute force attack"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "SIM swap",
+      "aliases": ["sim swapping", "sim swap fraud", "sim jacking"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wash trading",
+      "aliases": ["wash trade", "wash trades", "wash sale", "wash sales"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boiler room",
+      "aliases": ["boiler room scam", "boiler room fraud", "boiler rooms"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bankruptcy fraud",
+      "aliases": ["hiding assets", "concealment of assets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shell company",
+      "aliases": ["shell companies", "shell corporation", "front company"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smurfing",
+      "aliases": ["smurf", "structuring"],
+      "tier": "edge"
+    },
+    {
+      "display": "Terrorist financing",
+      "aliases": ["terrorism financing", "financing terrorism", "funding terrorism"],
+      "tier": "edge"
+    },
+    {
+      "display": "Breach of trust",
+      "aliases": ["breach of fiduciary duty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Usury",
+      "aliases": ["loan sharking", "loan shark", "loansharking"],
+      "tier": "edge"
+    },
+    {
+      "display": "Churning",
+      "aliases": ["churn", "excessive trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bear raid",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bait and switch",
+      "aliases": ["bait & switch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shell game",
+      "aliases": [
+        "three card monte",
+        "three-card monte",
+        "3 card monte",
+        "find the lady",
+        "cup game",
+        "cups and balls",
+        "three card trick"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Chain letter",
+      "aliases": ["chain letters", "chain mail"],
+      "tier": "edge"
+    },
+    {
+      "display": "False advertising",
+      "aliases": ["misleading advertising", "deceptive marketing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pickpocketing",
+      "aliases": ["pickpocket", "pick pocketing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shoplifting",
+      "aliases": ["retail theft"],
+      "tier": "edge"
+    },
+    {
+      "display": "Burglary",
+      "aliases": ["breaking and entering", "burglar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chargeback fraud",
+      "aliases": ["friendly fraud", "chargeback"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crypto theft",
+      "aliases": [
+        "exchange hack",
+        "crypto hack",
+        "wallet drainer",
+        "wallet hack",
+        "stealing crypto",
+        "approval phishing",
+        "ice phishing"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Timeshare scam",
+      "aliases": ["timeshare", "timeshare exit scam", "timeshare fraud"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kickback",
+      "aliases": ["kickbacks", "payola"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bid rigging",
+      "aliases": ["bid rigged", "contract rigging"],
+      "tier": "edge"
+    },
+    {
+      "display": "Collusion",
+      "aliases": ["collude"],
+      "tier": "edge"
+    },
+    {
+      "display": "Check kiting",
+      "aliases": ["kiting", "cheque kiting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Predatory lending",
+      "aliases": ["predatory loans", "predatory loan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Offshore tax evasion",
+      "aliases": [
+        "offshore account",
+        "offshore accounts",
+        "hidden offshore account",
+        "offshore",
+        "tax haven",
+        "tax havens"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Elder fraud",
+      "aliases": ["elder abuse", "elderly fraud", "elder financial abuse", "elderly scam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Telemarketing fraud",
+      "aliases": ["telemarketing scam", "telemarketing", "robocall", "robocall scam", "robocalls"],
+      "tier": "edge"
+    },
+    {
+      "display": "Delivery scam",
+      "aliases": [
+        "package scam",
+        "fake delivery text",
+        "package text scam",
+        "parcel scam",
+        "usps scam",
+        "delivery text"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Loan fraud",
+      "aliases": ["loan scam", "loan application fraud", "payday loan scam", "credit application fraud"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wage theft",
+      "aliases": ["time theft", "withholding wages"],
+      "tier": "edge"
+    },
+    {
+      "display": "Refund fraud",
+      "aliases": ["return fraud", "refund scam", "return scam", "wardrobing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Malware",
+      "aliases": ["trojan", "trojan horse", "virus", "computer virus", "botnet", "adware"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smuggling",
+      "aliases": ["contraband", "cigarette smuggling", "smuggle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Piracy",
+      "aliases": ["copyright infringement", "bootlegging", "intellectual property theft"],
+      "tier": "edge"
+    },
+    {
+      "display": "Misappropriation",
+      "aliases": [
+        "misuse of funds",
+        "misappropriation of funds",
+        "misuse of client funds",
+        "commingling funds",
+        "commingling"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Mail fraud",
+      "aliases": ["postal fraud", "mail scam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Money mule",
+      "aliases": ["money muling", "money mule scam", "muling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ticket scam",
+      "aliases": ["fake tickets", "ticket fraud", "fake concert tickets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Data breach",
+      "aliases": ["data theft", "stolen data", "data harvesting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Social engineering",
+      "aliases": ["pretexting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exit scam",
+      "aliases": ["exit scamming"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pension scam",
+      "aliases": [
+        "pension fraud",
+        "pension liberation",
+        "pension liberation fraud",
+        "raiding the pension fund",
+        "pension theft"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Rogue trading",
+      "aliases": ["unauthorized trading", "unauthorised trading", "rogue trader", "unlicensed trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "NFT scam",
+      "aliases": ["nft fraud", "nft rug pull"],
+      "tier": "edge"
+    },
+    {
+      "display": "Counterfeit goods",
+      "aliases": [
+        "fake goods",
+        "knockoffs",
+        "knock offs",
+        "fake designer goods",
+        "fake handbags",
+        "trademark counterfeiting",
+        "replica goods",
+        "fake products"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Inheritance scam",
+      "aliases": ["fake inheritance", "inheritance fraud", "probate fraud", "will forgery"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spear phishing",
+      "aliases": ["spearphishing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cornering the market",
+      "aliases": ["market corner", "corner the market", "cornering"],
+      "tier": "edge"
+    },
+    {
+      "display": "Forex scam",
+      "aliases": ["forex fraud", "fx scam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Home repair scam",
+      "aliases": [
+        "contractor scam",
+        "contractor fraud",
+        "home improvement scam",
+        "roofing scam",
+        "driveway scam",
+        "storm chaser",
+        "cowboy builder",
+        "solar panel scam",
+        "insulation scam",
+        "locksmith scam"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Travel scam",
+      "aliases": ["holiday scam", "vacation scam", "holiday fraud", "fake travel agent", "fake holiday"],
+      "tier": "edge"
+    },
+    {
+      "display": "Match fixing",
+      "aliases": ["point shaving", "sports betting fraud", "betting fraud", "race fixing", "spot fixing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Benchmark rigging",
+      "aliases": ["libor rigging", "rate rigging", "libor fixing", "libor scandal", "libor manipulation", "libor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Art fraud",
+      "aliases": ["art forgery", "fake art", "forged painting", "art theft", "art scam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Price gouging",
+      "aliases": ["gouging", "profiteering"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spanish prisoner",
+      "aliases": ["the spanish prisoner", "spanish prisoner letter"],
+      "tier": "fattail",
+      "fact": "In this old swindle, letters begged for cash to free a rich captive, much like the later prince emails."
+    },
+    {
+      "display": "Sextortion",
+      "aliases": ["sextortion scam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Food fraud",
+      "aliases": ["olive oil fraud", "horse meat", "food adulteration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Police impersonation",
+      "aliases": ["fake police", "fake police officer", "digital arrest", "jury duty scam", "arrest warrant scam"],
+      "tier": "edge"
+    },
+    {
+      "display": "CEO fraud",
+      "aliases": ["ceo impersonation", "boss scam", "fake boss scam", "ceo scam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sanctions evasion",
+      "aliases": ["sanctions busting", "sanctions violation", "sanctions violations"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ticket touting",
+      "aliases": ["ticket scalping", "scalping tickets", "touting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Illegal gambling",
+      "aliases": ["gambling", "illegal betting", "illegal casino"],
+      "tier": "edge"
+    },
+    {
+      "display": "Greenwashing",
+      "aliases": ["esg fraud"],
+      "tier": "edge"
+    },
+    {
+      "display": "Social security scam",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ransom",
+      "aliases": ["kidnapping for ransom", "kidnap and ransom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Car theft",
+      "aliases": ["vehicle theft", "stealing cars", "grand theft auto"],
+      "tier": "edge"
+    },
+    {
+      "display": "Social media scam",
+      "aliases": ["instagram scam", "facebook scam", "whatsapp scam", "tiktok scam", "snapchat scam", "telegram scam"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "ICO scam|ico fraud|fake ico|initial coin offering scam",
+    "Honeypot|honeypot scam|honeypot contract",
+    "Giveaway scam|fake giveaway|bitcoin giveaway",
+    "Cryptojacking|crypto jacking|crypto mining malware",
+    "Pharming",
+    "Quishing|qr code scam|qr scam|fake qr code",
+    "Keylogging|keylogger|spyware",
+    "Synthetic identity fraud|synthetic identity",
+    "Overpayment scam|overpayment",
+    "Recovery scam|recovery room scam|asset recovery scam|recovery room|crypto recovery scam",
+    "Foreclosure scam|mortgage relief scam|foreclosure relief scam|foreclosure rescue scam",
+    "Debt relief scam|debt settlement scam",
+    "Utility scam|utility bill scam",
+    "Affinity fraud",
+    "Binary options scam|binary options fraud",
+    "High-yield investment program|hyip|high yield investment scam",
+    "Penny stock fraud|penny stock scam|microcap fraud|chop stock",
+    "Late trading",
+    "Backdating|options backdating|stock option backdating|backdating options",
+    "Marking the close|banging the close|closing the market",
+    "Quote stuffing",
+    "Naked short selling|illegal short selling|naked shorting|abusive short selling",
+    "Ramping|share ramping",
+    "Selling away",
+    "Stock parking|parking",
+    "Channel stuffing|bill and hold",
+    "Round-tripping|round tripping|round trip trades|lazy susan",
+    "Cookie jar accounting|cookie jar reserves|earnings management|income smoothing|big bath|big bath accounting",
+    "Off-the-books accounting|off balance sheet fraud|hidden debt|second set of books|off the books",
+    "Revenue recognition fraud|fake revenue|fictitious revenue|inflating revenue|inflating earnings|fake sales",
+    "Lapping|lapping scheme|teeming and lading",
+    "Till skimming|skimming the till|cash skimming|skimming cash|sweethearting|till theft",
+    "Salami slicing|salami attack|penny shaving|salami",
+    "Asset misappropriation|occupational fraud|employee theft|inventory theft|internal fraud|employee fraud",
+    "Procurement fraud|contract fraud|tender fraud|government contract fraud",
+    "Grant fraud|subsidy fraud|covid loan fraud|ppp fraud|ppp loan fraud|bounce back loan fraud|covid fraud|pandemic fraud",
+    "Carousel fraud|vat fraud|missing trader fraud|carousel|mtic|vat carousel|sales tax fraud|missing trader",
+    "Customs fraud|duty evasion|tariff evasion",
+    "Payment diversion fraud|mandate fraud|authorised push payment fraud|app fraud|push payment fraud|authorized push payment fraud|payment fraud",
+    "Long firm fraud|long firm",
+    "Staged accident|crash for cash|staged car accident|staged crash|accident staging",
+    "Arson for profit|insurance arson|arson",
+    "Life insurance fraud|faking death|fake death|pseudocide|faked death|death fraud",
+    "Ghost broking|fake insurance|ghost broker",
+    "Premium rate scam|wangiri|one ring scam|missed call scam",
+    "Click fraud|ad fraud|advertising fraud",
+    "Subscription trap|free trial scam|subscription scam",
+    "Domain slamming|directory scam|yellow pages scam|directory fraud|domain renewal scam",
+    "Shoulder surfing",
+    "Card trapping|lebanese loop|cash trapping",
+    "Jackpotting|atm jackpotting|black box attack",
+    "Formjacking|magecart|web skimming|digital skimming",
+    "Bank impersonation|bank impersonation scam|fake bank call|fake bank|bank spoofing",
+    "Election finance fraud|campaign finance fraud|illegal campaign donations",
+    "Foreign bribery|fcpa violation|foreign corrupt practices",
+    "Influence peddling|cash for questions|quid pro quo",
+    "Wine fraud|fake wine|whisky cask scam|wine scam",
+    "Gold fraud|fake gold|gold scam|fake gold bars|gold bar scam|gold ira scam|coin scam",
+    "Pig in a poke|cat in the bag",
+    "Fiddle game|the fiddle game|violin scam",
+    "Pigeon drop|the pigeon drop",
+    "Big store|the big store|the sting|wire con|long con",
+    "Short change|shortchanging|change raising|short changing|quick change",
+    "Badger game|honey trap|honeytrap",
+    "Selling the Brooklyn Bridge|brooklyn bridge|selling the eiffel tower|eiffel tower scam|eiffel tower|selling a bridge",
+    "White van speaker scam|white van scam|white van speaker",
+    "Money box scam|rumanian box|romanian box|money printing machine",
+    "Coin clipping|clipping coins|debasement|coin shaving",
+    "Trade secret theft|industrial espionage|corporate espionage|economic espionage|corporate spying",
+    "Casino cheating|past posting|chip fraud|loaded dice|gambling fraud|casino scam|slot machine cheating|rigged game",
+    "Immigration scam|visa fraud|green card scam|visa scam|immigration fraud|green card lottery scam",
+    "Puppy scam|pet scam|fake puppy",
+    "Psychic scam|fortune teller scam|fortune telling|curse removal scam|faith healing",
+    "Odometer fraud|clocking|clocked car|car clocking|odometer rollback",
+    "Vehicle finance fraud|auto loan fraud|car loan fraud",
+    "Reverse mortgage scam|equity stripping",
+    "Property flipping fraud|illegal flipping|illegal property flipping",
+    "Straw buyer|straw man purchase|straw purchase|straw man",
+    "Appraisal fraud|inflated appraisal",
+    "Double financing|double pledging",
+    "Crypto mixing|tumbling|bitcoin mixing",
+    "Dusting attack|address poisoning|dusting",
+    "Flash loan attack|flash loan",
+    "Sandwich attack|mev|mev sandwich",
+    "Carbon credit fraud|carbon credit scam",
+    "Cash gifting|gifting circle|gifting club|blessing loom|sou sou scam|airplane game",
+    "Undeclared income|unreported income|cash in hand|undeclared work|under the table",
+    "Ghost tax preparer|ghost preparer|tax preparer fraud|tax return preparer fraud",
+    "Tax refund fraud|stolen refund|tax identity theft",
+    "Poyais fraud|poyais|gregor macgregor scheme|fake country",
+    "Gem scam|diamond hoax|diamond scam|jewel scam|jewellery scam",
+    "Self-dealing|conflict of interest",
+    "Abusive tax shelter|illegal tax shelter|tax shelter|sham trust",
+    "Layering",
+    "Snake oil|snake oil salesman|miracle cure scam|health scam|miracle cure|weight loss scam|fake medicine|counterfeit drugs|fake cure|vaccine scam",
+    "Mis-selling|misselling|ppi mis-selling|misselling financial products|missold ppi",
+    "False claims|false claim|false claims act violation",
+    "AI voice scam|voice cloning|voice clone scam|ai scam|voice cloning scam",
+    "Toll scam|toll text scam|unpaid toll scam|unpaid toll text",
+    "Auction fraud|online auction fraud|shill bidding|shill bidder",
+    "Short and distort",
+    "Tunnelling|tunneling",
+    "Debt collection scam|debt collector scam|fake debt collector|phantom debt",
+    "Student loan scam|loan forgiveness scam|student loan forgiveness scam|student loan fraud",
+    "Credit repair scam",
+    "Deepfake scam|deepfake|celebrity scam|celebrity endorsement scam|deepfake fraud",
+    "Painting the tape|paint the tape",
+    "Prime bank fraud|prime bank|prime bank scheme",
+    "Trade-based money laundering|trade misinvoicing|tbml",
+    "Payment app scam|zelle scam|venmo scam|cash app scam|cashapp scam|paypal scam",
+    "Safe account scam",
+    "Bust-out|bust out fraud",
+    "Phoenixing|phoenix company|phoenix trading|illegal phoenixing",
+    "Check washing|cheque washing",
+    "Mail theft",
+    "Dumpster diving",
+    "Distraction theft|distraction burglary",
+    "Salting a mine|mine salting|salted mine|salting",
+    "Gold brick scam|gold brick|goldbrick|gold bricking",
+    "Black money scam|wash wash|black dollar scam",
+    "Diploma mill|fake degree|fake diploma|degree mill",
+    "Admissions fraud|college admissions scandal|varsity blues",
+    "Title washing",
+    "Used car scam|curbstoning|car scam|car sale scam|lemon car",
+    "Cargo theft|freight fraud|double brokering|cargo fraud",
+    "Trade finance fraud|warehouse receipt fraud",
+    "Double spending|double spend|51% attack",
+    "Cramming|phone bill cramming|slamming",
+    "Pay to play|pay for play",
+    "Slip and fall|fake injury|fake injury claim|whiplash fraud|whiplash|workers comp fraud|workers compensation fraud",
+    "Asset stripping",
+    "Carding|carder|card testing|card cracking|bin attack",
+    "Dine and dash|theft of services|fare dodging",
+    "Antitrust violation|antitrust|illegal monopoly|anti competitive practices",
+    "Student aid fraud|ghost students",
+    "Man-in-the-middle attack|man in the middle|mitm|eavesdropping attack",
+    "Mortgage closing scam|closing scam",
+    "DDoS extortion|ddos|ddos attack|denial of service",
+    "Clone firm scam|clone firm|clone site|typosquatting|fake broker",
+    "Unlicensed brokerage|unlicensed broker|unregistered broker",
+    "Cherry-picking|trade allocation fraud",
+    "Scalping",
+    "Mystery shopper scam|mystery shopping scam|secret shopper scam",
+    "Envelope stuffing|envelope stuffing scam",
+    "Car wrap scam",
+    "Modelling scam|modeling scam|talent scam|model agency scam",
+    "Scholarship scam|tuition scam",
+    "Vanity publishing scam|publishing scam|vanity publishing",
+    "Business opportunity scam|coaching scam|course scam|guru scam|get rich quick scheme|get rich quick",
+    "New account fraud|account opening fraud",
+    "First-party fraud",
+    "Triangulation fraud",
+    "Oracle manipulation|oracle attack",
+    "Sybil attack",
+    "Airdrop scam|fake airdrop",
+    "Cloud mining scam",
+    "Parking ticket scam|parking scam|fake parking ticket",
+    "Census scam",
+    "Oil and gas scam|movie investment scam",
+    "Taxi scam|taxi meter scam",
+    "Tourist scam|friendship bracelet scam|bracelet scam|petition scam|clip joint",
+    "Gold ring scam|ring scam|fake gold ring",
+    "Melon drop",
+    "Bird poo scam|mustard scam|bird dropping scam",
+    "Currency exchange scam|money exchange scam",
+    "Adoption scam",
+    "Funeral scam|obituary scam|bereavement scam",
+    "Moving scam|removal scam|moving company scam",
+    "Handling stolen goods|receiving stolen goods|fencing|fence stolen goods|possession of stolen goods",
+    "Tipping off",
+    "Capitalizing expenses|capitalising expenses|improper capitalization"
+  ],
+  "ambiguous": [
+    {
+      "text": "phone scam",
+      "answers": ["vishing", "tech-support-scam", "grandparent-scam"]
+    },
+    {
+      "text": "online scam",
+      "answers": ["phishing", "online-shopping-scam", "romance-scam"]
+    },
+    {
+      "text": "card fraud",
+      "answers": ["credit-card-fraud", "debit-card-fraud"]
+    }
+  ],
+  "notes": "Head ranked by public consumer warnings and news prominence. Pyramid and Ponzi schemes are separate, as regulators define them separately. Tax avoidance is legal and left out. Only crimes for money are listed. Fat tail: https://thereader.mitpress.mit.edu/a-brief-history-of-the-internets-favorite-scam/ and https://en.wikipedia.org/wiki/Spanish_Prisoner A bare noun such as \"insurance\" or \"bank\" names no crime, so it does not count. Near neighbours are different real crimes, and exact names win. The dropped short forms (tax, wire, social security) are bare nouns, so that is intended. The list was compared with the glossaries in sources; much of the tail rests on editors' own knowledge of the field."
+}

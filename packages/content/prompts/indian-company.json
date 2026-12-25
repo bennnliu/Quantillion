@@ -1,0 +1,1649 @@
+{
+  "id": "indian-company",
+  "slot": 2,
+  "text": "Name an Indian company.",
+  "label": "Indian company",
+  "category": "World",
+  "scope": "Companies founded or based in India, listed or not. Brand and group names count.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 140,
+  "strip": {
+    "prefix": [],
+    "suffix": ["group", "holdings", "holding", "{legal}", "india", "motors", "motor", "company"]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/NIFTY_500", "https://en.wikipedia.org/wiki/Mysore_Paints_and_Varnish"],
+  "answers": [
+    {
+      "display": "Tata",
+      "aliases": ["tata group", "tata sons"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Reliance Industries",
+      "aliases": ["reliance", "ril", "reliance retail", "reliance digital"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Infosys",
+      "aliases": ["infy"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Wipro",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Tata Consultancy Services",
+      "aliases": ["tcs", "tata consultancy"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tata Motors",
+      "aliases": ["tata motor", "Jaguar Land Rover", "jlr", "land rover", "jaguar"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Adani Group",
+      "aliases": ["adani", "adani enterprises"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Mahindra",
+      "aliases": ["mahindra & mahindra", "mahindra and mahindra", "m&m", "swaraj"],
+      "tier": "consensus"
+    },
+    {
+      "display": "HDFC Bank",
+      "aliases": ["hdfc"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Flipkart",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Airtel",
+      "aliases": ["bharti airtel", "bharti"],
+      "tier": "crowded"
+    },
+    {
+      "display": "ICICI Bank",
+      "aliases": ["icici"],
+      "tier": "crowded"
+    },
+    {
+      "display": "State Bank of India",
+      "aliases": ["sbi"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Tata Steel",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Bajaj",
+      "aliases": ["bajaj auto", "chetak"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Zomato",
+      "aliases": ["eternal"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Paytm",
+      "aliases": ["one97"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Jio",
+      "aliases": ["reliance jio", "jio platforms", "jiocinema"],
+      "tier": "crowded"
+    },
+    {
+      "display": "HCLTech",
+      "aliases": ["hcl", "hcl technologies"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tech Mahindra",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Hindustan Unilever",
+      "aliases": ["hul", "lakme"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ITC",
+      "tier": "offindex",
+      "aliases": ["aashirvaad", "classmate", "bingo"]
+    },
+    {
+      "display": "Larsen & Toubro",
+      "aliases": ["l&t", "larsen and toubro", "l and t"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maruti Suzuki",
+      "aliases": ["maruti"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hero MotoCorp",
+      "aliases": ["hero", "hero honda"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Royal Enfield",
+      "aliases": ["eicher motors", "eicher", "enfield"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TVS",
+      "aliases": ["tvs motor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Axis Bank",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Kotak Mahindra Bank",
+      "aliases": ["kotak"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Godrej",
+      "tier": "offindex",
+      "aliases": ["godrej consumer"]
+    },
+    {
+      "display": "Amul",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Parle",
+      "aliases": ["parle-g", "parle g", "parle products"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Britannia",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Dabur",
+      "tier": "offindex",
+      "aliases": ["real juice"]
+    },
+    {
+      "display": "Patanjali",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Haldiram's",
+      "aliases": ["haldirams", "haldiram"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Asian Paints",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Sun Pharma",
+      "aliases": ["sun pharmaceutical"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cipla",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Dr. Reddy's",
+      "aliases": ["dr reddys", "dr reddy's laboratories"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ola",
+      "aliases": ["ola cabs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ola Electric",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Swiggy",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Byju's",
+      "aliases": ["byjus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Air India",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "IndiGo",
+      "aliases": ["interglobe aviation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jet Airways",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Kingfisher",
+      "aliases": ["kingfisher airlines"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vedanta",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Hindalco",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Aditya Birla Group",
+      "aliases": ["birla", "aditya birla"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Titan",
+      "aliases": ["tanishq", "titan company", "fastrack"],
+      "tier": "offindex"
+    },
+    {
+      "display": "OYO",
+      "aliases": ["oyo rooms"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zoho",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Zerodha",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "PhonePe",
+      "aliases": ["phone pe"],
+      "tier": "offindex"
+    },
+    {
+      "display": "LIC",
+      "aliases": ["life insurance corporation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ONGC",
+      "aliases": ["oil and natural gas corporation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Indian Oil",
+      "aliases": ["iocl", "indane"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coal India",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "NTPC",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "JSW Steel",
+      "aliases": ["jsw", "jindal south west"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bharat Petroleum",
+      "aliases": ["bpcl", "bharatgas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ashok Leyland",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Hindustan Petroleum",
+      "aliases": ["hpcl", "hp gas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yes Bank",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Punjab National Bank",
+      "aliases": ["pnb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vodafone Idea",
+      "aliases": ["vi", "idea"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Apollo Tyres",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "MRF",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "DMart",
+      "aliases": ["avenue supermarts", "d-mart", "d mart"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nykaa",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Myntra",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Blinkit",
+      "aliases": ["grofers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IRCTC",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Dream11",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "SpiceJet",
+      "aliases": ["spice jet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bisleri",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "GAIL",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Power Grid",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "BHEL",
+      "aliases": ["bharat heavy electricals"],
+      "tier": "edge"
+    },
+    {
+      "display": "BEL",
+      "aliases": ["bharat electronics"],
+      "tier": "edge"
+    },
+    {
+      "display": "HAL",
+      "aliases": ["hindustan aeronautics"],
+      "tier": "edge"
+    },
+    {
+      "display": "SAIL",
+      "aliases": ["steel authority of india"],
+      "tier": "edge"
+    },
+    {
+      "display": "NMDC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Jindal Steel",
+      "aliases": ["jindal"],
+      "tier": "edge"
+    },
+    {
+      "display": "UltraTech Cement",
+      "aliases": ["ultratech"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ambuja Cement",
+      "aliases": ["ambuja"],
+      "tier": "edge"
+    },
+    {
+      "display": "ACC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Grasim",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Shree Cement",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Adani Ports",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Adani Power",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Adani Green",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bajaj Finance",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bajaj Finserv",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "IndusInd Bank",
+      "aliases": ["indusind"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of Baroda",
+      "aliases": ["bob"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canara Bank",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Union Bank of India",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "IDFC First Bank",
+      "aliases": ["idfc"],
+      "tier": "edge"
+    },
+    {
+      "display": "SBI Life",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "HDFC Life",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Muthoot Finance",
+      "aliases": ["muthoot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shriram Finance",
+      "aliases": ["shriram"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tata Power",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tata Consumer",
+      "aliases": ["tata tea"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trent",
+      "aliases": ["westside", "zudio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Croma",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Taj Hotels",
+      "aliases": ["indian hotels", "taj"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tata Communications",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tata Elxsi",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Vistara",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "BSNL",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "MTNL",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "LTIMindtree",
+      "aliases": ["mindtree", "lti", "ltm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mphasis",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Satyam",
+      "aliases": ["satyam computer services"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lupin",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Biocon",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Serum Institute of India",
+      "aliases": ["serum institute"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bharat Biotech",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Aurobindo Pharma",
+      "aliases": ["aurobindo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zydus",
+      "aliases": ["cadila"],
+      "tier": "edge"
+    },
+    {
+      "display": "Glenmark",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Torrent Pharma",
+      "aliases": ["torrent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Apollo Hospitals",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "CEAT",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Exide",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Havells",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Voltas",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Blue Star",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Crompton",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "V-Guard",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Page Industries",
+      "tier": "edge",
+      "aliases": ["jockey", "jockey india"]
+    },
+    {
+      "display": "Raymond",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Arvind",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Marico",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Emami",
+      "tier": "edge",
+      "aliases": ["zandu"]
+    },
+    {
+      "display": "Mother Dairy",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "MTR Foods",
+      "aliases": ["mtr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Everest Masala",
+      "aliases": ["everest"],
+      "tier": "edge"
+    },
+    {
+      "display": "MDH",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bikaji",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Vadilal",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Future Group",
+      "aliases": ["big bazaar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Meesho",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Snapdeal",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "BigBasket",
+      "aliases": ["big basket"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zepto",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lenskart",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CRED",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Razorpay",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Groww",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Upstox",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "PolicyBazaar",
+      "aliases": ["policy bazaar"],
+      "tier": "edge"
+    },
+    {
+      "display": "MakeMyTrip",
+      "aliases": ["make my trip"],
+      "tier": "edge"
+    },
+    {
+      "display": "Naukri",
+      "aliases": ["info edge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Freshworks",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "InMobi",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Unacademy",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ather",
+      "aliases": ["ather energy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suzlon",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kirloskar",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Force Motors",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Hindustan Motors",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Zee",
+      "aliases": ["zee entertainment"],
+      "tier": "edge"
+    },
+    {
+      "display": "T-Series",
+      "aliases": ["t series"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yash Raj Films",
+      "aliases": ["yrf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Akasa Air",
+      "aliases": ["akasa"],
+      "tier": "edge"
+    },
+    {
+      "display": "DLF",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Reliance Power",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Reliance Communications",
+      "aliases": ["rcom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sahara",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "JioHotstar",
+      "aliases": ["hotstar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nirma",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Motherson",
+      "aliases": ["samvardhana motherson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pidilite",
+      "aliases": ["fevicol", "pidilite industries"],
+      "tier": "edge"
+    },
+    {
+      "display": "Videocon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Micromax",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lava",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "boAt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Urban Company",
+      "aliases": ["urbanclap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Delhivery",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Blue Dart",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rapido",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Physics Wallah",
+      "aliases": ["physicswallah"],
+      "tier": "edge"
+    },
+    {
+      "display": "Persistent Systems",
+      "aliases": ["persistent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coforge",
+      "aliases": ["niit technologies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Manipal",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kalyan Jewellers",
+      "aliases": ["kalyan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shoppers Stop",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pantaloons",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "FabIndia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Oberoi Hotels",
+      "aliases": ["oberoi", "east india hotels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Essar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "NSE",
+      "aliases": ["national stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "BSE",
+      "aliases": ["bombay stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Federal Bank",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "IDBI Bank",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank of India",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ICICI Prudential",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "NDTV",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Justdial",
+      "aliases": ["just dial"],
+      "tier": "edge"
+    },
+    {
+      "display": "BharatPe",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MobiKwik",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Parle Agro",
+      "aliases": ["frooti", "appy fizz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Himalaya",
+      "aliases": ["himalaya wellness"],
+      "tier": "edge"
+    },
+    {
+      "display": "United Breweries",
+      "aliases": ["kingfisher beer", "ub group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cafe Coffee Day",
+      "aliases": ["ccd", "coffee day"],
+      "tier": "edge"
+    },
+    {
+      "display": "BookMyShow",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "PVR INOX",
+      "aliases": ["pvr", "inox"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bata India",
+      "aliases": ["bata"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mamaearth",
+      "aliases": ["honasa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tata Play",
+      "aliases": ["tata sky"],
+      "tier": "edge"
+    },
+    {
+      "display": "India Post",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Postman",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "redBus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Goibibo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hero Cycles",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Times Group",
+      "aliases": ["times of india", "bennett coleman", "toi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rebel Foods",
+      "aliases": ["faasos"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jubilant FoodWorks",
+      "aliases": ["jubilant", "dominos india"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adani Wilmar",
+      "aliases": ["awl agri", "fortune oil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bajaj Allianz",
+      "aliases": ["bajaj general"],
+      "tier": "edge"
+    },
+    {
+      "display": "Apollo Pharmacy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cult.fit",
+      "aliases": ["curefit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Usha",
+      "aliases": ["usha international"],
+      "tier": "edge"
+    },
+    {
+      "display": "Koo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Old Monk",
+      "aliases": ["mohan meakin"],
+      "tier": "edge"
+    },
+    {
+      "display": "United Spirits",
+      "aliases": ["usl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mysore Paints",
+      "aliases": ["mysore paints and varnish", "mpvl"],
+      "tier": "fattail",
+      "fact": "This small state-owned firm makes the ink dabbed on voters' fingers in Indian elections."
+    }
+  ],
+  "tail": [
+    "Karnataka Soaps|ksdl|mysore sandal soap",
+    "Dharampal Satyapal",
+    "Jyothy Labs|jyothy",
+    "Wagh Bakri",
+    "Society Tea",
+    "Priya Gold",
+    "Anmol",
+    "Balaji Wafers|balaji",
+    "Hatsun",
+    "Heritage Foods",
+    "Aavin",
+    "Nandini|karnataka milk federation|kmf",
+    "Amara Raja",
+    "Sterlite|sterlite technologies|stl",
+    "Hindustan Zinc",
+    "NALCO|national aluminium",
+    "Oil India",
+    "Petronet",
+    "Indraprastha Gas",
+    "Mahanagar Gas",
+    "NHPC",
+    "Torrent Power",
+    "CESC",
+    "JSW Energy",
+    "Jindal Stainless",
+    "Welspun",
+    "Trident",
+    "Bombay Dyeing",
+    "Wadia Group|wadia",
+    "Go First|goair|go air",
+    "Air Deccan|deccan",
+    "Container Corporation|concor",
+    "RVNL",
+    "IRFC",
+    "REC",
+    "PFC|power finance corporation",
+    "Mazagon Dock",
+    "Cochin Shipyard",
+    "Garden Reach",
+    "Bharat Forge|kalyani",
+    "Sona Comstar",
+    "Escorts Kubota|escorts",
+    "Sonalika",
+    "TAFE",
+    "BEML",
+    "Thermax",
+    "Polycab",
+    "KEI",
+    "Finolex",
+    "Supreme Industries",
+    "Astral",
+    "Berger Paints|berger",
+    "Kansai Nerolac|nerolac",
+    "Kajaria",
+    "Hindware",
+    "Cera",
+    "Symphony",
+    "Bajaj Electricals",
+    "Orient Electric",
+    "Dixon",
+    "Onida",
+    "BPL",
+    "Karbonn",
+    "Intex",
+    "Noise",
+    "Sify",
+    "Rediff",
+    "Hike",
+    "ShareChat",
+    "Dailyhunt",
+    "Practo",
+    "PharmEasy",
+    "1mg|tata 1mg",
+    "DTDC",
+    "BluSmart",
+    "upGrad",
+    "Vedantu",
+    "NIIT",
+    "Aptech",
+    "Hexaware",
+    "Cyient",
+    "KPIT",
+    "L&T Technology Services|ltts",
+    "Sonata Software",
+    "Happiest Minds",
+    "iGate|patni",
+    "Divi's Laboratories|divis",
+    "Alkem",
+    "Mankind Pharma|mankind",
+    "Intas",
+    "Piramal",
+    "Wockhardt",
+    "Natco",
+    "Laurus Labs",
+    "Fortis Healthcare|fortis",
+    "Max Healthcare",
+    "Narayana Health",
+    "Medanta",
+    "Malabar Gold|malabar",
+    "Joyalukkas",
+    "PC Jeweller",
+    "Peter England",
+    "Allen Solly",
+    "Manyavar|vedant fashions",
+    "Spencer's",
+    "V-Mart",
+    "Lemon Tree",
+    "Godrej Properties",
+    "Lodha|macrotech",
+    "Prestige",
+    "Sobha",
+    "Oberoi Realty",
+    "Unitech",
+    "Jaypee",
+    "GMR",
+    "GVK",
+    "IRB",
+    "Shapoorji Pallonji",
+    "Murugappa",
+    "RPG Group|rpg",
+    "Dalmia|dalmia bharat|dalmia cement",
+    "MCX",
+    "CDSL",
+    "CAMS",
+    "Bandhan Bank",
+    "AU Small Finance Bank",
+    "Indian Bank",
+    "Central Bank of India",
+    "UCO Bank",
+    "Manappuram",
+    "Cholamandalam",
+    "Mahindra Finance",
+    "ICICI Lombard",
+    "New India Assurance",
+    "GIC Re",
+    "Angel One",
+    "Motilal Oswal",
+    "5paisa",
+    "Edelweiss",
+    "Sun TV",
+    "Network18",
+    "Eros",
+    "Dharma Productions",
+    "Infibeam",
+    "IndiaMART",
+    "Shaadi.com",
+    "CarDekho",
+    "Cars24",
+    "Spinny",
+    "Pine Labs",
+    "FreeCharge",
+    "Navi",
+    "Slice",
+    "Jupiter",
+    "Krutrim",
+    "Sarvam AI|sarvam",
+    "Skyroot",
+    "Agnikul",
+    "Pixxel",
+    "JK Tyre",
+    "JK Cement",
+    "JK Lakshmi Cement",
+    "Campa Cola|campa",
+    "Radico Khaitan|radico",
+    "Bira 91|bira",
+    "Chaayos",
+    "Chai Point",
+    "Third Wave Coffee",
+    "Blue Tokai",
+    "Barista",
+    "Vicco",
+    "Biotique",
+    "Forest Essentials",
+    "Sugar Cosmetics",
+    "Relaxo",
+    "Paragon Footwear|paragon",
+    "Liberty Shoes",
+    "Campus Activewear|campus shoes",
+    "Metro Brands",
+    "HMT",
+    "VIP Industries",
+    "Safari Industries",
+    "Nilkamal",
+    "TTK Prestige",
+    "Hawkins",
+    "Butterfly Gandhimathi|butterfly appliances",
+    "Milton",
+    "Cello World|cello",
+    "Camlin|kokuyo camlin",
+    "Hindustan Pencils|nataraj|apsara",
+    "DOMS|doms industries",
+    "Waaree|waaree energies",
+    "Tata Chemicals",
+    "Tata Technologies",
+    "Tata AIG",
+    "Tata AIA",
+    "Tata Projects",
+    "Tata Capital",
+    "Tata Advanced Systems",
+    "Sterling and Wilson",
+    "Ultraviolette",
+    "Revolt Motors",
+    "River Mobility",
+    "Jawa Motorcycles|jawa yezdi|classic legends|yezdi",
+    "Atlas Cycles",
+    "Mu Sigma",
+    "Fractal Analytics|fractal",
+    "BrowserStack",
+    "Druva",
+    "Chargebee",
+    "Zetwerk",
+    "Infra.Market",
+    "OfBusiness",
+    "Udaan",
+    "Pocket FM",
+    "Kuku FM",
+    "Gaana",
+    "JioSaavn|saavn",
+    "Zivame",
+    "Bewakoof",
+    "Pepperfry",
+    "Urban Ladder",
+    "Wakefit",
+    "Sheela Foam|sleepwell",
+    "ixigo",
+    "Yatra",
+    "Cleartrip",
+    "EaseMyTrip",
+    "AbhiBus",
+    "Porter",
+    "Shadowfax",
+    "Ecom Express",
+    "XpressBees",
+    "Shiprocket",
+    "Gati",
+    "Transport Corporation of India|tci",
+    "VRL Logistics|vrl",
+    "Devyani International|devyani",
+    "Barbeque Nation",
+    "Wow! Momo",
+    "Licious",
+    "Country Delight",
+    "Epigamia",
+    "Milky Mist",
+    "Siyaram",
+    "Vimal",
+    "Lux Industries|lux cozi",
+    "Rupa",
+    "Dollar Industries",
+    "Amrutanjan",
+    "Baidyanath",
+    "Hamdard",
+    "Bharat Dynamics|bdl",
+    "L&T Finance",
+    "NSDL",
+    "KFin Technologies|kfintech",
+    "The Hindu|kasturi and sons",
+    "ABP",
+    "India Today|aaj tak|tv today",
+    "Dainik Bhaskar|db corp",
+    "Dainik Jagran|jagran",
+    "Malayala Manorama",
+    "Republic TV",
+    "ACT Fibernet",
+    "Excitel",
+    "Hathway",
+    "Dish TV",
+    "Den Networks",
+    "Adani Energy Solutions|adani transmission",
+    "Adani Total Gas",
+    "Reliance Capital",
+    "Reliance Infrastructure",
+    "RBL Bank|rbl",
+    "Karur Vysya Bank",
+    "South Indian Bank",
+    "Jammu & Kashmir Bank",
+    "Karnataka Bank",
+    "Indian Overseas Bank|iob",
+    "Bank of Maharashtra",
+    "Punjab & Sind Bank",
+    "Ujjivan",
+    "Equitas",
+    "LIC Housing Finance",
+    "PNB Housing",
+    "HUDCO",
+    "IREDA",
+    "SJVN",
+    "IRCON",
+    "RITES",
+    "RailTel",
+    "NBCC",
+    "Engineers India|eil",
+    "Solar Industries",
+    "Paras Defence",
+    "Data Patterns",
+    "ideaForge",
+    "Zen Technologies",
+    "Kaynes",
+    "Syrma SGS",
+    "Netweb",
+    "Tejas Networks",
+    "Redington",
+    "Rategain",
+    "Latent View",
+    "Zensar",
+    "Birlasoft",
+    "Mastek",
+    "Newgen",
+    "Intellect Design",
+    "Ramco",
+    "Tally|tally solutions",
+    "3i Infotech",
+    "MapmyIndia",
+    "Quick Heal",
+    "UPL",
+    "PI Industries",
+    "Coromandel",
+    "Chambal Fertilisers",
+    "IFFCO",
+    "Deepak Nitrite",
+    "SRF",
+    "Aarti Industries",
+    "Gujarat Fluorochemicals",
+    "Ramco Cements",
+    "India Cements",
+    "Birla Corporation",
+    "ABG Shipyard",
+    "Punj Lloyd",
+    "Lanco",
+    "Hindustan Construction|hcc",
+    "NCC",
+    "KEC International|kec",
+    "Carborundum Universal",
+    "Sundaram Finance",
+    "Sundram Fasteners",
+    "Uno Minda|minda",
+    "Greaves Cotton|greaves",
+    "Premier Automobiles",
+    "Ajanta Pharma|ajanta",
+    "Ipca",
+    "Granules",
+    "Gland Pharma",
+    "Strides",
+    "JB Chemicals",
+    "Panacea Biotec",
+    "Dr Lal PathLabs|lal pathlabs",
+    "Thyrocare",
+    "Aster DM|aster",
+    "KIMS",
+    "Aravind Eye Care",
+    "Bikanervala",
+    "Bikano",
+    "Saravana Bhavan|hotel saravana bhavan",
+    "Cremica",
+    "Mrs Bectors|bectors",
+    "Venky's",
+    "Suguna",
+    "KRBL|india gate",
+    "LT Foods|daawat",
+    "Balrampur Chini",
+    "Bombay Burmah",
+    "Tata Coffee",
+    "Balkrishna Industries|bkt",
+    "Arvind Fashions",
+    "Biba",
+    "Global Desi",
+    "Anita Dongre",
+    "Sabyasachi",
+    "Tribhovandas Bhimji Zaveri|tbz",
+    "CaratLane",
+    "BlueStone",
+    "Senco Gold|senco",
+    "Giva",
+    "Phoenix Mills",
+    "Brigade",
+    "Puravankara",
+    "Hiranandani",
+    "Raheja",
+    "Ansal",
+    "Supertech",
+    "Amrapali",
+    "Indiabulls",
+    "ITC Hotels",
+    "Leela",
+    "Mahindra Holidays|club mahindra",
+    "Wonderla",
+    "Nazara",
+    "Mobile Premier League|mpl",
+    "Games24x7",
+    "WinZO",
+    "Balaji Telefilms",
+    "Red Chillies Entertainment|red chillies",
+    "Excel Entertainment",
+    "Saregama",
+    "Tips Industries",
+    "UTV",
+    "Shemaroo",
+    "Amar Chitra Katha",
+    "Eruditus",
+    "Scaler",
+    "Simplilearn",
+    "Great Learning",
+    "Khatabook",
+    "OkCredit",
+    "Fi Money",
+    "KreditBee",
+    "Billdesk",
+    "Cashfree",
+    "CoinDCX",
+    "CoinSwitch",
+    "WazirX",
+    "Acko",
+    "Go Digit|digit",
+    "Star Health",
+    "Livspace",
+    "NoBroker",
+    "HomeLane",
+    "Magicbricks",
+    "99acres",
+    "Housing.com",
+    "Quikr",
+    "Droom",
+    "Purplle",
+    "FirstCry",
+    "Hopscotch",
+    "Limeroad",
+    "Ajio",
+    "Tata Cliq",
+    "Tata Neu",
+    "Netmeds",
+    "Apna",
+    "Dunzo",
+    "Ninjacart",
+    "Waycool",
+    "DeHaat",
+    "Log9",
+    "Exponent Energy",
+    "Euler Motors",
+    "Bounce",
+    "Yulu",
+    "Chalo",
+    "GalaxEye",
+    "Dhruva Space",
+    "Bellatrix",
+    "Nestlé India|maggi",
+    "Colgate-Palmolive India|colgate",
+    "Hyundai Motor India|hyundai india",
+    "Abbott India",
+    "Siemens India",
+    "Bosch India",
+    "Genpact",
+    "Cognizant",
+    "Aakash|aakash institute"
+  ],
+  "ambiguous": [
+    {
+      "text": "apollo",
+      "answers": ["apollo-hospitals", "apollo-tyres", "apollo-pharmacy"]
+    },
+    {
+      "text": "jk",
+      "answers": ["jk-tyre", "jk-cement", "jk-lakshmi-cement"]
+    },
+    {
+      "text": "apollo group",
+      "answers": ["apollo-hospitals", "apollo-tyres"]
+    }
+  ],
+  "notes": "Open list: large listed firms, household brands, start-ups and some defunct names (Satyam, Jet Airways, Kingfisher). Jaguar Land Rover is British, so it is only an alias of its owner Tata Motors. Indian arms of foreign firms count where they are listed in India or are household names there. Cognizant and Genpact began in India. A bare Tata, Reliance, Adani or Bajaj goes to the group or best known firm. Near-neighbour warnings (Vedanta and Vedantu, NALCO and Natco, Kalyani and Kalyan) are real separate firms; the rarer one has typo help off. Fat Tail sources: https://en.wikipedia.org/wiki/Mysore_Paints_and_Varnish https://businesstoday.in/magazine/features/mysore-and-varnish-ink-polls-in-india/story/198801.html"
+}

@@ -1,0 +1,929 @@
+{
+  "id": "trader-type",
+  "slot": 4,
+  "text": "Name a type of trader or investor.",
+  "label": "Type of trader",
+  "category": "People",
+  "scope": "Kinds of trader, investor or market player, by style, size, asset or nickname. No real people.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": ["trader", "traders", "investor", "investors", "trading", "investing"]
+  },
+  "sources": [
+    "https://www.daytrading.com/types-of-traders",
+    "https://jollycontrarian.com/index.php?title=Belgian_dentist"
+  ],
+  "answers": [
+    {
+      "display": "Day trader",
+      "aliases": ["day", "intraday"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Swing trader",
+      "aliases": ["swing"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Scalper",
+      "aliases": ["scalp", "scalping"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Position trader",
+      "aliases": ["position"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Long-term investor",
+      "aliases": ["long term", "buy and hold", "buy and hold investor", "holder", "hodler", "long-term", "hold"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Retail trader",
+      "aliases": [
+        "retail",
+        "retail investor",
+        "Individual investor",
+        "individual",
+        "private investor",
+        "mom and pop",
+        "mom and pop investor",
+        "small investor"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Institutional investor",
+      "aliases": ["institutional", "institution", "institutions"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Value investor",
+      "aliases": ["value"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Growth investor",
+      "aliases": ["growth"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Angel investor",
+      "aliases": ["angel", "business angel"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Venture capitalist",
+      "aliases": ["vc", "venture capital", "venture", "vcs"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Hedge fund",
+      "aliases": ["hedge fund manager", "hedge fund trader"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Whale",
+      "aliases": ["crypto whale", "bitcoin whale"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Algorithmic trader",
+      "aliases": [
+        "algo",
+        "algorithmic",
+        "algo trader",
+        "bot",
+        "automated",
+        "robot",
+        "algorithm",
+        "trading bot",
+        "black box"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Options trader",
+      "aliases": ["options", "option"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Forex trader",
+      "aliases": ["forex", "fx", "currency", "currency trader", "fx trader"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crypto trader",
+      "aliases": ["crypto", "cryptocurrency", "bitcoin", "crypto investor", "crypto bro"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Futures trader",
+      "aliases": ["futures"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stock trader",
+      "aliases": [
+        "stock",
+        "stocks",
+        "equity",
+        "equities",
+        "equity trader",
+        "share trader",
+        "shares",
+        "stock market investor"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Commodity trader",
+      "aliases": ["commodity", "commodities"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bond trader",
+      "aliases": ["bond", "bonds", "fixed income", "fixed income trader", "bond investor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dividend investor",
+      "aliases": ["dividend", "income", "income investor", "dividends"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Index investor",
+      "aliases": ["index", "passive", "passive investor", "index fund investor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Active investor",
+      "aliases": ["active"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Momentum trader",
+      "aliases": ["momentum", "momo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trend follower",
+      "aliases": ["trend", "trend trader", "trend following"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Contrarian",
+      "aliases": ["contrarian investor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Short seller",
+      "aliases": ["short", "shorter", "bear raider", "shorts", "short selling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bull",
+      "aliases": ["bullish"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bear",
+      "aliases": ["bearish"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arbitrageur",
+      "aliases": ["arbitrage", "arb", "arbs", "arbitrager", "arbitrage trader"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Market maker",
+      "aliases": ["mm", "market making"],
+      "tier": "offindex"
+    },
+    {
+      "display": "High-frequency trader",
+      "aliases": ["hft", "high frequency"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quant",
+      "aliases": ["quantitative", "quant trader", "quantitative trader"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Prop trader",
+      "aliases": ["proprietary trader", "proprietary", "prop", "prop firm trader", "funded trader"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Technical trader",
+      "aliases": ["technical", "technical analyst", "chartist", "chart trader"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fundamental trader",
+      "aliases": ["fundamental", "fundamentals trader", "fundamental analyst"],
+      "tier": "offindex"
+    },
+    {
+      "display": "News trader",
+      "aliases": ["news", "event trader"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Speculator",
+      "aliases": ["spec", "speculative", "speculators"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hedger",
+      "aliases": ["hedge", "hedgers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Activist investor",
+      "aliases": ["activist", "shareholder activist"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Accredited investor",
+      "aliases": ["accredited", "sophisticated investor", "qualified investor", "sophisticated"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Private equity investor",
+      "aliases": ["private equity", "pe", "private equity firm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Property investor",
+      "aliases": ["real estate", "real estate investor", "property", "landlord", "buy to let", "house flipper"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Macro trader",
+      "aliases": ["macro", "global macro"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Insider",
+      "aliases": ["insider trader", "insider trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gambler",
+      "aliases": ["gambling", "yolo trader", "yolo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bagholder",
+      "aliases": ["bag holder"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Diamond hands",
+      "aliases": ["diamond handed"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Paper hands",
+      "aliases": ["weak hands", "panic seller", "panic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mutual fund",
+      "aliases": ["fund manager", "mutual fund manager", "portfolio manager", "funds", "asset manager"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pension fund",
+      "aliases": ["pension", "pension funds"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Beginner",
+      "aliases": ["novice", "newbie", "noob", "rookie", "amateur", "inexperienced", "new trader", "new investor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Professional trader",
+      "aliases": [
+        "professional",
+        "pro",
+        "full-time trader",
+        "full time",
+        "expert",
+        "experienced",
+        "experienced trader"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Part-time trader",
+      "aliases": ["part time", "hobbyist", "hobby", "weekend trader"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Penny stock trader",
+      "aliases": ["penny stock", "penny"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ESG investor",
+      "aliases": [
+        "esg",
+        "ethical",
+        "ethical investor",
+        "socially responsible",
+        "sustainable",
+        "impact",
+        "impact investor",
+        "green"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Broker",
+      "aliases": ["stockbroker", "dealer", "broker-dealer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Robinhood trader",
+      "aliases": ["robinhood"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Degen",
+      "aliases": ["degenerate", "ape", "apes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Smart money",
+      "tier": "offindex"
+    },
+    {
+      "display": "Vulture investor",
+      "aliases": ["vulture", "vulture fund", "distressed", "distressed debt investor", "vultures"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shareholder",
+      "aliases": ["stockholder", "minority shareholder", "majority shareholder"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buyer",
+      "aliases": ["buyers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Seller",
+      "aliases": ["sellers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ETF trader",
+      "aliases": ["etf", "etfs", "etf investor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Copy trader",
+      "aliases": ["copy", "social trader", "mirror trader"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dumb money",
+      "tier": "edge"
+    },
+    {
+      "display": "Floor trader",
+      "aliases": ["floor", "pit trader", "pit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rogue trader",
+      "aliases": ["rogue"],
+      "tier": "edge"
+    },
+    {
+      "display": "Family office",
+      "tier": "edge"
+    },
+    {
+      "display": "Sovereign wealth fund",
+      "aliases": ["swf", "sovereign", "sovereign fund", "sovereign wealth"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paper trader",
+      "aliases": ["paper", "demo trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Merger arbitrageur",
+      "aliases": ["merger arbitrage", "risk arb", "merger arb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Short-term trader",
+      "aliases": ["short term", "short-term investor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pig",
+      "aliases": ["pigs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sheep",
+      "tier": "edge"
+    },
+    {
+      "display": "Pattern day trader",
+      "aliases": ["pdt", "pattern"],
+      "tier": "edge"
+    },
+    {
+      "display": "Discretionary trader",
+      "aliases": ["discretionary", "manual trader", "manual"],
+      "tier": "edge"
+    },
+    {
+      "display": "Systematic trader",
+      "aliases": ["systematic", "rules-based", "mechanical trader", "mechanical", "system trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Breakout trader",
+      "aliases": ["breakout"],
+      "tier": "edge"
+    },
+    {
+      "display": "Range trader",
+      "aliases": ["range"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reversal trader",
+      "aliases": ["reversal", "mean reversion trader", "mean reversion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Price action trader",
+      "aliases": ["price action"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pairs trader",
+      "aliases": ["pairs", "pair trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grid trader",
+      "aliases": ["grid"],
+      "tier": "edge"
+    },
+    {
+      "display": "Volatility trader",
+      "aliases": ["volatility", "vol trader", "vol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spread trader",
+      "aliases": ["spread"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carry trader",
+      "aliases": ["carry"],
+      "tier": "edge"
+    },
+    {
+      "display": "Overnight trader",
+      "aliases": ["overnight"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dip buyer",
+      "aliases": ["buy the dip", "buys the dip", "btfd", "bottom fisher"],
+      "tier": "edge"
+    },
+    {
+      "display": "Factor investor",
+      "aliases": ["factor", "smart beta investor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tape reader",
+      "aliases": ["order flow trader", "order flow", "tape reading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Local",
+      "aliases": ["locals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Execution trader",
+      "aliases": ["execution", "sales trader", "agency trader", "agency"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buy-side trader",
+      "aliases": ["buy side", "buyside"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sell-side trader",
+      "aliases": ["sell side", "sellside"],
+      "tier": "edge"
+    },
+    {
+      "display": "Noise trader",
+      "aliases": ["noise"],
+      "tier": "edge"
+    },
+    {
+      "display": "Informed trader",
+      "aliases": ["informed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liquidity provider",
+      "aliases": ["lp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liquidity taker",
+      "aliases": ["taker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Block trader",
+      "aliases": ["block"],
+      "tier": "edge"
+    },
+    {
+      "display": "Energy trader",
+      "aliases": ["energy", "oil trader", "oil", "gas trader", "power trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Metals trader",
+      "aliases": ["gold trader", "gold investor", "metals", "silver trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Swap trader",
+      "aliases": ["swaps", "derivatives trader", "derivatives", "swaps trader", "swap"],
+      "tier": "edge"
+    },
+    {
+      "display": "CFD trader",
+      "aliases": ["cfd", "spread better", "spread bettor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Credit trader",
+      "aliases": ["credit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rates trader",
+      "aliases": ["rates", "interest rate trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Endowment",
+      "aliases": ["endowment fund", "university endowment", "foundation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Insurance company",
+      "aliases": ["insurer", "insurance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Investment bank",
+      "aliases": ["investment banker", "banker", "bank trader", "banks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central bank",
+      "aliases": ["central banks", "government investor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commodity trading advisor",
+      "aliases": ["cta", "managed futures trader", "managed futures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Limited partner",
+      "aliases": ["limited partners"],
+      "tier": "edge"
+    },
+    {
+      "display": "General partner",
+      "aliases": ["gp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seed investor",
+      "aliases": ["seed", "early stage", "early-stage investor", "pre-seed", "startup", "startup investor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cornerstone investor",
+      "aliases": ["cornerstone", "anchor investor", "anchor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Strategic investor",
+      "aliases": ["strategic", "corporate venture", "corporate investor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foreign investor",
+      "aliases": ["foreign", "overseas investor"],
+      "tier": "edge"
+    },
+    {
+      "display": "High-net-worth individual",
+      "aliases": [
+        "hnwi",
+        "high net worth",
+        "ultra high net worth",
+        "uhnw",
+        "rich investor",
+        "wealthy investor",
+        "millionaire",
+        "billionaire",
+        "rich",
+        "wealthy"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Bondholder",
+      "aliases": ["bondholders", "creditor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Corporate raider",
+      "aliases": ["raider", "asset stripper", "takeover artist"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mrs Watanabe",
+      "aliases": ["mrs watanabe", "watanabe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stag",
+      "aliases": ["stags", "ipo flipper", "ipo investor", "flipper"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aggressive investor",
+      "aliases": ["aggressive", "risk taker", "risk seeker", "high risk", "risk seeking"],
+      "tier": "edge"
+    },
+    {
+      "display": "Conservative investor",
+      "aliases": ["conservative", "risk averse", "cautious", "defensive", "low risk", "defensive investor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moderate investor",
+      "aliases": ["moderate", "balanced"],
+      "tier": "edge"
+    },
+    {
+      "display": "Emotional trader",
+      "aliases": ["emotional", "fomo trader", "fomo", "revenge trader", "impulsive"],
+      "tier": "edge"
+    },
+    {
+      "display": "Meme stock trader",
+      "aliases": ["meme", "meme trader", "wallstreetbets", "reddit trader", "redditor", "meme stock investor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Collector",
+      "aliases": ["art investor", "art collector", "collectibles investor", "wine investor", "wine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crowdfunder",
+      "aliases": ["crowdfunding", "crowdfunding investor", "peer-to-peer lender"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dollar-cost averager",
+      "aliases": ["dca", "dollar cost averaging", "dca investor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seasonal trader",
+      "aliases": ["seasonal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Statistical arbitrageur",
+      "aliases": ["stat arb", "statistical arbitrage"],
+      "tier": "edge"
+    },
+    {
+      "display": "NFT trader",
+      "aliases": ["nft", "nft flipper", "nft collector", "nfts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robo-advisor",
+      "aliases": ["robo", "robo adviser", "robo investor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Retirement saver",
+      "aliases": ["retirement investor", "retirement", "saver", "retiree"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sniper",
+      "aliases": ["sniper trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Specialist",
+      "aliases": ["designated market maker", "dmm", "nyse specialist"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lazy investor",
+      "aliases": ["bogleheads", "boglehead", "couch potato", "couch potato investor", "lazy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Self-directed investor",
+      "aliases": ["diy investor", "self directed", "diy", "self employed trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Long",
+      "aliases": ["longs", "long trader", "long investor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Margin trader",
+      "aliases": ["margin", "leveraged trader", "leverage trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Signal trader",
+      "aliases": ["signal", "signal follower"],
+      "tier": "edge"
+    },
+    {
+      "display": "Financial adviser",
+      "aliases": ["financial advisor", "advisor", "adviser", "wealth manager", "money manager"],
+      "tier": "edge"
+    },
+    {
+      "display": "Influencer",
+      "aliases": ["finfluencer", "trading influencer", "guru", "trading guru"],
+      "tier": "edge"
+    },
+    {
+      "display": "Young investor",
+      "aliases": ["gen z", "millennial", "student", "gen z investor", "millennial investor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Investment club",
+      "tier": "edge"
+    },
+    {
+      "display": "Islamic investor",
+      "aliases": ["halal", "sharia", "islamic", "shariah investor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Naked short seller",
+      "aliases": ["naked short", "naked shorter"],
+      "tier": "edge"
+    },
+    {
+      "display": "Employee shareholder",
+      "aliases": ["employee", "founder"],
+      "tier": "edge"
+    },
+    {
+      "display": "Belgian dentist",
+      "aliases": ["belgian dentists", "the belgian dentist"],
+      "tier": "fattail",
+      "fact": "The bond market once pictured its typical small investor as a cautious Belgian dentist."
+    }
+  ],
+  "tail": [
+    "Turtle trader|turtle|turtles",
+    "Tick trader|tick|tick scalper",
+    "Net-net investor|cigar butt investor|deep value|deep value investor|cigar butt|net net",
+    "GARP investor|garp|growth at a reasonable price",
+    "Quality investor|quality",
+    "Small-cap investor|small cap",
+    "Micro-cap investor|micro cap|microcap",
+    "Thematic investor|thematic",
+    "Special situations investor|special situations|special sits",
+    "Event-driven investor|event driven|event-driven",
+    "Convertible arbitrageur|convertible arbitrage|convert arb",
+    "Fast money|hot money|fast money trader",
+    "Real money investor|real money|real money account",
+    "Long-only manager|long only",
+    "Long/short manager|long short|long/short",
+    "Market timer|timer|market timing",
+    "Sector rotator|sector rotation|sector trader|sector",
+    "Top-down investor|top down",
+    "Bottom-up investor|bottom up|stock picker",
+    "Gann trader|gann",
+    "Elliott wave trader|elliott wave|elliottician|wave trader",
+    "ICT trader|ict|smc trader|smc|smart money concepts trader",
+    "Fibonacci trader|fibonacci|fib trader",
+    "Harmonic trader|harmonic",
+    "Fader|fade trader|fade",
+    "Gap trader|gap",
+    "Pre-market trader|premarket|after hours trader|after hours|extended hours trader|pre market",
+    "0DTE trader|0dte|zero dte trader",
+    "Premium seller|theta gang|option seller|option writer|options seller",
+    "MEV searcher|mev|mev bot|searcher",
+    "Yield farmer|yield farming|staker|farmer",
+    "Airdrop farmer|airdrop hunter|airdropper",
+    "Bitcoin maximalist|maxi|bitcoin maxi|maximalist",
+    "Jobber|stockjobber|jobbers",
+    "Interdealer broker|inter-dealer broker|idb",
+    "Bucket shop|bucketeer",
+    "Boiler room trader|boiler room|cold caller",
+    "Pump and dumper|pump and dump|manipulator|market manipulator",
+    "Spoofer|spoofing|layerer",
+    "Front runner|front-running|front running",
+    "Dual-capacity trader|dual capacity",
+    "Basis trader|basis",
+    "Physical trader|physical|physical commodity trader",
+    "Grain trader|grain|agricultural trader|agricultural|softs trader",
+    "Weather trader|weather",
+    "Carbon trader|carbon|emissions trader|emissions",
+    "Equity derivatives trader|equity derivatives|exotics trader|exotics",
+    "Repo trader|repo",
+    "Index arbitrageur|index arbitrage|index arb",
+    "Latency arbitrageur|latency arbitrage|latency arb",
+    "Fund of funds|fof|fund-of-funds",
+    "High-yield investor|junk bond investor|high yield",
+    "Mezzanine investor|mezzanine|mezz",
+    "Buyout investor|buyout|lbo investor|leveraged buyout",
+    "Secondary buyer|secondaries|secondaries investor",
+    "Super angel|micro vc|solo gp",
+    "Search fund investor|search fund",
+    "Friends and family|family and friends",
+    "White knight|friendly bidder",
+    "Greenmailer|greenmail",
+    "Bond vigilante|bond vigilantes|vigilante",
+    "Widows and orphans|widow and orphan",
+    "Permabull|perma bull",
+    "Permabear|perma bear",
+    "Gold bug|gold bugs",
+    "Tourist|tourists|tourist investor",
+    "Coattail investor|coattail|cloner",
+    "Politician trader|congress trader|politician|congress",
+    "Barbell investor|barbell",
+    "Tax-lien investor|tax lien",
+    "Land banker|land investor|land",
+    "Reit investor|reit|reits",
+    "Farmland investor|farmland|timber investor",
+    "Litigation funder|litigation finance",
+    "Bargain hunter|bargain hunters",
+    "Forced seller",
+    "Lame duck|lame ducks",
+    "Rabbit|rabbits",
+    "Chicken|chickens",
+    "Trust fund|trust|trust fund investor",
+    "Syndicate|investor syndicate|angel syndicate",
+    "Shark|sharks",
+    "Multi-asset investor|multi asset|multi-asset trader",
+    "Analyst|research analyst",
+    "Overtrader|overtrading",
+    "Unsophisticated investor|unsophisticated|non-accredited|non-accredited investor",
+    "Silent investor|silent|silent partner",
+    "Lead investor|lead",
+    "Qualified institutional buyer|qib",
+    "Holding company",
+    "Biotech investor|biotech",
+    "Rebalancer|rebalancing investor"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by presence in broker lists and daily speech. Nicknames for groups count, single real people do not. Bull and bear are separate because they are opposites. Fat tail sources: https://jollycontrarian.com/index.php?title=Belgian_dentist and https://www.globalcapital.com/article/28mss7ctnpdchq9i57e3j/people-and-markets/comment/move-over-belgian-dentist-heres-the-british-beautician Near neighbours in the check are all real, separate names. The Edge tier may run slightly over its band because plain words stay out of the Dark Pool."
+}

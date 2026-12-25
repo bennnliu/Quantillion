@@ -1,0 +1,999 @@
+{
+  "id": "math-puzzle",
+  "slot": 7,
+  "text": "Name a famous maths or logic puzzle.",
+  "label": "Maths or logic puzzle",
+  "category": "Puzzles",
+  "scope": "Brain-teasers, riddles, puzzle games and famous problems that an amateur can grasp.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 80,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "puzzle",
+      "puzzles",
+      "problem",
+      "problems",
+      "riddle",
+      "riddles",
+      "paradox",
+      "game",
+      "conundrum",
+      "brain teaser",
+      "brainteaser"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_puzzle_topics",
+    "https://en.wikipedia.org/wiki/Archimedes%27s_cattle_problem",
+    "https://oeis.org/A096151"
+  ],
+  "answers": [
+    {
+      "display": "Sudoku",
+      "aliases": ["su doku", "soduku", "suduko", "sodoku", "sudoko"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Rubik's Cube",
+      "aliases": [
+        "rubiks",
+        "rubix cube",
+        "rubics cube",
+        "magic cube",
+        "3x3 cube",
+        "speedcube",
+        "rubik",
+        "rubiks cube puzzle",
+        "rubix"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Monty Hall problem",
+      "aliases": [
+        "three doors problem",
+        "goat problem",
+        "3 doors",
+        "three doors",
+        "goats and car",
+        "car and goats",
+        "lets make a deal",
+        "monty hall",
+        "monte hall",
+        "3 door problem",
+        "behind the doors"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tower of Hanoi",
+      "aliases": ["towers of hanoi", "hanoi", "tower of brahma", "lucas tower"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Magic square",
+      "aliases": ["3x3 magic square", "lo shu square", "lo shu", "magic squares"],
+      "tier": "consensus"
+    },
+    {
+      "display": "River crossing puzzle",
+      "aliases": [
+        "fox goose and bag of beans",
+        "wolf goat and cabbage",
+        "fox chicken and grain",
+        "fox goose",
+        "wolf goat cabbage",
+        "fox chicken grain",
+        "fox and goose",
+        "fox and chicken",
+        "farmer crossing the river",
+        "river crossing",
+        "crossing the river",
+        "chicken fox and grain",
+        "fox chicken corn",
+        "fox chicken",
+        "wolf goat",
+        "goat wolf cabbage",
+        "farmer fox chicken grain",
+        "boat crossing",
+        "farmer wolf goat cabbage",
+        "fox"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Seven Bridges of Königsberg",
+      "aliases": [
+        "bridges of konigsberg",
+        "konigsberg bridge",
+        "konigsberg bridges",
+        "konigsberg",
+        "seven bridges",
+        "7 bridges",
+        "konisberg bridges",
+        "kaliningrad bridges"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Travelling salesman problem",
+      "aliases": [
+        "traveling salesman",
+        "travelling salesman",
+        "tsp",
+        "travelling salesperson",
+        "traveling salesperson"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Einstein's riddle",
+      "aliases": [
+        "zebra puzzle",
+        "einsteins puzzle",
+        "einstein",
+        "zebra",
+        "who owns the fish",
+        "who owns the zebra",
+        "five houses",
+        "einstein puzzle",
+        "the fish riddle"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Birthday problem",
+      "aliases": ["birthday paradox", "birthday", "birthdays", "shared birthday"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Prisoner's dilemma",
+      "aliases": ["prisoners dilemma", "prisoner dilemma", "prisoners dilema"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Eight queens puzzle",
+      "aliases": ["8 queens", "n queens", "eight queens", "queens puzzle", "queens", "queens on a chessboard"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Knight's tour",
+      "aliases": ["knights tour", "knight tour"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Knights and knaves",
+      "aliases": [
+        "two guards",
+        "two doors two guards",
+        "liar and truth teller",
+        "truth tellers and liars",
+        "two guards two doors",
+        "knights and liars",
+        "heaven and hell doors",
+        "one lies one tells the truth",
+        "two doors",
+        "truth teller and liar",
+        "truth and lies",
+        "truth and liar",
+        "liars and truth tellers",
+        "two brothers"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Four colour problem",
+      "aliases": [
+        "four color problem",
+        "four colour theorem",
+        "four color theorem",
+        "map colouring",
+        "four color map",
+        "map coloring",
+        "four colour"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Collatz conjecture",
+      "aliases": [
+        "3n plus 1",
+        "3n+1",
+        "3x+1",
+        "3x plus 1",
+        "collatz",
+        "hailstone sequence",
+        "syracuse problem",
+        "hailstone",
+        "colatz"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fermat's Last Theorem",
+      "aliases": ["fermat"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Goldbach's conjecture",
+      "aliases": ["goldbach"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tangram",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "KenKen",
+      "aliases": ["ken ken", "calcudoku", "mathdoku", "kendoku", "ken-ken puzzle"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kakuro",
+      "aliases": ["cross sums", "cross sum"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nonogram",
+      "aliases": ["picross", "griddler", "hanjie", "paint by numbers", "nonograms", "japanese crossword"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fifteen puzzle",
+      "aliases": [
+        "15 puzzle",
+        "sliding puzzle",
+        "sliding tiles",
+        "slide puzzle",
+        "sliding tile puzzle",
+        "n puzzle",
+        "8 puzzle",
+        "boss puzzle",
+        "mystic square",
+        "sliding block puzzle",
+        "fifteen"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nine dots puzzle",
+      "aliases": ["nine dots", "9 dots", "nine dot puzzle", "9 dot", "connect the nine dots"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zeno's paradox",
+      "aliases": [
+        "achilles and the tortoise",
+        "zeno",
+        "tortoise and hare",
+        "achilles and tortoise",
+        "dichotomy paradox",
+        "arrow paradox",
+        "zenos arrow"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Two envelopes problem",
+      "aliases": ["two envelope paradox", "envelope problem", "exchange paradox", "envelope paradox"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Unexpected hanging paradox",
+      "aliases": [
+        "surprise exam",
+        "hangman paradox",
+        "surprise test",
+        "unexpected hanging",
+        "surprise hanging",
+        "surprise examination"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wheat and chessboard problem",
+      "aliases": [
+        "grains on a chessboard",
+        "rice on a chessboard",
+        "wheat and chessboard",
+        "chessboard grains",
+        "rice and chessboard",
+        "grains of rice",
+        "doubling grains",
+        "grain of rice",
+        "chessboard problem",
+        "rice and chess"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Liar paradox",
+      "aliases": ["epimenides paradox", "liar", "this statement is false", "liars paradox"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Squaring the circle",
+      "aliases": ["quadrature of the circle", "square the circle", "circle squaring"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mastermind",
+      "aliases": ["bulls and cows", "master mind"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Minesweeper",
+      "aliases": ["mine sweeper"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Water jug problem",
+      "aliases": [
+        "water jugs",
+        "die hard problem",
+        "3 and 5 gallon jugs",
+        "three jugs problem",
+        "water pouring puzzle",
+        "water pouring",
+        "die hard water jug",
+        "jug problem",
+        "two jugs",
+        "water jug",
+        "water jugs puzzle",
+        "die hard",
+        "3 gallon 5 gallon",
+        "jugs",
+        "buckets of water"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coin weighing puzzle",
+      "aliases": [
+        "counterfeit coin",
+        "twelve coins",
+        "12 coins",
+        "balance puzzle",
+        "odd coin",
+        "fake coin",
+        "8 balls",
+        "eight balls",
+        "twelve balls",
+        "12 balls",
+        "heavy ball",
+        "counterfeit coins",
+        "weighing puzzle",
+        "12 coin problem",
+        "balance scale",
+        "12 balls weighing",
+        "weighing balls",
+        "9 balls",
+        "8 balls puzzle",
+        "nine balls",
+        "weighing coins",
+        "balls and scale",
+        "heavier ball",
+        "12 marbles",
+        "fake coin problem"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Missing dollar riddle",
+      "aliases": [
+        "missing dollar",
+        "missing pound",
+        "bellboy",
+        "hotel bill",
+        "three men in a hotel",
+        "30 dollar room",
+        "bellhop",
+        "30 dollar riddle",
+        "missing pound riddle",
+        "extra dollar"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Blue eyes puzzle",
+      "aliases": [
+        "blue eyes",
+        "blue eyed islanders",
+        "green eyes",
+        "common knowledge puzzle",
+        "green eyed logic puzzle",
+        "blue eyed island",
+        "blue eyed people"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Matchstick puzzle",
+      "aliases": ["matchsticks", "toothpick puzzle", "matches puzzle", "match stick", "matches"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Egg drop puzzle",
+      "aliases": [
+        "egg drop",
+        "two egg problem",
+        "two eggs",
+        "100 floors",
+        "egg dropping",
+        "egg dropping puzzle",
+        "two eggs 100 floors"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Light bulb puzzle",
+      "aliases": [
+        "three light switches",
+        "three switches",
+        "3 light switches",
+        "light switch puzzle",
+        "light switches",
+        "three light bulbs",
+        "3 switches",
+        "light bulb",
+        "light bulbs",
+        "three bulbs"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hilbert's hotel",
+      "aliases": ["hilberts hotel", "infinite hotel", "grand hotel", "hilbert hotel", "hilbert"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nim",
+      "aliases": ["nim game", "matchstick game", "marienbad"],
+      "tier": "offindex"
+    },
+    {
+      "display": "2048",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chess puzzle",
+      "aliases": ["mate in one", "mate in two", "chess problem", "mate in three", "chess", "checkmate puzzle"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maze",
+      "aliases": ["labyrinth", "mazes", "maze solving"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Missionaries and cannibals",
+      "aliases": ["jealous husbands", "cannibals and missionaries", "missionaries"],
+      "tier": "edge"
+    },
+    {
+      "display": "100 prisoners problem",
+      "aliases": [
+        "hundred prisoners",
+        "100 prisoners",
+        "hundred prisoners problem",
+        "one hundred prisoners",
+        "100 prisoner problem",
+        "prisoners and boxes"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Bridge and torch problem",
+      "aliases": [
+        "bridge and torch",
+        "torch and bridge",
+        "crossing the bridge",
+        "bridge crossing",
+        "flashlight and bridge",
+        "bridge and flashlight",
+        "u2 bridge problem"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Josephus problem",
+      "aliases": ["josephus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pirate game",
+      "aliases": [
+        "pirate loot",
+        "pirate gold",
+        "five pirates",
+        "pirates and gold",
+        "pirate treasure",
+        "5 pirates",
+        "pirate"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Missing square puzzle",
+      "aliases": ["missing square", "curry paradox", "curry triangle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prisoners and hats puzzle",
+      "aliases": [
+        "hat puzzle",
+        "prisoners hats",
+        "hats puzzle",
+        "black and white hats",
+        "coloured hats",
+        "hat riddle",
+        "wise men and hats",
+        "three hats",
+        "king's wise men",
+        "colored hats",
+        "hats",
+        "hat colour puzzle",
+        "100 hats"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Cheryl's Birthday",
+      "aliases": ["cheryl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hardest Logic Puzzle Ever",
+      "aliases": ["three gods", "three gods riddle", "boolos puzzle", "hardest logic puzzle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Three utilities problem",
+      "aliases": [
+        "utilities",
+        "gas water electricity",
+        "three cottages",
+        "three houses three utilities",
+        "gas water and electricity",
+        "water gas and electricity",
+        "k3,3",
+        "three houses"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Send more money",
+      "aliases": ["cryptarithm", "verbal arithmetic", "alphametic", "cryptarithmetic", "cryptarithms"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bat and ball problem",
+      "aliases": ["bat and ball"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lily pad problem",
+      "aliases": ["lily pads", "lily pad", "lilypad", "lily pond", "water lily"],
+      "tier": "edge"
+    },
+    {
+      "display": "100 lockers problem",
+      "aliases": ["locker problem", "hundred lockers", "100 doors", "locker puzzle", "lockers", "1000 lockers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sleeping Beauty problem",
+      "aliases": ["sleeping beauty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Secretary problem",
+      "aliases": [
+        "marriage problem",
+        "optimal stopping",
+        "best choice problem",
+        "sultans dowry",
+        "fussy suitor",
+        "secretary"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "St. Petersburg paradox",
+      "aliases": ["st petersburg", "saint petersburg paradox", "st petersburg lottery"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barber paradox",
+      "aliases": ["russells paradox", "russell paradox", "barber", "russell"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fibonacci's rabbits",
+      "aliases": ["rabbit problem", "fibonacci rabbit problem", "rabbits", "breeding rabbits", "fibonacci"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peg solitaire",
+      "aliases": ["hi q", "solo noble", "peg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rush Hour",
+      "aliases": ["car parking puzzle", "unblock me"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sokoban",
+      "aliases": ["warehouse keeper"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boy or girl paradox",
+      "aliases": ["two child problem", "two children problem", "boy girl paradox", "boy or girl", "two child"],
+      "tier": "edge"
+    },
+    {
+      "display": "Knapsack problem",
+      "aliases": ["rucksack problem", "knapsack"],
+      "tier": "edge"
+    },
+    {
+      "display": "Killer sudoku",
+      "aliases": ["sum doku"],
+      "tier": "edge"
+    },
+    {
+      "display": "Handshake problem",
+      "aliases": ["handshakes", "handshake"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clock angle problem",
+      "aliases": ["clock hands problem", "clock angle", "clock hands", "clock puzzle", "clock"],
+      "tier": "edge"
+    },
+    {
+      "display": "Soma cube",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pentomino",
+      "aliases": ["pentominoes", "polyomino", "polyominoes", "pentominos"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infinite monkey theorem",
+      "aliases": ["infinite monkey", "monkeys and typewriters", "infinite monkeys"],
+      "tier": "edge"
+    },
+    {
+      "display": "Newcomb's paradox",
+      "aliases": ["newcombs problem", "newcomb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lights Out",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Muddy children puzzle",
+      "aliases": ["muddy children"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mutilated chessboard problem",
+      "aliases": ["dominoes on a chessboard", "mutilated chessboard", "mutilated chess board"],
+      "tier": "edge"
+    },
+    {
+      "display": "Countdown numbers game",
+      "aliases": ["countdown", "numbers round"],
+      "tier": "edge"
+    },
+    {
+      "display": "Latin square",
+      "aliases": ["latin squares", "graeco latin square"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ages puzzle",
+      "aliases": ["sum of ages", "how old is mary", "age puzzle", "age problem", "ages"],
+      "tier": "edge"
+    },
+    {
+      "display": "Two trains puzzle",
+      "aliases": [
+        "fly between two trains",
+        "two trains",
+        "bird between two trains",
+        "train puzzle",
+        "two trains and a fly",
+        "fly and trains",
+        "two trains and a bird",
+        "trains",
+        "train problem"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Burning rope puzzle",
+      "aliases": ["burning ropes", "two ropes", "burning fuses", "burning rope", "two burning ropes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Horse racing puzzle",
+      "aliases": ["25 horses", "horse race puzzle", "25 horses 5 tracks", "horses"],
+      "tier": "edge"
+    },
+    {
+      "display": "Snail in the well",
+      "aliases": [
+        "snail climbing a wall",
+        "frog in the well",
+        "snail and the wall",
+        "snail",
+        "frog in a well",
+        "snail climbing a well"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "As I was going to St Ives",
+      "aliases": ["st ives", "going to st ives", "st ives riddle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Poisoned wine puzzle",
+      "aliases": ["poisoned wine", "1000 bottles of wine", "poison wine", "1000 wine bottles"],
+      "tier": "edge"
+    },
+    {
+      "display": "Twin prime conjecture",
+      "aliases": ["twin primes", "twin prime"],
+      "tier": "edge"
+    },
+    {
+      "display": "Four fours",
+      "aliases": ["four fours puzzle", "4 fours", "four 4s"],
+      "tier": "edge"
+    },
+    {
+      "display": "24 game",
+      "aliases": ["24", "make 24", "twenty four game", "24 puzzle", "24 card game"],
+      "tier": "edge"
+    },
+    {
+      "display": "Logic grid puzzle",
+      "aliases": ["logic grid", "logic problems", "grid logic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Riddle of the Sphinx",
+      "aliases": ["sphinx", "sphinx riddle", "oedipus riddle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Simpson's paradox",
+      "aliases": ["simpson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Raven paradox",
+      "aliases": ["hempels paradox"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fermi problem",
+      "aliases": ["how many piano tuners", "piano tuners in chicago", "fermi estimate", "fermi question", "fermi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Manhole cover puzzle",
+      "aliases": ["why are manhole covers round", "manhole covers", "manhole"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tic-tac-toe",
+      "aliases": ["noughts and crosses", "ultimate tic tac toe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dots and boxes",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nerdle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Order of operations puzzle",
+      "aliases": ["order of operations", "bodmas", "pemdas", "viral maths problem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Connect Four",
+      "aliases": ["connect 4"],
+      "tier": "edge"
+    },
+    {
+      "display": "Archimedes' cattle problem",
+      "aliases": ["cattle problem", "archimedes cattle", "cattle of the sun", "problema bovinum", "cattle"],
+      "tier": "fattail",
+      "fact": "The smallest herd that solves Archimedes' cattle problem is a number with 206,545 digits."
+    },
+    {
+      "display": "Bertrand paradox",
+      "aliases": ["bertrand chord paradox"],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Cross-number puzzle|crossnumber|cross figure|number crossword",
+    "Sangaku",
+    "Truel|three way duel",
+    "Moving sofa problem|sofa problem|sofa|moving sofa",
+    "Monkey and the coconuts|coconuts|monkey and coconuts|sailors and coconuts|five sailors",
+    "Ostomachion|stomachion|loculus of archimedes|archimedes box",
+    "Doubling the cube|delian problem|duplicating the cube|duplication of the cube",
+    "Trisecting the angle|angle trisection|trisecting an angle|trisect an angle",
+    "Thirty-six officers problem|36 officers|thirty six officers|eulers officers",
+    "Kirkman's schoolgirl problem|kirkman|schoolgirl problem|schoolgirls|fifteen schoolgirls",
+    "Buffon's needle problem|buffon needle|buffon|buffons needle",
+    "Problem of points|division of the stakes|unfinished game",
+    "Gambler's ruin",
+    "Bertrand's box paradox|bertrands box|three card problem|three cards|bertrand box",
+    "Three prisoners problem|three prisoners",
+    "Three daughters puzzle|ages of three children|ages of three daughters|census taker|census taker problem|three daughters",
+    "Sum and Product Puzzle|sum and product|impossible puzzle|freudenthal problem|mr s and mr p",
+    "Ant on a rubber rope|ant on a rope|rubber rope|ant and rubber rope",
+    "Rope around the Earth|string around the earth|string girdling earth|rope round the earth",
+    "Potato paradox|potatoes|potato",
+    "17 camels puzzle|17 camels|camel inheritance|seventeen camels|18th camel|19 camels",
+    "Camel and bananas problem|camel and bananas|camel banana",
+    "Jeep problem|jeep|exploration problem|desert crossing",
+    "Wine and water puzzle|wine and water|water and wine|mixing wine and water",
+    "Haberdasher's puzzle|haberdashers|haberdasher|dudeney dissection|triangle to square",
+    "Spider and the fly problem|spider and fly",
+    "Langley's Adventitious Angles|langley|adventitious angles|hardest easy geometry problem|worlds hardest easy geometry problem",
+    "Napoleon's problem|napoleon",
+    "Malfatti problem|malfatti circles|malfatti",
+    "Problem of Apollonius|apollonius|apollonian problem",
+    "Happy ending problem|happy ending",
+    "Kissing number problem|kissing number|kissing spheres",
+    "No-three-in-line problem|no three in line",
+    "Lonely runner conjecture|lonely runner",
+    "Perfect cuboid problem|perfect cuboid|euler brick|perfect euler brick",
+    "Kepler conjecture|sphere packing|cannonball stacking|kepler",
+    "Cannonball problem|cannonball|cannonballs",
+    "Squaring the square|squared square",
+    "Eternity puzzle|eternity|eternity ii",
+    "Instant Insanity",
+    "Icosian game|icosian|hamiltons puzzle|traveller's dodecahedron",
+    "Ménage problem|menage",
+    "Dining philosophers problem|dining philosophers",
+    "Hat-check problem|derangements|hat check|matching hats",
+    "Coupon collector's problem|coupon collector",
+    "Coin rotation paradox|coin rotation|rolling coin",
+    "Nontransitive dice|intransitive dice|efron dice|efrons dice",
+    "Chinese rings|baguenaudier|cardans rings|chinese ring puzzle",
+    "Rubik's Revenge|4x4 cube|4x4 rubiks cube",
+    "Pocket Cube|2x2 cube|2x2 rubiks cube|mini cube",
+    "Pyraminx",
+    "Megaminx",
+    "Professor's Cube|5x5 cube",
+    "Snake cube|kibble cube",
+    "T puzzle|t",
+    "Burr puzzle|wooden burr|burr",
+    "Egg of Columbus|columbus egg",
+    "Induction puzzles|induction",
+    "Situation puzzle|lateral thinking puzzle|lateral thinking|yes no puzzle|situation",
+    "Futoshiki|unequal|more or less",
+    "Hitori",
+    "Nurikabe",
+    "Slitherlink|loop the loop|fences|loopy",
+    "Hashiwokakero|hashi",
+    "Masyu",
+    "Heyawake",
+    "Fillomino",
+    "Shikaku|rectangles",
+    "Akari|light up",
+    "Tents and Trees|tents",
+    "Battleship puzzle|battleships|bimaru|battleship|solitaire battleships",
+    "Star Battle|two not touch|linkedin queens",
+    "Skyscrapers|skyscraper|towers",
+    "Numberlink|flow free|arukone",
+    "Takuzu|binairo|binary puzzle|tango|binero|linkedin tango|tohu wa vohu",
+    "Hidato|hidoku",
+    "Str8ts|straights",
+    "Suguru|tectonic",
+    "Kuromasu",
+    "Ripple Effect",
+    "LITS|nuruomino",
+    "Yajilin",
+    "Samurai sudoku",
+    "Survo puzzle|survo",
+    "Tower of London|tower of london test",
+    "Wason selection task|wason|four cards|wason test",
+    "Bongard problem|bongard",
+    "Raven's Progressive Matrices|raven matrices|ravens matrices|progressive matrices|ravens",
+    "Langford's problem|langford pairing|langford",
+    "Magic hexagon",
+    "Magic star",
+    "Magic triangle|perimeter magic triangle",
+    "Postage stamp problem|postage stamp|chicken mcnugget problem|frobenius coin problem|coin problem|mcnugget|frobenius",
+    "Guarini's puzzle|four knights puzzle|knight exchange|guarini",
+    "Interesting number paradox",
+    "Sorites paradox|heap paradox|paradox of the heap|sorites",
+    "Banach-Tarski paradox|banach tarski",
+    "Coastline paradox|coastline",
+    "Crossed ladders problem|crossed ladders|ladder problem|ladders",
+    "Goat grazing problem|goat grazing|grazing goat|goat problem in a field",
+    "Broken stick problem|broken stick|stick breaking|triangle from a broken stick",
+    "Ants on a triangle|three ants|3 ants on a triangle|three ants on a triangle",
+    "Penney's game|penney ante|penney",
+    "Sicherman dice|sicherman",
+    "Angel problem|angel and devil",
+    "Art gallery problem|art gallery|museum guard",
+    "Fair cake-cutting|cake cutting|fair division|cutting a cake|cut the cake",
+    "Handcuff puzzle|disentanglement puzzle|disentanglement|handcuffs",
+    "Hourglass puzzle|egg timer puzzle|hourglass|two hourglasses|hourglasses|egg timer",
+    "Squares on a chessboard|how many squares on a chessboard|counting squares|how many squares",
+    "How many triangles|counting triangles|count the triangles|triangles",
+    "Mislabelled boxes puzzle|apples and oranges|mislabeled jars|three boxes|mislabelled boxes|mislabeled boxes|fruit boxes",
+    "Kropki",
+    "Numbrix",
+    "Thermo sudoku|thermometer sudoku",
+    "Napkin folding problem|napkin folding|paper folding",
+    "Random walk|drunkards walk|drunken sailor",
+    "Painter's paradox|gabriels horn",
+    "Hex"
+  ],
+  "ambiguous": [
+    {
+      "text": "bertrand",
+      "answers": ["bertrand-s-box-paradox", "bertrand-paradox"]
+    },
+    {
+      "text": "prisoners",
+      "answers": ["prisoner-s-dilemma", "100-prisoners-problem", "three-prisoners-problem", "prisoners-and-hats-puzzle"]
+    },
+    {
+      "text": "bridge",
+      "answers": ["seven-bridges-of-konigsberg", "bridge-and-torch-problem", "hashiwokakero"]
+    },
+    {
+      "text": "bridges",
+      "answers": ["seven-bridges-of-konigsberg", "bridge-and-torch-problem", "hashiwokakero"]
+    },
+    {
+      "text": "chessboard",
+      "answers": ["wheat-and-chessboard-problem", "mutilated-chessboard-problem", "eight-queens-puzzle"]
+    },
+    {
+      "text": "goat",
+      "answers": ["monty-hall-problem", "river-crossing-puzzle", "goat-grazing-problem"]
+    },
+    {
+      "text": "goats",
+      "answers": ["monty-hall-problem", "river-crossing-puzzle", "goat-grazing-problem"]
+    },
+    {
+      "text": "camel",
+      "answers": ["17-camels-puzzle", "camel-and-bananas-problem"]
+    },
+    {
+      "text": "camels",
+      "answers": ["17-camels-puzzle", "camel-and-bananas-problem"]
+    }
+  ],
+  "notes": "Ranked by popular fame (judgement). Crosswords, jigsaws and other word or picture puzzles are left out. Paradoxes count where they are told as puzzles. Unsolved problems count when they can be stated in a line; Riemann and P versus NP are left out. Fat Tail fact: https://en.wikipedia.org/wiki/Archimedes%27s_cattle_problem and https://oeis.org/A096151 (206,545 digits) Near-neighbour warnings are fine: the pairs are short or look-alike names, both valid, and exact text always wins."
+}

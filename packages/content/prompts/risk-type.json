@@ -1,0 +1,993 @@
+{
+  "id": "risk-type",
+  "slot": 4,
+  "text": "Name a type of risk.",
+  "label": "Type of risk",
+  "category": "Risk",
+  "scope": "Any named kind of risk in finance, business or daily life. The word \"risk\" is optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 120,
+  "strip": {
+    "prefix": ["risk of", "the risk of"],
+    "suffix": ["risk", "risks", "hazard"]
+  },
+  "sources": [
+    "https://www.nasdaq.com/glossary/w/wrong-way-risk",
+    "https://www.risk.net/definition/wrong-way-risk-wwr",
+    "https://capital.com/en-au/learn/glossary/financial-risk-definition"
+  ],
+  "answers": [
+    {
+      "display": "Market risk",
+      "tier": "consensus",
+      "aliases": ["market"]
+    },
+    {
+      "display": "Credit risk",
+      "tier": "consensus",
+      "aliases": ["credit", "lending"]
+    },
+    {
+      "display": "Interest rate risk",
+      "aliases": ["interest", "interest rate", "rate", "rates"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Liquidity risk",
+      "aliases": ["liquidity", "illiquidity"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Operational risk",
+      "aliases": ["operational", "operation", "ops", "operations"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Inflation risk",
+      "aliases": ["purchasing power", "inflation"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Currency risk",
+      "aliases": ["exchange rate", "fx", "foreign exchange", "forex", "currency", "exchange", "translation risk"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Default risk",
+      "aliases": ["default", "defaulting", "bad debt", "non payment", "repayment"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Political risk",
+      "aliases": ["political", "politics", "government", "election", "elections", "brexit"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Counterparty risk",
+      "aliases": ["counterparty"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Tail risk",
+      "aliases": ["tail", "black swan", "black swan risk", "fat tail"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Systemic risk",
+      "aliases": ["systemic"],
+      "tier": "crowded",
+      "noFuzzy": true
+    },
+    {
+      "display": "Moral hazard",
+      "tier": "crowded",
+      "aliases": ["moral"]
+    },
+    {
+      "display": "Systematic risk",
+      "aliases": ["undiversifiable", "non-diversifiable", "beta risk", "systematic"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Unsystematic risk",
+      "aliases": [
+        "idiosyncratic",
+        "specific",
+        "diversifiable",
+        "company-specific",
+        "stock-specific",
+        "company specific",
+        "firm-specific",
+        "non-systematic",
+        "unsystematic",
+        "single name"
+      ],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Business risk",
+      "aliases": ["business", "commercial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Financial risk",
+      "aliases": ["financial", "money risk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reputational risk",
+      "aliases": ["reputation", "reputational", "brand"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Legal risk",
+      "aliases": ["legal", "litigation", "lawsuit", "lawsuits"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Regulatory risk",
+      "aliases": ["regulatory", "regulation", "legislative", "legislation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Compliance risk",
+      "aliases": ["compliance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cyber risk",
+      "aliases": [
+        "cyber",
+        "cybersecurity",
+        "cyber security",
+        "cyber attack",
+        "hacking",
+        "hack",
+        "information security",
+        "it security"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Climate risk",
+      "aliases": ["climate", "climate change"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Environmental risk",
+      "aliases": ["environmental", "environment", "esg", "pollution"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Country risk",
+      "aliases": ["country", "foreign investment"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sovereign risk",
+      "aliases": ["sovereign", "sovereign debt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Geopolitical risk",
+      "aliases": ["geopolitical", "geopolitics", "war", "conflict"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Concentration risk",
+      "aliases": ["concentration"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Volatility risk",
+      "aliases": ["volatility", "vega risk", "vol"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Strategic risk",
+      "aliases": ["strategic", "strategy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reinvestment risk",
+      "aliases": ["reinvestment"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Leverage risk",
+      "aliases": ["leverage", "gearing", "debt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fraud risk",
+      "aliases": ["fraud", "theft", "crime", "scam", "financial crime", "identity theft"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Health risk",
+      "aliases": ["health", "illness", "disease", "sickness", "medical"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Safety risk",
+      "aliases": [
+        "safety",
+        "health and safety",
+        "accident",
+        "injury",
+        "accidents",
+        "occupational",
+        "workplace",
+        "occupational hazard"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fire risk",
+      "aliases": ["fire"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Flood risk",
+      "aliases": ["flood", "flooding"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit spread risk",
+      "aliases": ["spread risk", "spread", "credit spread"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Commodity risk",
+      "aliases": ["commodity price", "commodity", "commodities"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Equity risk",
+      "aliases": ["equity", "stock risk", "stock market", "stocks", "share price", "equities"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Price risk",
+      "aliases": ["price", "asset price"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Longevity risk",
+      "aliases": ["longevity", "outliving your money"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mortality risk",
+      "aliases": ["mortality", "death", "dying", "life"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Economic risk",
+      "aliases": ["economic", "economy risk", "recession", "macroeconomic", "macro"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Investment risk",
+      "aliases": ["investment", "investing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Natural disaster risk",
+      "aliases": [
+        "natural disaster",
+        "catastrophe",
+        "cat",
+        "disaster",
+        "nat cat",
+        "earthquake",
+        "hurricane",
+        "catastrophic",
+        "tsunami",
+        "landslide",
+        "natural",
+        "natural hazard"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Project risk",
+      "aliases": ["project"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bankruptcy risk",
+      "aliases": ["bankruptcy", "insolvency", "solvency", "ruin", "risk of ruin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Supply chain risk",
+      "aliases": ["supply chain", "supplier", "supply", "supply risk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Model risk",
+      "aliases": ["model", "modelling", "modeling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Technology risk",
+      "aliases": ["technology", "tech", "it", "it risk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tax risk",
+      "aliases": ["tax", "taxation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Human error",
+      "aliases": ["people risk", "people", "human"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Competition risk",
+      "aliases": ["competition", "competitive", "competitor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gap risk",
+      "aliases": ["gap", "overnight risk", "overnight", "weekend"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Execution risk",
+      "aliases": ["execution", "implementation", "slippage"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pandemic risk",
+      "aliases": ["pandemic", "epidemic", "covid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Downside risk",
+      "aliases": ["downside"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Loss risk",
+      "aliases": ["loss", "losing money", "loss of capital", "capital risk", "capital loss", "losing", "capital"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Data risk",
+      "aliases": ["data", "data breach", "data loss", "data privacy", "privacy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Weather risk",
+      "aliases": ["weather", "extreme weather", "tornado", "storm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Terrorism risk",
+      "aliases": ["terrorism", "terrorist", "terror"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Driving risk",
+      "aliases": ["driving", "traffic", "car accident", "car crash", "road"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cancer risk",
+      "aliases": ["cancer", "smoking"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AI risk",
+      "aliases": ["artificial intelligence", "ai"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Personal risk",
+      "aliases": ["personal", "relationship", "divorce"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Property risk",
+      "aliases": ["property", "real estate", "housing", "vacancy", "tenant", "vacancy risk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Settlement risk",
+      "aliases": ["settlement", "herstatt", "herstatt risk", "delivery risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Basis risk",
+      "aliases": ["basis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Duration risk",
+      "aliases": ["duration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prepayment risk",
+      "aliases": ["prepayment", "early repayment", "prepay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Call risk",
+      "aliases": ["callable", "call"],
+      "tier": "edge"
+    },
+    {
+      "display": "Event risk",
+      "aliases": ["event", "headline", "headline risk", "news"],
+      "tier": "edge"
+    },
+    {
+      "display": "Correlation risk",
+      "aliases": ["correlation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Key person risk",
+      "aliases": ["key man", "key person", "key man risk", "key employee", "bus factor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Funding risk",
+      "aliases": [
+        "funding",
+        "funding liquidity",
+        "refinancing",
+        "refinancing risk",
+        "rollover",
+        "rollover risk",
+        "roll-over"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Underwriting risk",
+      "aliases": ["underwriting", "insurance", "insurance risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maturity risk",
+      "aliases": ["maturity", "maturity mismatch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yield curve risk",
+      "aliases": ["yield curve", "curve", "yield"],
+      "tier": "edge"
+    },
+    {
+      "display": "Downgrade risk",
+      "aliases": ["downgrade", "rating", "ratings", "credit migration", "migration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Delta risk",
+      "aliases": ["delta", "directional risk", "directional", "direction"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gamma risk",
+      "aliases": ["gamma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Assignment risk",
+      "aliases": ["assignment", "early assignment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Contagion risk",
+      "aliases": ["contagion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Third-party risk",
+      "aliases": ["third party", "vendor", "outsourcing", "vendor risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Agency risk",
+      "aliases": ["principal-agent", "agency", "principal agent problem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Conduct risk",
+      "aliases": ["conduct", "misconduct"],
+      "tier": "edge"
+    },
+    {
+      "display": "Governance risk",
+      "aliases": ["governance", "corporate governance", "management risk", "management"],
+      "tier": "edge"
+    },
+    {
+      "display": "Audit risk",
+      "aliases": ["audit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inherent risk",
+      "aliases": ["inherent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Control risk",
+      "aliases": ["control"],
+      "tier": "edge"
+    },
+    {
+      "display": "Transition risk",
+      "aliases": ["transition", "carbon", "energy transition"],
+      "tier": "edge"
+    },
+    {
+      "display": "Physical risk",
+      "aliases": ["physical", "physical climate risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Custody risk",
+      "aliases": ["custody", "custodian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smart contract risk",
+      "aliases": ["smart contract"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stranded asset risk",
+      "aliases": ["stranded asset", "stranded assets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Transaction risk",
+      "aliases": ["transaction", "transaction exposure"],
+      "tier": "edge"
+    },
+    {
+      "display": "Timing risk",
+      "aliases": ["timing", "market timing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sequence risk",
+      "aliases": ["sequence of returns", "sequence", "sequence of returns risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Construction risk",
+      "aliases": ["construction", "building"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trade risk",
+      "aliases": ["trade", "tariff", "tariffs", "trade war"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nuclear risk",
+      "aliases": ["nuclear"],
+      "tier": "edge"
+    },
+    {
+      "display": "Biological risk",
+      "aliases": ["biological", "biohazard", "bio", "biosecurity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chemical risk",
+      "aliases": ["chemical"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heart attack risk",
+      "aliases": ["cardiovascular", "heart disease", "heart", "heart attack"],
+      "tier": "edge"
+    },
+    {
+      "display": "Choking hazard",
+      "aliases": ["choking"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trip hazard",
+      "aliases": ["trip", "tripping", "slip", "slipping", "falling", "slips and trips", "fall", "falls"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flight risk",
+      "aliases": ["flight"],
+      "tier": "edge"
+    },
+    {
+      "display": "Relative risk",
+      "aliases": ["relative"],
+      "tier": "edge"
+    },
+    {
+      "display": "Absolute risk",
+      "aliases": ["absolute"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pure risk",
+      "aliases": ["pure"],
+      "tier": "edge"
+    },
+    {
+      "display": "Speculative risk",
+      "aliases": ["speculative", "speculation", "gambling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Active risk",
+      "aliases": ["active", "tracking error", "tracking"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inventory risk",
+      "aliases": ["inventory", "obsolescence", "stock obsolescence"],
+      "tier": "edge"
+    },
+    {
+      "display": "Job loss risk",
+      "aliases": ["unemployment", "job", "job loss", "redundancy", "career", "career risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Opportunity cost risk",
+      "aliases": ["opportunity", "opportunity cost", "missing out"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dividend risk",
+      "aliases": ["dividend"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crash risk",
+      "aliases": ["crash", "market crash", "stock market crash", "bubble"],
+      "tier": "edge"
+    },
+    {
+      "display": "Behavioural risk",
+      "aliases": ["behavioral", "behavioural", "emotional", "psychological", "emotional risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Information risk",
+      "aliases": ["information"],
+      "tier": "edge"
+    },
+    {
+      "display": "Contract risk",
+      "aliases": ["contract", "contractual"],
+      "tier": "edge"
+    },
+    {
+      "display": "Social risk",
+      "aliases": ["social"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ethical risk",
+      "aliases": ["ethical", "ethics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Startup risk",
+      "aliases": ["start-up", "venture", "entrepreneurial", "new venture"],
+      "tier": "edge"
+    },
+    {
+      "display": "Demand risk",
+      "aliases": ["demand", "customer", "customer risk", "sales", "sales risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Calculated risk",
+      "aliases": ["calculated"],
+      "tier": "edge"
+    },
+    {
+      "display": "Internal risk",
+      "aliases": ["internal"],
+      "tier": "edge"
+    },
+    {
+      "display": "External risk",
+      "aliases": ["external"],
+      "tier": "edge"
+    },
+    {
+      "display": "Technical risk",
+      "aliases": ["technical"],
+      "tier": "edge"
+    },
+    {
+      "display": "Workforce risk",
+      "aliases": ["employee", "employees", "staff", "staffing", "hr", "workforce"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marketing risk",
+      "aliases": ["marketing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Collateral risk",
+      "aliases": ["collateral", "margin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Emerging risk",
+      "aliases": ["emerging", "emerging market", "emerging markets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Product liability risk",
+      "aliases": ["product liability", "product", "product recall", "liability"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ransomware risk",
+      "aliases": ["ransomware", "malware", "phishing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quality risk",
+      "aliases": ["quality"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cost risk",
+      "aliases": ["cost", "cost overrun", "budget"],
+      "tier": "edge"
+    },
+    {
+      "display": "Drought risk",
+      "aliases": ["drought", "water", "water scarcity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Drowning risk",
+      "aliases": ["drowning"],
+      "tier": "edge"
+    },
+    {
+      "display": "Radiation risk",
+      "aliases": ["radiation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Portfolio risk",
+      "aliases": ["portfolio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pregnancy risk",
+      "aliases": ["pregnancy", "childbirth"],
+      "tier": "edge"
+    },
+    {
+      "display": "Genetic risk",
+      "aliases": ["genetic", "hereditary"],
+      "tier": "edge"
+    },
+    {
+      "display": "Insider threat",
+      "aliases": ["insider", "insider risk", "rogue trader", "rogue trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Existential risk",
+      "aliases": ["existential", "extinction"],
+      "tier": "edge"
+    },
+    {
+      "display": "Security risk",
+      "aliases": ["security"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crypto risk",
+      "aliases": ["crypto", "cryptocurrency", "bitcoin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bank risk",
+      "aliases": ["banking", "bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trading risk",
+      "aliases": ["trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Industry risk",
+      "aliases": ["industry", "sector", "sector risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Policy risk",
+      "aliases": ["policy", "monetary policy", "central bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Electrical hazard",
+      "aliases": ["electrical", "electric shock", "electrocution"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infection risk",
+      "aliases": ["infection", "contamination", "virus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Poisoning risk",
+      "aliases": ["poisoning", "poison", "food poisoning", "food safety"],
+      "tier": "edge"
+    },
+    {
+      "display": "Explosion risk",
+      "aliases": ["explosion", "explosive"],
+      "tier": "edge"
+    },
+    {
+      "display": "Travel risk",
+      "aliases": ["travel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wrong-way risk",
+      "aliases": ["wrong way", "wwr", "wrong way exposure"],
+      "tier": "fattail",
+      "fact": "The debt you are owed grows just as the one who owes you is falling apart: that is wrong-way risk."
+    },
+    {
+      "display": "Pin risk",
+      "aliases": ["pin"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Transfer risk",
+      "aliases": ["transfer", "convertibility", "convertibility risk"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Expropriation risk",
+      "aliases": ["expropriation", "nationalisation", "nationalization", "confiscation", "seizure"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Detection risk",
+      "aliases": ["detection"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Residual risk",
+      "aliases": ["residual"],
+      "tier": "darkpool"
+    }
+  ],
+  "tail": [
+    "Cultural risk|cultural",
+    "Asset risk|asset",
+    "Pre-settlement risk|pre-settlement|replacement cost|replacement",
+    "Convexity risk|convexity",
+    "Right-way risk|right way",
+    "Extension risk|extension",
+    "Contraction risk|contraction",
+    "Theta risk|theta|time decay",
+    "Jump risk|jump",
+    "Jump-to-default risk|jump to default|jtd",
+    "Fat finger risk|fat finger",
+    "Lapse risk|lapse|surrender",
+    "Morbidity risk|morbidity",
+    "Reserve risk|reserve|reserving",
+    "Accumulation risk|accumulation|aggregation",
+    "Dilution risk|dilution",
+    "Liquidation risk|liquidation|margin call",
+    "Crowding risk|crowding|crowded trade",
+    "Redemption risk|redemption|fund run|bank run|run",
+    "Impermanent loss|impermanent",
+    "Depeg risk|depeg|de-peg|depegging",
+    "Rug pull risk|rug pull|rugpull",
+    "Oracle risk|oracle",
+    "Bridge risk|bridge",
+    "Validator risk|slashing|staking|validator",
+    "Curtailment risk|curtailment",
+    "Volume risk|volume",
+    "Location risk|locational|location",
+    "Off-taker risk|offtaker|offtake",
+    "Completion risk|completion",
+    "Permitting risk|permitting|planning",
+    "Geological risk|geological|exploration|dry hole",
+    "Technology obsolescence|technological obsolescence",
+    "Clinical trial risk|clinical trial|clinical|pipeline",
+    "Patent risk|patent|intellectual property|ip|patent expiry",
+    "Legacy system risk|legacy|legacy systems",
+    "Step-in risk|step in",
+    "Documentation risk|documentation",
+    "Netting risk|netting",
+    "Recovery risk|recovery|recovery rate|loss given default",
+    "Exposure risk|exposure",
+    "Benchmark risk|benchmark",
+    "Style risk|style",
+    "Style drift|style drift risk",
+    "Manager risk|manager|fund manager",
+    "Survivorship risk|survivorship",
+    "Overfitting risk|overfitting|overfit",
+    "Estimation risk|estimation|estimation error",
+    "Parameter risk|parameter",
+    "Knightian uncertainty|ambiguity|ambiguity risk|uncertainty|knightian",
+    "Upside risk|upside",
+    "Asymmetric risk|asymmetric",
+    "Shortfall risk|shortfall",
+    "Drawdown risk|drawdown",
+    "Roll risk|roll|roll yield",
+    "Quanto risk|quanto",
+    "Volatility skew risk|skew|smile",
+    "Rho risk|rho",
+    "Repricing risk|repricing",
+    "Optionality risk|optionality|option risk|option",
+    "Banking book rate risk|irrbb",
+    "Intraday liquidity risk|intraday|intraday liquidity",
+    "Asset-liability risk|asset liability mismatch|asset liability|alm",
+    "Pension risk|pension",
+    "Medical malpractice risk|malpractice|medical malpractice|negligence",
+    "Marine risk|marine|shipping|maritime",
+    "Kidnap risk|kidnap|kidnapping|ransom",
+    "Money laundering risk|money laundering|aml",
+    "Sanctions risk|sanctions|sanction",
+    "Bribery risk|bribery|corruption|bribery and corruption",
+    "Succession risk|succession|succession planning",
+    "Integration risk|integration|merger|merger risk|deal|deal risk",
+    "Pricing risk|pricing|mispricing",
+    "Schedule risk|schedule|delay|delays",
+    "Scope creep risk|scope|scope creep",
+    "Attributable risk|attributable",
+    "Avalanche risk|avalanche",
+    "Volcanic risk|volcanic|volcano",
+    "Asteroid risk|asteroid|meteor|meteorite",
+    "Biodiversity risk|biodiversity|nature|nature loss",
+    "Greenwashing risk|greenwashing",
+    "Voluntary risk|voluntary",
+    "Black-box risk|black box|algorithmic|algorithm|algo",
+    "Unknown risk|unknown|unknown unknowns|hidden|unforeseen",
+    "Deflation risk|deflation",
+    "Stagflation risk|stagflation",
+    "Regime risk|regime change|regime",
+    "Suffocation hazard|suffocation|asphyxiation",
+    "Stroke risk|stroke",
+    "Diabetes risk|diabetes|obesity",
+    "Allergy risk|allergy|allergen",
+    "Asbestos hazard|asbestos",
+    "Sports injury risk|sports injury|sports|sport",
+    "Change risk|change|change management",
+    "Time risk|time",
+    "Burn hazard|burn|burns",
+    "Noise hazard|noise",
+    "Ergonomic hazard|ergonomic",
+    "Secondary risk|secondary",
+    "Aggregate risk|aggregate|total|overall",
+    "Business continuity risk|business continuity|continuity",
+    "Hedging risk|hedging|hedge",
+    "Space weather risk|space weather|solar flare"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by how common each is in risk glossaries and in daily speech. Settlement risk and Herstatt risk are one answer. Fat tail sources: https://www.nasdaq.com/glossary/w/wrong-way-risk and https://www.risk.net/definition/wrong-way-risk-wwr Near neighbours in the check are all real, separate names. The Edge tier may run slightly over its band because plain words stay out of the Dark Pool."
+}

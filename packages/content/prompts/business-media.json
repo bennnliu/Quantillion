@@ -1,0 +1,957 @@
+{
+  "id": "business-media",
+  "slot": 1,
+  "text": "Name a newspaper, magazine or channel that covers business.",
+  "label": "Business media",
+  "category": "Media",
+  "scope": "Papers, magazines, TV, radio, wires and news sites that report business, past or present.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 100,
+  "strip": {
+    "prefix": ["the"],
+    "suffix": ["magazine", "newspaper", "paper", "channel", "tv", "television", "news", "network"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_business_news_channels",
+    "https://en.wikipedia.org/wiki/Lloyd%27s_List"
+  ],
+  "answers": [
+    {
+      "display": "Wall Street Journal",
+      "aliases": ["wsj", "wall st journal"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Financial Times",
+      "aliases": ["ft", "ft alphaville", "ft weekend", "the ft"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bloomberg",
+      "aliases": [
+        "bloomberg tv",
+        "bloomberg television",
+        "bloomberg news",
+        "bloomberg markets",
+        "bloomberg radio",
+        "bloomberg opinion"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "CNBC",
+      "aliases": [
+        "cnbc tv",
+        "squawk box",
+        "mad money",
+        "consumer news and business channel",
+        "cnbc europe",
+        "cnbc asia",
+        "cnbc international"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Forbes",
+      "aliases": ["forbes india", "forbes asia"],
+      "tier": "consensus"
+    },
+    {
+      "display": "The Economist",
+      "aliases": ["economist"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Fortune",
+      "aliases": ["fortune india"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Business Insider",
+      "aliases": ["insider", "businessinsider"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Bloomberg Businessweek",
+      "aliases": ["businessweek", "business week"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Reuters",
+      "aliases": ["thomson reuters", "breakingviews", "reuters breakingviews"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Fox Business",
+      "aliases": ["fox business network", "fbn", "fox business news"],
+      "tier": "offindex"
+    },
+    {
+      "display": "New York Times",
+      "aliases": ["nyt", "ny times", "dealbook"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BBC",
+      "aliases": [
+        "bbc news",
+        "bbc business",
+        "bbc radio 4",
+        "bbc one",
+        "bbc world service",
+        "bbc world news",
+        "radio 4",
+        "bbc 2",
+        "bbc two",
+        "bbc 1"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "CNN",
+      "aliases": ["cnn business", "cnn money", "cnn international", "cnni", "cable news network"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MarketWatch",
+      "aliases": ["market watch"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Barron's",
+      "aliases": ["barrons"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Yahoo Finance",
+      "aliases": ["yahoo", "yahoo news"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Investor's Business Daily",
+      "aliases": ["ibd", "investors business daily"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Washington Post",
+      "aliases": ["wapo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "The Guardian",
+      "aliases": ["guardian", "the observer", "observer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "The Times",
+      "aliases": ["times", "the times of london", "sunday times"],
+      "tier": "offindex"
+    },
+    {
+      "display": "The Telegraph",
+      "aliases": ["daily telegraph", "telegraph", "sunday telegraph"],
+      "tier": "offindex"
+    },
+    {
+      "display": "USA Today",
+      "tier": "offindex"
+    },
+    {
+      "display": "Inc.",
+      "aliases": ["inc magazine"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fast Company",
+      "tier": "offindex"
+    },
+    {
+      "display": "Harvard Business Review",
+      "aliases": ["hbr", "harvard business"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Time",
+      "aliases": ["time magazine"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sky News",
+      "aliases": ["sky business", "sky news business", "sky"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nikkei",
+      "aliases": ["nikkei asia", "nikkei asian review", "nihon keizai shimbun", "nikkei shimbun"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Economic Times",
+      "aliases": ["the economic times", "et now", "et"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Associated Press",
+      "aliases": ["ap"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fox News",
+      "tier": "offindex"
+    },
+    {
+      "display": "South China Morning Post",
+      "aliases": ["scmp", "south china post"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Los Angeles Times",
+      "aliases": ["la times"],
+      "tier": "offindex"
+    },
+    {
+      "display": "The Independent",
+      "aliases": ["independent"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Al Jazeera",
+      "tier": "offindex"
+    },
+    {
+      "display": "ABC",
+      "aliases": ["abc news"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CBS",
+      "aliases": ["cbs news"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NBC",
+      "aliases": ["nbc news"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Politico",
+      "tier": "offindex"
+    },
+    {
+      "display": "Evening Standard",
+      "aliases": ["standard"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Newsweek",
+      "tier": "offindex"
+    },
+    {
+      "display": "MSNBC",
+      "aliases": ["ms now"],
+      "tier": "offindex"
+    },
+    {
+      "display": "The Sun",
+      "aliases": ["sun"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Entrepreneur",
+      "tier": "edge"
+    },
+    {
+      "display": "Money",
+      "aliases": ["money magazine"],
+      "tier": "edge"
+    },
+    {
+      "display": "NPR",
+      "tier": "edge"
+    },
+    {
+      "display": "City A.M.",
+      "aliases": ["city am"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kiplinger",
+      "aliases": ["kiplinger's", "kiplingers", "kiplinger's personal finance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seeking Alpha",
+      "tier": "edge"
+    },
+    {
+      "display": "Investopedia",
+      "tier": "edge"
+    },
+    {
+      "display": "Motley Fool",
+      "aliases": ["the motley fool", "fool"],
+      "tier": "edge"
+    },
+    {
+      "display": "Benzinga",
+      "tier": "edge"
+    },
+    {
+      "display": "Cheddar",
+      "aliases": ["cheddar news"],
+      "tier": "edge"
+    },
+    {
+      "display": "BNN Bloomberg",
+      "aliases": ["bnn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Morningstar",
+      "tier": "edge"
+    },
+    {
+      "display": "Business Standard",
+      "tier": "edge"
+    },
+    {
+      "display": "Mint",
+      "aliases": ["livemint"],
+      "tier": "edge"
+    },
+    {
+      "display": "CNBC TV18",
+      "aliases": ["cnbc tv 18", "tv18"],
+      "tier": "edge"
+    },
+    {
+      "display": "NDTV Profit",
+      "aliases": ["ndtv", "bloombergquint"],
+      "tier": "edge"
+    },
+    {
+      "display": "Caixin",
+      "tier": "edge"
+    },
+    {
+      "display": "Handelsblatt",
+      "tier": "edge"
+    },
+    {
+      "display": "Les Echos",
+      "aliases": ["les échos"],
+      "tier": "edge"
+    },
+    {
+      "display": "Il Sole 24 Ore",
+      "aliases": ["il sole", "sole 24 ore"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expansión",
+      "tier": "edge"
+    },
+    {
+      "display": "Australian Financial Review",
+      "aliases": ["afr", "fin review"],
+      "tier": "edge"
+    },
+    {
+      "display": "Globe and Mail",
+      "aliases": ["the globe and mail"],
+      "tier": "edge"
+    },
+    {
+      "display": "Financial Post",
+      "tier": "edge"
+    },
+    {
+      "display": "Quartz",
+      "tier": "edge"
+    },
+    {
+      "display": "Axios",
+      "tier": "edge"
+    },
+    {
+      "display": "Semafor",
+      "tier": "edge"
+    },
+    {
+      "display": "The Information",
+      "tier": "edge"
+    },
+    {
+      "display": "TechCrunch",
+      "tier": "edge"
+    },
+    {
+      "display": "Chicago Tribune",
+      "tier": "edge"
+    },
+    {
+      "display": "Investors Chronicle",
+      "tier": "edge"
+    },
+    {
+      "display": "MoneyWeek",
+      "aliases": ["money week"],
+      "tier": "edge"
+    },
+    {
+      "display": "This is Money",
+      "tier": "edge"
+    },
+    {
+      "display": "Vox",
+      "tier": "edge"
+    },
+    {
+      "display": "Slate",
+      "tier": "edge"
+    },
+    {
+      "display": "Portfolio",
+      "aliases": ["conde nast portfolio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Business 2.0",
+      "tier": "edge"
+    },
+    {
+      "display": "Red Herring",
+      "tier": "edge"
+    },
+    {
+      "display": "Dow Jones Newswires",
+      "aliases": ["dow jones", "newswires"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zero Hedge",
+      "aliases": ["zerohedge"],
+      "tier": "edge"
+    },
+    {
+      "display": "CoinDesk",
+      "aliases": ["coin desk"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Street",
+      "aliases": ["thestreet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Institutional Investor",
+      "aliases": ["ii"],
+      "tier": "edge"
+    },
+    {
+      "display": "Le Monde",
+      "tier": "edge"
+    },
+    {
+      "display": "NHK",
+      "tier": "edge"
+    },
+    {
+      "display": "Euromoney",
+      "tier": "edge"
+    },
+    {
+      "display": "The Banker",
+      "tier": "edge"
+    },
+    {
+      "display": "American Banker",
+      "tier": "edge"
+    },
+    {
+      "display": "Private Eye",
+      "tier": "edge"
+    },
+    {
+      "display": "Ad Age",
+      "aliases": ["advertising age"],
+      "tier": "edge"
+    },
+    {
+      "display": "Variety",
+      "tier": "edge"
+    },
+    {
+      "display": "PitchBook",
+      "aliases": ["pitch book"],
+      "tier": "edge"
+    },
+    {
+      "display": "Investing.com",
+      "aliases": ["investing com"],
+      "tier": "edge"
+    },
+    {
+      "display": "Morning Brew",
+      "tier": "edge"
+    },
+    {
+      "display": "ProPublica",
+      "tier": "edge"
+    },
+    {
+      "display": "Straits Times",
+      "tier": "edge"
+    },
+    {
+      "display": "Japan Times",
+      "tier": "edge"
+    },
+    {
+      "display": "China Daily",
+      "tier": "edge"
+    },
+    {
+      "display": "Frankfurter Allgemeine",
+      "aliases": ["faz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Le Figaro",
+      "tier": "edge"
+    },
+    {
+      "display": "El País",
+      "tier": "edge"
+    },
+    {
+      "display": "Deutsche Welle",
+      "aliases": ["dw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Euronews",
+      "tier": "edge"
+    },
+    {
+      "display": "France 24",
+      "tier": "edge"
+    },
+    {
+      "display": "Business Today",
+      "tier": "edge"
+    },
+    {
+      "display": "Marketplace",
+      "aliases": ["marketplace radio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Daily Mail",
+      "aliases": ["mail", "mail on sunday", "mail online"],
+      "tier": "edge"
+    },
+    {
+      "display": "Daily Mirror",
+      "aliases": ["the mirror", "mirror"],
+      "tier": "edge"
+    },
+    {
+      "display": "Metro",
+      "tier": "edge"
+    },
+    {
+      "display": "The i Paper",
+      "aliases": ["the i", "i newspaper"],
+      "tier": "edge"
+    },
+    {
+      "display": "New York Post",
+      "aliases": ["ny post"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wired",
+      "tier": "edge"
+    },
+    {
+      "display": "The Atlantic",
+      "aliases": ["atlantic"],
+      "tier": "edge"
+    },
+    {
+      "display": "The New Yorker",
+      "aliases": ["new yorker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Irish Times",
+      "tier": "edge"
+    },
+    {
+      "display": "ITV",
+      "aliases": ["itv news"],
+      "tier": "edge"
+    },
+    {
+      "display": "Channel 4",
+      "aliases": ["channel 4 news", "c4"],
+      "tier": "edge"
+    },
+    {
+      "display": "PBS",
+      "aliases": ["nightly business report", "pbs newshour"],
+      "tier": "edge"
+    },
+    {
+      "display": "CBC",
+      "tier": "edge"
+    },
+    {
+      "display": "Times of India",
+      "aliases": ["toi"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Verge",
+      "tier": "edge"
+    },
+    {
+      "display": "Huffington Post",
+      "aliases": ["huffpost", "huff post"],
+      "tier": "edge"
+    },
+    {
+      "display": "Newsmax",
+      "tier": "edge"
+    },
+    {
+      "display": "LBC",
+      "tier": "edge"
+    },
+    {
+      "display": "Der Spiegel",
+      "aliases": ["spiegel"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Hindu",
+      "aliases": ["hindu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Xinhua",
+      "tier": "edge"
+    },
+    {
+      "display": "AFP",
+      "aliases": ["agence france presse"],
+      "tier": "edge"
+    },
+    {
+      "display": "CoinTelegraph",
+      "aliases": ["coin telegraph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boston Globe",
+      "tier": "edge"
+    },
+    {
+      "display": "Lloyd's List",
+      "aliases": ["lloyds list"],
+      "tier": "fattail",
+      "fact": "It began in 1734 as shipping news for the merchants and insurers at a London coffee house."
+    }
+  ],
+  "tail": [
+    "Risk|risk.net|risk magazine",
+    "Grant's Interest Rate Observer|grants|grant's",
+    "Pensions & Investments|pensions and investments|p&i",
+    "Crain's|crains|crain's new york business",
+    "Adweek",
+    "Campaign",
+    "Modern Healthcare",
+    "Industry Week",
+    "Black Enterprise",
+    "Worth",
+    "Smart Money|smartmoney",
+    "Financial World",
+    "Industry Standard|the industry standard",
+    "Far Eastern Economic Review|feer",
+    "Asiamoney",
+    "Global Finance",
+    "CFO Magazine|cfo",
+    "Accountancy Age",
+    "Accountancy",
+    "Citywire",
+    "Investment Week",
+    "Professional Adviser",
+    "Financial News",
+    "The Deal",
+    "Law360",
+    "Traders Magazine|traders",
+    "Futures Magazine|futures",
+    "Stocks & Commodities|technical analysis of stocks and commodities",
+    "Zacks",
+    "Finimize",
+    "The Hustle",
+    "Puck",
+    "Sifted",
+    "The Ken",
+    "Moneycontrol|money control",
+    "Financial Express",
+    "BusinessLine|business line|hindu business line",
+    "BusinessDay|business day",
+    "Business Daily",
+    "The Edge",
+    "The Business Times|business times",
+    "CCTV-2|cctv 2|cctv finance|cctv",
+    "Yicai",
+    "Securities Times",
+    "Shanghai Securities News",
+    "Maeil Business|maeil business newspaper|maeil kyungje",
+    "Korea Economic Daily|hankyung",
+    "Commercial Times",
+    "Vedomosti",
+    "Kommersant",
+    "RBK|rbc daily",
+    "Puls Biznesu",
+    "Dagens Industri",
+    "Dagens Næringsliv|dagens naeringsliv",
+    "Børsen|borsen",
+    "Kauppalehti",
+    "Het Financieele Dagblad|financieele dagblad|fd",
+    "De Tijd",
+    "L'Echo|lecho",
+    "La Tribune",
+    "BFM Business|bfm",
+    "La Repubblica",
+    "El Economista",
+    "Cinco Días",
+    "Valor Econômico|valor",
+    "Exame",
+    "Gazeta Mercantil",
+    "El Financiero",
+    "Ámbito Financiero|ambito",
+    "El Cronista",
+    "Gestión",
+    "Portafolio",
+    "WirtschaftsWoche|wirtschaftswoche|wiwo",
+    "Manager Magazin|manager magazine",
+    "Capital",
+    "Börsen-Zeitung|boersen zeitung",
+    "Finanz und Wirtschaft",
+    "Neue Zürcher Zeitung|nzz",
+    "Süddeutsche Zeitung|sueddeutsche",
+    "CNBC Africa",
+    "CNBC Arabia",
+    "Zee Business",
+    "Schwab Network|td ameritrade network",
+    "Arabian Business",
+    "MEED",
+    "Africa Report",
+    "Entrepreneur India",
+    "Outlook Business|outlook money",
+    "Commercial and Financial Chronicle",
+    "Journal of Commerce",
+    "CGTN",
+    "National Post",
+    "Daily Express|express",
+    "Daily Star",
+    "The Scotsman|scotsman",
+    "The Herald|herald",
+    "Irish Independent",
+    "Business Post",
+    "Sydney Morning Herald|smh",
+    "The Age",
+    "The Australian",
+    "New Zealand Herald|nz herald",
+    "National Business Review|nbr",
+    "Toronto Star",
+    "San Francisco Chronicle",
+    "Dallas Morning News",
+    "Houston Chronicle",
+    "Seattle Times",
+    "Miami Herald",
+    "Philadelphia Inquirer",
+    "BuzzFeed News|buzzfeed",
+    "VentureBeat|venture beat",
+    "Rest of World",
+    "Real Vision",
+    "24/7 Wall St.|24 7 wall street",
+    "Business Wire|businesswire",
+    "PR Newswire",
+    "C-SPAN",
+    "NewsNation",
+    "CTV|ctv news",
+    "Global News",
+    "Asharq Business|asharq",
+    "Al Arabiya",
+    "Gulf News",
+    "The National",
+    "Khaleej Times",
+    "Hindustan Times",
+    "Indian Express",
+    "Business India",
+    "BusinessWorld|business world",
+    "CNBC Awaaz|awaaz",
+    "CNBC Indonesia",
+    "Dawn",
+    "Business Recorder",
+    "Jakarta Post",
+    "Bisnis Indonesia",
+    "Bangkok Post",
+    "Philippine Daily Inquirer|inquirer",
+    "Vietnam Investment Review",
+    "Asahi Shimbun|asahi",
+    "Yomiuri Shimbun|yomiuri",
+    "Toyo Keizai",
+    "Global Times",
+    "People's Daily",
+    "Kyodo News|kyodo",
+    "Yonhap",
+    "TASS",
+    "ANSA",
+    "DPA",
+    "Bernama",
+    "Channel NewsAsia|cna|channel news asia",
+    "TRT World|trt",
+    "WION",
+    "GB News",
+    "Die Zeit|zeit",
+    "Die Welt|welt",
+    "Bild",
+    "Focus Money|focus",
+    "Börse Online",
+    "Der Aktionär|der aktionar",
+    "n-tv|ntv",
+    "Der Standard",
+    "Challenges",
+    "Libération|liberation",
+    "L'Usine Nouvelle",
+    "Corriere della Sera|corriere",
+    "La Stampa",
+    "MF Milano Finanza|milano finanza|mf",
+    "Class CNBC",
+    "Expresso",
+    "Jornal de Negócios",
+    "Folha de S.Paulo|folha",
+    "Estadão|estadao",
+    "O Globo",
+    "InfoMoney",
+    "Clarín|clarin",
+    "La Nación|la nacion",
+    "Bloomberg Línea|bloomberg linea",
+    "Globes",
+    "Calcalist",
+    "Haaretz",
+    "TheMarker",
+    "Hürriyet|hurriyet",
+    "Dünya",
+    "Parkiet",
+    "Rzeczpospolita",
+    "Hospodářské noviny",
+    "Aftenposten",
+    "Politiken",
+    "Svenska Dagbladet|svd",
+    "E24",
+    "Affärsvärlden",
+    "NRC",
+    "De Volkskrant|volkskrant",
+    "Le Soir",
+    "Le Temps",
+    "Bilanz",
+    "L'Express|lexpress",
+    "Le Point",
+    "Moneyweb",
+    "Financial Mail",
+    "Daily Maverick",
+    "African Business",
+    "The Punch|punch",
+    "Daily Nation|nation africa",
+    "The East African",
+    "ThisDay|this day",
+    "Al-Ahram|ahram",
+    "Jeune Afrique",
+    "eNCA",
+    "The Grocer",
+    "Retail Week",
+    "Estates Gazette",
+    "Insurance Insider",
+    "Trade Finance",
+    "GlobalCapital|global capital",
+    "IFR|international financing review",
+    "FinanceAsia|finance asia",
+    "AsianInvestor|asian investor",
+    "The Asset",
+    "Bond Buyer|the bond buyer",
+    "Hedge Fund Alert",
+    "MIT Sloan Management Review|sloan management review|mit sloan",
+    "Strategy+Business|strategy and business|strategy business",
+    "McKinsey Quarterly|mckinsey",
+    "Success",
+    "Consumer Reports",
+    "Which?|which",
+    "S&P Global Platts|platts",
+    "Argus Media|argus",
+    "Farmers Weekly",
+    "Mining Journal",
+    "Oil & Gas Journal|oil and gas journal",
+    "Rigzone",
+    "Aviation Week",
+    "FlightGlobal|flight international",
+    "Automotive News",
+    "Billboard",
+    "Hollywood Reporter|the hollywood reporter",
+    "Decrypt",
+    "The Block",
+    "Bitcoin Magazine",
+    "Finextra",
+    "Shares|shares magazine",
+    "What Investment",
+    "Money Observer",
+    "Management Today",
+    "Business Matters",
+    "The Hill",
+    "Vanity Fair",
+    "The Week",
+    "Prospect",
+    "The Spectator|spectator",
+    "New Statesman",
+    "Bloomberg Law",
+    "AdExchanger",
+    "Digiday",
+    "CIO",
+    "eFinancialCareers|efinancialcareers news",
+    "Ars Technica",
+    "Engadget",
+    "The Register",
+    "Business Traveller",
+    "PE Hub",
+    "Private Equity International",
+    "Buyouts",
+    "The Actuary",
+    "Waters Technology|waterstechnology",
+    "The Trade",
+    "Wall Street Week",
+    "Money Box|bbc money box",
+    "Planet Money",
+    "Sina Finance|sina",
+    "Economic Observer",
+    "21st Century Business Herald",
+    "Stratechery",
+    "Rappler",
+    "BusinessMirror",
+    "ABS-CBN",
+    "Business Weekly"
+  ],
+  "ambiguous": [
+    {
+      "text": "fox",
+      "answers": ["fox-news", "fox-business"]
+    }
+  ],
+  "notes": "Includes general news outlets with regular business coverage. Jackpot fact: https://en.wikipedia.org/wiki/Lloyd%27s_List and https://www.lloydslistintelligence.com/aboutus/our-history (also https://www.rmg.co.uk/discover/researchers/research-guides/research-guide-h1-lloyds-lloyds-list-brief-history ). Near neighbours (BusinessDay, Business Daily, Business Today, BFM Business) are distinct real outlets."
+}

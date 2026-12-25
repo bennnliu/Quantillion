@@ -1,0 +1,641 @@
+{
+  "id": "prop-firm",
+  "slot": 2,
+  "text": "Name a market maker or proprietary trading firm.",
+  "label": "Trading firm",
+  "category": "Sell side",
+  "scope": "Trading firms, market makers and funded-trader prop firms, past or present. Banks do not count.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 70,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "securities",
+      "trading",
+      "capital",
+      "group",
+      "holdings",
+      "technologies",
+      "research",
+      "markets",
+      "financial",
+      "partners",
+      "llc",
+      "{legal}"
+    ]
+  },
+  "sources": [
+    "https://investors.interactivebrokers.com/en/general/about/info-and-history.php",
+    "https://builtin.com/articles/trading-firms"
+  ],
+  "answers": [
+    {
+      "display": "Jane Street",
+      "aliases": ["jane st"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Citadel Securities",
+      "aliases": ["citadel"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Optiver",
+      "tier": "consensus"
+    },
+    {
+      "display": "Jump Trading",
+      "aliases": ["jump", "jump crypto"],
+      "tier": "consensus"
+    },
+    {
+      "display": "IMC",
+      "aliases": ["imc trading", "imc financial markets", "international marketmakers combination"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Hudson River Trading",
+      "aliases": ["hrt", "hudson river"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Susquehanna",
+      "aliases": ["sig", "susquehanna international group", "susquehanna international", "susquehanna securities"],
+      "tier": "crowded"
+    },
+    {
+      "display": "FTMO",
+      "tier": "crowded"
+    },
+    {
+      "display": "Virtu Financial",
+      "aliases": ["virtu", "virtu americas"],
+      "tier": "crowded"
+    },
+    {
+      "display": "DRW",
+      "aliases": ["drw trading", "don r wilson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Flow Traders",
+      "aliases": ["flow"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tower Research Capital",
+      "aliases": ["tower research", "tower", "trc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "XTX Markets",
+      "aliases": ["xtx", "xtx market"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Akuna Capital",
+      "aliases": ["akuna"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Five Rings",
+      "aliases": ["5 rings", "five rings capital"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SMB Capital",
+      "aliases": ["smb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Topstep",
+      "aliases": ["top step", "topsteptrader", "topstepfx"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Apex Trader Funding",
+      "aliases": ["apex", "apex funding"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FundedNext",
+      "aliases": ["funded next", "fundednext futures"],
+      "tier": "offindex"
+    },
+    {
+      "display": "The Funded Trader",
+      "aliases": ["funded trader", "tft"],
+      "tier": "edge"
+    },
+    {
+      "display": "My Forex Funds",
+      "aliases": ["mff"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wintermute",
+      "tier": "offindex"
+    },
+    {
+      "display": "Alameda Research",
+      "aliases": ["alameda"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Old Mission",
+      "aliases": ["old mission capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Belvedere Trading",
+      "aliases": ["belvedere"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wolverine Trading",
+      "aliases": ["wolverine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Knight Capital",
+      "aliases": ["knight", "kcg", "knight capital group"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Radix Trading",
+      "aliases": ["radix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Headlands Technologies",
+      "aliases": ["headlands"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chicago Trading Company",
+      "aliases": ["ctc", "chicago trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peak6",
+      "aliases": ["peak 6", "peak six"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GTS",
+      "aliases": ["global trading systems"],
+      "tier": "edge"
+    },
+    {
+      "display": "Getco",
+      "aliases": ["global electronic trading company"],
+      "tier": "edge"
+    },
+    {
+      "display": "G1 Execution Services",
+      "aliases": ["g1x", "g1", "g1 execution"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maven Securities",
+      "aliases": ["maven"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mako",
+      "aliases": ["mako trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Da Vinci",
+      "aliases": ["da vinci derivatives"],
+      "tier": "edge"
+    },
+    {
+      "display": "DV Trading",
+      "aliases": ["dv"],
+      "tier": "edge"
+    },
+    {
+      "display": "Geneva Trading",
+      "aliases": ["geneva"],
+      "tier": "edge"
+    },
+    {
+      "display": "TransMarket Group",
+      "aliases": ["tmg", "transmarket"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eclipse Trading",
+      "aliases": ["eclipse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vivcourt",
+      "tier": "edge"
+    },
+    {
+      "display": "Liquid Capital",
+      "tier": "edge"
+    },
+    {
+      "display": "Quantlab",
+      "aliases": ["quant lab"],
+      "tier": "edge"
+    },
+    {
+      "display": "Allston Trading",
+      "aliases": ["allston"],
+      "tier": "edge"
+    },
+    {
+      "display": "Two Sigma Securities",
+      "aliases": ["two sigma", "2 sigma"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cumberland",
+      "aliases": ["cumberland drw"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GSR",
+      "tier": "edge"
+    },
+    {
+      "display": "B2C2",
+      "tier": "edge"
+    },
+    {
+      "display": "Amber Group",
+      "aliases": ["amber"],
+      "tier": "edge"
+    },
+    {
+      "display": "First New York",
+      "aliases": ["first new york securities"],
+      "tier": "edge"
+    },
+    {
+      "display": "T3 Trading",
+      "aliases": ["t3"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trillium",
+      "aliases": ["trillium trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kershner Trading",
+      "aliases": ["kershner", "kershner trading group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bright Trading",
+      "tier": "edge"
+    },
+    {
+      "display": "Avatar Securities",
+      "tier": "edge"
+    },
+    {
+      "display": "E8 Markets",
+      "aliases": ["e8 funding", "e8"],
+      "tier": "edge"
+    },
+    {
+      "display": "The5ers",
+      "aliases": ["the 5ers", "5ers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Funding Pips",
+      "aliases": ["fundingpips"],
+      "tier": "edge"
+    },
+    {
+      "display": "FundedEngineer",
+      "aliases": ["funded engineer"],
+      "tier": "edge"
+    },
+    {
+      "display": "MyFundedFX",
+      "aliases": ["my funded fx"],
+      "tier": "edge"
+    },
+    {
+      "display": "MyFundedFutures",
+      "aliases": ["my funded futures", "mffu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Take Profit Trader",
+      "tier": "edge"
+    },
+    {
+      "display": "Earn2Trade",
+      "aliases": ["earn 2 trade"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alpha Capital Group",
+      "aliases": ["alpha capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fidelcrest",
+      "tier": "edge"
+    },
+    {
+      "display": "City Traders Imperium",
+      "aliases": ["cti"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lux Trading Firm",
+      "aliases": ["lux"],
+      "tier": "edge"
+    },
+    {
+      "display": "Audacity Capital",
+      "aliases": ["audacity"],
+      "tier": "edge"
+    },
+    {
+      "display": "BluFX",
+      "tier": "edge"
+    },
+    {
+      "display": "Tradeify",
+      "tier": "edge"
+    },
+    {
+      "display": "Bulenox",
+      "tier": "edge"
+    },
+    {
+      "display": "Elite Trader Funding",
+      "tier": "edge"
+    },
+    {
+      "display": "TradeDay",
+      "aliases": ["trade day"],
+      "tier": "edge"
+    },
+    {
+      "display": "FunderPro",
+      "aliases": ["funder pro"],
+      "tier": "edge"
+    },
+    {
+      "display": "FundingTraders",
+      "aliases": ["funding traders"],
+      "tier": "edge"
+    },
+    {
+      "display": "Timber Hill",
+      "tier": "fattail",
+      "fact": "In 1987 Timber Hill built a machine with mechanical fingers to type its orders on a keyboard."
+    },
+    {
+      "display": "G-Research",
+      "aliases": ["gresearch"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quadrature",
+      "aliases": ["quadrature capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "PDT Partners",
+      "aliases": ["pdt", "process driven trading"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bernard L. Madoff",
+      "aliases": ["madoff", "madoff securities", "bernard madoff investment securities", "bernie madoff"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blue Guardian",
+      "tier": "edge"
+    },
+    {
+      "display": "FXIFY",
+      "aliases": ["fx ify"],
+      "tier": "edge"
+    },
+    {
+      "display": "Instant Funding",
+      "tier": "edge"
+    },
+    {
+      "display": "BrightFunded",
+      "aliases": ["bright funded"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alpha Futures",
+      "tier": "edge"
+    },
+    {
+      "display": "Qube Research",
+      "aliases": ["qrt", "qube research and technologies", "qube"],
+      "tier": "edge"
+    },
+    {
+      "display": "Squarepoint",
+      "aliases": ["squarepoint capital", "square point"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vatic",
+      "aliases": ["vatic labs", "vatic investments"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tradelink",
+      "aliases": ["trade link"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gelber Group",
+      "aliases": ["gelber"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eagle Seven",
+      "tier": "edge"
+    },
+    {
+      "display": "Infinium",
+      "aliases": ["infinium capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "OneUp Trader",
+      "aliases": ["one up trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leeloo Trading",
+      "aliases": ["leeloo"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Trading Pit",
+      "aliases": ["trading pit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peel Hunt",
+      "tier": "edge"
+    },
+    {
+      "display": "Swift Trade",
+      "tier": "edge"
+    },
+    {
+      "display": "Onyx Capital Group",
+      "aliases": ["onyx"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Volant Trading|volant",
+    "Sun Trading",
+    "Chopper Trading|chopper",
+    "Teza Technologies|teza",
+    "Spot Trading",
+    "Ronin Capital|ronin",
+    "3Red Partners|3red",
+    "XR Trading|xr",
+    "Simplex|simplex trading|simplex investments",
+    "Group One Trading|group one|group 1",
+    "Consolidated Trading|ctllc|consolidated",
+    "Marquette Partners|marquette",
+    "HC Technologies|hc tech",
+    "Quantres",
+    "AlphaGrep|alpha grep",
+    "Graviton|graviton research",
+    "Quadeye|quad eye",
+    "NK Securities|nk",
+    "iRage",
+    "Estee Advisors|estee",
+    "Dolat Capital|dolat",
+    "APT Portfolio",
+    "Grasshopper|grasshopper asia",
+    "Epoch Capital|epoch",
+    "Nine Mile Financial|nine mile",
+    "OSTC",
+    "Futex",
+    "Schneider Trading|schneider trading associates",
+    "Tibra|tibra capital",
+    "Propex Derivatives|propex",
+    "All Options",
+    "Nyenburgh",
+    "Webb Traders|webb",
+    "Deep Blue Capital",
+    "Northpool",
+    "Mint Tower",
+    "Genesis Trading|genesis",
+    "Kronos Research|kronos",
+    "QCP Capital|qcp",
+    "DWF Labs|dwf",
+    "Flowdesk",
+    "Keyrock",
+    "Gotbit",
+    "Auros",
+    "Selini",
+    "Winterflood",
+    "Latour Trading|latour",
+    "RSJ",
+    "Sumo Capital",
+    "Barak Capital|barak",
+    "TradeBot|tradebot systems",
+    "Automated Trading Desk|atd",
+    "Hull Trading|hull trading company",
+    "O'Connor & Associates|oconnor",
+    "Cooper Neff",
+    "Letco|letco trading",
+    "Spear Leeds & Kellogg|slk",
+    "LaBranche",
+    "Van der Moolen",
+    "Bluefin|bluefin trading",
+    "Schonfeld Securities|schonfeld",
+    "Madison Tyler",
+    "Prime Trading",
+    "Maverick Trading|maverick",
+    "SurgeTrader|surge trader",
+    "True Forex Funds",
+    "Goat Funded Trader",
+    "Blueberry Funded",
+    "Funded Trading Plus",
+    "TradingFunds",
+    "Ansatz Capital|ansatz",
+    "Valkyrie Trading|valkyrie",
+    "TGS Management|tgs",
+    "Domeyard",
+    "Nico Trading",
+    "WH Trading",
+    "Cutler Group|cutler",
+    "Freepoint",
+    "Amplify Trading|amplify",
+    "Axia Futures|axia",
+    "Tyler Capital",
+    "Hard Eight Futures|hard eight",
+    "Breakwater Trading|breakwater",
+    "Ketchum Trading",
+    "Blue Fire Capital|blue fire",
+    "CMT Digital",
+    "Shore Capital",
+    "Herzog Heine Geduld|herzog",
+    "Mayer & Schweitzer",
+    "Presto Labs|presto",
+    "Kairon Labs|kairon",
+    "Portofino Technologies|portofino",
+    "Folkvang",
+    "Caladan",
+    "Wincent",
+    "Acheron Trading|acheron",
+    "UProfit",
+    "TickTick Trader",
+    "Trade The Pool",
+    "ThinkCapital|think capital",
+    "Smart Prop Trader",
+    "Breakout|breakout prop",
+    "HyroTrader|hyro trader",
+    "Crypto Fund Trader",
+    "DNA Funded",
+    "Hola Prime",
+    "FundingTicks|funding ticks",
+    "AquaFunded|aqua funded",
+    "Finotive Funding|finotive",
+    "Ment Funding|ment",
+    "Skilled Funded Traders",
+    "Infinity Forex Funds",
+    "Funding Talent",
+    "Glow Node",
+    "Traders With Edge",
+    "Top One Trader",
+    "Axi Select",
+    "IC Funded",
+    "Darwinex Zero|darwinex",
+    "Funded Futures Network",
+    "Lucid Trading|lucid",
+    "Chimera Securities|chimera",
+    "Echo Trade",
+    "Hold Brothers",
+    "Title Trading",
+    "Great Point Capital",
+    "World Trading Securities|wts",
+    "Kyte|kyte group",
+    "Marex"
+  ],
+  "ambiguous": [],
+  "notes": "Open list from editors' knowledge; tiers follow fame. Banks and hedge funds are left out except market-making arms and quant firms that players call trading firms (G-Research, Quadrature, Qube, Squarepoint). Fat Tail sources: https://investors.interactivebrokers.com/en/general/about/info-and-history.php and https://en.wikipedia.org/wiki/Interactive_Brokers Near-neighbour warnings are distinct real firms whose exact forms all match."
+}

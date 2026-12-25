@@ -1,0 +1,716 @@
+{
+  "id": "economic-agreement",
+  "slot": 5,
+  "text": "Name a trade deal, treaty, plan or summit about the economy.",
+  "label": "Economic deal or summit",
+  "category": "World",
+  "scope": "Trade pacts, treaties, accords, economic plans, conferences and summits, past or present.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 80,
+  "strip": {
+    "prefix": [],
+    "suffix": ["agreement", "accord", "accords", "treaty", "pact", "plan", "deal", "conference", "summit"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Methuen_Treaty",
+    "https://www.npr.org/2026/01/27/nx-s1-5689875/india-eu-trade-agreement",
+    "https://www.lbma.org.uk/alchemist/issue-106/great-britain-and-portugal-without-parallel-in-world-history"
+  ],
+  "answers": [
+    {
+      "display": "Bretton Woods",
+      "aliases": [
+        "bretton woods conference",
+        "bretton woods system",
+        "united nations monetary and financial conference"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "North American Free Trade Agreement",
+      "aliases": ["nafta", "north american free trade"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Marshall Plan",
+      "aliases": ["european recovery program", "european recovery programme"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Paris Agreement",
+      "aliases": ["paris accord", "paris climate agreement", "paris accords"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Maastricht Treaty",
+      "aliases": ["treaty of maastricht", "maastricht", "treaty on european union", "tEU", "maastrict"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Plaza Accord",
+      "aliases": ["plaza"],
+      "tier": "consensus"
+    },
+    {
+      "display": "United States-Mexico-Canada Agreement",
+      "aliases": ["usmca", "cusma", "t-mec", "new nafta"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Trans-Pacific Partnership",
+      "aliases": ["tpp"],
+      "tier": "consensus"
+    },
+    {
+      "display": "General Agreement on Tariffs and Trade",
+      "aliases": ["gatt"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Davos",
+      "aliases": ["world economic forum", "wef", "davos forum", "davos summit", "world economic forum annual meeting"],
+      "tier": "crowded"
+    },
+    {
+      "display": "G20 Summit",
+      "aliases": ["g20", "g 20", "group of twenty"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Treaty of Versailles",
+      "aliases": ["versailles", "versailles treaty"],
+      "tier": "crowded"
+    },
+    {
+      "display": "G7 Summit",
+      "aliases": ["g7", "g 7", "g8", "g8 summit", "group of seven"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Louvre Accord",
+      "aliases": ["louvre"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Treaty of Rome",
+      "aliases": ["rome treaty"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Comprehensive and Progressive Agreement for Trans-Pacific Partnership",
+      "aliases": ["cptpp", "tpp11"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Regional Comprehensive Economic Partnership",
+      "aliases": ["rcep"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Belt and Road Initiative",
+      "aliases": ["bri", "belt and road", "one belt one road", "obor", "new silk road"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kyoto Protocol",
+      "aliases": ["kyoto"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Smithsonian Agreement",
+      "aliases": ["smithsonian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "New Deal",
+      "aliases": ["the new deal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Treaty of Lisbon",
+      "aliases": ["lisbon treaty"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Schengen Agreement",
+      "aliases": ["schengen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Brady Plan",
+      "aliases": ["brady bonds"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dawes Plan",
+      "aliases": ["dawes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Young Plan",
+      "tier": "offindex"
+    },
+    {
+      "display": "Basel Accords",
+      "aliases": ["basel", "basel iii", "basel 3", "basel accord"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Brexit trade deal",
+      "aliases": ["brexit deal", "trade and cooperation agreement", "brexit agreement", "eu uk trade deal", "brexit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Transatlantic Trade and Investment Partnership",
+      "aliases": ["ttip"],
+      "tier": "offindex"
+    },
+    {
+      "display": "African Continental Free Trade Area",
+      "aliases": ["afcfta", "african free trade area"],
+      "tier": "offindex"
+    },
+    {
+      "display": "EU-Mercosur trade deal",
+      "aliases": ["eu mercosur", "eu mercosur agreement", "mercosur agreement"],
+      "tier": "offindex"
+    },
+    {
+      "display": "European Single Market",
+      "aliases": ["single market", "single european act"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BRICS Summit",
+      "aliases": ["brics", "brics summit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "COP climate summit",
+      "aliases": [
+        "cop",
+        "cop26",
+        "cop28",
+        "cop29",
+        "cop30",
+        "cop31",
+        "cop21",
+        "cop 21",
+        "cop27",
+        "copenhagen accord",
+        "cop15",
+        "glasgow climate pact",
+        "un climate summit",
+        "climate summit",
+        "un climate change conference"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Phase One trade deal",
+      "aliases": [
+        "phase one deal",
+        "us china phase one",
+        "phase 1 trade deal",
+        "us china trade deal",
+        "china trade deal",
+        "china us trade deal",
+        "us china deal"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Washington Consensus",
+      "tier": "offindex"
+    },
+    {
+      "display": "Build Back Better",
+      "aliases": ["build back better plan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "European Green Deal",
+      "aliases": ["green deal", "eu green deal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Great Leap Forward",
+      "tier": "offindex"
+    },
+    {
+      "display": "Five-Year Plan",
+      "aliases": ["five year plan", "5 year plan", "china five year plan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Comprehensive Economic and Trade Agreement",
+      "aliases": ["ceta"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jackson Hole Symposium",
+      "aliases": ["jackson hole", "jackson hole conference"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lend-Lease",
+      "aliases": ["lend lease act"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Millennium Development Goals",
+      "aliases": ["mdg", "mdgs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sustainable Development Goals",
+      "aliases": ["sdg", "sdgs", "agenda 2030"],
+      "tier": "offindex"
+    },
+    {
+      "display": "European Economic Community",
+      "aliases": ["eec", "common market", "european common market"],
+      "tier": "offindex"
+    },
+    {
+      "display": "US-UK Economic Prosperity Deal",
+      "aliases": ["us uk trade deal", "economic prosperity deal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Green New Deal",
+      "tier": "offindex"
+    },
+    {
+      "display": "Mercosur",
+      "aliases": ["treaty of asuncion", "asuncion", "southern common market", "mercosul"],
+      "tier": "offindex"
+    },
+    {
+      "display": "EU Customs Union",
+      "aliases": ["customs union", "european customs union"],
+      "tier": "offindex"
+    },
+    {
+      "display": "European Economic Area",
+      "aliases": ["eea", "eea agreement"],
+      "tier": "offindex"
+    },
+    {
+      "display": "European Free Trade Association",
+      "aliases": ["efta", "stockholm convention"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Northern Ireland Protocol",
+      "aliases": ["windsor framework", "ni protocol", "irish protocol"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vision 2030",
+      "aliases": ["saudi vision 2030", "saudi vision"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Great Society",
+      "aliases": ["the great society"],
+      "tier": "offindex"
+    },
+    {
+      "display": "American Rescue Plan",
+      "aliases": ["rescue plan", "biden stimulus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Troubled Asset Relief Program",
+      "aliases": ["tarp", "bank bailout", "paulson plan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rio Earth Summit",
+      "aliases": ["earth summit", "rio summit", "agenda 21"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NextGenerationEU",
+      "aliases": ["next generation eu", "eu recovery fund", "recovery fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "New Economic Policy",
+      "aliases": ["nep"],
+      "tier": "edge"
+    },
+    {
+      "display": "Morgenthau Plan",
+      "tier": "edge"
+    },
+    {
+      "display": "Schuman Plan",
+      "aliases": ["schuman declaration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Treaty of Paris 1951",
+      "aliases": ["treaty of paris", "ecsc", "european coal and steel community"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stability and Growth Pact",
+      "aliases": ["growth and stability pact", "sgp"],
+      "tier": "edge"
+    },
+    {
+      "display": "London Economic Conference",
+      "aliases": ["london economic conference 1933", "london monetary conference"],
+      "tier": "edge"
+    },
+    {
+      "display": "Uruguay Round",
+      "tier": "edge"
+    },
+    {
+      "display": "Doha Round",
+      "aliases": ["doha", "doha development round"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marrakesh Agreement",
+      "aliases": ["marrakech agreement", "marrakesh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jamaica Accords",
+      "aliases": ["jamaica agreement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mar-a-Lago Accord",
+      "aliases": ["mar a lago"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turnberry deal",
+      "aliases": ["eu us trade deal", "turnberry agreement", "turnberry"],
+      "tier": "edge"
+    },
+    {
+      "display": "EU-India trade deal",
+      "aliases": ["india eu trade deal", "eu india", "eu india fta", "india eu fta"],
+      "tier": "edge"
+    },
+    {
+      "display": "EU-Japan Economic Partnership Agreement",
+      "aliases": ["eu japan epa", "eu japan trade deal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indo-Pacific Economic Framework",
+      "aliases": ["ipef"],
+      "tier": "edge"
+    },
+    {
+      "display": "KORUS",
+      "aliases": ["us korea free trade agreement", "korea us fta", "korus fta"],
+      "tier": "edge"
+    },
+    {
+      "display": "APEC Summit",
+      "aliases": ["apec"],
+      "tier": "edge"
+    },
+    {
+      "display": "Baker Plan",
+      "tier": "edge"
+    },
+    {
+      "display": "Latin Monetary Union",
+      "tier": "edge"
+    },
+    {
+      "display": "Zollverein",
+      "aliases": ["german customs union"],
+      "tier": "edge"
+    },
+    {
+      "display": "Treaty of Nanking",
+      "aliases": ["treaty of nanjing", "nanking", "nanjing", "opium war treaty"],
+      "tier": "edge"
+    },
+    {
+      "display": "London Debt Agreement",
+      "aliases": ["london agreement on german external debts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Global minimum tax deal",
+      "aliases": ["global minimum tax", "pillar two", "pillar 2", "beps", "oecd tax deal"],
+      "tier": "edge"
+    },
+    {
+      "display": "OPEC+ agreement",
+      "aliases": ["opec plus", "opec+", "opec"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shanghai Accord",
+      "tier": "edge"
+    },
+    {
+      "display": "Beveridge Report",
+      "aliases": ["beveridge plan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Real Plan",
+      "aliases": ["plano real"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pacific Alliance",
+      "tier": "edge"
+    },
+    {
+      "display": "TRIPS Agreement",
+      "aliases": ["trips"],
+      "tier": "edge"
+    },
+    {
+      "display": "Treaty of Amsterdam",
+      "tier": "edge"
+    },
+    {
+      "display": "Treaty of Nice",
+      "tier": "edge"
+    },
+    {
+      "display": "Kennedy Round",
+      "tier": "edge"
+    },
+    {
+      "display": "Tokyo Round",
+      "tier": "edge"
+    },
+    {
+      "display": "Canada-US Free Trade Agreement",
+      "aliases": ["cusfta", "canada us free trade agreement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Central American Free Trade Agreement",
+      "aliases": ["cafta", "cafta dr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Treaty of Tordesillas",
+      "aliases": ["tordesillas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Treaty of Utrecht",
+      "aliases": ["utrecht"],
+      "tier": "edge"
+    },
+    {
+      "display": "ASEAN Free Trade Area",
+      "aliases": ["afta", "asean", "asean summit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Made in China 2025",
+      "aliases": ["made in china"],
+      "tier": "edge"
+    },
+    {
+      "display": "IMF and World Bank Annual Meetings",
+      "aliases": ["imf meetings", "spring meetings", "imf spring meetings", "imf annual meetings"],
+      "tier": "edge"
+    },
+    {
+      "display": "UK-India Free Trade Agreement",
+      "aliases": ["uk india trade deal", "india uk trade deal", "uk india fta", "india uk fta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Open Door Policy",
+      "aliases": ["open door"],
+      "tier": "edge"
+    },
+    {
+      "display": "European Monetary System",
+      "aliases": ["ems", "exchange rate mechanism", "erm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Square Deal",
+      "tier": "edge"
+    },
+    {
+      "display": "Fair Deal",
+      "tier": "edge"
+    },
+    {
+      "display": "Chequers Plan",
+      "aliases": ["chequers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ottawa Agreements",
+      "aliases": ["ottawa conference", "imperial preference", "ottawa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jay Treaty",
+      "aliases": ["jays treaty"],
+      "tier": "edge"
+    },
+    {
+      "display": "Draghi Report",
+      "aliases": ["draghi plan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Milken Institute Global Conference",
+      "aliases": ["milken", "milken conference"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eurasian Economic Union",
+      "aliases": ["eaeu", "eeu"],
+      "tier": "edge"
+    },
+    {
+      "display": "US-Australia Free Trade Agreement",
+      "aliases": ["ausfta", "australia us free trade agreement"],
+      "tier": "edge"
+    },
+    {
+      "display": "China-Australia Free Trade Agreement",
+      "aliases": ["chafta", "china australia trade deal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Common Agricultural Policy",
+      "aliases": ["cap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Balcerowicz Plan",
+      "aliases": ["shock therapy", "balcerowicz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Comecon",
+      "aliases": ["council for mutual economic assistance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Potsdam Conference",
+      "aliases": ["potsdam agreement", "potsdam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heavily Indebted Poor Countries Initiative",
+      "aliases": ["hipc", "debt relief initiative"],
+      "tier": "edge"
+    },
+    {
+      "display": "EU-Australia Free Trade Agreement",
+      "aliases": ["eu australia trade deal", "eu australia", "australia eu trade deal", "aeufta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Methuen Treaty",
+      "aliases": ["methuen", "port wine treaty"],
+      "tier": "fattail",
+      "fact": "This 1703 pact gave Portuguese wine cheap duty and English cloth an open door, and port took off."
+    }
+  ],
+  "tail": [
+    "Tripartite Agreement 1936|tripartite agreement|tripartite monetary agreement",
+    "Blair House Accord|blair house",
+    "Multi Fibre Arrangement|mfa|multifibre agreement",
+    "Washington Agreement on Gold|washington agreement|central bank gold agreement|cbga",
+    "Treasury-Fed Accord|1951 accord|fed treasury accord",
+    "Monnet Plan",
+    "Colombo Plan",
+    "Molotov Plan",
+    "Vanoni Plan",
+    "Barre Plan",
+    "Convertibility Plan|convertibility law",
+    "Cruzado Plan|plano cruzado",
+    "Austral Plan",
+    "Toronto Summit",
+    "Rambouillet Summit|rambouillet",
+    "Pittsburgh Summit|pittsburgh",
+    "London G20 Summit|london summit 2009",
+    "Cancun Summit|cancun",
+    "Seattle WTO Conference|battle of seattle|seattle",
+    "Monterrey Consensus|monterrey",
+    "Addis Ababa Action Agenda|addis ababa",
+    "Bridgetown Initiative",
+    "Lome Convention|lome",
+    "Cotonou Agreement|cotonou",
+    "Yaounde Convention|yaounde",
+    "Ankara Agreement",
+    "Cartagena Agreement",
+    "Treaty of Montevideo",
+    "Treaty of Lagos|ecowas|ecowas treaty",
+    "Abuja Treaty",
+    "US-Japan Trade Agreement|us japan trade deal",
+    "Australia-UK Free Trade Agreement|uk australia trade deal",
+    "Digital Economy Partnership Agreement|depa",
+    "Trade in Services Agreement|tisa",
+    "GATS|general agreement on trade in services",
+    "Trade Facilitation Agreement",
+    "Information Technology Agreement",
+    "International Coffee Agreement",
+    "Anglo-American loan|anglo american loan agreement",
+    "Treaty of Kanagawa|kanagawa",
+    "Harris Treaty",
+    "Eden Treaty|eden agreement",
+    "Treaty of Breda|breda",
+    "Werner Plan|werner report",
+    "Delors Plan|delors report",
+    "Fiscal Compact|european fiscal compact",
+    "Genoa Conference",
+    "Havana Charter|havana",
+    "Scandinavian Monetary Union",
+    "Cobden-Chevalier Treaty|cobden chevalier|cobden treaty",
+    "Vienna Initiative",
+    "Chiang Mai Initiative|chiang mai",
+    "Partnership for Global Infrastructure and Investment|pgii",
+    "Global Gateway",
+    "India-Middle East-Europe Economic Corridor|imec",
+    "Sintra Forum|sintra|ecb forum",
+    "Boao Forum|boao",
+    "Closer Economic Relations Agreement|anzcerta|cer|australia new zealand closer economic relations",
+    "UK-Japan Comprehensive Economic Partnership|uk japan trade deal|uk japan cepa",
+    "EU-Vietnam Free Trade Agreement|evfta|eu vietnam trade deal",
+    "EU-South Korea Free Trade Agreement|eu korea trade deal|eu south korea trade deal",
+    "US-Singapore Free Trade Agreement|ussfta",
+    "US-Israel Free Trade Agreement",
+    "China-Pakistan Economic Corridor|cpec",
+    "Juncker Plan|european fund for strategic investments",
+    "Alliance for Progress",
+    "Point Four Program|point four",
+    "Four Year Plan|goering plan",
+    "Lausanne Conference 1932|lausanne conference|lausanne",
+    "Treaty of Chaguaramas|caricom|chaguaramas",
+    "Common Market for Eastern and Southern Africa|comesa",
+    "Southern African Development Community|sadc",
+    "Red Line Agreement",
+    "Achnacarry Agreement|as is agreement",
+    "Bowring Treaty",
+    "Treaty of Balta Liman|balta liman|balta liman convention",
+    "Treaty of Tientsin|tientsin|treaty of tianjin",
+    "Energy Charter Treaty|energy charter",
+    "Canadian-American Reciprocity Treaty|reciprocity treaty|elgin marcy treaty",
+    "Intercursus Magnus",
+    "Bandung Conference|bandung",
+    "Bombay Plan"
+  ],
+  "ambiguous": [],
+  "notes": "Trade deals, monetary accords, plans and meetings. Domestic statutes belong to financial-law. Standing organisations (IMF, OPEC, WTO) belong to economic-body and are left out, except where the name also means an agreement or meeting. Fat Tail fact sources: https://en.wikipedia.org/wiki/Methuen_Treaty ; https://www.lbma.org.uk/alchemist/issue-106/great-britain-and-portugal-without-parallel-in-world-history NEAR_NEIGHBOURS warnings are distinct agreements."
+}

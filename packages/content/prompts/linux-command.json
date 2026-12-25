@@ -1,0 +1,2045 @@
+{
+  "id": "linux-command",
+  "slot": 6,
+  "text": "Name a Linux or Unix command.",
+  "label": "Linux or Unix command",
+  "category": "Code",
+  "scope": "Shell built-ins and common command-line programs on Linux, Unix or macOS. Options optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 190,
+  "strip": {
+    "prefix": [],
+    "suffix": ["command"]
+  },
+  "sources": [
+    "https://manpages.ubuntu.com/manpages/jammy/man6/sl.6.html",
+    "https://man.archlinux.org/man/sl.1",
+    "https://github.com/mtoyoda/sl/"
+  ],
+  "notes": "Open list: shell built-ins, coreutils, util-linux, procps, networking and admin tools, and popular installable programs. Jackpot: sl, https://github.com/mtoyoda/sl/ and https://man.archlinux.org/man/sl.1 Near-neighbour warnings are pairs of real, different names and are kept.",
+  "answers": [
+    {
+      "display": "ls",
+      "aliases": ["ls -la", "ls -l", "ll", "ls -l -a", "ls -lh", "ls -a"],
+      "tier": "consensus"
+    },
+    {
+      "display": "cd",
+      "aliases": ["change directory", "cd .."],
+      "tier": "consensus"
+    },
+    {
+      "display": "grep",
+      "tier": "consensus",
+      "aliases": ["grep -r", "grep -i"]
+    },
+    {
+      "display": "mkdir",
+      "aliases": ["make directory", "mkdir -p"],
+      "tier": "consensus"
+    },
+    {
+      "display": "rm",
+      "aliases": ["rm -rf", "remove", "rm -r", "rm -f", "sudo rm -rf"],
+      "tier": "consensus"
+    },
+    {
+      "display": "cp",
+      "tier": "consensus",
+      "aliases": ["cp -r"]
+    },
+    {
+      "display": "mv",
+      "tier": "consensus",
+      "aliases": ["mv -f"]
+    },
+    {
+      "display": "cat",
+      "tier": "consensus"
+    },
+    {
+      "display": "pwd",
+      "tier": "consensus"
+    },
+    {
+      "display": "sudo",
+      "tier": "consensus",
+      "aliases": ["sudo su", "sudo -i"]
+    },
+    {
+      "display": "awk",
+      "tier": "crowded"
+    },
+    {
+      "display": "sed",
+      "tier": "crowded",
+      "aliases": ["sed -i"]
+    },
+    {
+      "display": "chmod",
+      "tier": "crowded",
+      "aliases": ["chmod +x", "chmod 777", "chmod 755"]
+    },
+    {
+      "display": "man",
+      "aliases": ["manual"],
+      "tier": "crowded"
+    },
+    {
+      "display": "ssh",
+      "tier": "crowded"
+    },
+    {
+      "display": "kill",
+      "tier": "crowded",
+      "aliases": ["kill -9"]
+    },
+    {
+      "display": "find",
+      "tier": "crowded"
+    },
+    {
+      "display": "tar",
+      "tier": "crowded",
+      "aliases": ["tar -xvf", "tar xvf", "tar -xzf", "tar xzf", "tar -xzvf", "tar -czf", "tar czf", "tar cvf"]
+    },
+    {
+      "display": "rmdir",
+      "tier": "offindex"
+    },
+    {
+      "display": "touch",
+      "tier": "offindex"
+    },
+    {
+      "display": "echo",
+      "tier": "offindex"
+    },
+    {
+      "display": "chown",
+      "tier": "offindex"
+    },
+    {
+      "display": "ps",
+      "tier": "offindex",
+      "aliases": ["ps aux", "ps -ef"]
+    },
+    {
+      "display": "top",
+      "tier": "offindex"
+    },
+    {
+      "display": "less",
+      "tier": "offindex"
+    },
+    {
+      "display": "more",
+      "tier": "offindex"
+    },
+    {
+      "display": "head",
+      "tier": "offindex"
+    },
+    {
+      "display": "tail",
+      "tier": "offindex",
+      "aliases": ["tail -f"]
+    },
+    {
+      "display": "vi",
+      "tier": "offindex"
+    },
+    {
+      "display": "vim",
+      "tier": "offindex",
+      "aliases": ["nvim", "neovim"]
+    },
+    {
+      "display": "nano",
+      "tier": "offindex"
+    },
+    {
+      "display": "ping",
+      "tier": "offindex",
+      "aliases": ["ping -c"]
+    },
+    {
+      "display": "curl",
+      "tier": "offindex"
+    },
+    {
+      "display": "wget",
+      "tier": "offindex"
+    },
+    {
+      "display": "df",
+      "tier": "offindex",
+      "aliases": ["df -h"]
+    },
+    {
+      "display": "du",
+      "tier": "offindex",
+      "aliases": ["du -sh", "du -h"]
+    },
+    {
+      "display": "whoami",
+      "tier": "offindex"
+    },
+    {
+      "display": "history",
+      "tier": "offindex",
+      "aliases": ["history -c"]
+    },
+    {
+      "display": "clear",
+      "tier": "offindex"
+    },
+    {
+      "display": "exit",
+      "tier": "offindex"
+    },
+    {
+      "display": "which",
+      "tier": "offindex"
+    },
+    {
+      "display": "whereis",
+      "tier": "offindex"
+    },
+    {
+      "display": "sort",
+      "tier": "offindex"
+    },
+    {
+      "display": "uniq",
+      "tier": "offindex"
+    },
+    {
+      "display": "wc",
+      "tier": "offindex"
+    },
+    {
+      "display": "diff",
+      "tier": "offindex"
+    },
+    {
+      "display": "ln",
+      "aliases": ["symlink"],
+      "tier": "offindex"
+    },
+    {
+      "display": "zip",
+      "tier": "offindex"
+    },
+    {
+      "display": "unzip",
+      "tier": "offindex"
+    },
+    {
+      "display": "gzip",
+      "tier": "offindex"
+    },
+    {
+      "display": "apt",
+      "aliases": ["apt install", "apt update", "sudo apt", "sudo apt update", "sudo apt install", "apt upgrade"],
+      "tier": "offindex"
+    },
+    {
+      "display": "apt-get",
+      "tier": "offindex",
+      "aliases": ["apt get install", "apt get update", "sudo apt get", "sudo apt get install", "sudo apt get update"]
+    },
+    {
+      "display": "yum",
+      "tier": "offindex"
+    },
+    {
+      "display": "pacman",
+      "tier": "offindex"
+    },
+    {
+      "display": "dnf",
+      "tier": "offindex"
+    },
+    {
+      "display": "systemctl",
+      "tier": "offindex"
+    },
+    {
+      "display": "htop",
+      "tier": "offindex"
+    },
+    {
+      "display": "killall",
+      "tier": "offindex"
+    },
+    {
+      "display": "useradd",
+      "tier": "offindex"
+    },
+    {
+      "display": "passwd",
+      "tier": "offindex"
+    },
+    {
+      "display": "su",
+      "tier": "offindex"
+    },
+    {
+      "display": "date",
+      "tier": "offindex"
+    },
+    {
+      "display": "cal",
+      "tier": "offindex"
+    },
+    {
+      "display": "uname",
+      "tier": "offindex",
+      "aliases": ["uname -a"]
+    },
+    {
+      "display": "mount",
+      "tier": "offindex"
+    },
+    {
+      "display": "umount",
+      "aliases": ["unmount"],
+      "tier": "offindex"
+    },
+    {
+      "display": "xargs",
+      "tier": "offindex"
+    },
+    {
+      "display": "tee",
+      "tier": "offindex"
+    },
+    {
+      "display": "cut",
+      "tier": "offindex"
+    },
+    {
+      "display": "tr",
+      "tier": "offindex"
+    },
+    {
+      "display": "make",
+      "tier": "offindex",
+      "aliases": ["make install"]
+    },
+    {
+      "display": "gcc",
+      "tier": "offindex"
+    },
+    {
+      "display": "git",
+      "tier": "offindex"
+    },
+    {
+      "display": "scp",
+      "tier": "offindex"
+    },
+    {
+      "display": "rsync",
+      "tier": "offindex"
+    },
+    {
+      "display": "ifconfig",
+      "tier": "offindex"
+    },
+    {
+      "display": "netstat",
+      "tier": "offindex"
+    },
+    {
+      "display": "ip",
+      "aliases": ["ip addr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "shutdown",
+      "tier": "offindex"
+    },
+    {
+      "display": "reboot",
+      "tier": "offindex"
+    },
+    {
+      "display": "alias",
+      "tier": "offindex"
+    },
+    {
+      "display": "export",
+      "tier": "offindex"
+    },
+    {
+      "display": "env",
+      "tier": "offindex"
+    },
+    {
+      "display": "source",
+      "tier": "offindex"
+    },
+    {
+      "display": "chgrp",
+      "tier": "offindex"
+    },
+    {
+      "display": "file",
+      "tier": "offindex"
+    },
+    {
+      "display": "stat",
+      "tier": "offindex"
+    },
+    {
+      "display": "nc",
+      "aliases": ["netcat"],
+      "tier": "offindex"
+    },
+    {
+      "display": "crontab",
+      "aliases": ["cron"],
+      "tier": "offindex"
+    },
+    {
+      "display": "emacs",
+      "tier": "offindex"
+    },
+    {
+      "display": "free",
+      "tier": "offindex"
+    },
+    {
+      "display": "uptime",
+      "tier": "offindex"
+    },
+    {
+      "display": "who",
+      "tier": "offindex"
+    },
+    {
+      "display": "id",
+      "tier": "offindex"
+    },
+    {
+      "display": "screen",
+      "tier": "offindex"
+    },
+    {
+      "display": "tmux",
+      "tier": "offindex"
+    },
+    {
+      "display": "watch",
+      "tier": "offindex"
+    },
+    {
+      "display": "sleep",
+      "tier": "offindex"
+    },
+    {
+      "display": "time",
+      "tier": "offindex"
+    },
+    {
+      "display": "yes",
+      "tier": "offindex"
+    },
+    {
+      "display": "service",
+      "tier": "offindex"
+    },
+    {
+      "display": "traceroute",
+      "tier": "offindex"
+    },
+    {
+      "display": "dig",
+      "tier": "offindex"
+    },
+    {
+      "display": "telnet",
+      "tier": "offindex"
+    },
+    {
+      "display": "ftp",
+      "tier": "offindex"
+    },
+    {
+      "display": "read",
+      "tier": "offindex"
+    },
+    {
+      "display": "test",
+      "tier": "offindex"
+    },
+    {
+      "display": "help",
+      "tier": "offindex"
+    },
+    {
+      "display": "bash",
+      "tier": "offindex"
+    },
+    {
+      "display": "sh",
+      "aliases": ["shell"],
+      "tier": "offindex"
+    },
+    {
+      "display": "zsh",
+      "tier": "offindex"
+    },
+    {
+      "display": "brew",
+      "aliases": ["homebrew"],
+      "tier": "offindex"
+    },
+    {
+      "display": "pip",
+      "tier": "offindex",
+      "aliases": ["pip3"]
+    },
+    {
+      "display": "python",
+      "tier": "offindex",
+      "aliases": ["python3"]
+    },
+    {
+      "display": "docker",
+      "tier": "offindex",
+      "aliases": ["docker compose"]
+    },
+    {
+      "display": "node",
+      "tier": "offindex"
+    },
+    {
+      "display": "npm",
+      "tier": "offindex"
+    },
+    {
+      "display": "locate",
+      "tier": "edge"
+    },
+    {
+      "display": "w",
+      "tier": "edge"
+    },
+    {
+      "display": "last",
+      "tier": "edge"
+    },
+    {
+      "display": "groups",
+      "tier": "edge"
+    },
+    {
+      "display": "usermod",
+      "tier": "edge"
+    },
+    {
+      "display": "userdel",
+      "tier": "edge"
+    },
+    {
+      "display": "adduser",
+      "tier": "edge"
+    },
+    {
+      "display": "groupadd",
+      "tier": "edge"
+    },
+    {
+      "display": "pkill",
+      "tier": "edge"
+    },
+    {
+      "display": "pgrep",
+      "tier": "edge"
+    },
+    {
+      "display": "nice",
+      "tier": "edge"
+    },
+    {
+      "display": "renice",
+      "tier": "edge"
+    },
+    {
+      "display": "nohup",
+      "tier": "edge"
+    },
+    {
+      "display": "bg",
+      "tier": "edge"
+    },
+    {
+      "display": "fg",
+      "tier": "edge"
+    },
+    {
+      "display": "jobs",
+      "tier": "edge"
+    },
+    {
+      "display": "at",
+      "tier": "edge"
+    },
+    {
+      "display": "seq",
+      "tier": "edge"
+    },
+    {
+      "display": "rev",
+      "tier": "edge"
+    },
+    {
+      "display": "tac",
+      "tier": "edge"
+    },
+    {
+      "display": "nl",
+      "tier": "edge"
+    },
+    {
+      "display": "od",
+      "tier": "edge"
+    },
+    {
+      "display": "xxd",
+      "tier": "edge"
+    },
+    {
+      "display": "hexdump",
+      "tier": "edge"
+    },
+    {
+      "display": "strings",
+      "tier": "edge"
+    },
+    {
+      "display": "split",
+      "tier": "edge"
+    },
+    {
+      "display": "paste",
+      "tier": "edge"
+    },
+    {
+      "display": "join",
+      "tier": "edge"
+    },
+    {
+      "display": "comm",
+      "tier": "edge"
+    },
+    {
+      "display": "cmp",
+      "tier": "edge"
+    },
+    {
+      "display": "patch",
+      "tier": "edge"
+    },
+    {
+      "display": "basename",
+      "tier": "edge"
+    },
+    {
+      "display": "dirname",
+      "tier": "edge"
+    },
+    {
+      "display": "readlink",
+      "tier": "edge"
+    },
+    {
+      "display": "realpath",
+      "tier": "edge"
+    },
+    {
+      "display": "mktemp",
+      "tier": "edge"
+    },
+    {
+      "display": "dd",
+      "tier": "edge"
+    },
+    {
+      "display": "fdisk",
+      "tier": "edge"
+    },
+    {
+      "display": "mkfs",
+      "tier": "edge"
+    },
+    {
+      "display": "fsck",
+      "tier": "edge"
+    },
+    {
+      "display": "parted",
+      "tier": "edge"
+    },
+    {
+      "display": "lsblk",
+      "tier": "edge"
+    },
+    {
+      "display": "blkid",
+      "tier": "edge"
+    },
+    {
+      "display": "lsof",
+      "tier": "edge"
+    },
+    {
+      "display": "lspci",
+      "tier": "edge"
+    },
+    {
+      "display": "lsusb",
+      "tier": "edge"
+    },
+    {
+      "display": "lscpu",
+      "tier": "edge"
+    },
+    {
+      "display": "lsmod",
+      "tier": "edge"
+    },
+    {
+      "display": "modprobe",
+      "tier": "edge"
+    },
+    {
+      "display": "dmesg",
+      "tier": "edge"
+    },
+    {
+      "display": "journalctl",
+      "tier": "edge"
+    },
+    {
+      "display": "nslookup",
+      "tier": "edge"
+    },
+    {
+      "display": "host",
+      "tier": "edge"
+    },
+    {
+      "display": "hostname",
+      "tier": "edge"
+    },
+    {
+      "display": "route",
+      "tier": "edge"
+    },
+    {
+      "display": "ss",
+      "tier": "edge"
+    },
+    {
+      "display": "iptables",
+      "tier": "edge"
+    },
+    {
+      "display": "nmap",
+      "tier": "edge"
+    },
+    {
+      "display": "tcpdump",
+      "tier": "edge"
+    },
+    {
+      "display": "sftp",
+      "tier": "edge"
+    },
+    {
+      "display": "whois",
+      "tier": "edge"
+    },
+    {
+      "display": "arp",
+      "tier": "edge"
+    },
+    {
+      "display": "openssl",
+      "tier": "edge"
+    },
+    {
+      "display": "md5sum",
+      "tier": "edge"
+    },
+    {
+      "display": "sha256sum",
+      "tier": "edge"
+    },
+    {
+      "display": "base64",
+      "tier": "edge"
+    },
+    {
+      "display": "gpg",
+      "tier": "edge"
+    },
+    {
+      "display": "bzip2",
+      "tier": "edge"
+    },
+    {
+      "display": "xz",
+      "tier": "edge"
+    },
+    {
+      "display": "gunzip",
+      "tier": "edge"
+    },
+    {
+      "display": "printf",
+      "tier": "edge"
+    },
+    {
+      "display": "set",
+      "tier": "edge"
+    },
+    {
+      "display": "unset",
+      "tier": "edge"
+    },
+    {
+      "display": "type",
+      "tier": "edge"
+    },
+    {
+      "display": "apropos",
+      "tier": "edge"
+    },
+    {
+      "display": "whatis",
+      "tier": "edge"
+    },
+    {
+      "display": "info",
+      "tier": "edge"
+    },
+    {
+      "display": "wait",
+      "tier": "edge"
+    },
+    {
+      "display": "trap",
+      "tier": "edge"
+    },
+    {
+      "display": "shift",
+      "tier": "edge"
+    },
+    {
+      "display": "fish",
+      "tier": "edge"
+    },
+    {
+      "display": "snap",
+      "tier": "edge",
+      "aliases": ["snapd"]
+    },
+    {
+      "display": "dpkg",
+      "tier": "edge"
+    },
+    {
+      "display": "rpm",
+      "tier": "edge"
+    },
+    {
+      "display": "flatpak",
+      "tier": "edge"
+    },
+    {
+      "display": "perl",
+      "tier": "edge"
+    },
+    {
+      "display": "kubectl",
+      "tier": "edge"
+    },
+    {
+      "display": "strace",
+      "tier": "edge"
+    },
+    {
+      "display": "gdb",
+      "tier": "edge"
+    },
+    {
+      "display": "cmake",
+      "tier": "edge"
+    },
+    {
+      "display": "bc",
+      "tier": "edge"
+    },
+    {
+      "display": "expr",
+      "tier": "edge"
+    },
+    {
+      "display": "factor",
+      "tier": "edge"
+    },
+    {
+      "display": "shred",
+      "tier": "edge"
+    },
+    {
+      "display": "truncate",
+      "tier": "edge"
+    },
+    {
+      "display": "tree",
+      "tier": "edge"
+    },
+    {
+      "display": "column",
+      "tier": "edge"
+    },
+    {
+      "display": "fold",
+      "tier": "edge"
+    },
+    {
+      "display": "fmt",
+      "tier": "edge"
+    },
+    {
+      "display": "pr",
+      "tier": "edge"
+    },
+    {
+      "display": "lp",
+      "tier": "edge"
+    },
+    {
+      "display": "lpr",
+      "tier": "edge"
+    },
+    {
+      "display": "mail",
+      "tier": "edge"
+    },
+    {
+      "display": "wall",
+      "tier": "edge"
+    },
+    {
+      "display": "write",
+      "tier": "edge"
+    },
+    {
+      "display": "talk",
+      "tier": "edge"
+    },
+    {
+      "display": "login",
+      "tier": "edge"
+    },
+    {
+      "display": "logout",
+      "tier": "edge"
+    },
+    {
+      "display": "chsh",
+      "tier": "edge"
+    },
+    {
+      "display": "chroot",
+      "tier": "edge"
+    },
+    {
+      "display": "init",
+      "tier": "edge"
+    },
+    {
+      "display": "halt",
+      "tier": "edge"
+    },
+    {
+      "display": "poweroff",
+      "tier": "edge"
+    },
+    {
+      "display": "sync",
+      "tier": "edge"
+    },
+    {
+      "display": "swapon",
+      "tier": "edge"
+    },
+    {
+      "display": "vmstat",
+      "tier": "edge"
+    },
+    {
+      "display": "iostat",
+      "tier": "edge"
+    },
+    {
+      "display": "sar",
+      "tier": "edge"
+    },
+    {
+      "display": "ncdu",
+      "tier": "edge"
+    },
+    {
+      "display": "neofetch",
+      "tier": "edge"
+    },
+    {
+      "display": "jq",
+      "tier": "edge"
+    },
+    {
+      "display": "ripgrep",
+      "aliases": ["rg"],
+      "tier": "edge"
+    },
+    {
+      "display": "fzf",
+      "tier": "edge"
+    },
+    {
+      "display": "cowsay",
+      "tier": "edge"
+    },
+    {
+      "display": "fortune",
+      "tier": "edge"
+    },
+    {
+      "display": "printenv",
+      "tier": "edge"
+    },
+    {
+      "display": "pushd",
+      "tier": "edge"
+    },
+    {
+      "display": "popd",
+      "tier": "edge"
+    },
+    {
+      "display": "dirs",
+      "tier": "edge"
+    },
+    {
+      "display": "ulimit",
+      "tier": "edge"
+    },
+    {
+      "display": "umask",
+      "tier": "edge"
+    },
+    {
+      "display": "eval",
+      "tier": "edge"
+    },
+    {
+      "display": "exec",
+      "tier": "edge"
+    },
+    {
+      "display": "true",
+      "tier": "edge"
+    },
+    {
+      "display": "false",
+      "tier": "edge"
+    },
+    {
+      "display": "reset",
+      "tier": "edge"
+    },
+    {
+      "display": "tput",
+      "tier": "edge"
+    },
+    {
+      "display": "stty",
+      "tier": "edge"
+    },
+    {
+      "display": "tty",
+      "tier": "edge"
+    },
+    {
+      "display": "dir",
+      "tier": "edge"
+    },
+    {
+      "display": "java",
+      "tier": "edge"
+    },
+    {
+      "display": "ffmpeg",
+      "tier": "edge"
+    },
+    {
+      "display": "ssh-keygen",
+      "aliases": ["keygen"],
+      "tier": "edge"
+    },
+    {
+      "display": "7z",
+      "aliases": ["7zip"],
+      "tier": "edge"
+    },
+    {
+      "display": "rar",
+      "tier": "edge"
+    },
+    {
+      "display": "break",
+      "tier": "edge"
+    },
+    {
+      "display": "continue",
+      "tier": "edge"
+    },
+    {
+      "display": "return",
+      "tier": "edge"
+    },
+    {
+      "display": "select",
+      "tier": "edge"
+    },
+    {
+      "display": "compress",
+      "tier": "edge"
+    },
+    {
+      "display": "finger",
+      "tier": "edge"
+    },
+    {
+      "display": "egrep",
+      "tier": "edge"
+    },
+    {
+      "display": "ufw",
+      "tier": "edge"
+    },
+    {
+      "display": "rename",
+      "tier": "edge"
+    },
+    {
+      "display": "xdg-open",
+      "aliases": ["open"],
+      "tier": "edge"
+    },
+    {
+      "display": "mysql",
+      "tier": "edge"
+    },
+    {
+      "display": "go",
+      "tier": "edge"
+    },
+    {
+      "display": "ruby",
+      "tier": "edge"
+    },
+    {
+      "display": "systemd",
+      "tier": "edge"
+    },
+    {
+      "display": "cmatrix",
+      "tier": "edge"
+    },
+    {
+      "display": "install",
+      "tier": "edge"
+    },
+    {
+      "display": "lynx",
+      "tier": "edge"
+    },
+    {
+      "display": "hwclock",
+      "tier": "edge"
+    },
+    {
+      "display": "ldd",
+      "tier": "edge"
+    },
+    {
+      "display": "ld",
+      "tier": "edge"
+    },
+    {
+      "display": "size",
+      "tier": "edge"
+    },
+    {
+      "display": "users",
+      "tier": "edge"
+    },
+    {
+      "display": "ksh",
+      "tier": "edge"
+    },
+    {
+      "display": "csh",
+      "tier": "edge"
+    },
+    {
+      "display": "dialog",
+      "tier": "edge"
+    },
+    {
+      "display": "terraform",
+      "tier": "edge"
+    },
+    {
+      "display": "podman",
+      "tier": "edge"
+    },
+    {
+      "display": "pidof",
+      "tier": "edge"
+    },
+    {
+      "display": "pstree",
+      "tier": "edge"
+    },
+    {
+      "display": "sha1sum",
+      "tier": "edge"
+    },
+    {
+      "display": "openvpn",
+      "tier": "edge"
+    },
+    {
+      "display": "svn",
+      "tier": "edge"
+    },
+    {
+      "display": "convert",
+      "aliases": ["imagemagick"],
+      "tier": "edge"
+    },
+    {
+      "display": "figlet",
+      "tier": "edge"
+    },
+    {
+      "display": "zcat",
+      "tier": "edge"
+    },
+    {
+      "display": "pkg",
+      "tier": "edge"
+    },
+    {
+      "display": "uncompress",
+      "tier": "edge"
+    },
+    {
+      "display": "gawk",
+      "tier": "edge"
+    },
+    {
+      "display": "enable",
+      "tier": "edge"
+    },
+    {
+      "display": "getopts",
+      "tier": "edge"
+    },
+    {
+      "display": "nvm",
+      "tier": "edge"
+    },
+    {
+      "display": "yarn",
+      "tier": "edge"
+    },
+    {
+      "display": "npx",
+      "tier": "edge"
+    },
+    {
+      "display": "code",
+      "aliases": ["vs code"],
+      "tier": "edge"
+    },
+    {
+      "display": "firefox",
+      "tier": "edge"
+    },
+    {
+      "display": "if",
+      "tier": "edge"
+    },
+    {
+      "display": "for",
+      "tier": "edge"
+    },
+    {
+      "display": "while",
+      "tier": "edge"
+    },
+    {
+      "display": "case",
+      "tier": "edge"
+    },
+    {
+      "display": "until",
+      "tier": "edge"
+    },
+    {
+      "display": "ed",
+      "tier": "edge"
+    },
+    {
+      "display": "ex",
+      "tier": "edge"
+    },
+    {
+      "display": "g++",
+      "aliases": ["c++"],
+      "tier": "edge"
+    },
+    {
+      "display": "clang",
+      "tier": "edge"
+    },
+    {
+      "display": "cc",
+      "tier": "edge"
+    },
+    {
+      "display": "php",
+      "tier": "edge"
+    },
+    {
+      "display": "wine",
+      "tier": "edge"
+    },
+    {
+      "display": "sendmail",
+      "tier": "edge"
+    },
+    {
+      "display": "yt-dlp",
+      "aliases": ["youtube-dl"],
+      "tier": "edge"
+    },
+    {
+      "display": "fastfetch",
+      "tier": "edge"
+    },
+    {
+      "display": "gh",
+      "tier": "edge"
+    },
+    {
+      "display": "aws",
+      "tier": "edge"
+    },
+    {
+      "display": "gcloud",
+      "tier": "edge"
+    },
+    {
+      "display": "conda",
+      "tier": "edge"
+    },
+    {
+      "display": "pbcopy",
+      "tier": "edge"
+    },
+    {
+      "display": "pbpaste",
+      "tier": "edge"
+    },
+    {
+      "display": "say",
+      "tier": "edge"
+    },
+    {
+      "display": "dash",
+      "tier": "edge"
+    },
+    {
+      "display": "command",
+      "tier": "edge"
+    },
+    {
+      "display": "sl",
+      "aliases": ["steam locomotive"],
+      "tier": "fattail",
+      "fact": "Mistype ls as sl and a steam locomotive chugs across your terminal."
+    }
+  ],
+  "tail": [
+    "ab",
+    "ack",
+    "aspell",
+    "autoconf",
+    "automake",
+    "badblocks",
+    "banner",
+    "bat",
+    "batch",
+    "bind",
+    "blkdiscard",
+    "builtin",
+    "caller",
+    "chage",
+    "chattr",
+    "chfn",
+    "chkconfig",
+    "chpasswd",
+    "chrt",
+    "chvt",
+    "cksum",
+    "colordiff",
+    "compgen",
+    "complete",
+    "cpio",
+    "csplit",
+    "ctags",
+    "curlftpfs",
+    "cryptsetup",
+    "declare",
+    "depmod",
+    "dircolors",
+    "disown",
+    "dmidecode",
+    "dnsdomainname",
+    "domainname",
+    "dos2unix",
+    "dosfsck",
+    "dump",
+    "e2fsck",
+    "e2label",
+    "eject",
+    "ethtool",
+    "exa|eza",
+    "expand",
+    "expect",
+    "fallocate",
+    "fc",
+    "fc-list",
+    "fd|fdfind",
+    "fgconsole",
+    "fgrep",
+    "findfs",
+    "findmnt",
+    "firewall-cmd|firewalld",
+    "flex",
+    "bison",
+    "flock",
+    "fsfreeze",
+    "fstrim",
+    "ftpd",
+    "fuser",
+    "getconf",
+    "getent",
+    "getfacl",
+    "setfacl",
+    "getty|agetty",
+    "glances",
+    "grub-install|grub",
+    "groff",
+    "grpck",
+    "groupdel",
+    "groupmod",
+    "gpasswd",
+    "gzexe",
+    "hash",
+    "hdparm",
+    "hostid",
+    "hostnamectl",
+    "hwinfo",
+    "iconv",
+    "iftop",
+    "ifup",
+    "ifdown",
+    "insmod",
+    "rmmod",
+    "modinfo",
+    "iotop",
+    "ionice",
+    "ipcs",
+    "ipcrm",
+    "iperf",
+    "iw",
+    "iwconfig",
+    "killall5",
+    "lastb",
+    "lastlog",
+    "ldconfig",
+    "let",
+    "link",
+    "unlink",
+    "logger",
+    "logname",
+    "logrotate",
+    "look",
+    "losetup",
+    "lsattr",
+    "lshw",
+    "lsns",
+    "nsenter",
+    "unshare",
+    "lslocks",
+    "lsmem",
+    "ltrace",
+    "lvcreate",
+    "lvm",
+    "pvcreate",
+    "vgcreate",
+    "w3m",
+    "lz4",
+    "zstd",
+    "mapfile",
+    "mc|midnight commander",
+    "md5",
+    "mdadm",
+    "mesg",
+    "mkfifo",
+    "mknod",
+    "mkswap",
+    "swapoff",
+    "mtr",
+    "namei",
+    "newgrp",
+    "nmcli",
+    "nmtui",
+    "nproc",
+    "numfmt",
+    "nm",
+    "objdump",
+    "objcopy",
+    "readelf",
+    "ar",
+    "ranlib",
+    "strip",
+    "addr2line",
+    "as",
+    "partprobe",
+    "partx",
+    "pathchk",
+    "pax",
+    "pinky",
+    "pivot_root",
+    "pmap",
+    "pwdx",
+    "ptx",
+    "pwck",
+    "pv",
+    "quota",
+    "edquota",
+    "readonly",
+    "readarray",
+    "resize2fs",
+    "rfkill",
+    "rlogin",
+    "rsh",
+    "rcp",
+    "runlevel",
+    "telinit",
+    "runuser",
+    "script",
+    "scriptreplay",
+    "sdiff",
+    "sensors",
+    "setsid",
+    "setterm",
+    "sha512sum",
+    "b2sum",
+    "shuf",
+    "slabtop",
+    "socat",
+    "sshd",
+    "ssh-copy-id",
+    "ssh-agent",
+    "ssh-add",
+    "stdbuf",
+    "sulogin",
+    "sum",
+    "suspend",
+    "sysctl",
+    "systemd-analyze",
+    "taskset",
+    "tcsh",
+    "timedatectl",
+    "timeout",
+    "tload",
+    "tsort",
+    "tset",
+    "tune2fs",
+    "typeset",
+    "unalias",
+    "unexpand",
+    "unix2dos",
+    "unrar",
+    "updatedb",
+    "update-alternatives",
+    "uuidgen",
+    "vdir",
+    "vidir",
+    "vigr",
+    "vipw",
+    "visudo",
+    "vlock",
+    "wdctl",
+    "whiptail",
+    "wipefs",
+    "xclip",
+    "xrandr",
+    "xset",
+    "xterm",
+    "startx",
+    "zgrep",
+    "zless",
+    "zmore",
+    "zdiff",
+    "znew",
+    "bzcat",
+    "xzcat",
+    "blockdev",
+    "fdformat",
+    "hexedit",
+    "iptraf",
+    "nethogs",
+    "nload",
+    "bmon",
+    "ngrep",
+    "rkhunter",
+    "chkrootkit",
+    "fail2ban",
+    "semanage",
+    "setenforce",
+    "getenforce",
+    "sestatus",
+    "aa-status",
+    "chcon",
+    "restorecon",
+    "ansible",
+    "vagrant",
+    "helm",
+    "cvs",
+    "hg|mercurial",
+    "gem",
+    "javac",
+    "cargo",
+    "rustc",
+    "lua",
+    "tclsh",
+    "sqlite3",
+    "psql",
+    "redis-cli",
+    "pandoc",
+    "latex",
+    "gnuplot",
+    "mutt",
+    "irssi",
+    "weechat",
+    "ranger",
+    "ncal",
+    "units",
+    "toilet",
+    "lolcat",
+    "nyancat",
+    "aplay",
+    "amixer",
+    "alsamixer",
+    "speaker-test",
+    "espeak",
+    "aptitude",
+    "apt-cache",
+    "apt-mark",
+    "apt-key",
+    "dpkg-reconfigure",
+    "zypper",
+    "emerge|portage",
+    "apk",
+    "nix",
+    "yay",
+    "chronyc",
+    "ntpdate",
+    "ntpd",
+    "rdate",
+    "resolvectl",
+    "dhclient",
+    "ethstatus",
+    "brctl",
+    "tc",
+    "nft|nftables",
+    "ip6tables",
+    "wpa_supplicant",
+    "airmon-ng",
+    "hcitool",
+    "bluetoothctl",
+    "udevadm",
+    "loginctl",
+    "coredumpctl",
+    "perf",
+    "valgrind",
+    "crash",
+    "kexec",
+    "mkinitrd|mkinitramfs",
+    "dracut",
+    "update-grub",
+    "efibootmgr",
+    "fwupdmgr",
+    "smartctl",
+    "nvme",
+    "zfs",
+    "zpool",
+    "btrfs",
+    "xfs_repair",
+    "exportfs",
+    "showmount",
+    "smbclient",
+    "smbpasswd",
+    "nfsstat",
+    "automount",
+    "quotacheck",
+    "repquota",
+    "ac",
+    "accton",
+    "lastcomm",
+    "sa",
+    "newusers",
+    "vipe",
+    "sponge",
+    "parallel",
+    "entr",
+    "inotifywait",
+    "mkpasswd",
+    "pwgen",
+    "htpasswd",
+    "certbot",
+    "wg|wireguard",
+    "sshfs",
+    "rclone",
+    "restic",
+    "borg",
+    "duplicity",
+    "anacron",
+    "atq",
+    "atrm",
+    "apt-file",
+    "tracepath",
+    "ping6",
+    "nstat",
+    "ifstat",
+    "mpstat",
+    "pidstat",
+    "dstat",
+    "atop",
+    "btop",
+    "lsipc",
+    "prlimit",
+    "chcpu",
+    "lsirq",
+    "fincore",
+    "hardlink",
+    "mcookie",
+    "rtcwake",
+    "tldr",
+    "screenfetch",
+    "do",
+    "done",
+    "then",
+    "else",
+    "fi",
+    "esac",
+    "function",
+    "spell",
+    "caffeinate",
+    "defaults",
+    "launchctl",
+    "diskutil",
+    "sw_vers",
+    "softwareupdate",
+    "ditto",
+    "mdfind",
+    "osascript",
+    "tmutil",
+    "textutil",
+    "sips",
+    "screencapture",
+    "gedit",
+    "lsb_release",
+    "arch",
+    "bless",
+    "times",
+    "doas",
+    "zoxide",
+    "dust",
+    "duf",
+    "procs",
+    "lazygit",
+    "tig",
+    "systemd-run",
+    "busybox",
+    "dc",
+    "m4",
+    "lex",
+    "yacc",
+    "rlwrap",
+    "xdotool",
+    "wmctrl",
+    "xsel",
+    "wl-copy",
+    "feh",
+    "mpv",
+    "mplayer",
+    "vlc",
+    "sox",
+    "play",
+    "mpg123",
+    "qemu",
+    "virsh",
+    "lxc",
+    "composer",
+    "ghc",
+    "swift",
+    "dotnet",
+    "rustup",
+    "uv",
+    "virtualenv",
+    "jupyter",
+    "zellij",
+    "byobu",
+    "links",
+    "elinks",
+    "httpie|http",
+    "aria2c|aria2",
+    "axel",
+    "lftp",
+    "ncftp",
+    "tftp",
+    "mosh",
+    "autossh",
+    "sshpass",
+    "hping3",
+    "masscan",
+    "nikto",
+    "hydra",
+    "john|john the ripper",
+    "hashcat",
+    "sqlmap",
+    "aircrack-ng",
+    "msfconsole|metasploit",
+    "wireshark",
+    "tshark",
+    "ettercap",
+    "arping",
+    "arp-scan",
+    "fping",
+    "speedtest|speedtest-cli",
+    "nethack",
+    "cbonsai",
+    "asciiquarium",
+    "xeyes",
+    "oneko",
+    "aafire",
+    "rig",
+    "robotfindskitten",
+    "delta",
+    "diffstat",
+    "zdump",
+    "tzselect",
+    "lpstat",
+    "lpq",
+    "lprm",
+    "cancel",
+    "genisoimage|mkisofs",
+    "cdrecord|wodim",
+    "growisofs",
+    "grub-mkconfig|grub2-mkconfig",
+    "bootctl",
+    "busctl",
+    "localectl",
+    "machinectl",
+    "networkctl",
+    "homectl",
+    "oomctl",
+    "run0",
+    "iptables-save",
+    "iptables-restore",
+    "conntrack",
+    "ipset",
+    "bridge",
+    "ncat",
+    "swaks",
+    "postfix",
+    "biff",
+    "from",
+    "rwho",
+    "ruptime",
+    "rusers",
+    "uucp",
+    "gprof",
+    "bpftrace",
+    "stress",
+    "sysbench",
+    "fio",
+    "memtester",
+    "inxi",
+    "lstopo",
+    "numactl",
+    "turbostat",
+    "powertop",
+    "acpi",
+    "upower",
+    "tlp",
+    "cpupower",
+    "xinput",
+    "xmodmap",
+    "setxkbmap",
+    "xprop",
+    "xkill",
+    "loadkeys",
+    "showkey",
+    "dumpkeys",
+    "setcap",
+    "getcap",
+    "unar",
+    "pigz",
+    "lzip",
+    "lzop",
+    "brotli",
+    "xxhsum",
+    "sha224sum",
+    "sha384sum",
+    "base32",
+    "basenc",
+    "gpgv",
+    "age",
+    "pass",
+    "vault",
+    "nix-shell",
+    "guix",
+    "eopkg",
+    "xbps-install",
+    "slackpkg",
+    "makepkg",
+    "paru",
+    "port",
+    "fink",
+    "mas",
+    "add-apt-repository|apt-add-repository",
+    "dpkg-deb",
+    "debootstrap",
+    "alien",
+    "rpmbuild",
+    "stow",
+    "chezmoi",
+    "meson",
+    "ninja",
+    "gradle",
+    "mvn|maven",
+    "ant",
+    "jar",
+    "javadoc",
+    "jshell",
+    "deno",
+    "bun",
+    "elvish",
+    "nushell|nu",
+    "ash",
+    "rbash",
+    "setopt",
+    "bindkey",
+    "shopt",
+    "pm-suspend",
+    "faillock",
+    "sudoedit",
+    "rgrep",
+    "xinit",
+    "xhost",
+    "xauth",
+    "xdpyinfo",
+    "scrot",
+    "maim",
+    "grim",
+    "zathura",
+    "hx|helix",
+    "micro",
+    "pico",
+    "joe",
+    "eqn",
+    "tbl",
+    "nroff",
+    "troff",
+    "col",
+    "colrm",
+    "rcs",
+    "ci",
+    "co",
+    "sccs",
+    "mt",
+    "gimp",
+    "inkscape",
+    "kubectx",
+    "k9s",
+    "minikube",
+    "pulumi",
+    "az",
+    "heroku",
+    "tailscale",
+    "ngrok",
+    "crictl",
+    "runc",
+    "buildah",
+    "skopeo",
+    "tuned-adm",
+    "firejail",
+    "bwrap|bubblewrap",
+    "auditctl",
+    "ausearch",
+    "aureport",
+    "audit2allow",
+    "setsebool",
+    "getsebool",
+    "sesearch",
+    "lsscsi",
+    "multipath",
+    "iscsiadm",
+    "targetcli",
+    "mkfs.ext4",
+    "xfs_growfs",
+    "lvextend",
+    "lvs",
+    "vgs",
+    "pvs",
+    "vgextend",
+    "lvremove",
+    "dumpe2fs",
+    "debugfs",
+    "dmsetup",
+    "kpartx",
+    "testdisk",
+    "photorec",
+    "ddrescue|gddrescue"
+  ],
+  "ambiguous": []
+}

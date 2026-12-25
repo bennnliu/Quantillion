@@ -1,0 +1,1538 @@
+{
+  "id": "venture-firm",
+  "slot": 2,
+  "text": "Name a venture capital firm or accelerator.",
+  "label": "VC firm or accelerator",
+  "category": "Venture",
+  "scope": "Venture firms, accelerators, incubators and big corporate or growth investors in startups.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "ventures",
+      "capital",
+      "partners",
+      "venture partners",
+      "venture capital",
+      "capital partners",
+      "group",
+      "vc",
+      "fund",
+      "management",
+      "accelerator",
+      "{legal}"
+    ]
+  },
+  "sources": [
+    "https://dealroom.co/power-law-investor-ranking/deck/power-law-dealroom.pdf",
+    "https://www.crv.com/content/vc-firms",
+    "https://visible.vc/blog/best-tech-vc-firms/"
+  ],
+  "answers": [
+    {
+      "display": "Sequoia Capital",
+      "aliases": ["sequoia"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Y Combinator",
+      "aliases": ["yc", "ycombinator", "y combinator", "y combinator continuity"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Andreessen Horowitz",
+      "aliases": [
+        "a16z",
+        "andreessen",
+        "a 16 z",
+        "a16z crypto",
+        "andreson horowitz",
+        "andreesen horowitz",
+        "anderson horowitz",
+        "andreessen horowitz a16z"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "SoftBank",
+      "aliases": ["soft bank", "softbank vision fund", "vision fund"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Accel",
+      "aliases": ["accel partners"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Techstars",
+      "aliases": ["tech stars"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Founders Fund",
+      "aliases": ["founder's fund", "founder fund"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Tiger Global",
+      "aliases": ["tiger", "tiger global management"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Benchmark",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Kleiner Perkins",
+      "aliases": ["kleiner", "kpcb", "kleiner perkins caufield byers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lightspeed",
+      "aliases": ["lightspeed venture partners", "lsvp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Index Ventures",
+      "aliases": ["index"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Greylock",
+      "aliases": ["greylock partners"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bessemer",
+      "aliases": ["bessemer venture partners", "bvp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "General Catalyst",
+      "aliases": ["gc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Khosla Ventures",
+      "aliases": ["khosla"],
+      "tier": "offindex"
+    },
+    {
+      "display": "New Enterprise Associates",
+      "aliases": ["nea"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Insight Partners",
+      "aliases": ["insight"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GV",
+      "aliases": ["google ventures", "gv google"],
+      "tier": "offindex"
+    },
+    {
+      "display": "500 Global",
+      "aliases": ["500 startups", "500"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Antler",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Seedcamp",
+      "aliases": ["seed camp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Balderton",
+      "aliases": ["balderton capital"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Atomico",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Union Square Ventures",
+      "aliases": ["usv", "union square"],
+      "tier": "offindex"
+    },
+    {
+      "display": "First Round",
+      "aliases": ["first round capital"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SV Angel",
+      "aliases": ["sv angel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sequoia China",
+      "aliases": ["hongshan", "hsg", "sequoia capital china"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Peak XV",
+      "aliases": ["peak xv partners", "peak 15", "sequoia india"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Paradigm",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Thrive Capital",
+      "aliases": ["thrive"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coatue",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "DST Global",
+      "aliases": ["dst"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IVP",
+      "aliases": ["institutional venture partners"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Menlo Ventures",
+      "aliases": ["menlo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Redpoint",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Battery Ventures",
+      "aliases": ["battery"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Entrepreneur First",
+      "aliases": ["ef"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Plug and Play",
+      "aliases": ["plug and play tech center"],
+      "tier": "offindex"
+    },
+    {
+      "display": "StartX",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "MassChallenge",
+      "aliases": ["mass challenge"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SOSV",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "HAX",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "IndieBio",
+      "aliases": ["indie bio"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AngelList",
+      "aliases": ["angel list"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Station F",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Kima Ventures",
+      "aliases": ["kima"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spark Capital",
+      "aliases": ["spark"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ribbit Capital",
+      "aliases": ["ribbit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Felicis",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Matrix Partners",
+      "aliases": ["matrix"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Intel Capital",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "TCV",
+      "aliases": ["technology crossover ventures"],
+      "tier": "offindex"
+    },
+    {
+      "display": "General Atlantic",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Temasek",
+      "tier": "offindex",
+      "aliases": ["temasek holdings"]
+    },
+    {
+      "display": "Social Capital",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bain Capital Ventures",
+      "aliases": ["bcv", "bain capital", "bain"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Thiel Capital",
+      "aliases": ["thiel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Norwest",
+      "aliases": ["nvp", "norwest venture partners", "norwest venture"],
+      "tier": "edge"
+    },
+    {
+      "display": "8VC",
+      "aliases": ["8 vc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lux Capital",
+      "aliases": ["lux"],
+      "tier": "edge"
+    },
+    {
+      "display": "CRV",
+      "aliases": ["charles river ventures", "crv ventures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Initialized",
+      "aliases": ["initialized capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "SignalFire",
+      "aliases": ["signal fire"],
+      "tier": "edge"
+    },
+    {
+      "display": "Uncork",
+      "aliases": ["uncork capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Floodgate",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lowercarbon Capital",
+      "aliases": ["lowercarbon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lowercase Capital",
+      "aliases": ["lowercase"],
+      "tier": "edge"
+    },
+    {
+      "display": "Breakthrough Energy Ventures",
+      "aliases": ["breakthrough energy", "bev"],
+      "tier": "edge"
+    },
+    {
+      "display": "DCVC",
+      "aliases": ["data collective"],
+      "tier": "edge"
+    },
+    {
+      "display": "Obvious Ventures",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Upfront Ventures",
+      "aliases": ["upfront"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sutter Hill",
+      "aliases": ["sutter hill ventures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mayfield",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Draper Fisher Jurvetson",
+      "aliases": ["dfj", "threshold", "threshold ventures", "draper fisher"],
+      "tier": "edge"
+    },
+    {
+      "display": "Draper Associates",
+      "aliases": ["draper"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foundation Capital",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Greenoaks",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Dragoneer",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "D1 Capital",
+      "aliases": ["d1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Altimeter",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "ICONIQ",
+      "aliases": ["iconiq capital", "iconiq growth"],
+      "tier": "edge"
+    },
+    {
+      "display": "Addition",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Dragonfly",
+      "aliases": ["dragonfly capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pantera",
+      "aliases": ["pantera capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Polychain",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Multicoin",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sapphire Ventures",
+      "aliases": ["sapphire"],
+      "tier": "edge"
+    },
+    {
+      "display": "Salesforce Ventures",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "M12",
+      "aliases": ["microsoft ventures"],
+      "tier": "edge"
+    },
+    {
+      "display": "CapitalG",
+      "aliases": ["capital g", "google capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Qualcomm Ventures",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Samsung NEXT",
+      "aliases": ["samsung ventures", "samsung"],
+      "tier": "edge"
+    },
+    {
+      "display": "NVentures",
+      "aliases": ["nvidia ventures", "nvidia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Alexa Fund",
+      "aliases": ["alexa fund", "amazon"],
+      "tier": "edge"
+    },
+    {
+      "display": "In-Q-Tel",
+      "aliases": ["in q tel", "iqt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prosus",
+      "aliases": ["naspers", "prosus ventures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rocket Internet",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Idealab",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "betaworks",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Dreamit",
+      "aliases": ["dreamit ventures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Startupbootcamp",
+      "aliases": ["startup bootcamp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Founder Institute",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Surge",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wayra",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Microsoft for Startups",
+      "tier": "edge",
+      "aliases": ["microsoft accelerator"]
+    },
+    {
+      "display": "Google for Startups",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "LocalGlobe",
+      "aliases": ["local globe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Octopus Ventures",
+      "aliases": ["octopus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Molten Ventures",
+      "aliases": ["draper esprit", "molten"],
+      "tier": "edge"
+    },
+    {
+      "display": "Northzone",
+      "aliases": ["north zone"],
+      "tier": "edge"
+    },
+    {
+      "display": "Creandum",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "EQT Ventures",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Earlybird",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cherry Ventures",
+      "aliases": ["cherry"],
+      "tier": "edge"
+    },
+    {
+      "display": "Partech",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Eurazeo",
+      "tier": "edge",
+      "aliases": ["Idinvest", "idinvest partners"]
+    },
+    {
+      "display": "Dawn Capital",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lakestar",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Vertex Ventures",
+      "aliases": ["vertex"],
+      "tier": "edge"
+    },
+    {
+      "display": "GGV Capital",
+      "aliases": ["ggv", "granite asia", "notable capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Qiming",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "ZhenFund",
+      "aliases": ["zhen fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "IDG Capital",
+      "aliases": ["idg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sinovation Ventures",
+      "aliases": ["sinovation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nexus Venture Partners",
+      "aliases": ["nexus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elevation Capital",
+      "aliases": ["elevation", "saif partners"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kaszek",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pitango",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "OurCrowd",
+      "aliases": ["our crowd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Summit Partners",
+      "aliases": ["summit"],
+      "tier": "edge"
+    },
+    {
+      "display": "TPG Growth",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Forerunner",
+      "aliases": ["forerunner ventures"],
+      "tier": "edge"
+    },
+    {
+      "display": "True Ventures",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Emergence Capital",
+      "aliases": ["emergence"],
+      "tier": "edge"
+    },
+    {
+      "display": "Founder Collective",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pear VC",
+      "aliases": ["pear"],
+      "tier": "edge"
+    },
+    {
+      "display": "Conviction",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "South Park Commons",
+      "aliases": ["spc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Neo",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Backstage Capital",
+      "aliases": ["backstage"],
+      "tier": "edge"
+    },
+    {
+      "display": "ARCH Venture Partners",
+      "aliases": ["arch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flagship Pioneering",
+      "aliases": ["flagship"],
+      "tier": "edge"
+    },
+    {
+      "display": "Atlas Venture",
+      "aliases": ["atlas"],
+      "tier": "edge"
+    },
+    {
+      "display": "Polaris Partners",
+      "aliases": ["polaris"],
+      "tier": "edge"
+    },
+    {
+      "display": "OrbiMed",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "RA Capital",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Third Rock",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "5AM Ventures",
+      "aliases": ["5am"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fidelity Ventures",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tencent Investment",
+      "aliases": ["tencent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shunwei Capital",
+      "aliases": ["shunwei"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sony Innovation Fund",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Citi Ventures",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Madrona",
+      "aliases": ["madrona venture group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Revolution",
+      "aliases": ["rise of the rest"],
+      "tier": "edge"
+    },
+    {
+      "display": "Creative Destruction Lab",
+      "aliases": ["cdl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Launch",
+      "aliases": ["launch accelerator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blackbird",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Square Peg",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "IP Group",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Venrock",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Canaan",
+      "aliases": ["canaan partners"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gradient",
+      "aliases": ["gradient ventures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Point Nine",
+      "aliases": ["point nine capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "HV Capital",
+      "aliases": ["holtzbrinck ventures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Speedinvest",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Blume Ventures",
+      "aliases": ["blume"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monashees",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Homebrew",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Craft Ventures",
+      "aliases": ["craft"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lerer Hippeau",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "FirstMark",
+      "aliases": ["firstmark capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "BoxGroup",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Slow Ventures",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sound Ventures",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cowboy Ventures",
+      "aliases": ["cowboy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Precursor Ventures",
+      "aliases": ["precursor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harlem Capital",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bond Capital",
+      "aliases": ["bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "Highland Capital",
+      "aliases": ["highland capital partners"],
+      "tier": "edge"
+    },
+    {
+      "display": "Omidyar Network",
+      "aliases": ["omidyar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coinbase Ventures",
+      "aliases": ["coinbase"],
+      "tier": "edge"
+    },
+    {
+      "display": "Binance Labs",
+      "aliases": ["yzi labs", "yzi", "binance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Digital Currency Group",
+      "aliases": ["dcg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blockchain Capital",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Electric Capital",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Haun Ventures",
+      "aliases": ["haun"],
+      "tier": "edge"
+    },
+    {
+      "display": "Galaxy Ventures",
+      "aliases": ["galaxy", "galaxy digital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Goldman Sachs",
+      "aliases": ["goldman sachs growth", "goldman"],
+      "tier": "edge"
+    },
+    {
+      "display": "NFX",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MMC Ventures",
+      "aliases": ["mmc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Founders Factory",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hummingbird Ventures",
+      "aliases": ["hummingbird"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plural",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Felix Capital",
+      "aliases": ["felix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mosaic Ventures",
+      "aliases": ["mosaic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eight Roads",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sofinnova",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bpifrance",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Global Founders Capital",
+      "aliases": ["gfc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fifth Wall",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Eclipse",
+      "aliases": ["eclipse ventures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Playground Global",
+      "aliases": ["playground"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Engine",
+      "aliases": ["engine ventures"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pioneer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "AI Grant",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "HF0",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Z Fellows",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Valor Equity Partners",
+      "aliases": ["valor", "valor equity"],
+      "tier": "edge"
+    },
+    {
+      "display": "B Capital",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "M13",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Breyer Capital",
+      "aliases": ["breyer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mucker Capital",
+      "aliases": ["mucker"],
+      "tier": "edge"
+    },
+    {
+      "display": "GIC",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Crowdcube",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Seedrs",
+      "aliases": ["republic europe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wefunder",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Republic",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "On Deck",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sand Hill Angels",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tech Coast Angels",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ARDC",
+      "aliases": ["american research and development", "american research and development corporation"],
+      "tier": "fattail",
+      "fact": "Its 70,000 dollar bet on Digital Equipment became one of venture capital's first great jackpots."
+    },
+    {
+      "display": "Stride.VC",
+      "noFuzzy": true,
+      "aliases": ["stride"]
+    },
+    {
+      "display": "Kickstart",
+      "noFuzzy": true,
+      "aliases": []
+    }
+  ],
+  "tail": [
+    "J.H. Whitney|jh whitney|whitney and co",
+    "Hummer Winblad",
+    "Hambrecht & Quist|h&q",
+    "Asset Management Ventures",
+    "Mohr Davidow",
+    "Crosslink",
+    "InterWest",
+    "Oak Investment Partners|oak",
+    "Trinity Ventures|trinity",
+    "US Venture Partners|usvp",
+    "Walden",
+    "Sigma Partners",
+    "Storm Ventures",
+    "Ignition Partners",
+    "Voyager Capital",
+    "Drive Capital",
+    "Pelion",
+    "High Alpha",
+    "Chicago Ventures",
+    "Hyde Park Venture Partners",
+    "OMERS Ventures|omers",
+    "Inovia",
+    "Real Ventures",
+    "Golden Ventures",
+    "BDC Capital|bdc",
+    "Georgian",
+    "Radical Ventures",
+    "DMZ",
+    "Communitech",
+    "Capital Factory",
+    "gener8tor",
+    "Boomtown",
+    "Healthbox",
+    "Rock Health",
+    "StartUp Health",
+    "Dreamers",
+    "Numa",
+    "The Family",
+    "eFounders|hexa",
+    "Frontline",
+    "Act Venture",
+    "Delta Partners",
+    "Sunstone",
+    "byFounders",
+    "Lifeline Ventures",
+    "Inventure",
+    "Maki.vc",
+    "Icebreaker",
+    "Credo Ventures",
+    "Market One",
+    "Inovo",
+    "OTB Ventures",
+    "Samaipata",
+    "Seaya",
+    "K Fund",
+    "Nauta Capital",
+    "JME",
+    "United Ventures",
+    "P101",
+    "360 Capital",
+    "Alven",
+    "Serena",
+    "Daphni",
+    "Breega",
+    "XAnge",
+    "Isai",
+    "Newfund",
+    "btov|b2venture",
+    "La Famiglia",
+    "10x Founders",
+    "Visionaries Club",
+    "UVC Partners",
+    "High-Tech Gründerfonds|htgf",
+    "Redalpine",
+    "Verve Ventures",
+    "AirTree",
+    "Startmate",
+    "Icehouse",
+    "Main Sequence",
+    "Movac",
+    "Fuel Ventures",
+    "SFC Capital",
+    "Parkwalk",
+    "Oxford Science Enterprises",
+    "Cambridge Innovation Capital",
+    "Mercia",
+    "Maven",
+    "Foresight",
+    "BGF",
+    "Scale Venture Partners|scale",
+    "Meritech",
+    "Comcast Ventures",
+    "OpenAI Startup Fund",
+    "Science",
+    "Alchemist Accelerator|alchemist",
+    "AngelPad|angel pad",
+    "Brinc",
+    "Rockstart",
+    "Startup Chile|start up chile",
+    "Sky9",
+    "Passion Capital",
+    "Hoxton Ventures|hoxton",
+    "Notion Capital|notion",
+    "Project A",
+    "Elaia",
+    "Kindred Capital|kindred",
+    "Forward Partners",
+    "Episode 1",
+    "Amadeus Capital|amadeus",
+    "Target Global",
+    "Moonfire",
+    "Blossom Capital|blossom",
+    "Source Code Capital",
+    "5Y Capital|5y",
+    "Gaorong",
+    "Kalaari",
+    "Chiratae|idg ventures india",
+    "Stellaris",
+    "100X.VC|100x",
+    "East Ventures",
+    "Golden Gate Ventures",
+    "Monk's Hill",
+    "Jungle Ventures|jungle",
+    "Altos Ventures",
+    "Global Brain",
+    "JAFCO",
+    "TLcom",
+    "Valor Capital",
+    "Aleph",
+    "Viola",
+    "JVP|jerusalem venture partners",
+    "Team8",
+    "Cyberstarts",
+    "Kapor Capital",
+    "Maveron",
+    "August Capital",
+    "Shasta Ventures|shasta",
+    "OpenView",
+    "Costanoa",
+    "Wing",
+    "Unusual Ventures",
+    "Amplify Partners|amplify",
+    "Boldstart",
+    "Work-Bench",
+    "NextView",
+    "Village Global",
+    "Hustle Fund",
+    "Third Point Ventures",
+    "BMW i Ventures",
+    "Toyota Ventures",
+    "Santander InnoVentures|mouro capital",
+    "HSBC Ventures",
+    "RRE Ventures|rre",
+    "ff Venture Capital|ff venture",
+    "Contrary|contrary capital",
+    "Abstract Ventures|abstract",
+    "Susa Ventures|susa",
+    "Aspect Ventures",
+    "BBG Ventures",
+    "Female Founders Fund",
+    "Base10|base10 partners",
+    "Human Capital",
+    "Highland Europe",
+    "North Bridge",
+    "Flybridge",
+    "Pillar VC|pillar",
+    "Underscore VC|underscore",
+    "Glasswing",
+    "Haystack",
+    "Eniac Ventures|eniac",
+    "Bowery Capital",
+    "Primary Venture Partners|primary",
+    "Energy Impact Partners",
+    "Congruent Ventures|congruent",
+    "Clean Energy Ventures",
+    "DBL Partners|dbl",
+    "G2 Venture Partners",
+    "S2G|s2g ventures",
+    "Collaborative Fund",
+    "Emerson Collective",
+    "Ulu Ventures|ulu",
+    "Acumen",
+    "Village Capital",
+    "1517 Fund|1517",
+    "Prelude Ventures|prelude",
+    "Root Ventures",
+    "Bolt",
+    "Slack Fund",
+    "Variant|variant fund",
+    "Placeholder",
+    "Framework Ventures|framework",
+    "Hashed",
+    "Animoca Brands|animoca",
+    "Jump Crypto",
+    "1confirmation",
+    "Outlier Ventures",
+    "Leaders Fund",
+    "Relay Ventures",
+    "Version One",
+    "Panache Ventures|panache",
+    "Luge Capital",
+    "White Star Capital|white star",
+    "Brightspark",
+    "Xfund",
+    "XYZ Venture Capital|xyz",
+    "COTA Capital|cota",
+    "Bullpen Capital",
+    "CrossCut Ventures|crosscut",
+    "Marcy Venture Partners|marcy",
+    "Serena Ventures",
+    "A-Grade Investments|a-grade",
+    "G Squared",
+    "Manhattan Venture Partners",
+    "Durable Capital|durable",
+    "Ada Ventures",
+    "Anthemis",
+    "AlbionVC|albion",
+    "Beringea",
+    "Ascension Ventures|ascension",
+    "Crane Venture Partners|crane",
+    "Concept Ventures",
+    "Firstminute Capital|firstminute",
+    "Playfair Capital|playfair",
+    "Connect Ventures",
+    "JamJar|jamjar investments",
+    "Active Partners",
+    "Piton Capital|piton",
+    "Ventech",
+    "Iris Capital",
+    "Innovacom",
+    "Singular",
+    "Frst",
+    "Cathay Innovation",
+    "Capnamic",
+    "Headline|e.ventures",
+    "Acton Capital|acton",
+    "Atlantic Labs",
+    "Picus Capital|picus",
+    "Vsquared Ventures|vsquared",
+    "World Fund",
+    "Planet A",
+    "Extantia",
+    "Peak Capital",
+    "INKEF",
+    "Keen Venture Partners",
+    "henQ",
+    "Newion",
+    "Volta Ventures",
+    "SmartFin",
+    "Fortino",
+    "Novo Holdings",
+    "SEED Capital",
+    "Nordic Eye",
+    "Heartcore",
+    "Industrifonden",
+    "Norrsken|norrsken vc",
+    "Luminar Ventures|luminar",
+    "Alliance Venture",
+    "Sofina",
+    "OpenOcean",
+    "NGP Capital|ngp|nokia growth partners",
+    "Karma Ventures",
+    "Change Ventures",
+    "Startup Wise Guys",
+    "Eleven Ventures",
+    "LAUNCHub",
+    "Rockaway Capital",
+    "Kaya VC",
+    "Alumni Ventures",
+    "Correlation Ventures",
+    "Right Side Capital",
+    "Tribe Capital|tribe",
+    "Goodwater Capital|goodwater",
+    "Kindred Ventures",
+    "Renegade Partners",
+    "Operator Collective",
+    "Wischoff Ventures",
+    "Not Boring Capital",
+    "Banana Capital",
+    "Bling Capital",
+    "Pace Capital",
+    "Longwood Fund",
+    "Versant Ventures|versant",
+    "Deerfield",
+    "Foresite Capital|foresite",
+    "Khazanah",
+    "EDBI",
+    "SGInnovate",
+    "Openspace Ventures|openspace",
+    "Insignia Ventures|insignia",
+    "Wavemaker Partners|wavemaker",
+    "AC Ventures",
+    "Alpha JWC",
+    "Matrix Partners China|mpci|matrix china",
+    "GSR Ventures|gsr",
+    "Hillhouse|gl ventures",
+    "3one4 Capital|3one4",
+    "India Quotient",
+    "Together Fund",
+    "Lightbox",
+    "Prime Venture Partners",
+    "Z47|matrix partners india",
+    "Fireside Ventures",
+    "Titan Capital",
+    "Indian Angel Network",
+    "Venture Catalysts",
+    "T-Hub",
+    "Valor Latitude",
+    "ALLVP",
+    "NXTP|nxtp labs",
+    "Magma Partners",
+    "Ventures Platform",
+    "Novastar",
+    "Launch Africa",
+    "Future Africa",
+    "Knife Capital",
+    "Flat6Labs|flat6",
+    "Wamda",
+    "MEVP|middle east venture partners",
+    "STV",
+    "BECO Capital|beco",
+    "Shorooq Partners|shorooq",
+    "Vostok New Ventures",
+    "Grove Ventures",
+    "TLV Partners",
+    "Entree Capital",
+    "Qumra Capital|qumra",
+    "83North",
+    "Glilot Capital|glilot",
+    "Barclays Eagle Labs|eagle labs",
+    "Bethnal Green Ventures",
+    "Oxygen Accelerator",
+    "NDRC",
+    "Dogpatch Labs",
+    "Highline Beta",
+    "Next Canada",
+    "FounderFuel",
+    "ERA|entrepreneurs roundtable accelerator",
+    "Newchip",
+    "Amplify LA",
+    "LAUNCHPAD LA",
+    "SkyDeck|berkeley skydeck",
+    "Chinaccelerator",
+    "Zeroth",
+    "Disney Accelerator",
+    "Nvidia Inception"
+  ],
+  "ambiguous": [
+    {
+      "text": "google",
+      "answers": ["gv", "capitalg", "google-for-startups", "gradient"]
+    },
+    {
+      "text": "founders",
+      "answers": ["founders-fund", "founders-factory"]
+    },
+    {
+      "text": "highland",
+      "answers": ["highland-capital", "highland-europe"]
+    },
+    {
+      "text": "microsoft",
+      "answers": ["m12", "microsoft-for-startups"]
+    }
+  ],
+  "notes": "Proxy: press fame and deal volume. Fat Tail fact: https://www.library.hbs.edu/hc/doriot/innovation-vc/dec and https://en.wikipedia.org/wiki/American_Research_%26_Development_Corporation . Corporate and crossover investors in startups are accepted. NEAR_NEIGHBOURS warnings are distinct real firms; exact text wins."
+}

@@ -1,0 +1,828 @@
+{
+  "id": "math-field",
+  "slot": 7,
+  "text": "Name a branch of mathematics.",
+  "label": "Branch of mathematics",
+  "category": "Mathematics",
+  "scope": "Fields, theories and school subjects in pure and applied maths, statistics included.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 130,
+  "strip": {
+    "prefix": [],
+    "suffix": ["mathematics", "maths", "math"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Glossary_of_areas_of_mathematics",
+    "https://cloud.r-project.org/web/classifications/MSC.html"
+  ],
+  "answers": [
+    {
+      "display": "Algebra",
+      "aliases": ["algebraic", "algebra 1", "algebra 2", "algebra i", "algebra ii"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Geometry",
+      "aliases": ["geometric"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Calculus",
+      "aliases": ["calc", "infinitesimal calculus", "calculus 1", "calc 1", "calc bc", "calculus ab"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Statistics",
+      "aliases": ["stats", "statistical", "stat"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Trigonometry",
+      "aliases": ["trig", "trigonometric"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Probability",
+      "aliases": ["probability theory", "prob", "theory of probability"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Arithmetic",
+      "aliases": ["arithmetics", "elementary arithmetic", "basic arithmetic", "basic math", "sums"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Topology",
+      "aliases": ["topological"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Number theory",
+      "aliases": ["higher arithmetic", "theory of numbers", "numbers theory"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Linear algebra",
+      "aliases": ["lin alg", "linear", "vector spaces"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Combinatorics",
+      "aliases": ["combinatorial", "counting", "combinatorial analysis"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Set theory",
+      "aliases": ["sets", "set"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Graph theory",
+      "aliases": ["graphs", "graph"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Group theory",
+      "aliases": ["groups", "group"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Game theory",
+      "aliases": ["games", "game"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Logic",
+      "aliases": ["mathematical logic", "formal logic", "symbolic logic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Real analysis",
+      "aliases": ["theory of functions of a real variable", "real variables"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Complex analysis",
+      "aliases": ["complex variables", "complex numbers", "function theory", "complex function theory"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Analysis",
+      "aliases": ["mathematical analysis", "classical analysis"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Discrete mathematics",
+      "aliases": ["discrete", "discrete maths", "discrete math"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Applied mathematics",
+      "aliases": ["applied", "applied maths", "applied math"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pure mathematics",
+      "aliases": ["pure", "pure maths", "pure math"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Abstract algebra",
+      "aliases": ["modern algebra", "abstract"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Differential equations",
+      "aliases": [
+        "diff eq",
+        "diffeq",
+        "odes",
+        "ode",
+        "ordinary differential equations",
+        "differential equation",
+        "diffy q"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chaos theory",
+      "aliases": ["chaos"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Differential calculus",
+      "aliases": ["differentiation", "differential", "derivatives"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Integral calculus",
+      "aliases": ["integration", "integral", "integrals", "integral calc", "calculus 2", "calc 2", "calculus ii"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vector calculus",
+      "aliases": ["vector analysis", "vectors", "vector"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Multivariable calculus",
+      "aliases": ["multivariate calculus", "calc 3", "calculus 3", "multivariable"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cryptography",
+      "aliases": ["cryptology", "crypto"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Euclidean geometry",
+      "aliases": ["euclidean", "elementary geometry", "classical geometry"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Operations research",
+      "aliases": ["operational research", "operation research"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Numerical analysis",
+      "aliases": ["numerical methods", "numerical", "numerics"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mathematical physics",
+      "tier": "offindex"
+    },
+    {
+      "display": "Financial mathematics",
+      "aliases": [
+        "mathematical finance",
+        "quantitative finance",
+        "financial",
+        "quant finance",
+        "financial engineering"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Actuarial science",
+      "aliases": ["actuarial", "actuarial mathematics", "actuarial maths"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Optimization",
+      "aliases": ["optimisation", "mathematical optimization", "mathematical programming", "optimization theory"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pre-calculus",
+      "aliases": ["precalc", "precalculus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Functional analysis",
+      "aliases": ["functional"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Fourier analysis",
+      "aliases": ["fourier", "fourier theory"],
+      "tier": "edge"
+    },
+    {
+      "display": "Measure theory",
+      "aliases": ["measure", "measure and integration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Category theory",
+      "aliases": ["category", "categories"],
+      "tier": "edge"
+    },
+    {
+      "display": "Algebraic geometry",
+      "tier": "edge"
+    },
+    {
+      "display": "Algebraic topology",
+      "tier": "edge"
+    },
+    {
+      "display": "Differential geometry",
+      "tier": "edge"
+    },
+    {
+      "display": "Differential topology",
+      "tier": "edge"
+    },
+    {
+      "display": "Non-Euclidean geometry",
+      "aliases": ["non euclidean"],
+      "tier": "edge"
+    },
+    {
+      "display": "Analytic geometry",
+      "aliases": ["coordinate geometry", "cartesian geometry", "coordinate", "cartesian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Projective geometry",
+      "aliases": ["projective"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperbolic geometry",
+      "aliases": ["hyperbolic", "lobachevskian geometry", "bolyai lobachevskian geometry"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fractal geometry",
+      "aliases": ["fractals", "fractal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Knot theory",
+      "aliases": ["knots", "knot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Partial differential equations",
+      "aliases": ["pde", "pdes", "partial differentiation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stochastic calculus",
+      "aliases": ["ito calculus", "itô calculus", "ito"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stochastic processes",
+      "aliases": ["stochastic", "stochastics", "random processes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dynamical systems",
+      "aliases": ["dynamical systems theory", "dynamic systems", "dynamics", "nonlinear dynamics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Information theory",
+      "aliases": ["information"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coding theory",
+      "aliases": ["error correcting codes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Computational mathematics",
+      "aliases": ["computational", "computational math", "scientific computing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mathematical statistics",
+      "aliases": ["statistical theory"],
+      "tier": "edge"
+    },
+    {
+      "display": "Decision theory",
+      "aliases": ["decision"],
+      "tier": "edge"
+    },
+    {
+      "display": "Control theory",
+      "aliases": ["control", "optimal control", "optimal control theory"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ring theory",
+      "aliases": ["rings", "ring"],
+      "tier": "edge"
+    },
+    {
+      "display": "Field theory",
+      "aliases": ["fields", "field"],
+      "tier": "edge"
+    },
+    {
+      "display": "Galois theory",
+      "aliases": ["galois"],
+      "tier": "edge"
+    },
+    {
+      "display": "Order theory",
+      "aliases": ["order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mathematical biology",
+      "aliases": ["biomathematics", "theoretical biology"],
+      "tier": "edge"
+    },
+    {
+      "display": "Linear programming",
+      "aliases": ["linear optimization", "linear optimisation", "lp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Analytic number theory",
+      "tier": "edge"
+    },
+    {
+      "display": "Algebraic number theory",
+      "tier": "edge"
+    },
+    {
+      "display": "Solid geometry",
+      "aliases": ["solid", "3d geometry", "stereometry"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plane geometry",
+      "aliases": ["plane", "planar geometry"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matrix theory",
+      "aliases": ["matrices", "matrix algebra", "matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boolean algebra",
+      "aliases": ["boolean", "boolean logic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Biostatistics",
+      "aliases": ["biometrics", "medical statistics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Econometrics",
+      "aliases": ["econometric"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mathematical economics",
+      "aliases": ["economic mathematics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bayesian statistics",
+      "aliases": ["bayesian", "bayesian inference"],
+      "tier": "edge"
+    },
+    {
+      "display": "Computer science",
+      "aliases": ["theoretical computer science", "computing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harmonic analysis",
+      "aliases": ["harmonic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Calculus of variations",
+      "aliases": ["variational calculus", "variations"],
+      "tier": "edge"
+    },
+    {
+      "display": "Elementary algebra",
+      "aliases": ["basic algebra", "school algebra", "pre algebra", "prealgebra", "college algebra"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tensor calculus",
+      "aliases": ["tensor analysis", "tensors", "ricci calculus", "tensor", "absolute differential calculus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Queueing theory",
+      "aliases": ["queuing theory", "queues", "queueing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fluid dynamics",
+      "aliases": ["fluid mechanics", "fluids"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mechanics",
+      "aliases": ["classical mechanics", "statics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Computational geometry",
+      "tier": "edge"
+    },
+    {
+      "display": "Computability theory",
+      "aliases": ["recursion theory", "computability", "theory of computation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Computational complexity theory",
+      "aliases": ["complexity theory", "complexity", "computational complexity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Descriptive statistics",
+      "tier": "edge"
+    },
+    {
+      "display": "Inferential statistics",
+      "aliases": ["statistical inference", "inference"],
+      "tier": "edge"
+    },
+    {
+      "display": "Recreational mathematics",
+      "aliases": ["recreational", "recreational maths", "puzzles"],
+      "tier": "edge"
+    },
+    {
+      "display": "Business mathematics",
+      "aliases": ["business", "business maths", "commercial mathematics", "consumer math"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mathematical modelling",
+      "aliases": ["modelling", "modeling", "mathematical modeling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quantum mechanics",
+      "aliases": ["quantum theory"],
+      "tier": "edge"
+    },
+    {
+      "display": "General relativity",
+      "aliases": ["relativity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Algorithms",
+      "aliases": ["analysis of algorithms", "algorithmics", "algorithm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Modular arithmetic",
+      "aliases": ["clock arithmetic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infinite series",
+      "aliases": ["sequences and series", "series", "sequences", "sequences and sums"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dynamic programming",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Time series analysis",
+      "aliases": ["time series"],
+      "tier": "edge"
+    },
+    {
+      "display": "Statistical learning theory",
+      "aliases": ["machine learning", "learning theory"],
+      "tier": "edge"
+    },
+    {
+      "display": "Demography",
+      "aliases": ["mathematical demography"],
+      "tier": "edge"
+    },
+    {
+      "display": "Epidemiology",
+      "aliases": ["mathematical epidemiology"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mensuration",
+      "aliases": ["measurement"],
+      "tier": "edge"
+    },
+    {
+      "display": "String theory",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Statistical mechanics",
+      "aliases": ["statistical physics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Probability and statistics",
+      "aliases": ["statistics and probability"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fractions",
+      "aliases": ["decimals", "percentages", "ratios"],
+      "tier": "edge"
+    },
+    {
+      "display": "Data science",
+      "aliases": ["data analysis", "data analytics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Engineering mathematics",
+      "aliases": ["engineering"],
+      "tier": "edge"
+    },
+    {
+      "display": "Risk theory",
+      "aliases": ["risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Functions",
+      "aliases": ["function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Polynomials",
+      "aliases": ["quadratics", "quadratic equations", "theory of equations"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cybernetics",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Quantum computing",
+      "aliases": ["quantum information", "quantum information theory"],
+      "tier": "edge"
+    },
+    {
+      "display": "Regression analysis",
+      "aliases": ["regression"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hypothesis testing",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pointless topology",
+      "aliases": ["pointless", "point-free topology", "pointfree topology", "locale theory", "point free topology"],
+      "tier": "fattail",
+      "fact": "It is a real field with a real joke in its name: it does topology without mentioning points."
+    },
+    {
+      "display": "Additive number theory",
+      "aliases": ["additive"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Multiplicative number theory",
+      "aliases": ["multiplicative"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Fractional calculus",
+      "aliases": ["fractional"],
+      "noFuzzy": true
+    }
+  ],
+  "tail": [
+    "Representation theory|representations|group representation theory",
+    "Lie theory|lie groups|lie algebra|lie algebras|lie group theory|lie",
+    "Commutative algebra|commutative",
+    "Noncommutative algebra",
+    "Homological algebra|homological",
+    "Universal algebra|universal",
+    "Multilinear algebra|multilinear",
+    "Computer algebra|symbolic computation|algebraic computation",
+    "Geometric algebra|clifford algebra|clifford algebras",
+    "Exterior algebra|grassmann algebra|exterior calculus|differential forms",
+    "Tropical geometry|tropical",
+    "Tropical analysis|idempotent analysis|tropical algebra|max plus algebra",
+    "Module theory|modules",
+    "Lattice theory|lattices|lattice",
+    "Semigroup theory|semigroups",
+    "Ideal theory",
+    "Invariant theory|geometric invariant theory|invariants",
+    "Class field theory",
+    "Iwasawa theory|iwasawa",
+    "K-theory|algebraic k-theory|k theory|topological k theory",
+    "Hodge theory|hodge|p-adic hodge theory",
+    "Morse theory|morse",
+    "Homotopy theory|homotopy",
+    "Homology theory|homology|cohomology|cohomology theory",
+    "Cobordism theory|cobordism",
+    "Sheaf theory|sheaves",
+    "Topos theory|topos",
+    "Higher category theory|infinity categories",
+    "Operad theory|operads",
+    "Model theory|model",
+    "Proof theory|proof",
+    "Type theory|homotopy type theory|types|intuitionistic type theory",
+    "Axiomatic set theory|zfc",
+    "Descriptive set theory",
+    "Fuzzy set theory|fuzzy logic|fuzzy mathematics|fuzzy|fuzzy sets",
+    "Domain theory",
+    "Reverse mathematics|reverse",
+    "Constructive mathematics|constructive|intuitionism|constructive analysis",
+    "Metamathematics|foundations of mathematics|foundations|philosophy of mathematics",
+    "Combinatorial game theory",
+    "Combinatorial optimization|combinatorial optimisation|discrete optimization",
+    "Convex optimization|convex optimisation|convex programming",
+    "Nonlinear programming|nonlinear optimization",
+    "Integer programming",
+    "Convex analysis|convex",
+    "Convex geometry",
+    "Discrete geometry|combinatorial geometry",
+    "Finite geometry|galois geometry",
+    "Affine geometry|affine",
+    "Spherical geometry|spherical|elliptic geometry",
+    "Spherical trigonometry",
+    "Riemannian geometry|riemannian",
+    "Pseudo-Riemannian geometry|lorentzian geometry",
+    "Symplectic geometry|symplectic|symplectic topology",
+    "Contact geometry",
+    "Complex geometry",
+    "Conformal geometry|conformal",
+    "Finsler geometry|finsler",
+    "Kähler geometry|kahler",
+    "Information geometry",
+    "Integral geometry|geometric probability",
+    "Descriptive geometry",
+    "Enumerative geometry|schubert calculus",
+    "Arithmetic geometry|diophantine geometry|arithmetic algebraic geometry",
+    "Birational geometry",
+    "Anabelian geometry",
+    "Noncommutative geometry",
+    "Absolute geometry|neutral geometry",
+    "Incidence geometry",
+    "Inversive geometry|inversion",
+    "Metric geometry",
+    "Synthetic geometry|axiomatic geometry|pure geometry",
+    "Transformation geometry|transformational geometry",
+    "Taxicab geometry|manhattan geometry",
+    "Geometric group theory|combinatorial group theory",
+    "Geometric measure theory",
+    "Geometric topology|low dimensional topology",
+    "General topology|point set topology",
+    "Combinatorial topology",
+    "Computational topology|topological data analysis|tda",
+    "Topological graph theory",
+    "Algebraic graph theory",
+    "Spectral graph theory",
+    "Extremal graph theory",
+    "Network theory|network science|networks",
+    "Random graph theory|random graphs",
+    "Extremal combinatorics",
+    "Enumerative combinatorics|enumeration",
+    "Analytic combinatorics",
+    "Algebraic combinatorics",
+    "Additive combinatorics|arithmetic combinatorics",
+    "Ramsey theory|ramsey",
+    "Matroid theory|matroids",
+    "Design theory|combinatorial design theory|combinatorial design",
+    "Partition theory|partitions",
+    "Probabilistic number theory",
+    "Computational number theory|algorithmic number theory",
+    "Transcendental number theory|transcendence theory",
+    "Geometry of numbers|geometric number theory",
+    "Diophantine approximation",
+    "Diophantine equations|diophantine analysis|diophantine",
+    "Modular forms|automorphic forms",
+    "Ergodic theory|ergodic",
+    "Bifurcation theory|bifurcation",
+    "Catastrophe theory|catastrophe",
+    "Perturbation theory|perturbation",
+    "Potential theory|potential",
+    "Operator theory|operator",
+    "Operator algebras|c*-algebras|c star algebras|von neumann algebras",
+    "Spectral theory|spectral",
+    "Approximation theory|approximation",
+    "Asymptotic analysis|asymptotics|asymptotic theory",
+    "Nonstandard analysis|non standard analysis|nonstandard calculus|hyperreal analysis",
+    "Global analysis",
+    "Geometric analysis",
+    "Microlocal analysis",
+    "Nonlinear analysis|nonlinear functional analysis",
+    "p-adic analysis|p adic analysis|p-adic",
+    "Clifford analysis|quaternionic analysis",
+    "Wavelet analysis|wavelets",
+    "Malliavin calculus|malliavin",
+    "Umbral calculus|umbral",
+    "Quantum calculus|q-calculus",
+    "Matrix calculus",
+    "Calculus of finite differences|finite differences|difference equations",
+    "Integral equations",
+    "Integral transforms|laplace transforms|transform theory|operational calculus",
+    "Special functions",
+    "Distribution theory|generalized functions|theory of distributions",
+    "Stochastic analysis|stochastic differential equations",
+    "Large deviations theory|large deviations",
+    "Extreme value theory|evt",
+    "Random matrix theory|random matrices",
+    "Martingale theory|martingales",
+    "Percolation theory|percolation",
+    "Numerical linear algebra",
+    "Experimental mathematics|experimental",
+    "Interval arithmetic|interval analysis",
+    "Computational statistics",
+    "Algebraic statistics",
+    "Spatial statistics|geostatistics",
+    "Multivariate statistics|multivariate analysis",
+    "Nonparametric statistics|non parametric statistics",
+    "Mathematical psychology|psychometrics",
+    "Mathematical chemistry|chemical graph theory",
+    "Systems theory|mathematical systems theory",
+    "Automata theory|automata|formal languages|formal language theory",
+    "Quantum field theory|topological quantum field theory",
+    "Gauge theory|mathematical gauge theory|donaldson theory",
+    "Signal processing",
+    "Inventory theory",
+    "Scheduling theory|scheduling",
+    "Social choice theory|voting theory|social choice",
+    "Mechanism design",
+    "Arakelov theory|arakelov geometry",
+    "Nevanlinna theory|value distribution theory",
+    "Teichmüller theory|teichmuller",
+    "Surgery theory|surgery",
+    "Braid theory|braids",
+    "Dimension theory",
+    "Shape theory",
+    "Singularity theory|singularities",
+    "Orbifold theory|orbifolds",
+    "Elimination theory",
+    "Sieve theory|sieves|sieve",
+    "Discrepancy theory",
+    "Analytic theory of continued fractions|continued fractions",
+    "History of mathematics",
+    "Inter-universal Teichmüller theory|iut|inter universal teichmuller|iutt",
+    "Mirror symmetry|homological mirror symmetry",
+    "Index theory",
+    "Free probability|free probability theory",
+    "Quantum probability",
+    "Stochastic control",
+    "Renewal theory",
+    "Reliability theory|reliability",
+    "Quantum algebra|quantum groups",
+    "Mathematical crystallography|crystallography",
+    "Tessellations|tilings|tiling theory|tessellation",
+    "Symmetry",
+    "Probabilistic combinatorics|probabilistic method",
+    "Credibility theory",
+    "Portfolio theory|modern portfolio theory",
+    "Nomography",
+    "Rough path theory|rough paths",
+    "Vedic mathematics|vedic"
+  ],
+  "ambiguous": [],
+  "notes": "Names the check reports as a typo apart are different real answers; an exact spelling always wins and a typo is only offered, so they are fine. Built from the glossary of areas of mathematics and the Mathematics Subject Classification. Two names for one field are one answer (abstract and modern algebra, coordinate and analytic geometry). Neighbouring sciences count only where they are a recognised mathematical field. Subject pairs such as algebraic geometry and algebraic topology are separate fields. Fat Tail sources: https://ncatlab.org/nlab/show/pointless+topology and https://www.ams.org/bull/1983-08-01/S0273-0979-1983-15080-2/"
+}

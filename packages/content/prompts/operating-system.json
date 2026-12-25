@@ -1,0 +1,1131 @@
+{
+  "id": "operating-system",
+  "slot": 6,
+  "text": "Name an operating system or Linux distribution.",
+  "label": "Operating system",
+  "category": "Code",
+  "scope": "Any desktop, phone, server or embedded system or distro, old or new; versions count once.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 120,
+  "strip": {
+    "prefix": ["microsoft", "apple", "google", "gnu"],
+    "suffix": ["os", "linux", "operating system", "distro", "pro", "home", "lts", "desktop", "workstation"]
+  },
+  "sources": [
+    "https://www.osnews.com/story/21827/hannah-montana-linux/",
+    "https://itsfoss.com/news/return-of-hannah-montana-linux.md"
+  ],
+  "answers": [
+    {
+      "display": "Windows",
+      "aliases": [
+        "microsoft windows",
+        "win",
+        "windows 10",
+        "windows 11",
+        "windows 7",
+        "windows 8",
+        "windows 8.1",
+        "windows xp",
+        "windows 95",
+        "windows 98",
+        "windows vista",
+        "windows nt",
+        "nt",
+        "windows 2000",
+        "windows me",
+        "windows 1.0",
+        "windows 3.0",
+        "windows 3.1",
+        "windows rt",
+        "windows iot",
+        "win10",
+        "win11",
+        "win7",
+        "win xp",
+        "xp",
+        "vista",
+        "win95",
+        "win98",
+        "windows 365",
+        "windows longhorn"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "macOS",
+      "aliases": [
+        "mac os",
+        "os x",
+        "mac os x",
+        "mac",
+        "apple macos",
+        "macintosh",
+        "sonoma",
+        "macos sonoma",
+        "ventura",
+        "macos ventura",
+        "monterey",
+        "sequoia",
+        "macos sequoia",
+        "tahoe",
+        "macos tahoe",
+        "big sur",
+        "catalina",
+        "high sierra",
+        "snow leopard",
+        "macos 26",
+        "mojave"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Linux",
+      "aliases": ["gnu linux"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Ubuntu",
+      "aliases": ["ubuntu server", "ubuntu core", "ubuntu lts", "ubuntu 24.04", "ubuntu 22.04", "ubuntu desktop"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Android",
+      "aliases": [
+        "android tv",
+        "android auto",
+        "android 14",
+        "android 15",
+        "android 16",
+        "android automotive",
+        "aosp",
+        "android open source project",
+        "google tv"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "iOS",
+      "aliases": ["apple ios", "iphone os", "carplay", "ios 26", "ios 18", "ios 17"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Debian",
+      "aliases": ["debian linux", "debian stable"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Fedora",
+      "aliases": ["fedora silverblue", "silverblue", "fedora kde", "fedora workstation"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Arch Linux",
+      "aliases": ["arch"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Linux Mint",
+      "aliases": ["mint"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Kali Linux",
+      "aliases": ["kali"],
+      "tier": "crowded"
+    },
+    {
+      "display": "ChromeOS",
+      "aliases": ["chrome os", "google chrome os", "chromium os"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Unix",
+      "tier": "crowded"
+    },
+    {
+      "display": "CentOS",
+      "aliases": ["cent os", "centos stream"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Red Hat Enterprise Linux",
+      "aliases": ["red hat", "redhat", "rhel", "red hat linux", "redhat linux"],
+      "tier": "crowded"
+    },
+    {
+      "display": "MS-DOS",
+      "aliases": ["dos", "msdos", "pc dos"],
+      "tier": "crowded"
+    },
+    {
+      "display": "FreeBSD",
+      "aliases": ["free bsd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "OpenBSD",
+      "aliases": ["open bsd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Manjaro",
+      "tier": "offindex"
+    },
+    {
+      "display": "openSUSE",
+      "aliases": [
+        "opensuse tumbleweed",
+        "tumbleweed",
+        "opensuse leap",
+        "suse",
+        "open suse",
+        "suse linux",
+        "suse linux enterprise",
+        "sles"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gentoo",
+      "tier": "offindex"
+    },
+    {
+      "display": "Pop!_OS",
+      "aliases": ["pop os", "popos"],
+      "tier": "offindex"
+    },
+    {
+      "display": "watchOS",
+      "aliases": ["watch os"],
+      "tier": "offindex"
+    },
+    {
+      "display": "iPadOS",
+      "aliases": ["ipad os"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Windows Server",
+      "aliases": ["windows server 2019", "windows server 2022", "windows server 2025", "windows server 2016"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Solaris",
+      "aliases": ["sun solaris", "oracle solaris"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Raspberry Pi OS",
+      "aliases": ["raspbian", "raspberry pi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SteamOS",
+      "aliases": ["steam os"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zorin OS",
+      "aliases": ["zorin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "elementary OS",
+      "aliases": ["elementary"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NixOS",
+      "aliases": ["nix os", "nix"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tails",
+      "tier": "offindex"
+    },
+    {
+      "display": "Alpine Linux",
+      "aliases": ["alpine"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Slackware",
+      "tier": "offindex"
+    },
+    {
+      "display": "HarmonyOS",
+      "aliases": ["harmony os", "harmony", "hongmeng", "openharmony"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BlackBerry OS",
+      "aliases": ["blackberry", "bb os", "blackberry 10", "bb10"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Symbian",
+      "aliases": ["symbian os", "epoc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Windows Phone",
+      "aliases": ["windows mobile"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TempleOS",
+      "aliases": ["temple os"],
+      "tier": "offindex"
+    },
+    {
+      "display": "OS/2",
+      "aliases": ["os2"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BSD",
+      "tier": "offindex"
+    },
+    {
+      "display": "AlmaLinux",
+      "aliases": ["alma linux", "alma"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rocky Linux",
+      "aliases": ["rocky"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MX Linux",
+      "aliases": ["mx"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Parrot OS",
+      "aliases": ["parrot", "parrot security"],
+      "tier": "offindex"
+    },
+    {
+      "display": "tvOS",
+      "aliases": ["tv os"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wear OS",
+      "aliases": ["wearos", "android wear"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AmigaOS",
+      "aliases": ["amiga os", "amiga"],
+      "tier": "offindex"
+    },
+    {
+      "display": "EndeavourOS",
+      "aliases": ["endeavour os", "endeavour", "endeavor os"],
+      "tier": "edge"
+    },
+    {
+      "display": "Qubes OS",
+      "aliases": ["qubes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Void Linux",
+      "aliases": ["void"],
+      "tier": "edge"
+    },
+    {
+      "display": "Puppy Linux",
+      "aliases": ["puppy"],
+      "tier": "edge"
+    },
+    {
+      "display": "NetBSD",
+      "aliases": ["net bsd"],
+      "tier": "edge"
+    },
+    {
+      "display": "visionOS",
+      "aliases": ["vision os"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tizen",
+      "tier": "edge"
+    },
+    {
+      "display": "webOS",
+      "aliases": ["web os"],
+      "tier": "edge"
+    },
+    {
+      "display": "BeOS",
+      "aliases": ["be os"],
+      "tier": "edge"
+    },
+    {
+      "display": "Haiku",
+      "tier": "edge"
+    },
+    {
+      "display": "Plan 9",
+      "aliases": ["plan 9 from bell labs"],
+      "tier": "edge"
+    },
+    {
+      "display": "AIX",
+      "aliases": ["ibm aix"],
+      "tier": "edge"
+    },
+    {
+      "display": "HP-UX",
+      "aliases": ["hpux"],
+      "tier": "edge"
+    },
+    {
+      "display": "z/OS",
+      "aliases": ["zos"],
+      "tier": "edge"
+    },
+    {
+      "display": "OpenVMS",
+      "aliases": ["vms", "open vms", "vax vms", "vax/vms"],
+      "tier": "edge"
+    },
+    {
+      "display": "CP/M",
+      "aliases": ["cpm", "cp/m-86"],
+      "tier": "edge"
+    },
+    {
+      "display": "NeXTSTEP",
+      "aliases": ["next step"],
+      "tier": "edge"
+    },
+    {
+      "display": "Classic Mac OS",
+      "aliases": ["mac os classic", "system 7", "mac os 9", "mac os 8", "system 6", "system software"],
+      "tier": "edge"
+    },
+    {
+      "display": "ReactOS",
+      "aliases": ["react os"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fuchsia",
+      "aliases": ["google fuchsia"],
+      "tier": "edge"
+    },
+    {
+      "display": "KaiOS",
+      "aliases": ["kai os"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fire OS",
+      "aliases": ["fireos", "amazon fire os"],
+      "tier": "edge"
+    },
+    {
+      "display": "LineageOS",
+      "aliases": ["lineage os", "cyanogenmod", "lineage"],
+      "tier": "edge"
+    },
+    {
+      "display": "GrapheneOS",
+      "aliases": ["graphene os"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sailfish OS",
+      "aliases": ["sailfish"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ubuntu Touch",
+      "tier": "edge"
+    },
+    {
+      "display": "CachyOS",
+      "aliases": ["cachy os", "cachy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Garuda Linux",
+      "aliases": ["garuda"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bazzite",
+      "tier": "edge"
+    },
+    {
+      "display": "Kubuntu",
+      "tier": "edge"
+    },
+    {
+      "display": "Xubuntu",
+      "tier": "edge"
+    },
+    {
+      "display": "Lubuntu",
+      "tier": "edge"
+    },
+    {
+      "display": "Solus",
+      "tier": "edge"
+    },
+    {
+      "display": "Deepin",
+      "aliases": ["linux deepin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Linux",
+      "tier": "edge"
+    },
+    {
+      "display": "Oracle Linux",
+      "tier": "edge"
+    },
+    {
+      "display": "Clear Linux",
+      "tier": "edge"
+    },
+    {
+      "display": "FreeRTOS",
+      "aliases": ["free rtos"],
+      "tier": "edge"
+    },
+    {
+      "display": "VxWorks",
+      "aliases": ["vx works"],
+      "tier": "edge"
+    },
+    {
+      "display": "QNX",
+      "tier": "edge"
+    },
+    {
+      "display": "Zephyr",
+      "tier": "edge"
+    },
+    {
+      "display": "Minix",
+      "aliases": ["minix 3"],
+      "tier": "edge"
+    },
+    {
+      "display": "GNU Hurd",
+      "aliases": ["hurd"],
+      "tier": "edge"
+    },
+    {
+      "display": "DR-DOS",
+      "aliases": ["dr dos"],
+      "tier": "edge"
+    },
+    {
+      "display": "FreeDOS",
+      "aliases": ["free dos"],
+      "tier": "edge"
+    },
+    {
+      "display": "OpenWrt",
+      "aliases": ["open wrt"],
+      "tier": "edge"
+    },
+    {
+      "display": "KDE neon",
+      "tier": "edge"
+    },
+    {
+      "display": "Artix Linux",
+      "aliases": ["artix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Devuan",
+      "tier": "edge"
+    },
+    {
+      "display": "Linux From Scratch",
+      "aliases": ["lfs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Firefox OS",
+      "tier": "edge"
+    },
+    {
+      "display": "SunOS",
+      "tier": "edge"
+    },
+    {
+      "display": "Palm OS",
+      "aliases": ["palmos", "garnet os", "palm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Darwin",
+      "aliases": ["xnu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Multics",
+      "tier": "edge"
+    },
+    {
+      "display": "Cisco IOS",
+      "tier": "edge"
+    },
+    {
+      "display": "NetWare",
+      "aliases": ["novell netware", "novell"],
+      "tier": "edge"
+    },
+    {
+      "display": "Proxmox",
+      "aliases": ["proxmox ve"],
+      "tier": "edge"
+    },
+    {
+      "display": "VMware ESXi",
+      "aliases": ["esxi"],
+      "tier": "edge"
+    },
+    {
+      "display": "TrueNAS",
+      "aliases": ["freenas"],
+      "tier": "edge"
+    },
+    {
+      "display": "pfSense",
+      "aliases": ["pf sense"],
+      "tier": "edge"
+    },
+    {
+      "display": "Windows CE",
+      "aliases": ["windows embedded", "wince"],
+      "tier": "edge"
+    },
+    {
+      "display": "Knoppix",
+      "tier": "edge"
+    },
+    {
+      "display": "Mandriva",
+      "aliases": ["mandrake", "mandrake linux"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nobara",
+      "tier": "edge"
+    },
+    {
+      "display": "MIUI",
+      "tier": "edge"
+    },
+    {
+      "display": "One UI",
+      "tier": "edge"
+    },
+    {
+      "display": "HyperOS",
+      "tier": "edge"
+    },
+    {
+      "display": "CoreOS",
+      "aliases": ["fedora coreos"],
+      "tier": "edge"
+    },
+    {
+      "display": "LMDE",
+      "tier": "edge"
+    },
+    {
+      "display": "BackTrack",
+      "aliases": ["back track"],
+      "tier": "edge"
+    },
+    {
+      "display": "IRIX",
+      "tier": "edge"
+    },
+    {
+      "display": "Red Star OS",
+      "aliases": ["red star"],
+      "tier": "edge"
+    },
+    {
+      "display": "Linspire",
+      "aliases": ["lindows"],
+      "tier": "edge"
+    },
+    {
+      "display": "MeeGo",
+      "tier": "edge"
+    },
+    {
+      "display": "Peppermint OS",
+      "aliases": ["peppermint"],
+      "tier": "edge"
+    },
+    {
+      "display": "SerenityOS",
+      "aliases": ["serenity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Redox",
+      "aliases": ["redox os"],
+      "tier": "edge"
+    },
+    {
+      "display": "RISC OS",
+      "tier": "edge"
+    },
+    {
+      "display": "TOS",
+      "aliases": ["atari tos"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ubuntu Studio",
+      "tier": "edge"
+    },
+    {
+      "display": "Ubuntu MATE",
+      "tier": "edge"
+    },
+    {
+      "display": "Guix",
+      "aliases": ["guix system"],
+      "tier": "edge"
+    },
+    {
+      "display": "EMUI",
+      "tier": "edge"
+    },
+    {
+      "display": "OxygenOS",
+      "tier": "edge"
+    },
+    {
+      "display": "ColorOS",
+      "tier": "edge"
+    },
+    {
+      "display": "OpenSolaris",
+      "tier": "edge"
+    },
+    {
+      "display": "Xenix",
+      "tier": "edge"
+    },
+    {
+      "display": "Asahi Linux",
+      "aliases": ["asahi", "fedora asahi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Omarchy",
+      "tier": "edge"
+    },
+    {
+      "display": "CalyxOS",
+      "aliases": ["calyx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paranoid Android",
+      "tier": "edge"
+    },
+    {
+      "display": "Roku OS",
+      "aliases": ["roku"],
+      "tier": "edge"
+    },
+    {
+      "display": "/e/OS",
+      "aliases": ["e os", "murena"],
+      "tier": "edge"
+    },
+    {
+      "display": "Home Assistant OS",
+      "aliases": ["haos", "home assistant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hannah Montana Linux",
+      "aliases": ["hannah montana"],
+      "tier": "fattail",
+      "fact": "Someone really released a Linux distribution themed on a Disney pop star, back in 2009."
+    }
+  ],
+  "tail": [
+    "Ubuntu Budgie",
+    "Edubuntu",
+    "Mythbuntu",
+    "Astra Linux|astra",
+    "Kylin|ubuntu kylin|openkylin|neokylin",
+    "UOS|unity operating system",
+    "openEuler|open euler",
+    "EulerOS",
+    "ALT Linux",
+    "ROSA Linux|rosa",
+    "Mageia",
+    "PCLinuxOS|pclinux",
+    "Sabayon",
+    "Calculate Linux",
+    "Funtoo",
+    "Bodhi Linux|bodhi",
+    "Linux Lite",
+    "antiX",
+    "Damn Small Linux|dsl",
+    "Tiny Core Linux|tiny core",
+    "SystemRescue|system rescue|systemrescuecd",
+    "GParted Live",
+    "Clonezilla",
+    "BlackArch|black arch",
+    "Whonix",
+    "Trisquel",
+    "Parabola",
+    "Chimera Linux|chimera",
+    "Bedrock Linux|bedrock",
+    "Vanilla OS|vanilla",
+    "Ultramarine|ultramarine linux",
+    "MicroOS",
+    "Scientific Linux",
+    "ClearOS",
+    "Springdale Linux",
+    "EuroLinux",
+    "VzLinux",
+    "CloudLinux|cloud linux",
+    "Turbolinux",
+    "Yellow Dog Linux|yellow dog",
+    "Caldera OpenLinux|caldera",
+    "Corel Linux",
+    "Xandros",
+    "Yggdrasil",
+    "Softlanding Linux System|sls",
+    "MCC Interim Linux",
+    "Lunar Linux",
+    "Source Mage",
+    "CRUX",
+    "KaOS",
+    "Chakra",
+    "Nitrux",
+    "Feren OS|feren",
+    "Voyager",
+    "Emmabuntüs",
+    "Q4OS",
+    "SparkyLinux|sparky",
+    "BunsenLabs|bunsen labs",
+    "CrunchBang|crunchbang++",
+    "Regolith",
+    "TUXEDO OS|tuxedo",
+    "Rhino Linux",
+    "BlendOS|blend os",
+    "Aurora",
+    "Bluefin",
+    "Universal Blue",
+    "ChimeraOS",
+    "HoloISO",
+    "Batocera",
+    "RetroPie",
+    "Recalbox",
+    "Lakka",
+    "LibreELEC|libre elec",
+    "OpenELEC",
+    "OSMC",
+    "Armbian",
+    "DietPi|diet pi",
+    "Yocto|yocto project|openembedded",
+    "Buildroot",
+    "postmarketOS|post market os",
+    "Mobian",
+    "PureOS|pure os",
+    "Maemo",
+    "Moblin",
+    "Bada",
+    "Tru64 UNIX|tru64|digital unix|osf/1",
+    "Ultrix",
+    "SCO UNIX|sco|unixware|openserver",
+    "illumos",
+    "OpenIndiana|open indiana",
+    "SmartOS",
+    "OmniOS",
+    "DragonFly BSD|dragonfly",
+    "GhostBSD",
+    "MidnightBSD",
+    "NomadBSD",
+    "OPNsense",
+    "XCP-ng",
+    "Unraid",
+    "Synology DSM|dsm",
+    "RouterOS",
+    "DD-WRT",
+    "Junos",
+    "Arista EOS",
+    "SONiC",
+    "PAN-OS",
+    "FortiOS",
+    "CTSS",
+    "ITS|incompatible timesharing system",
+    "TOPS-10",
+    "TOPS-20",
+    "RSX-11",
+    "RT-11",
+    "RSTS/E",
+    "OS/360",
+    "MVS|os/390",
+    "z/VM|vm/cms|vm|cms|cp-67",
+    "z/VSE|vse",
+    "OS/400|ibm i|i5/os",
+    "THE|the multiprogramming system",
+    "GCOS",
+    "MCP|burroughs mcp",
+    "NOS",
+    "KRONOS",
+    "GEOS|geoworks",
+    "GEM",
+    "AmigaDOS",
+    "MorphOS",
+    "AROS",
+    "Lisa OS",
+    "A/UX",
+    "ProDOS|pro dos",
+    "Apple DOS",
+    "TRSDOS",
+    "QDOS|86-dos",
+    "Concurrent CP/M",
+    "MP/M",
+    "FLEX",
+    "OS-9",
+    "Inferno",
+    "Oberon",
+    "MenuetOS|menuet",
+    "KolibriOS|kolibri",
+    "Visopsys",
+    "ToaruOS",
+    "Genode",
+    "seL4",
+    "L4",
+    "Mach",
+    "QuRT",
+    "INTEGRITY",
+    "LynxOS",
+    "RTEMS",
+    "ThreadX|azure rtos",
+    "NuttX",
+    "RIOT",
+    "Contiki",
+    "TinyOS",
+    "Mbed OS",
+    "ChibiOS",
+    "uC/OS|microc/os",
+    "eCos",
+    "Nucleus RTOS|nucleus",
+    "audioOS",
+    "bridgeOS",
+    "Orbis OS|playstation os|playstation 4 os|cellos",
+    "Horizon|nintendo switch os|switch os",
+    "Xbox OS",
+    "OriginOS",
+    "Funtouch OS",
+    "Magic OS|magicos",
+    "Flyme",
+    "AliOS|yunos",
+    "Sugar",
+    "Endless OS",
+    "Joli OS",
+    "gOS",
+    "Lindoz",
+    "Kali NetHunter|nethunter",
+    "Linux Kodachi|kodachi",
+    "AV Linux",
+    "64 Studio",
+    "CERN Linux",
+    "BOSS Linux|bharat operating system solutions",
+    "Pardus",
+    "LiMux",
+    "Canaima",
+    "Nova Linux",
+    "Makulu Linux",
+    "Netrunner",
+    "Maui Linux",
+    "Pinguy OS",
+    "Ylmf OS",
+    "Exherbo",
+    "GoboLinux",
+    "Slax",
+    "Porteus",
+    "Salix",
+    "Zenwalk",
+    "VectorLinux",
+    "Kwort",
+    "Flatcar",
+    "Bottlerocket",
+    "Talos|talos linux",
+    "RancherOS",
+    "Photon OS",
+    "Azure Linux|cbl mariner|mariner",
+    "Wolfi",
+    "Container-Optimized OS",
+    "Fire TV OS|fire tv|vega os",
+    "VIDAA",
+    "Titan OS",
+    "Meta Horizon OS|meta quest os|quest os",
+    "Xinu",
+    "Pick|pick operating system",
+    "PRIMOS",
+    "Domain/OS|apollo domain|aegis",
+    "Exec 8|os 2200|univac exec",
+    "TSS/360",
+    "DOS/360",
+    "BOS/360",
+    "OS/8",
+    "z/TPF|tpf",
+    "VME|icl vme",
+    "George 3|george",
+    "EUMEL",
+    "Amoeba",
+    "Sprite",
+    "ChorusOS|chorus",
+    "Spring",
+    "Singularity",
+    "Midori",
+    "Barrelfish",
+    "EROS",
+    "Phantom OS",
+    "Syllable",
+    "AtheOS",
+    "SkyOS",
+    "ZETA|magnussoft zeta",
+    "OPENSTEP",
+    "Rhapsody",
+    "Copland",
+    "Taligent",
+    "Newton OS|newton",
+    "Visi On",
+    "DESQview",
+    "TopView",
+    "MSX-DOS",
+    "Cromix",
+    "UniFLEX",
+    "Coherent",
+    "Idris",
+    "VENIX",
+    "DYNIX",
+    "DG/UX",
+    "NonStop OS|nonstop|guardian",
+    "Stratus VOS|openvos|vos",
+    "HP MPE|mpe|mpe/ix",
+    "UNICOS",
+    "AOS/VS|aos",
+    "RDOS",
+    "Embox",
+    "embOS",
+    "Keil RTX|rtx",
+    "SafeRTOS",
+    "PikeOS",
+    "VRTX",
+    "pSOS",
+    "OSEK",
+    "Tock",
+    "Hubris",
+    "JavaOS|java os",
+    "Winux|linuxfx|wubuntu",
+    "AnduinOS",
+    "Commodore OS Vision|commodore os",
+    "PikaOS",
+    "Drauger OS|drauger",
+    "Ubuntu Cinnamon",
+    "Ubuntu Unity",
+    "Fedora Kinoite|kinoite",
+    "openSUSE Aeon",
+    "openSUSE Kalpa",
+    "secureblue",
+    "Archcraft",
+    "ArcoLinux",
+    "ArchBang",
+    "RebornOS",
+    "Athena OS|athena",
+    "Pentoo",
+    "BackBox",
+    "DEFT",
+    "CAINE",
+    "REMnux",
+    "Tsurugi Linux|tsurugi",
+    "Security Onion",
+    "IPFire",
+    "Smoothwall",
+    "Untangle",
+    "m0n0wall",
+    "VyOS",
+    "Vyatta",
+    "OpenMediaVault|omv",
+    "CasaOS",
+    "umbrelOS|umbrel",
+    "StartOS",
+    "Volumio",
+    "moOde",
+    "k3OS",
+    "Nexenta",
+    "XigmaNAS|nas4free",
+    "QTS|qnap|quts hero",
+    "NX-OS",
+    "IOS XR",
+    "IOS XE",
+    "ArubaOS",
+    "Cumulus Linux|cumulus",
+    "Tomato",
+    "Asuswrt|asuswrt merlin",
+    "EdgeOS",
+    "Hyper-V Server",
+    "XenServer|citrix hypervisor",
+    "DivestOS",
+    "Resurrection Remix",
+    "Pixel Experience",
+    "Evolution X",
+    "crDroid",
+    "CopperheadOS",
+    "Nothing OS",
+    "realme UI",
+    "ZenUI",
+    "TouchWiz",
+    "BharOS",
+    "Replicant",
+    "iodéOS|iode",
+    "LuneOS",
+    "BlankOn",
+    "Biebian|justin bieber linux",
+    "Jesux",
+    "Ubuntu Christian Edition",
+    "Ubuntu Satanic Edition",
+    "dahliaOS",
+    "Essence",
+    "ZealOS",
+    "Collapse OS",
+    "Dusk OS",
+    "AsteroidOS",
+    "InfiniTime",
+    "Pebble OS|pebble",
+    "Fitbit OS",
+    "Loongnix",
+    "Uwuntu",
+    "GalliumOS",
+    "CutefishOS|cutefish",
+    "ExTiX",
+    "Kanotix",
+    "Mepis|simplymepis"
+  ],
+  "ambiguous": [],
+  "notes": "Short codes near each other are exact matches first; typo offers need confirmation. Ranked by editors' judgement, built from knowledge. Windows versions are aliases of Windows except old lines listed separately. Jackpot sources: https://www.osnews.com/story/21827/hannah-montana-linux/ and https://itsfoss.com/news/return-of-hannah-montana-linux.md"
+}

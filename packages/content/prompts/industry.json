@@ -1,0 +1,761 @@
+{
+  "id": "industry",
+  "slot": 3,
+  "text": "Name an industry or stock market sector.",
+  "label": "Industry",
+  "category": "Markets",
+  "scope": "Sectors, industries and sub-industries, broad or narrow. No single companies.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 130,
+  "strip": {
+    "prefix": [],
+    "suffix": ["sector", "industry", "industries", "stocks"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Global_Industry_Classification_Standard",
+    "https://abcnews.go.com/Business/wireStory/funeral-business-slow-inevitable-march-attracts-investors-stocks-113413006"
+  ],
+  "answers": [
+    {
+      "display": "Technology",
+      "aliases": ["tech", "information technology", "it", "infotech", "tech sector", "big tech"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Healthcare",
+      "aliases": ["health", "medical", "medicine"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Financials",
+      "aliases": ["finance", "financial", "financial services", "financial sector"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Energy",
+      "aliases": ["energy sector"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Real estate",
+      "aliases": ["property", "realty"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Banking",
+      "aliases": ["bank", "commercial banking", "retail banking", "regional banks"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Automotive",
+      "aliases": [
+        "auto",
+        "automobile",
+        "car",
+        "car industry",
+        "auto industry",
+        "motor",
+        "motoring",
+        "vehicle",
+        "car making",
+        "car manufacturing",
+        "automaker",
+        "carmaker",
+        "auto manufacturing",
+        "motor vehicles",
+        "automobiles"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Manufacturing",
+      "aliases": ["manufacturer"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Retail",
+      "aliases": ["retailing", "retailer", "shop", "store"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Utilities",
+      "aliases": ["utility"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Consumer staples",
+      "aliases": ["staples", "consumer defensive", "fmcg", "fast moving consumer goods", "consumer goods"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Consumer discretionary",
+      "aliases": ["discretionary", "consumer cyclical"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Materials",
+      "aliases": ["basic materials", "raw materials"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Industrials",
+      "aliases": ["industrial", "industry"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Communication services",
+      "aliases": ["communications", "communication", "telecom services"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Telecommunications",
+      "aliases": ["telecom", "telco", "telecomms", "phone", "wireless", "mobile network"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pharmaceuticals",
+      "aliases": ["pharma", "drug", "pharmaceutical", "drugs", "big pharma"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oil and gas",
+      "aliases": ["oil", "gas", "oil & gas", "petroleum", "big oil"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Insurance",
+      "aliases": ["insurer", "reinsurance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Agriculture",
+      "aliases": ["farming", "agribusiness", "agri", "agritech", "agtech", "food production"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mining",
+      "aliases": ["miner", "metals and mining"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Construction",
+      "aliases": ["building", "builder"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Transportation",
+      "aliases": ["transport", "transit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Airlines",
+      "aliases": ["airline"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aviation",
+      "tier": "offindex",
+      "aliases": ["flight", "flying"]
+    },
+    {
+      "display": "Hospitality",
+      "tier": "offindex",
+      "aliases": ["catering"]
+    },
+    {
+      "display": "Tourism",
+      "aliases": ["travel", "travel and tourism", "travel and leisure"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Entertainment",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Media",
+      "tier": "offindex",
+      "aliases": ["news", "mass media", "journalism"]
+    },
+    {
+      "display": "Food and beverage",
+      "aliases": ["food", "food & beverage", "f&b", "food and drink", "food industry"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Education",
+      "aliases": ["edtech"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Software",
+      "aliases": ["saas", "software as a service"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Semiconductors",
+      "aliases": ["semiconductor", "chip", "chips", "semi", "semis", "chipmaker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aerospace and defense",
+      "aliases": [
+        "aerospace",
+        "defense",
+        "defence",
+        "aerospace and defence",
+        "military",
+        "arms",
+        "weapons",
+        "defense contractor"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Biotechnology",
+      "aliases": ["biotech"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chemicals",
+      "aliases": ["chemical"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fashion",
+      "tier": "offindex",
+      "aliases": ["clothes"]
+    },
+    {
+      "display": "Gaming",
+      "aliases": ["video game", "games", "video gaming", "esports"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shipping",
+      "aliases": ["maritime", "marine"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Logistics",
+      "aliases": ["freight", "delivery", "supply chain"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Renewable energy",
+      "aliases": ["renewables", "green energy", "clean energy", "solar", "wind", "solar power", "wind power"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Investment banking",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Artificial intelligence",
+      "aliases": ["ai"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Internet",
+      "aliases": ["web", "online services", "dot com"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Electronics",
+      "aliases": ["consumer electronics"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Advertising",
+      "aliases": ["marketing", "ad"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Music",
+      "aliases": ["recording"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Film",
+      "aliases": ["movie", "cinema", "filmmaking", "movie industry", "film industry"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sports",
+      "aliases": ["sport"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gambling",
+      "aliases": ["casino", "betting", "casinos and gaming"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Restaurants",
+      "aliases": ["restaurant", "fast food", "eating out", "food service"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hotels",
+      "aliases": ["hotel", "lodging", "accommodation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tobacco",
+      "aliases": ["cigarette"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alcohol",
+      "aliases": [
+        "brewing",
+        "beer",
+        "wine",
+        "spirits",
+        "brewery",
+        "distilling",
+        "liquor",
+        "beverages alcoholic",
+        "winemaking",
+        "alcoholic drinks"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rail",
+      "aliases": ["railroad", "railway", "trains", "train"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Engineering",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Electric vehicles",
+      "aliases": ["ev", "electric car"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cryptocurrency",
+      "aliases": ["crypto", "blockchain", "digital assets"],
+      "tier": "offindex"
+    },
+    {
+      "display": "E-commerce",
+      "aliases": ["online retail", "online shopping", "online marketplace"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Consumer services",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Real estate investment trusts",
+      "aliases": ["reit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Asset management",
+      "aliases": ["investment management", "wealth management", "fund management"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fintech",
+      "aliases": ["financial technology", "payments", "financial tech"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hardware",
+      "aliases": ["computer hardware", "computers", "computer", "tech hardware", "computing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Publishing",
+      "aliases": ["newspaper", "book publishing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Broadcasting",
+      "aliases": ["television", "tv", "radio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leisure",
+      "aliases": ["recreation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Apparel",
+      "aliases": ["clothing", "garment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Textiles",
+      "aliases": ["textile"],
+      "tier": "edge"
+    },
+    {
+      "display": "Luxury goods",
+      "aliases": ["luxury"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cosmetics",
+      "aliases": ["beauty", "personal care", "personal products", "makeup", "skincare"],
+      "tier": "edge"
+    },
+    {
+      "display": "Soft drinks",
+      "aliases": ["beverage", "drinks", "drink", "non alcoholic beverages", "bottled water"],
+      "tier": "edge"
+    },
+    {
+      "display": "Healthcare equipment",
+      "aliases": ["medical devices", "medtech", "medical equipment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Health insurance",
+      "aliases": ["managed care"],
+      "tier": "edge"
+    },
+    {
+      "display": "Life sciences",
+      "aliases": ["life science tools", "science"],
+      "tier": "edge"
+    },
+    {
+      "display": "Steel",
+      "aliases": ["iron and steel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Metals",
+      "aliases": ["metal", "aluminium", "aluminum", "copper", "metallurgy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Forestry",
+      "aliases": ["logging", "timber", "lumber"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paper and packaging",
+      "aliases": ["paper", "packaging", "pulp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trucking",
+      "aliases": ["haulage", "road freight", "lorry", "road haulage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Machinery",
+      "aliases": ["capital goods", "heavy machinery"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robotics",
+      "aliases": ["automation", "industrial automation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cybersecurity",
+      "aliases": ["security software", "cyber"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cloud computing",
+      "aliases": ["cloud"],
+      "tier": "edge"
+    },
+    {
+      "display": "Space",
+      "aliases": ["space industry", "space exploration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Consulting",
+      "aliases": ["management consulting", "consultancy", "management consultancy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Legal services",
+      "aliases": ["law", "legal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Accounting",
+      "aliases": ["audit", "accountancy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Professional services",
+      "aliases": ["business services"],
+      "tier": "edge"
+    },
+    {
+      "display": "Services",
+      "aliases": ["service sector", "service industry", "tertiary sector", "service"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nuclear power",
+      "aliases": ["nuclear", "nuclear energy", "uranium", "nuclear power generation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coal",
+      "aliases": ["coal mining"],
+      "tier": "edge"
+    },
+    {
+      "display": "Water",
+      "aliases": ["water utilities", "water supply"],
+      "tier": "edge"
+    },
+    {
+      "display": "Electricity",
+      "aliases": ["electric utilities", "power", "power generation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Waste management",
+      "aliases": ["waste", "recycling", "environmental services", "garbage collection"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infrastructure",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Homebuilding",
+      "aliases": ["housebuilding", "home builders", "housing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Toys",
+      "aliases": ["toy", "toymaking"],
+      "tier": "edge"
+    },
+    {
+      "display": "Footwear",
+      "aliases": ["shoe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grocery",
+      "aliases": ["supermarkets", "grocer", "food retail"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fisheries",
+      "aliases": ["fishing", "seafood", "aquaculture"],
+      "tier": "edge"
+    },
+    {
+      "display": "Livestock",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cruises",
+      "aliases": ["cruise line", "cruise"],
+      "tier": "edge"
+    },
+    {
+      "display": "Staffing",
+      "aliases": ["recruitment", "human resources", "employment services"],
+      "tier": "edge"
+    },
+    {
+      "display": "IT services",
+      "aliases": ["tech services", "it consulting"],
+      "tier": "edge"
+    },
+    {
+      "display": "Data centres",
+      "aliases": ["data center", "data centre"],
+      "tier": "edge"
+    },
+    {
+      "display": "Social media",
+      "aliases": ["social network"],
+      "tier": "edge"
+    },
+    {
+      "display": "Streaming",
+      "aliases": ["streaming media"],
+      "tier": "edge"
+    },
+    {
+      "display": "Art",
+      "aliases": ["arts", "culture", "creative industries", "creative arts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cannabis",
+      "aliases": ["marijuana", "weed"],
+      "tier": "edge"
+    },
+    {
+      "display": "Private equity",
+      "aliases": ["pe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Venture capital",
+      "aliases": ["vc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hedge funds",
+      "aliases": ["hedge fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Government",
+      "aliases": ["public sector"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hospitals",
+      "aliases": ["hospital", "health services", "healthcare services", "healthcare providers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Death care",
+      "aliases": ["funeral", "funeral services", "undertaker", "undertaking", "funeral homes"],
+      "tier": "fattail",
+      "fact": "Funeral homes and cemeteries trade as a business called death care, with firms listed on stock markets."
+    }
+  ],
+  "tail": [
+    "Natural gas utilities|gas utilities",
+    "Building materials|cement|construction materials|bricks|concrete",
+    "Furniture|home furnishings|furnishing",
+    "Household products|household goods|cleaning products",
+    "Appliances|home appliances|household appliances",
+    "Jewellery|jewelry",
+    "Wholesale|distribution|distributor",
+    "Horticulture|floriculture|gardening|landscaping|flowers|florist|floristry",
+    "Fertilizers|fertiliser|agricultural chemicals",
+    "Plastics|plastic",
+    "Glass",
+    "Oil refining|refining|refinery|downstream",
+    "Oil exploration|exploration and production|upstream|drilling",
+    "Pipelines|midstream|pipeline",
+    "Oilfield services|oil services|energy equipment",
+    "Shipbuilding",
+    "Car rental|rental|vehicle rental",
+    "Outsourcing|bpo|call center",
+    "Telecom equipment|networking|network equipment|communications equipment",
+    "Satellite|satellites",
+    "Printing|print",
+    "Photography",
+    "Events|event management|live events|event planning",
+    "Fitness|gym|wellness",
+    "Adult entertainment|porn|sex industry",
+    "Brokerage|broker|securities|capital markets|trading|stock trading",
+    "Stock exchanges|exchanges|exchange operator|financial exchanges and data|financial data",
+    "Consumer finance|lending|credit card|credit services|loans",
+    "Mortgage|mortgage finance",
+    "Conglomerates|conglomerate|diversified",
+    "Nonprofit|charity",
+    "Cleaning services|cleaning|janitorial|laundry",
+    "Security services|private security|security",
+    "Childcare|daycare",
+    "Senior living|elder care|aged care|nursing homes|care homes|social care|care",
+    "Dental|dentistry",
+    "Veterinary|animal health",
+    "Diagnostics|medical testing",
+    "Electrical equipment|electricals",
+    "Instruments|precision instruments|optics",
+    "Primary sector|natural resources|commodities|extraction|extractive",
+    "Secondary sector",
+    "Quaternary sector|knowledge industry|research|research and development",
+    "Cottage industry",
+    "Heavy industry",
+    "Light industry",
+    "Meat|meatpacking|poultry|meat processing",
+    "Dairy|milk",
+    "Rubber|tyres|tires",
+    "Ceramics|pottery",
+    "Pet care|pet|pets|pet food",
+    "Equipment leasing|leasing|aircraft leasing",
+    "Airports|airport|airport services",
+    "Ports|port operators|harbours",
+    "Packaged foods|food processing|processed food",
+    "Confectionery|candy|sweets|chocolate|snacks",
+    "Baking|bakery",
+    "Sugar",
+    "Coffee|tea|coffee shops",
+    "Vaping|vape|e-cigarettes",
+    "Firearms|gun|guns|ammunition",
+    "Motorcycles|motorcycle|motorbikes",
+    "Bicycles|cycling|bike",
+    "Auto parts|car parts|automotive components",
+    "Car dealerships|car dealer|dealerships|auto dealers",
+    "Property management|facilities management",
+    "Property development|real estate development|developers",
+    "Self storage|storage",
+    "Warehousing|warehouse",
+    "Postal services|post|mail|courier|couriers|parcel delivery",
+    "Ride hailing|taxi|taxis|ride sharing|rideshare",
+    "Buses|bus|coach travel|public transport",
+    "Batteries|battery|lithium|energy storage",
+    "3D printing|additive manufacturing",
+    "Drones|drone",
+    "Quantum computing|quantum",
+    "Nanotechnology|nanotech",
+    "Virtual reality|vr|augmented reality|ar",
+    "Internet of things|iot",
+    "Animation|cartoons",
+    "Comics",
+    "Theme parks|amusement parks",
+    "Theatre|theater|performing arts|live music",
+    "Interior design|design",
+    "Architecture",
+    "Public relations|pr",
+    "Market research",
+    "Translation|language services",
+    "Pharmacies|pharmacy|drug retail|drugstores|chemist",
+    "Generic drugs|generics",
+    "Telehealth|telemedicine|digital health|health tech",
+    "Genomics|genetics|gene therapy",
+    "Contract research|cro",
+    "Vitamins and supplements|nutrition|supplements|vitamins",
+    "Hairdressing|hair|salons|hair and beauty",
+    "Weddings|wedding",
+    "Plumbing|hvac|heating|air conditioning",
+    "Industrial gases",
+    "Specialty chemicals|petrochemicals|petrochemical",
+    "Paints|paint|coatings",
+    "Gold mining|gold|precious metals|silver|gold miners",
+    "Diamonds|diamond|gems",
+    "Ratings agencies|credit rating agencies",
+    "Department stores|department store",
+    "Home improvement|diy",
+    "Toll roads|toll road",
+    "Agricultural machinery|farm machinery|tractors",
+    "Elevators|lifts|elevator",
+    "Oil trading|commodity trading|trading houses",
+    "Hydrogen",
+    "Biofuels|biofuel",
+    "Carbon capture",
+    "Leather|leather goods",
+    "Trade|commerce|import and export"
+  ],
+  "ambiguous": [
+    {
+      "text": "consumer",
+      "answers": ["consumer-staples", "consumer-discretionary"]
+    }
+  ],
+  "notes": "Structure follows GICS sectors and industry groups, widened with everyday industry names. Near neighbours (Retail/Rail, Water/Waste) are different real industries and match exactly. Lodging and logging are different industries and match exactly. 'Industry' alone counts for Industrials, the sector name. Fat Tail: https://abcnews.go.com/Business/wireStory/funeral-business-slow-inevitable-march-attracts-investors-stocks-113413006 and https://investors.sci-corp.com/"
+}

@@ -1,0 +1,2020 @@
+{
+  "id": "etf",
+  "slot": 3,
+  "text": "Name an exchange-traded fund.",
+  "label": "ETF",
+  "category": "Funds",
+  "scope": "Any ETF, ETN or exchange-traded gold or crypto product, by ticker or name. Closed ones count.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 220,
+  "strip": {
+    "prefix": [],
+    "suffix": ["etf", "etfs", "fund", "shares", "trust"]
+  },
+  "sources": [
+    "https://stockanalysis.com/etf",
+    "https://www.etf.com/sections/features/10-biggest-etfs-us",
+    "https://www.vaneck.com/us/en/investments/agribusiness-etf-moo/overview/"
+  ],
+  "answers": [
+    {
+      "display": "SPY",
+      "aliases": [
+        "SPDR S&P 500",
+        "SPDR S&P 500 ETF Trust",
+        "spdr",
+        "spiders",
+        "spyder",
+        "spdrs",
+        "S&P 500 SPDR",
+        "SPDR S&P",
+        "State Street SPY"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "VOO",
+      "aliases": ["Vanguard S&P 500", "vanguard s&p", "vanguard sp500", "vanguard 500"],
+      "tier": "consensus"
+    },
+    {
+      "display": "QQQ",
+      "aliases": [
+        "Invesco QQQ",
+        "QQQ Trust",
+        "cubes",
+        "triple q",
+        "triple qs",
+        "Nasdaq ETF",
+        "Nasdaq 100 ETF",
+        "powershares qqq",
+        "nasdaq",
+        "nasdaq 100",
+        "qqqs",
+        "the qs"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "VTI",
+      "aliases": [
+        "Vanguard Total Stock Market",
+        "total stock market",
+        "Vanguard Total Market",
+        "total market",
+        "total US market",
+        "total market ETF",
+        "vanguard total"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "GLD",
+      "aliases": ["SPDR Gold Shares", "SPDR Gold", "SPDR Gold Trust"],
+      "tier": "consensus"
+    },
+    {
+      "display": "IVV",
+      "aliases": ["iShares Core S&P 500", "ishares s&p 500", "ishares s&p", "blackrock s&p 500", "blackrock s&p"],
+      "tier": "crowded"
+    },
+    {
+      "display": "ARKK",
+      "aliases": ["ARK Innovation", "ARK", "Cathie Wood ETF", "ark invest", "ark innovation etf", "cathie wood"],
+      "tier": "crowded"
+    },
+    {
+      "display": "VT",
+      "aliases": ["Vanguard Total World", "Vanguard Total World Stock", "vanguard world", "vanguard global"],
+      "tier": "crowded"
+    },
+    {
+      "display": "SCHD",
+      "aliases": ["Schwab US Dividend Equity", "Schwab Dividend", "schwab dividend etf", "schwab us dividend"],
+      "tier": "crowded"
+    },
+    {
+      "display": "IWM",
+      "aliases": ["iShares Russell 2000", "Russell 2000 ETF", "russell 2000", "russell", "small cap ETF"],
+      "tier": "offindex"
+    },
+    {
+      "display": "DIA",
+      "aliases": [
+        "SPDR Dow Jones Industrial Average",
+        "diamonds",
+        "Dow ETF",
+        "dow jones",
+        "dow",
+        "dow jones industrial average",
+        "djia",
+        "dow 30",
+        "dow jones ETF"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "VUG",
+      "aliases": ["Vanguard Growth", "growth etf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VTV",
+      "aliases": ["Vanguard Value", "value etf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VXUS",
+      "aliases": ["Vanguard Total International Stock", "total international", "vanguard international"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VEA",
+      "aliases": ["Vanguard FTSE Developed Markets", "vanguard developed markets"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VWO",
+      "aliases": ["Vanguard FTSE Emerging Markets", "vanguard emerging markets", "vanguard em"],
+      "tier": "offindex"
+    },
+    {
+      "display": "EEM",
+      "aliases": ["iShares MSCI Emerging Markets", "emerging markets ETF", "emerging markets"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TLT",
+      "aliases": [
+        "iShares 20+ Year Treasury Bond",
+        "iShares 20 Year Treasury",
+        "long bond ETF",
+        "treasury etf",
+        "treasury bond etf"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "BND",
+      "aliases": ["Vanguard Total Bond Market", "total bond market"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AGG",
+      "aliases": ["iShares Core US Aggregate Bond", "bond etf", "aggregate bond"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SLV",
+      "aliases": ["iShares Silver Trust", "silver ETF", "silver", "silver trust"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IBIT",
+      "aliases": ["iShares Bitcoin Trust", "BlackRock Bitcoin ETF", "bitcoin etf", "ishares bitcoin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GBTC",
+      "aliases": ["Grayscale Bitcoin Trust", "Grayscale Bitcoin", "grayscale"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TQQQ",
+      "aliases": ["ProShares UltraPro QQQ", "triple leveraged nasdaq", "3x nasdaq"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SQQQ",
+      "aliases": ["ProShares UltraPro Short QQQ", "short nasdaq"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SOXL",
+      "aliases": ["Direxion Daily Semiconductor Bull 3X"],
+      "tier": "offindex"
+    },
+    {
+      "display": "USO",
+      "aliases": ["United States Oil Fund", "US Oil Fund", "oil ETF", "oil", "crude oil etf", "crude oil"],
+      "tier": "offindex"
+    },
+    {
+      "display": "XLK",
+      "aliases": [
+        "Technology Select Sector SPDR",
+        "tech select sector",
+        "technology etf",
+        "tech etf",
+        "spdr technology"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "XLF",
+      "aliases": ["Financial Select Sector SPDR", "financials etf", "financial etf", "bank etf", "spdr financials"],
+      "tier": "offindex"
+    },
+    {
+      "display": "XLE",
+      "aliases": ["Energy Select Sector SPDR", "energy etf", "spdr energy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VNQ",
+      "aliases": ["Vanguard Real Estate", "Vanguard REIT", "real estate etf", "reit etf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VYM",
+      "aliases": ["Vanguard High Dividend Yield", "vanguard dividend", "high dividend etf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "JEPI",
+      "aliases": ["JPMorgan Equity Premium Income"],
+      "tier": "offindex"
+    },
+    {
+      "display": "JEPQ",
+      "aliases": ["JPMorgan Nasdaq Equity Premium Income"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VGT",
+      "aliases": ["Vanguard Information Technology", "vanguard tech", "vanguard technology"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SMH",
+      "aliases": [
+        "VanEck Semiconductor",
+        "VanEck Semiconductors",
+        "semiconductor etf",
+        "chip etf",
+        "semiconductors etf"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "SOXX",
+      "aliases": ["iShares Semiconductor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VWCE",
+      "aliases": [
+        "Vanguard FTSE All-World",
+        "VWRL",
+        "VWRP",
+        "FTSE All World",
+        "vanguard all world",
+        "all world",
+        "all world etf"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "VUSA",
+      "aliases": ["VUAG", "VUAA", "Vanguard S&P 500 UCITS", "VUSD"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IWDA",
+      "aliases": [
+        "SWDA",
+        "iShares Core MSCI World",
+        "MSCI World ETF",
+        "EUNL",
+        "iShares Core MSCI World EUR",
+        "ishares msci world ucits",
+        "ishares world"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "CSPX",
+      "aliases": ["SXR8", "iShares Core S&P 500 UCITS", "CSP1", "ishares s&p 500 ucits"],
+      "tier": "offindex"
+    },
+    {
+      "display": "UVXY",
+      "aliases": ["ProShares Ultra VIX Short-Term Futures"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VXX",
+      "aliases": ["iPath S&P 500 VIX Short-Term Futures", "VIX ETF", "vix"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SPXL",
+      "aliases": ["Direxion Daily S&P 500 Bull 3X"],
+      "tier": "offindex"
+    },
+    {
+      "display": "UPRO",
+      "aliases": ["ProShares UltraPro S&P 500"],
+      "tier": "offindex"
+    },
+    {
+      "display": "RSP",
+      "aliases": [
+        "Invesco S&P 500 Equal Weight",
+        "equal weight S&P",
+        "s&p 500 equal weight",
+        "equal weight s&p 500",
+        "equal weight"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "QQQM",
+      "aliases": ["Invesco Nasdaq 100"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SPLG",
+      "aliases": ["SPYM", "SPDR Portfolio S&P 500", "spdr portfolio s&p 500 etf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VIG",
+      "aliases": ["Vanguard Dividend Appreciation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IAU",
+      "aliases": ["iShares Gold Trust"],
+      "tier": "offindex"
+    },
+    {
+      "display": "XLV",
+      "aliases": ["Health Care Select Sector SPDR", "healthcare etf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ARKG",
+      "aliases": ["ARK Genomic Revolution"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ICLN",
+      "aliases": ["iShares Global Clean Energy", "clean energy ETF"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ISF",
+      "aliases": ["iShares Core FTSE 100"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IEFA",
+      "aliases": ["iShares Core MSCI EAFE"],
+      "tier": "edge"
+    },
+    {
+      "display": "IEMG",
+      "aliases": ["iShares Core MSCI Emerging Markets"],
+      "tier": "edge"
+    },
+    {
+      "display": "EFA",
+      "aliases": ["iShares MSCI EAFE"],
+      "tier": "edge"
+    },
+    {
+      "display": "IJH",
+      "aliases": ["iShares Core S&P Mid-Cap"],
+      "tier": "edge"
+    },
+    {
+      "display": "IJR",
+      "aliases": ["iShares Core S&P Small-Cap"],
+      "tier": "edge"
+    },
+    {
+      "display": "IWF",
+      "aliases": ["iShares Russell 1000 Growth"],
+      "tier": "edge"
+    },
+    {
+      "display": "IWD",
+      "aliases": ["iShares Russell 1000 Value"],
+      "tier": "edge"
+    },
+    {
+      "display": "IWB",
+      "aliases": ["iShares Russell 1000"],
+      "tier": "edge"
+    },
+    {
+      "display": "IWV",
+      "aliases": ["iShares Russell 3000"],
+      "tier": "edge"
+    },
+    {
+      "display": "IVW",
+      "aliases": ["iShares S&P 500 Growth"],
+      "tier": "edge"
+    },
+    {
+      "display": "IVE",
+      "aliases": ["iShares S&P 500 Value"],
+      "tier": "edge"
+    },
+    {
+      "display": "ITOT",
+      "aliases": ["iShares Core S&P Total US Stock Market"],
+      "tier": "edge"
+    },
+    {
+      "display": "IXUS",
+      "aliases": ["iShares Core MSCI Total International"],
+      "tier": "edge"
+    },
+    {
+      "display": "ACWI",
+      "aliases": ["iShares MSCI ACWI"],
+      "tier": "edge"
+    },
+    {
+      "display": "URTH",
+      "aliases": ["iShares MSCI World"],
+      "tier": "edge"
+    },
+    {
+      "display": "VO",
+      "aliases": ["Vanguard Mid-Cap"],
+      "tier": "edge"
+    },
+    {
+      "display": "VB",
+      "aliases": ["Vanguard Small-Cap"],
+      "tier": "edge"
+    },
+    {
+      "display": "VV",
+      "aliases": ["Vanguard Large-Cap"],
+      "tier": "edge"
+    },
+    {
+      "display": "VXF",
+      "aliases": ["Vanguard Extended Market"],
+      "tier": "edge"
+    },
+    {
+      "display": "VEU",
+      "aliases": ["Vanguard FTSE All-World ex-US"],
+      "tier": "edge"
+    },
+    {
+      "display": "BNDX",
+      "aliases": ["Vanguard Total International Bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "VCIT",
+      "aliases": ["Vanguard Intermediate-Term Corporate Bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "VCSH",
+      "aliases": ["Vanguard Short-Term Corporate Bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "BSV",
+      "aliases": ["Vanguard Short-Term Bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "SGOV",
+      "aliases": ["iShares 0-3 Month Treasury Bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "BIL",
+      "aliases": ["SPDR Bloomberg 1-3 Month T-Bill"],
+      "tier": "edge"
+    },
+    {
+      "display": "SHY",
+      "aliases": ["iShares 1-3 Year Treasury Bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "IEF",
+      "aliases": ["iShares 7-10 Year Treasury Bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "TIP",
+      "aliases": ["iShares TIPS Bond", "tips etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "LQD",
+      "aliases": ["iShares iBoxx Investment Grade Corporate Bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "HYG",
+      "aliases": ["iShares iBoxx High Yield Corporate Bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "JNK",
+      "aliases": ["SPDR Bloomberg High Yield Bond", "junk bond ETF"],
+      "tier": "edge"
+    },
+    {
+      "display": "MUB",
+      "aliases": ["iShares National Muni Bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "EMB",
+      "aliases": ["iShares JP Morgan USD Emerging Markets Bond"],
+      "tier": "edge"
+    },
+    {
+      "display": "TMF",
+      "aliases": ["Direxion Daily 20+ Year Treasury Bull 3X"],
+      "tier": "edge"
+    },
+    {
+      "display": "TBT",
+      "aliases": ["ProShares UltraShort 20+ Year Treasury"],
+      "tier": "edge"
+    },
+    {
+      "display": "GLDM",
+      "aliases": ["SPDR Gold MiniShares"],
+      "tier": "edge"
+    },
+    {
+      "display": "GDX",
+      "aliases": ["VanEck Gold Miners", "gold miners ETF"],
+      "tier": "edge"
+    },
+    {
+      "display": "GDXJ",
+      "aliases": ["VanEck Junior Gold Miners"],
+      "tier": "edge"
+    },
+    {
+      "display": "UNG",
+      "aliases": ["United States Natural Gas Fund", "natural gas etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "DBC",
+      "aliases": ["Invesco DB Commodity Index", "commodity etf", "commodities etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "FBTC",
+      "aliases": ["Fidelity Wise Origin Bitcoin", "Fidelity Bitcoin"],
+      "tier": "edge"
+    },
+    {
+      "display": "ETHA",
+      "aliases": ["iShares Ethereum Trust", "ethereum etf", "ether etf", "ishares ethereum"],
+      "tier": "edge"
+    },
+    {
+      "display": "BITO",
+      "aliases": ["ProShares Bitcoin Strategy"],
+      "tier": "edge"
+    },
+    {
+      "display": "XLY",
+      "aliases": ["Consumer Discretionary Select Sector SPDR"],
+      "tier": "edge"
+    },
+    {
+      "display": "XLP",
+      "aliases": ["Consumer Staples Select Sector SPDR"],
+      "tier": "edge"
+    },
+    {
+      "display": "XLI",
+      "aliases": ["Industrial Select Sector SPDR", "industrials etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "XLU",
+      "aliases": ["Utilities Select Sector SPDR", "utilities etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "XLB",
+      "aliases": ["Materials Select Sector SPDR"],
+      "tier": "edge"
+    },
+    {
+      "display": "XLRE",
+      "aliases": ["Real Estate Select Sector SPDR"],
+      "tier": "edge"
+    },
+    {
+      "display": "XLC",
+      "aliases": ["Communication Services Select Sector SPDR"],
+      "tier": "edge"
+    },
+    {
+      "display": "SCHB",
+      "aliases": ["Schwab US Broad Market"],
+      "tier": "edge"
+    },
+    {
+      "display": "SCHX",
+      "aliases": ["Schwab US Large-Cap"],
+      "tier": "edge"
+    },
+    {
+      "display": "SCHG",
+      "aliases": ["Schwab US Large-Cap Growth"],
+      "tier": "edge"
+    },
+    {
+      "display": "QYLD",
+      "aliases": ["Global X Nasdaq 100 Covered Call"],
+      "tier": "edge"
+    },
+    {
+      "display": "XYLD",
+      "aliases": ["Global X S&P 500 Covered Call"],
+      "tier": "edge"
+    },
+    {
+      "display": "SPHD",
+      "aliases": ["Invesco S&P 500 High Dividend Low Volatility"],
+      "tier": "edge"
+    },
+    {
+      "display": "DVY",
+      "aliases": ["iShares Select Dividend"],
+      "tier": "edge"
+    },
+    {
+      "display": "SDY",
+      "aliases": ["SPDR S&P Dividend"],
+      "tier": "edge"
+    },
+    {
+      "display": "NOBL",
+      "aliases": ["ProShares S&P 500 Dividend Aristocrats", "Dividend Aristocrats ETF"],
+      "tier": "edge"
+    },
+    {
+      "display": "DGRO",
+      "aliases": ["iShares Core Dividend Growth"],
+      "tier": "edge"
+    },
+    {
+      "display": "MTUM",
+      "aliases": ["iShares MSCI USA Momentum Factor", "momentum etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "QUAL",
+      "aliases": ["iShares MSCI USA Quality Factor"],
+      "tier": "edge"
+    },
+    {
+      "display": "USMV",
+      "aliases": ["iShares MSCI USA Min Vol Factor"],
+      "tier": "edge"
+    },
+    {
+      "display": "ARKW",
+      "aliases": ["ARK Next Generation Internet"],
+      "tier": "edge"
+    },
+    {
+      "display": "ARKF",
+      "aliases": ["ARK Fintech Innovation"],
+      "tier": "edge"
+    },
+    {
+      "display": "TAN",
+      "aliases": ["Invesco Solar", "solar etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "BOTZ",
+      "aliases": ["Global X Robotics & Artificial Intelligence", "robotics etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "LIT",
+      "aliases": ["Global X Lithium & Battery Tech", "lithium etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "JETS",
+      "aliases": ["US Global Jets", "airline etf", "airlines etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "ITA",
+      "aliases": ["iShares US Aerospace & Defense", "defense etf", "defence etf", "aerospace etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "IBB",
+      "aliases": ["iShares Biotechnology"],
+      "tier": "edge"
+    },
+    {
+      "display": "XBI",
+      "aliases": ["SPDR S&P Biotech", "biotech etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "KRE",
+      "aliases": ["SPDR S&P Regional Banking"],
+      "tier": "edge"
+    },
+    {
+      "display": "KWEB",
+      "aliases": ["KraneShares CSI China Internet"],
+      "tier": "edge"
+    },
+    {
+      "display": "FXI",
+      "aliases": ["iShares China Large-Cap"],
+      "tier": "edge"
+    },
+    {
+      "display": "MCHI",
+      "aliases": ["iShares MSCI China", "china etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "EWJ",
+      "aliases": ["iShares MSCI Japan", "japan etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "EWZ",
+      "aliases": ["iShares MSCI Brazil", "brazil etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "INDA",
+      "aliases": ["iShares MSCI India", "india etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "EWG",
+      "aliases": ["iShares MSCI Germany", "germany etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "SH",
+      "aliases": ["ProShares Short S&P 500"],
+      "tier": "edge"
+    },
+    {
+      "display": "SPXU",
+      "aliases": ["ProShares UltraPro Short S&P 500"],
+      "tier": "edge"
+    },
+    {
+      "display": "SOXS",
+      "aliases": ["Direxion Daily Semiconductor Bear 3X"],
+      "tier": "edge"
+    },
+    {
+      "display": "SSO",
+      "aliases": ["ProShares Ultra S&P 500"],
+      "tier": "edge"
+    },
+    {
+      "display": "QLD",
+      "aliases": ["ProShares Ultra QQQ"],
+      "tier": "edge"
+    },
+    {
+      "display": "TSLL",
+      "aliases": ["Direxion Daily TSLA Bull"],
+      "tier": "edge"
+    },
+    {
+      "display": "XIU",
+      "aliases": ["iShares S&P/TSX 60"],
+      "tier": "edge"
+    },
+    {
+      "display": "VFV",
+      "aliases": ["Vanguard S&P 500 Index CAD"],
+      "tier": "edge"
+    },
+    {
+      "display": "XEQT",
+      "aliases": ["iShares Core Equity ETF Portfolio"],
+      "tier": "edge"
+    },
+    {
+      "display": "VEQT",
+      "aliases": ["Vanguard All-Equity ETF Portfolio"],
+      "tier": "edge"
+    },
+    {
+      "display": "EIMI",
+      "aliases": ["EMIM", "iShares Core MSCI EM IMI", "IS3N"],
+      "tier": "edge"
+    },
+    {
+      "display": "EQQQ",
+      "aliases": ["Invesco EQQQ Nasdaq-100"],
+      "tier": "edge"
+    },
+    {
+      "display": "XIV",
+      "aliases": ["VelocityShares Daily Inverse VIX"],
+      "tier": "edge"
+    },
+    {
+      "display": "HACK",
+      "aliases": ["Amplify Cybersecurity"],
+      "tier": "edge"
+    },
+    {
+      "display": "MSOS",
+      "aliases": ["AdvisorShares Pure US Cannabis", "cannabis ETF"],
+      "tier": "edge"
+    },
+    {
+      "display": "MAGS",
+      "aliases": ["Roundhill Magnificent Seven", "Mag 7 ETF", "magnificent seven etf", "magnificent 7", "mag seven"],
+      "tier": "edge"
+    },
+    {
+      "display": "TNA",
+      "aliases": ["Direxion Daily Small Cap Bull 3X"],
+      "tier": "edge"
+    },
+    {
+      "display": "FAS",
+      "aliases": ["Direxion Daily Financial Bull 3X"],
+      "tier": "edge"
+    },
+    {
+      "display": "NVDL",
+      "aliases": ["GraniteShares 2x Long NVDA"],
+      "tier": "edge"
+    },
+    {
+      "display": "URA",
+      "aliases": ["Global X Uranium", "uranium ETF"],
+      "tier": "edge"
+    },
+    {
+      "display": "XOP",
+      "aliases": ["SPDR S&P Oil & Gas Exploration"],
+      "tier": "edge"
+    },
+    {
+      "display": "OIH",
+      "aliases": ["VanEck Oil Services"],
+      "tier": "edge"
+    },
+    {
+      "display": "XHB",
+      "aliases": ["SPDR S&P Homebuilders"],
+      "tier": "edge"
+    },
+    {
+      "display": "XRT",
+      "aliases": ["SPDR S&P Retail"],
+      "tier": "edge"
+    },
+    {
+      "display": "SPYG",
+      "aliases": ["SPDR Portfolio S&P 500 Growth"],
+      "tier": "edge"
+    },
+    {
+      "display": "SPYV",
+      "aliases": ["SPDR Portfolio S&P 500 Value"],
+      "tier": "edge"
+    },
+    {
+      "display": "SPYD",
+      "aliases": ["SPDR Portfolio S&P 500 High Dividend"],
+      "tier": "edge"
+    },
+    {
+      "display": "MDY",
+      "aliases": ["SPDR S&P MidCap 400"],
+      "tier": "edge"
+    },
+    {
+      "display": "VBR",
+      "aliases": ["Vanguard Small-Cap Value"],
+      "tier": "edge"
+    },
+    {
+      "display": "VGK",
+      "aliases": ["Vanguard FTSE Europe"],
+      "tier": "edge"
+    },
+    {
+      "display": "AVUV",
+      "aliases": ["Avantis US Small Cap Value"],
+      "tier": "edge"
+    },
+    {
+      "display": "COWZ",
+      "aliases": ["Pacer US Cash Cows 100"],
+      "tier": "edge"
+    },
+    {
+      "display": "MSTY",
+      "aliases": ["YieldMax MSTR Option Income"],
+      "tier": "edge"
+    },
+    {
+      "display": "EWU",
+      "aliases": ["iShares MSCI United Kingdom", "uk etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "EWY",
+      "aliases": ["iShares MSCI South Korea", "south korea etf", "korea etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "EWT",
+      "aliases": ["iShares MSCI Taiwan", "taiwan etf"],
+      "tier": "edge"
+    },
+    {
+      "display": "FEZ",
+      "aliases": ["SPDR Euro Stoxx 50"],
+      "tier": "edge"
+    },
+    {
+      "display": "VUKE",
+      "aliases": ["Vanguard FTSE 100", "VUKG"],
+      "tier": "edge"
+    },
+    {
+      "display": "MOO",
+      "aliases": ["VanEck Agribusiness", "VanEck Agribusiness ETF", "Market Vectors Agribusiness", "agribusiness etf"],
+      "tier": "fattail",
+      "fact": "VanEck's fund for farming businesses trades under the ticker MOO."
+    }
+  ],
+  "tail": [
+    "SVXY|ProShares Short VIX Short-Term Futures",
+    "UVIX|2x Long VIX Futures",
+    "SVIX|-1x Short VIX Futures",
+    "VXZ|iPath VIX Mid-Term Futures",
+    "BUG|Global X Cybersecurity",
+    "CIBR|First Trust Nasdaq Cybersecurity|cybersecurity etf",
+    "SKYY|First Trust Cloud Computing",
+    "CLOU|Global X Cloud Computing",
+    "ROBO|ROBO Global Robotics and Automation",
+    "AIQ|Global X Artificial Intelligence & Technology|ai etf|artificial intelligence etf",
+    "FINX|Global X FinTech",
+    "BLOK|Amplify Transformational Data Sharing|blockchain ETF",
+    "WGMI|CoinShares Bitcoin Mining",
+    "BITB|Bitwise Bitcoin",
+    "ARKB|ARK 21Shares Bitcoin",
+    "HODL|VanEck Bitcoin",
+    "BTCO|Invesco Galaxy Bitcoin",
+    "BRRR|CoinShares Valkyrie Bitcoin",
+    "EZBC|Franklin Bitcoin",
+    "BITX|2x Bitcoin Strategy",
+    "ETHE|Grayscale Ethereum Trust",
+    "FETH|Fidelity Ethereum",
+    "MJ|Amplify Alternative Harvest",
+    "BETZ|Roundhill Sports Betting",
+    "NERD|Roundhill Video Games",
+    "ESPO|VanEck Video Gaming and eSports|esports etf|gaming etf",
+    "HERO|Global X Video Games & Esports",
+    "BUZZ|VanEck Social Sentiment",
+    "MEME|Roundhill Meme Stock|meme etf|meme stock etf",
+    "FNGU|MicroSectors FANG+ 3X",
+    "BULZ|MicroSectors Solactive FANG Innovation 3X",
+    "TZA|Direxion Daily Small Cap Bear 3X",
+    "SPXS|Direxion Daily S&P 500 Bear 3X",
+    "SDS|ProShares UltraShort S&P 500",
+    "QID|ProShares UltraShort QQQ",
+    "PSQ|ProShares Short QQQ",
+    "LABU|Direxion Daily Biotech Bull 3X",
+    "LABD|Direxion Daily Biotech Bear 3X",
+    "FAZ|Direxion Daily Financial Bear 3X",
+    "YINN|Direxion Daily China Bull 3X",
+    "YANG|Direxion Daily China Bear 3X",
+    "NUGT|Direxion Daily Gold Miners Bull",
+    "DUST|Direxion Daily Gold Miners Bear",
+    "TECL|Direxion Daily Technology Bull 3X",
+    "UDOW|ProShares UltraPro Dow30",
+    "SDOW|ProShares UltraPro Short Dow30",
+    "TMV|Direxion Daily 20+ Year Treasury Bear 3X",
+    "TSLQ|Tradr 2X Short TSLA",
+    "BOIL|ProShares Ultra Bloomberg Natural Gas",
+    "KOLD|ProShares UltraShort Bloomberg Natural Gas",
+    "UCO|ProShares Ultra Bloomberg Crude Oil",
+    "SCO|ProShares UltraShort Bloomberg Crude Oil",
+    "AGQ|ProShares Ultra Silver",
+    "SGOL|abrdn Physical Gold Shares",
+    "SIVR|abrdn Physical Silver Shares",
+    "PPLT|abrdn Physical Platinum Shares|platinum etf",
+    "PALL|abrdn Physical Palladium Shares|palladium etf",
+    "SGLN|iShares Physical Gold",
+    "PHAU|WisdomTree Physical Gold",
+    "SIL|Global X Silver Miners",
+    "COPX|Global X Copper Miners|copper etf",
+    "URNM|Sprott Uranium Miners",
+    "REMX|VanEck Rare Earth and Strategic Metals",
+    "NLR|VanEck Uranium and Nuclear",
+    "CPER|United States Copper Index Fund",
+    "CORN|Teucrium Corn|corn etf",
+    "WEAT|Teucrium Wheat|wheat etf",
+    "SOYB|Teucrium Soybean",
+    "CANE|Teucrium Sugar",
+    "PDBC|Invesco Optimum Yield Diversified Commodity",
+    "GSG|iShares S&P GSCI Commodity",
+    "UUP|Invesco DB US Dollar Index Bullish|dollar etf",
+    "FXE|Invesco CurrencyShares Euro",
+    "FXY|Invesco CurrencyShares Japanese Yen",
+    "FXB|Invesco CurrencyShares British Pound",
+    "DBA|Invesco DB Agriculture|agriculture etf",
+    "WOOD|iShares Global Timber & Forestry|timber etf",
+    "CUT|Invesco Timber",
+    "PHO|Invesco Water Resources|water etf",
+    "FIW|First Trust Water",
+    "PBW|Invesco WilderHill Clean Energy",
+    "QCLN|First Trust Nasdaq Clean Edge Green Energy",
+    "FAN|First Trust Global Wind Energy",
+    "DRIV|Global X Autonomous & Electric Vehicles",
+    "ARKQ|ARK Autonomous Technology & Robotics",
+    "ARKX|ARK Space Exploration",
+    "UFO|Procure Space|space etf",
+    "PRNT|3D Printing ETF",
+    "IZRL|ARK Israel Innovative Technology",
+    "IGV|iShares Expanded Tech-Software",
+    "FDN|First Trust Dow Jones Internet",
+    "XSD|SPDR S&P Semiconductor",
+    "AMLP|Alerian MLP",
+    "KBE|SPDR S&P Bank",
+    "ITB|iShares US Home Construction",
+    "XME|SPDR S&P Metals and Mining",
+    "IYR|iShares US Real Estate",
+    "REET|iShares Global REIT",
+    "SCHH|Schwab US REIT",
+    "SCHF|Schwab International Equity",
+    "SCHA|Schwab US Small-Cap",
+    "SCHE|Schwab Emerging Markets Equity",
+    "SCHP|Schwab US TIPS",
+    "SCHZ|Schwab US Aggregate Bond",
+    "FNDX|Schwab Fundamental US Large Company",
+    "SPDW|SPDR Portfolio Developed World ex-US",
+    "SPEM|SPDR Portfolio Emerging Markets",
+    "SPYI|NEOS S&P 500 High Income",
+    "QQQI|NEOS Nasdaq 100 High Income",
+    "SLY|SPDR S&P 600 Small Cap",
+    "IWO|iShares Russell 2000 Growth",
+    "IWN|iShares Russell 2000 Value",
+    "IWR|iShares Russell Mid-Cap",
+    "MGK|Vanguard Mega Cap Growth",
+    "VOOG|Vanguard S&P 500 Growth",
+    "VOOV|Vanguard S&P 500 Value",
+    "VBK|Vanguard Small-Cap Growth",
+    "VOT|Vanguard Mid-Cap Growth",
+    "VOE|Vanguard Mid-Cap Value",
+    "VHT|Vanguard Health Care",
+    "VFH|Vanguard Financials",
+    "VDE|Vanguard Energy",
+    "VPU|Vanguard Utilities",
+    "VDC|Vanguard Consumer Staples",
+    "VCR|Vanguard Consumer Discretionary",
+    "VPL|Vanguard FTSE Pacific",
+    "VSS|Vanguard FTSE All-World ex-US Small-Cap",
+    "VIGI|Vanguard International Dividend Appreciation",
+    "VTEB|Vanguard Tax-Exempt Bond",
+    "VGIT|Vanguard Intermediate-Term Treasury",
+    "VGSH|Vanguard Short-Term Treasury",
+    "VGLT|Vanguard Long-Term Treasury",
+    "VTIP|Vanguard Short-Term Inflation-Protected Securities",
+    "VFMF|Vanguard US Multifactor",
+    "EDV|Vanguard Extended Duration Treasury",
+    "ZROZ|PIMCO 25+ Year Zero Coupon US Treasury",
+    "GOVT|iShares US Treasury Bond",
+    "MINT|PIMCO Enhanced Short Maturity",
+    "PIMCO Active Bond (BOND)|PIMCO Active Bond|PIMCO BOND",
+    "JPST|JPMorgan Ultra-Short Income",
+    "JAAA|Janus Henderson AAA CLO",
+    "BKLN|Invesco Senior Loan",
+    "PFF|iShares Preferred and Income Securities",
+    "CWB|SPDR Bloomberg Convertible Securities",
+    "AVUS|Avantis US Equity",
+    "DFAC|Dimensional US Core Equity 2",
+    "MOAT|VanEck Morningstar Wide Moat",
+    "CALF|Pacer US Small Cap Cash Cows",
+    "SPLV|Invesco S&P 500 Low Volatility",
+    "SPMO|Invesco S&P 500 Momentum",
+    "VLUE|iShares MSCI USA Value Factor",
+    "ESGU|iShares ESG Aware MSCI USA",
+    "ESGV|Vanguard ESG US Stock",
+    "VOTE|Engine No. 1 Transform 500",
+    "NANC|Unusual Whales Democratic|Nancy Pelosi ETF|Unusual Whales Subversive Democratic Trading|democrat etf",
+    "GOP|Unusual Whales Republican|KRUZ|Unusual Whales Subversive Republican Trading",
+    "SJIM|Inverse Cramer|Inverse Cramer Tracker|jim cramer etf|cramer etf",
+    "DRLL|Strive US Energy",
+    "DIVO|Amplify CWP Enhanced Dividend Income",
+    "XYLG|Global X S&P 500 Covered Call & Growth",
+    "RYLD|Global X Russell 2000 Covered Call",
+    "TSLY|YieldMax TSLA Option Income",
+    "NVDY|YieldMax NVDA Option Income",
+    "CONY|YieldMax COIN Option Income",
+    "YMAX|YieldMax Universe Fund of Option Income",
+    "ULTY|YieldMax Ultra Option Income",
+    "EWC|iShares MSCI Canada|canada etf",
+    "EWA|iShares MSCI Australia|australia etf",
+    "EWH|iShares MSCI Hong Kong",
+    "EWW|iShares MSCI Mexico",
+    "EWL|iShares MSCI Switzerland",
+    "EWQ|iShares MSCI France",
+    "EWI|iShares MSCI Italy",
+    "EWP|iShares MSCI Spain",
+    "EWS|iShares MSCI Singapore",
+    "EZA|iShares MSCI South Africa",
+    "TUR|iShares MSCI Turkey",
+    "ARGT|Global X MSCI Argentina",
+    "VNM|VanEck Vietnam",
+    "ERUS|iShares MSCI Russia",
+    "RSX|VanEck Russia",
+    "KSA|iShares MSCI Saudi Arabia",
+    "EIS|iShares MSCI Israel",
+    "EPOL|iShares MSCI Poland",
+    "ILF|iShares Latin America 40",
+    "AFK|VanEck Africa",
+    "FM|iShares Frontier and Select EM",
+    "EZU|iShares MSCI Eurozone",
+    "HEDJ|WisdomTree Europe Hedged Equity",
+    "DXJ|WisdomTree Japan Hedged Equity",
+    "EPI|WisdomTree India Earnings",
+    "ASHR|Xtrackers Harvest CSI 300",
+    "STW|SPDR S&P/ASX 200",
+    "VAS|Vanguard Australian Shares",
+    "VGS|Vanguard MSCI International Shares",
+    "IOZ|iShares Core S&P/ASX 200",
+    "A200|Betashares Australia 200",
+    "NDQ|Betashares Nasdaq 100",
+    "ZSP|BMO S&P 500",
+    "XIC|iShares Core S&P/TSX Capped Composite",
+    "XUS|iShares Core S&P 500 CAD",
+    "VGRO|Vanguard Growth ETF Portfolio",
+    "VBAL|Vanguard Balanced ETF Portfolio",
+    "XGRO|iShares Core Growth ETF Portfolio",
+    "HXT|Horizons S&P/TSX 60",
+    "VHYL|Vanguard FTSE All-World High Dividend Yield",
+    "VEVE|Vanguard FTSE Developed World",
+    "VFEM|Vanguard FTSE Emerging Markets UCITS",
+    "CNDX|SXRV|iShares Nasdaq 100 UCITS|CNX1",
+    "HMWO|HSBC MSCI World",
+    "XDWD|Xtrackers MSCI World",
+    "SPYY|SPDR MSCI ACWI|ACWD",
+    "SSAC|IUSQ|iShares MSCI ACWI UCITS|ISAC",
+    "WSML|IUSN|iShares MSCI World Small Cap",
+    "IUIT|QDVE|iShares S&P 500 Information Technology|IITU",
+    "SEMB|iShares JPM EM Bond UCITS",
+    "AGGH|iShares Core Global Aggregate Bond",
+    "ERNS|iShares Ultrashort Bond",
+    "XEON|Xtrackers EUR Overnight Rate Swap",
+    "CSH2|Amundi Smart Overnight Return",
+    "CW8|Amundi MSCI World",
+    "EXS1|iShares Core DAX",
+    "NIFTYBEES|Nippon India Nifty 50 BeES",
+    "GOLDBEES|Nippon India Gold BeES",
+    "2800|Tracker Fund of Hong Kong|TraHK",
+    "NEXT Funds TOPIX (1306)|NEXT Funds TOPIX|1306|topix",
+    "510300|Huatai-PineBridge CSI 300",
+    "KODEX 200|Samsung KODEX 200",
+    "0050|Yuanta Taiwan 50",
+    "VTWO|Vanguard Russell 2000",
+    "ONEQ|Fidelity Nasdaq Composite",
+    "FTEC|Fidelity MSCI Information Technology",
+    "FDVV|Fidelity High Dividend",
+    "DYNF|iShares US Equity Factor Rotation",
+    "CGDV|Capital Group Dividend Value",
+    "DJD|Invesco Dow Jones Industrial Average Dividend",
+    "DOG|ProShares Short Dow30",
+    "RWM|ProShares Short Russell 2000",
+    "TBF|ProShares Short 20+ Year Treasury",
+    "GLL|ProShares UltraShort Gold",
+    "UGL|ProShares Ultra Gold",
+    "CURE|Direxion Daily Healthcare Bull 3X",
+    "ERX|Direxion Daily Energy Bull",
+    "DRN|Direxion Daily Real Estate Bull 3X",
+    "GUSH|Direxion Daily S&P Oil & Gas Bull",
+    "WEBL|Direxion Daily Internet Bull 3X",
+    "BITI|ProShares Short Bitcoin Strategy",
+    "CONL|GraniteShares 2x Long COIN",
+    "MSTU|T-Rex 2X Long MSTR",
+    "MSTX|Defiance Daily Target 2X Long MSTR",
+    "VICE|AdvisorShares Vice",
+    "YOLO|AdvisorShares Pure Cannabis",
+    "EATZ|AdvisorShares Restaurant",
+    "PAWZ|ProShares Pet Care|pet care ETF",
+    "BOAT|SonicShares Global Shipping",
+    "BDRY|Breakwave Dry Bulk Shipping",
+    "KRBN|KraneShares Global Carbon",
+    "GRN|iPath Carbon",
+    "TOKE|Cambria Cannabis",
+    "TAIL|Cambria Tail Risk",
+    "SWAN|Amplify BlackSwan Growth & Treasury Core",
+    "DBMF|iMGP DBi Managed Futures",
+    "KMLM|KraneShares Mount Lucas Managed Futures",
+    "RPAR|RPAR Risk Parity",
+    "NTSX|WisdomTree US Efficient Core",
+    "GDE|WisdomTree Efficient Gold Plus Equity",
+    "BUFR|FT Vest Laddered Buffer",
+    "TOTL|SPDR DoubleLine Total Return Tactical",
+    "FLOT|iShares Floating Rate Bond",
+    "USFR|WisdomTree Floating Rate Treasury",
+    "TFLO|iShares Treasury Floating Rate Bond",
+    "HYD|VanEck High Yield Muni",
+    "ANGL|VanEck Fallen Angel High Yield Bond",
+    "EMLC|VanEck JPM EM Local Currency Bond",
+    "BWX|SPDR International Treasury Bond",
+    "IGSB|iShares 1-5 Year Investment Grade Corporate Bond",
+    "IGIB|iShares 5-10 Year Investment Grade Corporate Bond",
+    "USHY|iShares Broad USD High Yield Corporate Bond",
+    "MBB|iShares MBS",
+    "VMBS|Vanguard Mortgage-Backed Securities",
+    "IYW|iShares US Technology",
+    "IXN|iShares Global Tech",
+    "IXJ|iShares Global Healthcare",
+    "EXI|iShares Global Industrials",
+    "IYT|iShares Transportation Average",
+    "XAR|SPDR S&P Aerospace & Defense",
+    "PPA|Invesco Aerospace & Defense",
+    "SHLD|Global X Defense Tech",
+    "NATO|Themes Transatlantic Defense",
+    "EUAD|Select STOXX Europe Aerospace & Defense",
+    "PEJ|Invesco Leisure and Entertainment",
+    "SOCL|Global X Social Media",
+    "EBIZ|Global X E-commerce",
+    "IBUY|Amplify Online Retail",
+    "ONLN|ProShares Online Retail",
+    "GNOM|Global X Genomics & Biotechnology",
+    "IHI|iShares US Medical Devices",
+    "PPH|VanEck Pharmaceutical",
+    "QTUM|Defiance Quantum|quantum computing ETF",
+    "DTCR|Global X Data Center",
+    "PAVE|Global X US Infrastructure Development",
+    "IGF|iShares Global Infrastructure",
+    "GRID|First Trust Smart Grid Infrastructure",
+    "FFTY|Innovator IBD 50",
+    "IPO|Renaissance IPO|ipo etf",
+    "SPAK|Defiance Next Gen SPAC",
+    "XOVR|ERShares Private-Public Crossover",
+    "PSP|Invesco Global Listed Private Equity",
+    "BIZD|VanEck BDC Income",
+    "GURU|Global X Guru",
+    "KARS|KraneShares Electric Vehicles|KraneShares Electric Vehicles and Future Mobility",
+    "KLNE|Direxion Daily Global Clean Energy Bull 2X",
+    "SPTM|SPDR Portfolio S&P 1500 Composite",
+    "SPSM|SPDR Portfolio S&P 600 Small Cap",
+    "SPMD|SPDR Portfolio S&P 400 Mid Cap",
+    "SPAB|SPDR Portfolio Aggregate Bond",
+    "SPTL|SPDR Portfolio Long Term Treasury",
+    "SPTI|SPDR Portfolio Intermediate Term Treasury",
+    "SPTS|SPDR Portfolio Short Term Treasury",
+    "SPIB|SPDR Portfolio Intermediate Term Corporate Bond",
+    "SPSB|SPDR Portfolio Short Term Corporate Bond",
+    "SPHY|SPDR Portfolio High Yield Bond",
+    "VONG|Vanguard Russell 1000 Growth",
+    "VONV|Vanguard Russell 1000 Value",
+    "VONE|Vanguard Russell 1000",
+    "VTHR|Vanguard Russell 3000",
+    "VIS|Vanguard Industrials",
+    "VAW|Vanguard Materials",
+    "VOX|Vanguard Communication Services",
+    "MGC|Vanguard Mega Cap",
+    "MGV|Vanguard Mega Cap Value",
+    "VCLT|Vanguard Long-Term Corporate Bond",
+    "VUSB|Vanguard Ultra-Short Bond",
+    "VNQI|Vanguard Global ex-US Real Estate",
+    "VWOB|Vanguard Emerging Markets Government Bond",
+    "VSGX|Vanguard ESG International Stock",
+    "VYMI|Vanguard International High Dividend Yield",
+    "VIOO|Vanguard S&P Small-Cap 600",
+    "IVOO|Vanguard S&P Mid-Cap 400",
+    "BLV|Vanguard Long-Term Bond",
+    "BIV|Vanguard Intermediate-Term Bond",
+    "IUSG|iShares Core S&P US Growth",
+    "IUSV|iShares Core S&P US Value",
+    "IUSB|iShares Core Total USD Bond Market",
+    "ICF|iShares Cohen & Steers REIT",
+    "IYF|iShares US Financials",
+    "IYE|iShares US Energy",
+    "IYH|iShares US Healthcare",
+    "IYZ|iShares US Telecommunications",
+    "IDU|iShares US Utilities",
+    "IDRV|iShares Self-Driving EV and Tech",
+    "IHAK|iShares Cybersecurity and Tech",
+    "IAK|iShares US Insurance",
+    "IAI|iShares US Broker-Dealers & Securities Exchanges",
+    "SCZ|iShares MSCI EAFE Small-Cap",
+    "EFV|iShares MSCI EAFE Value",
+    "EFG|iShares MSCI EAFE Growth",
+    "EWD|iShares MSCI Sweden",
+    "EWN|iShares MSCI Netherlands",
+    "EWK|iShares MSCI Belgium",
+    "EWO|iShares MSCI Austria",
+    "EWM|iShares MSCI Malaysia",
+    "EIDO|iShares MSCI Indonesia",
+    "EPHE|iShares MSCI Philippines",
+    "THD|iShares MSCI Thailand",
+    "ECH|iShares MSCI Chile",
+    "EPU|iShares MSCI Peru",
+    "ENZL|iShares MSCI New Zealand",
+    "EIRL|iShares MSCI Ireland",
+    "EDEN|iShares MSCI Denmark",
+    "EFNL|iShares MSCI Finland",
+    "NORW|Global X MSCI Norway",
+    "GREK|Global X MSCI Greece",
+    "EPP|iShares MSCI Pacific ex Japan",
+    "AAXJ|iShares MSCI All Country Asia ex Japan",
+    "AIA|iShares Asia 50",
+    "IOO|iShares Global 100",
+    "IEUR|iShares Core MSCI Europe",
+    "IEV|iShares Europe",
+    "IJK|iShares S&P Mid-Cap 400 Growth",
+    "IJJ|iShares S&P Mid-Cap 400 Value",
+    "IJS|iShares S&P Small-Cap 600 Value",
+    "IJT|iShares S&P Small-Cap 600 Growth",
+    "IWP|iShares Russell Mid-Cap Growth",
+    "IWS|iShares Russell Mid-Cap Value",
+    "IWC|iShares Micro-Cap",
+    "IWY|iShares Russell Top 200 Growth",
+    "OEF|iShares S&P 100|S&P 100",
+    "HDV|iShares Core High Dividend",
+    "STIP|iShares 0-5 Year TIPS Bond",
+    "SHV|iShares Short Treasury Bond",
+    "TLH|iShares 10-20 Year Treasury Bond",
+    "GOVZ|iShares 25+ Year Treasury STRIPS Bond",
+    "IEI|iShares 3-7 Year Treasury Bond",
+    "IGOV|iShares International Treasury Bond",
+    "IAGG|iShares Core International Aggregate Bond",
+    "IGLB|iShares 10+ Year Investment Grade Corporate Bond",
+    "SHYG|iShares 0-5 Year High Yield Corporate Bond",
+    "TLTW|iShares 20+ Year Treasury Bond Buywrite Strategy",
+    "ICVT|iShares Convertible Bond",
+    "EFAV|iShares MSCI EAFE Min Vol Factor",
+    "EEMV|iShares MSCI Emerging Markets Min Vol Factor",
+    "ACWV|iShares MSCI Global Min Vol Factor",
+    "SIZE|iShares MSCI USA Size Factor",
+    "ESGE|iShares ESG Aware MSCI EM",
+    "ESGD|iShares ESG Aware MSCI EAFE",
+    "SUSA|iShares ESG Optimized MSCI USA",
+    "DSI|iShares ESG MSCI KLD 400|iShares MSCI KLD 400 Social",
+    "RING|iShares MSCI Global Gold Miners",
+    "SLVP|iShares MSCI Global Silver and Metals Miners",
+    "PICK|iShares MSCI Global Metals & Mining Producers",
+    "VEGI|iShares MSCI Agriculture Producers",
+    "BAI|iShares AI Innovation and Tech Active",
+    "XTN|SPDR S&P Transportation",
+    "XPH|SPDR S&P Pharmaceuticals",
+    "XHE|SPDR S&P Health Care Equipment",
+    "XES|SPDR S&P Oil & Gas Equipment & Services",
+    "XSW|SPDR S&P Software & Services",
+    "KIE|SPDR S&P Insurance|insurance ETF",
+    "KCE|SPDR S&P Capital Markets",
+    "RWR|SPDR Dow Jones REIT",
+    "RWX|SPDR Dow Jones International Real Estate",
+    "CWI|SPDR MSCI ACWI ex-US",
+    "GWX|SPDR S&P International Small Cap",
+    "GNR|SPDR S&P Global Natural Resources",
+    "SHE|SPDR SSGA Gender Diversity Index",
+    "SRLN|SPDR Blackstone Senior Loan",
+    "SPHQ|Invesco S&P 500 Quality",
+    "SPHB|Invesco S&P 500 High Beta",
+    "SPGP|Invesco S&P 500 GARP",
+    "RPV|Invesco S&P 500 Pure Value",
+    "RPG|Invesco S&P 500 Pure Growth",
+    "RSPT|RYT|Invesco S&P 500 Equal Weight Technology",
+    "PRF|Invesco FTSE RAFI US 1000",
+    "PGX|Invesco Preferred",
+    "PHB|Invesco Fundamental High Yield Corporate Bond",
+    "PCY|Invesco Emerging Markets Sovereign Debt",
+    "PSI|Invesco Semiconductors",
+    "QQQJ|Invesco Nasdaq Next Gen 100",
+    "QQQE|Direxion Nasdaq-100 Equal Weighted",
+    "DBB|Invesco DB Base Metals",
+    "DBE|Invesco DB Energy",
+    "DBO|Invesco DB Oil",
+    "DBP|Invesco DB Precious Metals",
+    "DBS|Invesco DB Silver",
+    "UDN|Invesco DB US Dollar Index Bearish",
+    "FXA|Invesco CurrencyShares Australian Dollar",
+    "FXC|Invesco CurrencyShares Canadian Dollar",
+    "FXF|Invesco CurrencyShares Swiss Franc",
+    "PGJ|Invesco Golden Dragon China",
+    "CQQQ|Invesco China Technology",
+    "KBWB|Invesco KBW Bank",
+    "SCHO|Schwab Short-Term US Treasury",
+    "SCHR|Schwab Intermediate-Term US Treasury",
+    "SCHQ|Schwab Long-Term US Treasury",
+    "SCHM|Schwab US Mid-Cap",
+    "SCHV|Schwab US Large-Cap Value",
+    "SCHC|Schwab International Small-Cap Equity",
+    "SCHK|Schwab 1000 Index",
+    "SCHI|Schwab 5-10 Year Corporate Bond",
+    "SCHY|Schwab International Dividend Equity",
+    "FHLC|Fidelity MSCI Health Care",
+    "FNCL|Fidelity MSCI Financials",
+    "FENY|Fidelity MSCI Energy",
+    "FREL|Fidelity MSCI Real Estate",
+    "FDIS|Fidelity MSCI Consumer Discretionary",
+    "FSTA|Fidelity MSCI Consumer Staples",
+    "FUTY|Fidelity MSCI Utilities",
+    "FCOM|Fidelity MSCI Communication Services",
+    "FIDU|Fidelity MSCI Industrials",
+    "FMAT|Fidelity MSCI Materials",
+    "FBND|Fidelity Total Bond",
+    "FBCG|Fidelity Blue Chip Growth",
+    "JPIE|JPMorgan Income",
+    "JIRE|JPMorgan International Research Enhanced Equity",
+    "JMST|JPMorgan Ultra-Short Municipal Income",
+    "JQUA|JPMorgan US Quality Factor",
+    "JGRO|JPMorgan Active Growth",
+    "BBJP|JPMorgan BetaBuilders Japan",
+    "BBEU|JPMorgan BetaBuilders Europe",
+    "BBCA|JPMorgan BetaBuilders Canada",
+    "BBUS|JPMorgan BetaBuilders US Equity",
+    "JMBS|Janus Henderson Mortgage-Backed Securities",
+    "CGGR|Capital Group Growth",
+    "CGUS|Capital Group Core Equity",
+    "CGXU|Capital Group International Focus Equity",
+    "AVDV|Avantis International Small Cap Value",
+    "AVEM|Avantis Emerging Markets Equity",
+    "AVDE|Avantis International Equity",
+    "AVLV|Avantis US Large Cap Value",
+    "AVGE|Avantis All Equity Markets",
+    "DFUS|Dimensional US Equity Market",
+    "DFAT|Dimensional US Targeted Value",
+    "DFSV|Dimensional US Small Cap Value",
+    "DFAX|Dimensional World ex US Core Equity 2",
+    "DFIV|Dimensional International Value",
+    "DFAU|Dimensional US Core Equity Market",
+    "FTSM|First Trust Enhanced Short Maturity",
+    "FPX|First Trust US Equity Opportunities",
+    "FTCS|First Trust Capital Strength",
+    "FVD|First Trust Value Line Dividend",
+    "FDL|First Trust Morningstar Dividend Leaders",
+    "RDVY|First Trust Rising Dividend Achievers",
+    "SDVY|First Trust SMID Cap Rising Dividend Achievers",
+    "QTEC|First Trust Nasdaq-100 Technology Sector",
+    "AIRR|First Trust RBA American Industrial Renaissance",
+    "FXL|First Trust Technology AlphaDEX",
+    "FBT|First Trust NYSE Arca Biotechnology",
+    "DEM|WisdomTree Emerging Markets High Dividend",
+    "DGRW|WisdomTree US Quality Dividend Growth",
+    "DON|WisdomTree US MidCap Dividend",
+    "DLN|WisdomTree US LargeCap Dividend",
+    "WCLD|WisdomTree Cloud Computing",
+    "GCOW|Pacer Global Cash Cows Dividend",
+    "QDVO|Amplify CWP Growth & Income",
+    "MILN|Global X Millennial Consumer",
+    "SNSR|Global X Internet of Things",
+    "SDIV|Global X SuperDividend",
+    "PFFD|Global X US Preferred",
+    "CTEC|Global X CleanTech",
+    "CHIQ|Global X MSCI China Consumer Discretionary",
+    "EMQQ|EMQQ The Emerging Markets Internet",
+    "BITQ|Bitwise Crypto Industry Innovators",
+    "DAPP|VanEck Digital Transformation",
+    "BKCH|Global X Blockchain",
+    "BTF|CoinShares Valkyrie Bitcoin Strategy",
+    "BTCW|WisdomTree Bitcoin",
+    "ETHW|Bitwise Ethereum",
+    "ETHV|VanEck Ethereum",
+    "EZET|Franklin Ethereum",
+    "QETH|Invesco Galaxy Ethereum",
+    "CETH|21Shares Core Ethereum",
+    "ETHU|2x Ether",
+    "SOLZ|Volatility Shares Solana",
+    "BSOL|Bitwise Solana Staking|solana ETF",
+    "CHAU|Direxion Daily CSI 300 China A Share Bull 2X",
+    "CWEB|Direxion Daily CSI China Internet Bull 2X",
+    "EDC|Direxion Daily MSCI Emerging Markets Bull 3X",
+    "EDZ|Direxion Daily MSCI Emerging Markets Bear 3X",
+    "NAIL|Direxion Daily Homebuilders Bull 3X",
+    "DPST|Direxion Daily Regional Banks Bull 3X",
+    "DFEN|Direxion Daily Aerospace & Defense Bull 3X",
+    "RETL|Direxion Daily Retail Bull 3X",
+    "TECS|Direxion Daily Technology Bear 3X",
+    "SPUU|Direxion Daily S&P 500 Bull 2X",
+    "SPDN|Direxion Daily S&P 500 Bear 1X",
+    "UTSL|Direxion Daily Utilities Bull 3X",
+    "TYD|Direxion Daily 7-10 Year Treasury Bull 3X",
+    "TYO|Direxion Daily 7-10 Year Treasury Bear 3X",
+    "ERY|Direxion Daily Energy Bear",
+    "DRV|Direxion Daily Real Estate Bear 3X",
+    "DRIP|Direxion Daily S&P Oil & Gas Bear",
+    "JNUG|Direxion Daily Junior Gold Miners Bull",
+    "JDST|Direxion Daily Junior Gold Miners Bear",
+    "UWM|ProShares Ultra Russell 2000",
+    "TWM|ProShares UltraShort Russell 2000",
+    "URTY|ProShares UltraPro Russell 2000",
+    "SRTY|ProShares UltraPro Short Russell 2000",
+    "DDM|ProShares Ultra Dow30",
+    "DXD|ProShares UltraShort Dow30",
+    "MVV|ProShares Ultra MidCap 400",
+    "ROM|ProShares Ultra Technology",
+    "UYG|ProShares Ultra Financials",
+    "SKF|ProShares UltraShort Financials",
+    "BIB|ProShares Ultra Nasdaq Biotechnology",
+    "EUM|ProShares Short MSCI Emerging Markets",
+    "FXP|ProShares UltraShort FTSE China 50",
+    "YCS|ProShares UltraShort Yen",
+    "EUO|ProShares UltraShort Euro",
+    "VIXY|ProShares VIX Short-Term Futures",
+    "VIXM|ProShares VIX Mid-Term Futures",
+    "ZSL|ProShares UltraShort Silver",
+    "TSLS|Direxion Daily TSLA Bear 1X",
+    "TSLR|GraniteShares 2x Long TSLA",
+    "NVDU|Direxion Daily NVDA Bull 2X",
+    "NVDD|Direxion Daily NVDA Bear 1X",
+    "NVDX|T-Rex 2X Long NVIDIA",
+    "NVDQ|T-Rex 2X Inverse NVIDIA",
+    "AMZU|Direxion Daily AMZN Bull 2X",
+    "GGLL|Direxion Daily GOOGL Bull 2X",
+    "AAPU|Direxion Daily AAPL Bull 2X",
+    "AAPD|Direxion Daily AAPL Bear 1X",
+    "MSFU|Direxion Daily MSFT Bull 2X",
+    "METU|Direxion Daily META Bull 2X",
+    "PLTU|Direxion Daily PLTR Bull 2X",
+    "AMDL|GraniteShares 2x Long AMD",
+    "BABX|GraniteShares 2x Long BABA",
+    "MSTZ|T-Rex 2X Inverse MSTR",
+    "APLY|YieldMax AAPL Option Income",
+    "AMZY|YieldMax AMZN Option Income",
+    "GOOY|YieldMax GOOGL Option Income",
+    "OARK|YieldMax ARKK Option Income",
+    "PLTY|YieldMax PLTR Option Income",
+    "SMCY|YieldMax SMCI Option Income",
+    "YMAG|YieldMax Magnificent 7 Fund of Option Income",
+    "XDTE|Roundhill S&P 500 0DTE Covered Call",
+    "QDTE|Roundhill Innovation-100 0DTE Covered Call",
+    "RDTE|Roundhill Small Cap 0DTE Covered Call",
+    "CHAT|Roundhill Generative AI & Technology",
+    "WEED|Roundhill Cannabis",
+    "GPIX|Goldman Sachs S&P 500 Premium Income",
+    "GPIQ|Goldman Sachs Nasdaq-100 Premium Income",
+    "GSLC|Goldman Sachs ActiveBeta US Large Cap Equity",
+    "AAAU|Goldman Sachs Physical Gold",
+    "BAR|GraniteShares Gold",
+    "OUNZ|VanEck Merk Gold",
+    "PHYS|Sprott Physical Gold",
+    "PSLV|Sprott Physical Silver",
+    "SPPP|Sprott Physical Platinum and Palladium",
+    "GLTR|abrdn Physical Precious Metals Basket",
+    "SILJ|Amplify Junior Silver Miners",
+    "GOAU|US Global GO Gold and Precious Metal Miners",
+    "SGDM|Sprott Gold Miners",
+    "URNJ|Sprott Junior Uranium Miners",
+    "SETM|Sprott Critical Materials",
+    "LITP|Sprott Lithium Miners",
+    "COPJ|Sprott Junior Copper Miners",
+    "NUKZ|Range Nuclear Renaissance|nuclear ETF",
+    "NUCL|VanEck Uranium and Nuclear Technologies UCITS",
+    "UGA|United States Gasoline Fund",
+    "USL|United States 12 Month Oil Fund",
+    "BNO|United States Brent Oil Fund|Brent oil ETF",
+    "FTGC|First Trust Global Tactical Commodity Strategy",
+    "BCI|abrdn Bloomberg All Commodity Strategy",
+    "CGW|Invesco S&P Global Water",
+    "INDY|iShares India 50",
+    "SMIN|iShares MSCI India Small-Cap",
+    "EWZS|iShares MSCI Brazil Small-Cap",
+    "BRZU|Direxion Daily MSCI Brazil Bull 2X",
+    "FLJP|Franklin FTSE Japan",
+    "FLKR|Franklin FTSE South Korea",
+    "FLIN|Franklin FTSE India",
+    "FLBR|Franklin FTSE Brazil",
+    "FLTW|Franklin FTSE Taiwan",
+    "FLGB|Franklin FTSE United Kingdom",
+    "FLCH|Franklin FTSE China",
+    "ASEA|Global X FTSE Southeast Asia",
+    "COLO|GXG|Global X MSCI Colombia",
+    "NGE|Global X MSCI Nigeria",
+    "EGPT|VanEck Egypt",
+    "BTAL|AGF US Market Neutral Anti-Beta",
+    "CTA|Simplify Managed Futures Strategy",
+    "PFIX|Simplify Interest Rate Hedge",
+    "SVOL|Simplify Volatility Premium",
+    "BOXX|Alpha Architect 1-3 Month Box",
+    "QVAL|Alpha Architect US Quantitative Value",
+    "QMOM|Alpha Architect US Quantitative Momentum",
+    "CLOA|iShares AAA CLO",
+    "CLOZ|Eldridge BBB-B CLO",
+    "MNA|NYLI Merger Arbitrage",
+    "SYLD|Cambria Shareholder Yield",
+    "GVAL|Cambria Global Value",
+    "VEGN|US Vegan Climate",
+    "BLES|Inspire Global Hope",
+    "SPUS|SP Funds S&P 500 Sharia",
+    "HLAL|Wahed FTSE USA Shariah",
+    "XBAL|iShares Core Balanced ETF Portfolio",
+    "XEI|iShares S&P/TSX Composite High Dividend",
+    "XAW|iShares Core MSCI All Country World ex Canada",
+    "XEF|iShares Core MSCI EAFE IMI",
+    "XEC|iShares Core MSCI Emerging Markets IMI CAD",
+    "XBB|iShares Core Canadian Universe Bond",
+    "XSP|iShares Core S&P 500 CAD-Hedged",
+    "XQQ|iShares Nasdaq 100 CAD-Hedged",
+    "XRE|iShares S&P/TSX Capped REIT",
+    "XEG|iShares S&P/TSX Capped Energy",
+    "XFN|iShares S&P/TSX Capped Financials",
+    "XIT|iShares S&P/TSX Capped Information Technology",
+    "CDZ|iShares S&P/TSX Canadian Dividend Aristocrats",
+    "VCN|Vanguard FTSE Canada All Cap",
+    "VUN|Vanguard US Total Market CAD",
+    "VXC|Vanguard FTSE Global All Cap ex Canada",
+    "VDY|Vanguard FTSE Canadian High Dividend Yield",
+    "VAB|Vanguard Canadian Aggregate Bond",
+    "VCNS|Vanguard Conservative ETF Portfolio",
+    "ZCN|BMO S&P/TSX Capped Composite",
+    "ZAG|BMO Aggregate Bond",
+    "ZEB|BMO Equal Weight Banks",
+    "ZWC|BMO Canadian High Dividend Covered Call",
+    "ZWB|BMO Covered Call Canadian Banks",
+    "ZGRO|BMO Growth ETF",
+    "ZEQT|BMO All-Equity ETF",
+    "HXS|Global X S&P 500 Index Corporate Class",
+    "BTCC|Purpose Bitcoin",
+    "ETHH|Purpose Ether",
+    "BTCX|CI Galaxy Bitcoin",
+    "VMID|Vanguard FTSE 250",
+    "VGOV|Vanguard UK Gilt",
+    "VAGP|Vanguard Global Aggregate Bond UCITS",
+    "VJPN|Vanguard FTSE Japan UCITS",
+    "VEUR|Vanguard FTSE Developed Europe UCITS",
+    "VERX|Vanguard FTSE Developed Europe ex UK",
+    "VAPX|Vanguard FTSE Developed Asia Pacific ex Japan",
+    "VNRT|Vanguard FTSE North America",
+    "IUSA|iShares Core S&P 500 UCITS Dist",
+    "CSUK|CUKX|iShares Core FTSE 100 Acc",
+    "MIDD|iShares FTSE 250",
+    "INRG|IQQH|iShares Global Clean Energy UCITS",
+    "IWFM|IS3R|iShares Edge MSCI World Momentum",
+    "IWVL|IS3S|iShares Edge MSCI World Value",
+    "IWFQ|IS3Q|iShares Edge MSCI World Quality",
+    "IUKD|iShares UK Dividend",
+    "IGLT|iShares Core UK Gilts|gilt ETF",
+    "SLXX|iShares Core GBP Corporate Bond",
+    "IDTL|iShares USD Treasury Bond 20+yr UCITS",
+    "IBTM|iShares USD Treasury Bond 7-10yr UCITS",
+    "IJPN|iShares MSCI Japan UCITS",
+    "SMGB|VVSM|VanEck Semiconductor UCITS",
+    "RBOT|iShares Automation & Robotics UCITS",
+    "IEUX|iShares MSCI Europe ex-UK",
+    "IMEU|iShares Core MSCI Europe UCITS",
+    "CSEMU|CEU|iShares Core MSCI EMU",
+    "EXSA|iShares STOXX Europe 600",
+    "EXW1|iShares Core EURO STOXX 50",
+    "DBXD|XDAX|Xtrackers DAX",
+    "XDWT|Xtrackers MSCI World Information Technology",
+    "XMME|Xtrackers MSCI Emerging Markets",
+    "XDEQ|Xtrackers MSCI World Quality Factor",
+    "XDEM|Xtrackers MSCI World Momentum Factor",
+    "XDEW|Xtrackers S&P 500 Equal Weight",
+    "MEUD|Amundi Stoxx Europe 600",
+    "CAC|Amundi CAC 40",
+    "LQQ|Amundi Nasdaq-100 Daily 2x Leveraged",
+    "CL2|Amundi MSCI USA Daily 2x Leveraged",
+    "PUST|Amundi PEA Nasdaq-100",
+    "PE500|PSP5|Amundi PEA S&P 500",
+    "ESE|BNP Paribas Easy S&P 500",
+    "PAEEM|Amundi PEA Emerging Markets",
+    "WPEA|iShares MSCI World Swap PEA",
+    "EWLD|Amundi PEA MSCI World",
+    "DCAM|Amundi PEA Monde",
+    "SWRD|SPPW|SPDR MSCI World",
+    "FWRG|FWIA|Invesco FTSE All-World",
+    "WEBN|Amundi Prime All Country World",
+    "JREG|JPMorgan Global Research Enhanced Index Equity",
+    "SPXP|Invesco S&P 500 UCITS",
+    "SPX5|SPY5|SPDR S&P 500 UCITS",
+    "MXWO|Invesco MSCI World",
+    "ZPRV|SPDR MSCI USA Small Cap Value Weighted",
+    "ZPRX|SPDR MSCI Europe Small Cap Value Weighted",
+    "TDIV|TDGB|VanEck Morningstar Developed Markets Dividend Leaders",
+    "SGLD|8PSG|Invesco Physical Gold",
+    "4GLD|Xetra-Gold",
+    "EWG2|EUWAX Gold",
+    "GBS|Gold Bullion Securities",
+    "PHAG|WisdomTree Physical Silver",
+    "SSLN|iShares Physical Silver",
+    "BTCE|ETC Group Physical Bitcoin|Bitwise Physical Bitcoin",
+    "3USL|WisdomTree S&P 500 3x Daily Leveraged",
+    "QQQ3|WisdomTree Nasdaq 100 3x Daily Leveraged",
+    "VHY|Vanguard Australian Shares High Yield",
+    "VDHG|Vanguard Diversified High Growth",
+    "DHHF|Betashares Diversified All Growth",
+    "ETHI|Betashares Global Sustainability Leaders",
+    "MVW|VanEck Australian Equal Weight",
+    "QUS|SPDR MSCI USA StrategicFactors",
+    "ES3|SPDR Straits Times Index|STI ETF",
+    "G3B|Amova Singapore STI|Nikko AM Singapore STI",
+    "3033|CSOP Hang Seng Tech",
+    "2828|Hang Seng China Enterprises Index ETF",
+    "3188|ChinaAMC CSI 300",
+    "NEXT Funds Nikkei 225 (1321)|NEXT Funds Nikkei 225|Nikkei 225 ETF|1321|nikkei|nikkei 225",
+    "1570|NEXT Funds Nikkei 225 Leveraged",
+    "510050|ChinaAMC SSE 50",
+    "0056|Yuanta Taiwan Dividend Plus",
+    "00878|Cathay MSCI Taiwan ESG Sustainability High Dividend",
+    "JUNIORBEES|Nippon India Nifty Next 50 Junior BeES",
+    "BANKBEES|Nippon India Nifty Bank BeES",
+    "SETFNIF50|SBI Nifty 50",
+    "SILVERBEES|Nippon India Silver BeES",
+    "BOVA11|iShares Ibovespa",
+    "STX40|Satrix 40",
+    "DFNS|VanEck Defense UCITS"
+  ],
+  "ambiguous": [
+    {
+      "text": "s&p 500",
+      "answers": ["spy", "voo", "ivv", "splg"]
+    },
+    {
+      "text": "s&p",
+      "answers": ["spy", "voo", "ivv", "splg"]
+    },
+    {
+      "text": "sp500",
+      "answers": ["spy", "voo", "ivv", "splg"]
+    },
+    {
+      "text": "vanguard",
+      "answers": ["voo", "vti", "vt", "vug"]
+    },
+    {
+      "text": "ishares",
+      "answers": ["ivv", "iwm", "eem", "tlt"]
+    },
+    {
+      "text": "invesco",
+      "answers": ["qqq", "qqqm", "rsp", "tan"]
+    },
+    {
+      "text": "proshares",
+      "answers": ["tqqq", "sqqq", "uvxy", "bito"]
+    },
+    {
+      "text": "gold",
+      "answers": ["gld", "iau", "gldm", "sgol"]
+    },
+    {
+      "text": "bitcoin",
+      "answers": ["ibit", "gbtc", "fbtc", "bito"]
+    },
+    {
+      "text": "s&p 500 index",
+      "answers": ["spy", "voo", "ivv", "splg"]
+    },
+    {
+      "text": "blackrock",
+      "answers": ["ivv", "ibit", "iwm", "eem"]
+    },
+    {
+      "text": "msci world",
+      "answers": ["iwda", "urth", "xdwd", "cw8"]
+    },
+    {
+      "text": "semiconductor",
+      "answers": ["smh", "soxx", "soxl"]
+    },
+    {
+      "text": "select sector spdr",
+      "answers": ["xlk", "xlf", "xle", "xlv"]
+    },
+    {
+      "text": "direxion",
+      "answers": ["soxl", "spxl", "tmf", "tna"]
+    },
+    {
+      "text": "ftse 100",
+      "answers": ["isf", "vuke"]
+    },
+    {
+      "text": "ftse",
+      "answers": ["isf", "vuke"]
+    },
+    {
+      "text": "uk 100",
+      "answers": ["isf", "vuke"]
+    },
+    {
+      "text": "fidelity",
+      "answers": ["fbtc", "oneq", "ftec", "feth"]
+    },
+    {
+      "text": "fidelity etf",
+      "answers": ["fbtc", "oneq", "ftec", "feth"]
+    },
+    {
+      "text": "schwab",
+      "answers": ["schd", "schb", "schx", "schg"]
+    },
+    {
+      "text": "vaneck",
+      "answers": ["smh", "gdx", "gdxj", "moat"]
+    },
+    {
+      "text": "global x",
+      "answers": ["qyld", "lit", "botz", "ura"]
+    },
+    {
+      "text": "jp morgan",
+      "answers": ["jepi", "jepq", "jpst"]
+    },
+    {
+      "text": "jpmorgan",
+      "answers": ["jepi", "jepq", "jpst"]
+    },
+    {
+      "text": "wisdomtree",
+      "answers": ["dxj", "dgrw", "ntsx", "hedj"]
+    },
+    {
+      "text": "dividend etf",
+      "answers": ["schd", "vym", "vig", "dvy"]
+    },
+    {
+      "text": "dividend",
+      "answers": ["schd", "vym", "vig", "dvy"]
+    },
+    {
+      "text": "ethereum",
+      "answers": ["etha", "ethe", "feth", "ethw"]
+    },
+    {
+      "text": "ether",
+      "answers": ["etha", "ethe", "feth", "ethw"]
+    },
+    {
+      "text": "yieldmax",
+      "answers": ["msty", "tsly", "nvdy", "cony"]
+    },
+    {
+      "text": "bitcoin trust",
+      "answers": ["ibit", "gbtc"]
+    },
+    {
+      "text": "gold trust",
+      "answers": ["gld", "iau"]
+    },
+    {
+      "text": "world",
+      "answers": ["vt", "iwda", "urth", "acwi"]
+    },
+    {
+      "text": "global",
+      "answers": ["vt", "iwda", "urth", "acwi"]
+    },
+    {
+      "text": "dax",
+      "answers": ["exs1", "dbxd"]
+    },
+    {
+      "text": "bonds",
+      "answers": ["bnd", "agg", "tlt", "lqd"]
+    },
+    {
+      "text": "bond",
+      "answers": ["bnd", "agg", "tlt", "lqd"]
+    },
+    {
+      "text": "semiconductors",
+      "answers": ["smh", "soxx", "soxl"]
+    },
+    {
+      "text": "semi",
+      "answers": ["smh", "soxx", "soxl"]
+    },
+    {
+      "text": "chips",
+      "answers": ["smh", "soxx", "soxl"]
+    },
+    {
+      "text": "tech",
+      "answers": ["xlk", "vgt", "iyw"]
+    },
+    {
+      "text": "technology",
+      "answers": ["xlk", "vgt", "iyw"]
+    },
+    {
+      "text": "s and p",
+      "answers": ["spy", "voo", "ivv", "splg"]
+    },
+    {
+      "text": "gold miners",
+      "answers": ["gdx", "gdxj", "ring"]
+    },
+    {
+      "text": "uranium",
+      "answers": ["ura", "urnm", "nlr"]
+    },
+    {
+      "text": "china",
+      "answers": ["fxi", "mchi", "kweb", "ashr"]
+    },
+    {
+      "text": "japan",
+      "answers": ["ewj", "dxj", "bbjp"]
+    },
+    {
+      "text": "india",
+      "answers": ["inda", "epi", "indy"]
+    },
+    {
+      "text": "europe",
+      "answers": ["vgk", "ieur", "fez"]
+    },
+    {
+      "text": "brazil",
+      "answers": ["ewz", "flbr"]
+    },
+    {
+      "text": "high yield",
+      "answers": ["hyg", "jnk", "ushy"]
+    },
+    {
+      "text": "junk bonds",
+      "answers": ["hyg", "jnk", "ushy"]
+    },
+    {
+      "text": "cannabis",
+      "answers": ["msos", "mj", "yolo"]
+    },
+    {
+      "text": "weed etf",
+      "answers": ["msos", "mj", "yolo"]
+    },
+    {
+      "text": "energy",
+      "answers": ["xle", "vde", "xop"]
+    },
+    {
+      "text": "real estate",
+      "answers": ["vnq", "xlre", "schh"]
+    },
+    {
+      "text": "reit",
+      "answers": ["vnq", "xlre", "schh"]
+    },
+    {
+      "text": "reits",
+      "answers": ["vnq", "xlre", "schh"]
+    },
+    {
+      "text": "growth",
+      "answers": ["vug", "iwf", "schg"]
+    },
+    {
+      "text": "value",
+      "answers": ["vtv", "iwd"]
+    },
+    {
+      "text": "clean energy",
+      "answers": ["icln", "qcln", "pbw"]
+    },
+    {
+      "text": "leveraged etf",
+      "answers": ["tqqq", "soxl", "upro", "spxl"]
+    },
+    {
+      "text": "money market etf",
+      "answers": ["sgov", "bil"]
+    },
+    {
+      "text": "small cap",
+      "answers": ["iwm", "ijr", "vb"]
+    },
+    {
+      "text": "mid cap",
+      "answers": ["ijh", "vo", "mdy"]
+    },
+    {
+      "text": "total bond",
+      "answers": ["bnd", "agg"]
+    }
+  ],
+  "notes": "Ranked by fame with retail players (size, news and forum mentions). One answer per fund; tickers of the same fund on other exchanges are aliases. An index alone means its best-known fund ('Nasdaq' QQQ, 'Dow Jones' DIA); 'S&P 500', 'FTSE 100', a theme or a brand alone asks which. Warnings left are distinct real names a letter apart, and exact text wins. Fat tail sources: https://www.vaneck.com/us/en/investments/agribusiness-etf-moo/overview/ and https://in.tradingview.com/symbols/AMEX-MOO/profile/"
+}

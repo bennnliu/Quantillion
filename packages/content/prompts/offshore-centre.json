@@ -1,0 +1,431 @@
+{
+  "id": "offshore-centre",
+  "slot": 3,
+  "text": "Name a tax haven or offshore financial centre.",
+  "label": "Tax haven",
+  "category": "World",
+  "scope": "Countries, territories, states and cities widely called tax havens or offshore centres.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 50,
+  "strip": {
+    "prefix": ["the"],
+    "suffix": []
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Financial_Secrecy_Index",
+    "https://consilium.europa.eu/en/policies/eu-list-of-non-cooperative-jurisdictions/",
+    "https://www.icij.org/investigations/offshore/nominee-directors/",
+    "https://en.wikipedia.org/wiki/List_of_financial_supervisory_authorities_by_country"
+  ],
+  "answers": [
+    {
+      "display": "Cayman Islands",
+      "aliases": ["Cayman", "Caymans", "Grand Cayman", "cayman island", "George Town", "the Caymans"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Switzerland",
+      "aliases": ["Swiss", "Zurich", "Geneva", "Swiss banks", "Lugano", "Basel"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Panama",
+      "tier": "consensus",
+      "aliases": ["Panama City"]
+    },
+    {
+      "display": "Bermuda",
+      "tier": "consensus",
+      "aliases": ["Hamilton"]
+    },
+    {
+      "display": "British Virgin Islands",
+      "aliases": ["BVI", "Tortola", "Road Town", "British Virgins"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Luxembourg",
+      "aliases": ["Lux"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Monaco",
+      "aliases": ["Monte Carlo", "Principality of Monaco"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Bahamas",
+      "aliases": ["Nassau", "the Bahamas"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Jersey",
+      "tier": "crowded",
+      "aliases": ["St Helier", "Saint Helier"]
+    },
+    {
+      "display": "Ireland",
+      "aliases": ["Dublin", "Republic of Ireland"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Isle of Man",
+      "aliases": ["IoM", "Douglas", "Mann"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Guernsey",
+      "tier": "offindex",
+      "aliases": ["St Peter Port"]
+    },
+    {
+      "display": "Liechtenstein",
+      "tier": "offindex",
+      "aliases": ["Vaduz", "Lichtenstein"]
+    },
+    {
+      "display": "Singapore",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Hong Kong",
+      "aliases": ["HK", "Hong Kong SAR"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Delaware",
+      "tier": "offindex",
+      "aliases": ["Wilmington"]
+    },
+    {
+      "display": "Netherlands",
+      "aliases": ["Holland", "Amsterdam", "the Netherlands", "Dutch"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dubai",
+      "tier": "offindex",
+      "aliases": ["DIFC", "Dubai International Financial Centre", "Jebel Ali"]
+    },
+    {
+      "display": "United Arab Emirates",
+      "aliases": ["UAE", "Emirates"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cyprus",
+      "tier": "offindex",
+      "aliases": ["Limassol", "Nicosia"]
+    },
+    {
+      "display": "Malta",
+      "tier": "offindex",
+      "aliases": ["Valletta"]
+    },
+    {
+      "display": "Mauritius",
+      "tier": "offindex",
+      "aliases": ["Port Louis"]
+    },
+    {
+      "display": "Gibraltar",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Seychelles",
+      "tier": "offindex",
+      "aliases": ["the Seychelles"]
+    },
+    {
+      "display": "Belize",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Andorra",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "United States",
+      "aliases": ["USA", "US", "America"],
+      "tier": "offindex"
+    },
+    {
+      "display": "United Kingdom",
+      "aliases": ["UK", "Britain", "Great Britain", "England"],
+      "tier": "offindex"
+    },
+    {
+      "display": "City of London",
+      "aliases": ["London"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Channel Islands",
+      "tier": "offindex",
+      "aliases": ["the Channel Isles", "Channel Isles"]
+    },
+    {
+      "display": "Barbados",
+      "tier": "offindex",
+      "aliases": ["Bridgetown"]
+    },
+    {
+      "display": "Macau",
+      "aliases": ["Macao"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nevada",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wyoming",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "South Dakota",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Antigua and Barbuda",
+      "aliases": ["Antigua"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anguilla",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Turks and Caicos Islands",
+      "aliases": ["Turks and Caicos", "Turks & Caicos", "Turks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vanuatu",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Samoa",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Marshall Islands",
+      "tier": "edge",
+      "aliases": ["Majuro"]
+    },
+    {
+      "display": "Saint Kitts and Nevis",
+      "aliases": ["St Kitts", "Saint Kitts", "St Kitts and Nevis", "St Christopher"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nevis",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "San Marino",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Curaçao",
+      "tier": "edge",
+      "aliases": ["Willemstad"]
+    },
+    {
+      "display": "Netherlands Antilles",
+      "aliases": ["Dutch Antilles"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cook Islands",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lebanon",
+      "aliases": ["Beirut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bahrain",
+      "tier": "edge",
+      "aliases": ["Manama"]
+    },
+    {
+      "display": "Aruba",
+      "tier": "edge",
+      "aliases": ["Oranjestad"]
+    },
+    {
+      "display": "Saint Vincent and the Grenadines",
+      "aliases": ["St Vincent", "Saint Vincent", "SVG"],
+      "tier": "edge"
+    },
+    {
+      "display": "Saint Lucia",
+      "aliases": ["St Lucia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grenada",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dominica",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "US Virgin Islands",
+      "aliases": ["United States Virgin Islands", "USVI"],
+      "tier": "edge"
+    },
+    {
+      "display": "Puerto Rico",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fiji",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Maldives",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Qatar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Belgium",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Estonia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hungary",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Portugal",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vatican City",
+      "aliases": ["Vatican"],
+      "tier": "edge"
+    },
+    {
+      "display": "New Zealand",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sark",
+      "aliases": [],
+      "tier": "fattail",
+      "fact": "A couple of dozen people on tiny Sark once sat as directors of thousands of companies."
+    }
+  ],
+  "tail": [
+    "Montserrat",
+    "Niue",
+    "Nauru|Naru",
+    "Tonga",
+    "Palau",
+    "Guam",
+    "American Samoa",
+    "Liberia",
+    "Brunei",
+    "Labuan|Labuan Island",
+    "Malaysia",
+    "Abu Dhabi",
+    "Ras Al Khaimah|RAK",
+    "Oman",
+    "Jordan",
+    "Israel",
+    "Austria|Vienna",
+    "Latvia",
+    "Bulgaria",
+    "Montenegro",
+    "North Macedonia|Macedonia",
+    "Georgia",
+    "Madeira",
+    "Azores",
+    "Campione d'Italia|Campione",
+    "Alderney",
+    "Tangier",
+    "Cape Verde|Cabo Verde",
+    "Botswana",
+    "Ghana",
+    "Uruguay",
+    "Costa Rica",
+    "Paraguay",
+    "Guatemala",
+    "Trinidad and Tobago|Trinidad",
+    "Sint Maarten|St Maarten|Saint Maarten",
+    "Saint Martin|St Martin",
+    "Bonaire",
+    "Saint Barthélemy|St Barts|St Barths|Saint Barts",
+    "Norfolk Island",
+    "Falkland Islands|Falklands",
+    "British Overseas Territories",
+    "Crown Dependencies",
+    "Shannon",
+    "Livigno",
+    "Kazakhstan|Astana|AIFC|Astana International Financial Centre",
+    "Northern Cyprus|North Cyprus|TRNC",
+    "Taiwan",
+    "Alaska",
+    "Florida",
+    "Texas",
+    "New Hampshire",
+    "Anjouan",
+    "Comoros",
+    "Sealand|Principality of Sealand",
+    "Zug|Canton of Zug",
+    "Canada",
+    "Germany",
+    "Philippines|the Philippines",
+    "Morocco|Casablanca",
+    "Canary Islands|Canaries|Tenerife",
+    "Ceuta",
+    "Melilla",
+    "Saba",
+    "Sint Eustatius|Statia",
+    "French Polynesia|Tahiti",
+    "New York",
+    "Utah"
+  ],
+  "ambiguous": [
+    {
+      "text": "virgin islands",
+      "answers": ["british-virgin-islands", "us-virgin-islands"]
+    }
+  ],
+  "notes": "Ranked by how often the place is named as a haven in news and popular culture. The list reflects common usage (indexes, EU list, press), not a legal judgement. Labuan, Madeira and similar zones are included. Warnings left are distinct real names a letter apart, and exact text wins. Fat tail sources: https://www.irishtimes.com/business/residents-are-tops-in-sark-lark-money-spinner-1.160202 and https://www.icij.org/investigations/offshore/nominee-directors/"
+}

@@ -1,0 +1,1045 @@
+{
+  "id": "python-builtin",
+  "slot": 6,
+  "text": "Name a Python keyword, built-in function or method.",
+  "label": "Python built-in",
+  "category": "Code",
+  "scope": "Python 2 or 3: keywords, built-ins (types and errors too), methods of types such as str, list.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 200,
+  "strip": {
+    "prefix": [],
+    "suffix": ["function", "method", "keyword", "statement", "loop", "clause", "operator"]
+  },
+  "sources": [
+    "https://docs.python.org/2.7/_sources/library/constants.rst.txt",
+    "https://github.com/python/cpython/blob/main/Lib/site.py"
+  ],
+  "notes": "Near-neighbour warnings are real pairs of names. Thirteen Consensus answers are all things a beginner types first. Built from keyword.kwlist, dir(builtins) and dir() of the built-in types and text files in a local CPython 3.13. Library functions (math.sqrt) are left out. Jackpot: credits(), one of the site built-ins: https://docs.python.org/2.7/_sources/library/constants.rst.txt and https://github.com/python/cpython/blob/main/Lib/site.py ; its output was run locally. Python 3.15 (October 2026) adds frozendict, sentinel and the soft keyword lazy: https://docs.python.org/3.15/whatsnew/3.15.html Python 2 built-ins count too. Names of attributes that are not callable are left out, except __name__ and __doc__.",
+  "answers": [
+    {
+      "display": "print",
+      "tier": "consensus"
+    },
+    {
+      "display": "len",
+      "tier": "consensus"
+    },
+    {
+      "display": "def",
+      "aliases": ["define"],
+      "tier": "consensus"
+    },
+    {
+      "display": "for",
+      "tier": "consensus"
+    },
+    {
+      "display": "if",
+      "tier": "consensus"
+    },
+    {
+      "display": "range",
+      "tier": "consensus"
+    },
+    {
+      "display": "input",
+      "tier": "consensus"
+    },
+    {
+      "display": "import",
+      "tier": "consensus",
+      "aliases": ["from import", "dunder import"]
+    },
+    {
+      "display": "return",
+      "tier": "consensus"
+    },
+    {
+      "display": "while",
+      "tier": "consensus"
+    },
+    {
+      "display": "append",
+      "aliases": ["list append"],
+      "tier": "consensus"
+    },
+    {
+      "display": "int",
+      "aliases": ["integer"],
+      "tier": "consensus"
+    },
+    {
+      "display": "str",
+      "aliases": ["string"],
+      "tier": "consensus"
+    },
+    {
+      "display": "lambda",
+      "tier": "crowded"
+    },
+    {
+      "display": "yield",
+      "tier": "crowded"
+    },
+    {
+      "display": "zip",
+      "tier": "crowded"
+    },
+    {
+      "display": "enumerate",
+      "tier": "crowded"
+    },
+    {
+      "display": "else",
+      "tier": "offindex"
+    },
+    {
+      "display": "elif",
+      "aliases": ["else if"],
+      "tier": "offindex"
+    },
+    {
+      "display": "class",
+      "tier": "offindex"
+    },
+    {
+      "display": "try",
+      "tier": "offindex",
+      "aliases": ["try except"]
+    },
+    {
+      "display": "except",
+      "tier": "offindex"
+    },
+    {
+      "display": "with",
+      "tier": "offindex"
+    },
+    {
+      "display": "as",
+      "tier": "offindex"
+    },
+    {
+      "display": "from",
+      "tier": "offindex"
+    },
+    {
+      "display": "in",
+      "tier": "offindex",
+      "aliases": ["not in"]
+    },
+    {
+      "display": "is",
+      "tier": "offindex",
+      "aliases": ["is not"]
+    },
+    {
+      "display": "not",
+      "tier": "offindex"
+    },
+    {
+      "display": "and",
+      "tier": "offindex"
+    },
+    {
+      "display": "or",
+      "tier": "offindex"
+    },
+    {
+      "display": "break",
+      "tier": "offindex"
+    },
+    {
+      "display": "continue",
+      "tier": "offindex"
+    },
+    {
+      "display": "pass",
+      "tier": "offindex"
+    },
+    {
+      "display": "True",
+      "tier": "offindex"
+    },
+    {
+      "display": "False",
+      "tier": "offindex"
+    },
+    {
+      "display": "None",
+      "tier": "offindex",
+      "aliases": ["none type", "nonetype"]
+    },
+    {
+      "display": "raise",
+      "tier": "offindex"
+    },
+    {
+      "display": "finally",
+      "tier": "offindex"
+    },
+    {
+      "display": "global",
+      "tier": "offindex"
+    },
+    {
+      "display": "nonlocal",
+      "tier": "offindex"
+    },
+    {
+      "display": "del",
+      "aliases": ["delete"],
+      "tier": "offindex"
+    },
+    {
+      "display": "assert",
+      "tier": "offindex"
+    },
+    {
+      "display": "async",
+      "tier": "offindex",
+      "aliases": ["async def"]
+    },
+    {
+      "display": "await",
+      "tier": "offindex"
+    },
+    {
+      "display": "match",
+      "tier": "offindex"
+    },
+    {
+      "display": "case",
+      "tier": "offindex"
+    },
+    {
+      "display": "float",
+      "tier": "offindex"
+    },
+    {
+      "display": "list",
+      "tier": "offindex"
+    },
+    {
+      "display": "dict",
+      "aliases": ["dictionary"],
+      "tier": "offindex"
+    },
+    {
+      "display": "set",
+      "tier": "offindex"
+    },
+    {
+      "display": "tuple",
+      "tier": "offindex"
+    },
+    {
+      "display": "bool",
+      "aliases": ["boolean"],
+      "tier": "offindex"
+    },
+    {
+      "display": "type",
+      "tier": "offindex",
+      "aliases": ["type alias", "type keyword"]
+    },
+    {
+      "display": "open",
+      "tier": "offindex"
+    },
+    {
+      "display": "sum",
+      "tier": "offindex"
+    },
+    {
+      "display": "max",
+      "aliases": ["maximum"],
+      "tier": "offindex"
+    },
+    {
+      "display": "min",
+      "aliases": ["minimum"],
+      "tier": "offindex"
+    },
+    {
+      "display": "abs",
+      "aliases": ["absolute"],
+      "tier": "offindex"
+    },
+    {
+      "display": "sorted",
+      "tier": "offindex"
+    },
+    {
+      "display": "map",
+      "tier": "offindex"
+    },
+    {
+      "display": "filter",
+      "tier": "offindex"
+    },
+    {
+      "display": "round",
+      "tier": "offindex"
+    },
+    {
+      "display": "isinstance",
+      "tier": "offindex"
+    },
+    {
+      "display": "reversed",
+      "tier": "offindex"
+    },
+    {
+      "display": "any",
+      "tier": "offindex"
+    },
+    {
+      "display": "all",
+      "tier": "offindex"
+    },
+    {
+      "display": "super",
+      "tier": "offindex"
+    },
+    {
+      "display": "format",
+      "tier": "offindex"
+    },
+    {
+      "display": "help",
+      "tier": "offindex"
+    },
+    {
+      "display": "dir",
+      "tier": "offindex"
+    },
+    {
+      "display": "id",
+      "tier": "offindex"
+    },
+    {
+      "display": "next",
+      "tier": "offindex"
+    },
+    {
+      "display": "iter",
+      "tier": "offindex"
+    },
+    {
+      "display": "split",
+      "tier": "offindex"
+    },
+    {
+      "display": "join",
+      "tier": "offindex"
+    },
+    {
+      "display": "strip",
+      "tier": "offindex"
+    },
+    {
+      "display": "replace",
+      "tier": "offindex"
+    },
+    {
+      "display": "upper",
+      "tier": "offindex"
+    },
+    {
+      "display": "lower",
+      "tier": "offindex"
+    },
+    {
+      "display": "find",
+      "tier": "offindex"
+    },
+    {
+      "display": "count",
+      "tier": "offindex"
+    },
+    {
+      "display": "sort",
+      "tier": "offindex"
+    },
+    {
+      "display": "reverse",
+      "tier": "offindex"
+    },
+    {
+      "display": "pop",
+      "tier": "offindex"
+    },
+    {
+      "display": "extend",
+      "tier": "offindex"
+    },
+    {
+      "display": "insert",
+      "tier": "offindex"
+    },
+    {
+      "display": "remove",
+      "tier": "offindex"
+    },
+    {
+      "display": "keys",
+      "tier": "offindex"
+    },
+    {
+      "display": "values",
+      "tier": "offindex"
+    },
+    {
+      "display": "items",
+      "tier": "offindex"
+    },
+    {
+      "display": "get",
+      "tier": "offindex"
+    },
+    {
+      "display": "update",
+      "tier": "offindex"
+    },
+    {
+      "display": "startswith",
+      "tier": "offindex"
+    },
+    {
+      "display": "__init__",
+      "aliases": ["dunder init"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ord",
+      "tier": "edge"
+    },
+    {
+      "display": "chr",
+      "tier": "edge"
+    },
+    {
+      "display": "hex",
+      "tier": "edge"
+    },
+    {
+      "display": "bin",
+      "tier": "edge"
+    },
+    {
+      "display": "oct",
+      "tier": "edge"
+    },
+    {
+      "display": "pow",
+      "tier": "edge"
+    },
+    {
+      "display": "divmod",
+      "tier": "edge"
+    },
+    {
+      "display": "repr",
+      "tier": "edge"
+    },
+    {
+      "display": "hash",
+      "tier": "edge"
+    },
+    {
+      "display": "eval",
+      "tier": "edge"
+    },
+    {
+      "display": "exec",
+      "tier": "edge"
+    },
+    {
+      "display": "compile",
+      "tier": "edge"
+    },
+    {
+      "display": "globals",
+      "tier": "edge"
+    },
+    {
+      "display": "locals",
+      "tier": "edge"
+    },
+    {
+      "display": "vars",
+      "tier": "edge"
+    },
+    {
+      "display": "getattr",
+      "tier": "edge"
+    },
+    {
+      "display": "setattr",
+      "tier": "edge"
+    },
+    {
+      "display": "hasattr",
+      "tier": "edge"
+    },
+    {
+      "display": "delattr",
+      "tier": "edge"
+    },
+    {
+      "display": "callable",
+      "tier": "edge"
+    },
+    {
+      "display": "issubclass",
+      "tier": "edge"
+    },
+    {
+      "display": "frozenset",
+      "tier": "edge"
+    },
+    {
+      "display": "bytes",
+      "tier": "edge"
+    },
+    {
+      "display": "bytearray",
+      "tier": "edge"
+    },
+    {
+      "display": "complex",
+      "tier": "edge"
+    },
+    {
+      "display": "memoryview",
+      "tier": "edge"
+    },
+    {
+      "display": "object",
+      "tier": "edge"
+    },
+    {
+      "display": "slice",
+      "tier": "edge"
+    },
+    {
+      "display": "property",
+      "tier": "edge"
+    },
+    {
+      "display": "staticmethod",
+      "tier": "edge"
+    },
+    {
+      "display": "classmethod",
+      "tier": "edge"
+    },
+    {
+      "display": "ascii",
+      "tier": "edge"
+    },
+    {
+      "display": "breakpoint",
+      "tier": "edge"
+    },
+    {
+      "display": "clear",
+      "tier": "edge"
+    },
+    {
+      "display": "copy",
+      "tier": "edge"
+    },
+    {
+      "display": "index",
+      "tier": "edge"
+    },
+    {
+      "display": "add",
+      "tier": "edge"
+    },
+    {
+      "display": "discard",
+      "tier": "edge"
+    },
+    {
+      "display": "union",
+      "tier": "edge"
+    },
+    {
+      "display": "intersection",
+      "tier": "edge"
+    },
+    {
+      "display": "difference",
+      "tier": "edge"
+    },
+    {
+      "display": "title",
+      "tier": "edge"
+    },
+    {
+      "display": "capitalize",
+      "aliases": ["capitalise"],
+      "tier": "edge"
+    },
+    {
+      "display": "lstrip",
+      "tier": "edge"
+    },
+    {
+      "display": "rstrip",
+      "tier": "edge"
+    },
+    {
+      "display": "splitlines",
+      "tier": "edge"
+    },
+    {
+      "display": "endswith",
+      "tier": "edge"
+    },
+    {
+      "display": "isdigit",
+      "tier": "edge"
+    },
+    {
+      "display": "isalpha",
+      "tier": "edge"
+    },
+    {
+      "display": "isalnum",
+      "tier": "edge"
+    },
+    {
+      "display": "isupper",
+      "tier": "edge"
+    },
+    {
+      "display": "islower",
+      "tier": "edge"
+    },
+    {
+      "display": "zfill",
+      "tier": "edge"
+    },
+    {
+      "display": "center",
+      "aliases": ["centre"],
+      "tier": "edge"
+    },
+    {
+      "display": "encode",
+      "tier": "edge"
+    },
+    {
+      "display": "decode",
+      "tier": "edge"
+    },
+    {
+      "display": "read",
+      "tier": "edge"
+    },
+    {
+      "display": "write",
+      "tier": "edge"
+    },
+    {
+      "display": "close",
+      "tier": "edge"
+    },
+    {
+      "display": "readline",
+      "tier": "edge"
+    },
+    {
+      "display": "readlines",
+      "tier": "edge"
+    },
+    {
+      "display": "setdefault",
+      "tier": "edge"
+    },
+    {
+      "display": "fromkeys",
+      "tier": "edge"
+    },
+    {
+      "display": "popitem",
+      "tier": "edge"
+    },
+    {
+      "display": "casefold",
+      "tier": "edge"
+    },
+    {
+      "display": "swapcase",
+      "tier": "edge"
+    },
+    {
+      "display": "partition",
+      "tier": "edge"
+    },
+    {
+      "display": "underscore",
+      "aliases": ["wildcard"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exception",
+      "tier": "edge"
+    },
+    {
+      "display": "ValueError",
+      "tier": "edge"
+    },
+    {
+      "display": "TypeError",
+      "tier": "edge"
+    },
+    {
+      "display": "KeyError",
+      "tier": "edge"
+    },
+    {
+      "display": "IndexError",
+      "tier": "edge"
+    },
+    {
+      "display": "SyntaxError",
+      "tier": "edge"
+    },
+    {
+      "display": "ZeroDivisionError",
+      "tier": "edge",
+      "aliases": ["division by zero", "divide by zero"]
+    },
+    {
+      "display": "AttributeError",
+      "tier": "edge"
+    },
+    {
+      "display": "NameError",
+      "tier": "edge"
+    },
+    {
+      "display": "exit",
+      "tier": "edge"
+    },
+    {
+      "display": "quit",
+      "tier": "edge"
+    },
+    {
+      "display": "ImportError",
+      "tier": "edge"
+    },
+    {
+      "display": "FileNotFoundError",
+      "aliases": ["file not found"],
+      "tier": "edge"
+    },
+    {
+      "display": "KeyboardInterrupt",
+      "tier": "edge"
+    },
+    {
+      "display": "RuntimeError",
+      "tier": "edge"
+    },
+    {
+      "display": "StopIteration",
+      "tier": "edge"
+    },
+    {
+      "display": "IndentationError",
+      "tier": "edge"
+    },
+    {
+      "display": "ModuleNotFoundError",
+      "aliases": ["module not found"],
+      "tier": "edge"
+    },
+    {
+      "display": "AssertionError",
+      "tier": "edge"
+    },
+    {
+      "display": "OSError",
+      "aliases": ["ioerror", "environmenterror"],
+      "tier": "edge"
+    },
+    {
+      "display": "NotImplementedError",
+      "tier": "edge"
+    },
+    {
+      "display": "MemoryError",
+      "tier": "edge"
+    },
+    {
+      "display": "RecursionError",
+      "tier": "edge"
+    },
+    {
+      "display": "OverflowError",
+      "tier": "edge"
+    },
+    {
+      "display": "Ellipsis",
+      "tier": "edge"
+    },
+    {
+      "display": "truncate",
+      "tier": "edge"
+    },
+    {
+      "display": "__call__",
+      "tier": "edge"
+    },
+    {
+      "display": "__enter__",
+      "tier": "edge"
+    },
+    {
+      "display": "__eq__",
+      "tier": "edge"
+    },
+    {
+      "display": "__getitem__",
+      "tier": "edge"
+    },
+    {
+      "display": "__new__",
+      "tier": "edge"
+    },
+    {
+      "display": "removeprefix",
+      "tier": "edge"
+    },
+    {
+      "display": "isspace",
+      "tier": "edge"
+    },
+    {
+      "display": "isnumeric",
+      "tier": "edge"
+    },
+    {
+      "display": "raw_input",
+      "tier": "edge"
+    },
+    {
+      "display": "xrange",
+      "tier": "edge"
+    },
+    {
+      "display": "__name__",
+      "aliases": ["dunder name"],
+      "tier": "edge"
+    },
+    {
+      "display": "send",
+      "tier": "edge"
+    },
+    {
+      "display": "throw",
+      "tier": "edge"
+    },
+    {
+      "display": "reduce",
+      "tier": "edge"
+    },
+    {
+      "display": "credits",
+      "tier": "fattail",
+      "fact": "Type credits() and Python thanks its backers and a cast of thousands."
+    }
+  ],
+  "tail": [
+    "ArithmeticError",
+    "BaseException",
+    "BaseExceptionGroup",
+    "BlockingIOError",
+    "BrokenPipeError",
+    "BufferError",
+    "BytesWarning",
+    "ChildProcessError",
+    "ConnectionAbortedError",
+    "ConnectionError",
+    "ConnectionRefusedError",
+    "ConnectionResetError",
+    "DeprecationWarning",
+    "EOFError",
+    "EncodingWarning",
+    "ExceptionGroup",
+    "FileExistsError",
+    "FloatingPointError",
+    "FutureWarning",
+    "GeneratorExit",
+    "ImportWarning",
+    "InterruptedError",
+    "IsADirectoryError",
+    "LookupError",
+    "NotADirectoryError",
+    "NotImplemented",
+    "PendingDeprecationWarning",
+    "PermissionError",
+    "ProcessLookupError",
+    "PythonFinalizationError",
+    "ReferenceError",
+    "ResourceWarning",
+    "RuntimeWarning",
+    "StopAsyncIteration",
+    "SyntaxWarning",
+    "SystemError",
+    "SystemExit",
+    "TabError",
+    "TimeoutError",
+    "UnboundLocalError",
+    "UnicodeDecodeError",
+    "UnicodeEncodeError",
+    "UnicodeError",
+    "UnicodeTranslateError",
+    "UnicodeWarning",
+    "UserWarning",
+    "Warning",
+    "aiter",
+    "anext",
+    "copyright",
+    "license",
+    "as_integer_ratio",
+    "bit_count",
+    "bit_length",
+    "cast",
+    "conjugate",
+    "deleter",
+    "detach",
+    "difference_update",
+    "expandtabs",
+    "fileno",
+    "flush",
+    "format_map",
+    "from_bytes",
+    "fromhex",
+    "getter",
+    "intersection_update",
+    "is_integer",
+    "isascii",
+    "isatty",
+    "isdecimal",
+    "isdisjoint",
+    "isidentifier",
+    "isprintable",
+    "issubset",
+    "issuperset",
+    "istitle",
+    "ljust",
+    "maketrans",
+    "readable",
+    "reconfigure",
+    "release",
+    "removesuffix",
+    "rfind",
+    "rindex",
+    "rjust",
+    "rpartition",
+    "rsplit",
+    "seek",
+    "seekable",
+    "setter",
+    "symmetric_difference",
+    "symmetric_difference_update",
+    "tell",
+    "to_bytes",
+    "tolist",
+    "toreadonly",
+    "translate",
+    "writable",
+    "writelines",
+    "__setitem__",
+    "__delitem__",
+    "__contains__",
+    "__ne__",
+    "__lt__",
+    "__le__",
+    "__gt__",
+    "__ge__",
+    "__getattribute__",
+    "__sizeof__",
+    "__sub__",
+    "__mul__",
+    "__truediv__",
+    "__floordiv__",
+    "__matmul__",
+    "__aenter__",
+    "__aexit__",
+    "__lshift__",
+    "__missing__",
+    "__class_getitem__",
+    "__init_subclass__",
+    "__set_name__",
+    "__length_hint__",
+    "frozendict",
+    "sentinel",
+    "lazy",
+    "unicode",
+    "long",
+    "basestring",
+    "unichr",
+    "cmp",
+    "coerce",
+    "intern",
+    "apply",
+    "buffer",
+    "execfile",
+    "reload",
+    "has_key",
+    "iteritems",
+    "iterkeys",
+    "itervalues",
+    "StandardError",
+    "__debug__",
+    "__build_class__",
+    "__doc__",
+    "__reduce_ex__",
+    "__getstate__",
+    "__subclasshook__",
+    "__subclasses__|subclasses",
+    "__mod__",
+    "__iadd__",
+    "__imul__",
+    "__isub__",
+    "__ior__",
+    "__iand__",
+    "__ixor__",
+    "__xor__",
+    "__radd__",
+    "__rmul__",
+    "__rsub__",
+    "__rmod__",
+    "__rpow__",
+    "__rshift__",
+    "__neg__",
+    "__pos__",
+    "__invert__",
+    "__instancecheck__",
+    "__subclasscheck__",
+    "__prepare__",
+    "mro",
+    "indices",
+    "add_note",
+    "with_traceback",
+    "derive",
+    "subgroup",
+    "aclose",
+    "asend",
+    "athrow",
+    "peek",
+    "readinto"
+  ],
+  "ambiguous": []
+}

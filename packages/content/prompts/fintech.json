@@ -1,0 +1,2420 @@
+{
+  "id": "fintech",
+  "slot": 2,
+  "text": "Name a fintech or payments company.",
+  "label": "Fintech or payments",
+  "category": "Fintech",
+  "scope": "Payments, neobanks, lenders, brokers, crypto, insurtech, market data and finance software.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 150,
+  "strip": {
+    "prefix": [],
+    "suffix": ["pay", "payments", "app", "bank", "money", "technologies", "financial", "group", "{legal}"]
+  },
+  "sources": [
+    "https://www.smefinanceforum.org/news/11563621",
+    "https://statista.com/page/worlds-top-fintechs",
+    "https://www.rapyd.net/company/news/press-releases/top-fintech-companies-cnbc/"
+  ],
+  "answers": [
+    {
+      "display": "PayPal",
+      "aliases": ["pay pal", "paypl", "pypl", "paypal credit"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Stripe",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Visa",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Mastercard",
+      "aliases": ["master card"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Revolut",
+      "tier": "consensus",
+      "aliases": ["Revolut Business", "revolut bank"]
+    },
+    {
+      "display": "Square",
+      "aliases": ["block", "sq", "squareup", "square inc"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Klarna",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Venmo",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Wise",
+      "aliases": ["transferwise", "transfer wise"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Robinhood",
+      "aliases": ["robin hood"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Adyen",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Cash App",
+      "aliases": ["cashapp"],
+      "tier": "crowded"
+    },
+    {
+      "display": "American Express",
+      "aliases": ["amex"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Apple Pay",
+      "aliases": ["applepay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Google Pay",
+      "aliases": ["googlepay", "gpay", "g pay", "google wallet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Samsung Pay",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Amazon Pay",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Alipay",
+      "aliases": ["ali pay", "ant group", "ant financial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "WeChat Pay",
+      "aliases": ["wechat", "weixin pay", "tenpay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zelle",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Monzo",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Chime",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "SoFi",
+      "aliases": ["social finance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Affirm",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Afterpay",
+      "aliases": ["after pay", "clearpay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coinbase",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Binance",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Plaid",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Brex",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Ramp",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Western Union",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "MoneyGram",
+      "aliases": ["money gram"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Worldpay",
+      "aliases": ["world pay", "worldpay group"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fiserv",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "FIS",
+      "aliases": ["fidelity national information services"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Global Payments",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Toast",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Payoneer",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Remitly",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "N26",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Starling Bank",
+      "aliases": ["starling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nubank",
+      "aliases": ["nu", "nu bank"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Paytm",
+      "aliases": ["pay tm", "paytm bank"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PhonePe",
+      "aliases": ["phone pe"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Razorpay",
+      "aliases": ["razor pay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "M-Pesa",
+      "aliases": ["mpesa", "m pesa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wirecard",
+      "aliases": ["wire card"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Skrill",
+      "aliases": ["moneybookers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SumUp",
+      "aliases": ["sum up"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zettle",
+      "aliases": ["izettle"],
+      "tier": "offindex"
+    },
+    {
+      "display": "eToro",
+      "aliases": ["e toro"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kraken",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Ripple",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Circle",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Checkout.com",
+      "aliases": ["checkout"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mercado Pago",
+      "aliases": ["mercadopago", "mercado libre"],
+      "tier": "offindex"
+    },
+    {
+      "display": "UnionPay",
+      "aliases": ["union pay", "china unionpay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Discover",
+      "aliases": ["discover card"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Diners Club",
+      "aliases": ["diners"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bloomberg",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Intuit",
+      "aliases": ["quickbooks", "turbotax"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit Karma",
+      "aliases": ["creditkarma"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mint",
+      "tier": "offindex",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Airwallex",
+      "aliases": ["air wallex"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rapyd",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Deel",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Payconiq",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Swift",
+      "tier": "offindex",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Monese",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Curve",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Zopa",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Braintree",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "GCash",
+      "aliases": ["g cash"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Octopus",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "iDEAL",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Interac",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Zip",
+      "aliases": ["quadpay", "zip co"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ally",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Acorns",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Betterment",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Wealthfront",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Webull",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Trading 212",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "NerdWallet",
+      "aliases": ["nerd wallet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "LendingTree",
+      "aliases": ["lending tree"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rocket Mortgage",
+      "aliases": ["rocket", "quicken loans"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lemonade",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Crypto.com",
+      "aliases": ["cryptocom"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MetaMask",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "FTX",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Shopify",
+      "aliases": ["shop pay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nasdaq",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Interactive Brokers",
+      "aliases": ["ibkr"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Charles Schwab",
+      "aliases": ["schwab", "td ameritrade", "thinkorswim"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fidelity",
+      "aliases": ["fidelity investments"],
+      "tier": "offindex"
+    },
+    {
+      "display": "E*TRADE",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Capital One",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tether",
+      "aliases": ["usdt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ledger",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "TradingView",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "JPMorgan",
+      "aliases": ["chase", "jpmorgan chase"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Experian",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Equifax",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Meta Pay",
+      "aliases": ["facebook pay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quicken",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wealthsimple",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kickstarter",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "GoFundMe",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "JCB",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pix",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Authorize.Net",
+      "aliases": ["authorize net"],
+      "tier": "edge"
+    },
+    {
+      "display": "Verifone",
+      "aliases": ["veri fone"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ingenico",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Nexi",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Worldline",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Trustly",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mollie",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "GoCardless",
+      "aliases": ["go cardless"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paddle",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Neteller",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Payu",
+      "aliases": ["pay u"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flutterwave",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Paystack",
+      "aliases": ["pay stack"],
+      "tier": "edge"
+    },
+    {
+      "display": "OPay",
+      "aliases": ["o pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chipper Cash",
+      "aliases": ["chipper"],
+      "tier": "edge"
+    },
+    {
+      "display": "StoneCo",
+      "aliases": ["stone"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rappi",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Grab",
+      "aliases": ["grabpay"],
+      "tier": "edge"
+    },
+    {
+      "display": "MoMo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kakao Pay",
+      "aliases": ["kakaopay", "kakao"],
+      "tier": "edge"
+    },
+    {
+      "display": "Toss",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "PayPay",
+      "aliases": ["pay pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rakuten",
+      "aliases": ["rakuten pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "PromptPay",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cred",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Zerodha",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Groww",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Upstox",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "NPCI",
+      "aliases": ["upi", "bhim", "rupay", "unified payments interface"],
+      "tier": "edge"
+    },
+    {
+      "display": "WeBank",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lufax",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tabby",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tamara",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bit",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Swish",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Vipps",
+      "aliases": ["mobilepay", "mobile pay", "vipps mobilepay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bizum",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "BLIK",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Twint",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wero",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bancontact",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "EFTPOS",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sezzle",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "PayPal Honey",
+      "aliases": ["honey"],
+      "tier": "edge"
+    },
+    {
+      "display": "MoneyLion",
+      "aliases": ["money lion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Current",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Greenlight",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Public",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "M1 Finance",
+      "aliases": ["m1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Freetrade",
+      "aliases": ["free trade"],
+      "tier": "edge"
+    },
+    {
+      "display": "YNAB",
+      "aliases": ["you need a budget"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rocket Money",
+      "aliases": ["truebill"],
+      "tier": "edge"
+    },
+    {
+      "display": "LendingClub",
+      "aliases": ["lending club"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prosper",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Upstart",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Funding Circle",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Better",
+      "aliases": ["better.com"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wonga",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Atom Bank",
+      "aliases": ["atom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Policybazaar",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "OakNorth",
+      "aliases": ["oak north"],
+      "tier": "edge"
+    },
+    {
+      "display": "Metro",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tide",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Qonto",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mercury",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bunq",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Trade Republic",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Scalable Capital",
+      "aliases": ["scalable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bitpanda",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Gemini",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "OKX",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bybit",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "KuCoin",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bitstamp",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "BitPay",
+      "aliases": ["bit pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "MoonPay",
+      "aliases": ["moon pay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fireblocks",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Chainalysis",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Temenos",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Diebold",
+      "aliases": ["diebold nixdorf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shift4",
+      "aliases": ["shift 4"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heartland",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "First Data",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lightspeed",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Clover",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bolt",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Fast",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Bill.com",
+      "aliases": ["bill", "bill holdings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coupa",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Expensify",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pleo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Navan",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Gusto",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Rippling",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Xero",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "FreshBooks",
+      "aliases": ["fresh books"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sage",
+      "tier": "edge",
+      "aliases": ["sage pay", "opayo"]
+    },
+    {
+      "display": "Carta",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "AngelList",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Refinitiv",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "FactSet",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Morningstar",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "S&P Global",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Broadridge",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wave",
+      "tier": "edge",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Xoom",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "WorldRemit",
+      "aliases": ["world remit", "zepz", "sendwave"],
+      "tier": "edge"
+    },
+    {
+      "display": "Xe",
+      "aliases": ["xe.com"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Edenred",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pluxee",
+      "aliases": ["sodexo"],
+      "tier": "edge"
+    },
+    {
+      "display": "EarnIn",
+      "aliases": ["earn in"],
+      "tier": "edge"
+    },
+    {
+      "display": "Splitwise",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "GoHenry",
+      "aliases": ["go henry", "acorns early"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moniepoint",
+      "aliases": ["monie point"],
+      "tier": "edge"
+    },
+    {
+      "display": "DANA",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "OVO",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Paydirekt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lydia",
+      "aliases": ["sumeria"],
+      "tier": "edge"
+    },
+    {
+      "display": "Satispay",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Viva Wallet",
+      "aliases": ["viva"],
+      "tier": "edge"
+    },
+    {
+      "display": "QIWI",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Paysafe",
+      "aliases": ["pay safe", "paysafecard"],
+      "tier": "edge"
+    },
+    {
+      "display": "PagSeguro",
+      "aliases": ["pagbank"],
+      "tier": "edge"
+    },
+    {
+      "display": "GoPay",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Maya",
+      "aliases": ["paymaya"],
+      "tier": "edge"
+    },
+    {
+      "display": "Line Pay",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BharatPe",
+      "aliases": ["bharat pe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pine Labs",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dave",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Varo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stash",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Plum",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Moneybox",
+      "aliases": ["money box"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kabbage",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ClearScore",
+      "aliases": ["clear score"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blockchain.com",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Marqeta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jack Henry",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Finastra",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "NCR",
+      "aliases": ["ncr voyix"],
+      "tier": "edge"
+    },
+    {
+      "display": "TSYS",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "TrueLayer",
+      "aliases": ["true layer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tink",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Corpay",
+      "aliases": ["fleetcor"],
+      "tier": "edge"
+    },
+    {
+      "display": "WEX",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Green Dot",
+      "aliases": ["greendot"],
+      "tier": "edge"
+    },
+    {
+      "display": "FICO",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "TransUnion",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Moody's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MSCI",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "LSEG",
+      "aliases": ["london stock exchange group", "london stock exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "ICE",
+      "aliases": ["intercontinental exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "CME",
+      "aliases": ["cme group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cboe",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tastytrade",
+      "aliases": ["tastyworks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plus500",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "IG Group",
+      "aliases": ["ig"],
+      "tier": "edge"
+    },
+    {
+      "display": "CMC Markets",
+      "aliases": ["cmc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Saxo Bank",
+      "aliases": ["saxo"],
+      "tier": "edge"
+    },
+    {
+      "display": "DEGIRO",
+      "aliases": ["flatex", "flatexdegiro"],
+      "tier": "edge"
+    },
+    {
+      "display": "XTB",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "AvaTrade",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "OANDA",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pepperstone",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "TradeStation",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MetaQuotes",
+      "aliases": ["metatrader", "mt4", "mt5"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alpaca",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Moomoo",
+      "aliases": ["futu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tiger Brokers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hargreaves Lansdown",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "AJ Bell",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nutmeg",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Moneyfarm",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wealthify",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Questrade",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Koho",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Neo Financial",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Borrowell",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "OpenSea",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Uniswap",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aave",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bitfinex",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Huobi",
+      "aliases": ["htx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gate.io",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bitget",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MEXC",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BitMEX",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Deribit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "CoinMarketCap",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Paxos",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BlockFi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Celsius",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nexo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trezor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Phantom",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Consensys",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bakkt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Upbit",
+      "aliases": ["dunamu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bithumb",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "bitFlyer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mt. Gox",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Polymarket",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kalshi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MoneySuperMarket",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Compare the Market",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "GoCompare",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MoneySavingExpert",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Empower",
+      "aliases": ["personal capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monarch Money",
+      "aliases": ["monarch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oportun",
+      "aliases": ["digit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brigit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Self Financial",
+      "aliases": ["self"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bluevine",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Emburse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "SAP Concur",
+      "aliases": ["concur"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zilch",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Synchrony",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bread Financial",
+      "aliases": ["bread"],
+      "tier": "edge"
+    },
+    {
+      "display": "GreenSky",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kiva",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Indiegogo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Patreon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Crowdcube",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Seedrs",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wefunder",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Republic",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Masterworks",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yieldstreet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fundrise",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Root",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hippo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Oscar Health",
+      "aliases": ["oscar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Policygenius",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "wefox",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Marshmallow",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cybersource",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "2Checkout",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Barclaycard",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "takepayments",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dojo",
+      "aliases": ["paymentsense"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tikkie",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Monobank",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tinkoff",
+      "aliases": ["t-bank"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mir",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kaspi",
+      "aliases": ["kaspi.kz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Papara",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "iyzico",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "eSewa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Khalti",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "bKash",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nagad",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Easypaisa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "JazzCash",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "smallcase",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "INDmoney",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Angel One",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "MTN MoMo",
+      "aliases": ["mtn mobile money", "mtn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Orange Money",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "TymeBank",
+      "aliases": ["tyme"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suica",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "KakaoBank",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ZaloPay",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "TrueMoney",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "PayLah",
+      "aliases": ["dbs paylah"],
+      "tier": "edge"
+    },
+    {
+      "display": "Creditas",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nequi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yape",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bitso",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stake",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Copilot",
+      "aliases": ["copilot money"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diem",
+      "aliases": ["libra"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dankort",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nets",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bambora",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Multibanco",
+      "aliases": ["mb way", "sibs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cartes Bancaires",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Marcus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Flooz",
+      "aliases": ["flooz.com"],
+      "tier": "fattail",
+      "fact": "Whoopi Goldberg was the face of this online currency, which folded in 2001."
+    }
+  ],
+  "tail": [
+    "Beenz",
+    "DigiCash",
+    "CyberCash",
+    "Mondex",
+    "Confinity",
+    "X.com",
+    "BillPoint",
+    "e-gold|egold",
+    "Liberty Reserve",
+    "Paymo",
+    "Isis Wallet|softcard",
+    "Simple",
+    "Moven",
+    "Bó",
+    "Mettle",
+    "Kroo",
+    "Monument",
+    "Allica",
+    "Till",
+    "FamPay|fam",
+    "Jupiter",
+    "Fi Money",
+    "Niyo",
+    "Open",
+    "KreditBee",
+    "MoneyTap",
+    "ZestMoney",
+    "Lendingkart",
+    "Capital Float",
+    "Liquiloans",
+    "Perfios",
+    "Setu",
+    "Juspay",
+    "Instamojo",
+    "Zaakpay",
+    "Innoviti",
+    "Mswipe",
+    "Ezetap",
+    "Paynearme",
+    "OnePay",
+    "HitPay",
+    "PhotonPay",
+    "XTransfer",
+    "PingPong",
+    "Paystand",
+    "Payrix",
+    "Stax",
+    "Helcim",
+    "Dejavoo",
+    "PAX",
+    "Sunmi",
+    "Adflex",
+    "Modulr",
+    "ClearBank|clear bank",
+    "Banking Circle",
+    "Form3",
+    "Volt",
+    "Ecospend",
+    "Vyne",
+    "Banked",
+    "Kevin",
+    "Enable Banking",
+    "Salt Edge",
+    "Nordigen",
+    "Belvo",
+    "Pluggy",
+    "Prometeo",
+    "Mono",
+    "Okra",
+    "Stitch",
+    "Ozow",
+    "Yoco",
+    "iKhokha",
+    "Peach Payments",
+    "DPO|dpo group",
+    "Cellulant",
+    "MFS Africa|onafriq",
+    "Kuda",
+    "PalmPay|palm pay",
+    "Carbon",
+    "FairMoney|fair money",
+    "Branch",
+    "Tala",
+    "JUMO",
+    "Lipa Later",
+    "Wave Mobile",
+    "Telr",
+    "PayTabs|pay tabs",
+    "HyperPay",
+    "MyFatoorah",
+    "Network International",
+    "Geidea",
+    "Foodics",
+    "Lean",
+    "Ziina",
+    "Sarwa",
+    "Baraka",
+    "StashAway",
+    "Syfe",
+    "Endowus",
+    "Aspire",
+    "Volopay",
+    "Xendit",
+    "Midtrans",
+    "2C2P",
+    "Omise|opn",
+    "iPay88",
+    "Boost",
+    "Touch 'n Go|touch n go",
+    "LinkAja",
+    "ShopeePay",
+    "Coins.ph",
+    "YouTrip",
+    "Instapay",
+    "Liquid Pay",
+    "Judo Bank",
+    "Up",
+    "Volt Bank",
+    "Xinja",
+    "86 400",
+    "Tyro",
+    "Zeller",
+    "Latitude",
+    "Humm",
+    "Windcave",
+    "Moneris",
+    "Nuapay",
+    "Sofort",
+    "giropay",
+    "Lyf",
+    "Twisto",
+    "myPOS",
+    "Yandex Pay",
+    "YooMoney",
+    "WebMoney",
+    "Payeer",
+    "Perfect Money",
+    "Interswitch",
+    "dLocal|d local",
+    "EBANX",
+    "Ualá|uala",
+    "Clip",
+    "Konfio",
+    "Inter|banco inter",
+    "C6 Bank|c6",
+    "Neon",
+    "PicPay|pic pay",
+    "Naver Pay",
+    "Merpay",
+    "PayNow",
+    "MobiKwik|mobi kwik",
+    "Cashfree",
+    "Billdesk|bill desk",
+    "CCAvenue",
+    "Lakala",
+    "LianLian|lian lian",
+    "MYbank",
+    "Qudian",
+    "STC Pay",
+    "Fawry",
+    "Payfort",
+    "Girocard",
+    "BPAY",
+    "Aspiration",
+    "Step",
+    "Chip",
+    "Cleo",
+    "Snoop",
+    "Emma",
+    "OnDeck|on deck",
+    "Avant",
+    "Best Egg",
+    "Tandem",
+    "Zego",
+    "Lunar",
+    "Vivid",
+    "Anchorage",
+    "Galileo",
+    "Lithic",
+    "Unit",
+    "Synapse",
+    "Column",
+    "Treasury Prime",
+    "Solaris|solarisbank",
+    "Railsr|railsbank",
+    "Thought Machine",
+    "Mambu",
+    "Elavon",
+    "Paymentech|Chase Paymentech|chase pay",
+    "BlueSnap",
+    "Nuvei",
+    "Melio",
+    "Tipalti",
+    "AvidXchange",
+    "Soldo",
+    "Spendesk",
+    "Payhawk",
+    "Divvy",
+    "Envestnet",
+    "Yodlee",
+    "MX",
+    "Yapily",
+    "Finicity",
+    "Token.io",
+    "Modern Treasury",
+    "Dwolla",
+    "Payload",
+    "Payit",
+    "Thunes",
+    "Nium",
+    "TerraPay",
+    "Ria",
+    "Azimo",
+    "CurrencyFair",
+    "OFX",
+    "TransferGo",
+    "Paysend",
+    "Taptap Send",
+    "Instarem",
+    "Flywire",
+    "Blackhawk",
+    "InComm",
+    "NetSpend",
+    "Payactiv",
+    "DailyPay",
+    "Wagestream",
+    "Splitit",
+    "Laybuy",
+    "Openpay",
+    "Scalapay",
+    "Alma",
+    "Billie",
+    "Mondu",
+    "Hokodo",
+    "Kueski",
+    "Addi",
+    "Atome",
+    "Kredivo",
+    "Akulaku",
+    "Simpl",
+    "LazyPay",
+    "Slice",
+    "DriveWealth",
+    "Apex Fintech Solutions|apex clearing|apex",
+    "CommSec",
+    "Superhero",
+    "Blockstream",
+    "CoinDesk",
+    "Exodus",
+    "Luno",
+    "VALR",
+    "WazirX",
+    "CoinDCX",
+    "CoinSwitch",
+    "Bitkub",
+    "Coincheck",
+    "PredictIt",
+    "TotallyMoney",
+    "Monevo",
+    "Simplifi",
+    "Albert",
+    "Possible Finance",
+    "Oxygen",
+    "Novo",
+    "Lili",
+    "Relay",
+    "North One",
+    "Meow",
+    "Rho",
+    "Airbase",
+    "Teampay",
+    "Sunbit",
+    "Perpay",
+    "Katapult",
+    "Lendio",
+    "Fundbox",
+    "Roofstock",
+    "Arrived|arrived homes",
+    "Cadre",
+    "PeerStreet",
+    "Metromile",
+    "Cuvva",
+    "Getsafe",
+    "Ethos",
+    "Ladder",
+    "Next Insurance",
+    "Newfront",
+    "Payflow",
+    "EVO Payments|evo",
+    "Trust Payments",
+    "Teya",
+    "Tyl",
+    "Redsys",
+    "Postepay",
+    "Hype",
+    "Bnext",
+    "imagin|imaginbank",
+    "Openbank",
+    "Knab",
+    "Przelewy24|p24",
+    "Payme",
+    "Troy",
+    "SadaPay",
+    "NayaPay",
+    "Raast",
+    "Airtel Money|airtel payments bank|airtel",
+    "Jio Financial|jiopay|jio",
+    "Navi",
+    "Kuvera",
+    "ET Money",
+    "BankBazaar",
+    "Paisabazaar",
+    "Money View",
+    "Fibe|earlysalary",
+    "EcoCash",
+    "SnapScan",
+    "Zapper",
+    "Paga",
+    "Remita",
+    "Nomba",
+    "Kora",
+    "Fincra",
+    "Yellow Card",
+    "NALA",
+    "LemFi",
+    "Bitnob",
+    "PiggyVest",
+    "Cowrywise",
+    "Bamboo",
+    "Risevest",
+    "Renmoney",
+    "Djamo",
+    "Telebirr",
+    "Chapa",
+    "Daviplata",
+    "Plin",
+    "Naranja X",
+    "Lemon Cash",
+    "Ripio",
+    "Will Bank",
+    "Stori",
+    "Klar",
+    "Albo",
+    "CoDi",
+    "PASMO",
+    "d Barai|d payment",
+    "au PAY",
+    "freee",
+    "Money Forward",
+    "K bank",
+    "Banksalad",
+    "Viettel Money",
+    "VNPay",
+    "Rabbit LINE Pay",
+    "Singlife",
+    "Trust Bank",
+    "Mox|mox bank",
+    "ZA Bank",
+    "livi|livi bank",
+    "WeLab",
+    "Swissquote",
+    "Avaloq",
+    "Murex",
+    "Calypso",
+    "Adenza",
+    "SS&C",
+    "SimCorp",
+    "Charles River",
+    "Tradeweb",
+    "MarketAxess",
+    "Virtu",
+    "OpenFin",
+    "Kensho",
+    "Dataminr",
+    "AlphaSense",
+    "Koyfin",
+    "Addepar",
+    "Orion|orion advisor",
+    "iCapital",
+    "nCino",
+    "Q2",
+    "Alkami",
+    "Blend",
+    "Backbase",
+    "10x Banking|10x",
+    "Pismo",
+    "Zeta",
+    "M2P",
+    "Highnote",
+    "Moov",
+    "Finix",
+    "Spreedly",
+    "Primer",
+    "Forter",
+    "Riskified",
+    "Signifyd",
+    "Sift",
+    "Feedzai",
+    "ComplyAdvantage",
+    "Onfido",
+    "Jumio",
+    "Socure",
+    "Alloy",
+    "Trulioo",
+    "Sardine",
+    "Unit21",
+    "Elliptic",
+    "TRM Labs|trm",
+    "BitGo",
+    "Copper",
+    "Ondo|ondo finance",
+    "Securitize",
+    "Maple Finance",
+    "MakerDAO|sky protocol",
+    "dYdX",
+    "Hyperliquid",
+    "Wirex",
+    "BVNK",
+    "Zero Hash",
+    "Taxfix",
+    "TaxAct",
+    "H&R Block",
+    "FreeAgent",
+    "QuickFile",
+    "Zoho Books|zoho",
+    "Dext|receipt bank",
+    "Zuora",
+    "Chargebee",
+    "Recurly",
+    "Avalara",
+    "Anaplan",
+    "BlackLine",
+    "Trovata",
+    "Kyriba",
+    "Remote",
+    "Papaya Global|papaya",
+    "Oyster",
+    "Paychex",
+    "ADP",
+    "Paylocity",
+    "Paycom",
+    "Justworks",
+    "Compound Finance|compound",
+    "Symphony Communication|symphony"
+  ],
+  "ambiguous": [],
+  "notes": "Proxy: users, volume and press fame. Fat Tail fact: https://www.mentalfloss.com/article/517911/bitcoin-rise-and-fall-flooz-e-currency and https://en.wikipedia.org/wiki/Flooz.com . National payment systems run as brands are accepted. NEAR_NEIGHBOURS warnings are distinct real firms; exact text wins."
+}

@@ -1,0 +1,1185 @@
+{
+  "id": "forex-term",
+  "slot": 4,
+  "text": "Name a term from currency trading.",
+  "label": "Forex term",
+  "category": "Currencies",
+  "scope": "Forex words: quotes, orders, risk, policy, strategy and pair nicknames. Not currency names.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 90,
+  "strip": {
+    "prefix": ["forex", "fx"],
+    "suffix": ["forex", "fx"]
+  },
+  "sources": [
+    "https://www.babypips.com/forexpedia/yard",
+    "https://www.myfxbook.com/education/currency-pairrsquos-nicknames",
+    "https://www.ig.com/en/trading-strategies/deconstructing-trading-slang-41051-171129"
+  ],
+  "answers": [
+    {
+      "display": "Pip",
+      "aliases": ["pips", "percentage in point"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Spread",
+      "aliases": [
+        "bid ask spread",
+        "bid-offer spread",
+        "pip spread",
+        "fixed spread",
+        "variable spread",
+        "tight spread",
+        "bid ask"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Lot",
+      "aliases": ["lots", "lot size", "standard lot"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Leverage",
+      "aliases": ["leveraged", "gearing"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Currency pair",
+      "aliases": ["pair", "pairs", "currency pairs", "forex pair"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Margin",
+      "aliases": ["used margin", "margin requirement", "free margin"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Exchange rate",
+      "aliases": ["rate", "fx rate", "currency rate", "rates", "foreign exchange rate"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Long",
+      "aliases": ["going long", "buy", "buy long", "long position"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Short",
+      "aliases": ["going short", "sell", "short position", "short selling", "shorting"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Carry trade",
+      "aliases": ["carry", "positive carry"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cable",
+      "aliases": ["gbp usd", "gbpusd", "pound dollar"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Hedge",
+      "aliases": ["hedging", "hedged"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Swap",
+      "aliases": [
+        "swaps",
+        "rollover",
+        "swap rate",
+        "overnight fee",
+        "swap fee",
+        "rollover rate",
+        "swap points",
+        "swap free",
+        "triple swap"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Foreign exchange",
+      "aliases": [
+        "forex",
+        "fx",
+        "currency exchange",
+        "forex market",
+        "currency trading",
+        "fx market",
+        "exchange",
+        "exchange market"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bid",
+      "aliases": ["bid price"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ask",
+      "aliases": ["offer", "ask price", "offer price"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Base currency",
+      "aliases": ["base"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quote currency",
+      "aliases": ["counter currency", "quote", "term currency"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Major pair",
+      "aliases": ["majors", "major", "major currency pair", "major pairs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Minor pair",
+      "aliases": ["minors", "minor", "minor pairs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Exotic pair",
+      "aliases": ["exotics", "exotic", "exotic currency", "exotic pairs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cross rate",
+      "aliases": ["cross", "crosses", "cross pair", "cross currency pair", "cross currency"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Micro lot",
+      "aliases": ["micro", "microlot"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mini lot",
+      "aliases": ["mini", "minilot"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pipette",
+      "aliases": ["pipet", "pipettes", "fractional pip", "point", "points"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Stop loss",
+      "aliases": ["stop", "sl", "stop order", "stoploss"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Take profit",
+      "aliases": ["tp", "profit target", "take-profit order"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Limit order",
+      "aliases": ["limit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Market order",
+      "aliases": ["market"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Margin call",
+      "aliases": ["margin called"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pending order",
+      "aliases": ["buy stop", "sell stop", "buy limit", "sell limit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trailing stop",
+      "tier": "offindex"
+    },
+    {
+      "display": "Slippage",
+      "aliases": ["slip"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Liquidity",
+      "aliases": ["liquid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Volatility",
+      "aliases": ["volatile", "vol"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Broker",
+      "aliases": ["forex broker", "fx broker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spot",
+      "aliases": ["spot market", "spot rate", "spot price", "spot trade", "spot forex"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Forward",
+      "aliases": ["forwards", "forward contract", "fx forward", "forward rate", "outright forward", "outright"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Futures",
+      "aliases": ["currency futures", "fx futures"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Option",
+      "aliases": ["fx option", "currency option", "options"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Interest rate differential",
+      "aliases": ["interest rate", "interest rate difference", "rate differential", "interest rates", "interest"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Central bank",
+      "aliases": [
+        "central banks",
+        "fed",
+        "federal reserve",
+        "bank of england",
+        "boe",
+        "bank of japan",
+        "boj",
+        "ecb",
+        "european central bank"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Intervention",
+      "aliases": ["currency intervention", "central bank intervention"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Devaluation",
+      "aliases": ["devalue", "devalued"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Depreciation",
+      "aliases": ["depreciate", "weaken", "weak currency"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Appreciation",
+      "aliases": ["appreciate", "strengthen", "strong currency"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Peg",
+      "aliases": ["currency peg", "pegged", "fixed exchange rate", "fixed rate", "pegging", "fixed"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Floating exchange rate",
+      "aliases": ["float", "floating", "free float", "floating rate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Loonie",
+      "aliases": ["the funds", "funds", "usdcad", "usd cad", "dollar cad"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aussie",
+      "aliases": ["audusd", "aud usd", "aussie dollar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kiwi",
+      "aliases": ["nzdusd", "nzd usd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fiber",
+      "aliases": ["eurusd", "eur usd", "fibre"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Swissie",
+      "aliases": ["swissy", "usdchf", "usd chf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Greenback",
+      "aliases": ["buck"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dollar index",
+      "aliases": ["dxy", "us dollar index", "usdx", "usd index"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Safe haven",
+      "aliases": ["haven", "safe haven currency"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reserve currency",
+      "aliases": ["reserves", "foreign reserves", "foreign exchange reserves", "fx reserves", "currency reserves"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Scalping",
+      "aliases": ["scalp", "scalper"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Day trading",
+      "aliases": ["day trader", "intraday"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Swing trading",
+      "aliases": ["swing trader", "swing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Breakout",
+      "aliases": ["breakouts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Support",
+      "aliases": ["support level"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Resistance",
+      "aliases": ["resistance level"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trend",
+      "aliases": ["trend line", "trendline", "uptrend", "downtrend"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Technical analysis",
+      "aliases": ["technicals", "chart", "charts", "indicator", "indicators"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Non-farm payrolls",
+      "aliases": ["nfp", "nonfarm payrolls", "payrolls", "non farm payroll"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bull",
+      "aliases": ["bullish", "bull market", "bulls"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bear",
+      "aliases": ["bearish", "bear market", "bears"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MetaTrader",
+      "aliases": ["mt4", "mt5", "metatrader 4", "metatrader 5"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Risk-reward ratio",
+      "aliases": ["risk reward", "rr", "risk to reward", "r:r", "risk/reward"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Position",
+      "aliases": ["open position", "open trade"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Inflation",
+      "aliases": ["cpi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Demo account",
+      "aliases": ["demo", "paper trading"],
+      "tier": "offindex"
+    },
+    {
+      "display": "London session",
+      "aliases": ["london", "european session", "london open"],
+      "tier": "offindex"
+    },
+    {
+      "display": "New York session",
+      "aliases": ["new york", "us session", "new york open", "ny session"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Asian session",
+      "aliases": ["asia session", "tokyo session", "tokyo", "sydney session", "sydney"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Candlestick",
+      "aliases": ["candlesticks", "candle", "candles"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fundamental analysis",
+      "aliases": ["fundamentals", "fundamental"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fibonacci retracement",
+      "aliases": ["fibonacci", "fib"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Moving average",
+      "aliases": ["ma", "ema", "sma"],
+      "tier": "offindex"
+    },
+    {
+      "display": "RSI",
+      "aliases": ["relative strength index"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Commission",
+      "aliases": ["commissions", "fee", "fees"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gold",
+      "aliases": ["xauusd", "xau usd"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Risk on",
+      "aliases": ["risk-on"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Risk off",
+      "aliases": ["risk-off"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Currency",
+      "aliases": ["currencies"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Risk management",
+      "aliases": ["risk", "1% rule", "manage risk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trader",
+      "aliases": ["currency trader", "trading", "speculator", "speculation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arbitrage",
+      "aliases": ["arb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hawkish",
+      "aliases": ["hawk"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Dovish",
+      "aliases": ["dove"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Position size",
+      "aliases": ["position sizing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Equity",
+      "aliases": ["account equity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Balance",
+      "aliases": ["account balance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Conversion",
+      "aliases": ["currency conversion", "convert", "currency converter", "conversion rate"],
+      "tier": "edge"
+    },
+    {
+      "display": "Black Wednesday",
+      "aliases": ["soros", "breaking the bank of england"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nano lot",
+      "aliases": ["nano"],
+      "tier": "edge"
+    },
+    {
+      "display": "Carry unwind",
+      "aliases": ["unwind", "carry trade unwind"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pip value",
+      "aliases": ["value of a pip"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tick",
+      "aliases": ["tick size"],
+      "tier": "edge"
+    },
+    {
+      "display": "Requote",
+      "aliases": ["requotes", "re-quote"],
+      "tier": "edge"
+    },
+    {
+      "display": "Drawdown",
+      "aliases": ["max drawdown"],
+      "tier": "edge"
+    },
+    {
+      "display": "Margin level",
+      "tier": "edge"
+    },
+    {
+      "display": "Stop out",
+      "aliases": ["stop out level", "stopout", "liquidation", "liquidated"],
+      "tier": "edge"
+    },
+    {
+      "display": "ECN broker",
+      "aliases": ["ecn", "electronic communication network"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market maker",
+      "aliases": ["dealing desk", "mm", "market makers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Liquidity provider",
+      "aliases": ["lp", "liquidity pool"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mid-market rate",
+      "aliases": ["mid market", "mid", "mid rate", "mid price"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dollarisation",
+      "aliases": ["dollarization"],
+      "tier": "edge"
+    },
+    {
+      "display": "Capital controls",
+      "aliases": ["capital control", "exchange controls", "currency controls", "exchange control"],
+      "tier": "edge"
+    },
+    {
+      "display": "Currency war",
+      "aliases": ["currency wars", "competitive devaluation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Purchasing power parity",
+      "aliases": ["ppp", "big mac index", "purchasing power"],
+      "tier": "edge"
+    },
+    {
+      "display": "Balance of payments",
+      "aliases": ["trade balance", "current account", "trade deficit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Settlement",
+      "aliases": ["value date", "t+2", "t2", "settlement date", "delivery date"],
+      "tier": "edge"
+    },
+    {
+      "display": "Big figure",
+      "aliases": ["handle", "the figure", "big fig"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yuppy",
+      "aliases": ["eurjpy", "eur jpy", "euppy", "euro yen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Guppy",
+      "aliases": ["the beast", "beast", "dragon", "gbpjpy", "gbp jpy", "geppy", "pound yen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chunnel",
+      "aliases": ["eurgbp", "eur gbp", "euro pound"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ninja",
+      "aliases": ["usdjpy", "usd jpy", "gopher", "dollar yen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mrs Watanabe",
+      "aliases": ["watanabe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commodity currency",
+      "aliases": ["commodity currencies", "commodity pairs", "comdoll", "comdolls"],
+      "tier": "edge"
+    },
+    {
+      "display": "Petrodollar",
+      "aliases": ["petrodollars", "petrocurrency"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eurodollar",
+      "aliases": ["eurodollars"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hard currency",
+      "aliases": ["hard currencies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Soft currency",
+      "aliases": ["soft currencies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hot money",
+      "tier": "edge"
+    },
+    {
+      "display": "G10",
+      "aliases": ["g10 currencies", "g10 currency"],
+      "tier": "edge"
+    },
+    {
+      "display": "Direct quote",
+      "aliases": ["direct quotation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indirect quote",
+      "aliases": ["indirect quotation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Session overlap",
+      "aliases": ["overlap", "london new york overlap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expert advisor",
+      "aliases": ["ea", "forex robot", "robot", "trading bot", "bot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Copy trading",
+      "aliases": ["social trading", "signal", "signals", "forex signals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prop firm",
+      "aliases": ["funded account", "prop trading", "funded trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Economic calendar",
+      "aliases": ["news trading", "news", "economic data"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smart money concepts",
+      "aliases": ["smc", "ict", "smart money"],
+      "tier": "edge"
+    },
+    {
+      "display": "Consolidation",
+      "aliases": ["consolidate", "range", "ranging", "range bound"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pullback",
+      "aliases": ["retracement", "correction"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reversal",
+      "tier": "edge"
+    },
+    {
+      "display": "Gap",
+      "aliases": ["weekend gap"],
+      "tier": "edge"
+    },
+    {
+      "display": "Session",
+      "aliases": ["trading session", "market hours", "market session"],
+      "tier": "edge"
+    },
+    {
+      "display": "Break-even",
+      "aliases": ["breakeven", "be"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quantitative easing",
+      "aliases": ["qe"],
+      "tier": "edge"
+    },
+    {
+      "display": "Monetary policy",
+      "aliases": ["fomc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flash crash",
+      "aliases": ["sterling flash crash", "swiss franc flash crash"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plaza Accord",
+      "aliases": ["plaza"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bretton Woods",
+      "aliases": ["bretton woods system"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gold standard",
+      "tier": "edge"
+    },
+    {
+      "display": "Profit and loss",
+      "aliases": ["pnl", "p&l", "profit", "loss", "p/l"],
+      "tier": "edge"
+    },
+    {
+      "display": "MACD",
+      "tier": "edge"
+    },
+    {
+      "display": "Bollinger Bands",
+      "aliases": ["bollinger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Retail trader",
+      "aliases": ["retail"],
+      "tier": "edge"
+    },
+    {
+      "display": "CFD",
+      "aliases": ["contract for difference", "contracts for difference"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spread betting",
+      "aliases": ["spread bet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Entry",
+      "aliases": ["entry point", "entry price"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exit",
+      "aliases": ["exit point", "exit price"],
+      "tier": "edge"
+    },
+    {
+      "display": "GDP",
+      "aliases": ["gross domestic product"],
+      "tier": "edge"
+    },
+    {
+      "display": "Currency risk",
+      "aliases": ["exchange rate risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paid",
+      "tier": "edge"
+    },
+    {
+      "display": "Overvalued",
+      "aliases": ["overvaluation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Undervalued",
+      "aliases": ["undervaluation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Double bottom",
+      "tier": "edge"
+    },
+    {
+      "display": "Double top",
+      "tier": "edge"
+    },
+    {
+      "display": "Round number",
+      "aliases": ["round numbers", "psychological level", "big round number"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tapering",
+      "aliases": ["taper tantrum"],
+      "tier": "edge"
+    },
+    {
+      "display": "Black market rate",
+      "aliases": ["parallel rate", "blue dollar", "parallel market", "black market"],
+      "tier": "edge"
+    },
+    {
+      "display": "Martingale",
+      "tier": "edge"
+    },
+    {
+      "display": "Currency crisis",
+      "aliases": ["asian financial crisis", "tequila crisis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Currency strength meter",
+      "aliases": ["currency strength", "strength meter"],
+      "tier": "edge"
+    },
+    {
+      "display": "Price action",
+      "aliases": ["price", "priceaction"],
+      "tier": "edge"
+    },
+    {
+      "display": "Order",
+      "aliases": ["orders"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chart pattern",
+      "aliases": ["chart patterns", "head and shoulders", "triangle", "flag"],
+      "tier": "edge"
+    },
+    {
+      "display": "Time frame",
+      "aliases": ["timeframe", "timeframes", "daily", "h4", "h1"],
+      "tier": "edge"
+    },
+    {
+      "display": "High",
+      "aliases": ["swing high", "higher high"],
+      "tier": "edge"
+    },
+    {
+      "display": "Low",
+      "aliases": ["swing low", "lower low"],
+      "tier": "edge"
+    },
+    {
+      "display": "Volume",
+      "aliases": ["tick volume"],
+      "tier": "edge"
+    },
+    {
+      "display": "Momentum",
+      "tier": "edge"
+    },
+    {
+      "display": "Backtesting",
+      "aliases": ["backtest"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trading plan",
+      "aliases": ["strategy", "trading strategy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Overtrading",
+      "aliases": ["revenge trading", "overtrade"],
+      "tier": "edge"
+    },
+    {
+      "display": "FOMO",
+      "aliases": ["fear of missing out"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trading psychology",
+      "aliases": ["psychology"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trade war",
+      "aliases": ["tariffs", "tariff"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperinflation",
+      "tier": "edge"
+    },
+    {
+      "display": "Recession",
+      "tier": "edge"
+    },
+    {
+      "display": "Bureau de change",
+      "aliases": ["currency exchange office", "travel money"],
+      "tier": "edge"
+    },
+    {
+      "display": "Basis point",
+      "aliases": ["basis points", "bps"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yield",
+      "aliases": ["bond yield", "bond yields"],
+      "tier": "edge"
+    },
+    {
+      "display": "Supply and demand",
+      "aliases": ["supply and demand zone"],
+      "tier": "edge"
+    },
+    {
+      "display": "Position trading",
+      "aliases": ["position trader"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yard",
+      "aliases": ["yards", "a yard"],
+      "tier": "fattail",
+      "fact": "Ask a currency dealer for a yard and you get a billion: the word comes from milliard."
+    },
+    {
+      "display": "Vostro account",
+      "aliases": ["vostro"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Nostro account",
+      "aliases": ["nostro"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Settlement risk",
+      "aliases": ["herstatt risk", "herstatt"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Cross-currency swap",
+      "aliases": ["cross currency basis swap", "currency swap", "cross currency basis", "ccs"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "FX swap",
+      "aliases": ["foreign exchange swap"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Non-deliverable forward",
+      "aliases": ["ndf", "ndfs"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "STP broker",
+      "aliases": ["stp", "straight through processing", "no dealing desk", "ndd"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Crawling peg",
+      "aliases": ["crawling"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Interest rate parity",
+      "aliases": [
+        "covered interest parity",
+        "covered interest rate parity",
+        "irp",
+        "cip",
+        "uncovered interest rate parity",
+        "uncovered interest parity"
+      ],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Funding currency",
+      "aliases": ["funding currencies"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Dirty float",
+      "aliases": ["managed float", "managed floating"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Triangular arbitrage",
+      "aliases": ["tri arb", "triangle arbitrage"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Swap line",
+      "aliases": ["swap lines", "central bank swap line"],
+      "tier": "darkpool"
+    },
+    {
+      "display": "Interbank market",
+      "aliases": ["interbank", "interbank rate"],
+      "tier": "darkpool"
+    }
+  ],
+  "tail": [
+    "Swiss franc shock|snb shock|franc unpegging|frankenshock|swiss shock",
+    "Louvre Accord|louvre",
+    "ISO code|currency code|iso 4217|currency codes",
+    "Currency board|currency boards",
+    "Triennial survey|bis survey|bis triennial survey",
+    "CLS|cls bank|continuous linked settlement",
+    "Forward points|fwd points",
+    "Fixing|the fix|london fix|wm reuters|wmr|4pm fix|wmr fix",
+    "Liquidity sweep|liquidity grab|stop hunt|stop hunting",
+    "Order block|order blocks",
+    "Fair value gap|fvg",
+    "Barrier option|knock-out|knock-in|knock out option",
+    "Risk reversal|risk reversals",
+    "Volatility smile|smile|vol smile",
+    "Vanna-volga|vanna volga",
+    "Garman-Kohlhagen|garman kohlhagen|garman kohlhagen model",
+    "Quanto",
+    "Target redemption forward|tarf|tarn",
+    "Participating forward",
+    "Window forward|time option forward",
+    "Overnight swap|overnight|o/n",
+    "Tom-next|tomorrow next|tom next|t/n|tomnext",
+    "Spot-next|spot next|s/n",
+    "Broken date|odd date",
+    "IMM date|imm dates|imm",
+    "European terms",
+    "American terms",
+    "Last look",
+    "Voice broker|voice broking|voice trading",
+    "Prime broker|prime brokerage|pb",
+    "Margin closeout|negative balance protection",
+    "Cross margin",
+    "Isolated margin",
+    "Mine",
+    "Yours",
+    "Given",
+    "Square|flat|squared|square position|flat position",
+    "Net open position|nop|open exposure|exposure",
+    "Translation exposure|translation risk",
+    "Transaction exposure|transaction risk",
+    "Economic exposure",
+    "Proxy hedge|proxy hedging|cross hedge",
+    "Netting|bilateral netting",
+    "Real effective exchange rate|reer|effective exchange rate|neer|trade-weighted index|trade weighted",
+    "Revaluation|revalue",
+    "Redenomination|redenominate",
+    "Impossible trinity|trilemma|mundell-fleming|mundell fleming trilemma|trillemma",
+    "Marshall-Lerner condition|marshall lerner|j curve|j-curve",
+    "Dollar smile|dollar smile theory",
+    "Dutch disease",
+    "Sterilised intervention|sterilized intervention|sterilisation|sterilization|sterilised|sterilized",
+    "Jawboning|verbal intervention|open mouth operations",
+    "Convertibility|convertible currency|convertible|fully convertible",
+    "Offshore yuan|cnh|dim sum",
+    "Onshore yuan|cny|onshore",
+    "Yuan fixing|daily fixing|pboc fix|reference rate",
+    "Exchange rate mechanism|erm|erm ii|snake in the tunnel|currency snake",
+    "Special drawing rights|sdr|sdrs",
+    "Optimal currency area|currency union|monetary union|optimum currency area",
+    "Smithsonian Agreement|smithsonian",
+    "Nixon shock",
+    "Speculative attack",
+    "Stokkie|stocky",
+    "Nokkie|nokie",
+    "Scandies|scandis",
+    "Barnie",
+    "Betty",
+    "Super majors|supermajor",
+    "EBS|electronic broking services",
+    "Reuters Matching|refinitiv matching|reuters dealing",
+    "Aggregator|liquidity aggregator|smart order routing",
+    "Swap curve|cross currency curve",
+    "Commitment of Traders|cot|cot report",
+    "Currency correlation|correlation",
+    "Currency basket|basket",
+    "Currency overlay|overlay",
+    "Managed account|pamm|mam|pamm account",
+    "Hedging account|netting account",
+    "Islamic account|halal account",
+    "Cent account|micro account|mini account|standard account",
+    "Fat finger|fat finger error",
+    "Asian range|judas swing|asian range breakout",
+    "Kill zone|killzone|killzones",
+    "Option expiry|ny cut|new york cut|10am cut",
+    "Fixing scandal|forex scandal|the cartel",
+    "Weekend risk|gap risk",
+    "Grid trading|grid",
+    "Ichimoku|ichimoku cloud",
+    "Pivot point|pivot points|pivot",
+    "Whipsaw|whipsawed",
+    "Fakeout|false breakout|fakeouts",
+    "Divergence",
+    "Elliott wave|elliott waves",
+    "OCO order|oco|one cancels the other",
+    "GTC order|gtc|good till cancelled",
+    "If-done order|if done",
+    "Pyramiding",
+    "Trading journal|journal",
+    "Remittance|remittances",
+    "Fair value",
+    "Win rate|win ratio",
+    "Expectancy",
+    "Equity curve",
+    "Order flow"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by presence in broker glossaries. Pairs score only through their dealer nickname, with the code as an alias. Fat tail sources: https://www.babypips.com/forexpedia/yard and https://nasdaq.com/glossary/y/yard Near neighbours in the check are all real, separate names. The Edge tier may run slightly over its band because plain words stay out of the Dark Pool."
+}

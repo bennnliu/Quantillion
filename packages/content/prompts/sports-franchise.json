@@ -1,0 +1,696 @@
+{
+  "id": "sports-franchise",
+  "slot": 1,
+  "text": "Name a team in the NBA, NFL, MLB or NHL.",
+  "label": "US sports team",
+  "category": "Sport",
+  "scope": "A current team in the NBA, NFL, MLB or NHL. The nickname or the full name counts.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 124,
+  "strip": {
+    "prefix": [],
+    "suffix": []
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Major_North_American_professional_sports_teams",
+    "https://en.wikipedia.org/wiki/Utah_Mammoth",
+    "https://frontofficesports.com/article/sorry-sacramento-your-mlb-team-will-only-be-known-as-the-athletics/"
+  ],
+  "answers": [
+    {
+      "display": "Boston Celtics",
+      "aliases": ["Celtics"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Chicago Bulls",
+      "aliases": ["Bulls"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Golden State Warriors",
+      "aliases": ["Warriors", "dubs", "gsw", "golden state"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Los Angeles Lakers",
+      "aliases": ["Lakers", "la Lakers", "lal"],
+      "tier": "consensus"
+    },
+    {
+      "display": "New York Knicks",
+      "aliases": ["Knicks", "knickerbockers", "ny knicks"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Dallas Cowboys",
+      "aliases": ["Cowboys"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Green Bay Packers",
+      "aliases": ["Packers", "green bay", "gb packers"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Kansas City Chiefs",
+      "aliases": ["Chiefs", "kc chiefs"],
+      "tier": "consensus"
+    },
+    {
+      "display": "New England Patriots",
+      "aliases": ["Patriots", "pats", "new england", "ne patriots"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Boston Red Sox",
+      "aliases": ["Red Sox", "redsox", "bosox"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Los Angeles Dodgers",
+      "aliases": ["Dodgers", "la Dodgers", "brooklyn dodgers"],
+      "tier": "consensus"
+    },
+    {
+      "display": "New York Yankees",
+      "aliases": ["Yankees", "yanks", "ny yankees"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cleveland Cavaliers",
+      "aliases": ["Cavaliers", "cavs", "cleveland cavs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dallas Mavericks",
+      "aliases": ["Mavericks", "mavs", "dallas mavs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Miami Heat",
+      "aliases": ["Heat"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Philadelphia 76ers",
+      "aliases": [
+        "76ers",
+        "sixers",
+        "seventy sixers",
+        "seventy-sixers",
+        "philadelphia sixers",
+        "philly 76ers",
+        "philly sixers"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "San Antonio Spurs",
+      "aliases": ["Spurs", "san antonio"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Toronto Raptors",
+      "aliases": ["Raptors", "raps", "toronto raps"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buffalo Bills",
+      "aliases": ["Bills"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chicago Bears",
+      "aliases": ["Bears"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Denver Broncos",
+      "aliases": ["Broncos"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Detroit Lions",
+      "aliases": ["Lions"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Las Vegas Raiders",
+      "aliases": ["Raiders", "oakland raiders", "los angeles raiders", "lv raiders", "vegas raiders"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Los Angeles Rams",
+      "aliases": ["Rams", "la Rams", "st louis rams"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Miami Dolphins",
+      "aliases": ["Dolphins"],
+      "tier": "offindex"
+    },
+    {
+      "display": "New York Giants",
+      "aliases": ["ny giants"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Philadelphia Eagles",
+      "aliases": ["Eagles", "philly eagles"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pittsburgh Steelers",
+      "aliases": ["Steelers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "San Francisco 49ers",
+      "aliases": ["49ers", "niners", "forty niners", "forty-niners", "sf 49ers", "san fran 49ers", "forty nine ers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Seattle Seahawks",
+      "aliases": ["Seahawks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chicago Cubs",
+      "aliases": ["Cubs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chicago White Sox",
+      "aliases": ["White Sox", "whitesox", "chisox"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Houston Astros",
+      "aliases": ["Astros"],
+      "tier": "offindex"
+    },
+    {
+      "display": "New York Mets",
+      "aliases": ["Mets", "ny mets"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Philadelphia Phillies",
+      "aliases": ["Phillies", "phils", "philly phillies"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Toronto Blue Jays",
+      "aliases": ["Blue Jays", "jays", "bluejays"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Boston Bruins",
+      "aliases": ["Bruins"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chicago Blackhawks",
+      "aliases": ["Blackhawks", "black hawks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Detroit Red Wings",
+      "aliases": ["Red Wings", "redwings", "wings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Montreal Canadiens",
+      "aliases": ["Canadiens", "habs", "montreal canadians", "canadians", "montreal", "canadiens de montreal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "New York Rangers",
+      "aliases": ["ny rangers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Toronto Maple Leafs",
+      "aliases": ["Maple Leafs", "leafs", "mapleleafs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Atlanta Hawks",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brooklyn Nets",
+      "aliases": ["Nets", "new jersey nets", "brooklyn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Charlotte Hornets",
+      "aliases": ["Hornets", "charlotte bobcats", "charlotte"],
+      "tier": "edge"
+    },
+    {
+      "display": "Denver Nuggets",
+      "aliases": ["Nuggets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Detroit Pistons",
+      "aliases": ["Pistons"],
+      "tier": "edge"
+    },
+    {
+      "display": "Houston Rockets",
+      "aliases": ["Rockets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indiana Pacers",
+      "aliases": ["Pacers", "indiana"],
+      "tier": "edge"
+    },
+    {
+      "display": "Los Angeles Clippers",
+      "aliases": ["Clippers", "la Clippers", "clips"],
+      "tier": "edge"
+    },
+    {
+      "display": "Memphis Grizzlies",
+      "aliases": ["Grizzlies", "grizz", "memphis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Milwaukee Bucks",
+      "aliases": ["Bucks"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oklahoma City Thunder",
+      "aliases": ["Thunder", "okc", "oklahoma city", "okc thunder", "oklahoma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Orlando Magic",
+      "aliases": ["Magic", "orlando"],
+      "tier": "edge"
+    },
+    {
+      "display": "Phoenix Suns",
+      "aliases": ["Suns", "phoenix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Portland Trail Blazers",
+      "aliases": ["Trail Blazers", "blazers", "trailblazers", "portland blazers", "portland"],
+      "tier": "edge"
+    },
+    {
+      "display": "Washington Wizards",
+      "aliases": ["Wizards"],
+      "tier": "edge"
+    },
+    {
+      "display": "Atlanta Falcons",
+      "aliases": ["Falcons"],
+      "tier": "edge"
+    },
+    {
+      "display": "Baltimore Ravens",
+      "aliases": ["Ravens"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cincinnati Bengals",
+      "aliases": ["Bengals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cleveland Browns",
+      "aliases": ["Browns"],
+      "tier": "edge"
+    },
+    {
+      "display": "Houston Texans",
+      "aliases": ["Texans"],
+      "tier": "edge"
+    },
+    {
+      "display": "Indianapolis Colts",
+      "aliases": ["Colts", "indianapolis", "indy colts", "baltimore colts"],
+      "tier": "edge"
+    },
+    {
+      "display": "Los Angeles Chargers",
+      "aliases": ["Chargers", "la Chargers", "san diego chargers", "la chargers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Minnesota Vikings",
+      "aliases": ["Vikings", "vikes", "minny vikings"],
+      "tier": "edge"
+    },
+    {
+      "display": "New Orleans Saints",
+      "aliases": ["Saints"],
+      "tier": "edge"
+    },
+    {
+      "display": "New York Jets",
+      "aliases": ["ny jets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tampa Bay Buccaneers",
+      "aliases": ["Buccaneers", "bucs", "tampa buccaneers", "tb buccaneers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Washington Commanders",
+      "aliases": ["Commanders", "washington football team"],
+      "tier": "edge"
+    },
+    {
+      "display": "Atlanta Braves",
+      "aliases": ["Braves"],
+      "tier": "edge"
+    },
+    {
+      "display": "Baltimore Orioles",
+      "aliases": ["Orioles", "os"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cincinnati Reds",
+      "aliases": ["Reds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cleveland Guardians",
+      "aliases": ["Guardians", "cleveland indians", "indians"],
+      "tier": "edge"
+    },
+    {
+      "display": "Detroit Tigers",
+      "aliases": ["Tigers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Los Angeles Angels",
+      "aliases": ["Angels", "la Angels", "anaheim angels", "california angels", "los angeles angels of anaheim"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pittsburgh Pirates",
+      "aliases": ["Pirates"],
+      "tier": "edge"
+    },
+    {
+      "display": "San Diego Padres",
+      "aliases": ["Padres", "san diego"],
+      "tier": "edge"
+    },
+    {
+      "display": "San Francisco Giants",
+      "aliases": ["sf giants"],
+      "tier": "edge"
+    },
+    {
+      "display": "St. Louis Cardinals",
+      "aliases": ["cards", "saint louis cardinals", "st louis cards", "stl cardinals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Colorado Avalanche",
+      "aliases": ["Avalanche", "avs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Edmonton Oilers",
+      "aliases": ["Oilers", "edmonton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Philadelphia Flyers",
+      "aliases": ["Flyers", "philly flyers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pittsburgh Penguins",
+      "aliases": ["Penguins", "pens"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seattle Kraken",
+      "aliases": ["Kraken"],
+      "tier": "edge"
+    },
+    {
+      "display": "Texas Rangers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Columbus Blue Jackets",
+      "aliases": ["Blue Jackets", "columbus", "cbj", "jackets"],
+      "tier": "fattail",
+      "fact": "The Columbus Blue Jackets fire a cannon inside their arena every time they score at home."
+    }
+  ],
+  "tail": [
+    "Minnesota Timberwolves|Timberwolves|wolves|t-wolves|minnesota wolves",
+    "New Orleans Pelicans|Pelicans|pels|new orleans hornets|nola pelicans",
+    "Sacramento Kings|sacramento",
+    "Utah Jazz|Jazz",
+    "Arizona Cardinals",
+    "Carolina Panthers",
+    "Jacksonville Jaguars|Jaguars|jags|jacksonville|jax jaguars",
+    "Tennessee Titans|Titans|tennessee",
+    "Arizona Diamondbacks|Diamondbacks|dbacks|d-backs|diamond backs",
+    "Colorado Rockies|Rockies",
+    "Kansas City Royals|Royals|kc royals",
+    "Miami Marlins|Marlins|florida marlins",
+    "Milwaukee Brewers|Brewers|brew crew",
+    "Minnesota Twins|Twins",
+    "Athletics|oakland athletics|oakland as|sacramento athletics|as|las vegas athletics",
+    "Seattle Mariners|Mariners",
+    "Tampa Bay Rays|Rays|devil rays|tampa rays",
+    "Washington Nationals|Nationals|nats",
+    "Anaheim Ducks|Ducks|mighty ducks|anaheim mighty ducks|anaheim",
+    "Buffalo Sabres|Sabres",
+    "Calgary Flames|Flames|calgary",
+    "Carolina Hurricanes|Hurricanes|canes",
+    "Dallas Stars|Stars",
+    "Florida Panthers",
+    "Los Angeles Kings|la Kings|la kings",
+    "Minnesota Wild|Wild",
+    "Nashville Predators|Predators|preds|nashville",
+    "New Jersey Devils|Devils|new jersey|nj devils",
+    "New York Islanders|Islanders|isles|ny islanders",
+    "Ottawa Senators|Senators|sens|ottawa",
+    "San Jose Sharks|Sharks|san jose",
+    "St. Louis Blues|Blues|saint louis blues",
+    "Tampa Bay Lightning|Lightning|bolts|tampa lightning|tb lightning",
+    "Utah Mammoth|Mammoth|utah mammoths|utah hockey club",
+    "Vancouver Canucks|Canucks|nucks|vancouver|canuck",
+    "Vegas Golden Knights|Golden Knights|knights|las vegas golden knights|vgk",
+    "Washington Capitals|Capitals|caps",
+    "Winnipeg Jets|winnipeg"
+  ],
+  "ambiguous": [
+    {
+      "text": "kings",
+      "answers": ["sacramento-kings", "los-angeles-kings"]
+    },
+    {
+      "text": "cardinals",
+      "answers": ["arizona-cardinals", "st-louis-cardinals"]
+    },
+    {
+      "text": "panthers",
+      "answers": ["carolina-panthers", "florida-panthers"]
+    },
+    {
+      "text": "giants",
+      "answers": ["new-york-giants", "san-francisco-giants"]
+    },
+    {
+      "text": "jets",
+      "answers": ["new-york-jets", "winnipeg-jets"]
+    },
+    {
+      "text": "rangers",
+      "answers": ["texas-rangers", "new-york-rangers"]
+    },
+    {
+      "text": "buffalo",
+      "answers": ["buffalo-bills", "buffalo-sabres"]
+    },
+    {
+      "text": "utah",
+      "answers": ["utah-jazz", "utah-mammoth"]
+    },
+    {
+      "text": "milwaukee",
+      "answers": ["milwaukee-bucks", "milwaukee-brewers"]
+    },
+    {
+      "text": "sox",
+      "answers": ["boston-red-sox", "chicago-white-sox"]
+    },
+    {
+      "text": "hawks",
+      "answers": ["atlanta-hawks", "chicago-blackhawks"]
+    },
+    {
+      "text": "boston",
+      "answers": ["boston-celtics", "boston-red-sox", "boston-bruins"]
+    },
+    {
+      "text": "chicago",
+      "answers": ["chicago-bulls", "chicago-bears", "chicago-cubs", "chicago-blackhawks"]
+    },
+    {
+      "text": "new york",
+      "answers": ["new-york-yankees", "new-york-knicks", "new-york-giants", "new-york-rangers"]
+    },
+    {
+      "text": "ny",
+      "answers": ["new-york-yankees", "new-york-knicks", "new-york-giants", "new-york-rangers"]
+    },
+    {
+      "text": "los angeles",
+      "answers": ["los-angeles-lakers", "los-angeles-dodgers", "los-angeles-rams", "los-angeles-kings"]
+    },
+    {
+      "text": "la",
+      "answers": ["los-angeles-lakers", "los-angeles-dodgers", "los-angeles-rams", "los-angeles-kings"]
+    },
+    {
+      "text": "dallas",
+      "answers": ["dallas-cowboys", "dallas-mavericks", "dallas-stars"]
+    },
+    {
+      "text": "denver",
+      "answers": ["denver-broncos", "denver-nuggets"]
+    },
+    {
+      "text": "detroit",
+      "answers": ["detroit-lions", "detroit-pistons", "detroit-tigers", "detroit-red-wings"]
+    },
+    {
+      "text": "houston",
+      "answers": ["houston-rockets", "houston-texans", "houston-astros"]
+    },
+    {
+      "text": "miami",
+      "answers": ["miami-heat", "miami-dolphins", "miami-marlins"]
+    },
+    {
+      "text": "toronto",
+      "answers": ["toronto-raptors", "toronto-blue-jays", "toronto-maple-leafs"]
+    },
+    {
+      "text": "philadelphia",
+      "answers": ["philadelphia-eagles", "philadelphia-76ers", "philadelphia-phillies", "philadelphia-flyers"]
+    },
+    {
+      "text": "philly",
+      "answers": ["philadelphia-eagles", "philadelphia-76ers", "philadelphia-phillies", "philadelphia-flyers"]
+    },
+    {
+      "text": "pittsburgh",
+      "answers": ["pittsburgh-steelers", "pittsburgh-penguins", "pittsburgh-pirates"]
+    },
+    {
+      "text": "seattle",
+      "answers": ["seattle-seahawks", "seattle-mariners", "seattle-kraken"]
+    },
+    {
+      "text": "washington",
+      "answers": ["washington-commanders", "washington-wizards", "washington-capitals", "washington-nationals"]
+    },
+    {
+      "text": "atlanta",
+      "answers": ["atlanta-hawks", "atlanta-falcons", "atlanta-braves"]
+    },
+    {
+      "text": "cleveland",
+      "answers": ["cleveland-cavaliers", "cleveland-browns", "cleveland-guardians"]
+    },
+    {
+      "text": "minnesota",
+      "answers": ["minnesota-vikings", "minnesota-timberwolves", "minnesota-twins", "minnesota-wild"]
+    },
+    {
+      "text": "kansas city",
+      "answers": ["kansas-city-chiefs", "kansas-city-royals"]
+    },
+    {
+      "text": "kc",
+      "answers": ["kansas-city-chiefs", "kansas-city-royals"]
+    },
+    {
+      "text": "baltimore",
+      "answers": ["baltimore-ravens", "baltimore-orioles"]
+    },
+    {
+      "text": "cincinnati",
+      "answers": ["cincinnati-bengals", "cincinnati-reds"]
+    },
+    {
+      "text": "new orleans",
+      "answers": ["new-orleans-saints", "new-orleans-pelicans"]
+    },
+    {
+      "text": "st louis",
+      "answers": ["st-louis-cardinals", "st-louis-blues"]
+    },
+    {
+      "text": "san francisco",
+      "answers": ["san-francisco-49ers", "san-francisco-giants"]
+    },
+    {
+      "text": "tampa",
+      "answers": ["tampa-bay-buccaneers", "tampa-bay-lightning", "tampa-bay-rays"]
+    },
+    {
+      "text": "tampa bay",
+      "answers": ["tampa-bay-buccaneers", "tampa-bay-lightning", "tampa-bay-rays"]
+    },
+    {
+      "text": "vegas",
+      "answers": ["las-vegas-raiders", "vegas-golden-knights"]
+    },
+    {
+      "text": "las vegas",
+      "answers": ["las-vegas-raiders", "vegas-golden-knights"]
+    },
+    {
+      "text": "arizona",
+      "answers": ["arizona-cardinals", "arizona-diamondbacks"]
+    },
+    {
+      "text": "carolina",
+      "answers": ["carolina-panthers", "carolina-hurricanes"]
+    },
+    {
+      "text": "florida",
+      "answers": ["florida-panthers", "miami-marlins"]
+    },
+    {
+      "text": "colorado",
+      "answers": ["colorado-avalanche", "colorado-rockies"]
+    },
+    {
+      "text": "texas",
+      "answers": ["texas-rangers", "houston-texans"]
+    },
+    {
+      "text": "oakland",
+      "answers": ["las-vegas-raiders", "athletics"]
+    }
+  ],
+  "notes": "Closed list: 30 NBA, 32 NFL, 30 MLB, 32 NHL, 124 in all. The many household names put Consensus slightly over the usual band, on purpose. A city with one team is an alias; a city with several asks which one (four best known at most). Fact sources: https://www.nhl.com/bluejackets/news/loathed-by-opponents-the-cannon-has-come-to-symbolize-columbus-blue-ja-287585426 and https://www.10tv.com/article/sports/history-behind-columbus-blue-jackets-cannon-2019-may/530-51d96bdb-8c73-4c5d-9d7d-aadb212d4139 Warnings: the near pairs are distinct real teams."
+}

@@ -1,0 +1,1261 @@
+{
+  "id": "defence-company",
+  "slot": 2,
+  "text": "Name an aerospace or defence company.",
+  "label": "Aerospace and defence",
+  "category": "Industry",
+  "scope": "Makers of aircraft, spacecraft, weapons, military gear and services, past or present.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 90,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "aerospace",
+      "defence",
+      "defense",
+      "aircraft",
+      "aviation",
+      "space",
+      "systems",
+      "technologies",
+      "industries",
+      "group",
+      "holdings",
+      "corporation",
+      "{legal}"
+    ]
+  },
+  "sources": [
+    "https://defensenews.com/industry/2026/09/03/defense-firms-soar-on-ample-military-spending-testing-manufacturing-schemes",
+    "https://www.smithsonianmag.com/history/neil-armstrongs-spacesuit-was-made-by-a-bra-manufacturer-3652414/",
+    "https://en.wikipedia.org/wiki/ILC_Dover"
+  ],
+  "answers": [
+    {
+      "display": "Boeing",
+      "aliases": ["ba"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Lockheed Martin",
+      "aliases": ["lockheed", "lmt"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Airbus",
+      "aliases": ["eads"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Northrop Grumman",
+      "aliases": ["northrop", "noc", "grumman"],
+      "tier": "consensus"
+    },
+    {
+      "display": "BAE Systems",
+      "aliases": ["bae", "british aerospace", "british aircraft corporation", "bac"],
+      "tier": "consensus"
+    },
+    {
+      "display": "SpaceX",
+      "aliases": ["space x", "space exploration technologies", "starlink"],
+      "tier": "consensus"
+    },
+    {
+      "display": "RTX",
+      "aliases": ["raytheon", "rtx corp", "raytheon technologies", "united technologies"],
+      "tier": "consensus"
+    },
+    {
+      "display": "General Dynamics",
+      "aliases": ["gd", "electric boat", "bath iron works"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Rolls-Royce",
+      "aliases": ["rr", "rolls", "rolls royce holdings"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Rheinmetall",
+      "aliases": ["rhm"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Palantir",
+      "aliases": ["pltr"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Thales",
+      "tier": "crowded"
+    },
+    {
+      "display": "Leonardo",
+      "aliases": ["finmeccanica"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Anduril",
+      "tier": "offindex"
+    },
+    {
+      "display": "Blue Origin",
+      "tier": "offindex"
+    },
+    {
+      "display": "Embraer",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bombardier",
+      "tier": "offindex"
+    },
+    {
+      "display": "L3Harris",
+      "aliases": ["l3 harris", "lhx", "l3", "harris"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GE Aerospace",
+      "aliases": ["ge", "general electric", "ge aviation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Safran",
+      "tier": "offindex"
+    },
+    {
+      "display": "Dassault Aviation",
+      "aliases": ["dassault"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Saab",
+      "tier": "offindex"
+    },
+    {
+      "display": "Elbit Systems",
+      "aliases": ["elbit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Honeywell",
+      "aliases": ["honeywell aerospace", "hon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "McDonnell Douglas",
+      "aliases": ["mcdonnell"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pratt & Whitney",
+      "aliases": ["pratt and whitney", "pratt whitney"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Virgin Galactic",
+      "tier": "offindex"
+    },
+    {
+      "display": "Rocket Lab",
+      "aliases": ["rklb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gulfstream",
+      "tier": "offindex"
+    },
+    {
+      "display": "Cessna",
+      "tier": "offindex"
+    },
+    {
+      "display": "Huntington Ingalls",
+      "aliases": ["hii", "huntington ingalls industries", "newport news shipbuilding", "ingalls"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Textron",
+      "aliases": ["txt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bell",
+      "aliases": ["bell textron", "bell helicopter"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sikorsky",
+      "aliases": ["sikorsky helicopters", "sikorsky aircraft"],
+      "tier": "offindex"
+    },
+    {
+      "display": "MBDA",
+      "tier": "offindex"
+    },
+    {
+      "display": "Kongsberg",
+      "tier": "edge"
+    },
+    {
+      "display": "Hensoldt",
+      "tier": "offindex"
+    },
+    {
+      "display": "Renk",
+      "tier": "edge"
+    },
+    {
+      "display": "KNDS",
+      "aliases": ["nexter", "krauss maffei wegmann", "kmw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Babcock",
+      "tier": "offindex"
+    },
+    {
+      "display": "QinetiQ",
+      "tier": "offindex"
+    },
+    {
+      "display": "Serco",
+      "tier": "edge"
+    },
+    {
+      "display": "Leidos",
+      "tier": "offindex"
+    },
+    {
+      "display": "Booz Allen Hamilton",
+      "aliases": ["booz allen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CACI",
+      "tier": "edge"
+    },
+    {
+      "display": "SAIC",
+      "tier": "edge"
+    },
+    {
+      "display": "Hanwha",
+      "aliases": ["hanwha aerospace", "hanwha ocean"],
+      "tier": "edge"
+    },
+    {
+      "display": "Korea Aerospace Industries",
+      "aliases": ["kai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Israel Aerospace Industries",
+      "aliases": ["iai", "israeli aerospace industries"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rafael",
+      "tier": "offindex"
+    },
+    {
+      "display": "Aselsan",
+      "tier": "edge"
+    },
+    {
+      "display": "Baykar",
+      "aliases": ["bayraktar"],
+      "tier": "edge"
+    },
+    {
+      "display": "AVIC",
+      "aliases": ["aviation industry corporation of china", "chengdu aircraft", "shenyang aircraft"],
+      "tier": "edge"
+    },
+    {
+      "display": "COMAC",
+      "tier": "edge"
+    },
+    {
+      "display": "Mitsubishi Heavy Industries",
+      "aliases": ["mitsubishi", "mhi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kawasaki Heavy Industries",
+      "aliases": ["kawasaki"],
+      "tier": "offindex"
+    },
+    {
+      "display": "United Launch Alliance",
+      "aliases": ["ula"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arianespace",
+      "aliases": ["arianegroup", "ariane"],
+      "tier": "edge"
+    },
+    {
+      "display": "TransDigm",
+      "aliases": ["tdg"],
+      "tier": "edge"
+    },
+    {
+      "display": "HEICO",
+      "tier": "edge"
+    },
+    {
+      "display": "Howmet",
+      "tier": "edge"
+    },
+    {
+      "display": "Spirit AeroSystems",
+      "aliases": ["spirit"],
+      "tier": "edge"
+    },
+    {
+      "display": "MTU Aero Engines",
+      "aliases": ["mtu"],
+      "tier": "edge"
+    },
+    {
+      "display": "GKN",
+      "tier": "edge"
+    },
+    {
+      "display": "Kratos",
+      "aliases": ["ktos"],
+      "tier": "edge"
+    },
+    {
+      "display": "AeroVironment",
+      "aliases": ["avav"],
+      "tier": "edge"
+    },
+    {
+      "display": "Helsing",
+      "tier": "edge"
+    },
+    {
+      "display": "Colt",
+      "tier": "offindex"
+    },
+    {
+      "display": "Heckler & Koch",
+      "aliases": ["heckler and koch", "hk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beretta",
+      "tier": "offindex"
+    },
+    {
+      "display": "Glock",
+      "tier": "offindex"
+    },
+    {
+      "display": "Smith & Wesson",
+      "aliases": ["smith and wesson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sig Sauer",
+      "aliases": ["sig"],
+      "tier": "edge"
+    },
+    {
+      "display": "de Havilland",
+      "aliases": ["dehavilland"],
+      "tier": "edge"
+    },
+    {
+      "display": "Messerschmitt",
+      "tier": "edge"
+    },
+    {
+      "display": "Fokker",
+      "tier": "edge"
+    },
+    {
+      "display": "Antonov",
+      "tier": "edge"
+    },
+    {
+      "display": "Sukhoi",
+      "tier": "offindex"
+    },
+    {
+      "display": "Mikoyan",
+      "aliases": ["mig"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tupolev",
+      "tier": "edge"
+    },
+    {
+      "display": "Piper",
+      "tier": "edge"
+    },
+    {
+      "display": "Beechcraft",
+      "aliases": ["beech"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lilium",
+      "tier": "edge"
+    },
+    {
+      "display": "Joby",
+      "aliases": ["joby aviation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Archer",
+      "aliases": ["archer aviation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boom Supersonic",
+      "aliases": ["boom"],
+      "tier": "edge"
+    },
+    {
+      "display": "Firefly Aerospace",
+      "aliases": ["firefly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Relativity Space",
+      "aliases": ["relativity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Intuitive Machines",
+      "tier": "edge"
+    },
+    {
+      "display": "Maxar",
+      "tier": "edge"
+    },
+    {
+      "display": "ILC Dover",
+      "aliases": ["ilc", "international latex", "international latex corporation"],
+      "tier": "fattail",
+      "fact": "The maker of Neil Armstrong’s spacesuit grew out of the company behind Playtex bras."
+    },
+    {
+      "display": "Curtiss-Wright",
+      "tier": "edge"
+    },
+    {
+      "display": "Teledyne",
+      "aliases": ["flir", "teledyne flir"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ball Aerospace",
+      "aliases": ["ball"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aerojet Rocketdyne",
+      "aliases": ["aerojet", "rocketdyne"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rockwell Collins",
+      "aliases": ["collins", "collins aerospace"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parker Hannifin",
+      "aliases": ["parker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oshkosh Defense",
+      "aliases": ["oshkosh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Martin-Baker",
+      "aliases": ["martin baker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vickers",
+      "tier": "edge"
+    },
+    {
+      "display": "Supermarine",
+      "tier": "edge"
+    },
+    {
+      "display": "Hawker Siddeley",
+      "aliases": ["hawker", "hawker siddeley"],
+      "tier": "edge"
+    },
+    {
+      "display": "Avro",
+      "tier": "edge"
+    },
+    {
+      "display": "Westland",
+      "tier": "edge"
+    },
+    {
+      "display": "AgustaWestland",
+      "aliases": ["agusta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eurocopter",
+      "aliases": ["airbus helicopters"],
+      "tier": "edge"
+    },
+    {
+      "display": "Naval Group",
+      "aliases": ["dcns"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fincantieri",
+      "tier": "edge"
+    },
+    {
+      "display": "TKMS",
+      "aliases": ["thyssenkrupp marine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Virgin Orbit",
+      "tier": "edge"
+    },
+    {
+      "display": "Planet Labs",
+      "aliases": ["planet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Iridium",
+      "tier": "edge"
+    },
+    {
+      "display": "Shield AI",
+      "tier": "edge"
+    },
+    {
+      "display": "Saronic",
+      "tier": "edge"
+    },
+    {
+      "display": "Skydio",
+      "tier": "edge"
+    },
+    {
+      "display": "DJI",
+      "tier": "edge"
+    },
+    {
+      "display": "Quantum Systems",
+      "tier": "edge"
+    },
+    {
+      "display": "Tekever",
+      "tier": "edge"
+    },
+    {
+      "display": "Hindustan Aeronautics",
+      "aliases": ["hal"],
+      "tier": "edge"
+    },
+    {
+      "display": "CASC",
+      "aliases": ["china aerospace science and technology"],
+      "tier": "edge"
+    },
+    {
+      "display": "Norinco",
+      "tier": "edge"
+    },
+    {
+      "display": "Rostec",
+      "tier": "edge"
+    },
+    {
+      "display": "Kalashnikov",
+      "tier": "edge"
+    },
+    {
+      "display": "Pilatus",
+      "tier": "edge"
+    },
+    {
+      "display": "Cirrus",
+      "tier": "edge"
+    },
+    {
+      "display": "Learjet",
+      "tier": "edge"
+    },
+    {
+      "display": "Curtiss",
+      "tier": "edge"
+    },
+    {
+      "display": "Douglas",
+      "tier": "edge"
+    },
+    {
+      "display": "Hughes",
+      "aliases": ["hughes aircraft"],
+      "tier": "edge"
+    },
+    {
+      "display": "Krupp",
+      "tier": "edge"
+    },
+    {
+      "display": "Ruger",
+      "aliases": ["sturm ruger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Remington",
+      "tier": "edge"
+    },
+    {
+      "display": "Winchester",
+      "tier": "edge"
+    },
+    {
+      "display": "Walther",
+      "tier": "edge"
+    },
+    {
+      "display": "Mauser",
+      "tier": "edge"
+    },
+    {
+      "display": "Axon",
+      "aliases": ["taser"],
+      "tier": "edge"
+    },
+    {
+      "display": "Blackwater",
+      "aliases": ["academi", "constellis"],
+      "tier": "edge"
+    },
+    {
+      "display": "General Atomics",
+      "aliases": ["ga asi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GM Defense",
+      "aliases": ["general motors", "gm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bofors",
+      "tier": "edge"
+    },
+    {
+      "display": "Heinkel",
+      "tier": "edge"
+    },
+    {
+      "display": "Junkers",
+      "tier": "edge"
+    },
+    {
+      "display": "Focke-Wulf",
+      "aliases": ["focke wulf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dornier",
+      "tier": "edge"
+    },
+    {
+      "display": "Robinson",
+      "aliases": ["robinson helicopter"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kaman",
+      "tier": "edge"
+    },
+    {
+      "display": "Beta Technologies",
+      "aliases": ["beta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Goodrich",
+      "tier": "edge"
+    },
+    {
+      "display": "Hamilton Sundstrand",
+      "aliases": ["hamilton standard", "sundstrand"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parsons",
+      "tier": "edge"
+    },
+    {
+      "display": "Epirus",
+      "tier": "edge"
+    },
+    {
+      "display": "Hermeus",
+      "tier": "edge"
+    },
+    {
+      "display": "Impulse Space",
+      "aliases": ["impulse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Varda",
+      "aliases": ["varda space"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vast",
+      "tier": "edge"
+    },
+    {
+      "display": "Redwire",
+      "tier": "edge"
+    },
+    {
+      "display": "AST SpaceMobile",
+      "aliases": ["ast"],
+      "tier": "edge"
+    },
+    {
+      "display": "York Space Systems",
+      "aliases": ["york space"],
+      "tier": "edge"
+    },
+    {
+      "display": "Voyager Technologies",
+      "aliases": ["voyager"],
+      "tier": "edge"
+    },
+    {
+      "display": "Karman",
+      "tier": "edge"
+    },
+    {
+      "display": "ICEYE",
+      "tier": "edge"
+    },
+    {
+      "display": "Red Cat",
+      "tier": "edge"
+    },
+    {
+      "display": "Ondas",
+      "tier": "edge"
+    },
+    {
+      "display": "Auterion",
+      "tier": "edge"
+    },
+    {
+      "display": "Stark Defence",
+      "tier": "edge"
+    },
+    {
+      "display": "Destinus",
+      "tier": "edge"
+    },
+    {
+      "display": "Eurofighter",
+      "tier": "edge"
+    },
+    {
+      "display": "Panavia",
+      "tier": "edge"
+    },
+    {
+      "display": "Eve",
+      "aliases": ["eve air mobility"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vertical Aerospace",
+      "aliases": ["vertical"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wisk",
+      "tier": "edge"
+    },
+    {
+      "display": "EHang",
+      "tier": "edge"
+    },
+    {
+      "display": "Volocopter",
+      "tier": "edge"
+    },
+    {
+      "display": "ZeroAvia",
+      "tier": "edge"
+    },
+    {
+      "display": "Aerion",
+      "tier": "edge"
+    },
+    {
+      "display": "Reaction Engines",
+      "tier": "edge"
+    },
+    {
+      "display": "Surrey Satellite Technology",
+      "aliases": ["surrey satellite", "sstl"],
+      "tier": "edge"
+    },
+    {
+      "display": "MDA Space",
+      "aliases": ["mda"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canadair",
+      "tier": "edge"
+    },
+    {
+      "display": "Steyr Arms",
+      "aliases": ["steyr", "steyr mannlicher"],
+      "tier": "edge"
+    },
+    {
+      "display": "Benelli",
+      "tier": "edge"
+    },
+    {
+      "display": "Browning",
+      "tier": "edge"
+    },
+    {
+      "display": "Mossberg",
+      "aliases": ["o f mossberg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Savage",
+      "aliases": ["savage arms"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barrett",
+      "aliases": ["barrett firearms"],
+      "tier": "edge"
+    },
+    {
+      "display": "Armalite",
+      "tier": "edge"
+    },
+    {
+      "display": "Taurus",
+      "tier": "edge"
+    },
+    {
+      "display": "Israel Military Industries",
+      "aliases": ["imi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Israel Weapon Industries",
+      "aliases": ["iwi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thales Alenia Space",
+      "tier": "edge"
+    },
+    {
+      "display": "Garmin",
+      "tier": "edge"
+    },
+    {
+      "display": "Eaton",
+      "tier": "edge"
+    },
+    {
+      "display": "Hexcel",
+      "tier": "edge"
+    },
+    {
+      "display": "Crane",
+      "tier": "edge"
+    },
+    {
+      "display": "Cubic",
+      "tier": "edge"
+    },
+    {
+      "display": "BWX Technologies",
+      "aliases": ["bwxt", "bwx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tata Advanced Systems",
+      "aliases": ["tata"],
+      "tier": "edge"
+    },
+    {
+      "display": "Larsen & Toubro",
+      "aliases": ["l and t"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adani Defence",
+      "aliases": ["adani"],
+      "tier": "edge"
+    },
+    {
+      "display": "Subaru",
+      "aliases": ["fuji heavy industries"],
+      "tier": "edge"
+    },
+    {
+      "display": "Honda Aircraft",
+      "aliases": ["honda jet", "honda"],
+      "tier": "edge"
+    },
+    {
+      "display": "IHI",
+      "tier": "edge"
+    },
+    {
+      "display": "Cammell Laird",
+      "tier": "edge"
+    },
+    {
+      "display": "G4S",
+      "tier": "edge"
+    },
+    {
+      "display": "Thiokol",
+      "aliases": ["morton thiokol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bristol Aeroplane",
+      "aliases": ["bristol"],
+      "tier": "edge"
+    },
+    {
+      "display": "English Electric",
+      "tier": "edge"
+    },
+    {
+      "display": "Westinghouse",
+      "tier": "edge"
+    },
+    {
+      "display": "Sperry",
+      "tier": "edge"
+    },
+    {
+      "display": "Zipline",
+      "tier": "edge"
+    },
+    {
+      "display": "Oerlikon",
+      "tier": "edge"
+    },
+    {
+      "display": "LandSpace",
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Moog",
+    "Ducommun",
+    "Triumph Group|triumph",
+    "Woodward",
+    "Mercury Systems",
+    "Orbital ATK|orbital sciences|atk|alliant techsystems",
+    "Rockwell",
+    "Amentum",
+    "Peraton",
+    "ManTech",
+    "V2X|vectrus",
+    "KBR",
+    "DRS|leonardo drs",
+    "AM General",
+    "Navistar Defense|navistar",
+    "Iveco Defence|iveco",
+    "Patria",
+    "Nammo",
+    "Chemring",
+    "Cobham",
+    "Ultra Electronics|ultra",
+    "Meggitt",
+    "Melrose",
+    "Marshall Aerospace",
+    "Britten-Norman",
+    "Short Brothers|shorts",
+    "Handley Page",
+    "Sopwith",
+    "Gloster",
+    "Fairey",
+    "Aérospatiale",
+    "Matra",
+    "Snecma",
+    "Navantia",
+    "Damen",
+    "Austal",
+    "BlueHalo",
+    "Diehl",
+    "Indra",
+    "Avio",
+    "OHB",
+    "Telespazio",
+    "Sierra Nevada Corporation|sierra nevada|snc",
+    "Sierra Space",
+    "Scaled Composites|scaled",
+    "Bigelow",
+    "Axiom Space|axiom",
+    "Astrobotic",
+    "Astra",
+    "Stoke Space|stoke",
+    "Isar Aerospace|isar",
+    "Skyrora",
+    "Orbex",
+    "Milrem",
+    "Bharat Electronics|bel",
+    "Bharat Dynamics",
+    "Mazagon Dock",
+    "CASIC",
+    "CSSC|china state shipbuilding",
+    "United Aircraft Corporation|uac",
+    "Almaz-Antey",
+    "Ilyushin",
+    "Yakovlev",
+    "Irkut",
+    "Rosoboronexport",
+    "Kamov",
+    "Mil Helicopters|mil",
+    "Ukroboronprom",
+    "PGZ",
+    "Czechoslovak Group|csg",
+    "LIG Nex1|lig",
+    "Hyundai Rotem|rotem",
+    "ST Engineering|singapore technologies",
+    "Turkish Aerospace|tai|turkish aerospace industries|tusas",
+    "Roketsan",
+    "Otokar",
+    "BMC Otomotiv",
+    "Denel",
+    "Paramount Group",
+    "EDGE Group|edge",
+    "CAE",
+    "Magellan Aerospace",
+    "Héroux-Devtek|heroux devtek",
+    "RUAG",
+    "Diamond Aircraft|diamond",
+    "Mooney",
+    "Hawker Beechcraft",
+    "Fairchild",
+    "Convair",
+    "Glenn L. Martin|glenn martin|Martin",
+    "Vought",
+    "Republic Aviation|republic",
+    "North American Aviation|north american",
+    "Consolidated Aircraft",
+    "Loral",
+    "TRW",
+    "Litton",
+    "Marconi",
+    "GEC",
+    "Plessey",
+    "Ferranti",
+    "Škoda|skoda",
+    "FN Herstal|fn|fabrique nationale",
+    "Springfield Armory",
+    "Daniel Defense",
+    "CZ|ceska zbrojovka",
+    "Olin",
+    "Vista Outdoor",
+    "Dyncorp",
+    "Arado",
+    "Blackburn",
+    "Percival",
+    "Miles",
+    "Boulton Paul",
+    "Armstrong Whitworth",
+    "CASA|construcciones aeronauticas",
+    "Alenia|aeritalia",
+    "Aermacchi|macchi",
+    "Savoia-Marchetti",
+    "Caproni",
+    "Piaggio",
+    "Lavochkin",
+    "Polikarpov",
+    "Petlyakov",
+    "Beriev",
+    "Myasishchev",
+    "Nakajima",
+    "Aichi",
+    "ShinMaywa",
+    "Ryan Aeronautical|ryan",
+    "Castelion",
+    "Ursa Major",
+    "K2 Space|k2",
+    "True Anomaly",
+    "Hadrian",
+    "Chaos Industries|chaos",
+    "Forterra",
+    "Overland AI|overland",
+    "Teal Drones|teal",
+    "ARX Robotics|arx",
+    "Momentus",
+    "BlackSky",
+    "Spire Global|spire",
+    "Capella Space|capella",
+    "Terran Orbital|terran",
+    "Masten",
+    "ABL Space|abl",
+    "Exos Aerospace",
+    "iSpace",
+    "Galactic Energy",
+    "Skyroot",
+    "Agnikul|agnikul cosmos",
+    "Solar Industries",
+    "ideaForge",
+    "BEML",
+    "Garden Reach Shipbuilders|garden reach|grse",
+    "Cochin Shipyard|cochin",
+    "Paras Defence|paras",
+    "Poongsan",
+    "Plasan",
+    "UVision",
+    "Xtend",
+    "Havelsan",
+    "FNSS",
+    "STM",
+    "Arquus",
+    "Terma",
+    "Oto Melara",
+    "Sako",
+    "Hägglunds|hagglunds",
+    "Aero Vodochody",
+    "Tatra",
+    "Zlin",
+    "PZL|pzl mielec",
+    "WB Group|wb electronics",
+    "Romarm",
+    "Arsenal",
+    "Santa Barbara Sistemas|santa barbara",
+    "Sener",
+    "GMV",
+    "Lürssen|luerssen|lurssen|nvl",
+    "Dynamit Nobel",
+    "Bayern-Chemie",
+    "ESG",
+    "Theon|theon international",
+    "Exail",
+    "Vigor",
+    "Eastern Shipbuilding",
+    "Allison|allison engine",
+    "Marlin",
+    "Kimber",
+    "Kel-Tec",
+    "Bushmaster",
+    "Federal Premium|federal",
+    "Point Blank",
+    "Safariland|cadre holdings|cadre",
+    "Byrna",
+    "Astronics",
+    "Loar",
+    "AAR",
+    "Barnes",
+    "Enstrom",
+    "MD Helicopters|md",
+    "Hiller",
+    "Schweizer",
+    "Air Tractor",
+    "Van's Aircraft|vans",
+    "Epic Aircraft",
+    "Eclipse Aviation|eclipse",
+    "Swearingen",
+    "Aero Commander",
+    "Aeronca",
+    "Stinson",
+    "Luscombe",
+    "Lycoming",
+    "Continental Motors|continental",
+    "Bendix",
+    "AlliedSignal|allied signal",
+    "Hercules",
+    "EG&G",
+    "PAE",
+    "Vinnell",
+    "MPRI",
+    "Triple Canopy",
+    "Overair",
+    "Supernal",
+    "Heart Aerospace",
+    "Natilus",
+    "JetZero",
+    "VSEL",
+    "Royal Ordnance",
+    "Royal Small Arms Factory|enfield",
+    "Accuracy International",
+    "Webley",
+    "Vosper Thornycroft|thornycroft|vt group",
+    "Supacat",
+    "Malloy Aeronautics|malloy",
+    "Senior",
+    "Racal",
+    "Avro Canada",
+    "Viking Air",
+    "Avibras",
+    "IMBEL",
+    "CBC",
+    "FAdeA|fabrica argentina de aviones",
+    "Armscor",
+    "Atlas",
+    "Pindad|pt pindad",
+    "Indonesian Aerospace|dirgantara|iptn",
+    "Pakistan Aeronautical Complex|pac",
+    "Heavy Industries Taxila",
+    "HESA",
+    "Viasat",
+    "Comtech",
+    "CPI Aerostructures|cpi aero",
+    "Trijicon",
+    "Fairchild Dornier",
+    "Holland & Holland",
+    "Purdey",
+    "Grob",
+    "Tecnam",
+    "Robin",
+    "Socata|daher",
+    "Bölkow|bolkow|mbb|messerschmitt bolkow blohm",
+    "Hawkeye 360",
+    "Umbra",
+    "Ghost Robotics"
+  ],
+  "ambiguous": [
+    {
+      "text": "virgin",
+      "answers": ["virgin-galactic", "virgin-orbit"]
+    }
+  ],
+  "notes": "Open list, ranked by name recognition. Airlines do not count; arms, gun, shipbuilding and space firms do. Fact sources: https://www.smithsonianmag.com/history/neil-armstrongs-spacesuit-was-made-by-a-bra-manufacturer-3652414/ and https://en.wikipedia.org/wiki/ILC_Dover Remaining near-neighbour and dropped-short-form warnings are between real, separately listed names; each exact name scores."
+}

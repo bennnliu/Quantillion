@@ -1,0 +1,1705 @@
+{
+  "id": "airline",
+  "slot": 1,
+  "text": "Name an airline.",
+  "label": "Airline",
+  "category": "Travel",
+  "scope": "A passenger or cargo airline, current or defunct. \"Air\" and \"Airlines\" are often optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 170,
+  "strip": {
+    "prefix": [],
+    "suffix": ["airlines", "airline", "air lines", "airways", "{legal}"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Westray_to_Papa_Westray_flight",
+    "https://www.guinnessworldrecords.com/world-records/63191-shortest-domestic-scheduled-flight.html"
+  ],
+  "answers": [
+    {
+      "display": "Delta Air Lines",
+      "aliases": ["delta", "dl", "delta air"],
+      "tier": "consensus"
+    },
+    {
+      "display": "American Airlines",
+      "aliases": ["aa", "american", "american air"],
+      "tier": "consensus"
+    },
+    {
+      "display": "United Airlines",
+      "aliases": ["united", "ua", "united air"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Southwest Airlines",
+      "aliases": ["southwest", "wn"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Ryanair",
+      "aliases": ["ryan air", "fr"],
+      "tier": "consensus"
+    },
+    {
+      "display": "British Airways",
+      "aliases": ["ba", "british air"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Emirates",
+      "aliases": ["emirates airline", "ek", "fly emirates", "emirates airlines"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Lufthansa",
+      "aliases": ["lh", "lufthansa cargo"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Qatar Airways",
+      "aliases": ["qatar", "qatar air"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Spirit Airlines",
+      "aliases": ["spirit"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Pan Am",
+      "aliases": ["pan american", "pan american world airways"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Virgin Atlantic",
+      "aliases": ["virgin", "virgin airlines"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Air France",
+      "aliases": ["af"],
+      "tier": "offindex"
+    },
+    {
+      "display": "KLM",
+      "aliases": ["klm royal dutch airlines", "royal dutch airlines", "klm cityhopper"],
+      "tier": "offindex"
+    },
+    {
+      "display": "easyJet",
+      "aliases": ["easy jet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "JetBlue",
+      "aliases": ["jet blue", "b6"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alaska Airlines",
+      "aliases": ["alaska air", "alaska"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Frontier Airlines",
+      "aliases": ["frontier"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Allegiant Air",
+      "aliases": ["allegiant"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hawaiian Airlines",
+      "aliases": ["hawaiian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Air Canada",
+      "aliases": ["canada air"],
+      "tier": "offindex"
+    },
+    {
+      "display": "WestJet",
+      "aliases": ["west jet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Qantas",
+      "aliases": ["quantas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Air New Zealand",
+      "aliases": ["air nz"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Singapore Airlines",
+      "aliases": ["sia", "singapore air", "singapore"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cathay Pacific",
+      "aliases": ["cathay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Etihad Airways",
+      "aliases": ["etihad"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Turkish Airlines",
+      "aliases": ["thy", "turkish", "turkish air"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Iberia",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aer Lingus",
+      "aliases": ["aerlingus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wizz Air",
+      "aliases": ["wizz"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Japan Airlines",
+      "aliases": ["jal", "japan air", "japan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "All Nippon Airways",
+      "aliases": ["ana", "all nippon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Air India",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "IndiGo",
+      "aliases": ["indigo airlines"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aeroflot",
+      "aliases": ["aeroflot russian airlines"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Alitalia",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "ITA Airways",
+      "aliases": ["ita"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Swiss International Air Lines",
+      "aliases": ["swiss air", "swissair", "swiss", "swiss airlines", "swiss international"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SAS",
+      "aliases": ["scandinavian airlines"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Finnair",
+      "aliases": ["fin air"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TAP Air Portugal",
+      "aliases": ["tap", "tap portugal", "air portugal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Norwegian Air Shuttle",
+      "aliases": ["norwegian air", "norwegian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aeroméxico",
+      "aliases": ["aero mexico", "aeromexico connect"],
+      "tier": "offindex"
+    },
+    {
+      "display": "LATAM Airlines",
+      "aliases": ["latam", "lan", "lan chile", "tam", "tam airlines"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Avianca",
+      "aliases": ["avianca colombia"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Korean Air",
+      "aliases": ["korean airlines", "korean"],
+      "tier": "offindex"
+    },
+    {
+      "display": "China Southern Airlines",
+      "aliases": ["china southern"],
+      "tier": "offindex"
+    },
+    {
+      "display": "China Eastern Airlines",
+      "aliases": ["china eastern"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Air China",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Malaysia Airlines",
+      "aliases": ["malaysian airlines", "malaysia", "malaysian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Thai Airways",
+      "aliases": ["thai", "thai air"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AirAsia",
+      "aliases": ["air asia", "air asia x"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TWA",
+      "aliases": ["trans world airlines", "trans world"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jet2",
+      "aliases": ["jet 2", "jet2.com"],
+      "tier": "offindex"
+    },
+    {
+      "display": "TUI Airways",
+      "aliases": ["tui", "thomson airways", "thomson", "thomsonfly"],
+      "tier": "offindex"
+    },
+    {
+      "display": "FedEx Express",
+      "aliases": ["fedex", "federal express"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sun Country Airlines",
+      "aliases": ["sun country"],
+      "tier": "offindex"
+    },
+    {
+      "display": "El Al",
+      "aliases": ["elal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Icelandair",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Austrian Airlines",
+      "aliases": ["austrian", "austrian air"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Brussels Airlines",
+      "aliases": ["brussels", "sn brussels"],
+      "tier": "offindex"
+    },
+    {
+      "display": "LOT Polish Airlines",
+      "aliases": ["lot", "lot polish"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aegean Airlines",
+      "aliases": ["aegean"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vueling",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Eurowings",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Flybe",
+      "aliases": ["fly be"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Monarch Airlines",
+      "aliases": ["monarch"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Thomas Cook Airlines",
+      "aliases": ["thomas cook"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Saudia",
+      "aliases": ["saudi airlines", "saudi arabian airlines", "saudi", "saudi arabian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oman Air",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gulf Air",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "EgyptAir",
+      "aliases": ["egypt air", "egypt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ethiopian Airlines",
+      "aliases": ["ethiopian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kenya Airways",
+      "aliases": ["kenya"],
+      "tier": "offindex"
+    },
+    {
+      "display": "South African Airways",
+      "aliases": ["saa", "south african"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Philippine Airlines",
+      "aliases": ["pal", "philippines airlines", "philippine", "philippines"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cebu Pacific",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vietnam Airlines",
+      "aliases": ["vietnam"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Garuda Indonesia",
+      "aliases": ["garuda", "garuda indonesian"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jetstar",
+      "aliases": ["jet star"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Virgin Australia",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "China Airlines",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "EVA Air",
+      "aliases": ["eva airways", "eva"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hainan Airlines",
+      "aliases": ["hainan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pakistan International Airlines",
+      "aliases": ["pia", "pakistan airlines"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Copa Airlines",
+      "aliases": ["copa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Volaris",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Air Transat",
+      "aliases": ["transat"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Breeze Airways",
+      "aliases": ["breeze"],
+      "tier": "offindex"
+    },
+    {
+      "display": "US Airways",
+      "aliases": ["us air", "usair"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Continental Airlines",
+      "aliases": ["continental"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Northwest Airlines",
+      "aliases": ["northwest"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Virgin America",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Eastern Air Lines",
+      "aliases": ["eastern airlines"],
+      "tier": "offindex"
+    },
+    {
+      "display": "UPS Airlines",
+      "aliases": ["ups", "united parcel service"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Condor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Transavia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Volotea",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Europa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "airBaltic",
+      "aliases": ["air baltic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Croatia Airlines",
+      "aliases": ["croatia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Serbia",
+      "aliases": ["jat", "jat airways", "yugoslav airlines"],
+      "tier": "edge"
+    },
+    {
+      "display": "TAROM",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bulgaria Air",
+      "aliases": ["bulgaria"],
+      "tier": "edge"
+    },
+    {
+      "display": "Czech Airlines",
+      "aliases": ["csa", "czech"],
+      "tier": "edge"
+    },
+    {
+      "display": "Luxair",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Malta",
+      "aliases": ["km malta airlines"],
+      "tier": "edge"
+    },
+    {
+      "display": "British Caledonian",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kuwait Airways",
+      "aliases": ["kuwait"],
+      "tier": "edge"
+    },
+    {
+      "display": "Royal Jordanian",
+      "aliases": ["jordanian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Middle East Airlines",
+      "aliases": ["mea"],
+      "tier": "edge"
+    },
+    {
+      "display": "Royal Air Maroc",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "RwandAir",
+      "aliases": ["rwanda air"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Mauritius",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Seychelles",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "VietJet Air",
+      "aliases": ["vietjet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lion Air",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Scoot",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fiji Airways",
+      "aliases": ["air pacific"],
+      "tier": "edge"
+    },
+    {
+      "display": "SpiceJet",
+      "aliases": ["spice jet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vistara",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Akasa Air",
+      "aliases": ["akasa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jet Airways",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kingfisher Airlines",
+      "aliases": ["kingfisher"],
+      "tier": "edge"
+    },
+    {
+      "display": "Biman Bangladesh Airlines",
+      "aliases": ["biman", "bangladesh airlines"],
+      "tier": "edge"
+    },
+    {
+      "display": "SriLankan Airlines",
+      "aliases": ["srilankan", "sri lanka airlines", "air lanka"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aerolíneas Argentinas",
+      "aliases": ["aerolineas"],
+      "tier": "edge"
+    },
+    {
+      "display": "GOL Linhas Aéreas",
+      "aliases": ["gol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Azul Brazilian Airlines",
+      "aliases": ["azul"],
+      "tier": "edge"
+    },
+    {
+      "display": "Viva Aerobus",
+      "aliases": ["vivaaerobus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Porter Airlines",
+      "aliases": ["porter"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flair Airlines",
+      "aliases": ["flair"],
+      "tier": "edge"
+    },
+    {
+      "display": "Avelo Airlines",
+      "aliases": ["avelo"],
+      "tier": "edge"
+    },
+    {
+      "display": "AirTran",
+      "aliases": ["air tran"],
+      "tier": "edge"
+    },
+    {
+      "display": "Braniff",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "DHL Aviation",
+      "aliases": ["dhl"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cargolux",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cape Air",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "JSX",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "SkyWest Airlines",
+      "aliases": ["skywest"],
+      "tier": "edge"
+    },
+    {
+      "display": "Republic Airways",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Envoy Air",
+      "aliases": ["american eagle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aloha Airlines",
+      "aliases": ["aloha"],
+      "tier": "edge"
+    },
+    {
+      "display": "America West Airlines",
+      "aliases": ["america west"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canadian Airlines",
+      "aliases": ["cp air", "canadian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sunwing",
+      "aliases": ["sunwing airlines"],
+      "tier": "edge"
+    },
+    {
+      "display": "Caribbean Airlines",
+      "aliases": ["caribbean"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bahamasair",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cubana de Aviación",
+      "aliases": ["cubana"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sky Airline",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mexicana",
+      "aliases": ["mexicana de aviacion"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interjet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Varig",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Berlin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "germanwings",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sun Express",
+      "aliases": ["sunexpress"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pegasus Airlines",
+      "aliases": ["pegasus"],
+      "tier": "edge"
+    },
+    {
+      "display": "French bee",
+      "aliases": ["frenchbee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Edelweiss Air",
+      "aliases": ["edelweiss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Widerøe",
+      "aliases": ["wideroe"],
+      "tier": "edge"
+    },
+    {
+      "display": "PLAY",
+      "aliases": ["fly play"],
+      "tier": "edge"
+    },
+    {
+      "display": "WOW air",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Greenland",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BMI",
+      "aliases": ["british midland"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dan-Air",
+      "aliases": ["dan air"],
+      "tier": "edge"
+    },
+    {
+      "display": "Laker Airways",
+      "aliases": ["skytrain"],
+      "tier": "edge"
+    },
+    {
+      "display": "BOAC",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "BEA",
+      "aliases": ["british european airways"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Astana",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "S7 Airlines",
+      "aliases": ["s7", "siberia airlines"],
+      "tier": "edge"
+    },
+    {
+      "display": "Iran Air",
+      "aliases": ["homa"],
+      "tier": "edge"
+    },
+    {
+      "display": "flydubai",
+      "aliases": ["fly dubai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Arabia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "flynas",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Riyadh Air",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Algérie",
+      "aliases": ["air algerie"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tunisair",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Peace",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "FlySafair",
+      "aliases": ["safair"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bangkok Airways",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nok Air",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Royal Brunei Airlines",
+      "aliases": ["royal brunei", "brunei"],
+      "tier": "edge"
+    },
+    {
+      "display": "Starlux Airlines",
+      "aliases": ["starlux"],
+      "tier": "edge"
+    },
+    {
+      "display": "HK Express",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dragonair",
+      "aliases": ["cathay dragon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Asiana Airlines",
+      "aliases": ["asiana", "asiana air"],
+      "tier": "edge"
+    },
+    {
+      "display": "Peach",
+      "aliases": ["peach aviation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Tahiti Nui",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rex Airlines",
+      "aliases": ["rex", "regional express"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ansett",
+      "aliases": ["ansett australia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Atlas Air",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sabena",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Malév",
+      "aliases": ["malev hungarian airlines"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Jamaica",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "LIAT",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tigerair",
+      "aliases": ["tiger airways"],
+      "tier": "edge"
+    },
+    {
+      "display": "SilkAir",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Olympic Air",
+      "aliases": ["olympic airways", "olympic airlines"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cyprus Airways",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Norse Atlantic Airways",
+      "aliases": ["norse", "norse atlantic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Level",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Go First",
+      "aliases": ["go air"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Deccan",
+      "aliases": ["deccan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air India Express",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hooters Air",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ValuJet",
+      "aliases": ["value jet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trump Shuttle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Florida",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lauda Air",
+      "aliases": ["lauda", "laudamotion", "niki"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interflug",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aircalin",
+      "aliases": ["air caledonie international"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zipair",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Senegal",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fastjet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Flybondi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Merpati",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bamboo Airways",
+      "aliases": ["bamboo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Precision Air",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Discover Airlines",
+      "aliases": ["eurowings discover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Corsica",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "CityJet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Emerald Airlines",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Go",
+      "aliases": ["go fly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buzz",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "bmibaby",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Virgin Express",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Imperial Airways",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Britannia Airways",
+      "aliases": ["britannia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Europe",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "First Choice Airways",
+      "aliases": ["air 2000"],
+      "tier": "edge"
+    },
+    {
+      "display": "Martinair",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Madagascar",
+      "aliases": ["madagascar airlines"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tigerair Taiwan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "flyadeal",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Shanghai Airlines",
+      "aliases": ["shanghai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Polar Air Cargo",
+      "aliases": ["polar air"],
+      "tier": "edge"
+    },
+    {
+      "display": "Air Canada Rouge",
+      "aliases": ["rouge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Air",
+      "aliases": ["amazon prime air"],
+      "tier": "edge"
+    },
+    {
+      "display": "NetJets",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Loganair",
+      "aliases": [],
+      "tier": "fattail",
+      "fact": "Loganair flies between two Orkney islands on a scheduled hop that can take about 90 seconds."
+    }
+  ],
+  "tail": [
+    "Silver Airways",
+    "Mokulele Airlines|mokulele",
+    "Southern Airways Express",
+    "Horizon Air",
+    "Mesa Airlines",
+    "Endeavor Air",
+    "Piedmont Airlines",
+    "PSA Airlines",
+    "GoJet Airlines|gojet",
+    "Air Wisconsin",
+    "Ravn Alaska|ravn",
+    "ATA Airlines|ata",
+    "Midway Airlines",
+    "Midwest Airlines|midwest express",
+    "Pacific Southwest Airlines",
+    "National Airlines",
+    "Western Airlines",
+    "People Express|peoplexpress",
+    "Independence Air",
+    "Song",
+    "Ted",
+    "MetroJet",
+    "Wardair",
+    "Swoop",
+    "Lynx Air",
+    "Air North",
+    "Pascan Aviation|pascan",
+    "Cayman Airways",
+    "InterCaribbean Airways|intercaribbean",
+    "Winair",
+    "Air Caraïbes",
+    "JetSmart|jet smart",
+    "Boliviana de Aviación|boa",
+    "Conviasa",
+    "Satena",
+    "Wingo",
+    "Arajet",
+    "TACA",
+    "VASP",
+    "BoraJet",
+    "Germania",
+    "AnadoluJet|ajet",
+    "Corendon Airlines|corendon",
+    "Freebird Airlines",
+    "Smartwings",
+    "Enter Air",
+    "Blue Air",
+    "Blue Panorama",
+    "Neos",
+    "Aeroitalia",
+    "Air Dolomiti",
+    "Meridiana|air italy",
+    "Spanair",
+    "Binter Canarias|binter",
+    "Plus Ultra",
+    "Iberojet",
+    "Air Nostrum",
+    "Corsair International|corsair",
+    "Air Caledonie",
+    "Helvetic Airways",
+    "BRA|braathens",
+    "Sterling Airlines",
+    "Flyr",
+    "Atlantic Airways",
+    "Aurigny",
+    "Blue Islands",
+    "Eastern Airways",
+    "XL Airways|xl|Excel Airways",
+    "Uzbekistan Airways|uzbekistan",
+    "Azerbaijan Airlines|azal",
+    "Georgian Airways",
+    "Pobeda",
+    "Ural Airlines",
+    "UTair",
+    "Rossiya",
+    "Belavia",
+    "Ukraine International Airlines",
+    "Mahan Air",
+    "Iraqi Airways",
+    "Yemenia",
+    "Syrian Air",
+    "Jazeera Airways|jazeera",
+    "SalamAir",
+    "Arkia",
+    "Israir",
+    "Libyan Airlines",
+    "Sudan Airways",
+    "Arik Air",
+    "Nigeria Airways",
+    "Africa World Airlines",
+    "ASKY Airlines|asky",
+    "Camair-Co",
+    "TAAG Angola Airlines|taag",
+    "LAM Mozambique|lam",
+    "Air Zimbabwe",
+    "Zambia Airways",
+    "Air Tanzania",
+    "Uganda Airlines",
+    "Airlink",
+    "Kulula",
+    "Comair",
+    "Mango",
+    "Air Namibia",
+    "Air Botswana",
+    "Nepal Airlines|nepal|royal nepal airlines",
+    "Buddha Air",
+    "Yeti Airlines",
+    "Druk Air|drukair",
+    "Bhutan Airlines",
+    "Maldivian",
+    "MIAT Mongolian Airlines|miat",
+    "Air Koryo",
+    "Myanmar Airways International",
+    "Cambodia Angkor Air",
+    "Lao Airlines",
+    "Batik Air|malindo|malindo air",
+    "Citilink",
+    "Sriwijaya Air",
+    "Hong Kong Airlines",
+    "Air Macau",
+    "XiamenAir|xiamen airlines",
+    "Sichuan Airlines|sichuan",
+    "Shenzhen Airlines|shenzhen",
+    "Spring Airlines",
+    "Juneyao Air",
+    "Jeju Air",
+    "Jin Air",
+    "T'way Air|tway",
+    "Skymark Airlines|skymark",
+    "Starflyer",
+    "Air Niugini",
+    "Solomon Airlines",
+    "Air Vanuatu",
+    "Samoa Airways",
+    "Air Tahiti",
+    "Nauru Airlines",
+    "Bonza",
+    "Kalitta Air",
+    "Volga-Dnepr",
+    "Antonov Airlines",
+    "Titan Airways|titan",
+    "Stobart Air",
+    "Aer Arann",
+    "Zoom Airlines|zoom",
+    "Silverjet",
+    "Eos Airlines|eos",
+    "MAXjet",
+    "Debonair",
+    "VLM Airlines|vlm",
+    "Crossair",
+    "Balkan Bulgarian Airlines|balkan",
+    "Sky Express",
+    "Estonian Air",
+    "Nordica",
+    "Adria Airways|adria",
+    "Montenegro Airlines",
+    "Air Montenegro",
+    "Air Moldova",
+    "FlyOne",
+    "HiSky",
+    "AtlasGlobal|atlasjet",
+    "Onur Air|onur",
+    "Air Albania",
+    "Small Planet Airlines",
+    "Primera Air",
+    "SmartLynx",
+    "GetJet",
+    "Avion Express",
+    "Danish Air Transport|dat",
+    "Blue1",
+    "SkyEurope",
+    "Wind Jet",
+    "Volare",
+    "Air One",
+    "Air Liberté",
+    "UTA",
+    "Air Inter",
+    "Aigle Azur",
+    "Joon",
+    "HOP!",
+    "Transaero",
+    "Nordwind Airlines|nordwind",
+    "Azur Air",
+    "Red Wings",
+    "Yakutia Airlines|yakutia",
+    "NordStar",
+    "Aurora",
+    "Motor Sich Airlines|motor sich",
+    "SkyUp",
+    "Windrose Airlines|windrose",
+    "Aerosvit",
+    "Allegheny Airlines|allegheny",
+    "Mohawk Airlines|mohawk",
+    "Ozark Air Lines|ozark",
+    "Hughes Airwest",
+    "Capital Airlines",
+    "Tower Air",
+    "Vanguard Airlines",
+    "Kiwi International|kiwi",
+    "Western Pacific Airlines",
+    "Skybus Airlines|skybus",
+    "Reno Air",
+    "World Airways",
+    "Compass Airlines|compass",
+    "ExpressJet",
+    "Atlantic Southeast Airlines|asa",
+    "Great Lakes Airlines|great lakes",
+    "Colgan Air|colgan",
+    "Pinnacle Airlines",
+    "Boutique Air",
+    "Contour Airlines|contour",
+    "Kenmore Air",
+    "Harbour Air",
+    "Omni Air International|omni air",
+    "Amerijet",
+    "ABX Air|abx",
+    "Ameriflight",
+    "Airborne Express",
+    "Emery Worldwide|emery",
+    "Evergreen International Airlines|evergreen",
+    "Flying Tiger Line|flying tigers|flying tiger",
+    "Southern Air",
+    "Western Global Airlines",
+    "Northern Air Cargo",
+    "Everts Air|everts",
+    "GlobalX|global crossing airlines",
+    "New Pacific Airlines|northern pacific airways",
+    "Canadian North",
+    "First Air",
+    "Jazz Aviation|jazz|air canada jazz",
+    "PAL Airlines",
+    "Bearskin Airlines|bearskin",
+    "Perimeter Aviation|perimeter",
+    "Calm Air",
+    "Central Mountain Air",
+    "Pacific Coastal Airlines|pacific coastal",
+    "Nolinor",
+    "Canada 3000",
+    "Jetsgo",
+    "Air Inuit",
+    "Air Creebec",
+    "Canada Jetlines",
+    "Voepass|passaredo",
+    "Transbrasil",
+    "Webjet",
+    "Panair do Brasil",
+    "Austral Líneas Aéreas|austral",
+    "LAPA",
+    "EasyFly",
+    "Viva Air|viva colombia",
+    "Pluna",
+    "Paranair",
+    "Amaszonas",
+    "Lloyd Aéreo Boliviano|lab",
+    "Aeroperú",
+    "Faucett",
+    "Star Perú",
+    "LASER Airlines|laser",
+    "Viasa",
+    "Avior Airlines|avior",
+    "Santa Bárbara Airlines",
+    "TAME",
+    "Magnicharters",
+    "TAR Aerolíneas|tar",
+    "Aeromar",
+    "Sansa",
+    "LACSA",
+    "Tropic Air",
+    "Maya Island Air",
+    "Air Panama",
+    "TAG Airlines",
+    "BWIA|british west indies airways",
+    "Surinam Airways",
+    "Seaborne Airlines|seaborne",
+    "Alliance Air",
+    "Air Sahara|sahara airlines|sahara",
+    "Indian Airlines",
+    "Star Air",
+    "FLY91",
+    "TruJet",
+    "Blue Dart Aviation|blue dart",
+    "Airblue",
+    "Serene Air",
+    "Shaheen Air",
+    "AirSial",
+    "Fly Jinnah",
+    "US-Bangla Airlines|us bangla",
+    "Novoair",
+    "FitsAir",
+    "Himalaya Airlines",
+    "Shree Airlines",
+    "Tara Air",
+    "Ariana Afghan Airlines|ariana",
+    "Kam Air",
+    "Thai Lion Air",
+    "Thai Smile",
+    "Orient Thai Airlines|orient thai",
+    "Firefly",
+    "MASwings",
+    "Adam Air",
+    "Mandala Airlines|mandala",
+    "Super Air Jet",
+    "Pelita Air",
+    "TransNusa",
+    "Wings Air",
+    "Susi Air",
+    "Zest Airways|zest air",
+    "Cebgo",
+    "AirSWIFT",
+    "Royal Air Philippines",
+    "Pacific Airlines|jetstar pacific",
+    "Vietravel Airlines|vietravel",
+    "Lanmei Airlines",
+    "Myanmar National Airlines|myanma airways",
+    "Air KBZ",
+    "Air Bagan",
+    "Air Do",
+    "Solaseed Air|solaseed",
+    "Fuji Dream Airlines|fuji dream",
+    "Ibex Airlines|ibex",
+    "Vanilla Air",
+    "Air Japan",
+    "Japan Air System|jas",
+    "Toki Air",
+    "Eastar Jet|eastar",
+    "Air Busan",
+    "Air Seoul",
+    "Air Premia",
+    "Aero K",
+    "Mandarin Airlines",
+    "Uni Air",
+    "Far Eastern Air Transport",
+    "TransAsia Airways|transasia",
+    "Greater Bay Airlines|greater bay",
+    "Oasis Hong Kong Airlines|oasis",
+    "Shandong Airlines|shandong",
+    "Lucky Air",
+    "Tianjin Airlines|tianjin",
+    "Beijing Capital Airlines",
+    "West Air",
+    "Chengdu Airlines|chengdu",
+    "Okay Airways",
+    "Loong Air",
+    "China United Airlines",
+    "Tibet Airlines",
+    "Qingdao Airlines|qingdao",
+    "Hebei Airlines|hebei",
+    "Kunming Airlines|kunming",
+    "9 Air",
+    "SF Airlines",
+    "CAAC",
+    "Hunnu Air",
+    "SCAT Airlines|scat",
+    "Qazaq Air",
+    "FlyArystan",
+    "Somon Air",
+    "Turkmenistan Airlines|turkmenistan",
+    "Qanot Sharq",
+    "Centrum Air",
+    "Armavia",
+    "Buta Airways",
+    "Silk Way Airlines|silk way|silk way west",
+    "Nesma Airlines|nesma",
+    "Wataniya Airways|wataniya",
+    "Bahrain Air",
+    "RAK Airways",
+    "Cham Wings Airlines|cham wings",
+    "Jordan Aviation",
+    "Fly Baghdad",
+    "Iran Aseman Airlines|aseman",
+    "Kish Air",
+    "Qeshm Air",
+    "Taban Air",
+    "Caspian Airlines",
+    "Meraj Airlines",
+    "Air Haifa",
+    "Sun d'Or",
+    "Air Cairo",
+    "Nile Air",
+    "Nouvelair",
+    "Afriqiyah Airways|afriqiyah",
+    "Buraq Air",
+    "Badr Airlines",
+    "Tarco Aviation|tarco",
+    "Daallo Airlines|daallo",
+    "Jubba Airways|jubba",
+    "Eritrean Airlines|eritrean",
+    "Air Djibouti",
+    "Coastal Aviation",
+    "Jambojet",
+    "Fly540",
+    "Safarilink",
+    "Skyward Airlines|skyward express",
+    "Malawi Airlines|air malawi",
+    "Proflight Zambia|proflight",
+    "1time",
+    "Velvet Sky",
+    "CemAir",
+    "SA Express|south african express",
+    "Nationwide Airlines|nationwide",
+    "Air Austral",
+    "Ewa Air",
+    "Air Burkina",
+    "Air Côte d'Ivoire|air ivoire",
+    "Air Afrique",
+    "Mauritania Airlines|mauritania",
+    "Cabo Verde Airlines|tacv",
+    "CEIBA Intercontinental|ceiba",
+    "Congo Airways",
+    "ECAir",
+    "Afrijet",
+    "Dana Air",
+    "Aero Contractors",
+    "Med-View Airline|medview",
+    "Ibom Air",
+    "United Nigeria Airlines",
+    "Max Air",
+    "Overland Airways|overland",
+    "Green Africa Airways|green africa",
+    "Bellview Airlines|bellview",
+    "Ghana Airways",
+    "PassionAir",
+    "Starbow",
+    "Eswatini Air",
+    "Trans Australia Airlines|taa|australian airlines",
+    "East-West Airlines|east west",
+    "Link Airways",
+    "Skytrans",
+    "QantasLink",
+    "Alliance Airlines",
+    "Sounds Air",
+    "Air Chathams",
+    "PNG Air",
+    "Air Kiribati",
+    "Air Marshall Islands",
+    "Air Rarotonga",
+    "Polynesian Airlines|polynesian",
+    "Lulutai Airlines",
+    "ASL Airlines|asl",
+    "TNT Airways|tnt",
+    "Cargojet",
+    "AeroLogic",
+    "Nippon Cargo Airlines|nca|nippon cargo",
+    "MNG Airlines|mng",
+    "LTU",
+    "Hapag-Lloyd|hapagfly",
+    "TUI fly",
+    "Aero Lloyd",
+    "SunDair",
+    "InterSky",
+    "People's|peoples viennaline",
+    "MyTravel Airways|mytravel|airtours",
+    "Court Line",
+    "JMC Air|jmc",
+    "Flyglobespan|globespan",
+    "Channel Express",
+    "Jersey European Airways|jersey european",
+    "Air UK",
+    "Manx Airlines|manx",
+    "Brymon Airways|brymon",
+    "Air Southwest",
+    "Air Wales",
+    "ScotAirways",
+    "ValueJet Nigeria",
+    "LIFT Airline",
+    "Global Airlines",
+    "Beond",
+    "VistaJet",
+    "Flexjet"
+  ],
+  "ambiguous": [
+    {
+      "text": "eastern",
+      "answers": ["eastern-air-lines", "eastern-airways"]
+    }
+  ],
+  "notes": "Open list of passenger and cargo airlines, current and defunct. Tiers by recall. Fact sources: https://en.wikipedia.org/wiki/Westray_to_Papa_Westray_flight and https://www.guinnessworldrecords.com/world-records/63191-shortest-domestic-scheduled-flight.html Warnings: near pairs are distinct real airlines. Bare nationality words count where they plainly mean one airline (American, Qatar, Swiss, Thai)."
+}

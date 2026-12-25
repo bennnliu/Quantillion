@@ -1,0 +1,1819 @@
+{
+  "id": "hotel-brand",
+  "slot": 1,
+  "text": "Name a hotel brand.",
+  "label": "Hotel brand",
+  "category": "Travel",
+  "scope": "A hotel, resort, motel or hostel chain or brand, or a famous single hotel trading as a brand.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "hotels and resorts",
+      "hotels & resorts",
+      "and resorts",
+      "hotel",
+      "hotels",
+      "resort",
+      "resorts",
+      "{legal}"
+    ]
+  },
+  "sources": ["https://en.wikipedia.org/wiki/Peabody_Hotel", "https://peabodymemphis.com/peabody-ducks"],
+  "answers": [
+    {
+      "display": "Hilton",
+      "aliases": ["hilton hotels", "hilton hotels and resorts", "hiltons"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Marriott",
+      "aliases": ["marriot", "jw marriott", "jw", "mariott"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Hyatt",
+      "aliases": ["hyatt regency", "grand hyatt", "park hyatt", "hyatt house", "hyatt centric"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Holiday Inn",
+      "aliases": ["holiday inn express", "holiday inns", "holiday inn resort"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Best Western",
+      "aliases": ["best western plus", "best western premier"],
+      "tier": "consensus"
+    },
+    {
+      "display": "The Ritz-Carlton",
+      "aliases": ["ritz carlton", "ritz", "the ritz", "the ritz london", "the ritz paris"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Four Seasons",
+      "aliases": ["4 seasons"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Premier Inn",
+      "aliases": ["premier inns", "hub by premier inn"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Travelodge",
+      "aliases": ["travel lodge"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Sheraton",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Westin",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "InterContinental",
+      "aliases": ["intercon", "inter continental", "intercontinental hotels group"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Radisson",
+      "aliases": ["radisson blu"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ramada",
+      "aliases": ["ramada inn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Novotel",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ibis",
+      "aliases": ["ibis budget", "ibis styles"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Motel 6",
+      "aliases": ["motel six"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Super 8",
+      "aliases": ["super eight"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Days Inn",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Comfort Inn",
+      "aliases": ["comfort suites", "comfort"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hampton Inn",
+      "aliases": ["hampton", "hampton by hilton", "hampton inn and suites"],
+      "tier": "offindex"
+    },
+    {
+      "display": "W Hotels",
+      "aliases": ["w"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Waldorf Astoria",
+      "aliases": ["waldorf"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wyndham",
+      "aliases": ["wyndham garden", "wyndham grand"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Accor",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sofitel",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mercure",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Crowne Plaza",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "DoubleTree",
+      "aliases": ["double tree", "doubletree by hilton"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Embassy Suites",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Courtyard by Marriott",
+      "aliases": ["courtyard", "courtyard marriott"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fairmont",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mandarin Oriental",
+      "aliases": ["mandarin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Shangri-La",
+      "aliases": ["shangrila"],
+      "tier": "offindex"
+    },
+    {
+      "display": "St. Regis",
+      "aliases": ["saint regis"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kempinski",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "La Quinta",
+      "aliases": ["la quinta inn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Quality Inn",
+      "aliases": ["quality"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aloft",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Moxy",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Residence Inn",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fairfield Inn",
+      "aliases": ["fairfield"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Conrad",
+      "aliases": ["conrad hotels"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hilton Garden Inn",
+      "aliases": ["garden inn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kimpton",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hotel Indigo",
+      "aliases": ["indigo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Raffles",
+      "aliases": ["raffles singapore"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Peninsula",
+      "aliases": ["the peninsula", "peninsula hotels"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rosewood",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jumeirah",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Taj",
+      "aliases": ["taj hotels", "taj mahal palace"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pullman",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Park Inn",
+      "aliases": ["park inn by radisson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Red Roof Inn",
+      "aliases": ["red roof"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Econo Lodge",
+      "aliases": ["econolodge"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Howard Johnson",
+      "aliases": ["howard johnson's", "hojo"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Extended Stay America",
+      "aliases": ["extended stay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Omni",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sandals",
+      "aliases": ["sandals resorts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Club Med",
+      "aliases": ["clubmed"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Britannia",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hard Rock Hotel",
+      "aliases": ["hard rock"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Caesars Palace",
+      "aliases": ["caesars"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bellagio",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "MGM Grand",
+      "aliases": ["mgm"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wynn",
+      "aliases": ["wynn las vegas", "encore"],
+      "tier": "offindex"
+    },
+    {
+      "display": "The Venetian",
+      "aliases": ["venetian", "venetian las vegas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Atlantis",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Disney Resorts",
+      "aliases": ["disney", "disneyland hotel", "disney hotels", "disney world"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trump Hotels",
+      "aliases": ["trump"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Savoy",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "IHG",
+      "aliases": ["ihg hotels"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Butlins",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Center Parcs",
+      "aliases": ["centre parcs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Burj Al Arab",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mandalay Bay",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Luxor",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Flamingo",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Marina Bay Sands",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Le Méridien",
+      "aliases": ["meridien"],
+      "tier": "edge"
+    },
+    {
+      "display": "Renaissance",
+      "aliases": ["renaissance hotels"],
+      "tier": "edge"
+    },
+    {
+      "display": "SpringHill Suites",
+      "aliases": ["springhill"],
+      "tier": "edge"
+    },
+    {
+      "display": "TownePlace Suites",
+      "aliases": ["towneplace"],
+      "tier": "edge"
+    },
+    {
+      "display": "AC Hotels",
+      "aliases": ["ac by marriott", "ac"],
+      "tier": "edge"
+    },
+    {
+      "display": "Autograph Collection",
+      "aliases": ["autograph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tribute Portfolio",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Curio Collection",
+      "aliases": ["curio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canopy by Hilton",
+      "aliases": ["canopy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Homewood Suites",
+      "aliases": ["homewood"],
+      "tier": "edge"
+    },
+    {
+      "display": "Home2 Suites",
+      "aliases": ["home2", "home 2 suites"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tru by Hilton",
+      "aliases": ["tru"],
+      "tier": "edge"
+    },
+    {
+      "display": "Andaz",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Thompson Hotels",
+      "aliases": ["thompson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyatt Place",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Staybridge Suites",
+      "aliases": ["staybridge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Candlewood Suites",
+      "aliases": ["candlewood"],
+      "tier": "edge"
+    },
+    {
+      "display": "Six Senses",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Regent",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Banyan Tree",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aman",
+      "aliases": ["aman resorts", "amanresorts", "amangiri"],
+      "tier": "edge"
+    },
+    {
+      "display": "Belmond",
+      "aliases": ["mount nelson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bulgari",
+      "aliases": ["bvlgari"],
+      "tier": "edge"
+    },
+    {
+      "display": "Armani Hotel",
+      "aliases": ["armani"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rotana",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Oberoi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Meliá",
+      "aliases": ["melia", "sol melia", "gran melia"],
+      "tier": "edge"
+    },
+    {
+      "display": "NH Hotels",
+      "aliases": ["nh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Riu",
+      "aliases": ["riu hotels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Iberostar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Barceló",
+      "aliases": ["barcelo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scandic",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Swissôtel",
+      "aliases": ["swissotel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mövenpick",
+      "aliases": ["movenpick"],
+      "tier": "edge"
+    },
+    {
+      "display": "Radisson Red",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Country Inn & Suites",
+      "aliases": ["country inn and suites", "country inn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sleep Inn",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Clarion",
+      "aliases": ["clarion inn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Choice Hotels",
+      "aliases": ["choice"],
+      "tier": "edge"
+    },
+    {
+      "display": "Microtel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Baymont",
+      "aliases": ["baymont inn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Americas Best Value Inn",
+      "aliases": ["americas best value"],
+      "tier": "edge"
+    },
+    {
+      "display": "Knights Inn",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rodeway Inn",
+      "aliases": ["rodeway"],
+      "tier": "edge"
+    },
+    {
+      "display": "Drury",
+      "aliases": ["drury inn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loews",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "CitizenM",
+      "aliases": ["citizen m"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yotel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Generator",
+      "aliases": ["generator hostels"],
+      "tier": "edge"
+    },
+    {
+      "display": "easyHotel",
+      "aliases": ["easy hotel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Premier Lodge",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jurys Inn",
+      "aliases": ["jurys"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leonardo",
+      "aliases": ["leonardo royal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Malmaison",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hotel du Vin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Village Hotels",
+      "aliases": ["village"],
+      "tier": "edge"
+    },
+    {
+      "display": "Great Wolf Lodge",
+      "aliases": ["great wolf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Margaritaville",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "25hours",
+      "aliases": ["25 hours"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ace Hotel",
+      "aliases": ["ace"],
+      "tier": "edge"
+    },
+    {
+      "display": "Anantara",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Baccarat Hotel",
+      "aliases": ["baccarat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cheval Blanc",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Langham",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dorchester Collection",
+      "aliases": ["dorchester"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dusit",
+      "aliases": ["dusit thani"],
+      "tier": "edge"
+    },
+    {
+      "display": "Edition",
+      "aliases": ["the edition"],
+      "tier": "edge"
+    },
+    {
+      "display": "Element",
+      "aliases": ["element by westin", "element hotels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hotel Okura",
+      "aliases": ["okura"],
+      "tier": "edge"
+    },
+    {
+      "display": "Toyoko Inn",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "APA Hotel",
+      "aliases": ["apa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Centara",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pan Pacific",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Millennium",
+      "aliases": ["millennium hotels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Copthorne",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ITC Hotels",
+      "aliases": ["itc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leela",
+      "aliases": ["the leela"],
+      "tier": "edge"
+    },
+    {
+      "display": "OYO",
+      "aliases": ["oyo rooms"],
+      "tier": "edge"
+    },
+    {
+      "display": "YHA",
+      "aliases": ["hostelling international"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Hoxton",
+      "aliases": ["hoxton"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mama Shelter",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Soho House",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Motel One",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "B&B Hotels",
+      "aliases": ["b and b hotels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Campanile",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Golden Tulip",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "F1",
+      "aliases": ["formula 1", "hotel f1", "formule 1"],
+      "tier": "edge"
+    },
+    {
+      "display": "Delano",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Viceroy",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Montage",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Relais & Châteaux",
+      "aliases": ["relais and chateaux"],
+      "tier": "edge"
+    },
+    {
+      "display": "Steigenberger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "H10",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pestana",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Secrets Resorts",
+      "aliases": ["secrets"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dreams Resorts",
+      "aliases": ["dreams"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beaches Resorts",
+      "aliases": ["beaches"],
+      "tier": "edge"
+    },
+    {
+      "display": "Protea",
+      "aliases": ["protea hotels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Macdonald Hotels",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "De Vere",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Thistle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sonesta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Red Lion",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Studio 6",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Delta Hotels",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Four Points by Sheraton",
+      "aliases": ["four points"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Luxury Collection",
+      "aliases": ["luxury collection"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gaylord",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Park Plaza",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wingate",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Plaza Hotel",
+      "aliases": ["the plaza"],
+      "tier": "edge"
+    },
+    {
+      "display": "Claridge's",
+      "aliases": ["claridges"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pontins",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cosmopolitan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Aria",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Mirage",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Excalibur",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Circus Circus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Stratosphere",
+      "aliases": ["strat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Treasure Island",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Resorts World",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Paris Las Vegas",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fontainebleau",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Harrah's",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Golden Nugget",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Borgata",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Foxwoods",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mohegan Sun",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tropicana",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chateau Marmont",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Beverly Hills Hotel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Beverly Wilshire",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gleneagles",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Connaught",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Lanesborough",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hotel Adlon",
+      "aliases": ["adlon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hotel Sacher",
+      "aliases": ["sacher"],
+      "tier": "edge"
+    },
+    {
+      "display": "Belmond Cipriani",
+      "aliases": ["cipriani"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nobu Hotels",
+      "aliases": ["nobu"],
+      "tier": "edge"
+    },
+    {
+      "display": "One&Only",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Soneva",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Virgin Hotels",
+      "aliases": ["virgin"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Standard",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rixos",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mantra",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Peppers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Address Hotels",
+      "aliases": ["address"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rove",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Van der Valk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pierre & Vacances",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rocco Forte",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Clayton",
+      "aliases": ["clayton hotels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maldron",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Point A",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Z Hotels",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Staycity",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Warner Leisure",
+      "aliases": ["warner hotels", "warner"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dream Hotels",
+      "aliases": ["dream"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pod Hotels",
+      "aliases": ["pod"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arlo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hotel Jen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Traders",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "New World",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Marco Polo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Adina",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Quest",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rydges",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Novum",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Thon Hotels",
+      "aliases": ["thon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Strawberry",
+      "aliases": ["nordic choice"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sokos",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Budget Inn",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Greenbrier",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Broadmoor",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hotel del Coronado",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Biltmore",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Breakers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Algonquin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Carlyle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kalahari",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nickelodeon Hotels",
+      "aliases": ["nickelodeon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Legoland Hotel",
+      "aliases": ["legoland"],
+      "tier": "edge"
+    },
+    {
+      "display": "Haven",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Imperial Hotel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stanley Hotel",
+      "aliases": ["the stanley"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hotel Chelsea",
+      "aliases": ["chelsea hotel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ashford Castle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Treehouse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Grand Mercure",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "City Lodge",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Oberoi Trident",
+      "aliases": ["trident"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cinnamon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sun City",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Palms",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sahara",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Sands",
+      "aliases": ["venetian sands"],
+      "tier": "edge"
+    },
+    {
+      "display": "New York-New York",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Park MGM",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sonder",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Royalton",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "TUI Blue",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "The Peabody",
+      "aliases": ["peabody hotel"],
+      "tier": "fattail",
+      "fact": "At the Peabody hotel in Memphis, a small group of ducks marches to the lobby fountain every day."
+    }
+  ],
+  "tail": [
+    "1 Hotels|one hotels",
+    "21c Museum Hotels|21c",
+    "Alila",
+    "Amari",
+    "Apex Hotels|apex",
+    "Archer Hotel",
+    "Ascott",
+    "Citadines",
+    "Somerset",
+    "Ascend Collection|ascend",
+    "Atlantica",
+    "Avani",
+    "Aqua Hotels",
+    "Bahia Principe",
+    "Barrière",
+    "Cambria|cambria suites",
+    "Capella",
+    "Cordis",
+    "Como Hotels|como",
+    "Constance Hotels",
+    "Corinthia",
+    "Even Hotels",
+    "Graduate Hotels|graduate",
+    "Grupo Posadas|fiesta americana",
+    "Fiesta Inn",
+    "Hoshino Resorts|hoshino",
+    "Nikko|hotel nikko",
+    "Prince Hotels|prince",
+    "Dormy Inn",
+    "Route Inn",
+    "Jin Jiang",
+    "Huazhu|h world|hanting",
+    "7 Days Inn|7 days",
+    "GreenTree Inn|greentree",
+    "Atour",
+    "Wanda Vista|wanda",
+    "Lotte Hotel|lotte",
+    "Shilla",
+    "Minor Hotels|minor",
+    "Meritus",
+    "ParkRoyal|park royal",
+    "Far East Hospitality",
+    "Swiss-Belhotel|swiss belhotel",
+    "Archipelago",
+    "Santika",
+    "Lemon Tree",
+    "Ginger",
+    "RedDoorz",
+    "FabHotels",
+    "Zostel",
+    "Treebo",
+    "Selina",
+    "a&o|a and o hostels",
+    "Meininger",
+    "St Christopher's Inns|st christophers",
+    "nhow",
+    "Room Mate",
+    "Première Classe",
+    "Kyriad",
+    "Adagio",
+    "MGallery",
+    "Handwritten Collection",
+    "Tribe",
+    "Mondrian",
+    "SLS",
+    "Morgans",
+    "Sunset Marquis",
+    "Pendry",
+    "Auberge|auberge resorts",
+    "Oetker Collection",
+    "Leading Hotels of the World",
+    "Small Luxury Hotels|slh",
+    "Preferred Hotels",
+    "Warwick",
+    "Maritim",
+    "Dorint",
+    "Vincci",
+    "Eurostars",
+    "Paradores|parador",
+    "Vila Galé",
+    "Starhotels",
+    "Bettoja",
+    "Hipotels",
+    "Princess Hotels",
+    "Palladium",
+    "Excellence Resorts",
+    "AMResorts|amr",
+    "Couples Resorts",
+    "Sun International",
+    "Southern Sun",
+    "Serena|serena hotels",
+    "Azalaï",
+    "Tsogo Sun",
+    "Red Carnation",
+    "AmericInn",
+    "Cobblestone",
+    "WoodSpring Suites|woodspring",
+    "MainStay Suites",
+    "Suburban Studios",
+    "InTown Suites",
+    "HomeTowne Studios",
+    "Vagabond Inn",
+    "Travelers Inn",
+    "Magnuson",
+    "GreenPark",
+    "Coast Hotels",
+    "Sandman",
+    "Protur",
+    "Motto by Hilton|motto",
+    "Tempo by Hilton|tempo",
+    "Signia",
+    "LXR",
+    "Spark by Hilton|spark",
+    "StayAPT",
+    "Vignette Collection",
+    "voco",
+    "Avid|avid hotels",
+    "Atwell Suites",
+    "Garner",
+    "Caption by Hyatt|caption",
+    "Alua",
+    "Destination by Hyatt",
+    "JdV|joie de vivre",
+    "Miraval",
+    "art'otel|artotel",
+    "Outrigger",
+    "Aston",
+    "Hawthorn Suites|hawthorn",
+    "TRYP",
+    "Dolce",
+    "Trademark Collection",
+    "Registry Collection",
+    "My Place",
+    "Hyatt Ziva|ziva",
+    "Hyatt Zilara|zilara",
+    "Unbound Collection",
+    "City Express",
+    "StudioRes",
+    "Design Hotels",
+    "NoMad",
+    "LivSmart Studios",
+    "Angsana",
+    "Cassia",
+    "Emblems Collection",
+    "Hyde",
+    "SO/|so hotels",
+    "greet",
+    "BreakFree",
+    "Mantis",
+    "Faena",
+    "Orient Express",
+    "Jo&Joe",
+    "Radisson Collection",
+    "Radisson Individuals",
+    "prizeotel",
+    "Everhome Suites|everhome",
+    "Scottish Inns",
+    "Red Carpet Inn",
+    "Budget Host",
+    "Masters Inn",
+    "National 9",
+    "Passport Inn",
+    "Shilo Inns|shilo",
+    "Nemacolin",
+    "Bunkhouse",
+    "Freehand",
+    "The LINE",
+    "Proper Hotels|proper",
+    "Palmer House",
+    "The Drake",
+    "The Pierre",
+    "QHotels",
+    "Guoman",
+    "The Doyle Collection",
+    "Zip by Premier Inn|zip",
+    "Wilde",
+    "Firmdale|firmdale hotels",
+    "The Pig",
+    "Innkeeper's Lodge",
+    "Greene King Inns|old english inns",
+    "Park Grand",
+    "Strand Palace",
+    "Royal National",
+    "Dalata",
+    "First Hotels",
+    "Elite Hotels|elite",
+    "Cabinn",
+    "Zleep",
+    "Comwell",
+    "Fletcher",
+    "Bastion Hotels|bastion",
+    "Bilderberg",
+    "Postillion",
+    "Stayokay",
+    "Ruby Hotels|ruby",
+    "IntercityHotel",
+    "Lindner",
+    "Achat",
+    "Vienna House",
+    "Arcotel",
+    "Falkensteiner",
+    "Austria Trend",
+    "A-ROSA",
+    "Robinson Club|robinson",
+    "Aldiana",
+    "Louvre Hotels",
+    "Balladins",
+    "Logis Hotels|logis",
+    "Belambra",
+    "Silken",
+    "Catalonia Hotels|catalonia",
+    "Sercotel",
+    "Ilunion",
+    "Lopesan",
+    "Servigroup",
+    "Grupotel",
+    "Globales",
+    "Ushuaïa",
+    "Petit Palace",
+    "UNA Hotels|una",
+    "Baglioni",
+    "Grecotel",
+    "Mitsis",
+    "Ikos|ikos resorts",
+    "Louis Hotels",
+    "Electra",
+    "Divani",
+    "Dedeman",
+    "Divan",
+    "Titanic Hotels|titanic",
+    "Maxx Royal",
+    "Orbis",
+    "Gołębiewski",
+    "Azimut",
+    "Hotel New Otani|new otani",
+    "Super Hotel",
+    "Tokyu Stay",
+    "Washington Hotel",
+    "Mitsui Garden Hotel|mitsui garden",
+    "Daiwa Roynet",
+    "Sotetsu Fresa Inn|sotetsu",
+    "Villa Fontaine",
+    "Rihga Royal|rihga",
+    "Nine Hours|9 hours",
+    "First Cabin",
+    "Hotel Gracery|gracery",
+    "MyStays|hotel mystays",
+    "Keio Plaza",
+    "Vivanta",
+    "The Lalit",
+    "Royal Orchid",
+    "Sarovar",
+    "The Park Hotels",
+    "Fortune Hotels|fortune",
+    "WelcomHotel",
+    "Club Mahindra",
+    "Sterling Holidays|sterling",
+    "The Fern",
+    "Jetwing",
+    "Heritance",
+    "Avari",
+    "Pearl Continental",
+    "Hotel 81",
+    "Fragrance Hotel|fragrance",
+    "Frasers|frasers hospitality|fraser suites",
+    "Oasia",
+    "Kerry Hotels|kerry",
+    "Sunway",
+    "Berjaya",
+    "Genting",
+    "Tune Hotels|tune",
+    "Royale Chulan",
+    "Harris",
+    "POP! Hotels",
+    "Amaris",
+    "Sahid",
+    "Horison",
+    "favehotel",
+    "Shama",
+    "OZO",
+    "Chatrium",
+    "Hop Inn",
+    "Vinpearl",
+    "Muong Thanh",
+    "Hotel Sogo|sogo",
+    "Red Planet",
+    "Go Hotels",
+    "Seda",
+    "Henann",
+    "Regal",
+    "Harbour Plaza",
+    "Rosedale",
+    "Niccolo",
+    "Eaton",
+    "Dorsett",
+    "The Mira",
+    "Home Inn",
+    "Jinjiang Inn",
+    "JI Hotel|ji",
+    "Narada",
+    "Jinling",
+    "Evergreen",
+    "Caesar Park",
+    "Paradise City",
+    "Kensington",
+    "Vida",
+    "Palazzo Versace|versace",
+    "Rayhaan",
+    "Dan Hotels|dan",
+    "Isrotel",
+    "Fattal",
+    "Onomo",
+    "Sarova",
+    "Singita",
+    "&Beyond",
+    "Peermont",
+    "Cresta",
+    "Eko Hotel|eko",
+    "Sopa Lodges|sopa",
+    "Atura",
+    "Vibe Hotels|vibe",
+    "Rendezvous",
+    "Oaks",
+    "Ovolo",
+    "Meriton",
+    "Punthill",
+    "Distinction",
+    "Heritage",
+    "Sudima",
+    "JUCY Snooze|jucy",
+    "Nomads",
+    "Wake Up!",
+    "Camino Real",
+    "Krystal",
+    "Presidente",
+    "Misión",
+    "Live Aqua",
+    "Palace Resorts",
+    "Moon Palace",
+    "Vidanta",
+    "El Dorado",
+    "Karisma",
+    "Decameron",
+    "GHL",
+    "Estelar",
+    "Casa Andina",
+    "Libertador",
+    "Costa del Sol",
+    "Explora",
+    "Tierra",
+    "Blue Tree",
+    "Othon",
+    "Fasano",
+    "Alvear",
+    "Cubanacan",
+    "Breezes",
+    "SuperClubs",
+    "Occidental",
+    "Wombat's",
+    "PLUS Hostels",
+    "Safestay",
+    "Clink",
+    "Astor",
+    "Samesun",
+    "Hotel Danieli|danieli",
+    "Gritti Palace",
+    "Hotel Negresco|negresco",
+    "Le Bristol|bristol",
+    "Plaza Athénée",
+    "Le Meurice|meurice",
+    "Hotel de Crillon|crillon",
+    "George V",
+    "Copacabana Palace",
+    "Reid's Palace",
+    "La Mamounia|mamounia",
+    "Mena House",
+    "The Goring",
+    "Brown's Hotel|browns",
+    "Cliveden",
+    "The Balmoral",
+    "The Midland",
+    "Champneys"
+  ],
+  "ambiguous": [],
+  "notes": "Open list, tiers by recall. Famous single hotels that trade as brands (Savoy, Bellagio) are accepted so that a real hotel name is not refused. Fact sources: https://en.wikipedia.org/wiki/Peabody_Hotel and https://www.atlasobscura.com/places/peabody-hotel-duck-march Warnings: Prince/Princess and Aman/AMResorts are distinct real brands."
+}

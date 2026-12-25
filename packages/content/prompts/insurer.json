@@ -1,0 +1,1633 @@
+{
+  "id": "insurer",
+  "slot": 2,
+  "text": "Name an insurance company.",
+  "label": "Insurance company",
+  "category": "Insurance",
+  "scope": "Insurers and reinsurers, past or present, with Lloyd's. Brokers and price sites don't count.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 140,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "insurance",
+      "insurance group",
+      "insurance company",
+      "insurance co",
+      "group",
+      "assurance",
+      "holdings",
+      "financial",
+      "life",
+      "life insurance",
+      "mutual",
+      "general insurance",
+      "financial group",
+      "direct",
+      "re",
+      "{legal}"
+    ]
+  },
+  "sources": [
+    "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/10/the-world-s-largest-property-and-casualty-insurers-2026-107114845",
+    "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/10/the-world-s-largest-life-insurers-2026-106591941",
+    "https://en.wikipedia.org/wiki/List_of_largest_insurance_companies"
+  ],
+  "answers": [
+    {
+      "display": "Allianz",
+      "tier": "consensus",
+      "aliases": ["allianz care", "allianz partners", "allianz life", "allianz direct"]
+    },
+    {
+      "display": "AXA",
+      "tier": "consensus",
+      "aliases": ["axa health", "axa ppp", "swiftcover"]
+    },
+    {
+      "display": "GEICO",
+      "aliases": ["gieco", "geiko"],
+      "tier": "consensus"
+    },
+    {
+      "display": "State Farm",
+      "aliases": ["statefarm"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Prudential",
+      "aliases": ["pru", "prudential financial", "prudential plc"],
+      "tier": "consensus"
+    },
+    {
+      "display": "AIG",
+      "aliases": ["american international group", "american general", "aig life"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Progressive",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Aviva",
+      "aliases": ["norwich union", "aviva health"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Allstate",
+      "aliases": ["all state", "allstate insurance"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Lloyd's of London",
+      "aliases": ["lloyds", "lloyd's"],
+      "tier": "crowded"
+    },
+    {
+      "display": "MetLife",
+      "aliases": ["met life"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Zurich",
+      "aliases": ["zurich insurance", "zurich north america"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Berkshire Hathaway",
+      "aliases": ["berkshire"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Liberty Mutual",
+      "aliases": ["liberty"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Travelers",
+      "aliases": ["travellers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nationwide",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Farmers",
+      "aliases": ["farmers insurance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "USAA",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "New York Life",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "MassMutual",
+      "aliases": ["mass mutual"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Northwestern Mutual",
+      "aliases": ["northwestern"],
+      "tier": "offindex"
+    },
+    {
+      "display": "The Hartford",
+      "aliases": ["hartford"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chubb",
+      "aliases": ["ace"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Munich Re",
+      "aliases": ["munich reinsurance", "munichre", "muenchener rueck"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Swiss Re",
+      "aliases": ["swiss reinsurance", "swissre"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Generali",
+      "aliases": ["assicurazioni generali"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Legal & General",
+      "aliases": ["l&g", "legal and general"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Admiral",
+      "tier": "offindex",
+      "aliases": ["admiral group"]
+    },
+    {
+      "display": "Direct Line",
+      "aliases": ["directline", "direct line group"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ping An",
+      "aliases": ["pingan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "China Life",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "AIA",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Manulife",
+      "aliases": ["john hancock"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sun Life",
+      "aliases": ["sunlife"],
+      "tier": "offindex"
+    },
+    {
+      "display": "UnitedHealth",
+      "aliases": ["united healthcare", "unitedhealthcare", "united health"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cigna",
+      "aliases": ["cigna group"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aetna",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Humana",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Blue Cross Blue Shield",
+      "aliases": ["bcbs", "blue cross", "blue shield"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Anthem",
+      "aliases": ["elevance", "elevance health", "wellpoint", "carelon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kaiser Permanente",
+      "aliases": ["kaiser"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aflac",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Lemonade",
+      "tier": "offindex",
+      "aliases": ["lemonade pet"]
+    },
+    {
+      "display": "Bupa",
+      "tier": "offindex",
+      "aliases": ["bupa global"]
+    },
+    {
+      "display": "RSA",
+      "aliases": ["royal and sun alliance", "royal sun alliance", "more than", "more th>n", "royal insurance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Churchill",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Hiscox",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "LIC",
+      "aliases": ["life insurance corporation of india", "lic of india"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tokio Marine",
+      "aliases": ["tokyo marine"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nippon Life",
+      "aliases": ["nissay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mapfre",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Aegon",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "American Family",
+      "aliases": ["amfam"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Esurance",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Root",
+      "tier": "offindex",
+      "noFuzzy": true,
+      "aliases": []
+    },
+    {
+      "display": "Equitable Life",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Standard Life",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Scottish Widows",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Hannover Re",
+      "aliases": ["hanover re"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Erie Insurance",
+      "aliases": ["erie"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lincoln Financial",
+      "aliases": ["lincoln", "lincoln national"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Guardian",
+      "aliases": ["guardian life"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Transamerica",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Mutual of Omaha",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Hastings",
+      "aliases": ["hastings direct", "hastings insurance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "esure",
+      "aliases": ["sheilas wheels", "sheila's wheels", "sheilas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "LV=",
+      "aliases": ["lv", "liverpool victoria", "lv general insurance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Saga",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "QBE",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Ergo",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "AA",
+      "aliases": ["automobile association"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tesco Bank",
+      "aliases": ["tesco", "tesco insurance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Farm Bureau",
+      "aliases": ["farm bureau insurance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gerber Life",
+      "aliases": ["gerber"],
+      "tier": "offindex"
+    },
+    {
+      "display": "SCOR",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Everest",
+      "aliases": ["everest re"],
+      "tier": "edge"
+    },
+    {
+      "display": "RenaissanceRe",
+      "aliases": ["renaissance re", "renre"],
+      "tier": "edge"
+    },
+    {
+      "display": "Markel",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "W. R. Berkley",
+      "aliases": ["berkley", "wr berkley"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cincinnati Financial",
+      "aliases": ["cincinnati", "cincinnati insurance"],
+      "tier": "edge"
+    },
+    {
+      "display": "CNA",
+      "aliases": ["cna financial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Principal",
+      "aliases": ["principal financial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pacific Life",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Genworth",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Unum",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Voya",
+      "tier": "edge",
+      "aliases": ["reliastar"]
+    },
+    {
+      "display": "Colonial Penn",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Globe Life",
+      "aliases": ["torchmark"],
+      "tier": "edge"
+    },
+    {
+      "display": "Penn Mutual",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Thrivent",
+      "tier": "edge",
+      "aliases": ["thrivent financial"]
+    },
+    {
+      "display": "Primerica",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Assurant",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Old Republic",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Fidelity National Financial",
+      "aliases": ["fnf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Centene",
+      "tier": "edge",
+      "aliases": ["wellcare", "health net", "ambetter"]
+    },
+    {
+      "display": "Molina",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Oscar Health",
+      "aliases": ["oscar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Clover Health",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Highmark",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Amica",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Safeco",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "NFU Mutual",
+      "aliases": ["nfu", "national farmers union"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vitality",
+      "aliases": ["vitalityhealth", "PruProtect"],
+      "tier": "edge"
+    },
+    {
+      "display": "Royal London",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Phoenix Group",
+      "aliases": ["phoenix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beazley",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ecclesiastical",
+      "aliases": ["benefact"],
+      "tier": "edge"
+    },
+    {
+      "display": "Commercial Union",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Equitable",
+      "tier": "edge",
+      "aliases": ["axa equitable"]
+    },
+    {
+      "display": "AXA XL",
+      "aliases": ["xl", "xl catlin", "catlin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suncorp",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "IAG",
+      "aliases": ["insurance australia group", "nrma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Medibank",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Intact",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Fairfax",
+      "aliases": ["fairfax financial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Canada Life",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Desjardins",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Talanx",
+      "aliases": ["hdi"],
+      "tier": "edge"
+    },
+    {
+      "display": "HUK-Coburg",
+      "aliases": ["huk", "huk coburg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vienna Insurance Group",
+      "aliases": ["vig", "wiener stadtische"],
+      "tier": "edge"
+    },
+    {
+      "display": "Uniqa",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Helvetia",
+      "aliases": ["helvetia baloise"],
+      "tier": "edge"
+    },
+    {
+      "display": "Baloise",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Swiss Life",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CNP Assurances",
+      "aliases": ["cnp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Groupama",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Covéa",
+      "aliases": ["maaf", "mma"],
+      "tier": "edge"
+    },
+    {
+      "display": "MAIF",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "MACIF",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Crédit Agricole Assurances",
+      "aliases": ["credit agricole"],
+      "tier": "edge"
+    },
+    {
+      "display": "BNP Paribas Cardif",
+      "aliases": ["cardif"],
+      "tier": "edge"
+    },
+    {
+      "display": "NN",
+      "aliases": ["nn group", "nationale nederlanden"],
+      "tier": "edge"
+    },
+    {
+      "display": "a.s.r.",
+      "aliases": ["asr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Achmea",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "KBC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "UnipolSai",
+      "aliases": ["unipol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sampo",
+      "aliases": ["if p&c", "sampo group", "if insurance", "if"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tryg",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Storebrand",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Gjensidige",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "PZU",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Dai-ichi Life",
+      "aliases": ["daiichi life", "dai ichi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sumitomo Life",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Japan Post Insurance",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sompo",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "MS&AD",
+      "aliases": ["mitsui sumitomo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Samsung Life",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Samsung Fire",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CPIC",
+      "aliases": ["china pacific", "china pacific insurance"],
+      "tier": "edge"
+    },
+    {
+      "display": "PICC",
+      "aliases": ["people's insurance company of china"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fubon",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Great Eastern",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "HDFC Life",
+      "aliases": ["hdfc"],
+      "tier": "edge"
+    },
+    {
+      "display": "ICICI Prudential",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "SBI Life",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Bajaj Allianz",
+      "aliases": ["bajaj"],
+      "tier": "edge"
+    },
+    {
+      "display": "Star Health",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Acko",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Digit",
+      "aliases": ["go digit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sanlam",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Old Mutual",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Discovery",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "OUTsurance",
+      "aliases": ["outsurance"],
+      "tier": "edge"
+    },
+    {
+      "display": "ZhongAn",
+      "aliases": ["zhong an"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eagle Star",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Pearl",
+      "aliases": ["pearl assurance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Friends Provident",
+      "aliases": ["friends life"],
+      "tier": "edge"
+    },
+    {
+      "display": "The General",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Auto Club",
+      "aliases": ["aaa"],
+      "tier": "edge"
+    },
+    {
+      "display": "FM Global",
+      "aliases": ["fm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hippo",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Next Insurance",
+      "aliases": ["next"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marshmallow",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ManyPets",
+      "aliases": ["bought by many"],
+      "tier": "edge"
+    },
+    {
+      "display": "Petplan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Trupanion",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gen Re",
+      "aliases": ["general re", "general reinsurance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kemper",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mercury General",
+      "aliases": ["mercury"],
+      "tier": "edge"
+    },
+    {
+      "display": "The Hanover",
+      "aliases": ["hanover"],
+      "tier": "edge"
+    },
+    {
+      "display": "Athene",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jackson",
+      "aliases": ["jackson national"],
+      "tier": "edge"
+    },
+    {
+      "display": "American Financial Group",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "First American",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "21st Century",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Elephant",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "AAMI",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "NIB",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Great-West Lifeco",
+      "aliases": ["great west", "great west life"],
+      "tier": "edge"
+    },
+    {
+      "display": "Income",
+      "aliases": ["ntuc income"],
+      "tier": "edge"
+    },
+    {
+      "display": "ICICI Lombard",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "RAC",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Corebridge",
+      "aliases": ["corebridge financial"],
+      "tier": "edge"
+    },
+    {
+      "display": "TIAA",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Delta Dental",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "VSP",
+      "aliases": ["vision service plan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Colonial Life",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Combined Insurance",
+      "aliases": ["combined"],
+      "tier": "edge"
+    },
+    {
+      "display": "Foremost",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Hagerty",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fireman's Fund",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bankers Life",
+      "aliases": ["cno", "cno financial", "conseco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Knights of Columbus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "WoodmenLife",
+      "aliases": ["woodmen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Western & Southern",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Physicians Mutual",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Florida Blue",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Horizon Blue Cross",
+      "aliases": ["horizon", "horizon bcbs"],
+      "tier": "edge"
+    },
+    {
+      "display": "CareFirst",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Premera",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "National General",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Citizens Property Insurance",
+      "aliases": ["citizens"],
+      "tier": "edge"
+    },
+    {
+      "display": "St. Paul",
+      "aliases": ["st paul companies"],
+      "tier": "edge"
+    },
+    {
+      "display": "Simplyhealth",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Benenden Health",
+      "aliases": ["benenden"],
+      "tier": "edge"
+    },
+    {
+      "display": "Co-op Insurance",
+      "aliases": ["co-op", "cis", "cooperative insurance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Privilege",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Irish Life",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "VHI",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Laya Healthcare",
+      "aliases": ["laya"],
+      "tier": "edge"
+    },
+    {
+      "display": "Budget Direct",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Youi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "RACV",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "RACQ",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "HCF",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Niva Bupa",
+      "aliases": ["max bupa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tata AIG",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Care Health",
+      "aliases": ["care health insurance"],
+      "tier": "edge"
+    },
+    {
+      "display": "United India Insurance",
+      "aliases": ["united india"],
+      "tier": "edge"
+    },
+    {
+      "display": "National Insurance Company",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Oriental Insurance",
+      "aliases": ["oriental"],
+      "tier": "edge"
+    },
+    {
+      "display": "IFFCO Tokio",
+      "aliases": ["iffco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Delta Lloyd",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ING",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "CZ",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "VGZ",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Techniker Krankenkasse",
+      "aliases": ["techniker", "tk"],
+      "tier": "edge"
+    },
+    {
+      "display": "AOK",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Barmer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Swica",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "CSS",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Helsana",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Die Mobiliar",
+      "aliases": ["la mobiliere", "mobiliar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matmut",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sanitas",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Adeslas",
+      "aliases": ["segurcaixa adeslas", "segurcaixa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Línea Directa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Skandia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Warta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Devoted Health",
+      "aliases": ["devoted"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crum & Forster",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Philadelphia Contributionship",
+      "aliases": ["contributionship"],
+      "tier": "fattail",
+      "fact": "Organised in 1752 with help from Benjamin Franklin's newspaper, it set out to insure homes against fire."
+    }
+  ],
+  "tail": [
+    "Sun Fire Office",
+    "Phoenix Assurance",
+    "Alliance Assurance",
+    "Royal Exchange Assurance|royal exchange",
+    "Amicable Society",
+    "Hand in Hand",
+    "London Assurance",
+    "Guardian Royal Exchange",
+    "Britannic",
+    "Clerical Medical",
+    "Scottish Amicable",
+    "Scottish Mutual",
+    "Resolution",
+    "Chesnara",
+    "OneFamily",
+    "Shepherds Friendly",
+    "The Exeter",
+    "Cirencester Friendly",
+    "Aioi Nissay Dowa|aioi",
+    "Aspen",
+    "Axis Capital",
+    "Allied World",
+    "Argo",
+    "Ascot",
+    "Validus",
+    "Endurance",
+    "Sirius|siriuspoint",
+    "Greenlight Re",
+    "Hamilton",
+    "Fidelis",
+    "Convex",
+    "Inigo",
+    "Kiln",
+    "Amlin|ms amlin",
+    "Chaucer",
+    "Atrium",
+    "Apollo",
+    "Novae",
+    "Odyssey Re|odyssey",
+    "TransRe|transatlantic re",
+    "Korean Re",
+    "China Re",
+    "GIC Re",
+    "Toa Re",
+    "Africa Re",
+    "Berkshire Hathaway Specialty",
+    "National Indemnity",
+    "GUARD|berkshire hathaway guard",
+    "Sentry",
+    "Grange",
+    "Westfield",
+    "Selective",
+    "Donegal",
+    "State Auto",
+    "Infinity",
+    "Dairyland",
+    "Direct General",
+    "Plymouth Rock",
+    "NJM|new jersey manufacturers",
+    "CSAA",
+    "Country Financial",
+    "Acuity",
+    "EMC",
+    "Penn National",
+    "Utica National",
+    "Zenith",
+    "AmTrust",
+    "ICW",
+    "Pie",
+    "Coalition",
+    "At-Bay",
+    "Kin",
+    "Branch",
+    "Openly",
+    "Metromile",
+    "Clearcover",
+    "Bright Health",
+    "Ladder",
+    "Ethos",
+    "Haven Life",
+    "By Miles",
+    "Cuvva",
+    "Zego",
+    "Urban Jungle",
+    "Alan",
+    "Wefox",
+    "Getsafe",
+    "Luko",
+    "Embrace",
+    "Healthy Paws",
+    "MBIA",
+    "Ambac",
+    "Assured Guaranty",
+    "MGIC",
+    "Radian",
+    "Essent",
+    "Euler Hermes|allianz trade",
+    "Coface",
+    "Atradius",
+    "Stewart Title",
+    "Executive Life",
+    "HIH",
+    "PartnerRe|partner re",
+    "Arch Capital|arch",
+    "Auto-Owners|auto owners",
+    "American National",
+    "Brighthouse",
+    "Global Atlantic",
+    "Securian",
+    "HCSC|health care service corporation",
+    "Shelter|shelter insurance",
+    "Ageas|ageas uk",
+    "Pension Insurance Corporation|pic",
+    "Rothesay",
+    "Just Group",
+    "Lancashire",
+    "Conduit",
+    "Brit",
+    "Canopius",
+    "Wesleyan",
+    "Sun Alliance",
+    "General Accident",
+    "TAL",
+    "MLC",
+    "Co-operators|cooperators",
+    "iA Financial|industrial alliance",
+    "R+V",
+    "Debeka",
+    "Gothaer",
+    "Signal Iduna",
+    "Alte Leipziger",
+    "Athora",
+    "Ethias",
+    "Poste Vita",
+    "Cattolica",
+    "Topdanmark",
+    "Alm Brand",
+    "Folksam",
+    "Länsförsäkringar|lansforsakringar",
+    "Triglav",
+    "Santalucía",
+    "Mutua Madrileña|mutua madrilena",
+    "Catalana Occidente",
+    "Fidelidade",
+    "Meiji Yasuda",
+    "Hanwha Life",
+    "Kyobo",
+    "New China Life",
+    "China Taiping|taiping",
+    "Cathay Life|cathay",
+    "FWD",
+    "New India Assurance|new india",
+    "Max Life|axis max life",
+    "Tata AIA",
+    "Momentum",
+    "Santam",
+    "SulAmérica|sulamerica",
+    "Porto Seguro",
+    "Bradesco Seguros|bradesco",
+    "BB Seguridade",
+    "Ingosstrakh",
+    "Rosgosstrakh",
+    "Tawuniya",
+    "Bupa Arabia",
+    "Anadolu Sigorta",
+    "Takaful Emarat",
+    "HDFC Ergo",
+    "CareSource",
+    "EmblemHealth",
+    "Regence",
+    "Harvard Pilgrim|point32health|harvard pilgrim health care",
+    "Tufts Health Plan",
+    "Independence Blue Cross|independence",
+    "UPMC Health Plan|upmc",
+    "Geisinger|geisinger health plan",
+    "Friday Health",
+    "Sammons Financial|sammons|midland national",
+    "North American Company|north american",
+    "Ohio National",
+    "Minnesota Life",
+    "American Equity",
+    "F&G|fidelity and guaranty life|fidelity and guaranty",
+    "SBLI",
+    "Banner Life|legal and general america",
+    "Foresters|foresters financial",
+    "Modern Woodmen",
+    "Ameritas",
+    "Assurity",
+    "Liberty National",
+    "Bestow",
+    "Texas Farm Bureau",
+    "Southern Farm Bureau",
+    "Alfa Insurance|alfa",
+    "Horace Mann",
+    "Bristol West",
+    "Safe Auto",
+    "GAINSCO",
+    "American Modern",
+    "Farmers of Salem",
+    "Universal Property|universal property and casualty",
+    "Tower Hill",
+    "Slide",
+    "Palomar",
+    "Jewelers Mutual",
+    "Ironshore",
+    "Lexington",
+    "Navigators",
+    "The Doctors Company",
+    "ProAssurance",
+    "MedPro",
+    "Coverys",
+    "NORCAL",
+    "Employers Holdings|employers",
+    "Pinnacol",
+    "State Compensation Insurance Fund|state fund",
+    "Accident Fund",
+    "Cornish Mutual",
+    "NIG",
+    "Markerstudy",
+    "Congregational & General|congregational",
+    "British Friendly",
+    "Holloway Friendly",
+    "Engage Mutual",
+    "Police Mutual",
+    "Dentists' Provident",
+    "WPA|western provident association",
+    "Freedom Health",
+    "Cover-More",
+    "Agria",
+    "Fetch|fetch pet insurance",
+    "Spot|spot pet insurance",
+    "Figo",
+    "Pumpkin",
+    "Waggel",
+    "Everypaw",
+    "FBD",
+    "Auto & General",
+    "HBF",
+    "AHM",
+    "Southern Cross",
+    "AMI",
+    "State Insurance",
+    "Zuno",
+    "Royal Sundaram",
+    "Reliance General",
+    "Aditya Birla Health",
+    "PNB MetLife",
+    "Kotak Life",
+    "Warba",
+    "Gulf Insurance Group|gig",
+    "Salama",
+    "Qatar Insurance|qic",
+    "Menzis",
+    "Interamerican",
+    "DEVK",
+    "VHV",
+    "LVM",
+    "Provinzial",
+    "Württembergische|wüstenrot",
+    "CosmosDirekt",
+    "GMF",
+    "Malakoff Humanis",
+    "AG2R La Mondiale|ag2r",
+    "AG Insurance",
+    "P&V",
+    "Reale Mutua|reale",
+    "Sara Assicurazioni|sara",
+    "Ocidental",
+    "Tranquilidade",
+    "Trygg-Hansa",
+    "Pohjola|op pohjola",
+    "Fennia",
+    "LähiTapiola",
+    "Compensa",
+    "Česká pojišťovna",
+    "Syncora",
+    "Penn Treaty",
+    "General American",
+    "Reliance Insurance",
+    "Mutual of Enumclaw",
+    "Pekin",
+    "West Bend",
+    "Bajaj Life|bajaj allianz life",
+    "Aditya Birla Sun Life",
+    "Singlife",
+    "Etiqa",
+    "Cathay Century",
+    "Shin Kong",
+    "Nan Shan",
+    "KB Insurance",
+    "DB Insurance|dongbu",
+    "Hyundai Marine",
+    "Meritz",
+    "Lotte Insurance",
+    "Taikang",
+    "Sunshine Insurance|sunshine",
+    "Anbang",
+    "Huatai",
+    "Bao Viet",
+    "Muang Thai Life|muang thai",
+    "Bangkok Life",
+    "Philam Life",
+    "Jubilee",
+    "EFU",
+    "State Life|state life pakistan",
+    "Liberty Life",
+    "Hollard",
+    "MiWay",
+    "King Price",
+    "Britam",
+    "CIC Insurance|cic",
+    "Leadway",
+    "AXA Mansard|mansard",
+    "SURA",
+    "Rimac Seguros|rimac",
+    "Pacífico Seguros",
+    "GNP Seguros|gnp",
+    "Qualitas",
+    "Caixa Seguridade",
+    "Itaú Seguros",
+    "La Caja",
+    "Harel",
+    "Migdal",
+    "Clal",
+    "Menora Mivtachim|menora",
+    "Aksa|aksigorta",
+    "Heritage Insurance",
+    "Tower Insurance"
+  ],
+  "ambiguous": [],
+  "notes": "Proxy: premiums, assets and advertising fame. Fat Tail fact: https://en.wikipedia.org/wiki/Philadelphia_Contributionship and https://philadelphiaencyclopedia.org/essays/philadelphia-contributionship/ . Brokers (Marsh, Aon) and comparison sites are left out. 'Swiss' and 'China' alone match nothing on purpose. NEAR_NEIGHBOURS are distinct real firms; exact text wins."
+}

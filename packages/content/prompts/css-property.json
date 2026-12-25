@@ -1,0 +1,1550 @@
+{
+  "id": "css-property",
+  "slot": 6,
+  "text": "Name a CSS property.",
+  "label": "CSS property",
+  "category": "Code",
+  "scope": "Any CSS property: standard, draft, old or vendor-only. Not selectors, values or at-rules.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 220,
+  "strip": {
+    "prefix": ["webkit", "moz", "ms"],
+    "suffix": ["property"]
+  },
+  "sources": [
+    "https://raw.githubusercontent.com/mdn/data/main/css/properties.json",
+    "https://www.w3.org/TR/CSS2/aural.html"
+  ],
+  "answers": [
+    {
+      "display": "color",
+      "tier": "consensus",
+      "aliases": ["colour"]
+    },
+    {
+      "display": "background-color",
+      "tier": "consensus",
+      "aliases": ["background-colour", "bg color", "bgcolor", "bg colour"]
+    },
+    {
+      "display": "margin",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "padding",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "display",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "position",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "width",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "height",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "font-size",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "border",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "z-index",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "float",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "flex",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "cursor",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "background",
+      "tier": "offindex",
+      "aliases": ["bg"]
+    },
+    {
+      "display": "background-image",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "background-size",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "background-position",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "background-repeat",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "opacity",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "overflow",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "font",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "font-family",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "font-weight",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "font-style",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "text-align",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "text-decoration",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "text-transform",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "line-height",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "letter-spacing",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "margin-top",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "margin-bottom",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "margin-left",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "margin-right",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "padding-top",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "padding-bottom",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "padding-left",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "padding-right",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "border-radius",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "border-color",
+      "tier": "offindex",
+      "aliases": ["border-colour"]
+    },
+    {
+      "display": "border-width",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "border-style",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "box-shadow",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "box-sizing",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "top",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "bottom",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "left",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "right",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "max-width",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "min-width",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "max-height",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "min-height",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "visibility",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "transform",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "transition",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "animation",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "justify-content",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "align-items",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "flex-direction",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "flex-wrap",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "gap",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "grid",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "outline",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "white-space",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "list-style",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "vertical-align",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "content",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "clear",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "filter",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "flex-grow",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "flex-shrink",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "flex-basis",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "align-self",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "align-content",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "justify-items",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "justify-self",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "order",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "grid-template-columns",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "grid-template-rows",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "grid-template-areas",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "grid-area",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "grid-column",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "grid-row",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "row-gap",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "column-gap",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "grid-gap",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "place-items",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "place-content",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "text-shadow",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "text-indent",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "text-overflow",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "word-break",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "word-spacing",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "word-wrap",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "overflow-x",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "overflow-y",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "overflow-wrap",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "object-fit",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "aspect-ratio",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "pointer-events",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "user-select",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "will-change",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "scroll-behavior",
+      "tier": "edge",
+      "aliases": ["scroll-behaviour"]
+    },
+    {
+      "display": "clip-path",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "border-top",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "border-bottom",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "border-left",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "border-right",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "border-collapse",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "border-spacing",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "table-layout",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "list-style-type",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "columns",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "column-count",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "resize",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "direction",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "writing-mode",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "quotes",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "isolation",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "mix-blend-mode",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "backdrop-filter",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "appearance",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "caret-color",
+      "tier": "edge",
+      "aliases": ["caret-colour"]
+    },
+    {
+      "display": "accent-color",
+      "tier": "edge",
+      "aliases": ["accent-colour"]
+    },
+    {
+      "display": "inset",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "translate",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "rotate",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "scale",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "animation-duration",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "animation-delay",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "animation-name",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "animation-timing-function",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "transition-duration",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "transition-delay",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "transform-origin",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "perspective",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "backface-visibility",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "font-variant",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "zoom",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "scroll-snap-type",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "all",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "animation-iteration-count",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "background-attachment",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "background-clip",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "border-bottom-color",
+      "tier": "edge",
+      "aliases": ["border-bottom-colour"]
+    },
+    {
+      "display": "border-image",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "border-top-color",
+      "tier": "edge",
+      "aliases": ["border-top-colour"]
+    },
+    {
+      "display": "container",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "fill",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "flex-flow",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "grid-auto-flow",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "grid-template",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "hyphens",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "list-style-image",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "list-style-position",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "mask",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "outline-color",
+      "tier": "edge",
+      "aliases": ["outline-colour"]
+    },
+    {
+      "display": "outline-style",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "outline-width",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "stroke",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "transition-property",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "transition-timing-function",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "azimuth",
+      "tier": "fattail",
+      "aliases": [],
+      "fact": "Old aural style sheets used it to say which direction a voice should come from, even behind you."
+    }
+  ],
+  "tail": [
+    "align-tracks",
+    "alignment-baseline",
+    "anchor-name",
+    "anchor-scope",
+    "animation-composition",
+    "animation-direction",
+    "animation-fill-mode",
+    "animation-play-state",
+    "animation-range",
+    "animation-range-end",
+    "animation-range-start",
+    "animation-timeline",
+    "animation-trigger",
+    "background-blend-mode",
+    "background-origin",
+    "background-position-x",
+    "background-position-y",
+    "baseline-shift",
+    "baseline-source",
+    "block-size",
+    "border-block",
+    "border-block-color|border-block-colour",
+    "border-block-end",
+    "border-block-end-color|border-block-end-colour",
+    "border-block-end-style",
+    "border-block-end-width",
+    "border-block-start",
+    "border-block-start-color|border-block-start-colour",
+    "border-block-start-style",
+    "border-block-start-width",
+    "border-block-style",
+    "border-block-width",
+    "border-bottom-left-radius",
+    "border-bottom-right-radius",
+    "border-bottom-style",
+    "border-bottom-width",
+    "border-end-end-radius",
+    "border-end-start-radius",
+    "border-image-outset",
+    "border-image-repeat",
+    "border-image-slice",
+    "border-image-source",
+    "border-image-width",
+    "border-inline",
+    "border-inline-color|border-inline-colour",
+    "border-inline-end",
+    "border-inline-end-color|border-inline-end-colour",
+    "border-inline-end-style",
+    "border-inline-end-width",
+    "border-inline-start",
+    "border-inline-start-color|border-inline-start-colour",
+    "border-inline-start-style",
+    "border-inline-start-width",
+    "border-inline-style",
+    "border-inline-width",
+    "border-left-color|border-left-colour",
+    "border-left-style",
+    "border-left-width",
+    "border-right-color|border-right-colour",
+    "border-right-style",
+    "border-right-width",
+    "border-shape",
+    "border-start-end-radius",
+    "border-start-start-radius",
+    "border-top-left-radius",
+    "border-top-right-radius",
+    "border-top-style",
+    "border-top-width",
+    "box-align",
+    "box-decoration-break",
+    "box-direction",
+    "box-flex",
+    "box-flex-group",
+    "box-lines",
+    "box-ordinal-group",
+    "box-orient",
+    "box-pack",
+    "break-after",
+    "break-before",
+    "break-inside",
+    "caption-side",
+    "caret",
+    "caret-animation",
+    "caret-shape",
+    "clip",
+    "clip-rule",
+    "color-interpolation|colour-interpolation",
+    "color-interpolation-filters|colour-interpolation-filters",
+    "color-scheme|colour-scheme",
+    "column-fill",
+    "column-height",
+    "column-rule",
+    "column-rule-color|column-rule-colour",
+    "column-rule-style",
+    "column-rule-width",
+    "column-span",
+    "column-width",
+    "column-wrap",
+    "contain",
+    "contain-intrinsic-block-size",
+    "contain-intrinsic-height",
+    "contain-intrinsic-inline-size",
+    "contain-intrinsic-size",
+    "contain-intrinsic-width",
+    "container-name",
+    "container-type",
+    "content-visibility",
+    "corner-block-end-shape",
+    "corner-block-start-shape",
+    "corner-bottom-shape",
+    "corner-bottom-left-shape",
+    "corner-bottom-right-shape",
+    "corner-end-end-shape",
+    "corner-end-start-shape",
+    "corner-inline-end-shape",
+    "corner-inline-start-shape",
+    "corner-left-shape",
+    "corner-right-shape",
+    "corner-shape",
+    "corner-start-start-shape",
+    "corner-start-end-shape",
+    "corner-top-shape",
+    "corner-top-left-shape",
+    "corner-top-right-shape",
+    "counter-increment",
+    "counter-reset",
+    "counter-set",
+    "cx",
+    "cy",
+    "d",
+    "dominant-baseline",
+    "dynamic-range-limit",
+    "empty-cells",
+    "field-sizing",
+    "fill-opacity",
+    "fill-rule",
+    "flex-line-count",
+    "flood-color|flood-colour",
+    "flood-opacity",
+    "font-feature-settings",
+    "font-kerning",
+    "font-language-override",
+    "font-optical-sizing",
+    "font-palette",
+    "font-size-adjust",
+    "font-smooth",
+    "font-stretch",
+    "font-synthesis",
+    "font-synthesis-position",
+    "font-synthesis-small-caps",
+    "font-synthesis-style",
+    "font-synthesis-weight",
+    "font-variant-alternates",
+    "font-variant-caps",
+    "font-variant-east-asian",
+    "font-variant-emoji",
+    "font-variant-ligatures",
+    "font-variant-numeric",
+    "font-variant-position",
+    "font-variation-settings",
+    "font-width",
+    "forced-color-adjust|forced-colour-adjust",
+    "frame-sizing",
+    "grid-auto-columns",
+    "grid-auto-rows",
+    "grid-column-end",
+    "grid-column-gap",
+    "grid-column-start",
+    "grid-row-end",
+    "grid-row-gap",
+    "grid-row-start",
+    "hanging-punctuation",
+    "hyphenate-character",
+    "hyphenate-limit-chars",
+    "image-orientation",
+    "image-rendering",
+    "image-resolution",
+    "ime-mode",
+    "initial-letter",
+    "initial-letter-align",
+    "inline-size",
+    "inset-block",
+    "inset-block-end",
+    "inset-block-start",
+    "inset-inline",
+    "inset-inline-end",
+    "inset-inline-start",
+    "interpolate-size",
+    "interactivity",
+    "interest-delay",
+    "interest-delay-end",
+    "interest-delay-start",
+    "justify-tracks",
+    "lighting-color|lighting-colour",
+    "line-break",
+    "line-clamp",
+    "line-height-step",
+    "link-parameters",
+    "margin-block",
+    "margin-block-end",
+    "margin-block-start",
+    "margin-inline",
+    "margin-inline-end",
+    "margin-inline-start",
+    "margin-trim",
+    "marker",
+    "marker-end",
+    "marker-mid",
+    "marker-start",
+    "mask-border",
+    "mask-border-mode",
+    "mask-border-outset",
+    "mask-border-repeat",
+    "mask-border-slice",
+    "mask-border-source",
+    "mask-border-width",
+    "mask-clip",
+    "mask-composite",
+    "mask-image",
+    "mask-mode",
+    "mask-origin",
+    "mask-position",
+    "mask-repeat",
+    "mask-size",
+    "mask-type",
+    "masonry-auto-flow",
+    "math-depth",
+    "math-shift",
+    "math-style",
+    "max-block-size",
+    "max-inline-size",
+    "max-lines",
+    "min-block-size",
+    "min-inline-size",
+    "object-position",
+    "object-view-box",
+    "offset",
+    "offset-anchor",
+    "offset-distance",
+    "offset-path",
+    "offset-position",
+    "offset-rotate",
+    "orphans",
+    "outline-offset",
+    "overflow-anchor",
+    "overflow-block",
+    "overflow-clip-box",
+    "overflow-clip-margin",
+    "overflow-inline",
+    "overlay",
+    "overscroll-behavior|overscroll-behaviour",
+    "overscroll-behavior-block|overscroll-behaviour-block",
+    "overscroll-behavior-inline|overscroll-behaviour-inline",
+    "overscroll-behavior-x|overscroll-behaviour-x",
+    "overscroll-behavior-y|overscroll-behaviour-y",
+    "padding-block",
+    "padding-block-end",
+    "padding-block-start",
+    "padding-inline",
+    "padding-inline-end",
+    "padding-inline-start",
+    "page",
+    "page-break-after",
+    "page-break-before",
+    "page-break-inside",
+    "paint-order",
+    "path-length",
+    "perspective-origin",
+    "place-self",
+    "position-anchor",
+    "position-area",
+    "position-try",
+    "position-try-fallbacks",
+    "position-try-order",
+    "position-visibility",
+    "print-color-adjust|print-colour-adjust",
+    "r",
+    "reading-flow",
+    "reading-order",
+    "ruby-align",
+    "ruby-merge",
+    "ruby-overhang",
+    "ruby-position",
+    "rx",
+    "ry",
+    "scroll-axis-lock",
+    "scroll-initial-target",
+    "scroll-margin",
+    "scroll-margin-block",
+    "scroll-margin-block-end",
+    "scroll-margin-block-start",
+    "scroll-margin-bottom",
+    "scroll-margin-inline",
+    "scroll-margin-inline-end",
+    "scroll-margin-inline-start",
+    "scroll-margin-left",
+    "scroll-margin-right",
+    "scroll-margin-top",
+    "scroll-marker-group",
+    "scroll-padding",
+    "scroll-padding-block",
+    "scroll-padding-block-end",
+    "scroll-padding-block-start",
+    "scroll-padding-bottom",
+    "scroll-padding-inline",
+    "scroll-padding-inline-end",
+    "scroll-padding-inline-start",
+    "scroll-padding-left",
+    "scroll-padding-right",
+    "scroll-padding-top",
+    "scroll-snap-align",
+    "scroll-snap-coordinate",
+    "scroll-snap-destination",
+    "scroll-snap-points-x",
+    "scroll-snap-points-y",
+    "scroll-snap-stop",
+    "scroll-snap-type-x",
+    "scroll-snap-type-y",
+    "scroll-target-group",
+    "scroll-timeline",
+    "scroll-timeline-axis",
+    "scroll-timeline-name",
+    "scrollbar-color|scrollbar-colour",
+    "scrollbar-gutter",
+    "scrollbar-width",
+    "shape-image-threshold",
+    "shape-margin",
+    "shape-outside",
+    "shape-rendering",
+    "speak-as",
+    "stop-color|stop-colour",
+    "stop-opacity",
+    "stroke-color|stroke-colour",
+    "stroke-dasharray",
+    "stroke-dashoffset",
+    "stroke-linecap",
+    "stroke-linejoin",
+    "stroke-miterlimit",
+    "stroke-opacity",
+    "stroke-width",
+    "tab-size",
+    "text-align-last",
+    "text-anchor",
+    "text-autospace",
+    "text-autospace-size",
+    "text-box",
+    "text-box-edge",
+    "text-box-trim",
+    "text-combine-upright",
+    "text-decoration-color|text-decoration-colour",
+    "text-decoration-inset",
+    "text-decoration-line",
+    "text-decoration-skip",
+    "text-decoration-skip-ink",
+    "text-decoration-skip-spaces",
+    "text-decoration-style",
+    "text-decoration-thickness",
+    "text-emphasis",
+    "text-emphasis-color|text-emphasis-colour",
+    "text-emphasis-position",
+    "text-emphasis-style",
+    "text-fit",
+    "text-justify",
+    "text-orientation",
+    "text-rendering",
+    "text-size-adjust",
+    "text-spacing-trim",
+    "text-underline-offset",
+    "text-underline-position",
+    "text-wrap",
+    "text-wrap-mode",
+    "text-wrap-style",
+    "timeline-scope",
+    "timeline-trigger",
+    "timeline-trigger-activation-range",
+    "timeline-trigger-activation-range-end",
+    "timeline-trigger-activation-range-start",
+    "timeline-trigger-active-range",
+    "timeline-trigger-active-range-end",
+    "timeline-trigger-active-range-start",
+    "timeline-trigger-name",
+    "timeline-trigger-source",
+    "touch-action",
+    "transform-box",
+    "transform-style",
+    "transition-behavior|transition-behaviour",
+    "trigger-scope",
+    "unicode-bidi",
+    "vector-effect",
+    "view-timeline",
+    "view-timeline-axis",
+    "view-timeline-inset",
+    "view-timeline-name",
+    "view-transition-class",
+    "view-transition-group",
+    "view-transition-name",
+    "view-transition-scope",
+    "white-space-collapse",
+    "widows",
+    "window-drag",
+    "x",
+    "y",
+    "voice-family",
+    "volume",
+    "pitch",
+    "pitch-range",
+    "speak",
+    "speak-header",
+    "speak-numeral",
+    "speak-punctuation",
+    "speech-rate",
+    "stress",
+    "richness",
+    "elevation",
+    "cue",
+    "cue-before",
+    "cue-after",
+    "pause",
+    "pause-before",
+    "pause-after",
+    "play-during",
+    "marker-offset",
+    "behavior|behaviour",
+    "text-kashida",
+    "box-reflect",
+    "tap-highlight-color|tap-highlight-colour",
+    "text-stroke",
+    "text-fill-color|text-fill-colour",
+    "font-smoothing",
+    "overflow-scrolling",
+    "user-drag",
+    "animation-delay-end",
+    "animation-delay-start",
+    "animation-range-center",
+    "app-region",
+    "background-position-block",
+    "background-position-inline",
+    "background-repeat-block",
+    "background-repeat-inline",
+    "background-repeat-x",
+    "background-repeat-y",
+    "block-ellipsis",
+    "block-step",
+    "block-step-align",
+    "block-step-insert",
+    "block-step-round",
+    "block-step-size",
+    "bookmark-label",
+    "bookmark-level",
+    "bookmark-state",
+    "border-before",
+    "border-block-clip",
+    "border-block-end-clip",
+    "border-block-end-radius",
+    "border-block-start-clip",
+    "border-block-start-radius",
+    "border-bottom-clip",
+    "border-bottom-radius",
+    "border-boundary",
+    "border-clip",
+    "border-horizontal-spacing",
+    "border-inline-clip",
+    "border-inline-end-clip",
+    "border-inline-end-radius",
+    "border-inline-start-clip",
+    "border-inline-start-radius",
+    "border-left-clip",
+    "border-left-radius",
+    "border-limit",
+    "border-right-clip",
+    "border-right-radius",
+    "border-top-clip",
+    "border-top-radius",
+    "border-vertical-spacing",
+    "box-shadow-blur",
+    "box-shadow-color|box-shadow-colour",
+    "box-shadow-offset",
+    "box-shadow-position",
+    "box-shadow-spread",
+    "box-snap",
+    "buffered-rendering",
+    "color-adjust|colour-adjust",
+    "color-rendering|colour-rendering",
+    "column-axis",
+    "column-break-after",
+    "column-break-before",
+    "column-break-inside",
+    "column-progression",
+    "column-rule-break",
+    "column-rule-inset",
+    "column-rule-inset-cap",
+    "column-rule-inset-cap-end",
+    "column-rule-inset-cap-start",
+    "column-rule-inset-end",
+    "column-rule-inset-junction",
+    "column-rule-inset-junction-end",
+    "column-rule-inset-junction-start",
+    "column-rule-inset-start",
+    "column-rule-visibility-items",
+    "continue",
+    "copy-into",
+    "corner",
+    "corner-block-end",
+    "corner-block-start",
+    "corner-bottom",
+    "corner-bottom-left",
+    "corner-bottom-right",
+    "corner-end-end",
+    "corner-end-start",
+    "corner-inline-end",
+    "corner-inline-start",
+    "corner-left",
+    "corner-right",
+    "corner-start-end",
+    "corner-start-start",
+    "corner-top",
+    "corner-top-left",
+    "corner-top-right",
+    "cursor-visibility",
+    "display-visibility",
+    "environment",
+    "environment-intensity",
+    "environment-map",
+    "environment-rotate",
+    "event-trigger",
+    "event-trigger-name",
+    "event-trigger-source",
+    "fill-break",
+    "fill-color|fill-colour",
+    "fill-image",
+    "fill-origin",
+    "fill-position",
+    "fill-repeat",
+    "fill-size",
+    "fit-tolerance",
+    "float-defer",
+    "float-edge",
+    "float-offset",
+    "float-reference",
+    "flow-from",
+    "flow-into",
+    "footnote-display",
+    "footnote-policy",
+    "force-broken-image-icon",
+    "front-limit",
+    "glyph-orientation-vertical",
+    "hyphenate-limit-after",
+    "hyphenate-limit-before",
+    "hyphenate-limit-last",
+    "hyphenate-limit-lines",
+    "hyphenate-limit-zone",
+    "image-animation",
+    "initial-letter-wrap",
+    "inline-sizing",
+    "input-security",
+    "inset-back",
+    "inset-bottom",
+    "inset-front",
+    "inset-left",
+    "inset-right",
+    "inset-top",
+    "line-align",
+    "line-box-contain",
+    "line-fit-edge",
+    "line-grid",
+    "line-padding",
+    "line-snap",
+    "locale",
+    "logical-height",
+    "logical-width",
+    "margin-break",
+    "marker-side",
+    "mask-box-image",
+    "mask-box-image-outset",
+    "mask-box-image-repeat",
+    "mask-box-image-slice",
+    "mask-box-image-source",
+    "mask-box-image-width",
+    "mask-position-x",
+    "mask-position-y",
+    "mask-source-type",
+    "max-logical-height",
+    "max-logical-width",
+    "max-size",
+    "min-intrinsic-sizing",
+    "min-logical-height",
+    "min-logical-width",
+    "min-size",
+    "nav-down",
+    "nav-left",
+    "nav-right",
+    "nav-up",
+    "nbsp-mode",
+    "orient",
+    "overflow-clip-margin-block",
+    "overflow-clip-margin-block-end",
+    "overflow-clip-margin-block-start",
+    "overflow-clip-margin-bottom",
+    "overflow-clip-margin-inline",
+    "overflow-clip-margin-inline-end",
+    "overflow-clip-margin-inline-start",
+    "overflow-clip-margin-left",
+    "overflow-clip-margin-right",
+    "overflow-clip-margin-top",
+    "overscroll-container-type",
+    "perspective-origin-x",
+    "perspective-origin-y",
+    "pointer-timeline",
+    "pointer-timeline-axis",
+    "pointer-timeline-name",
+    "portal-action",
+    "portal-stage",
+    "portal-transform",
+    "position-context",
+    "region-fragment",
+    "rest",
+    "rest-after",
+    "rest-before",
+    "row-rule",
+    "row-rule-break",
+    "row-rule-color|row-rule-colour",
+    "row-rule-inset",
+    "row-rule-inset-cap",
+    "row-rule-inset-cap-end",
+    "row-rule-inset-cap-start",
+    "row-rule-inset-end",
+    "row-rule-inset-junction",
+    "row-rule-inset-junction-end",
+    "row-rule-inset-junction-start",
+    "row-rule-inset-start",
+    "row-rule-style",
+    "row-rule-visibility-items",
+    "row-rule-width",
+    "rtl-ordering",
+    "rule",
+    "rule-break",
+    "rule-color|rule-colour",
+    "rule-inset",
+    "rule-inset-cap",
+    "rule-inset-end",
+    "rule-inset-junction",
+    "rule-inset-start",
+    "rule-overlap",
+    "rule-style",
+    "rule-visibility-items",
+    "rule-width",
+    "scrollbar-3dlight-color|scrollbar-3dlight-colour",
+    "scrollbar-arrow-color|scrollbar-arrow-colour",
+    "scrollbar-base-color|scrollbar-base-colour",
+    "scrollbar-darkshadow-color|scrollbar-darkshadow-colour",
+    "scrollbar-face-color|scrollbar-face-colour",
+    "scrollbar-highlight-color|scrollbar-highlight-colour",
+    "scrollbar-shadow-color|scrollbar-shadow-colour",
+    "scrollbar-track-color|scrollbar-track-colour",
+    "shape-inside",
+    "shape-padding",
+    "size",
+    "slider-orientation",
+    "spatial",
+    "spatial-navigation-action",
+    "spatial-navigation-contain",
+    "spatial-navigation-function",
+    "string-set",
+    "stroke-align",
+    "stroke-alignment",
+    "stroke-break",
+    "stroke-dash-corner",
+    "stroke-dash-justify",
+    "stroke-dashadjust",
+    "stroke-image",
+    "stroke-origin",
+    "stroke-position",
+    "stroke-repeat",
+    "stroke-size",
+    "text-align-all",
+    "text-combine",
+    "text-decoration-skip-box",
+    "text-decoration-skip-self",
+    "text-decorations-in-effect",
+    "text-emphasis-skip",
+    "text-group-align",
+    "text-security",
+    "text-spacing",
+    "text-stroke-color|text-stroke-colour",
+    "text-stroke-width",
+    "text-zoom",
+    "timeline-trigger-range",
+    "touch-callout",
+    "transform-origin-x",
+    "transform-origin-y",
+    "transform-origin-z",
+    "user-input",
+    "user-modify",
+    "voice-balance",
+    "voice-duration",
+    "voice-pitch",
+    "voice-range",
+    "voice-rate",
+    "voice-stress",
+    "voice-volume",
+    "white-space-trim",
+    "word-space-transform",
+    "wrap-after",
+    "wrap-before",
+    "wrap-flow",
+    "wrap-inside",
+    "wrap-through",
+    "z-align-items",
+    "z-align-self"
+  ],
+  "ambiguous": [],
+  "notes": "Built from MDN data properties.json (non-prefixed entries) plus CSS 2 aural properties and some vendor-only names that work with the webkit or ms prefix stripped. Descriptors such as font-display, src and size are left out. Jackpot sources: https://www.w3.org/TR/CSS2/aural.html and https://www.w3schools.com/cssref/css_ref_aural.asp Near-neighbour warnings are distinct real property names. Review: draft and vendor names added from the npm packages @webref/css and @mdn/browser-compat-data, prefixes dropped, plus the old Internet Explorer scrollbar colours."
+}

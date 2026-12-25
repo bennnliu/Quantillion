@@ -1,0 +1,1558 @@
+{
+  "id": "r-package",
+  "slot": 6,
+  "text": "Name an R package.",
+  "label": "R package",
+  "category": "Code",
+  "scope": "CRAN, Bioconductor, packages that ship with R and well-known ones that live on GitHub.",
+  "asOf": "2026-11-30",
+  "difficulty": 3,
+  "target": 150,
+  "strip": {
+    "prefix": [],
+    "suffix": ["package", "library"]
+  },
+  "sources": ["https://cran.r-project.org/web/packages/wesanderson/", "https://github.com/karthik/wesanderson"],
+  "answers": [
+    {
+      "display": "ggplot2",
+      "aliases": ["ggplot"],
+      "tier": "consensus"
+    },
+    {
+      "display": "dplyr",
+      "aliases": ["deeplyr"],
+      "tier": "consensus"
+    },
+    {
+      "display": "tidyverse",
+      "tier": "consensus"
+    },
+    {
+      "display": "tidyr",
+      "tier": "consensus"
+    },
+    {
+      "display": "shiny",
+      "aliases": ["r shiny"],
+      "tier": "consensus"
+    },
+    {
+      "display": "readr",
+      "tier": "consensus"
+    },
+    {
+      "display": "data.table",
+      "tier": "consensus"
+    },
+    {
+      "display": "caret",
+      "tier": "consensus"
+    },
+    {
+      "display": "lubridate",
+      "tier": "consensus"
+    },
+    {
+      "display": "stringr",
+      "tier": "consensus"
+    },
+    {
+      "display": "purrr",
+      "tier": "crowded"
+    },
+    {
+      "display": "knitr",
+      "tier": "crowded"
+    },
+    {
+      "display": "rmarkdown",
+      "aliases": ["r markdown"],
+      "tier": "crowded"
+    },
+    {
+      "display": "plotly",
+      "tier": "crowded"
+    },
+    {
+      "display": "devtools",
+      "tier": "crowded"
+    },
+    {
+      "display": "tibble",
+      "tier": "crowded"
+    },
+    {
+      "display": "forcats",
+      "tier": "crowded"
+    },
+    {
+      "display": "readxl",
+      "tier": "crowded"
+    },
+    {
+      "display": "magrittr",
+      "tier": "offindex"
+    },
+    {
+      "display": "randomForest",
+      "aliases": ["random forest"],
+      "tier": "offindex"
+    },
+    {
+      "display": "glmnet",
+      "tier": "offindex"
+    },
+    {
+      "display": "xgboost",
+      "tier": "offindex"
+    },
+    {
+      "display": "forecast",
+      "tier": "offindex"
+    },
+    {
+      "display": "quantmod",
+      "tier": "offindex"
+    },
+    {
+      "display": "MASS",
+      "tier": "offindex"
+    },
+    {
+      "display": "lme4",
+      "tier": "offindex"
+    },
+    {
+      "display": "zoo",
+      "tier": "offindex"
+    },
+    {
+      "display": "xts",
+      "tier": "offindex"
+    },
+    {
+      "display": "haven",
+      "tier": "offindex"
+    },
+    {
+      "display": "reshape2",
+      "tier": "offindex"
+    },
+    {
+      "display": "stats",
+      "tier": "offindex"
+    },
+    {
+      "display": "plyr",
+      "tier": "offindex"
+    },
+    {
+      "display": "foreach",
+      "tier": "offindex"
+    },
+    {
+      "display": "Rcpp",
+      "tier": "offindex"
+    },
+    {
+      "display": "sf",
+      "tier": "offindex"
+    },
+    {
+      "display": "survival",
+      "tier": "offindex"
+    },
+    {
+      "display": "jsonlite",
+      "tier": "offindex"
+    },
+    {
+      "display": "httr",
+      "tier": "offindex"
+    },
+    {
+      "display": "rvest",
+      "tier": "offindex"
+    },
+    {
+      "display": "shinydashboard",
+      "aliases": ["shiny dashboard"],
+      "tier": "offindex"
+    },
+    {
+      "display": "tidymodels",
+      "tier": "offindex"
+    },
+    {
+      "display": "e1071",
+      "tier": "offindex"
+    },
+    {
+      "display": "rpart",
+      "tier": "offindex"
+    },
+    {
+      "display": "nnet",
+      "tier": "offindex"
+    },
+    {
+      "display": "car",
+      "tier": "offindex"
+    },
+    {
+      "display": "psych",
+      "tier": "offindex"
+    },
+    {
+      "display": "nlme",
+      "tier": "offindex"
+    },
+    {
+      "display": "mgcv",
+      "tier": "offindex"
+    },
+    {
+      "display": "lattice",
+      "tier": "offindex"
+    },
+    {
+      "display": "gridExtra",
+      "tier": "offindex"
+    },
+    {
+      "display": "patchwork",
+      "tier": "offindex"
+    },
+    {
+      "display": "viridis",
+      "tier": "offindex"
+    },
+    {
+      "display": "RColorBrewer",
+      "aliases": ["color brewer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "scales",
+      "tier": "offindex"
+    },
+    {
+      "display": "leaflet",
+      "tier": "offindex"
+    },
+    {
+      "display": "DT",
+      "tier": "offindex"
+    },
+    {
+      "display": "openxlsx",
+      "tier": "offindex"
+    },
+    {
+      "display": "janitor",
+      "tier": "offindex"
+    },
+    {
+      "display": "glue",
+      "tier": "offindex"
+    },
+    {
+      "display": "broom",
+      "tier": "offindex"
+    },
+    {
+      "display": "testthat",
+      "tier": "offindex"
+    },
+    {
+      "display": "igraph",
+      "tier": "offindex"
+    },
+    {
+      "display": "reticulate",
+      "tier": "offindex"
+    },
+    {
+      "display": "base",
+      "tier": "offindex"
+    },
+    {
+      "display": "corrplot",
+      "tier": "offindex"
+    },
+    {
+      "display": "roxygen2",
+      "aliases": ["roxygen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hmisc",
+      "tier": "offindex"
+    },
+    {
+      "display": "cowplot",
+      "tier": "offindex"
+    },
+    {
+      "display": "ggrepel",
+      "tier": "offindex"
+    },
+    {
+      "display": "foreign",
+      "tier": "offindex"
+    },
+    {
+      "display": "DBI",
+      "tier": "offindex"
+    },
+    {
+      "display": "usethis",
+      "tier": "offindex"
+    },
+    {
+      "display": "remotes",
+      "tier": "offindex"
+    },
+    {
+      "display": "pacman",
+      "tier": "offindex"
+    },
+    {
+      "display": "parallel",
+      "tier": "offindex"
+    },
+    {
+      "display": "arrow",
+      "tier": "offindex"
+    },
+    {
+      "display": "ggpubr",
+      "tier": "offindex"
+    },
+    {
+      "display": "gganimate",
+      "tier": "offindex"
+    },
+    {
+      "display": "tm",
+      "tier": "offindex"
+    },
+    {
+      "display": "tidytext",
+      "tier": "offindex"
+    },
+    {
+      "display": "wordcloud",
+      "tier": "offindex"
+    },
+    {
+      "display": "TTR",
+      "tier": "offindex"
+    },
+    {
+      "display": "PerformanceAnalytics",
+      "aliases": ["performance analytics"],
+      "tier": "offindex"
+    },
+    {
+      "display": "tseries",
+      "tier": "offindex"
+    },
+    {
+      "display": "prophet",
+      "tier": "offindex"
+    },
+    {
+      "display": "gbm",
+      "tier": "offindex"
+    },
+    {
+      "display": "ranger",
+      "tier": "offindex"
+    },
+    {
+      "display": "cluster",
+      "tier": "offindex"
+    },
+    {
+      "display": "brms",
+      "tier": "offindex"
+    },
+    {
+      "display": "rstan",
+      "aliases": ["stan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "boot",
+      "tier": "offindex"
+    },
+    {
+      "display": "utils",
+      "tier": "offindex"
+    },
+    {
+      "display": "graphics",
+      "tier": "offindex"
+    },
+    {
+      "display": "datasets",
+      "tier": "offindex"
+    },
+    {
+      "display": "grid",
+      "tier": "offindex"
+    },
+    {
+      "display": "BiocManager",
+      "tier": "offindex"
+    },
+    {
+      "display": "DESeq2",
+      "tier": "offindex"
+    },
+    {
+      "display": "flexdashboard",
+      "tier": "offindex"
+    },
+    {
+      "display": "bookdown",
+      "tier": "offindex"
+    },
+    {
+      "display": "gt",
+      "tier": "offindex"
+    },
+    {
+      "display": "kableExtra",
+      "tier": "offindex"
+    },
+    {
+      "display": "keras",
+      "tier": "offindex"
+    },
+    {
+      "display": "tensorflow",
+      "tier": "offindex"
+    },
+    {
+      "display": "here",
+      "tier": "offindex"
+    },
+    {
+      "display": "sp",
+      "tier": "offindex"
+    },
+    {
+      "display": "vegan",
+      "tier": "offindex"
+    },
+    {
+      "display": "ggthemes",
+      "tier": "edge"
+    },
+    {
+      "display": "writexl",
+      "tier": "edge"
+    },
+    {
+      "display": "vroom",
+      "tier": "edge"
+    },
+    {
+      "display": "RSQLite",
+      "aliases": ["sqlite"],
+      "tier": "edge"
+    },
+    {
+      "display": "sqldf",
+      "tier": "edge"
+    },
+    {
+      "display": "modelr",
+      "tier": "edge"
+    },
+    {
+      "display": "renv",
+      "tier": "edge"
+    },
+    {
+      "display": "doParallel",
+      "tier": "edge"
+    },
+    {
+      "display": "future",
+      "tier": "edge"
+    },
+    {
+      "display": "furrr",
+      "tier": "edge"
+    },
+    {
+      "display": "sparklyr",
+      "tier": "edge"
+    },
+    {
+      "display": "dbplyr",
+      "tier": "edge"
+    },
+    {
+      "display": "plotrix",
+      "tier": "edge"
+    },
+    {
+      "display": "rugarch",
+      "tier": "edge"
+    },
+    {
+      "display": "urca",
+      "tier": "edge"
+    },
+    {
+      "display": "vars",
+      "tier": "edge"
+    },
+    {
+      "display": "fable",
+      "tier": "edge"
+    },
+    {
+      "display": "tsibble",
+      "tier": "edge"
+    },
+    {
+      "display": "lmtest",
+      "tier": "edge"
+    },
+    {
+      "display": "sandwich",
+      "tier": "edge"
+    },
+    {
+      "display": "kernlab",
+      "tier": "edge"
+    },
+    {
+      "display": "ROCR",
+      "tier": "edge"
+    },
+    {
+      "display": "pROC",
+      "tier": "edge"
+    },
+    {
+      "display": "rjags",
+      "tier": "edge"
+    },
+    {
+      "display": "MCMCpack",
+      "tier": "edge"
+    },
+    {
+      "display": "emmeans",
+      "tier": "edge"
+    },
+    {
+      "display": "multcomp",
+      "tier": "edge"
+    },
+    {
+      "display": "methods",
+      "tier": "edge"
+    },
+    {
+      "display": "swirl",
+      "tier": "edge"
+    },
+    {
+      "display": "edgeR",
+      "tier": "edge"
+    },
+    {
+      "display": "limma",
+      "tier": "edge"
+    },
+    {
+      "display": "blogdown",
+      "tier": "edge"
+    },
+    {
+      "display": "xaringan",
+      "tier": "edge"
+    },
+    {
+      "display": "flextable",
+      "tier": "edge"
+    },
+    {
+      "display": "officer",
+      "tier": "edge"
+    },
+    {
+      "display": "torch",
+      "tier": "edge"
+    },
+    {
+      "display": "mlr3",
+      "aliases": ["mlr"],
+      "tier": "edge"
+    },
+    {
+      "display": "recipes",
+      "tier": "edge"
+    },
+    {
+      "display": "parsnip",
+      "tier": "edge"
+    },
+    {
+      "display": "yardstick",
+      "tier": "edge"
+    },
+    {
+      "display": "rsample",
+      "tier": "edge"
+    },
+    {
+      "display": "fs",
+      "tier": "edge"
+    },
+    {
+      "display": "readODS",
+      "tier": "edge"
+    },
+    {
+      "display": "xml2",
+      "tier": "edge"
+    },
+    {
+      "display": "curl",
+      "tier": "edge"
+    },
+    {
+      "display": "RCurl",
+      "tier": "edge"
+    },
+    {
+      "display": "XML",
+      "tier": "edge"
+    },
+    {
+      "display": "ggmap",
+      "tier": "edge"
+    },
+    {
+      "display": "maps",
+      "tier": "edge"
+    },
+    {
+      "display": "tmap",
+      "tier": "edge"
+    },
+    {
+      "display": "terra",
+      "tier": "edge"
+    },
+    {
+      "display": "raster",
+      "tier": "edge"
+    },
+    {
+      "display": "lavaan",
+      "tier": "edge"
+    },
+    {
+      "display": "mice",
+      "tier": "edge"
+    },
+    {
+      "display": "VIM",
+      "tier": "edge"
+    },
+    {
+      "display": "naniar",
+      "tier": "edge"
+    },
+    {
+      "display": "skimr",
+      "tier": "edge"
+    },
+    {
+      "display": "DataExplorer",
+      "tier": "edge"
+    },
+    {
+      "display": "summarytools",
+      "tier": "edge"
+    },
+    {
+      "display": "tidyquant",
+      "tier": "edge"
+    },
+    {
+      "display": "PortfolioAnalytics",
+      "aliases": ["portfolio analytics"],
+      "tier": "edge"
+    },
+    {
+      "display": "data.tree",
+      "tier": "edge"
+    },
+    {
+      "display": "Matrix",
+      "tier": "edge"
+    },
+    {
+      "display": "Seurat",
+      "tier": "edge"
+    },
+    {
+      "display": "stringi",
+      "tier": "edge"
+    },
+    {
+      "display": "rlang",
+      "tier": "edge"
+    },
+    {
+      "display": "R6",
+      "tier": "edge"
+    },
+    {
+      "display": "targets",
+      "tier": "edge"
+    },
+    {
+      "display": "class",
+      "tier": "edge"
+    },
+    {
+      "display": "tools",
+      "tier": "edge"
+    },
+    {
+      "display": "splines",
+      "tier": "edge"
+    },
+    {
+      "display": "compiler",
+      "tier": "edge"
+    },
+    {
+      "display": "plumber",
+      "tier": "edge"
+    },
+    {
+      "display": "ggridges",
+      "tier": "edge"
+    },
+    {
+      "display": "GGally",
+      "tier": "edge"
+    },
+    {
+      "display": "factoextra",
+      "tier": "edge"
+    },
+    {
+      "display": "fpp2",
+      "tier": "edge"
+    },
+    {
+      "display": "fpp3",
+      "tier": "edge"
+    },
+    {
+      "display": "stargazer",
+      "tier": "edge"
+    },
+    {
+      "display": "duckdb",
+      "tier": "edge"
+    },
+    {
+      "display": "mvtnorm",
+      "tier": "edge"
+    },
+    {
+      "display": "quantreg",
+      "tier": "edge"
+    },
+    {
+      "display": "palmerpenguins",
+      "tier": "edge"
+    },
+    {
+      "display": "gapminder",
+      "tier": "edge"
+    },
+    {
+      "display": "ISLR",
+      "tier": "edge"
+    },
+    {
+      "display": "quanteda",
+      "tier": "edge"
+    },
+    {
+      "display": "microbenchmark",
+      "tier": "edge"
+    },
+    {
+      "display": "httr2",
+      "tier": "edge"
+    },
+    {
+      "display": "lightgbm",
+      "tier": "edge"
+    },
+    {
+      "display": "h2o",
+      "tier": "edge"
+    },
+    {
+      "display": "quarto",
+      "tier": "edge"
+    },
+    {
+      "display": "learnr",
+      "tier": "edge"
+    },
+    {
+      "display": "stats4",
+      "tier": "edge"
+    },
+    {
+      "display": "tcltk",
+      "tier": "edge"
+    },
+    {
+      "display": "pheatmap",
+      "tier": "edge"
+    },
+    {
+      "display": "ComplexHeatmap",
+      "aliases": ["complex heatmap"],
+      "tier": "edge"
+    },
+    {
+      "display": "ape",
+      "tier": "edge"
+    },
+    {
+      "display": "spatstat",
+      "tier": "edge"
+    },
+    {
+      "display": "highcharter",
+      "tier": "edge"
+    },
+    {
+      "display": "nycflights13",
+      "tier": "edge"
+    },
+    {
+      "display": "hms",
+      "tier": "edge"
+    },
+    {
+      "display": "cli",
+      "tier": "edge"
+    },
+    {
+      "display": "anytime",
+      "tier": "edge"
+    },
+    {
+      "display": "party",
+      "tier": "edge"
+    },
+    {
+      "display": "partykit",
+      "tier": "edge"
+    },
+    {
+      "display": "quantstrat",
+      "tier": "edge"
+    },
+    {
+      "display": "Quandl",
+      "tier": "edge"
+    },
+    {
+      "display": "fGarch",
+      "tier": "edge"
+    },
+    {
+      "display": "RQuantLib",
+      "aliases": ["quantlib"],
+      "tier": "edge"
+    },
+    {
+      "display": "SparkR",
+      "tier": "edge"
+    },
+    {
+      "display": "rJava",
+      "tier": "edge"
+    },
+    {
+      "display": "xlsx",
+      "tier": "edge"
+    },
+    {
+      "display": "neuralnet",
+      "tier": "edge"
+    },
+    {
+      "display": "bayesplot",
+      "tier": "edge"
+    },
+    {
+      "display": "rstanarm",
+      "tier": "edge"
+    },
+    {
+      "display": "umap",
+      "tier": "edge"
+    },
+    {
+      "display": "caTools",
+      "tier": "edge"
+    },
+    {
+      "display": "stringdist",
+      "tier": "edge"
+    },
+    {
+      "display": "reprex",
+      "tier": "edge"
+    },
+    {
+      "display": "Lahman",
+      "tier": "edge"
+    },
+    {
+      "display": "wesanderson",
+      "aliases": ["wes anderson"],
+      "tier": "fattail",
+      "fact": "It paints your charts in colour palettes taken from the films of one very symmetrical director."
+    }
+  ],
+  "tail": [
+    "tune",
+    "dials",
+    "workflows",
+    "infer",
+    "embed",
+    "themis",
+    "stacks",
+    "tidyposterior",
+    "feasts",
+    "fabletools",
+    "timetk",
+    "modeltime",
+    "clock",
+    "blob",
+    "withr",
+    "crayon",
+    "lifecycle",
+    "vctrs",
+    "pillar",
+    "S7",
+    "generics",
+    "magick",
+    "jpeg",
+    "png",
+    "digest",
+    "openssl",
+    "sodium",
+    "jose",
+    "crul",
+    "httpuv",
+    "htmltools",
+    "htmlwidgets",
+    "reactable",
+    "reactR",
+    "formattable",
+    "pander",
+    "xtable",
+    "texreg",
+    "modelsummary",
+    "huxtable",
+    "gtsummary",
+    "tableone",
+    "sjPlot",
+    "sjmisc",
+    "performance",
+    "parameters",
+    "effectsize",
+    "easystats",
+    "see",
+    "insight",
+    "bayestestR",
+    "correlation",
+    "report",
+    "datawizard",
+    "effects",
+    "interactions",
+    "marginaleffects",
+    "ggeffects",
+    "margins",
+    "AER",
+    "plm",
+    "fixest",
+    "ivreg",
+    "estimatr",
+    "MatchIt",
+    "WeightIt",
+    "cobalt",
+    "rdrobust",
+    "did",
+    "Synth",
+    "CausalImpact|causal impact",
+    "grf",
+    "DoubleML",
+    "pscl",
+    "VGAM",
+    "betareg",
+    "ordinal",
+    "logistf",
+    "brglm2",
+    "gamlss",
+    "robustbase",
+    "robust",
+    "glmmTMB",
+    "lmerTest",
+    "afex",
+    "ez",
+    "rstatix",
+    "pwr",
+    "agricolae",
+    "DescTools",
+    "epiR",
+    "epitools",
+    "survminer",
+    "cmprsk",
+    "flexsurv",
+    "mstate",
+    "rms",
+    "timereg",
+    "randomForestSRC",
+    "C50",
+    "Cubist",
+    "earth",
+    "adabag",
+    "catboost",
+    "RWeka",
+    "kknn",
+    "FNN",
+    "RANN",
+    "klaR",
+    "naivebayes",
+    "pls",
+    "spls",
+    "elasticnet",
+    "lars",
+    "ncvreg",
+    "grpreg",
+    "SIS",
+    "Boruta",
+    "FSelector",
+    "ROSE",
+    "DMwR",
+    "smotefamily",
+    "MLmetrics",
+    "Metrics",
+    "DALEX",
+    "iml",
+    "lime",
+    "vip",
+    "pdp",
+    "fastshap",
+    "shapviz",
+    "mclust",
+    "dbscan",
+    "fpc",
+    "NbClust",
+    "FactoMineR",
+    "ade4",
+    "dendextend",
+    "heatmaply",
+    "gplots",
+    "ellipse",
+    "scatterplot3d",
+    "rgl",
+    "plot3D",
+    "vcd",
+    "beanplot",
+    "vioplot",
+    "beeswarm",
+    "ggbeeswarm",
+    "ggforce",
+    "ggraph",
+    "tidygraph",
+    "ggdist",
+    "ggalluvial",
+    "ggcorrplot",
+    "ggExtra",
+    "ggtext",
+    "gghighlight",
+    "ggsci",
+    "ggsignif",
+    "ggfortify",
+    "ggsurvfit",
+    "ggalt",
+    "hrbrthemes",
+    "showtext",
+    "extrafont",
+    "sysfonts",
+    "echarts4r",
+    "dygraphs",
+    "networkD3",
+    "visNetwork",
+    "DiagrammeR",
+    "rbokeh",
+    "googleVis",
+    "ggvis",
+    "esquisse",
+    "mapview",
+    "leaflet.extras",
+    "tigris",
+    "tidycensus",
+    "sfdep",
+    "spdep",
+    "gstat",
+    "rgdal",
+    "rgeos",
+    "maptools",
+    "rnaturalearth",
+    "osmdata",
+    "ncdf4",
+    "stars",
+    "exactextractr",
+    "phyloseq",
+    "phytools",
+    "picante",
+    "GenomicRanges",
+    "Biostrings",
+    "Biobase",
+    "monocle",
+    "ggtree",
+    "clusterProfiler",
+    "biomaRt",
+    "GEOquery",
+    "sva",
+    "WGCNA",
+    "MetaboAnalystR",
+    "metafor",
+    "meta",
+    "netmeta",
+    "irr",
+    "mirt",
+    "ltm",
+    "eRm",
+    "semPlot",
+    "semTools",
+    "blavaan",
+    "mediation",
+    "poLCA",
+    "depmixS4",
+    "msm",
+    "MSwM",
+    "strucchange",
+    "changepoint",
+    "bsts",
+    "BVAR",
+    "dynlm",
+    "dlm",
+    "KFAS",
+    "MARSS",
+    "astsa",
+    "expsmooth",
+    "smooth",
+    "tsfknn",
+    "seasonal",
+    "x13binary",
+    "FinTS",
+    "rmgarch",
+    "fPortfolio",
+    "quadprog",
+    "ROI",
+    "lpSolve",
+    "nloptr",
+    "optimx",
+    "GA",
+    "DEoptim",
+    "blotter",
+    "IBrokers",
+    "alphavantager",
+    "tidyfinance",
+    "YieldCurve",
+    "termstrc",
+    "highfrequency",
+    "evd",
+    "evir",
+    "extRemes",
+    "fitdistrplus",
+    "copula",
+    "actuar",
+    "ChainLadder",
+    "matrixStats",
+    "RcppArmadillo",
+    "RcppEigen",
+    "BH",
+    "inline",
+    "bench",
+    "profvis",
+    "lobstr",
+    "pryr",
+    "codetools",
+    "KernSmooth",
+    "spatial",
+    "lintr",
+    "styler",
+    "formatR",
+    "covr",
+    "pkgdown",
+    "rhub",
+    "available",
+    "goodpractice",
+    "spelling",
+    "checkmate",
+    "assertthat",
+    "assertr",
+    "validate",
+    "pointblank",
+    "logger",
+    "futile.logger",
+    "log4r",
+    "optparse",
+    "argparse",
+    "docopt",
+    "config",
+    "yaml",
+    "dotenv",
+    "keyring",
+    "memoise",
+    "cachem",
+    "drake",
+    "tarchetypes",
+    "box",
+    "import",
+    "conflicted",
+    "installr",
+    "rstudioapi",
+    "IRkernel",
+    "gradethis",
+    "exams",
+    "shinyjs",
+    "shinyWidgets",
+    "shinythemes",
+    "bslib",
+    "shinyalert",
+    "shinycssloaders",
+    "golem",
+    "rhino",
+    "rsconnect",
+    "shinytest2",
+    "crosstalk",
+    "rticles",
+    "tinytex",
+    "thesisdown",
+    "pagedown",
+    "posterdown",
+    "distill",
+    "pkgload",
+    "pkgbuild",
+    "callr",
+    "processx",
+    "ps",
+    "later",
+    "promises",
+    "mirai",
+    "crew",
+    "snow",
+    "snowfall",
+    "doMC",
+    "doSNOW",
+    "iterators",
+    "bigmemory",
+    "ff",
+    "disk.frame",
+    "collapse",
+    "dtplyr",
+    "tidytable",
+    "polars",
+    "odbc",
+    "RMySQL",
+    "RMariaDB",
+    "RPostgres",
+    "RPostgreSQL",
+    "mongolite",
+    "redux",
+    "bigrquery",
+    "googledrive",
+    "googlesheets4",
+    "gmailr",
+    "paws",
+    "aws.s3",
+    "AzureStor",
+    "pins",
+    "vetiver",
+    "rio",
+    "qs",
+    "fst",
+    "feather",
+    "nanoparquet",
+    "pdftools",
+    "tesseract",
+    "textreadr",
+    "readtext",
+    "text2vec",
+    "topicmodels",
+    "stm",
+    "SnowballC",
+    "tokenizers",
+    "udpipe",
+    "spacyr",
+    "openNLP",
+    "NLP",
+    "syuzhet",
+    "sentimentr",
+    "rex",
+    "rebus",
+    "RSelenium",
+    "chromote",
+    "polite",
+    "robotstxt",
+    "rtweet",
+    "spotifyr",
+    "gutenbergr",
+    "janeaustenr",
+    "babynames",
+    "fueleconomy",
+    "ISLR2",
+    "mlbench",
+    "titanic",
+    "fivethirtyeight",
+    "AppliedPredictiveModeling",
+    "wooldridge",
+    "carData",
+    "fortunes",
+    "praise",
+    "beepr",
+    "cowsay",
+    "emo",
+    "emojifont",
+    "meme",
+    "ggpattern",
+    "ggimage",
+    "ggradar",
+    "treemap",
+    "treemapify",
+    "waffle",
+    "UpSetR",
+    "VennDiagram",
+    "corrgram",
+    "Amelia",
+    "missForest",
+    "survey",
+    "srvyr",
+    "sampling",
+    "lhs",
+    "randtoolbox",
+    "extraDistr",
+    "gtools",
+    "gdata",
+    "gmodels",
+    "plotmo",
+    "numDeriv",
+    "deSolve",
+    "pracma",
+    "Rmpfr",
+    "gmp",
+    "bit64",
+    "units",
+    "measurements",
+    "scrypt",
+    "uuid",
+    "crosstable",
+    "expss",
+    "labelled",
+    "sjlabelled",
+    "arsenal",
+    "furniture",
+    "epiDisplay",
+    "EpiEstim",
+    "outbreaks",
+    "incidence",
+    "rattle",
+    "Rcmdr|r commander",
+    "BlandAltmanLeh",
+    "nortest",
+    "outliers",
+    "moments",
+    "zeallot",
+    "rayshader",
+    "gtExtras",
+    "ggh4x",
+    "tidylog",
+    "ragg",
+    "shinyBS",
+    "shinyFiles",
+    "rhandsontable",
+    "assertive",
+    "datapasta",
+    "sessioninfo",
+    "slider",
+    "arules",
+    "arulesViz",
+    "recommenderlab",
+    "deepnet",
+    "RcppRoll",
+    "RcppParallel",
+    "tidypredict",
+    "probably",
+    "tictoc",
+    "coda",
+    "LaplacesDemon",
+    "loo",
+    "tidybayes",
+    "BayesFactor",
+    "nimble",
+    "R2jags",
+    "R2WinBUGS",
+    "INLA",
+    "quantregForest",
+    "mlogit",
+    "nleqslv",
+    "psychTools",
+    "maxLik",
+    "gam",
+    "gamm4",
+    "spam",
+    "fields",
+    "geosphere",
+    "rjson",
+    "RJSONIO",
+    "XLConnect",
+    "fuzzyjoin",
+    "hexbin",
+    "TSA",
+    "fracdiff",
+    "forecastHybrid",
+    "tsDyn",
+    "NMF",
+    "Rtsne",
+    "irlba",
+    "RSpectra",
+    "wavelets",
+    "waveslim",
+    "signal",
+    "tuneR",
+    "seewave",
+    "imager",
+    "EBImage",
+    "bitops",
+    "gridtext",
+    "gridGraphics",
+    "egg",
+    "svglite",
+    "Cairo",
+    "rayrender",
+    "ggnewscale",
+    "ggfittext",
+    "geomtextpath",
+    "gifski",
+    "av",
+    "animation",
+    "rworldmap",
+    "spData",
+    "lwgeom",
+    "indicspecies",
+    "dismo",
+    "unmarked",
+    "secr",
+    "DHARMa",
+    "MuMIn",
+    "bbmle",
+    "nls2",
+    "minpack.lm",
+    "drc",
+    "FrF2",
+    "qcc",
+    "SixSigma",
+    "infotheo",
+    "entropy",
+    "ggiraph",
+    "rpivotTable",
+    "whisker",
+    "brew",
+    "sass",
+    "thematic",
+    "bs4Dash",
+    "shinyMobile",
+    "sparkline",
+    "Rfast",
+    "TeachingDemos",
+    "UsingR",
+    "HistData",
+    "faraway",
+    "DAAG",
+    "ggstatsplot",
+    "PMCMRplus",
+    "dunn.test",
+    "ARTool",
+    "coin",
+    "exactRankTests",
+    "perm",
+    "WRS2",
+    "simr",
+    "mixOmics",
+    "Rsubread",
+    "vcfR",
+    "SNPRelate",
+    "qtl",
+    "PMwR",
+    "rvg",
+    "rtables",
+    "Tplyr",
+    "admiral",
+    "addinslist",
+    "hexSticker",
+    "R.matlab",
+    "hdf5r",
+    "RUnit",
+    "tinytest",
+    "mockery",
+    "vcr",
+    "webmockr",
+    "rappdirs",
+    "desc",
+    "pak",
+    "BiocGenerics",
+    "yfR",
+    "yahoofinancer",
+    "fredr",
+    "WDI",
+    "eurostat",
+    "wbstats",
+    "derivmkts",
+    "fOptions",
+    "fBasics",
+    "timeDate",
+    "timeSeries",
+    "RiskPortfolios",
+    "FRAPO",
+    "ggdag",
+    "dagitty",
+    "bnlearn",
+    "pcalg",
+    "interp",
+    "akima"
+  ],
+  "ambiguous": [],
+  "notes": "Off-Index share is low because the list is very long. Look-alike short names are distinct packages. Ranked by editors' judgement, built from knowledge, then every name was looked up in the CRAN mirror on GitHub (github.com/cran, archived packages included); the rest ship with R, are on Bioconductor, or live on GitHub (blotter, catboost, emo, ggradar, gradethis, INLA, MetaboAnalystR, quantstrat, thesisdown). Jackpot sources: https://cran.r-project.org/web/packages/wesanderson/ and https://github.com/karthik/wesanderson"
+}

@@ -1,0 +1,1303 @@
+{
+  "id": "dev-tool",
+  "slot": 6,
+  "text": "Name a tool that software developers use.",
+  "label": "Developer tool",
+  "category": "Code",
+  "scope": "Dev products and tool types: editors, Git, build, test, deploy, frameworks. No languages.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 170,
+  "strip": {
+    "prefix": [],
+    "suffix": ["tool", "software", "app"]
+  },
+  "sources": [
+    "https://survey.stackoverflow.co/2025/technology/",
+    "https://en.wikipedia.org/wiki/Rubber_duck_debugging",
+    "https://www.freecodecamp.org/news/rubber-duck-debugging/"
+  ],
+  "answers": [
+    {
+      "display": "Git",
+      "tier": "consensus",
+      "aliases": ["git bash"]
+    },
+    {
+      "display": "GitHub",
+      "tier": "consensus",
+      "aliases": ["git hub"]
+    },
+    {
+      "display": "Visual Studio Code",
+      "tier": "consensus",
+      "aliases": ["VS Code", "vscode", "VSC"]
+    },
+    {
+      "display": "Docker",
+      "tier": "consensus",
+      "aliases": ["docker desktop", "docker compose"]
+    },
+    {
+      "display": "Visual Studio",
+      "tier": "consensus",
+      "aliases": ["microsoft visual studio"]
+    },
+    {
+      "display": "IDE",
+      "tier": "consensus",
+      "aliases": ["integrated development environment"]
+    },
+    {
+      "display": "Jira",
+      "tier": "consensus",
+      "aliases": ["atlassian jira"]
+    },
+    {
+      "display": "Stack Overflow",
+      "tier": "consensus",
+      "aliases": ["stackoverflow"]
+    },
+    {
+      "display": "GitLab",
+      "tier": "crowded",
+      "aliases": ["git lab"]
+    },
+    {
+      "display": "Terminal",
+      "tier": "crowded",
+      "aliases": [
+        "command line",
+        "CLI",
+        "shell",
+        "console",
+        "command prompt",
+        "command line interface",
+        "cmd",
+        "windows terminal"
+      ]
+    },
+    {
+      "display": "Compiler",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Debugger",
+      "tier": "crowded",
+      "aliases": ["debugging tool"]
+    },
+    {
+      "display": "Postman",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "IntelliJ IDEA",
+      "tier": "crowded",
+      "aliases": ["intellij"]
+    },
+    {
+      "display": "Kubernetes",
+      "tier": "crowded",
+      "aliases": ["k8s", "kube"]
+    },
+    {
+      "display": "ChatGPT",
+      "tier": "crowded",
+      "aliases": ["chat gpt"]
+    },
+    {
+      "display": "Jenkins",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Eclipse",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "PyCharm",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Xcode",
+      "tier": "offindex",
+      "aliases": ["x code", "apple xcode"]
+    },
+    {
+      "display": "Android Studio",
+      "tier": "offindex",
+      "aliases": ["android sdk"]
+    },
+    {
+      "display": "Vim",
+      "tier": "offindex",
+      "aliases": ["vi", "gvim", "vi editor"]
+    },
+    {
+      "display": "Neovim",
+      "tier": "offindex",
+      "aliases": ["nvim"]
+    },
+    {
+      "display": "Emacs",
+      "tier": "offindex",
+      "aliases": ["gnu emacs"]
+    },
+    {
+      "display": "Sublime Text",
+      "tier": "offindex",
+      "aliases": ["sublime"]
+    },
+    {
+      "display": "Notepad++",
+      "tier": "offindex",
+      "aliases": ["notepad plus plus"]
+    },
+    {
+      "display": "npm",
+      "tier": "offindex",
+      "aliases": ["node package manager"]
+    },
+    {
+      "display": "Slack",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Bitbucket",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "GitHub Copilot",
+      "tier": "offindex",
+      "aliases": ["copilot"]
+    },
+    {
+      "display": "Claude Code",
+      "tier": "offindex",
+      "aliases": ["claude"]
+    },
+    {
+      "display": "Cursor",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "AWS",
+      "tier": "offindex",
+      "aliases": ["amazon web services", "amazon aws"]
+    },
+    {
+      "display": "Azure",
+      "tier": "offindex",
+      "aliases": ["microsoft azure"]
+    },
+    {
+      "display": "Linux",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "GitHub Actions",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Terraform",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "pip",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Webpack",
+      "tier": "offindex",
+      "aliases": ["module bundler"]
+    },
+    {
+      "display": "Chrome DevTools",
+      "tier": "offindex",
+      "aliases": ["devtools", "developer tools", "dev tools", "browser developer tools"]
+    },
+    {
+      "display": "Figma",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Confluence",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Text editor",
+      "tier": "offindex",
+      "aliases": ["code editor", "editor", "source code editor"]
+    },
+    {
+      "display": "Linter",
+      "tier": "offindex",
+      "aliases": ["lint"]
+    },
+    {
+      "display": "Google",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Computer",
+      "tier": "offindex",
+      "aliases": ["laptop", "PC", "mac", "macbook"]
+    },
+    {
+      "display": "React",
+      "tier": "offindex",
+      "aliases": ["reactjs"]
+    },
+    {
+      "display": "Web browser",
+      "tier": "offindex",
+      "aliases": ["browser", "chrome", "google chrome"]
+    },
+    {
+      "display": "Microsoft Teams",
+      "tier": "offindex",
+      "aliases": ["teams"]
+    },
+    {
+      "display": "AI assistant",
+      "tier": "offindex",
+      "aliases": ["AI", "artificial intelligence", "AI coding assistant", "coding agent"]
+    },
+    {
+      "display": "Atom",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Notepad",
+      "tier": "edge",
+      "aliases": ["microsoft notepad"]
+    },
+    {
+      "display": "JetBrains",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Jupyter",
+      "tier": "edge",
+      "aliases": ["jupyter notebook", "jupyterlab", "ipython"]
+    },
+    {
+      "display": "Yarn",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Maven",
+      "tier": "edge",
+      "aliases": ["apache maven"]
+    },
+    {
+      "display": "Make",
+      "tier": "edge",
+      "aliases": ["makefile", "gnu make"]
+    },
+    {
+      "display": "Ansible",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Grafana",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Datadog",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Sentry",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Selenium",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cypress",
+      "tier": "edge",
+      "aliases": ["cypress.io"]
+    },
+    {
+      "display": "Jest",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "pytest",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "ESLint",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Prettier",
+      "tier": "edge",
+      "aliases": ["prettier.io"]
+    },
+    {
+      "display": "Babel",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Swagger",
+      "tier": "edge",
+      "aliases": ["OpenAPI"]
+    },
+    {
+      "display": "curl",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Wireshark",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Homebrew",
+      "tier": "edge",
+      "aliases": ["brew"]
+    },
+    {
+      "display": "PowerShell",
+      "tier": "edge",
+      "aliases": ["power shell"]
+    },
+    {
+      "display": "Bash",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "SSH",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "PuTTY",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "WSL",
+      "tier": "edge",
+      "aliases": ["windows subsystem for linux"]
+    },
+    {
+      "display": "VirtualBox",
+      "tier": "edge",
+      "aliases": ["virtual box"]
+    },
+    {
+      "display": "VMware",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Vercel",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Netlify",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Heroku",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Firebase",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "PostgreSQL",
+      "tier": "edge",
+      "aliases": ["postgres"]
+    },
+    {
+      "display": "MySQL",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "MongoDB",
+      "tier": "edge",
+      "aliases": ["mongo"]
+    },
+    {
+      "display": "Redis",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "SQLite",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Nginx",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Node.js",
+      "tier": "edge",
+      "aliases": ["node", "nodejs"]
+    },
+    {
+      "display": "Version control",
+      "tier": "edge",
+      "aliases": ["source control", "VCS"]
+    },
+    {
+      "display": "Coffee",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Keyboard",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Monitor",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Documentation",
+      "tier": "edge",
+      "aliases": ["docs", "documents", "API docs"]
+    },
+    {
+      "display": "Database",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Framework",
+      "tier": "edge",
+      "aliases": ["frameworks"]
+    },
+    {
+      "display": "Library",
+      "tier": "edge",
+      "aliases": ["libraries"]
+    },
+    {
+      "display": "Virtual machine",
+      "tier": "edge",
+      "aliases": ["VM"]
+    },
+    {
+      "display": "Trello",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Notion",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kafka",
+      "tier": "edge",
+      "aliases": ["apache kafka"]
+    },
+    {
+      "display": "Cloudflare",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Google Cloud",
+      "tier": "edge",
+      "aliases": ["GCP", "google cloud platform"]
+    },
+    {
+      "display": "Unity",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "MATLAB",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Codex",
+      "tier": "edge",
+      "aliases": ["openai codex", "openai"]
+    },
+    {
+      "display": "Gemini",
+      "tier": "edge",
+      "aliases": ["gemini cli", "google gemini"]
+    },
+    {
+      "display": "Nano",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "RStudio",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Unreal Engine",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Blender",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Azure DevOps",
+      "tier": "edge",
+      "aliases": ["ADO", "TFS", "team foundation server"]
+    },
+    {
+      "display": "Elasticsearch",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Conda",
+      "tier": "edge",
+      "aliases": ["anaconda"]
+    },
+    {
+      "display": "grep",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lambda",
+      "tier": "edge",
+      "aliases": ["aws lambda"]
+    },
+    {
+      "display": "MariaDB",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Apache",
+      "tier": "edge",
+      "aliases": ["apache http server"]
+    },
+    {
+      "display": "Markdown",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Package manager",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "SDK",
+      "tier": "edge",
+      "aliases": ["software development kit"]
+    },
+    {
+      "display": "Emulator",
+      "tier": "edge",
+      "aliases": ["simulator", "android emulator"]
+    },
+    {
+      "display": "CI/CD",
+      "tier": "edge",
+      "aliases": ["continuous integration", "CI"]
+    },
+    {
+      "display": "Whiteboard",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Angular",
+      "tier": "edge",
+      "aliases": ["angularjs"]
+    },
+    {
+      "display": "Vue",
+      "tier": "edge",
+      "aliases": ["vue.js"]
+    },
+    {
+      "display": "Django",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": ".NET",
+      "tier": "edge",
+      "aliases": ["dotnet", ".net core", "asp.net"]
+    },
+    {
+      "display": "Spring Boot",
+      "tier": "edge",
+      "aliases": ["spring", "spring framework"]
+    },
+    {
+      "display": "Tailwind CSS",
+      "tier": "edge",
+      "aliases": ["tailwind"]
+    },
+    {
+      "display": "Bootstrap",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "jQuery",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Next.js",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Flutter",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "React Native",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "TensorFlow",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "PyTorch",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Discord",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Zoom",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mouse",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Headphones",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Firefox",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Excel",
+      "tier": "edge",
+      "aliases": ["microsoft excel"]
+    },
+    {
+      "display": "Windows",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "macOS",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Ubuntu",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Unix",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "WordPress",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Container",
+      "tier": "edge",
+      "aliases": ["containers", "containerization"]
+    },
+    {
+      "display": "Cloud",
+      "tier": "edge",
+      "aliases": ["cloud computing"]
+    },
+    {
+      "display": "API",
+      "tier": "edge",
+      "aliases": ["API client"]
+    },
+    {
+      "display": "Testing framework",
+      "tier": "edge",
+      "aliases": ["test framework", "test runner", "unit testing", "unit test"]
+    },
+    {
+      "display": "Repository",
+      "tier": "edge",
+      "aliases": ["repo"]
+    },
+    {
+      "display": "Google Colab",
+      "tier": "edge",
+      "aliases": ["colab"]
+    },
+    {
+      "display": "LeetCode",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "W3Schools",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Snowflake",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Asana",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Oracle",
+      "tier": "edge",
+      "aliases": ["oracle database"]
+    },
+    {
+      "display": "SQL Server",
+      "tier": "edge",
+      "aliases": ["microsoft sql server", "mssql"]
+    },
+    {
+      "display": "Compiler Explorer",
+      "tier": "edge",
+      "aliases": ["godbolt"]
+    },
+    {
+      "display": "Photoshop",
+      "tier": "edge",
+      "aliases": ["adobe photoshop"]
+    },
+    {
+      "display": "Canva",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Tableau",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "DeepSeek",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Perplexity",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Grok",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Internet",
+      "tier": "edge",
+      "aliases": ["wifi"]
+    },
+    {
+      "display": "Rubber duck",
+      "tier": "fattail",
+      "aliases": ["rubber duck debugging", "rubber ducky", "duck", "rubber ducking"],
+      "fact": "Programmers explain broken code line by line to a toy duck until they spot the mistake themselves."
+    }
+  ],
+  "tail": [
+    "WebStorm",
+    "CLion",
+    "NetBeans",
+    "pnpm",
+    "Gradle",
+    "CMake",
+    "GCC|gnu compiler collection",
+    "Clang",
+    "GDB|gnu debugger",
+    "Valgrind",
+    "Puppet",
+    "Chef",
+    "CircleCI|circle ci",
+    "Travis CI|travis",
+    "Argo CD|argocd",
+    "Helm",
+    "Prometheus|prometheus monitoring",
+    "Splunk",
+    "Playwright",
+    "JUnit",
+    "SonarQube|sonar",
+    "Vite",
+    "Insomnia",
+    "iTerm2|iterm",
+    "Zsh",
+    "tmux",
+    "DBeaver",
+    "SVN|subversion|apache subversion",
+    "Mercurial|hg",
+    "Windsurf",
+    "Replit",
+    "Zed",
+    "CodeSandbox",
+    "StackBlitz",
+    "CodePen",
+    "JSFiddle",
+    "Codespaces|github codespaces",
+    "Gitpod",
+    "Fleet",
+    "Rider",
+    "GoLand",
+    "PhpStorm",
+    "RubyMine",
+    "DataGrip",
+    "ReSharper",
+    "Kate",
+    "Gedit",
+    "BBEdit",
+    "TextMate",
+    "Code::Blocks|codeblocks",
+    "Dev-C++",
+    "Qt Creator",
+    "Spyder",
+    "Arduino IDE",
+    "Godot",
+    "Tabnine",
+    "Cline",
+    "Aider",
+    "Devin",
+    "Lovable",
+    "Bolt",
+    "GitKraken",
+    "Sourcetree",
+    "GitHub Desktop",
+    "TortoiseGit",
+    "Perforce|helix core",
+    "CVS",
+    "Gerrit",
+    "Phabricator",
+    "Gitea",
+    "TeamCity",
+    "Bamboo",
+    "Buildkite",
+    "GitLab CI",
+    "AWS CodePipeline|codepipeline",
+    "Octopus Deploy",
+    "Spinnaker",
+    "Flux",
+    "Pulumi",
+    "CloudFormation",
+    "AWS CDK|CDK",
+    "Vagrant",
+    "Podman",
+    "containerd",
+    "OpenShift",
+    "Rancher",
+    "Nomad",
+    "Consul",
+    "Vault",
+    "Istio",
+    "Kibana|ELK stack|elk",
+    "Logstash",
+    "New Relic",
+    "Honeycomb",
+    "Jaeger",
+    "OpenTelemetry",
+    "Nagios",
+    "Zabbix",
+    "PagerDuty",
+    "LLDB",
+    "WinDbg",
+    "strace",
+    "perf",
+    "Ghidra",
+    "IDA Pro|IDA",
+    "x64dbg",
+    "Fiddler",
+    "Charles Proxy|charles",
+    "Burp Suite|burp",
+    "JMeter",
+    "Gatling",
+    "k6",
+    "Locust",
+    "Puppeteer",
+    "Appium",
+    "Cucumber",
+    "Mocha",
+    "Vitest",
+    "Karma",
+    "RSpec",
+    "NUnit",
+    "xUnit",
+    "Testcontainers",
+    "Snyk",
+    "Dependabot",
+    "Renovate",
+    "Black",
+    "Ruff",
+    "Clippy",
+    "Rollup",
+    "esbuild",
+    "Parcel",
+    "Gulp",
+    "Grunt",
+    "Turbopack",
+    "Bun",
+    "Deno",
+    "Cargo",
+    "NuGet",
+    "Composer",
+    "Bundler",
+    "RubyGems",
+    "Poetry",
+    "uv",
+    "CocoaPods",
+    "Bazel",
+    "Ninja",
+    "MSBuild",
+    "Ant|apache ant",
+    "SBT",
+    "Meson",
+    "vcpkg",
+    "Conan",
+    "apt|apt-get",
+    "Chocolatey|choco",
+    "winget",
+    "nvm",
+    "asdf",
+    "sed",
+    "awk",
+    "wget",
+    "rsync",
+    "ripgrep|rg",
+    "fzf",
+    "htop",
+    "jq",
+    "Make.com",
+    "Ngrok",
+    "Cygwin",
+    "MinGW",
+    "Hyper-V",
+    "QEMU",
+    "Supabase",
+    "DigitalOcean",
+    "pgAdmin",
+    "TablePlus",
+    "MySQL Workbench|workbench",
+    "SQL Server Management Studio|SSMS",
+    "RabbitMQ",
+    "Tomcat",
+    "Linear",
+    "Miro",
+    "draw.io|diagrams.net",
+    "Mermaid",
+    "PlantUML",
+    "Excalidraw",
+    "Lucidchart",
+    "Storybook",
+    "Zeplin",
+    "Sphinx",
+    "Doxygen",
+    "Javadoc",
+    "Read the Docs",
+    "Regex101",
+    "Meld|diff tool|diff",
+    "Beyond Compare",
+    "WinMerge",
+    "KDiff3",
+    "Profiler",
+    "Interpreter|REPL",
+    "Build tool|build system",
+    "Issue tracker|bug tracker",
+    "Flask",
+    "Ruby on Rails|rails",
+    "Laravel",
+    "Express|express.js",
+    "Svelte",
+    "FastAPI",
+    "Electron",
+    "NumPy",
+    "Pandas",
+    "Scikit-learn|sklearn",
+    "Airflow|apache airflow",
+    "Spark|apache spark",
+    "Hadoop",
+    "Databricks",
+    "DynamoDB",
+    "Cassandra",
+    "BigQuery",
+    "Hugging Face",
+    "Ollama",
+    "LangChain",
+    "LM Studio",
+    "Antigravity|google antigravity",
+    "Warp",
+    "Ghostty",
+    "Alacritty",
+    "Kitty",
+    "Hyper",
+    "Oh My Zsh",
+    "Fish|fish shell",
+    "FileZilla",
+    "WinSCP",
+    "Cyberduck",
+    "MobaXterm",
+    "Bruno",
+    "Hoppscotch",
+    "SoapUI",
+    "Monday.com|monday",
+    "ClickUp",
+    "YouTrack",
+    "Basecamp",
+    "Airtable",
+    "Redmine",
+    "Bugzilla",
+    "Shortcut",
+    "JProfiler",
+    "VisualVM",
+    "YourKit",
+    "Instruments",
+    "Mockito",
+    "TestNG",
+    "Robot Framework",
+    "BrowserStack",
+    "Sauce Labs",
+    "LoadRunner",
+    "Checkmarx",
+    "Veracode",
+    "Fortify",
+    "Semgrep",
+    "Coverity",
+    "Trivy",
+    "OWASP ZAP|zap",
+    "Metasploit",
+    "Nmap",
+    "Kali Linux|kali",
+    "Dynatrace",
+    "AppDynamics",
+    "LogRocket",
+    "Bugsnag",
+    "Rollbar",
+    "LaunchDarkly",
+    "Traefik",
+    "Envoy",
+    "HAProxy",
+    "Caddy",
+    "IIS|internet information services",
+    "Fly.io",
+    "Render",
+    "Railway",
+    "Cloud Foundry",
+    "GitHub Pages",
+    "Nexus|sonatype nexus",
+    "Artifactory|jfrog|jfrog artifactory",
+    "Docker Hub",
+    "Pylint",
+    "Flake8",
+    "mypy",
+    "RuboCop",
+    "Checkstyle",
+    "Biome",
+    "Husky",
+    "SwiftLint",
+    "pdb",
+    "Nx",
+    "Turborepo",
+    "Lerna",
+    "Bower",
+    "Browserify",
+    "SWC",
+    "Autoconf|autotools|automake",
+    "SCons",
+    "Premake",
+    "LLVM",
+    "objdump",
+    "tcpdump",
+    "Netcat|nc",
+    "Telnet",
+    "Ping",
+    "Turbo Pascal",
+    "Delphi",
+    "Dreamweaver|adobe dreamweaver",
+    "FrontPage|microsoft frontpage",
+    "BlueJ",
+    "Thonny",
+    "IDLE|python idle",
+    "Geany",
+    "Brackets",
+    "Cloud9|aws cloud9",
+    "AppCode",
+    "KDevelop",
+    "MonoDevelop",
+    "Lazarus",
+    "Kaggle",
+    "HackerRank",
+    "MDN|mdn web docs|mozilla developer network",
+    "YouTube",
+    "Reddit",
+    "DevDocs",
+    "Sourcegraph|cody",
+    "Kiro",
+    "Trae",
+    "Augment Code|augment",
+    "v0",
+    "Amazon Q|codewhisperer|amazon codewhisperer",
+    "CyberChef",
+    "Disassembler",
+    "Decompiler",
+    "Static analysis|static analyzer|static code analysis",
+    "Notebook|pen and paper|paper",
+    "Merge tool",
+    "Logging tool|logging",
+    "Monitoring|observability",
+    "Load testing tool|load testing",
+    "Continuous deployment|continuous delivery|CD",
+    "Feature flag|feature flags",
+    "Mocking framework|mocking",
+    "Minifier",
+    "Language server|LSP",
+    "Formatter|code formatter",
+    "Server",
+    "Obsidian",
+    "OBS Studio|obs",
+    "Adobe XD",
+    "Sketch",
+    "InVision",
+    "Neo4j",
+    "InfluxDB",
+    "ClickHouse",
+    "PlanetScale",
+    "Prisma",
+    "Hibernate",
+    "RenderDoc",
+    "PIX",
+    "cgdb",
+    "rr",
+    "Hopper",
+    "Radare2",
+    "OllyDbg",
+    "Frida",
+    "Cheat Engine",
+    "JD-GUI",
+    "ILSpy",
+    "dotPeek",
+    "Rust Analyzer",
+    "Miniconda",
+    "Nix",
+    "Buck",
+    "Pants",
+    "Skaffold",
+    "Tilt",
+    "Minikube",
+    "k3s",
+    "kind",
+    "kubectl",
+    "Lens",
+    "k9s",
+    "Portainer",
+    "GitHub CLI|gh",
+    "Lazygit",
+    "Tower",
+    "Fork",
+    "SmartGit",
+    "Plastic SCM|unity version control",
+    "Bazaar",
+    "RCS",
+    "Darcs",
+    "Jujutsu|jj",
+    "Review Board",
+    "Crucible",
+    "Concourse|concourse ci",
+    "Drone|drone ci",
+    "Woodpecker",
+    "AppVeyor",
+    "Codecov",
+    "Coveralls",
+    "Codacy",
+    "Code Climate",
+    "Weblate",
+    "Crowdin",
+    "Expo",
+    "Fastlane",
+    "TestFlight",
+    "Firebase Studio",
+    "Ionic",
+    "Cordova|phonegap",
+    "Xamarin"
+  ],
+  "notes": "Named products plus tool types (IDE, compiler, debugger) since players type both. Programming languages and libraries are mostly left out. Jackpot: https://en.wikipedia.org/wiki/Rubber_duck_debugging and https://www.freecodecamp.org/news/rubber-duck-debugging/ . Overlaps programming-term, database, git-command and linux-command (all slot 6, never on one sheet) and software-company (slot 2). Babel and Bazel are both real tools, so that warning is expected.",
+  "ambiguous": []
+}

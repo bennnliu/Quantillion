@@ -1,0 +1,811 @@
+{
+  "id": "financial-scandal",
+  "slot": 5,
+  "text": "Name a corporate or financial scandal.",
+  "label": "Financial scandal",
+  "category": "History",
+  "scope": "Frauds, rigging and other scandals at firms or in markets. A company or key name is enough.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 120,
+  "strip": {
+    "prefix": [],
+    "suffix": ["scandal", "fraud", "affair", "collapse", "scam", "case"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Accounting_scandals",
+    "https://en.wikipedia.org/wiki/Salad_Oil_scandal",
+    "https://en.wikipedia.org/wiki/Rogue_trader"
+  ],
+  "answers": [
+    {
+      "display": "Enron",
+      "aliases": ["ken lay", "kenneth lay", "jeffrey skilling", "jeff skilling"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Madoff Ponzi scheme",
+      "aliases": ["madoff", "bernie madoff", "bernard madoff", "bernie maddoff"],
+      "tier": "consensus"
+    },
+    {
+      "display": "FTX",
+      "aliases": ["ftx collapse", "sam bankman-fried", "sbf", "alameda", "alameda research"],
+      "tier": "consensus"
+    },
+    {
+      "display": "WorldCom",
+      "aliases": ["bernie ebbers", "bernard ebbers"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Theranos",
+      "aliases": ["elizabeth holmes"],
+      "tier": "consensus"
+    },
+    {
+      "display": "LIBOR scandal",
+      "aliases": ["libor", "libor rigging", "libor manipulation"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Wirecard",
+      "tier": "consensus"
+    },
+    {
+      "display": "Lehman Brothers Repo 105",
+      "aliases": ["lehman", "lehman brothers", "repo 105", "lehmans"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Volkswagen emissions scandal",
+      "aliases": ["dieselgate", "volkswagen", "vw", "vw emissions", "emissions scandal", "vw diesel", "volkswagon"],
+      "tier": "crowded"
+    },
+    {
+      "display": "1MDB",
+      "aliases": ["1malaysia development berhad", "one mdb", "jho low", "malaysia sovereign fund"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Wells Fargo fake accounts",
+      "aliases": ["wells fargo", "fake accounts", "wells fargo accounts"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Barings Bank",
+      "aliases": ["barings", "nick leeson", "leeson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Parmalat",
+      "aliases": ["calisto tanzi", "tanzi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tyco",
+      "aliases": ["tyco international"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Satyam",
+      "aliases": ["satyam computers", "satyam computer services"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Luckin Coffee",
+      "aliases": ["luckin"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cambridge Analytica",
+      "aliases": ["facebook cambridge analytica"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Panama Papers",
+      "aliases": ["mossack fonseca"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Savings and loan crisis",
+      "aliases": [
+        "savings and loan",
+        "s and l",
+        "s&l crisis",
+        "lincoln savings",
+        "charles keating",
+        "keating five",
+        "silverado"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arthur Andersen",
+      "aliases": ["andersen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Société Générale rogue trading",
+      "aliases": ["societe generale", "socgen", "jerome kerviel", "kerviel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ponzi's scheme",
+      "aliases": ["charles ponzi", "ponzi", "ponzi scheme"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Greensill",
+      "aliases": ["greensill capital"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Archegos",
+      "aliases": ["archegos capital", "bill hwang"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hindenburg report on Adani",
+      "aliases": ["adani group", "hindenburg adani", "adani", "adani-hindenburg", "adani hindenburg"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Evergrande",
+      "aliases": ["china evergrande"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BCCI",
+      "aliases": ["bank of credit and commerce international"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fyre Festival",
+      "aliases": ["fyre"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Boeing 737 MAX",
+      "aliases": ["boeing", "737 max", "boeing max", "737"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Salomon Brothers Treasury scandal",
+      "aliases": ["salomon", "salomon brothers", "salomon treasury auction", "paul mozer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Forex scandal",
+      "aliases": ["fx fixing", "forex rigging", "fx scandal", "currency rigging"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PPI mis-selling",
+      "aliases": ["ppi", "payment protection insurance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Terra Luna",
+      "aliases": ["terra", "luna", "terraform labs", "do kwon"],
+      "tier": "offindex"
+    },
+    {
+      "display": "OneCoin",
+      "aliases": ["cryptoqueen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "South Sea Bubble",
+      "aliases": ["south sea company", "south sea"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Post Office Horizon scandal",
+      "aliases": [
+        "post office",
+        "horizon",
+        "horizon it",
+        "post office horizon",
+        "post office scandal",
+        "mr bates vs the post office"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tesco accounting scandal",
+      "aliases": ["tesco"],
+      "tier": "offindex"
+    },
+    {
+      "display": "London Whale",
+      "aliases": ["jp morgan whale", "jpm london whale", "jpmorgan london whale"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Drexel Burnham Lambert",
+      "aliases": ["drexel", "michael milken", "milken", "junk bond scandal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ivan Boesky insider trading",
+      "aliases": ["ivan boesky", "boesky"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BP Deepwater Horizon",
+      "aliases": ["bp", "deepwater horizon", "bp oil spill"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit Suisse scandals",
+      "aliases": ["credit suisse", "suisse secrets", "credit suisse spying"],
+      "tier": "edge"
+    },
+    {
+      "display": "HealthSouth",
+      "aliases": ["healthsouth fraud"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adelphia",
+      "tier": "edge"
+    },
+    {
+      "display": "Olympus",
+      "tier": "edge"
+    },
+    {
+      "display": "Toshiba accounting scandal",
+      "aliases": ["toshiba"],
+      "tier": "edge"
+    },
+    {
+      "display": "Steinhoff",
+      "tier": "edge"
+    },
+    {
+      "display": "Carillion",
+      "tier": "edge"
+    },
+    {
+      "display": "Northern Rock",
+      "tier": "edge"
+    },
+    {
+      "display": "Sumitomo copper affair",
+      "aliases": ["sumitomo", "hamanaka", "copper affair"],
+      "tier": "edge"
+    },
+    {
+      "display": "Daiwa Bank trading loss",
+      "aliases": ["daiwa", "iguchi"],
+      "tier": "edge"
+    },
+    {
+      "display": "UBS rogue trader",
+      "aliases": ["ubs", "adoboli", "kweku adoboli"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stanford Financial",
+      "aliases": ["stanford", "allen stanford", "stanford ponzi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Galleon insider trading",
+      "aliases": ["galleon", "raj rajaratnam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Teapot Dome",
+      "tier": "edge"
+    },
+    {
+      "display": "Petrobras",
+      "aliases": ["operation car wash", "lava jato", "car wash"],
+      "tier": "edge"
+    },
+    {
+      "display": "Odebrecht",
+      "tier": "edge"
+    },
+    {
+      "display": "Siemens bribery scandal",
+      "aliases": ["siemens"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cum-Ex",
+      "aliases": ["cum ex files"],
+      "tier": "edge"
+    },
+    {
+      "display": "Danske Bank money laundering",
+      "aliases": ["danske", "danske bank", "danske bank laundering", "danske money laundering", "danske estonia"],
+      "tier": "edge"
+    },
+    {
+      "display": "HSBC money laundering",
+      "aliases": ["hsbc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mt. Gox",
+      "aliases": ["mount gox"],
+      "tier": "edge"
+    },
+    {
+      "display": "QuadrigaCX",
+      "aliases": ["quadriga"],
+      "tier": "edge"
+    },
+    {
+      "display": "Celsius",
+      "aliases": ["celsius network"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nikola",
+      "tier": "edge"
+    },
+    {
+      "display": "Autonomy",
+      "aliases": ["hp autonomy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Valeant",
+      "tier": "edge"
+    },
+    {
+      "display": "AIG",
+      "tier": "edge"
+    },
+    {
+      "display": "Cendant",
+      "tier": "edge"
+    },
+    {
+      "display": "Waste Management",
+      "tier": "edge"
+    },
+    {
+      "display": "Sunbeam",
+      "tier": "edge"
+    },
+    {
+      "display": "Nortel",
+      "tier": "edge"
+    },
+    {
+      "display": "Global Crossing",
+      "tier": "edge"
+    },
+    {
+      "display": "Freddie Mac",
+      "tier": "edge"
+    },
+    {
+      "display": "Credit Mobilier",
+      "tier": "edge"
+    },
+    {
+      "display": "Panama Canal scandal",
+      "aliases": ["panama scandal", "panama affair"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harshad Mehta scam",
+      "aliases": ["harshad mehta", "1992 indian stock market scam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Americanas",
+      "tier": "edge"
+    },
+    {
+      "display": "Wall Street research analyst scandal",
+      "aliases": ["research analyst scandal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Subprime mortgage scandal",
+      "aliases": [
+        "robo signing",
+        "foreclosure crisis",
+        "subprime",
+        "subprime mortgages",
+        "subprime mortgage fraud",
+        "mortgage backed securities"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "BHS pension scandal",
+      "aliases": ["bhs", "bhs collapse", "british home stores"],
+      "tier": "edge"
+    },
+    {
+      "display": "Woodford fund collapse",
+      "aliases": ["woodford", "neil woodford", "woodford equity income"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hunt brothers silver corner",
+      "aliases": ["hunt brothers", "silver thursday", "silver corner", "cornering silver"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mississippi Bubble",
+      "aliases": ["mississippi company", "john law"],
+      "tier": "edge"
+    },
+    {
+      "display": "Equifax data breach",
+      "aliases": ["equifax"],
+      "tier": "edge"
+    },
+    {
+      "display": "2010 flash crash spoofing",
+      "aliases": ["flash crash", "navinder sarao", "sarao", "spoofing"],
+      "tier": "edge"
+    },
+    {
+      "display": "UK motor finance scandal",
+      "aliases": ["car finance", "motor finance", "car finance scandal", "dca"],
+      "tier": "edge"
+    },
+    {
+      "display": "First Brands",
+      "tier": "edge"
+    },
+    {
+      "display": "Tricolor",
+      "aliases": ["tricolor holdings"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trump University",
+      "aliases": ["trump university lawsuit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Signa",
+      "aliases": ["rene benko", "benko", "signa collapse"],
+      "tier": "edge"
+    },
+    {
+      "display": "EpiPen pricing",
+      "aliases": ["epipen", "mylan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Turing Pharmaceuticals price rise",
+      "aliases": ["martin shkreli", "shkreli", "turing", "daraprim", "retrophin"],
+      "tier": "edge"
+    },
+    {
+      "display": "SAC Capital insider trading",
+      "aliases": ["sac capital", "martoma", "mathew martoma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Orange County bankruptcy",
+      "aliases": ["orange county", "robert citron", "citron"],
+      "tier": "edge"
+    },
+    {
+      "display": "Salad Oil Scandal",
+      "aliases": [
+        "salad oil",
+        "salad oil swindle",
+        "tino de angelis",
+        "de angelis",
+        "great salad oil swindle",
+        "american express salad oil"
+      ],
+      "tier": "fattail",
+      "fact": "A trader borrowed millions against tanks of salad oil that were mostly water with a little oil floating on top."
+    }
+  ],
+  "tail": [
+    "Crazy Eddie|eddie antar",
+    "ZZZZ Best|barry minkow",
+    "McKesson & Robbins",
+    "Equity Funding",
+    "Investors Overseas Services|ios|fund of funds|bernie cornfeld|bernard cornfeld|cornfeld|robert vesco",
+    "Lockheed bribery scandal|lockheed",
+    "Phar-Mor",
+    "MiniScribe",
+    "Polly Peck|asil nadir",
+    "Maxwell pension scandal|maxwell|robert maxwell|mirror group pensions",
+    "Guinness share-trading fraud|guinness|ernest saunders",
+    "Blue Arrow",
+    "Barlow Clowes",
+    "Equitable Life",
+    "Hatry Group|hatry",
+    "Royal Mail Steam Packet|royal mail case",
+    "Kreuger crash|kreuger|swedish match|ivar kreuger|kreuger and toll",
+    "Banco Ambrosiano|ambrosiano|vatican bank|roberto calvi|calvi|god's banker",
+    "Homestake trading scandal|homestake",
+    "Continental Vending",
+    "National Student Marketing",
+    "Yale Express",
+    "Atlantic Acceptance",
+    "Nugan Hand|nugan hand bank",
+    "OPM Leasing",
+    "ESM Government Securities",
+    "Livent",
+    "Lernout & Hauspie|lernout",
+    "MicroStrategy",
+    "Computer Associates",
+    "Xerox",
+    "Informix",
+    "Qwest",
+    "Dynegy",
+    "Peregrine Systems",
+    "ImClone|martha stewart",
+    "Kmart",
+    "Symbol Technologies",
+    "Refco|phil bennett",
+    "Allied Irish Banks rogue trading|allied irish|allfirst|john rusnak|rusnak",
+    "Anglo Irish Bank|anglo irish",
+    "Royal Ahold|ahold",
+    "Vivendi",
+    "Swissair",
+    "One.Tel",
+    "HIH Insurance|hih",
+    "Bre-X|busang gold",
+    "Sino-Forest",
+    "Biovail",
+    "Penn West",
+    "Pescanova",
+    "Gowex",
+    "Banco Espírito Santo|espirito santo|bes",
+    "Kabul Bank",
+    "ABLV",
+    "Abraaj|abraaj group",
+    "NMC Health|nmc",
+    "London Capital & Finance|lcf",
+    "Patisserie Valerie|patisserie",
+    "Greek debt swaps|goldman greek swaps",
+    "Abacus CDO|goldman abacus|abacus",
+    "MF Global",
+    "Peregrine Financial|pfgbest",
+    "Countrywide",
+    "Mozambique tuna bonds|tuna bonds|hidden debts",
+    "Punjab National Bank fraud|nirav modi|punjab national bank|pnb|nirav modi fraud",
+    "IL&FS|ilfs|il and fs",
+    "Yes Bank",
+    "Ketan Parekh scam|ketan parekh",
+    "NSE co-location scam|co-location scam|nse",
+    "Sahara",
+    "Saradha chit fund|saradha",
+    "Guptagate|gupta state capture|state capture|guptas|the guptas",
+    "FIFA corruption|fifa",
+    "Bitconnect",
+    "Thodex",
+    "Three Arrows Capital|3ac",
+    "BlockFi",
+    "Voyager Digital",
+    "Binance money laundering|binance",
+    "Frank student aid fraud|charlie javice|javice",
+    "Ozy Media|ozy",
+    "Outcome Health",
+    "WeWork",
+    "DC Solar",
+    "Tether reserves case|tether",
+    "Hertz false theft reports|hertz",
+    "Kobe Steel data scandal|kobe steel",
+    "Takata airbags|takata",
+    "Mitsubishi fuel economy scandal",
+    "Nissan executive pay scandal|carlos ghosn|ghosn|nissan|nissan ghosn",
+    "Purdue Pharma|purdue|opioid scandal|sackler|sacklers|opioid|oxycontin",
+    "Pinto memo|ford pinto",
+    "Uber files",
+    "Pandora Papers",
+    "Paradise Papers",
+    "LuxLeaks",
+    "Swiss Leaks",
+    "FinCEN Files",
+    "Russian Laundromat|global laundromat",
+    "Euribor manipulation|euribor",
+    "ISDAfix rigging|isdafix",
+    "Gold price fixing|gold fixing|gold fix|gold rigging",
+    "JPMorgan precious metals spoofing|jpmorgan spoofing|jp morgan spoofing|jpmorgan gold spoofing",
+    "RBS GRG scandal|rbs|grg|royal bank of scotland|global restructuring group",
+    "HBOS Reading fraud|hbos reading|hbos",
+    "Co-operative Bank|co-op bank|co operative bank",
+    "Rolls-Royce bribery|rolls royce",
+    "BAE Al-Yamamah affair|bae|bae systems|al yamamah|al-yamamah",
+    "Airbus bribery|airbus",
+    "GSK China bribery|gsk china|gsk|glaxosmithkline",
+    "Glencore bribery|glencore",
+    "Walmart Mexico bribery|walmart mexico|walmart|walmart bribery",
+    "Unaoil",
+    "Monte dei Paschi|banca monte dei paschi|monte dei paschi di siena|mps",
+    "Cirio",
+    "Clearstream",
+    "Elf affair|elf|elf aquitaine",
+    "Stavisky affair|stavisky",
+    "FlowTex",
+    "ComROAD",
+    "EM.TV",
+    "Swedbank money laundering|swedbank",
+    "Telia Uzbekistan bribery|telia",
+    "Deutsche Bank mirror trades|mirror trades|deutsche bank mirror trading",
+    "SafeMoon",
+    "Africrypt",
+    "Mirror Trading International|mti",
+    "Squid Game token|squid token|squid coin|squid game coin",
+    "Hawk Tuah coin|hawk tuah",
+    "Libra memecoin scandal|libra|libra coin|cryptogate",
+    "Gemini Earn|gemini",
+    "The DAO hack|dao|dao hack",
+    "Bybit hack|bybit",
+    "Bitfinex hack|bitfinex",
+    "Builder.ai",
+    "CaaStle",
+    "Byju's",
+    "BharatPe",
+    "Gensol|gensol engineering|blusmart",
+    "Jane Street India case|jane street|jane street india",
+    "DHFL|dewan housing",
+    "Kingfisher Airlines|kingfisher|vijay mallya",
+    "Stamp paper scam|telgi|abdul karim telgi",
+    "2G spectrum case|2g|2g scam|2g spectrum",
+    "Coal allocation scam|coalgate|coal scam",
+    "Bofors scandal|bofors",
+    "Rose Valley|rose valley chit fund",
+    "PMC Bank|punjab and maharashtra cooperative bank",
+    "National Spot Exchange|nsel",
+    "Hin Leong",
+    "Noble Group",
+    "China Aviation Oil",
+    "Kangmei Pharmaceutical|kangmei",
+    "Kangde Xin|kangde",
+    "Stark Corporation|stark",
+    "Lime Asset Management|lime asset",
+    "Optimus Asset Management|optimus",
+    "SK Global",
+    "Daewoo",
+    "Samsung succession case|samsung|samsung merger",
+    "Livedoor",
+    "Recruit scandal|recruit",
+    "Nomura loss compensation|nomura",
+    "Yamaichi Securities|yamaichi",
+    "Kanebo",
+    "Suruga Bank|suruga",
+    "VBS Mutual Bank|vbs|vbs bank",
+    "Tongaat Hulett|tongaat",
+    "Goldenberg scandal|goldenberg",
+    "Anglo Leasing",
+    "Cadbury Nigeria",
+    "Luanda Leaks",
+    "EOH",
+    "African Bank",
+    "Storm Financial",
+    "Australian banking royal commission|royal commission|banking royal commission",
+    "AMP",
+    "Westpac money laundering case|westpac",
+    "Commonwealth Bank money laundering case|commonwealth bank|cba|commbank",
+    "AWB oil-for-food|awb",
+    "Oil-for-food scandal|oil for food",
+    "Bond Corporation|alan bond",
+    "Qintex",
+    "Crown Resorts|crown casino|crown",
+    "Star Entertainment|star casino",
+    "Pyramid Building Society",
+    "NAB rogue traders|national australia bank|nab",
+    "Mensalão|mensalao",
+    "Banco Master",
+    "Black Friday 1869|gold panic of 1869|jay gould|black friday",
+    "Tammany Hall|boss tweed|tweed ring",
+    "Whiskey Ring",
+    "Insull collapse|insull|samuel insull",
+    "Richard Whitney affair|richard whitney",
+    "Erie War|erie railroad",
+    "Albanian pyramid schemes|albanian pyramids|albania pyramid schemes",
+    "MMM|sergei mavrodi|mavrodi",
+    "Caritas",
+    "Moldovan bank fraud|theft of the century|moldova bank",
+    "PrivatBank",
+    "Yukos",
+    "Magnitsky affair|magnitsky|hermitage capital",
+    "Snoras",
+    "Icesave|landsbanki",
+    "Kaupthing",
+    "Glitnir",
+    "Pilatus Bank",
+    "Bankia",
+    "Banco Popular",
+    "Gescartera",
+    "Rumasa",
+    "Fórum Filatélico|forum filatelico|afinsa",
+    "Nóos case|noos|urdangarin",
+    "BPN|banco portugues de negocios",
+    "Fortis",
+    "Dexia",
+    "Imtech",
+    "World Online",
+    "Vestia",
+    "ABN AMRO money laundering|abn amro",
+    "ING money laundering|ing",
+    "Metallgesellschaft",
+    "Bankers Trust derivatives case|bankers trust",
+    "Amaranth|amaranth advisors",
+    "Petters Group|petters|tom petters",
+    "Rothstein Ponzi scheme|scott rothstein|rothstein",
+    "Bayou hedge fund|bayou|bayou group",
+    "Rite Aid",
+    "Lucent",
+    "Bristol-Myers Squibb|bristol myers|bms",
+    "Vioxx|merck",
+    "Insys",
+    "Juul",
+    "Tobacco cover-up|big tobacco|philip morris|tobacco",
+    "General Electric accounting case|ge|general electric",
+    "GM ignition switch|general motors|gm|gm ignition",
+    "Firestone tyres|firestone|firestone tires",
+    "Navient",
+    "Corinthian Colleges",
+    "Lordstown Motors|lordstown",
+    "Fisker",
+    "Canoo",
+    "Hyzon",
+    "Steward Health Care|steward health|steward",
+    "Kodak loan case|kodak",
+    "Stenn",
+    "Football Index",
+    "Blackmore Bond",
+    "Wonga",
+    "Pensions mis-selling|pensions misselling",
+    "Endowment mortgages|endowment mis-selling",
+    "Arch Cru",
+    "Quindell",
+    "Globo",
+    "Serco tagging scandal|serco|g4s|tagging scandal",
+    "Johnson Matthey Bankers",
+    "Slater Walker",
+    "Secondary banking crisis",
+    "Lloyd's of London losses|lloyds of london|lloyds names",
+    "County NatWest|natwest",
+    "PPE Medpro|vip lane",
+    "Cash for questions",
+    "MPs' expenses|mps expenses|expenses scandal|parliamentary expenses",
+    "Qatargate",
+    "Penn Square Bank|penn square",
+    "Whitewater",
+    "HUD scandal|hud",
+    "Solyndra",
+    "California energy crisis",
+    "Options backdating|backdating",
+    "Brocade",
+    "Mutual fund late trading|mutual fund scandal|late trading|market timing",
+    "Auction rate securities",
+    "Magnetar",
+    "College admissions scandal|varsity blues|college admissions",
+    "Feeding Our Future",
+    "PPP loan fraud|ppp loans|ppp|covid loan fraud"
+  ],
+  "ambiguous": [
+    {
+      "text": "goldman",
+      "answers": ["abacus-cdo", "1mdb", "greek-debt-swaps"]
+    },
+    {
+      "text": "rogue trader",
+      "answers": ["barings-bank", "societe-generale-rogue-trading", "ubs-rogue-trader"]
+    },
+    {
+      "text": "money laundering",
+      "answers": ["hsbc-money-laundering", "danske-bank-money-laundering", "binance-money-laundering"]
+    },
+    {
+      "text": "insider trading",
+      "answers": ["ivan-boesky-insider-trading", "galleon-insider-trading", "sac-capital-insider-trading"]
+    }
+  ],
+  "notes": "Head ranked by general fame. Answers name events or companies; a personal name is only an alias for the event and says nothing about guilt. Watergate (political) and Long-Term Capital Management (a collapse, no wrongdoing) are left out. Fat Tail fact: https://en.wikipedia.org/wiki/Salad_Oil_scandal ; https://moneyweek.com/investments/investment-strategy/601677/great-frauds-in-history-tino-de-angelis-salad-oil-scandal . Company list checked against the Wikipedia list of accounting scandals. Pure market crashes are left to the crash prompt."
+}

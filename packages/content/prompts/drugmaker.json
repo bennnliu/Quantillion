@@ -1,0 +1,1280 @@
+{
+  "id": "drugmaker",
+  "slot": 2,
+  "text": "Name a drug or biotech company.",
+  "label": "Drug or biotech",
+  "category": "Healthcare",
+  "scope": "Pharmaceutical, generic, vaccine and biotech firms anywhere, past or present.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 140,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "pharmaceuticals",
+      "pharmaceutical",
+      "pharma",
+      "biotech",
+      "biotechnology",
+      "therapeutics",
+      "biosciences",
+      "bioscience",
+      "laboratories",
+      "labs",
+      "group",
+      "holdings",
+      "{legal}"
+    ]
+  },
+  "sources": [
+    "https://www.biospace.com/business/j-j-reigns-as-top-pharma-by-revenue-while-lilly-leapfrogs-on-strong-obesity-sales",
+    "https://investor.lilly.com/node/18431"
+  ],
+  "answers": [
+    {
+      "display": "Pfizer",
+      "aliases": ["fizer", "phizer", "pfe", "pzifer", "pfizzer"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Moderna",
+      "aliases": ["mrna"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Johnson & Johnson",
+      "aliases": ["j and j", "jnj", "jandj", "johnson johnson", "janssen", "johnson and johnson innovative medicine"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Eli Lilly",
+      "aliases": ["lilly", "lly"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Novo Nordisk",
+      "aliases": ["novo", "nordisk", "nvo"],
+      "tier": "consensus"
+    },
+    {
+      "display": "AstraZeneca",
+      "aliases": ["astra zeneca", "azn", "astra", "zeneca"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Merck",
+      "aliases": ["msd", "merck sharp and dohme", "mrk", "merck kgaa", "emd", "merk", "merck serono"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Novartis",
+      "aliases": ["nvs"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Bayer",
+      "tier": "crowded"
+    },
+    {
+      "display": "GSK",
+      "aliases": [
+        "glaxosmithkline",
+        "glaxo",
+        "glaxo smith kline",
+        "glaxo wellcome",
+        "smithkline beecham",
+        "smithkline",
+        "wellcome",
+        "burroughs wellcome",
+        "beecham"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Sanofi",
+      "aliases": ["sanofi aventis", "aventis", "synthelabo", "sanofi pasteur"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Roche",
+      "aliases": ["hoffmann la roche", "la roche"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AbbVie",
+      "aliases": ["abb vie", "abbv"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bristol Myers Squibb",
+      "aliases": ["bms", "bristol myers", "bristol-meyers squibb", "bmy", "squibb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Amgen",
+      "aliases": ["amgn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gilead",
+      "aliases": ["gilead sciences", "gild"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Abbott",
+      "aliases": ["abbott laboratories"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BioNTech",
+      "aliases": ["bio n tech", "bntx"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Regeneron",
+      "aliases": ["regn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Biogen",
+      "aliases": ["biogen idec", "biib"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Takeda",
+      "tier": "offindex"
+    },
+    {
+      "display": "Teva",
+      "tier": "offindex"
+    },
+    {
+      "display": "Boehringer Ingelheim",
+      "aliases": ["boehringer", "boeringer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vertex",
+      "aliases": ["vrtx"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Genentech",
+      "tier": "offindex"
+    },
+    {
+      "display": "CSL",
+      "aliases": ["csl behring", "seqirus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Purdue Pharma",
+      "aliases": ["purdue"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Novavax",
+      "aliases": ["nvax"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Viatris",
+      "aliases": ["mylan"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sandoz",
+      "tier": "offindex"
+    },
+    {
+      "display": "Genzyme",
+      "tier": "offindex"
+    },
+    {
+      "display": "Wyeth",
+      "tier": "offindex"
+    },
+    {
+      "display": "Illumina",
+      "tier": "offindex"
+    },
+    {
+      "display": "Valeant",
+      "aliases": ["bausch health", "bausch"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Astellas",
+      "tier": "offindex"
+    },
+    {
+      "display": "Daiichi Sankyo",
+      "aliases": ["daiichi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sun Pharma",
+      "aliases": ["sun pharmaceutical", "sun"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cipla",
+      "tier": "offindex"
+    },
+    {
+      "display": "Zoetis",
+      "tier": "offindex"
+    },
+    {
+      "display": "Haleon",
+      "tier": "offindex"
+    },
+    {
+      "display": "Allergan",
+      "aliases": ["actavis", "watson", "watson pharmaceuticals"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Celgene",
+      "tier": "offindex"
+    },
+    {
+      "display": "Theranos",
+      "tier": "offindex"
+    },
+    {
+      "display": "Otsuka",
+      "tier": "offindex"
+    },
+    {
+      "display": "Eisai",
+      "tier": "offindex"
+    },
+    {
+      "display": "Chugai",
+      "tier": "edge"
+    },
+    {
+      "display": "Sumitomo Pharma",
+      "aliases": ["sumitomo", "dainippon sumitomo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shionogi",
+      "tier": "edge"
+    },
+    {
+      "display": "Kyowa Kirin",
+      "aliases": ["kyowa hakko"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ono Pharmaceutical",
+      "aliases": ["ono"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mitsubishi Tanabe",
+      "aliases": ["tanabe"],
+      "tier": "edge"
+    },
+    {
+      "display": "UCB",
+      "tier": "offindex"
+    },
+    {
+      "display": "Ipsen",
+      "tier": "edge"
+    },
+    {
+      "display": "Servier",
+      "tier": "edge"
+    },
+    {
+      "display": "Pierre Fabre",
+      "tier": "edge"
+    },
+    {
+      "display": "Lundbeck",
+      "tier": "edge"
+    },
+    {
+      "display": "Ferring",
+      "tier": "edge"
+    },
+    {
+      "display": "LEO Pharma",
+      "aliases": ["leo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grifols",
+      "tier": "edge"
+    },
+    {
+      "display": "Almirall",
+      "tier": "edge"
+    },
+    {
+      "display": "Menarini",
+      "tier": "edge"
+    },
+    {
+      "display": "Chiesi",
+      "tier": "edge"
+    },
+    {
+      "display": "Recordati",
+      "tier": "edge"
+    },
+    {
+      "display": "Bracco",
+      "tier": "edge"
+    },
+    {
+      "display": "Stada",
+      "tier": "edge"
+    },
+    {
+      "display": "Ratiopharm",
+      "tier": "edge"
+    },
+    {
+      "display": "Fresenius",
+      "aliases": ["fresenius kabi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Merz",
+      "tier": "edge"
+    },
+    {
+      "display": "Dr. Reddy's",
+      "aliases": ["dr reddys", "doctor reddys", "reddys"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lupin",
+      "tier": "edge"
+    },
+    {
+      "display": "Aurobindo",
+      "tier": "edge"
+    },
+    {
+      "display": "Zydus",
+      "aliases": ["cadila", "zydus cadila"],
+      "tier": "edge"
+    },
+    {
+      "display": "Biocon",
+      "tier": "edge"
+    },
+    {
+      "display": "Serum Institute of India",
+      "aliases": ["serum institute", "sii"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bharat Biotech",
+      "tier": "offindex"
+    },
+    {
+      "display": "Glenmark",
+      "tier": "edge"
+    },
+    {
+      "display": "Torrent Pharma",
+      "aliases": ["torrent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sinovac",
+      "tier": "offindex"
+    },
+    {
+      "display": "Sinopharm",
+      "tier": "edge"
+    },
+    {
+      "display": "CanSino",
+      "aliases": ["cansino biologics"],
+      "tier": "edge"
+    },
+    {
+      "display": "WuXi AppTec",
+      "aliases": ["wuxi"],
+      "tier": "edge"
+    },
+    {
+      "display": "BeOne Medicines",
+      "aliases": ["beigene", "beone"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hengrui",
+      "aliases": ["jiangsu hengrui"],
+      "tier": "edge"
+    },
+    {
+      "display": "Samsung Biologics",
+      "aliases": ["samsung bio"],
+      "tier": "edge"
+    },
+    {
+      "display": "Celltrion",
+      "tier": "edge"
+    },
+    {
+      "display": "Shire",
+      "tier": "offindex"
+    },
+    {
+      "display": "Alexion",
+      "tier": "offindex"
+    },
+    {
+      "display": "Seagen",
+      "aliases": ["seattle genetics"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Horizon",
+      "aliases": ["horizon therapeutics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jazz",
+      "tier": "edge"
+    },
+    {
+      "display": "Incyte",
+      "tier": "edge"
+    },
+    {
+      "display": "BioMarin",
+      "aliases": ["bio marin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alnylam",
+      "tier": "edge"
+    },
+    {
+      "display": "CureVac",
+      "tier": "offindex"
+    },
+    {
+      "display": "Valneva",
+      "tier": "edge"
+    },
+    {
+      "display": "Emergent BioSolutions",
+      "aliases": ["emergent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Endo",
+      "tier": "edge"
+    },
+    {
+      "display": "Mallinckrodt",
+      "tier": "offindex"
+    },
+    {
+      "display": "Perrigo",
+      "tier": "edge"
+    },
+    {
+      "display": "Kenvue",
+      "tier": "offindex"
+    },
+    {
+      "display": "Elanco",
+      "tier": "edge"
+    },
+    {
+      "display": "Organon",
+      "tier": "offindex"
+    },
+    {
+      "display": "Exact Sciences",
+      "tier": "edge"
+    },
+    {
+      "display": "Turing Pharmaceuticals",
+      "aliases": ["turing", "vyera"],
+      "tier": "offindex"
+    },
+    {
+      "display": "CRISPR Therapeutics",
+      "aliases": ["crispr"],
+      "tier": "edge"
+    },
+    {
+      "display": "Intellia",
+      "tier": "edge"
+    },
+    {
+      "display": "Editas",
+      "tier": "edge"
+    },
+    {
+      "display": "Beam",
+      "tier": "edge"
+    },
+    {
+      "display": "Verve",
+      "tier": "edge"
+    },
+    {
+      "display": "Sarepta",
+      "tier": "edge"
+    },
+    {
+      "display": "Bluebird Bio",
+      "aliases": ["bluebird"],
+      "tier": "edge"
+    },
+    {
+      "display": "argenx",
+      "aliases": ["arg enx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Genmab",
+      "tier": "edge"
+    },
+    {
+      "display": "Idorsia",
+      "tier": "edge"
+    },
+    {
+      "display": "Actelion",
+      "tier": "edge"
+    },
+    {
+      "display": "Galapagos",
+      "tier": "edge"
+    },
+    {
+      "display": "Lonza",
+      "tier": "edge"
+    },
+    {
+      "display": "Catalent",
+      "tier": "edge"
+    },
+    {
+      "display": "Amylin",
+      "aliases": ["amylin pharmaceuticals"],
+      "tier": "fattail",
+      "fact": "Amylin co-launched Byetta, a diabetes drug based on a hormone in Gila monster saliva."
+    },
+    {
+      "display": "Exelixis",
+      "tier": "edge"
+    },
+    {
+      "display": "Inovio",
+      "tier": "edge"
+    },
+    {
+      "display": "Ionis",
+      "aliases": ["isis pharmaceuticals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kite",
+      "aliases": ["kite pharma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Madrigal",
+      "tier": "edge"
+    },
+    {
+      "display": "Nektar",
+      "tier": "edge"
+    },
+    {
+      "display": "Neurocrine",
+      "tier": "edge"
+    },
+    {
+      "display": "Recursion",
+      "tier": "edge"
+    },
+    {
+      "display": "Roivant",
+      "tier": "edge"
+    },
+    {
+      "display": "United Therapeutics",
+      "tier": "edge"
+    },
+    {
+      "display": "Viking",
+      "tier": "edge"
+    },
+    {
+      "display": "Oxford Nanopore",
+      "aliases": ["nanopore"],
+      "tier": "edge"
+    },
+    {
+      "display": "23andMe",
+      "aliases": ["23 and me"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ginkgo Bioworks",
+      "aliases": ["ginkgo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Forest",
+      "tier": "edge"
+    },
+    {
+      "display": "Warner-Lambert",
+      "aliases": ["warner lambert"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pharmacia",
+      "tier": "edge"
+    },
+    {
+      "display": "Upjohn",
+      "tier": "edge"
+    },
+    {
+      "display": "Searle",
+      "tier": "edge"
+    },
+    {
+      "display": "Schering-Plough",
+      "aliases": ["schering plough", "schering"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ciba-Geigy",
+      "aliases": ["ciba geigy", "ciba"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hoechst",
+      "tier": "edge"
+    },
+    {
+      "display": "Orion",
+      "tier": "edge"
+    },
+    {
+      "display": "Hikma",
+      "tier": "edge"
+    },
+    {
+      "display": "Aspen Pharmacare",
+      "aliases": ["aspen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Apotex",
+      "tier": "edge"
+    },
+    {
+      "display": "Indivior",
+      "tier": "edge"
+    },
+    {
+      "display": "Evotec",
+      "tier": "edge"
+    },
+    {
+      "display": "Qiagen",
+      "tier": "edge"
+    },
+    {
+      "display": "Bavarian Nordic",
+      "tier": "edge"
+    },
+    {
+      "display": "Mankind",
+      "tier": "edge"
+    },
+    {
+      "display": "Piramal",
+      "tier": "edge"
+    },
+    {
+      "display": "Wockhardt",
+      "tier": "edge"
+    },
+    {
+      "display": "Ranbaxy",
+      "tier": "edge"
+    },
+    {
+      "display": "Gamaleya",
+      "tier": "edge"
+    },
+    {
+      "display": "Hospira",
+      "tier": "edge"
+    },
+    {
+      "display": "MedImmune",
+      "tier": "edge"
+    },
+    {
+      "display": "Boots",
+      "aliases": ["boots pure drug company"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Monsanto",
+      "tier": "offindex"
+    },
+    {
+      "display": "Baxter",
+      "aliases": ["baxter international"],
+      "tier": "edge"
+    },
+    {
+      "display": "Thermo Fisher",
+      "aliases": ["thermo fisher scientific"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bausch + Lomb",
+      "aliases": ["bausch and lomb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Reckitt",
+      "aliases": ["reckitt benckiser"],
+      "tier": "edge"
+    },
+    {
+      "display": "Grünenthal",
+      "aliases": ["gruenenthal", "grunenthal"],
+      "tier": "edge"
+    },
+    {
+      "display": "GW Pharmaceuticals",
+      "aliases": ["gw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Insys",
+      "tier": "edge"
+    },
+    {
+      "display": "Serono",
+      "tier": "edge"
+    },
+    {
+      "display": "Colossal Biosciences",
+      "aliases": ["colossal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Isomorphic Labs",
+      "aliases": ["isomorphic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Insilico Medicine",
+      "aliases": ["insilico"],
+      "tier": "edge"
+    },
+    {
+      "display": "Calico",
+      "tier": "edge"
+    },
+    {
+      "display": "Altos Labs",
+      "aliases": ["altos"],
+      "tier": "edge"
+    },
+    {
+      "display": "Biohaven",
+      "tier": "edge"
+    },
+    {
+      "display": "Intra-Cellular Therapies",
+      "aliases": ["intracellular"],
+      "tier": "edge"
+    },
+    {
+      "display": "Metsera",
+      "tier": "edge"
+    },
+    {
+      "display": "Cassava Sciences",
+      "aliases": ["cassava"],
+      "tier": "edge"
+    },
+    {
+      "display": "MindMed",
+      "aliases": ["mind medicine"],
+      "tier": "edge"
+    },
+    {
+      "display": "Compass Pathways",
+      "aliases": ["compass"],
+      "tier": "edge"
+    },
+    {
+      "display": "ImmunityBio",
+      "tier": "edge"
+    },
+    {
+      "display": "Tempus",
+      "aliases": ["tempus ai"],
+      "tier": "edge"
+    },
+    {
+      "display": "IG Farben",
+      "tier": "edge"
+    },
+    {
+      "display": "Syngenta",
+      "tier": "edge"
+    },
+    {
+      "display": "AveXis",
+      "tier": "edge"
+    },
+    {
+      "display": "Spark Therapeutics",
+      "aliases": ["spark"],
+      "tier": "edge"
+    },
+    {
+      "display": "Juno Therapeutics",
+      "aliases": ["juno"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loxo",
+      "aliases": ["loxo oncology"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tesaro",
+      "tier": "edge"
+    },
+    {
+      "display": "Abivax",
+      "tier": "edge"
+    },
+    {
+      "display": "Vifor",
+      "aliases": ["vifor pharma", "csl vifor"],
+      "tier": "edge"
+    },
+    {
+      "display": "B. Braun",
+      "aliases": ["b braun", "braun"],
+      "tier": "edge"
+    },
+    {
+      "display": "Charles River Laboratories",
+      "aliases": ["charles river"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bio-Rad",
+      "tier": "edge"
+    },
+    {
+      "display": "Beximco",
+      "tier": "edge"
+    },
+    {
+      "display": "Taiho",
+      "tier": "edge"
+    },
+    {
+      "display": "Kowa",
+      "tier": "edge"
+    },
+    {
+      "display": "AbCellera",
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Acadia",
+    "Agenus",
+    "Akero",
+    "Alkermes",
+    "Amarin",
+    "Amneal",
+    "Amicus",
+    "AnaptysBio",
+    "Apellis",
+    "Arbutus",
+    "Arcturus",
+    "Arcus",
+    "Arrowhead",
+    "Arvinas",
+    "Ascendis",
+    "Aurinia",
+    "Axsome",
+    "BridgeBio|bridge bio",
+    "Blueprint Medicines|blueprint",
+    "Cytokinetics",
+    "Deciphera",
+    "Denali",
+    "Fate Therapeutics",
+    "Geron",
+    "Halozyme",
+    "Heron",
+    "ImmunoGen",
+    "Immunomedics",
+    "Insmed",
+    "Intercept",
+    "Iovance",
+    "Ironwood",
+    "Karuna",
+    "Karyopharm",
+    "Kodiak",
+    "Krystal",
+    "Kymera",
+    "Legend Biotech|legend",
+    "Ligand",
+    "MacroGenics",
+    "MannKind|mann kind",
+    "MiMedx",
+    "Mirati",
+    "Myriad|myriad genetics",
+    "Novocure",
+    "Nurix",
+    "Ocugen",
+    "OPKO",
+    "Prothena",
+    "PTC",
+    "Relay",
+    "Revolution Medicines|revmed",
+    "Rhythm",
+    "Sage",
+    "Sangamo",
+    "Schrodinger",
+    "Scholar Rock",
+    "SpringWorks",
+    "Summit",
+    "Supernus",
+    "Syndax",
+    "TG Therapeutics|tg",
+    "Travere|retrophin",
+    "Twist Bioscience|twist",
+    "Ultragenyx",
+    "Vanda",
+    "Vaxart",
+    "Vaxcyte",
+    "Veracyte",
+    "Vir",
+    "Xencor",
+    "Xenon",
+    "Zai Lab|zai",
+    "Zymeworks",
+    "Guardant|guardant health",
+    "Natera",
+    "10x Genomics|10x",
+    "Pacific Biosciences|pacbio",
+    "Amyris",
+    "Dynavax",
+    "Protalix",
+    "Sorrento",
+    "Clovis",
+    "Aveo",
+    "Array BioPharma|array",
+    "Medivation",
+    "Pharmacyclics",
+    "Onyx",
+    "Cubist",
+    "King",
+    "Parke-Davis|parke davis",
+    "Rhone-Poulenc|rhone poulenc",
+    "Roussel Uclaf",
+    "Knoll",
+    "Solvay",
+    "Nycomed",
+    "Altana",
+    "Schwarz Pharma|schwarz",
+    "Krka",
+    "Gedeon Richter|richter",
+    "Polpharma",
+    "Zentiva",
+    "Julphar",
+    "Adcock Ingram",
+    "EMS",
+    "Eurofarma",
+    "Ache",
+    "Laboratorios Bago|bago",
+    "Hypera",
+    "Genomma Lab|genomma",
+    "Pharmascience",
+    "Jamp",
+    "Mayne Pharma|mayne",
+    "Sigma",
+    "Mesoblast",
+    "Telix",
+    "Clinuvel",
+    "Vectura",
+    "BTG",
+    "Dechra",
+    "Alliance Pharma",
+    "Hutchmed|hutchison china meditech",
+    "Silence",
+    "Autolus",
+    "Immunocore",
+    "Exscientia",
+    "BenevolentAI|benevolent",
+    "Verona",
+    "Oxford Biomedica",
+    "PureTech",
+    "Morphosys",
+    "BioArctic",
+    "Swedish Orphan Biovitrum|sobi",
+    "Camurus",
+    "Zealand",
+    "ALK|alk abello",
+    "Pharming",
+    "Merus",
+    "UniQure",
+    "ProQR",
+    "Cellectis",
+    "Nanobiotix",
+    "Valerio",
+    "DBV",
+    "Innate",
+    "Basilea",
+    "Santhera",
+    "Newron",
+    "Kedrion",
+    "Octapharma",
+    "Biotest",
+    "LFB",
+    "Boiron",
+    "Weleda",
+    "Nichi-Iko",
+    "Sawai",
+    "Towa",
+    "Santen",
+    "Teijin",
+    "Asahi Kasei",
+    "Meiji",
+    "Kissei",
+    "Nippon Shinyaku",
+    "Kaken",
+    "Rohto",
+    "Yuhan",
+    "Hanmi",
+    "Green Cross|gc",
+    "SK Bioscience",
+    "Chong Kun Dang",
+    "Daewoong",
+    "Jiangsu Hansoh|hansoh",
+    "CSPC",
+    "Sino Biopharm",
+    "Fosun Pharma|fosun",
+    "Innovent",
+    "Junshi",
+    "Walvax",
+    "Sinocelltech",
+    "Akeso",
+    "Yunnan Baiyao",
+    "Tong Ren Tang",
+    "Alembic",
+    "Ajanta",
+    "Alkem",
+    "Divi's|divis",
+    "IPCA",
+    "Natco",
+    "Intas",
+    "Gland",
+    "Biological E",
+    "Bio Farma",
+    "Kalbe",
+    "Butantan|instituto butantan",
+    "Fiocruz",
+    "BIOCAD",
+    "R-Pharm",
+    "Darnitsa",
+    "Par",
+    "Akorn",
+    "Amphastar",
+    "ANI",
+    "Lannett",
+    "Teligent",
+    "Barr",
+    "Alpharma",
+    "IVAX",
+    "KV Pharmaceutical",
+    "Dey",
+    "Roxane",
+    "Prestige Consumer|prestige",
+    "Chiron",
+    "Centocor",
+    "Immunex",
+    "Genetics Institute",
+    "Human Genome Sciences",
+    "ImClone",
+    "Cerevel",
+    "Prometheus Biosciences|prometheus",
+    "Seres",
+    "Structure Therapeutics|structure",
+    "Altimmune",
+    "Terns",
+    "Corcept",
+    "Mirum",
+    "Catalyst Pharmaceuticals|catalyst",
+    "Harmony Biosciences|harmony",
+    "Avidity",
+    "Dyne",
+    "IDEAYA",
+    "Nuvalent",
+    "Cullinan",
+    "atai|atai life sciences|ataibeckley",
+    "GH Research",
+    "Humacyte",
+    "Novan",
+    "Athira",
+    "Anavex",
+    "CytRx",
+    "CytoDyn",
+    "BioCryst",
+    "Adaptimmune",
+    "Allogene",
+    "Caribou",
+    "Precision BioSciences",
+    "Sana",
+    "Lyell",
+    "Absci",
+    "Generate Biomedicines",
+    "Ardelyx",
+    "Rigel",
+    "Puma Biotechnology|puma",
+    "Esperion",
+    "Arena",
+    "Acceleron",
+    "Alder",
+    "Receptos",
+    "Synthorx",
+    "Momenta",
+    "Principia",
+    "MyoKardia",
+    "Global Blood Therapeutics",
+    "Turning Point",
+    "Reata",
+    "Iveric Bio|iveric",
+    "Chinook",
+    "Morphic",
+    "Longboard",
+    "Repligen",
+    "Bio-Techne",
+    "Sterling Drug|sterling",
+    "Marion Merrell Dow|marion merrell",
+    "Sigma-Aldrich",
+    "Emcure",
+    "Macleods",
+    "Strides",
+    "Jubilant",
+    "Laurus Labs|laurus",
+    "Granules",
+    "Hetero",
+    "Panacea Biotec|panacea",
+    "Square",
+    "Getz",
+    "CinnaGen",
+    "Abdi Ibrahim",
+    "Bial",
+    "Hovione",
+    "Esteve",
+    "Rovi",
+    "Faes Farma|faes",
+    "Zambon",
+    "Angelini",
+    "Alfasigma",
+    "Dermapharm",
+    "Acino",
+    "Nykode",
+    "Egis",
+    "Hisamitsu",
+    "Taisho",
+    "SK Biopharmaceuticals",
+    "Alteogen",
+    "LigaChem",
+    "Zhifei",
+    "Kelun",
+    "RemeGen",
+    "Luye",
+    "3SBio",
+    "Simcere",
+    "Shanghai Pharmaceuticals",
+    "Ascletis",
+    "Everest Medicines",
+    "Medicago",
+    "Applied Therapeutics",
+    "Tango",
+    "Disc Medicine",
+    "Janux",
+    "Praxis Precision Medicines|praxis",
+    "Biomea",
+    "Vera Therapeutics|vera",
+    "Celcuity",
+    "Cogent Biosciences|cogent",
+    "Cabaletta",
+    "Kyverna",
+    "CARGO Therapeutics",
+    "Tonix",
+    "Ocular Therapeutix",
+    "Eyepoint",
+    "Outlook Therapeutics",
+    "Assertio",
+    "Collegium",
+    "Pacira",
+    "Harrow",
+    "Eton",
+    "Phathom",
+    "Tarsus",
+    "Liquidia",
+    "Savara",
+    "Zentalis",
+    "Zymergen",
+    "Codexis",
+    "LanzaTech",
+    "Benitec",
+    "Immutep",
+    "Neuren",
+    "Starpharma",
+    "Imugene",
+    "Paradigm",
+    "Knight Therapeutics|knight",
+    "Cipher",
+    "Oncopeptides",
+    "Hansa Biopharma|hansa",
+    "Calliditas",
+    "Genfit",
+    "Inventiva",
+    "Medincell",
+    "Transgene",
+    "Affimed",
+    "Immatics",
+    "Medigene",
+    "Mainz Biomed",
+    "Molecular Partners",
+    "AC Immune",
+    "Bachem",
+    "Siegfried",
+    "Polyplus",
+    "Stallergenes"
+  ],
+  "ambiguous": [],
+  "notes": "Open list from editors' knowledge; tiers follow fame. Pharmacies, distributors and device makers are left out. Both Mercks count as one answer because players cannot tell them apart. Fat Tail sources: https://www.nbcnews.com/health/health-news/diabetes-drug-made-lizard-spit-approved-flna1C9443251 and https://investor.lilly.com/node/18431 Near-neighbour warnings are distinct real firms whose exact forms all match."
+}

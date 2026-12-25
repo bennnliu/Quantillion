@@ -3,6 +3,17 @@ import { isKnownWord } from './words';
 /** Letters that NFKD does not decompose. Applied after lower-casing. */
 const LETTERS: Record<string, string> = { ł: 'l', ø: 'o', ß: 'ss', æ: 'ae', đ: 'd', ı: 'i' };
 
+/** Signs and Greek letters as they are said: β, χ², 2πr, μm, √2. */
+const SYMBOLS: Record<string, string> = {
+  '√': ' root ',
+  '∞': ' infinity ',
+  ...Object.fromEntries(
+    'α alpha β beta γ gamma δ delta ε epsilon ζ zeta η eta θ theta ι iota κ kappa λ lambda μ mu ν nu ξ xi ο omicron π pi ρ rho σ sigma ς sigma τ tau υ upsilon φ phi χ chi ψ psi ω omega'
+      .match(/\S+ \S+/g)!
+      .map((pair) => pair.split(' ')),
+  ),
+};
+
 const SPELLED: Record<string, string> = { ä: 'ae', ö: 'oe', ü: 'ue', ø: 'oe', å: 'aa' };
 
 /**
@@ -17,9 +28,17 @@ export function splitWords(text: string): string[] {
     // Pasted text can hold invisible characters inside a word.
     .replace(/(?!\s)\p{Default_Ignorable_Code_Point}/gu, '')
     .replaceAll('♯', '#')
+    .replaceAll('×', 'x')
     .normalize('NFKD')
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
+    // Numbers as they are said: 2.7 is not 27, -1 is not 1, and 1/2 is not 12.
+    .replace(/(?<=[0-9])\.(?=[0-9])/g, 'point')
+    .replace(/^\s*[-−](?=[0-9]+(?:point[0-9]+)?\s*$)/, 'minus ')
+    .replace(/(?<=[0-9])⁄(?=[0-9])|(?<=(?<![0-9a-z/])1)\/(?=[2-9](?![0-9/]))/g, ' over ')
+    .replace(/(?<=[0-9])\^(?=-?[0-9])/g, 'to')
+    .replace(/(?<=[0-9])\s?%(?![a-z0-9])/g, ' percent ')
+    .replace(/[α-ω√∞]/g, (c) => SYMBOLS[c]!)
     .replace(/[łøßæđı]/g, (c) => LETTERS[c] ?? c)
     // From here on "’" only stands for a possessive.
     .replace(/([a-z0-9])['’‘`]s(?![a-z0-9])/g, '$1’s')

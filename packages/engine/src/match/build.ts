@@ -49,7 +49,11 @@ function nearNeighbours(fuzzy: FuzzyEntry[]): IndexIssue[] {
  * Always returns a usable index: on an ALIAS_COLLISION the answer listed first keeps the key, and faulty
  * ambiguous entries are left out.
  */
-export function buildIndex(prompt: PromptData): { index: PromptIndex; issues: IndexIssue[] } {
+export function buildIndex(
+  prompt: PromptData,
+  /** Whether to look for names a typo apart: slow on a long list, and of use to authors only. */
+  { neighbours = true }: { neighbours?: boolean } = {},
+): { index: PromptIndex; issues: IndexIssue[] } {
   const issues: IndexIssue[] = [];
   const strip = { prefix: stripSequences(prompt.strip.prefix), suffix: stripSequences(prompt.strip.suffix) };
   const answers: PromptIndex['answers'] = new Map();
@@ -152,7 +156,7 @@ export function buildIndex(prompt: PromptData): { index: PromptIndex; issues: In
     if (words.length === 0) for (const year of asked) for (const id of entry.answers) addTo(years, id, year);
   }
 
-  issues.push(...nearNeighbours(fuzzy));
+  if (neighbours) issues.push(...nearNeighbours(fuzzy));
   return {
     index: {
       promptId: prompt.id,

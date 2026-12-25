@@ -1,0 +1,433 @@
+{
+  "id": "ftse-100",
+  "slot": 2,
+  "text": "Name a company in the FTSE 100.",
+  "label": "FTSE 100 company",
+  "category": "Equities",
+  "scope": "Members on 30 Nov 2026. Company, brand or ticker.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 100,
+  "strip": {
+    "prefix": [],
+    "suffix": ["group", "holdings", "holding", "{legal}"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/FTSE_100_Index",
+    "https://companies.london/ftse-100-companies/",
+    "https://www.lseg.com/en/media-centre/press-releases/2026/ftse-uk-index-series-review-september-2026"
+  ],
+  "answers": [
+    {
+      "display": "HSBC",
+      "aliases": ["hsba"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Tesco",
+      "aliases": ["tsco", "booker"],
+      "tier": "consensus"
+    },
+    {
+      "display": "BP",
+      "aliases": ["british petroleum"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Shell",
+      "aliases": ["shel", "royal dutch shell"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Barclays",
+      "aliases": ["barc"],
+      "tier": "consensus"
+    },
+    {
+      "display": "AstraZeneca",
+      "aliases": ["azn", "astra zeneca"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Unilever",
+      "aliases": ["ulvr", "dove", "vaseline", "lynx"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Vodafone",
+      "aliases": ["vod", "vodafonethree"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Rolls-Royce",
+      "aliases": ["rr", "rolls"],
+      "tier": "consensus"
+    },
+    {
+      "display": "GSK",
+      "aliases": ["glaxosmithkline", "glaxo"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Diageo",
+      "aliases": ["dge", "guinness", "johnnie walker", "smirnoff"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Sainsbury's",
+      "aliases": ["sainsbury", "sbry", "argos"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Lloyds Banking Group",
+      "aliases": ["lloyds", "lloy", "lloyds bank", "halifax", "lloyds tsb", "bank of scotland"],
+      "tier": "crowded"
+    },
+    {
+      "display": "BT Group",
+      "aliases": ["bt", "british telecom", "openreach", "ee", "plusnet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Marks & Spencer",
+      "aliases": ["m&s", "mks", "marks and spencer", "marks and sparks"],
+      "tier": "offindex"
+    },
+    {
+      "display": "NatWest",
+      "aliases": ["nwg", "natwest group", "royal bank of scotland", "rbs", "coutts", "ulster bank"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rio Tinto",
+      "aliases": ["rio"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Aviva",
+      "aliases": ["av"],
+      "tier": "offindex"
+    },
+    {
+      "display": "British American Tobacco",
+      "aliases": ["bat", "bats"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BAE Systems",
+      "aliases": ["bae", "british aerospace"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Next",
+      "aliases": ["nxt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "National Grid",
+      "aliases": ["ng"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Standard Chartered",
+      "aliases": ["stan", "stanchart"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Legal & General",
+      "aliases": ["lgen", "l&g", "legal and general"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Prudential",
+      "aliases": ["pru"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Burberry",
+      "aliases": ["brby"],
+      "tier": "offindex"
+    },
+    {
+      "display": "easyJet",
+      "aliases": ["ezj", "easy jet"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Glencore",
+      "aliases": ["glen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Anglo American",
+      "aliases": ["aal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "International Airlines Group",
+      "aliases": ["iag", "british airways", "ba airlines", "iberia", "aer lingus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Imperial Brands",
+      "aliases": ["imb", "imperial tobacco", "imperial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "London Stock Exchange Group",
+      "aliases": ["lseg", "lse", "london stock exchange"],
+      "tier": "offindex"
+    },
+    {
+      "display": "JD Sports",
+      "aliases": ["jd", "jd sports fashion"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Compass Group",
+      "aliases": ["cpg", "compass"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Centrica",
+      "aliases": ["cna", "british gas"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Whitbread",
+      "aliases": ["wtb", "premier inn"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Associated British Foods",
+      "aliases": ["abf", "primark", "twinings"],
+      "tier": "offindex"
+    },
+    {
+      "display": "InterContinental Hotels Group",
+      "aliases": ["ihg", "ihg hotels and resorts", "holiday inn", "intercontinental", "crowne plaza"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Reckitt",
+      "aliases": ["rkt", "reckitt benckiser", "dettol", "durex", "nurofen"],
+      "tier": "edge"
+    },
+    {
+      "display": "RELX",
+      "aliases": ["rel", "reed elsevier"],
+      "tier": "edge"
+    },
+    {
+      "display": "Haleon",
+      "aliases": ["hln", "sensodyne", "panadol"],
+      "tier": "edge"
+    },
+    {
+      "display": "SSE",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Kingfisher",
+      "aliases": ["kgf", "b&q", "screwfix", "castorama"],
+      "tier": "edge"
+    },
+    {
+      "display": "WPP",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pearson",
+      "aliases": ["pson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Experian",
+      "aliases": ["expn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smith & Nephew",
+      "aliases": ["sn", "smith and nephew"],
+      "tier": "edge"
+    },
+    {
+      "display": "Antofagasta",
+      "aliases": ["anto"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fresnillo",
+      "aliases": ["fres"],
+      "tier": "edge"
+    },
+    {
+      "display": "3i",
+      "aliases": ["iii"],
+      "tier": "edge"
+    },
+    {
+      "display": "Admiral",
+      "aliases": ["adm", "admiral group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Coca-Cola HBC",
+      "aliases": ["cch", "coke hbc", "coca cola hellenic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Informa",
+      "aliases": ["inf"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sage",
+      "aliases": ["sge", "sage group"],
+      "tier": "edge"
+    },
+    {
+      "display": "Segro",
+      "aliases": ["sgro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Land Securities",
+      "aliases": ["land", "landsec"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barratt Redrow",
+      "aliases": ["btrw", "barratt", "redrow", "barratt developments", "barratt homes"],
+      "tier": "edge"
+    },
+    {
+      "display": "M&G",
+      "aliases": ["mng", "m and g"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Intertek",
+      "aliases": ["itrk", "intertek testing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Melrose",
+      "aliases": ["mro", "melrose industries"],
+      "tier": "edge"
+    },
+    {
+      "display": "Howdens",
+      "aliases": ["hwdn", "howdens joinery", "howden joinery"],
+      "tier": "edge"
+    },
+    {
+      "display": "Severn Trent",
+      "aliases": ["svt"],
+      "tier": "edge"
+    },
+    {
+      "display": "United Utilities",
+      "aliases": ["uu"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aberdeen Group",
+      "aliases": ["abdn", "aberdeen", "abrdn", "standard life aberdeen"],
+      "tier": "edge"
+    },
+    {
+      "display": "Babcock International",
+      "aliases": ["bab", "babcock"],
+      "tier": "edge"
+    },
+    {
+      "display": "Balfour Beatty",
+      "aliases": ["bby", "balfour"],
+      "tier": "edge"
+    },
+    {
+      "display": "British Land",
+      "aliases": ["blnd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Games Workshop",
+      "aliases": ["gaw", "warhammer"],
+      "tier": "edge"
+    },
+    {
+      "display": "IG Group",
+      "aliases": ["igg", "ig index"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rentokil Initial",
+      "aliases": ["rto", "rentokil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scottish Mortgage Investment Trust",
+      "aliases": ["smt", "scottish mortgage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Standard Life",
+      "aliases": ["sdlf", "phoenix group", "phoenix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Halma",
+      "aliases": ["hlma"],
+      "tier": "fattail",
+      "fact": "This safety technology firm began life in 1894 as a tea estate company in Ceylon."
+    }
+  ],
+  "tail": [
+    "Airtel Africa|aaf",
+    "Alliance Witan|alw|alliance trust",
+    "Autotrader|auto|auto trader",
+    "Bunzl|bnzl",
+    "Coca-Cola Europacific Partners|ccep",
+    "Computacenter|ccc",
+    "Convatec|ctec",
+    "Croda|crda|croda international",
+    "DCC Energy|dcc",
+    "Diploma|dplm",
+    "Endeavour Mining|edv|endeavour",
+    "F&C Investment Trust|fcit|f and c|foreign and colonial",
+    "Hiscox|hsx",
+    "ICG|icg|intermediate capital group",
+    "IMI|imi",
+    "Investec|invp",
+    "Ithaca Energy|ith|ithaca",
+    "Lion Finance Group|bgeo|bank of georgia|lion finance",
+    "LondonMetric Property|lmp|londonmetric",
+    "Metlen Energy & Metals|mtln|metlen",
+    "Pershing Square Holdings|psh|pershing square",
+    "Polar Capital Technology Trust|pct|polar capital",
+    "Smiths Group|smin|smiths|smiths industries",
+    "Spirax|spx|spirax group|spirax sarco",
+    "St. James's Place|stj|st james place|sjp",
+    "Tritax Big Box|bbox|tritax",
+    "Weir|weir group"
+  ],
+  "ambiguous": [
+    {
+      "text": "ba",
+      "answers": ["bae-systems", "international-airlines-group"]
+    },
+    {
+      "text": "coca cola",
+      "answers": ["coca-cola-hbc", "coca-cola-europacific-partners"]
+    },
+    {
+      "text": "coke",
+      "answers": ["coca-cola-hbc", "coca-cola-europacific-partners"]
+    }
+  ],
+  "notes": "100 members on 30 Nov 2026: June list, then easyJet and Ithaca in, Entain and Persimmon out (21 Sep), Balfour Beatty and WPP in, Schroders and Beazley out (1 Oct). The December review takes effect on 21 Dec and is not applied. Fat Tail sources: https://www.gracesguide.co.uk/Halma https://en.wikipedia.org/wiki/Halma_plc Checked name by name against the list at https://companies.london/ftse-100-companies/ (updated 26 Nov 2026). A bare BA asks whether BAE or the airline owner is meant."
+}

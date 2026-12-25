@@ -1,0 +1,1506 @@
+{
+  "id": "asset-manager",
+  "slot": 2,
+  "text": "Name an asset management firm.",
+  "label": "Asset manager",
+  "category": "Buy side",
+  "scope": "Firms that invest money for clients, including fund arms of banks and insurers.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 130,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "asset management",
+      "investment management",
+      "investments",
+      "investment",
+      "management",
+      "asset managers",
+      "asset manager",
+      "capital",
+      "capital management",
+      "group",
+      "partners",
+      "advisors",
+      "global investors",
+      "funds",
+      "holdings",
+      "financial",
+      "{legal}"
+    ]
+  },
+  "sources": [
+    "https://www.ipe.com/top-500-asset-managers/top-500-asset-managers-global-rankings-2026/10137273.article",
+    "https://www.fundssociety.com/en/news/business/the-500-largest-asset-managers-reach-169-7-trillion/",
+    "https://investingintheweb.com/blog/largest-asset-managers/"
+  ],
+  "answers": [
+    {
+      "display": "BlackRock",
+      "aliases": ["black rock", "ishares", "blk"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Vanguard",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "Fidelity",
+      "aliases": ["fidelity investments", "fmr"],
+      "tier": "consensus"
+    },
+    {
+      "display": "State Street",
+      "aliases": ["state street global advisors", "ssga", "state street investment management", "spdr"],
+      "tier": "consensus"
+    },
+    {
+      "display": "JPMorgan Asset Management",
+      "aliases": ["jp morgan", "jpmorgan", "jpm", "jpmam"],
+      "tier": "consensus"
+    },
+    {
+      "display": "PIMCO",
+      "aliases": ["pacific investment management company"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Blackstone",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "Goldman Sachs Asset Management",
+      "aliases": ["goldman sachs", "goldman", "gsam"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Schroders",
+      "aliases": ["schroder", "cazenove", "schroders wealth"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Amundi",
+      "tier": "offindex",
+      "aliases": ["lyxor", "amundi pioneer", "pioneer investments"]
+    },
+    {
+      "display": "Capital Group",
+      "aliases": ["american funds", "capital group companies"],
+      "tier": "offindex"
+    },
+    {
+      "display": "T. Rowe Price",
+      "aliases": ["t rowe", "trowe price", "t row price"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Franklin Templeton",
+      "aliases": ["franklin", "templeton", "franklin resources", "legg mason", "franklin india"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Invesco",
+      "tier": "offindex",
+      "aliases": ["powershares", "invesco qqq", "qqq", "oppenheimer", "oppenheimerfunds"]
+    },
+    {
+      "display": "UBS",
+      "aliases": ["ubs asset management"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Morgan Stanley",
+      "aliases": ["morgan stanley investment management", "msim"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BNY",
+      "aliases": ["bny mellon", "bny investments", "mellon", "dreyfus"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Northern Trust",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Legal & General",
+      "aliases": ["l&g", "lgim", "legal and general"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wellington Management",
+      "aliases": ["wellington"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Charles Schwab",
+      "aliases": ["schwab"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Allianz Global Investors",
+      "aliases": ["allianz", "allianzgi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Apollo",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "KKR",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Carlyle",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Brookfield",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Bridgewater",
+      "aliases": ["bridgewater associates"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Citadel",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Aberdeen",
+      "aliases": ["abrdn", "aberdeen standard", "standard life aberdeen"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Janus Henderson",
+      "aliases": ["janus", "henderson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "DWS",
+      "aliases": ["deutsche asset management", "xtrackers", "deutsche bank"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AXA Investment Managers",
+      "aliases": ["axa", "axa im", "axa investment"],
+      "tier": "offindex"
+    },
+    {
+      "display": "BNP Paribas Asset Management",
+      "aliases": ["bnp paribas", "bnp", "bnpp am"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Baillie Gifford",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "M&G",
+      "aliases": ["m and g", "prudential plc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nuveen",
+      "aliases": ["tiaa", "tiaa cref"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dimensional",
+      "aliases": ["dimensional fund advisors", "dfa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "AllianceBernstein",
+      "aliases": ["alliance bernstein", "ab", "bernstein"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Federated Hermes",
+      "aliases": ["federated", "hermes", "hermes investment management", "federated investors"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jupiter",
+      "aliases": ["jupiter fund management"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Man Group",
+      "aliases": ["man", "man glg", "glg", "ahl", "man ahl"],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "AQR",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Ark Invest",
+      "aliases": ["ark"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Neuberger Berman",
+      "aliases": ["neuberger"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ares Management",
+      "aliases": ["ares"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Macquarie",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "MFS",
+      "aliases": ["massachusetts financial services"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dodge & Cox",
+      "aliases": ["dodge and cox"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Berkshire Hathaway",
+      "aliases": ["berkshire"],
+      "tier": "offindex"
+    },
+    {
+      "display": "PGIM",
+      "aliases": ["prudential"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lazard",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "WisdomTree",
+      "aliases": ["wisdom tree"],
+      "tier": "offindex"
+    },
+    {
+      "display": "St. James's Place",
+      "aliases": ["sjp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hargreaves Lansdown",
+      "tier": "offindex",
+      "aliases": ["hl"]
+    },
+    {
+      "display": "HSBC Asset Management",
+      "aliases": ["hsbc", "hsbc global asset management"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Barclays",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Credit Suisse",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Merrill Lynch",
+      "aliases": ["merrill"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Citi",
+      "tier": "offindex",
+      "aliases": ["citigroup"]
+    },
+    {
+      "display": "Bank of America",
+      "aliases": ["bofa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wells Fargo",
+      "aliases": ["allspring"],
+      "tier": "offindex"
+    },
+    {
+      "display": "RBC Global Asset Management",
+      "aliases": ["rbc", "bluebay", "rbc bluebay"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Point72",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Millennium",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Two Sigma",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Renaissance Technologies",
+      "aliases": ["renaissance", "rentech"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Elliott",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Grayscale",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Geode",
+      "aliases": ["geode capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Natixis",
+      "aliases": ["natixis investment managers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Columbia Threadneedle",
+      "aliases": ["threadneedle", "columbia"],
+      "tier": "edge"
+    },
+    {
+      "display": "Manulife",
+      "aliases": ["manulife investment management"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sun Life",
+      "aliases": ["slc management"],
+      "tier": "edge"
+    },
+    {
+      "display": "Principal",
+      "aliases": ["principal asset management", "principal financial"],
+      "tier": "edge"
+    },
+    {
+      "display": "MetLife",
+      "aliases": ["metlife investment management"],
+      "tier": "edge"
+    },
+    {
+      "display": "New York Life",
+      "aliases": ["nylim"],
+      "tier": "edge"
+    },
+    {
+      "display": "MassMutual",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Barings",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "TCW",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Loomis Sayles",
+      "tier": "edge",
+      "aliases": ["loomis"]
+    },
+    {
+      "display": "Lord Abbett",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Putnam",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Eaton Vance",
+      "tier": "edge",
+      "aliases": ["eaton"]
+    },
+    {
+      "display": "Artisan Partners",
+      "aliases": ["artisan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Affiliated Managers Group",
+      "aliases": ["amg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oakmark",
+      "aliases": ["harris associates"],
+      "tier": "edge"
+    },
+    {
+      "display": "GMO",
+      "aliases": ["grantham mayo van otterloo"],
+      "tier": "edge"
+    },
+    {
+      "display": "VanEck",
+      "aliases": ["van eck"],
+      "tier": "edge"
+    },
+    {
+      "display": "Global X",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "ProShares",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Direxion",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "First Trust",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "DoubleLine",
+      "aliases": ["double line"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cohen & Steers",
+      "aliases": ["cohen and steers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Robeco",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "NN Investment Partners",
+      "aliases": ["nn"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aegon Asset Management",
+      "aliases": ["aegon", "Kames"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nomura Asset Management",
+      "aliases": ["nomura"],
+      "tier": "edge"
+    },
+    {
+      "display": "Daiwa",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Nikko Asset Management",
+      "aliases": ["nikko", "amova"],
+      "tier": "edge"
+    },
+    {
+      "display": "China AMC",
+      "aliases": ["china asset management", "chinaamc"],
+      "tier": "edge"
+    },
+    {
+      "display": "E Fund",
+      "aliases": ["efunds", "e fund management"],
+      "tier": "edge"
+    },
+    {
+      "display": "SBI Funds",
+      "aliases": ["sbi mutual fund", "sbi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mirae Asset",
+      "aliases": ["mirae"],
+      "tier": "edge"
+    },
+    {
+      "display": "Samsung Asset Management",
+      "aliases": ["samsung"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zurich",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Generali Investments",
+      "aliases": ["generali"],
+      "tier": "edge"
+    },
+    {
+      "display": "Aviva Investors",
+      "aliases": ["aviva"],
+      "tier": "edge"
+    },
+    {
+      "display": "Royal London",
+      "aliases": ["rlam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fidelity International",
+      "aliases": ["fil"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fundsmith",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lindsell Train",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Artemis",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Pictet",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Lombard Odier",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Julius Baer",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Vontobel",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "GAM",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Carmignac",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Mediolanum",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Santander Asset Management",
+      "aliases": ["santander"],
+      "tier": "edge"
+    },
+    {
+      "display": "BBVA",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "TD Asset Management",
+      "aliases": ["td"],
+      "tier": "edge"
+    },
+    {
+      "display": "BMO Global Asset Management",
+      "aliases": ["bmo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mackenzie",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CPP Investments",
+      "aliases": ["cppib"],
+      "tier": "edge"
+    },
+    {
+      "display": "TPG",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "EQT",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "CVC",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Blue Owl",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Oaktree",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Hamilton Lane",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "StepStone",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Partners Group",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Intermediate Capital Group",
+      "aliases": ["icg"],
+      "tier": "edge"
+    },
+    {
+      "display": "D. E. Shaw",
+      "aliases": ["de shaw"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pershing Square",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Winton",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Marshall Wace",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Brevan Howard",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Balyasny",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Cerberus",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Calamos",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gabelli",
+      "aliases": ["gamco"],
+      "tier": "edge"
+    },
+    {
+      "display": "Baron Capital",
+      "aliases": ["baron funds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fisher Investments",
+      "aliases": ["fisher"],
+      "tier": "edge"
+    },
+    {
+      "display": "Edward Jones",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "USAA",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "SEI",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Russell Investments",
+      "aliases": ["russell"],
+      "tier": "edge"
+    },
+    {
+      "display": "Magellan",
+      "aliases": ["magellan financial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nordea Asset Management",
+      "aliases": ["nordea"],
+      "tier": "edge"
+    },
+    {
+      "display": "Newton",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Insight Investment",
+      "aliases": ["insight"],
+      "tier": "edge"
+    },
+    {
+      "display": "Evelyn Partners",
+      "aliases": ["tilney"],
+      "tier": "edge"
+    },
+    {
+      "display": "American Century",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "John Hancock",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Voya",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Western Asset",
+      "aliases": ["wamco", "western asset management"],
+      "tier": "edge"
+    },
+    {
+      "display": "Royce",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Guggenheim",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Liontrust",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Quilter",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rathbones",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Union Investment",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Rothschild & Co",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ameriprise",
+      "aliases": ["ameriprise financial"],
+      "tier": "edge"
+    },
+    {
+      "display": "Raymond James",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stifel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Betterment",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wealthfront",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brown Brothers Harriman",
+      "aliases": ["bbh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parnassus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ariel Investments",
+      "aliases": ["ariel"],
+      "tier": "edge"
+    },
+    {
+      "display": "Brown Advisory",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tudor",
+      "aliases": ["tudor investment"],
+      "tier": "edge"
+    },
+    {
+      "display": "GIC",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Temasek",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Norges Bank Investment Management",
+      "aliases": ["nbim", "norges bank", "norges"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crédit Agricole",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ING",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "ABN AMRO",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "KBC",
+      "aliases": ["kbc asset management"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rabobank",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Swiss Life",
+      "aliases": ["swiss life asset managers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scottish Widows",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Standard Life",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Coutts",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Charles Stanley",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Brewin Dolphin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "AJ Bell",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nutmeg",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Marathon",
+      "aliases": ["marathon asset management"],
+      "tier": "edge"
+    },
+    {
+      "display": "GQG Partners",
+      "aliases": ["gqg"],
+      "tier": "edge"
+    },
+    {
+      "display": "Matthews Asia",
+      "aliases": ["matthews"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harbor Capital",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Roundhill",
+      "aliases": ["roundhill investments"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bitwise",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "21Shares",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "CoinShares",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Galaxy",
+      "aliases": ["galaxy digital"],
+      "tier": "edge"
+    },
+    {
+      "display": "KraneShares",
+      "aliases": ["krane"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pacer",
+      "aliases": ["pacer etfs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Innovator",
+      "aliases": ["innovator etfs"],
+      "tier": "edge"
+    },
+    {
+      "display": "YieldMax",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Betashares",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "CBRE Investment Management",
+      "aliases": ["cbre", "cbre global investors"],
+      "tier": "edge"
+    },
+    {
+      "display": "LaSalle",
+      "aliases": ["lasalle investment management"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hines",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Prologis",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Starwood",
+      "aliases": ["starwood capital"],
+      "tier": "edge"
+    },
+    {
+      "display": "CDPQ",
+      "aliases": ["caisse de depot"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ontario Teachers",
+      "aliases": ["otpp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bluecrest",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lansdowne",
+      "aliases": ["lansdowne partners"],
+      "tier": "edge"
+    },
+    {
+      "display": "Guinness Global Investors",
+      "aliases": ["guinness"],
+      "tier": "edge"
+    },
+    {
+      "display": "Union Bancaire Privée",
+      "aliases": ["ubp"],
+      "tier": "edge"
+    },
+    {
+      "display": "LGT",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "EFG",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tata Mutual Fund",
+      "aliases": ["tata", "tata asset management"],
+      "tier": "edge"
+    },
+    {
+      "display": "DSP",
+      "aliases": ["dsp mutual fund"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ping An",
+      "aliases": ["ping an asset management"],
+      "tier": "edge"
+    },
+    {
+      "display": "Transamerica",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cathay",
+      "aliases": ["cathay securities investment trust"],
+      "tier": "edge"
+    },
+    {
+      "display": "HarbourVest",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Colonial First State",
+      "aliases": ["cfs"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moneyfarm",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bain Capital",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fortress",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ninety One",
+      "tier": "fattail",
+      "fact": "It is named after 1991, the year it began as a start-up asset manager in South Africa.",
+      "aliases": ["91"]
+    }
+  ],
+  "tail": [
+    "F&C|foreign and colonial|f and c",
+    "Pzena",
+    "Diamond Hill",
+    "WestEnd",
+    "Sands Capital",
+    "Davis Advisors",
+    "Thrivent",
+    "Hartford Funds",
+    "Thornburg",
+    "Harding Loevner",
+    "Causeway",
+    "Jennison",
+    "Primecap",
+    "Southeastern",
+    "First Eagle",
+    "Tweedy Browne",
+    "William Blair",
+    "Conestoga",
+    "Waddell & Reed|waddell and reed",
+    "Ivy",
+    "Delaware Funds",
+    "Segall Bryant",
+    "Aristotle",
+    "Boston Partners",
+    "Numeric",
+    "PanAgora",
+    "Intech",
+    "QMA",
+    "Seix",
+    "Payden & Rygel|payden",
+    "Income Research",
+    "Reams",
+    "Sit Investment",
+    "Madison",
+    "Nationwide",
+    "Mercer",
+    "Northill",
+    "BrightSphere",
+    "Perpetual",
+    "Pendal",
+    "Platinum",
+    "Challenger",
+    "AMP",
+    "First Sentier|colonial first state global asset management|cfsgam",
+    "IFM Investors|ifm",
+    "QIC",
+    "Australian Ethical",
+    "Value Partners",
+    "CSOP",
+    "Hang Seng Investment",
+    "Lion Global",
+    "Fullerton",
+    "Eastspring|eastspring investments",
+    "UOB Asset Management|uob",
+    "Tokio Marine Asset",
+    "Sparx",
+    "Kotak|kotak mutual fund",
+    "Axis Mutual Fund|axis",
+    "UTI",
+    "Aditya Birla Sun Life|birla",
+    "Motilal Oswal",
+    "PPFAS|parag parikh",
+    "Zerodha Fund House",
+    "Old Mutual|old mutual investment group",
+    "Coronation",
+    "Allan Gray",
+    "Orbis",
+    "Sanlam",
+    "STANLIB",
+    "Itaú Asset|itau",
+    "Bradesco Asset|bradesco",
+    "BB Asset|banco do brasil",
+    "XP",
+    "Candriam",
+    "Degroof Petercam|dpam|petercam",
+    "La Française",
+    "Edmond de Rothschild",
+    "Oddo BHF|oddo",
+    "Tikehau",
+    "Mirova",
+    "Ostrum",
+    "DNCA",
+    "Sycomore",
+    "Kempen",
+    "Achmea",
+    "Actiam",
+    "Triodos",
+    "Storebrand",
+    "KLP",
+    "SEB",
+    "Swedbank Robur|robur",
+    "Handelsbanken",
+    "Skagen",
+    "Evli",
+    "Danske",
+    "Nykredit",
+    "Sparinvest",
+    "MEAG|munich re",
+    "Metzler",
+    "Universal Investment",
+    "Berenberg",
+    "Quoniam",
+    "Erste Asset Management|erste",
+    "Raiffeisen",
+    "Swisscanto|zkb|zurcher kantonalbank",
+    "Unigestion",
+    "Syz",
+    "Mirabaud",
+    "Reyl",
+    "Waverton",
+    "Ruffer",
+    "Troy|troy asset management",
+    "Sarasin|sarasin and partners",
+    "Evenlode",
+    "Marlborough",
+    "Gresham House",
+    "TwentyFour",
+    "Somerset",
+    "J O Hambro|johcm",
+    "Martin Currie",
+    "Walter Scott",
+    "7IM",
+    "Brooks Macdonald",
+    "Canaccord",
+    "Calvert",
+    "Parametric",
+    "Victory Capital|victory",
+    "Virtus",
+    "Brandywine",
+    "ClearBridge",
+    "PineBridge",
+    "Sprott",
+    "Acadian",
+    "APG",
+    "PGGM",
+    "Asset Management One",
+    "Mitsubishi UFJ",
+    "Sumitomo Mitsui",
+    "Harvest Fund|harvest",
+    "Tianhong",
+    "Southern Asset Management",
+    "Bosera",
+    "GF Fund",
+    "HDFC|hdfc amc",
+    "ICICI Prudential",
+    "Nippon Life|nissay",
+    "Premier Miton|miton",
+    "Polar Capital|polar",
+    "Ashmore",
+    "Impax",
+    "Deka|dekabank|deka investment",
+    "Flossbach von Storch",
+    "Comgest",
+    "Eurizon",
+    "Anima",
+    "Azimut",
+    "CaixaBank",
+    "Scotia",
+    "CI Financial",
+    "IGM|ig wealth",
+    "Fiera",
+    "Bessemer Trust",
+    "Glenmede",
+    "Driehaus",
+    "Heitman",
+    "SMTAM|sumitomo mitsui trust|sumitomo mitsui trust asset management",
+    "Egerton|egerton capital",
+    "CQS",
+    "Slater Investments|slater",
+    "Amplify ETFs|amplify",
+    "REX Shares|rex",
+    "GraniteShares",
+    "Leverage Shares",
+    "Defiance|defiance etfs",
+    "Simplify",
+    "HANetf",
+    "ETF Securities",
+    "Tuttle Capital|tuttle",
+    "AdvisorShares",
+    "Touchstone",
+    "Manning & Napier",
+    "Hotchkis & Wiley|hotchkis",
+    "Los Angeles Capital",
+    "Westwood",
+    "Wasatch",
+    "WCM",
+    "Polen Capital|polen",
+    "Carillon",
+    "Scudder",
+    "Alger|fred alger",
+    "Standish",
+    "The Boston Company",
+    "Pyramis",
+    "Hennessy Funds|hennessy",
+    "Seafarer",
+    "Mondrian",
+    "CCLA",
+    "Octopus Investments|octopus",
+    "Downing",
+    "Mercia",
+    "Foresight|foresight group",
+    "Gravis",
+    "Killik|killik and co",
+    "Cardano",
+    "RAM Active Investments",
+    "Bellevue|bellevue asset management",
+    "Bantleon",
+    "Ethenea",
+    "DJE Kapital|dje",
+    "ACATIS",
+    "Lupus alpha",
+    "LBBW Asset Management|lbbw",
+    "Helaba Invest|helaba",
+    "Groupama",
+    "La Banque Postale",
+    "Moneta",
+    "Van Lanschot",
+    "Belfius",
+    "Nippon India|nippon india mutual fund|reliance mutual fund",
+    "Edelweiss",
+    "Quant Mutual Fund",
+    "Canara Robeco",
+    "Bandhan|idfc|bandhan mutual fund",
+    "Fullgoal",
+    "Penghua",
+    "Yinhua",
+    "CICC",
+    "Zeal",
+    "Premia",
+    "BEA Union",
+    "BOCHK",
+    "Fubon",
+    "Yuanta",
+    "Korea Investment Management|korea investment",
+    "KB Asset Management|kb",
+    "Shinhan",
+    "Kiwoom",
+    "Hanwha",
+    "Lone Pine",
+    "Viking Global|viking",
+    "Tiger Global|tiger",
+    "Coatue",
+    "Baupost",
+    "Bracebridge",
+    "Farallon",
+    "Davidson Kempner",
+    "Appaloosa",
+    "Third Point",
+    "ValueAct",
+    "Trian",
+    "Starboard",
+    "Icahn",
+    "Paulson|paulson and co",
+    "Greenlight Capital|greenlight",
+    "Och-Ziff|sculptor",
+    "Canyon",
+    "Angelo Gordon",
+    "PAG",
+    "Capula",
+    "Rokos",
+    "Caxton",
+    "Moore Capital|moore",
+    "Graham Capital",
+    "Magnetar",
+    "Verition",
+    "ExodusPoint",
+    "Schonfeld",
+    "Cevian",
+    "TCI",
+    "Arrowstreet",
+    "GSA Capital",
+    "Aspect Capital|aspect",
+    "Systematica",
+    "Transtrend",
+    "Capital Fund Management|cfm",
+    "Campbell & Company",
+    "Chilton",
+    "Maverick Capital",
+    "Glenview",
+    "Cliffwater",
+    "Golub Capital|golub",
+    "HPS|hps investment partners",
+    "Sixth Street",
+    "Monroe Capital",
+    "Antares",
+    "Churchill",
+    "Adams Street",
+    "Pantheon",
+    "Ardian",
+    "Tishman Speyer",
+    "Greystar",
+    "Cromwell",
+    "Charter Hall",
+    "Goodman",
+    "Dexus",
+    "Mirvac",
+    "CapitaLand Investment|capitaland",
+    "Keppel",
+    "ESR",
+    "Link Asset Management",
+    "Gaw Capital",
+    "Mapletree",
+    "Savills Investment Management|savills",
+    "Jensen Investment Management|jensen",
+    "ALPS Advisors|alps"
+  ],
+  "ambiguous": [
+    {
+      "text": "rothschild",
+      "answers": ["edmond-de-rothschild", "rothschild-and-co"]
+    }
+  ],
+  "notes": "Proxy: assets under management and press fame. Fat Tail fact: https://ninetyone.com/en/saudi-arabia/about-us/heritage-in-change and https://funds-europe.com/investec-am-unveils-new-name-and-plan-to-drop-zebra/ . Hedge fund and private equity giants count, as they manage clients' money. NEAR_NEIGHBOURS warnings are distinct real firms; exact text wins. Property fund managers and state investment funds count. Oppenheimer funds are part of Invesco."
+}

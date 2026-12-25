@@ -1,6 +1,9 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { buildIndex, matchAnswer, normalize } from '@quantillion/engine';
 import { describe, expect, it } from 'vitest';
 import { checkPromptFile } from './check';
+import { contentRoot } from './load';
 import { PROMPT_PLAN } from './plan';
 
 /** Judgements of the real prompts that testers once found wrong. */
@@ -15,7 +18,9 @@ function judge(id: string) {
   };
 }
 
-const CASES: [prompt: string, text: string, expected: string | string[]][] = [
+type Case = [prompt: string, text: string, expected: string | string[]];
+
+const CASES: Case[] = [
   ['economic-indicator', 'prices', ['Consumer Price Index', 'Producer Price Index', 'House prices', 'Stock market']],
   ['economic-indicator', 'growth', ['Gross domestic product', 'Population growth', 'Loan growth']],
   ['economic-indicator', 'deficit', ['Federal budget balance', 'Trade balance', 'Current account']],
@@ -294,15 +299,21 @@ const NOTHING = [
 /** Where such a word is what people call a listed answer. */
 const SAYS_ENOUGH = new Set([
   'bond-type global',
+  'business-school union',
+  'chip-company on',
+  'economic-school american',
   'bond-type revenue',
   'commodity power',
   'economic-indicator earnings',
   'financial-instrument equity',
+  'money-song money',
   'order-type market',
 ]);
 
 describe('words that name nothing', () => {
-  it.each(PROMPT_PLAN.map((p) => p.id))('%s', (id) => {
+  // In the second batch only firms and people: elsewhere such a word is often the thing itself ("power" is a function).
+  const checked = PROMPT_PLAN.filter((p, i) => i < 42 || p.slot === 2 || p.slot === 5).map((p) => p.id);
+  it.each(checked)('%s', (id) => {
     const { index } = buildIndex(checkPromptFile(id).prompt!);
     const scored = NOTHING.filter((w) => matchAnswer(index, w, { allowFuzzy: false }).kind === 'exact');
     // The word is the answer itself.
@@ -311,9 +322,12 @@ describe('words that name nothing', () => {
   });
 });
 
+/** Three for each prompt of the second batch: [prompt, text, display name or "unknown"]. */
+const MORE_CASES = JSON.parse(readFileSync(join(contentRoot(), 'src/judging-cases.json'), 'utf8')) as Case[];
+
 describe('judging the real prompts', () => {
-  const judges = new Map([...new Set(CASES.map(([id]) => id))].map((id) => [id, judge(id)]));
-  it.each(CASES)('%s: %s', (id, text, expected) => expect(judges.get(id)!(text)).toEqual(expected));
+  const judges = new Map(PROMPT_PLAN.map(({ id }) => [id, judge(id)]));
+  it.each([...CASES, ...MORE_CASES])('%s: %s', (id, text, expected) => expect(judges.get(id)!(text)).toEqual(expected));
 });
 
 /** Everyday terms of the field that paid Dark Pool. */

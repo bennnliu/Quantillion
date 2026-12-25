@@ -1,0 +1,781 @@
+{
+  "id": "fee",
+  "slot": 3,
+  "text": "Name a fee or charge.",
+  "label": "Fee or charge",
+  "category": "Money",
+  "scope": "Fees, charges, surcharges and fines you might pay. 'Fee' is optional. Taxes don't count.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": ["fee", "fees", "charge", "charges", "surcharge"]
+  },
+  "sources": [
+    "https://www.irishtimes.com/life-and-style/food-and-drink/cakeage-the-charge-that-s-dividing-restaurateurs-and-diners-1.4847370",
+    "https://www.rte.ie/lifestyle/food/2019/1105/1088626-diners-charged-for-cakeage-when-bringing-cakes-to-restaurants/"
+  ],
+  "answers": [
+    {
+      "display": "Late fee",
+      "aliases": ["late payment", "late", "overdue", "late payment fee", "late penalty"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Overdraft fee",
+      "aliases": ["overdraft", "overdrawn"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Service charge",
+      "aliases": ["service"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Booking fee",
+      "aliases": ["booking", "reservation", "reservation fee"],
+      "tier": "consensus"
+    },
+    {
+      "display": "ATM fee",
+      "aliases": [
+        "atm",
+        "cash machine",
+        "cash withdrawal",
+        "withdrawal",
+        "atm withdrawal",
+        "out of network atm",
+        "cash point"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Transaction fee",
+      "aliases": ["transaction", "transactional"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Management fee",
+      "aliases": ["management", "amc", "annual management charge"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Delivery fee",
+      "aliases": [
+        "delivery",
+        "shipping",
+        "shipping charge",
+        "postage",
+        "shipping and handling",
+        "p&p",
+        "postage and packing",
+        "ship",
+        "courier",
+        "express delivery"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Admin fee",
+      "aliases": ["admin", "administration", "administrative", "paperwork"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Annual fee",
+      "aliases": ["annual", "yearly"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Parking fee",
+      "aliases": ["parking", "parking charge", "car park"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Membership fee",
+      "aliases": [
+        "membership",
+        "subscription",
+        "subs",
+        "gym membership",
+        "gym",
+        "club",
+        "club fee",
+        "annual membership"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Processing fee",
+      "aliases": ["processing", "handling", "handling fee"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cancellation fee",
+      "aliases": ["cancellation", "cancelation", "cancel", "late cancellation", "no show"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Convenience fee",
+      "aliases": ["convenience"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Foreign transaction fee",
+      "aliases": [
+        "foreign transaction",
+        "fx fee",
+        "foreign exchange",
+        "currency conversion",
+        "conversion",
+        "non sterling"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Commission",
+      "aliases": ["broker commission", "trading commission"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Brokerage fee",
+      "aliases": ["brokerage", "broker"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Performance fee",
+      "aliases": ["performance", "carry", "carried interest", "incentive fee"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Baggage fee",
+      "aliases": [
+        "baggage",
+        "bag",
+        "luggage",
+        "checked bag",
+        "excess baggage",
+        "extra baggage",
+        "overweight baggage",
+        "carry on",
+        "carry on bag"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Resort fee",
+      "aliases": ["resort", "destination fee", "amenity fee", "hotel"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Toll",
+      "aliases": ["road toll", "toll road"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Congestion charge",
+      "aliases": ["congestion", "congestion pricing", "congestion zone", "road pricing", "london congestion"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tuition fee",
+      "aliases": ["tuition", "school fees", "university fees", "college fees", "school"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Legal fee",
+      "aliases": ["legal", "lawyer", "lawyers", "attorney", "solicitor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fine",
+      "aliases": [
+        "parking fine",
+        "speeding fine",
+        "penalty",
+        "penalty charge",
+        "parking ticket",
+        "speeding ticket",
+        "traffic fine",
+        "traffic ticket",
+        "penalty fare",
+        "penalty charge notice",
+        "speeding"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Interest charge",
+      "aliases": ["interest", "finance charge", "credit card interest", "loan interest"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wire transfer fee",
+      "aliases": ["wire", "wire fee", "transfer", "transfer fee", "bank transfer", "swift fee"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cover charge",
+      "aliases": ["cover"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Entrance fee",
+      "aliases": [
+        "entrance",
+        "entry",
+        "admission",
+        "entry fee",
+        "admission charge",
+        "ticket",
+        "door charge",
+        "door",
+        "event ticket"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Surcharge",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Maintenance fee",
+      "aliases": ["maintenance", "account maintenance", "monthly maintenance"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Corkage",
+      "aliases": ["corkage fee"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Early repayment charge",
+      "aliases": ["early repayment", "prepayment", "prepayment penalty", "early redemption"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Origination fee",
+      "aliases": ["origination", "loan origination", "loan", "loan fee", "discount points", "points", "mortgage"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Card fee",
+      "aliases": [
+        "credit card fee",
+        "card surcharge",
+        "credit card",
+        "card payment",
+        "debit card",
+        "payment processing",
+        "paypal"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Application fee",
+      "aliases": ["application"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Registration fee",
+      "aliases": ["registration", "enrolment", "enrollment"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Setup fee",
+      "aliases": [
+        "setup",
+        "installation",
+        "activation",
+        "connection",
+        "joining",
+        "joining fee",
+        "initiation",
+        "start up"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Exit fee",
+      "aliases": ["exit", "termination", "early termination", "redemption fee", "redemption"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bank charges",
+      "aliases": ["bank", "banking", "account fee", "monthly fee", "monthly"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trading fee",
+      "aliases": ["trading", "dealing", "dealing charge", "execution"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Licence fee",
+      "aliases": ["licence", "license", "licensing", "tv licence", "driving licence", "licence renewal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cleaning fee",
+      "aliases": ["cleaning"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deposit",
+      "aliases": ["security deposit"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tip",
+      "aliases": ["gratuity"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Visa fee",
+      "aliases": ["visa"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fare",
+      "aliases": ["taxi fare", "bus fare", "train fare", "air fare"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hidden fee",
+      "aliases": ["hidden", "junk fee", "junk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arrangement fee",
+      "aliases": ["arrangement", "product fee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Closing costs",
+      "aliases": ["closing", "settlement fee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Platform fee",
+      "aliases": ["platform"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expense ratio",
+      "aliases": [
+        "ongoing charge",
+        "ter",
+        "total expense ratio",
+        "ocf",
+        "ongoing charges figure",
+        "fund fee",
+        "mer",
+        "ongoing charges",
+        "fund management"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Advisory fee",
+      "aliases": ["advisory", "adviser", "advisor", "consulting", "consultancy", "consultation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gas fee",
+      "aliases": ["gas", "network fee", "miner fee", "mining fee", "priority fee", "blockchain fee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exchange fee",
+      "aliases": ["exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Spread",
+      "aliases": ["bid ask spread"],
+      "tier": "edge"
+    },
+    {
+      "display": "Balance transfer fee",
+      "aliases": ["balance transfer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash advance fee",
+      "aliases": ["cash advance"],
+      "tier": "edge"
+    },
+    {
+      "display": "Survey fee",
+      "aliases": ["survey", "surveyor", "inspection"],
+      "tier": "edge"
+    },
+    {
+      "display": "Agency fee",
+      "aliases": ["agency", "agent", "estate agent", "realtor", "letting", "letting agent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Referral fee",
+      "aliases": ["referral"],
+      "tier": "edge"
+    },
+    {
+      "display": "Franchise fee",
+      "aliases": ["franchise"],
+      "tier": "edge"
+    },
+    {
+      "display": "Royalty",
+      "aliases": ["royalties"],
+      "tier": "edge"
+    },
+    {
+      "display": "Retainer",
+      "aliases": ["retainer fee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Doctor's fee",
+      "aliases": ["doctor", "medical", "gp", "hospital", "dentist", "dental"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vet fee",
+      "aliases": ["vet", "vet bill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Call-out fee",
+      "aliases": ["call out", "trip charge", "service call"],
+      "tier": "edge"
+    },
+    {
+      "display": "Host fee",
+      "aliases": ["guest service", "airbnb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Return fee",
+      "aliases": ["return", "returns", "returns fee"],
+      "tier": "edge"
+    },
+    {
+      "display": "Change fee",
+      "aliases": ["change", "rebooking", "amendment", "flight change", "name change"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seat selection fee",
+      "aliases": ["seat selection", "seat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Airport charge",
+      "aliases": ["airport", "passenger facility charge", "departure"],
+      "tier": "edge"
+    },
+    {
+      "display": "Roaming charge",
+      "aliases": ["roaming", "data roaming"],
+      "tier": "edge"
+    },
+    {
+      "display": "Data overage fee",
+      "aliases": ["overage", "data", "excess data", "mobile data"],
+      "tier": "edge"
+    },
+    {
+      "display": "HOA fee",
+      "aliases": ["hoa", "homeowners association"],
+      "tier": "edge"
+    },
+    {
+      "display": "Condo fee",
+      "aliases": ["condo", "strata"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pet fee",
+      "aliases": ["pet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Excess",
+      "aliases": ["deductible", "insurance excess"],
+      "tier": "edge"
+    },
+    {
+      "display": "Copay",
+      "aliases": ["co-payment"],
+      "tier": "edge"
+    },
+    {
+      "display": "Premium",
+      "aliases": ["insurance premium"],
+      "tier": "edge"
+    },
+    {
+      "display": "Passport fee",
+      "aliases": ["passport"],
+      "tier": "edge"
+    },
+    {
+      "display": "Court fee",
+      "aliases": ["court", "filing fee", "filing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Towing fee",
+      "aliases": ["towing", "tow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Green fee",
+      "aliases": ["greens fee", "green"],
+      "tier": "edge"
+    },
+    {
+      "display": "Road user charge",
+      "aliases": ["road use", "road"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bridge toll",
+      "aliases": ["bridge", "tunnel toll"],
+      "tier": "edge"
+    },
+    {
+      "display": "Plastic bag charge",
+      "aliases": ["carrier bag", "plastic bag"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tourist fee",
+      "aliases": ["tourist levy"],
+      "tier": "edge"
+    },
+    {
+      "display": "Library fine",
+      "aliases": ["library", "overdue book"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exam fee",
+      "aliases": ["exam", "examination"],
+      "tier": "edge"
+    },
+    {
+      "display": "Overnight fee",
+      "aliases": ["overnight", "swap fee", "rollover", "financing fee", "funding rate", "funding"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inactivity fee",
+      "aliases": ["inactivity", "dormancy", "dormant account"],
+      "tier": "edge"
+    },
+    {
+      "display": "Returned payment fee",
+      "aliases": [
+        "returned payment",
+        "bounced cheque",
+        "bounced check",
+        "nsf",
+        "insufficient funds",
+        "non sufficient funds",
+        "returned item",
+        "bounce"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Fuel surcharge",
+      "aliases": ["fuel", "petrol"],
+      "tier": "edge"
+    },
+    {
+      "display": "Early check-in fee",
+      "aliases": ["early check in"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flat fee",
+      "aliases": ["flat"],
+      "tier": "edge"
+    },
+    {
+      "display": "Small order fee",
+      "aliases": ["small order", "minimum order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Borrow fee",
+      "aliases": [
+        "borrow",
+        "stock borrow",
+        "stock borrow fee",
+        "short borrow fee",
+        "borrowing fee",
+        "borrowing cost",
+        "stock loan fee",
+        "hard to borrow",
+        "short selling fee"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Clearing fee",
+      "aliases": ["clearing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maker-taker fee",
+      "aliases": ["maker fee", "taker fee", "maker", "taker", "maker taker"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cakeage",
+      "aliases": ["cakeage fee", "cake cutting", "cake cutting fee"],
+      "tier": "fattail",
+      "fact": "Some restaurants charge cakeage for serving a cake that diners brought in themselves."
+    }
+  ],
+  "tail": [
+    "Custody fee|custody|custodian|safekeeping",
+    "Front-end load|sales load|load|sales charge|entry charge|Initial charge|initial",
+    "Back-end load|deferred sales charge|redemption charge",
+    "Over-limit fee|over limit",
+    "Minimum balance fee|minimum balance|low balance",
+    "Paper statement fee|paper statement|statement",
+    "Escrow fee|escrow",
+    "Appraisal fee|appraisal|valuation|valuation fee",
+    "Title fee|title|title insurance|title search",
+    "Finder's fee|finder",
+    "Underwriting fee|underwriting",
+    "Placement fee|placement",
+    "Listing fee|listing",
+    "Restocking fee|restocking",
+    "Landing fee|landing",
+    "Port dues|port|harbour dues|docking|mooring|berthing",
+    "Demurrage",
+    "Detention charge|detention",
+    "Standing charge|standing",
+    "Ground rent|ground",
+    "Young driver surcharge|young driver|underage",
+    "Notary fee|notary",
+    "Impound fee|impound|storage|storage fee",
+    "Emissions charge|ulez|clean air zone|low emission zone",
+    "Bottle deposit|container deposit",
+    "Minibar charge|minibar",
+    "Room service charge|room service",
+    "Split charge|sharing fee|plate charge|split plate",
+    "Table charge|coperto",
+    "Transcript fee|transcript",
+    "Lab fee|lab",
+    "Fixed fee|fixed",
+    "Hourly fee|hourly",
+    "Contingency fee|contingency|success fee|no win no fee",
+    "Break fee|breakup fee|termination payment",
+    "Commitment fee|commitment|non utilisation fee",
+    "Guarantee fee|guarantee",
+    "Loan servicing fee|servicing",
+    "12b-1 fee|12b1",
+    "Wrap fee|wrap",
+    "Switching fee|switching|switch",
+    "Carbon surcharge|carbon",
+    "Peak surcharge|surge|surge pricing|peak|surge fee",
+    "Weekend surcharge|weekend|holiday surcharge|public holiday",
+    "Regulatory fee|regulatory|sec fee",
+    "Interchange fee|interchange",
+    "Merchant service charge|merchant|merchant fee",
+    "Chargeback fee|chargeback",
+    "Stop payment fee|stop payment",
+    "Replacement card fee|replacement|replacement card|lost card",
+    "Currency exchange commission|bureau de change",
+    "Reconnection fee|reconnection",
+    "Disposal fee|disposal|tipping fee|gate fee|dumping|environmental fee",
+    "Dealer documentation fee|documentation|doc fee|dealer fee",
+    "Facility fee|facility|venue fee|ticketing fee",
+    "Print at home fee|print at home",
+    "Fixture fee|key money|key fee",
+    "Pass-through fee|pass through",
+    "Late check-out fee|late checkout|late departure",
+    "Prescription charge|prescription",
+    "Ambulance fee|ambulance",
+    "Audit fee|audit|accounting|accountant",
+    "Professional fee|professional",
+    "Trustee fee|trustee|executor",
+    "Arbitration fee|arbitration",
+    "Patent fee|patent|trademark",
+    "Incorporation fee|incorporation|company formation",
+    "Planning fee|planning|planning application|building permit|permit",
+    "Parking permit|resident permit",
+    "Valet fee|valet",
+    "Vehicle registration fee|vehicle registration|car registration",
+    "Drop-off fee|drop off|one way|airport drop off",
+    "Additional driver fee|additional driver|extra driver",
+    "Mileage charge|mileage|excess mileage",
+    "EV charging fee|ev charging|charging",
+    "Priority boarding fee|priority boarding|speedy boarding",
+    "Boarding pass reissue fee|boarding pass|airport check in|check in",
+    "Unaccompanied minor fee|unaccompanied minor",
+    "Extra guest fee|extra guest|extra person",
+    "Smoking fee|smoking",
+    "Damage fee|damage|damage waiver|collision damage waiver",
+    "Key replacement fee|key replacement|lost key|locksmith",
+    "Wifi fee|wifi|internet|broadband",
+    "Line rental|phone line|phone",
+    "Water charge|water|sewer|sewage",
+    "Trash collection fee|trash|garbage|rubbish collection|waste collection",
+    "Rush fee|rush|expedite|expedited|express|priority",
+    "Redelivery fee|redelivery",
+    "Gift wrap fee|gift wrapping|gift wrap",
+    "Assembly fee|assembly",
+    "Labour charge|labour|labor",
+    "Customs clearance fee|customs|customs handling|import",
+    "Buyer's premium|auction|auction fee",
+    "Seller fee|selling|seller|final value fee|marketplace|ebay fee|etsy fee",
+    "App store fee|app store",
+    "Cloakroom fee|cloakroom|coat check",
+    "Bottle service charge|minimum spend|bottle service",
+    "Rake|vig|vigorish|juice|house cut",
+    "Kill fee|kill",
+    "Appearance fee|appearance",
+    "Speaker's fee|speaker|speaking|speaking fee",
+    "Adoption fee|adoption",
+    "Childcare fee|childcare|nursery|daycare",
+    "Tutoring fee|tutor|tutoring|lesson",
+    "Coaching fee|coaching|training",
+    "Union dues|union|dues",
+    "Funeral fee|funeral|burial",
+    "Surrender charge|surrender",
+    "Market data fee|market data",
+    "Liquidation fee|liquidation",
+    "Options contract fee|contract fee|per contract|contract",
+    "Settlement charge|trade settlement|settlement",
+    "Safe deposit box fee|safe deposit box|safe deposit",
+    "Account closing fee|account closing|closure",
+    "Cashier's check fee|cashiers check|bank draft",
+    "Early withdrawal penalty|early withdrawal",
+    "Usage charge|usage|consumption",
+    "Impact fee|impact",
+    "Recording fee|recording",
+    "Rental fee|rental|hire|hire charge",
+    "Conference fee|conference",
+    "Translation fee|translation",
+    "Hosting fee|hosting|domain",
+    "Design fee|design",
+    "Streaming fee|streaming",
+    "Community fee|community",
+    "Mortality and expense charge|mortality and expense",
+    "Structuring fee|structuring|syndication",
+    "Upgrade fee|upgrade",
+    "Upfront fee|upfront",
+    "Utility charge|electricity|energy bill|heating",
+    "School trip fee|school trip|field trip"
+  ],
+  "ambiguous": [],
+  "notes": "Household, travel, banking, investing and trading charges. Fines and tips are included as charges players will type. Taxes, stamp duty among them, are left to the tax prompt. A cake cutting fee is the same charge as cakeage. Near-neighbour warnings (parking fee and fine, congestion and connection, clearing and cleaning) are different real charges and match exactly. Fat Tail: https://www.rte.ie/lifestyle/food/2019/1105/1088626-diners-charged-for-cakeage-when-bringing-cakes-to-restaurants/ and https://www.irishtimes.com/life-and-style/food-and-drink/cakeage-the-charge-that-s-dividing-restaurateurs-and-diners-1.4847370"
+}

@@ -1,0 +1,603 @@
+{
+  "id": "html-tag",
+  "slot": 6,
+  "text": "Name an HTML tag.",
+  "label": "HTML tag",
+  "category": "Code",
+  "scope": "Any HTML element: current, experimental or obsolete. The doctype counts too. Brackets optional.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 110,
+  "strip": {
+    "prefix": ["html"],
+    "suffix": ["tag", "element", "tags"]
+  },
+  "sources": [
+    "https://raw.githubusercontent.com/whatwg/html/main/source",
+    "https://raw.githubusercontent.com/mdn/content/main/files/en-us/web/html/reference/elements/plaintext/index.md"
+  ],
+  "answers": [
+    {
+      "display": "div",
+      "tier": "consensus",
+      "aliases": ["division"]
+    },
+    {
+      "display": "p",
+      "tier": "consensus",
+      "aliases": ["paragraph", "paragraphs"]
+    },
+    {
+      "display": "a",
+      "tier": "consensus",
+      "aliases": ["anchor", "a href", "hyperlink", "anchor tag"]
+    },
+    {
+      "display": "img",
+      "tier": "consensus",
+      "aliases": ["image", "img src"]
+    },
+    {
+      "display": "h1",
+      "tier": "consensus",
+      "aliases": ["heading", "header 1", "heading 1", "title 1"]
+    },
+    {
+      "display": "body",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "head",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "html",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "br",
+      "tier": "consensus",
+      "aliases": ["break", "line break", "new line"]
+    },
+    {
+      "display": "span",
+      "tier": "consensus",
+      "aliases": []
+    },
+    {
+      "display": "table",
+      "tier": "crowded",
+      "aliases": []
+    },
+    {
+      "display": "ul",
+      "tier": "crowded",
+      "aliases": ["unordered list", "bullet list", "bullet points", "bulleted list"]
+    },
+    {
+      "display": "li",
+      "tier": "crowded",
+      "aliases": ["list item"]
+    },
+    {
+      "display": "title",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "meta",
+      "tier": "offindex",
+      "aliases": ["metadata"]
+    },
+    {
+      "display": "link",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "script",
+      "tier": "offindex",
+      "aliases": ["javascript"]
+    },
+    {
+      "display": "style",
+      "tier": "offindex",
+      "aliases": ["css"]
+    },
+    {
+      "display": "header",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "footer",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "nav",
+      "tier": "offindex",
+      "aliases": ["navigation", "navbar", "navigation bar"]
+    },
+    {
+      "display": "section",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "article",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "h2",
+      "tier": "offindex",
+      "aliases": ["heading 2"]
+    },
+    {
+      "display": "h3",
+      "tier": "offindex",
+      "aliases": ["heading 3"]
+    },
+    {
+      "display": "ol",
+      "tier": "offindex",
+      "aliases": ["ordered list", "numbered list"]
+    },
+    {
+      "display": "tr",
+      "tier": "offindex",
+      "aliases": ["table row", "row"]
+    },
+    {
+      "display": "td",
+      "tier": "offindex",
+      "aliases": ["table data", "table cell", "cell"]
+    },
+    {
+      "display": "th",
+      "tier": "offindex",
+      "aliases": ["table header"]
+    },
+    {
+      "display": "form",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "input",
+      "tier": "offindex",
+      "aliases": ["input field"]
+    },
+    {
+      "display": "button",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "label",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "select",
+      "tier": "offindex",
+      "aliases": ["dropdown"]
+    },
+    {
+      "display": "option",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "textarea",
+      "tier": "offindex",
+      "aliases": ["text area", "text box"]
+    },
+    {
+      "display": "strong",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "em",
+      "tier": "offindex",
+      "aliases": ["emphasis"]
+    },
+    {
+      "display": "b",
+      "tier": "offindex",
+      "aliases": ["bold", "bold text"]
+    },
+    {
+      "display": "i",
+      "tier": "offindex",
+      "aliases": ["italic", "italics", "italic text"]
+    },
+    {
+      "display": "u",
+      "tier": "offindex",
+      "aliases": ["underline"]
+    },
+    {
+      "display": "hr",
+      "tier": "offindex",
+      "aliases": ["horizontal rule", "horizontal line", "horizontal rule line"]
+    },
+    {
+      "display": "iframe",
+      "tier": "offindex",
+      "aliases": ["inline frame"]
+    },
+    {
+      "display": "video",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "audio",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "code",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "picture",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "q",
+      "tier": "offindex",
+      "aliases": ["quote", "quotation"]
+    },
+    {
+      "display": "aside",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "main",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "h4",
+      "tier": "edge",
+      "aliases": ["heading 4"]
+    },
+    {
+      "display": "h5",
+      "tier": "edge",
+      "aliases": ["heading 5"]
+    },
+    {
+      "display": "h6",
+      "tier": "edge",
+      "aliases": ["heading 6"]
+    },
+    {
+      "display": "canvas",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "svg",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "marquee",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "center",
+      "tier": "edge",
+      "aliases": ["centre"]
+    },
+    {
+      "display": "pre",
+      "tier": "edge",
+      "aliases": ["preformatted"]
+    },
+    {
+      "display": "thead",
+      "tier": "edge",
+      "aliases": ["table head"]
+    },
+    {
+      "display": "tbody",
+      "tier": "edge",
+      "aliases": ["table body"]
+    },
+    {
+      "display": "tfoot",
+      "tier": "edge",
+      "aliases": ["table foot"]
+    },
+    {
+      "display": "caption",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "fieldset",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "legend",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "progress",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "meter",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "details",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "summary",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "dialog",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "figure",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "figcaption",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "source",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "embed",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "blockquote",
+      "tier": "edge",
+      "aliases": ["block quote"]
+    },
+    {
+      "display": "cite",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "abbr",
+      "tier": "edge",
+      "aliases": ["abbreviation"]
+    },
+    {
+      "display": "address",
+      "tier": "edge",
+      "aliases": ["contact address"]
+    },
+    {
+      "display": "time",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "mark",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "small",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "s",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "del",
+      "tier": "edge",
+      "aliases": ["delete"]
+    },
+    {
+      "display": "ins",
+      "tier": "edge",
+      "aliases": ["insert"]
+    },
+    {
+      "display": "sub",
+      "tier": "edge",
+      "aliases": ["subscript"]
+    },
+    {
+      "display": "sup",
+      "tier": "edge",
+      "aliases": ["superscript"]
+    },
+    {
+      "display": "template",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "noscript",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "font",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "blink",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "menu",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "doctype",
+      "tier": "edge",
+      "aliases": ["!doctype", "doctype html"]
+    },
+    {
+      "display": "frame",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "strike",
+      "tier": "edge",
+      "aliases": ["strikethrough"]
+    },
+    {
+      "display": "big",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "area",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "map",
+      "tier": "edge",
+      "aliases": ["image map"]
+    },
+    {
+      "display": "col",
+      "tier": "edge",
+      "aliases": ["column"]
+    },
+    {
+      "display": "datalist",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "data",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "dfn",
+      "tier": "edge",
+      "aliases": ["definition"]
+    },
+    {
+      "display": "output",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "var",
+      "tier": "edge",
+      "aliases": ["variable"]
+    },
+    {
+      "display": "track",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "wbr",
+      "tier": "edge",
+      "aliases": ["word break", "word break opportunity"]
+    },
+    {
+      "display": "plaintext",
+      "tier": "fattail",
+      "aliases": ["plain text"],
+      "fact": "Once you open this old tag, nothing can close it: every tag after it shows as plain text."
+    }
+  ],
+  "tail": [
+    "object",
+    "base",
+    "kbd",
+    "ruby",
+    "rt",
+    "hgroup",
+    "search",
+    "dl|description list|definition list",
+    "dt|description term|definition term",
+    "dd|description details|definition description",
+    "selectedcontent",
+    "math",
+    "applet",
+    "acronym",
+    "bgsound",
+    "dir",
+    "frameset",
+    "noframes",
+    "isindex",
+    "keygen",
+    "listing",
+    "menuitem",
+    "nextid",
+    "noembed",
+    "param",
+    "rb",
+    "rtc",
+    "xmp",
+    "basefont",
+    "multicol",
+    "nobr",
+    "spacer",
+    "tt|teletype",
+    "portal",
+    "fencedframe",
+    "shadow",
+    "content",
+    "colgroup|column group",
+    "optgroup|option group",
+    "samp|sample output",
+    "slot",
+    "bdo|bidirectional override",
+    "bdi|bidirectional isolate",
+    "rp",
+    "geolocation",
+    "usermedia",
+    "install",
+    "model",
+    "command",
+    "layer",
+    "ilayer",
+    "nolayer"
+  ],
+  "ambiguous": [],
+  "notes": "Jackpot sources: https://raw.githubusercontent.com/whatwg/html/main/source and https://raw.githubusercontent.com/mdn/content/main/files/en-us/web/html/reference/elements/plaintext/index.md. thead and table header look alike but are different tags. Closed list from the WHATWG HTML source (current elements and the entirely obsolete list), plus math, portal, fencedframe, the old shadow DOM elements shadow and content, and the doctype. Jackpot checked in the WHATWG source and MDN. Off-Index and Edge sit at the top of the usual bands because most tags are widely known. Review: 23 current elements that were missing (q, data, map, var, wbr and others) added from the WHATWG source; experimental ones (geolocation, usermedia, install, model) from MDN browser-compat-data."
+}

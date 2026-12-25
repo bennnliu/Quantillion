@@ -1,0 +1,926 @@
+{
+  "id": "pricing-strategy",
+  "slot": 4,
+  "text": "Name a way to price or sell a product.",
+  "label": "Way to price or sell",
+  "category": "Business",
+  "scope": "Any way to set a price or to sell: pricing tactics, business models and sales channels.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 80,
+  "strip": {
+    "prefix": [],
+    "suffix": ["pricing", "price", "strategy", "model"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Double_ticketing",
+    "https://en.wikipedia.org/wiki/Candle_auction",
+    "https://pepysdiary.com/diary/1662/09/03"
+  ],
+  "answers": [
+    {
+      "display": "Subscription",
+      "aliases": [
+        "subscriptions",
+        "subscribe",
+        "monthly subscription",
+        "recurring",
+        "membership",
+        "memberships",
+        "saas",
+        "software as a service",
+        "subscription box",
+        "subscription model",
+        "season pass",
+        "battle pass",
+        "patreon"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Freemium",
+      "aliases": ["free tier"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Auction",
+      "aliases": ["auctions", "bidding", "english auction", "auction house", "ascending auction", "bidding war"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Penetration pricing",
+      "aliases": ["penetration"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Price skimming",
+      "aliases": ["skimming", "skim"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cost-plus",
+      "aliases": ["cost plus", "cost based", "markup", "mark up"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Discount",
+      "aliases": [
+        "discounts",
+        "discounting",
+        "sale",
+        "sales",
+        "price cut",
+        "markdown",
+        "markdowns",
+        "mark down",
+        "half price",
+        "50% off",
+        "percent off",
+        "percentage off",
+        "price reduction",
+        "student discount",
+        "senior discount",
+        "employee discount",
+        "military discount",
+        "reduced price"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Bundling",
+      "aliases": [
+        "bundle",
+        "bundles",
+        "product bundling",
+        "bundle deal",
+        "meal deal",
+        "combo",
+        "combo deal",
+        "value pack",
+        "multipack",
+        "family pack",
+        "hamper"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Premium pricing",
+      "aliases": [
+        "premium",
+        "luxury",
+        "prestige",
+        "prestige pricing",
+        "high price",
+        "high pricing",
+        "expensive",
+        "high prices"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Dynamic pricing",
+      "aliases": [
+        "dynamic",
+        "surge",
+        "surge pricing",
+        "real time pricing",
+        "demand based",
+        "demand pricing",
+        "variable pricing",
+        "supply and demand",
+        "algorithmic pricing",
+        "ai pricing"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Loss leader",
+      "aliases": ["loss leaders", "loss leading"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Buy one get one free",
+      "aliases": [
+        "bogof",
+        "bogo",
+        "two for one",
+        "2 for 1",
+        "buy one get one",
+        "buy one get one half price",
+        "multibuy",
+        "multi buy",
+        "3 for 2"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "Value-based pricing",
+      "aliases": ["value based", "value pricing", "value"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Competitive pricing",
+      "aliases": [
+        "competitive",
+        "competition based",
+        "competitor based",
+        "market based",
+        "going rate",
+        "price matching",
+        "price match",
+        "price promise",
+        "price guarantee",
+        "best price guarantee",
+        "price war",
+        "price wars"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Psychological pricing",
+      "aliases": ["psychological"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Charm pricing",
+      "aliases": ["charm", "odd pricing", "odd even pricing", "99p", "99 cents", "just below pricing", "penny pricing"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Economy pricing",
+      "aliases": ["economy", "budget", "low cost", "cheap", "low price", "low pricing", "low prices"],
+      "tier": "edge"
+    },
+    {
+      "display": "Predatory pricing",
+      "aliases": ["predatory", "undercutting", "undercut"],
+      "tier": "edge"
+    },
+    {
+      "display": "Price discrimination",
+      "aliases": [
+        "differential pricing",
+        "discriminatory pricing",
+        "first degree price discrimination",
+        "second degree price discrimination",
+        "third degree price discrimination",
+        "student pricing"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Tiered pricing",
+      "aliases": ["tiered", "tiers", "good better best"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pay what you want",
+      "aliases": ["pwyw", "pay what you like", "pay what you can", "donation", "donations"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Flat rate",
+      "aliases": ["flat fee", "flat pricing", "fixed price", "fixed pricing", "fixed fee"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pay per use",
+      "aliases": [
+        "pay as you go",
+        "payg",
+        "usage based",
+        "metered",
+        "consumption based",
+        "utility pricing",
+        "per use",
+        "credits",
+        "credit based",
+        "token pricing"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Per seat",
+      "aliases": ["per user", "per user pricing", "licence per seat", "seat based"],
+      "tier": "edge"
+    },
+    {
+      "display": "Licensing",
+      "aliases": ["license", "licence", "licences"],
+      "tier": "edge"
+    },
+    {
+      "display": "Franchising",
+      "aliases": ["franchise"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Leasing",
+      "aliases": ["lease"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rental",
+      "aliases": ["rent", "renting", "hire"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Instalments",
+      "aliases": [
+        "installments",
+        "payment plan",
+        "monthly payments",
+        "hire purchase",
+        "financing",
+        "installment",
+        "0% finance",
+        "credit",
+        "zero percent financing"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buy now pay later",
+      "aliases": ["bnpl", "pay later"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Free trial",
+      "aliases": ["trial", "try before you buy", "free sample", "samples", "sampling", "test drive", "sample"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Free",
+      "aliases": ["giveaway", "give away", "freeware"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Coupons",
+      "aliases": ["coupon", "vouchers", "voucher", "promo code", "discount code"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cashback",
+      "aliases": ["cash back", "rebate", "rebates"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Promotional pricing",
+      "aliases": ["promotion", "promotions", "promo", "special offer", "offer", "deals", "deal"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Clearance",
+      "aliases": [
+        "clearance sale",
+        "liquidation",
+        "closing down sale",
+        "going out of business sale",
+        "fire sale",
+        "stock clearance",
+        "distress sale"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Seasonal pricing",
+      "aliases": ["seasonal", "seasonal discounts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Anchor pricing",
+      "aliases": ["anchoring", "price anchoring", "anchor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Haggling",
+      "aliases": ["haggle", "negotiation", "negotiate", "bargaining", "barter price"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dutch auction",
+      "aliases": ["descending auction"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sealed bid",
+      "aliases": [
+        "sealed bid auction",
+        "silent auction",
+        "tender",
+        "tendering",
+        "rfp",
+        "call for bids",
+        "request for quote",
+        "request for proposal"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Reverse auction",
+      "aliases": ["reverse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Wholesale",
+      "aliases": ["wholesaling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Retail",
+      "aliases": ["retailing", "supermarket", "department store", "shopping mall", "mall", "supermarkets"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Direct to consumer",
+      "aliases": ["direct", "dtc", "d2c", "direct sales", "direct selling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Online",
+      "aliases": [
+        "e-commerce",
+        "ecommerce",
+        "online sales",
+        "selling online",
+        "internet",
+        "online shop",
+        "online store",
+        "website",
+        "shopify",
+        "app",
+        "app store",
+        "website sales"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Door to door",
+      "aliases": ["door-to-door selling", "doorstep selling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Telesales",
+      "aliases": ["telemarketing", "cold calling", "phone sales"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mail order",
+      "aliases": ["catalogue", "catalog", "catalogue sales"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dropshipping",
+      "aliases": ["drop shipping"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Marketplace",
+      "aliases": ["amazon", "ebay", "etsy", "facebook marketplace", "craigslist", "platform", "tiktok shop"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Affiliate marketing",
+      "aliases": ["affiliate", "affiliates", "commission"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Multi-level marketing",
+      "aliases": ["mlm", "network marketing", "pyramid selling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Upselling",
+      "aliases": ["upsell", "up selling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cross-selling",
+      "aliases": ["cross sell", "cross selling"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Consignment",
+      "aliases": ["consignment selling", "sale or return"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pre-order",
+      "aliases": ["preorder", "pre sale", "presale", "pre selling", "pay in advance", "early access"],
+      "tier": "edge"
+    },
+    {
+      "display": "Crowdfunding",
+      "aliases": ["kickstarter"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vending machine",
+      "aliases": ["vending"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pop-up shop",
+      "aliases": ["pop up", "popup store", "trunk show", "roadshow"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Market stall",
+      "aliases": [
+        "stall",
+        "market",
+        "flea market",
+        "farmers market",
+        "car boot sale",
+        "market stalls",
+        "jumble sale",
+        "street vendor",
+        "street vending"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "High-low pricing",
+      "aliases": ["high low", "hi lo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Everyday low pricing",
+      "aliases": ["edlp", "everyday low price"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Volume discount",
+      "aliases": [
+        "bulk discount",
+        "bulk buying",
+        "quantity discount",
+        "bulk pricing",
+        "volume pricing",
+        "bulk",
+        "group discount"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Early bird",
+      "aliases": ["early bird pricing", "advance purchase"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Peak pricing",
+      "aliases": [
+        "peak load pricing",
+        "peak and off peak",
+        "off peak pricing",
+        "time of use",
+        "off peak",
+        "night rate",
+        "weekend pricing"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Razor and blades",
+      "aliases": [
+        "razor blade model",
+        "razor and blade",
+        "bait and hook",
+        "printer and ink",
+        "captive product pricing",
+        "captive pricing"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Unbundling",
+      "aliases": ["a la carte", "add ons", "add on pricing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Microtransactions",
+      "aliases": ["microtransaction", "in app purchases", "iap", "loot box", "loot boxes", "dlc", "gacha"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ad-supported",
+      "aliases": [
+        "advertising",
+        "ads",
+        "ad supported",
+        "ad funded",
+        "marketing",
+        "tv advertising",
+        "commercials",
+        "sponsored"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Per unit",
+      "aliases": ["unit pricing", "per item", "per kilo", "by weight", "per piece"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cost per click",
+      "aliases": ["cpc", "cpm", "pay per click"],
+      "tier": "edge"
+    },
+    {
+      "display": "Free shipping",
+      "aliases": ["free delivery"],
+      "tier": "edge"
+    },
+    {
+      "display": "Loyalty scheme",
+      "aliases": [
+        "loyalty",
+        "loyalty card",
+        "loyalty discount",
+        "points",
+        "rewards",
+        "loyalty points",
+        "reward points",
+        "rewards programme",
+        "rewards program"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Money-back guarantee",
+      "aliases": ["money back"],
+      "tier": "edge"
+    },
+    {
+      "display": "Introductory offer",
+      "aliases": ["introductory pricing", "introductory price"],
+      "tier": "edge"
+    },
+    {
+      "display": "Suggested retail price",
+      "aliases": ["rrp", "msrp", "recommended retail price", "list price", "sticker price"],
+      "tier": "edge"
+    },
+    {
+      "display": "White label",
+      "aliases": ["private label", "own brand", "oem", "white labelling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trade-in",
+      "aliases": ["part exchange", "trade in"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barter",
+      "aliases": ["swap", "countertrade", "exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "In store",
+      "aliases": ["shop", "shops", "store", "stores", "bricks and mortar", "in person", "physical store"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Referral",
+      "aliases": ["referral scheme", "referrals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Raffle",
+      "aliases": ["sweepstakes", "competition"],
+      "tier": "edge"
+    },
+    {
+      "display": "B2B",
+      "aliases": ["business to business"],
+      "tier": "edge"
+    },
+    {
+      "display": "B2C",
+      "aliases": ["business to consumer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Price fixing",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Candle auction",
+      "aliases": ["auction by candle", "sale by candle", "inch of candle"],
+      "tier": "fattail",
+      "fact": "Bidding ended when the candle went out, and Samuel Pepys met a man who won by watching the smoke."
+    },
+    {
+      "display": "Group buying",
+      "aliases": ["groupon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Open source",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Personalised pricing",
+      "aliases": ["personalized pricing", "personalised", "personalized", "surveillance pricing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Demonstration",
+      "aliases": ["demo", "demonstrations"],
+      "tier": "edge"
+    },
+    {
+      "display": "Break-even pricing",
+      "aliases": ["break even"],
+      "tier": "edge"
+    },
+    {
+      "display": "Scarcity",
+      "aliases": [
+        "limited edition",
+        "limited time offer",
+        "flash sale",
+        "flash sales",
+        "drops",
+        "drop",
+        "waitlist",
+        "invite only",
+        "fomo"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Gift with purchase",
+      "aliases": ["free gift"],
+      "tier": "edge"
+    },
+    {
+      "display": "Social selling",
+      "aliases": ["social media", "influencer marketing", "influencer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sales team",
+      "aliases": ["salesman", "sales rep", "sales reps", "field sales", "sales representative", "salesperson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gift card",
+      "aliases": ["gift cards", "gift voucher", "gift vouchers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Black Friday",
+      "aliases": ["cyber monday", "boxing day sale"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Second-hand",
+      "aliases": ["thrift", "resale", "refurbished", "used", "thrift store", "charity shop"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Garage sale",
+      "aliases": ["yard sale"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Distributor",
+      "aliases": ["distributors", "distribution", "reseller", "resellers"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Word of mouth",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Happy hour",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "All you can eat",
+      "aliases": ["all inclusive", "unlimited", "unlimited plan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Prepaid",
+      "aliases": ["prepay", "prepayment", "deposit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Outlet store",
+      "aliases": ["outlet", "factory outlet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Royalty",
+      "aliases": ["royalties", "revenue share", "revenue sharing", "profit share"],
+      "tier": "edge"
+    },
+    {
+      "display": "Agent",
+      "aliases": ["agents", "sales agent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Email marketing",
+      "aliases": ["email"],
+      "tier": "edge"
+    },
+    {
+      "display": "Food truck",
+      "aliases": ["kiosk", "street food"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sponsorship",
+      "aliases": ["sponsor", "product placement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Partnership",
+      "aliases": ["partnerships"],
+      "tier": "edge"
+    },
+    {
+      "display": "Last-minute deals",
+      "aliases": ["last minute", "standby"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ticket",
+      "aliases": ["tickets", "season ticket", "ticketing"],
+      "tier": "edge"
+    },
+    {
+      "display": "Price gouging",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Price cap",
+      "aliases": ["price ceiling"],
+      "tier": "edge"
+    },
+    {
+      "display": "Paywall",
+      "aliases": ["metered paywall"],
+      "tier": "edge"
+    },
+    {
+      "display": "Delivery",
+      "aliases": ["home delivery", "takeaway"],
+      "tier": "edge"
+    },
+    {
+      "display": "Drive-through",
+      "aliases": ["drive thru"],
+      "tier": "edge"
+    },
+    {
+      "display": "Black market",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tipping",
+      "aliases": ["tip", "tips", "service charge"],
+      "tier": "edge"
+    }
+  ],
+  "tail": [
+    "Geographic pricing|geographical|regional pricing|zone pricing|geo pricing|zonal|zonal pricing",
+    "Keystone pricing|keystone",
+    "Decoy pricing|decoy|decoy effect",
+    "Limit pricing|limit",
+    "Price leadership|price leader",
+    "Marginal cost pricing|marginal cost|marginal",
+    "Target return pricing|target pricing|target costing|target return|rate of return",
+    "Yield management|revenue management",
+    "Two-part tariff|two part pricing|cover charge|membership fee",
+    "Versioning",
+    "Performance-based|performance pricing|results based|no win no fee|success fee|outcome based",
+    "Time and materials|hourly rate|hourly|per hour|day rate|by the hour|per day",
+    "Retainer",
+    "Lifetime deal|one off payment|one time purchase|one time fee|perpetual licence",
+    "Inbound sales|inbound",
+    "Outbound sales|outbound",
+    "Consultative selling|consultative|solution selling",
+    "Live shopping|livestream selling|teleshopping|shopping channel",
+    "Trade show|trade fair",
+    "Peer to peer|p2p",
+    "Infomercial|infomercials",
+    "Exporting|export|exports",
+    "Layaway|lay by",
+    "Transaction fee|platform fee|take rate",
+    "Drip pricing|hidden fees|junk fees|booking fee|resort fee|convenience fee",
+    "Cash on delivery|cod",
+    "Price floor",
+    "Click and collect|curbside pickup|store pickup",
+    "Custom pricing|quote|request a quote|enterprise pricing|negotiated|contact us pricing",
+    "Showroom",
+    "Extended warranty|warranty",
+    "B2G|business to government",
+    "Vickrey auction|vickrey|second price auction|second price",
+    "First-price auction|first price",
+    "Japanese auction",
+    "All-pay auction|all pay",
+    "Penny auction",
+    "Double auction",
+    "Honesty box|honour box|honor system",
+    "Name your price|name your own price",
+    "Bait and switch",
+    "Double ticketing",
+    "Confusion pricing",
+    "Mixed bundling",
+    "Pure bundling",
+    "Ramsey pricing",
+    "Congestion pricing|congestion charge",
+    "Transfer pricing",
+    "Parity pricing",
+    "Basing point pricing",
+    "Uniform delivered pricing|postage stamp pricing|delivered pricing",
+    "FOB pricing",
+    "Cost leadership",
+    "Surcharging|surcharge",
+    "Shrinkflation",
+    "Party plan|party selling|tupperware party|home party",
+    "Concession|concession stand",
+    "Sale and leaseback|leaseback",
+    "Private sale|private treaty",
+    "Mystery box|blind box",
+    "Per feature|feature based",
+    "Shareware",
+    "Cost per acquisition|cpa",
+    "Uniform pricing|uniform",
+    "Exclusive distribution|exclusivity|exclusive",
+    "Hard sell",
+    "Soft sell",
+    "Absorption pricing|absorption|full cost pricing|full cost",
+    "Contribution pricing|contribution|contribution margin",
+    "Partitioned pricing",
+    "Price lining",
+    "Sliding scale",
+    "Reference pricing",
+    "Round pricing|round number pricing|rounding",
+    "Escrow",
+    "Reverse trial",
+    "Timeshare|fractional ownership|fractional",
+    "Open-box sale|open box",
+    "Estate sale",
+    "Scottish auction",
+    "Uniform price auction|spectrum auction",
+    "Combinatorial auction",
+    "Ad auction|google ads auction",
+    "Gift economy",
+    "Tokenization|nft|tokenisation",
+    "Account-based selling|account based marketing"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by editors. The words pricing, price, strategy and model are optional. Sales channels count because the question says price or sell. Jackpot Candle auction: https://en.wikipedia.org/wiki/Candle_auction and https://pepysdiary.com/diary/1662/09/03 . Value pricing and volume pricing are separate terms; exact entries win. EDGE_BAND warning accepted: the open list is long and many practitioner terms are too familiar for Dark Pool."
+}

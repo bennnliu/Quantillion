@@ -1,0 +1,1037 @@
+{
+  "id": "options-term",
+  "slot": 4,
+  "text": "Name a term from options trading.",
+  "label": "Options term",
+  "category": "Derivatives",
+  "scope": "Any word used in options trading: contract terms, Greeks, volatility, orders and strategies.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 110,
+  "strip": {
+    "prefix": [],
+    "suffix": ["option", "options", "options trading"]
+  },
+  "sources": [
+    "https://www.nasdaq.com/articles/the-master-list-of-options-trading-terminology-2021-04-12",
+    "https://www.optionseducation.org/referencelibrary/optionsglossary"
+  ],
+  "answers": [
+    {
+      "display": "Call",
+      "aliases": ["call option", "calls", "long call", "buy call", "buying calls"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Put",
+      "aliases": ["put option", "puts", "long put", "buy put", "buying puts"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Strike price",
+      "aliases": ["strike", "exercise price", "strikes"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Premium",
+      "aliases": ["option premium", "option price"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Expiration date",
+      "aliases": ["expiration", "expiry", "expiry date", "expire", "maturity", "expires", "exp", "expired", "expiring"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Delta",
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "Theta",
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "Gamma",
+      "aliases": ["gama"],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "In the money",
+      "aliases": ["itm", "in-the-money option"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Out of the money",
+      "aliases": ["otm", "out-of-the-money option"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Implied volatility",
+      "aliases": ["iv", "implied vol"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Vega",
+      "aliases": ["kappa"],
+      "tier": "crowded",
+      "noFuzzy": true
+    },
+    {
+      "display": "Rho",
+      "tier": "crowded"
+    },
+    {
+      "display": "Black-Scholes",
+      "aliases": ["black scholes model", "black scholes merton", "bsm", "black-scholes formula"],
+      "tier": "crowded"
+    },
+    {
+      "display": "IV crush",
+      "aliases": ["volatility crush", "vol crush", "implied volatility crush"],
+      "tier": "crowded"
+    },
+    {
+      "display": "0DTE",
+      "aliases": ["zero dte", "zero days to expiration", "0 dte", "odte", "zero day"],
+      "tier": "crowded"
+    },
+    {
+      "display": "At the money",
+      "aliases": ["atm", "on the money"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Exercise",
+      "aliases": ["exercising", "exercised", "exercise right", "exercise notice"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Assignment",
+      "aliases": ["assigned", "early assignment", "get assigned"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Volatility",
+      "aliases": ["vol"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Greeks",
+      "aliases": ["the greeks", "option greeks", "greek"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Straddle",
+      "aliases": ["long straddle", "short straddle"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Strangle",
+      "aliases": ["long strangle", "short strangle"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Covered call",
+      "aliases": ["cc", "buy write", "covered calls", "covered"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Protective put",
+      "aliases": ["married put"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cash-secured put",
+      "aliases": ["csp", "cash secured puts", "cash covered put"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Iron condor",
+      "aliases": ["condor", "ic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Butterfly",
+      "aliases": ["butterfly spread", "fly"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Iron butterfly",
+      "aliases": ["iron fly"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Collar",
+      "aliases": ["zero cost collar"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spread",
+      "aliases": ["option spread", "spreads", "options spread"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Credit spread",
+      "tier": "offindex"
+    },
+    {
+      "display": "Debit spread",
+      "tier": "offindex"
+    },
+    {
+      "display": "Vertical spread",
+      "aliases": ["vertical", "verticals"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Calendar spread",
+      "aliases": ["calendar", "time spread", "horizontal spread"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Naked option",
+      "aliases": ["naked", "uncovered", "uncovered option", "naked call", "naked put", "naked calls", "naked puts"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Underlying",
+      "aliases": [
+        "underlying asset",
+        "underlying stock",
+        "underlying security",
+        "shares",
+        "stocks",
+        "underlying shares"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Intrinsic value",
+      "aliases": ["intrinsic"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Extrinsic value",
+      "aliases": ["extrinsic", "time value", "time premium"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Time decay",
+      "aliases": ["theta decay", "decay", "time erosion"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Open interest",
+      "aliases": ["oi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Volume",
+      "aliases": ["options volume"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Contract",
+      "aliases": ["option contract", "contracts", "options contract"],
+      "tier": "offindex"
+    },
+    {
+      "display": "American option",
+      "aliases": ["american style", "american-style option", "us style", "american"],
+      "tier": "offindex"
+    },
+    {
+      "display": "European option",
+      "aliases": ["european style", "european-style option", "european"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bid-ask spread",
+      "aliases": ["bid ask", "bid-offer spread"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bid",
+      "aliases": ["bid price"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ask",
+      "aliases": ["ask price", "offer", "asking price"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Writer",
+      "aliases": ["option writer", "writing", "write", "option writing", "option seller", "seller", "writing options"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Holder",
+      "aliases": ["option holder", "option buyer", "buyer"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hedge",
+      "aliases": ["hedging"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Leverage",
+      "tier": "offindex",
+      "aliases": ["leveraged", "gearing"]
+    },
+    {
+      "display": "LEAPS",
+      "aliases": ["leap", "leaps options"],
+      "tier": "offindex"
+    },
+    {
+      "display": "VIX",
+      "aliases": ["cboe volatility index", "volatility index"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Option chain",
+      "aliases": ["options chain", "chain"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Wheel",
+      "aliases": ["the wheel", "wheel strategy"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Break-even",
+      "aliases": ["breakeven", "breakeven point", "break even price"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gamma squeeze",
+      "tier": "offindex"
+    },
+    {
+      "display": "Margin",
+      "aliases": ["margin requirement", "margin call"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Right",
+      "aliases": ["right but not obligation", "right not obligation"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Obligation",
+      "tier": "offindex"
+    },
+    {
+      "display": "Buy to open",
+      "aliases": ["bto"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sell to open",
+      "aliases": ["sto"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Buy to close",
+      "aliases": ["btc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sell to close",
+      "aliases": ["stc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Multiplier",
+      "aliases": ["contract multiplier", "contract size", "100 shares", "lot size", "lot", "lots"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Long",
+      "aliases": ["buy", "buying", "long position", "going long", "long option"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Short",
+      "aliases": ["sell", "selling", "short position", "going short", "short option"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Index option",
+      "aliases": ["index options"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stock option",
+      "aliases": ["equity option", "stock options", "equity options"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Max pain",
+      "aliases": ["maximum pain", "max pain theory"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rolling",
+      "aliases": [
+        "roll",
+        "rolled",
+        "roll over",
+        "rollover",
+        "rolling out",
+        "roll out",
+        "rolling an option",
+        "roll up",
+        "roll down"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Volatility smile",
+      "aliases": ["smile", "vol smile"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Liquidity",
+      "aliases": ["liquid", "illiquid"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Arbitrage",
+      "aliases": ["arb"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Derivative",
+      "aliases": ["derivatives", "financial instrument"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Spot price",
+      "aliases": ["spot", "stock price", "share price", "market price", "underlying price"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Profit",
+      "aliases": ["loss", "profit and loss", "p&l", "pnl"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Volatility skew",
+      "aliases": ["skew", "vol skew", "skewness"],
+      "tier": "edge"
+    },
+    {
+      "display": "Historical volatility",
+      "aliases": [
+        "hv",
+        "realized volatility",
+        "realised volatility",
+        "realized vol",
+        "realised vol",
+        "rv",
+        "statistical volatility"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Volatility surface",
+      "aliases": ["vol surface", "vol smile surface"],
+      "tier": "edge"
+    },
+    {
+      "display": "Days to expiration",
+      "aliases": ["dte", "days to expiry", "time to expiration", "time to expiry", "time to maturity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Put-call parity",
+      "aliases": ["put call parity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Put-call ratio",
+      "aliases": ["pcr", "put/call ratio", "p/c ratio"],
+      "tier": "edge"
+    },
+    {
+      "display": "IV rank",
+      "aliases": ["ivr", "implied volatility rank"],
+      "tier": "edge"
+    },
+    {
+      "display": "IV percentile",
+      "aliases": ["ivp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expected move",
+      "aliases": ["implied move"],
+      "tier": "edge"
+    },
+    {
+      "display": "Triple witching",
+      "aliases": ["witching", "witching hour", "quadruple witching", "quad witching", "triple witching hour"],
+      "tier": "edge"
+    },
+    {
+      "display": "Opex",
+      "aliases": ["options expiration", "expiration friday", "expiration day", "monthly expiration", "expiry day"],
+      "tier": "edge"
+    },
+    {
+      "display": "Weeklies",
+      "aliases": ["weekly", "weekly options", "weekly option"],
+      "tier": "edge"
+    },
+    {
+      "display": "Moneyness",
+      "tier": "edge"
+    },
+    {
+      "display": "Deep in the money",
+      "aliases": ["deep itm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Deep out of the money",
+      "aliases": ["far out of the money", "deep otm", "far otm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pin risk",
+      "aliases": ["pinning", "pinned", "pin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Diagonal spread",
+      "aliases": ["diagonal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ratio spread",
+      "aliases": ["ratio", "ratio call spread"],
+      "tier": "edge"
+    },
+    {
+      "display": "Backspread",
+      "aliases": ["ratio backspread"],
+      "tier": "edge"
+    },
+    {
+      "display": "Box spread",
+      "aliases": ["box"],
+      "tier": "edge"
+    },
+    {
+      "display": "Risk reversal",
+      "tier": "edge"
+    },
+    {
+      "display": "Broken wing butterfly",
+      "aliases": ["broken wing", "bwb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Poor man's covered call",
+      "aliases": ["pmcc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jade lizard",
+      "tier": "edge"
+    },
+    {
+      "display": "Bull call spread",
+      "aliases": ["call debit spread", "bull call", "call spread"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bear put spread",
+      "aliases": ["put debit spread", "bear put", "put spread"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bull put spread",
+      "aliases": ["put credit spread", "bull put"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bear call spread",
+      "aliases": ["call credit spread", "bear call"],
+      "tier": "edge"
+    },
+    {
+      "display": "Delta hedging",
+      "aliases": ["delta hedge", "dynamic hedging"],
+      "tier": "edge"
+    },
+    {
+      "display": "Delta neutral",
+      "aliases": ["delta-neutral"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gamma scalping",
+      "aliases": ["gamma scalp"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gamma exposure",
+      "aliases": ["gex", "dealer gamma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gamma risk",
+      "tier": "edge"
+    },
+    {
+      "display": "Vanna",
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Charm",
+      "aliases": ["delta decay", "delta bleed"],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Volga",
+      "aliases": ["vomma", "vega convexity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lambda",
+      "aliases": ["elasticity", "omega", "option elasticity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Early exercise",
+      "tier": "edge"
+    },
+    {
+      "display": "Automatic exercise",
+      "aliases": ["exercise by exception", "auto exercise", "auto-exercise"],
+      "tier": "edge"
+    },
+    {
+      "display": "Physical settlement",
+      "aliases": ["physical delivery", "physically settled"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cash settlement",
+      "aliases": ["cash settled", "cash-settled"],
+      "tier": "edge"
+    },
+    {
+      "display": "Settlement",
+      "aliases": ["settle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Options Clearing Corporation",
+      "aliases": ["occ", "clearing house", "clearinghouse"],
+      "tier": "edge"
+    },
+    {
+      "display": "CBOE",
+      "aliases": ["chicago board options exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market maker",
+      "aliases": ["mm", "market makers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mark price",
+      "aliases": ["mark", "mid", "mid price", "midpoint"],
+      "tier": "edge"
+    },
+    {
+      "display": "Binomial model",
+      "aliases": ["binomial", "binomial tree", "binomial option pricing model", "cox ross rubinstein"],
+      "tier": "edge"
+    },
+    {
+      "display": "Synthetic",
+      "aliases": ["synthetic position", "synthetic long", "synthetic stock", "synthetic short"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leg",
+      "aliases": ["legs", "legging", "legging in"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exotic option",
+      "aliases": ["exotic", "exotics"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bermudan option",
+      "aliases": ["bermudan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Asian option",
+      "aliases": ["asian style", "asian-style option", "average price option", "asian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Barrier option",
+      "aliases": ["barrier", "knock-in", "knock-out", "knock in", "knock out"],
+      "tier": "edge"
+    },
+    {
+      "display": "Binary option",
+      "aliases": ["binary", "digital option", "digital"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vanilla option",
+      "aliases": ["vanilla", "plain vanilla"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lookback option",
+      "aliases": ["lookback"],
+      "tier": "edge"
+    },
+    {
+      "display": "Futures option",
+      "aliases": ["options on futures", "futures options"],
+      "tier": "edge"
+    },
+    {
+      "display": "FX option",
+      "aliases": ["currency option", "foreign currency option", "fx"],
+      "tier": "edge"
+    },
+    {
+      "display": "Employee stock option",
+      "aliases": ["eso", "employee options", "employee stock options"],
+      "tier": "edge"
+    },
+    {
+      "display": "Warrant",
+      "aliases": ["warrants"],
+      "tier": "edge"
+    },
+    {
+      "display": "Probability of profit",
+      "aliases": ["pop"],
+      "tier": "edge"
+    },
+    {
+      "display": "Probability in the money",
+      "aliases": ["probability itm", "chance of finishing in the money"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tail risk",
+      "aliases": ["tail hedge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Max loss",
+      "aliases": ["maximum loss", "defined risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Max profit",
+      "aliases": ["maximum profit", "max gain"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pay-off diagram",
+      "aliases": ["payoff", "payoff diagram", "pay-off", "risk graph", "profit and loss diagram", "payoff graph"],
+      "tier": "edge"
+    },
+    {
+      "display": "Greek hedging",
+      "aliases": ["gamma hedging", "vega hedging", "gamma hedge"],
+      "tier": "edge"
+    },
+    {
+      "display": "Level 2 options",
+      "aliases": ["options level", "approval level", "trading level", "options approval"],
+      "tier": "edge"
+    },
+    {
+      "display": "Black model",
+      "aliases": ["black 76", "black-76"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unusual options activity",
+      "aliases": ["unusual activity", "uoa", "unusual volume"],
+      "tier": "edge"
+    },
+    {
+      "display": "Options flow",
+      "aliases": ["flow", "order flow"],
+      "tier": "edge"
+    },
+    {
+      "display": "Limit order",
+      "aliases": ["limit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Market order",
+      "tier": "edge"
+    },
+    {
+      "display": "Stop loss",
+      "aliases": ["stop order"],
+      "tier": "edge"
+    },
+    {
+      "display": "Called away",
+      "aliases": ["call away"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dividend risk",
+      "aliases": ["dividend", "ex-dividend risk", "ex-dividend date", "ex dividend"],
+      "tier": "edge"
+    },
+    {
+      "display": "Slippage",
+      "tier": "edge"
+    },
+    {
+      "display": "Beta",
+      "tier": "edge"
+    },
+    {
+      "display": "Underwater",
+      "aliases": ["underwater option"],
+      "tier": "edge"
+    },
+    {
+      "display": "Series",
+      "aliases": ["option series", "options series"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fair value",
+      "aliases": ["theoretical value", "theo"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bullish",
+      "aliases": ["bull"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bearish",
+      "aliases": ["bear"],
+      "tier": "edge"
+    },
+    {
+      "display": "Short put",
+      "aliases": ["sell put", "selling puts", "sell to open put", "put selling", "sell a put"],
+      "tier": "edge"
+    },
+    {
+      "display": "Short call",
+      "aliases": ["sell call", "selling calls", "call selling", "sell a call"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expire worthless",
+      "aliases": ["worthless", "expires worthless", "expired worthless"],
+      "tier": "edge"
+    },
+    {
+      "display": "Net credit",
+      "aliases": ["credit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Net debit",
+      "aliases": ["debit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Unlimited loss",
+      "aliases": ["unlimited risk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Standard deviation",
+      "aliases": ["sigma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Short squeeze",
+      "aliases": ["squeeze"],
+      "tier": "edge"
+    },
+    {
+      "display": "Position",
+      "aliases": ["open position"],
+      "tier": "edge"
+    },
+    {
+      "display": "Speculation",
+      "aliases": ["speculate", "speculator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Buying power",
+      "tier": "edge"
+    },
+    {
+      "display": "Collateral",
+      "aliases": ["collateralised", "collateralized"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quote",
+      "aliases": ["option quote"],
+      "tier": "edge"
+    },
+    {
+      "display": "Broker",
+      "aliases": ["brokerage"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exchange",
+      "aliases": ["options exchange"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cabinet trade",
+      "aliases": ["cab trade", "cab", "cabinet", "cabinet price", "cabinet order"],
+      "tier": "fattail",
+      "fact": "A nearly worthless option can be closed for a token price in a cabinet trade, once as little as $1 a contract."
+    }
+  ],
+  "tail": [
+    "Speed|dgammadspot",
+    "Color|colour|gamma decay",
+    "Zomma",
+    "Ultima",
+    "Veta",
+    "Vera|rhova",
+    "Epsilon|psi|dividend rho",
+    "Dual delta",
+    "Sticky strike",
+    "Sticky delta|sticky moneyness",
+    "Local volatility|local vol",
+    "Stochastic volatility|stoch vol|heston|heston model",
+    "Term structure|volatility term structure|vol term structure",
+    "Forward volatility|forward vol",
+    "Vol of vol|volatility of volatility|vvix",
+    "Volatility cone",
+    "Volatility risk premium|vrp|variance risk premium",
+    "Volatility arbitrage|vol arb",
+    "Dispersion|dispersion trade",
+    "Monte Carlo simulation|monte carlo",
+    "Position Greeks|portfolio greeks",
+    "Position delta|net delta|delta dollars|beta weighted delta|beta-weighted delta|beta weighting|dollar delta",
+    "Position limit|position limits|exercise limit",
+    "FLEX option|flex|flex options",
+    "Quarterly option|quarterlies|quarterly|quarterly options",
+    "Mini option|mini options|minis|mini",
+    "Class|option class|class of options",
+    "Style|option style|exercise style",
+    "Open outcry|pit|trading pit",
+    "Closing transaction|closing trade|closing purchase|closing sale|offsetting trade",
+    "Opening transaction|opening trade|opening purchase|opening sale",
+    "Adjusted option|adjusted options|contract adjustment|option adjustment|adjustment",
+    "Non-standard option|non standard option|non-standard",
+    "Penny increment|penny pilot|tick size|tick",
+    "Strike interval|strike width|strike increment|width|spread width",
+    "Wasting asset",
+    "Parity",
+    "Reversal|reverse conversion",
+    "Conversion",
+    "Jelly roll",
+    "Strap",
+    "Strip",
+    "Guts",
+    "Christmas tree|christmas tree spread",
+    "Seagull",
+    "Ladder|call ladder|put ladder",
+    "Double diagonal",
+    "Double calendar",
+    "Big lizard",
+    "Fence",
+    "Covered put",
+    "Ratio write|ratio writing",
+    "Overwriting|call overwriting|overwrite",
+    "Portfolio margin|span margin|portfolio margining",
+    "Maintenance margin",
+    "Initial margin",
+    "Regulation T|reg t|reg t margin",
+    "Assignment risk",
+    "Expiration cycle|expiration calendar|option cycle|expiry cycle|expiration month",
+    "Last trading day",
+    "Notional value|notional",
+    "Dealer hedging|dealer positioning",
+    "Call wall|gamma wall",
+    "Put wall",
+    "Gamma flip|zero gamma",
+    "Risk-neutral probability|risk neutral|risk neutral measure",
+    "Risk-free rate|risk free interest rate|interest rate",
+    "d1|d2|n d1|n d2",
+    "Volatility drag",
+    "Option pricing model|option pricing|pricing model",
+    "Trinomial tree|trinomial|trinomial model",
+    "Compound option|compound|option on an option",
+    "Chooser option|chooser|as you like it option",
+    "Cliquet|cliquet option|ratchet option",
+    "Rainbow option|rainbow|basket option|basket",
+    "Quanto|quanto option",
+    "Swaption|swaptions",
+    "Real option|real options",
+    "OTC option|otc|over the counter|over-the-counter option",
+    "Good till cancelled|gtc|good til cancelled",
+    "Stock replacement",
+    "Combo|combination|combination order|combo order|multi-leg order|multi-leg|complex order",
+    "Lottery ticket|lotto|lottos|lotto option|teenie|lottery",
+    "Theta gang|thetagang",
+    "Return if called|if-called return",
+    "Cost basis",
+    "Long gamma",
+    "Short gamma|negative gamma",
+    "Long vega|long volatility|long vol",
+    "Short vega|short volatility|short vol",
+    "Long theta|positive theta",
+    "Skew index|cboe skew index",
+    "Reverse iron condor",
+    "Fill|fill price|filled",
+    "Last price|last traded price",
+    "Ticker|option symbol|symbol",
+    "Geometric Brownian motion|gbm|brownian motion",
+    "Itô's lemma|ito's lemma|ito",
+    "Hard to borrow|htb",
+    "Portfolio insurance|insurance",
+    "Contango",
+    "Backwardation",
+    "Zebra",
+    "Wings|wing",
+    "Body",
+    "Delta one",
+    "SPX|spx options",
+    "Hedge ratio",
+    "Short interest",
+    "Settlement price",
+    "Clearing|clearing member",
+    "Forward price|forward"
+  ],
+  "ambiguous": [],
+  "notes": "Ranked by presence in the Nasdaq and OIC glossaries. A call and a put, and the money states, are separate answers because each is a term of its own; long and short versions share the entry. Fat tail sources: https://toslc.thinkorswim.com/center/Glossary/C and https://futures.stonex.com/futures-trading-glossary Near neighbours in the check are all real, separate names. The Edge tier may run slightly over its band because plain words stay out of the Dark Pool."
+}

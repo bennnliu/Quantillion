@@ -1,0 +1,1129 @@
+{
+  "id": "ai-model",
+  "slot": 6,
+  "text": "Name an AI model or chatbot.",
+  "label": "AI model or chatbot",
+  "category": "Code",
+  "scope": "Chatbots, voice assistants and AI models of any kind; versions of one family count once.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 130,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "ai",
+      "model",
+      "chatbot",
+      "bot",
+      "chat",
+      "1",
+      "1.0",
+      "1.5",
+      "2",
+      "2.0",
+      "2.1",
+      "2.2",
+      "2.5",
+      "2.6",
+      "3",
+      "3.0",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.5",
+      "3.6",
+      "3.7",
+      "4",
+      "4.1",
+      "4.3",
+      "4.5",
+      "4.6",
+      "4.7",
+      "5",
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.6",
+      "6",
+      "pro",
+      "flash",
+      "mini",
+      "turbo",
+      "max",
+      "plus",
+      "lite",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6",
+      "v7"
+    ]
+  },
+  "sources": [
+    "https://thursdai.news/releases/2026-11",
+    "https://www.rfc-editor.org/rfc/rfc439",
+    "https://en.wikipedia.org/wiki/PARRY"
+  ],
+  "answers": [
+    {
+      "display": "ChatGPT",
+      "aliases": [
+        "chat gpt",
+        "chatgbt",
+        "chat gbt",
+        "openai chatgpt",
+        "chatgpt plus",
+        "chatgpt agent",
+        "chat gpt 4",
+        "chatgpt 4",
+        "chatgpt 5",
+        "chat gpt 5",
+        "chatgpt 3.5"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Claude",
+      "aliases": [
+        "claude opus",
+        "claude sonnet",
+        "claude haiku",
+        "claude fable",
+        "claude mythos",
+        "opus",
+        "sonnet",
+        "haiku",
+        "fable",
+        "mythos",
+        "anthropic claude",
+        "claude code",
+        "claude cowork",
+        "claude instant",
+        "claude 3 opus",
+        "claude 3 sonnet",
+        "claude 3 haiku",
+        "claude 3.5 sonnet",
+        "claude 3.5 haiku",
+        "claude 3.7 sonnet",
+        "claude 4 opus",
+        "claude 4 sonnet",
+        "claude 4.5 sonnet",
+        "claude 4.5 opus",
+        "claude 4.6 opus",
+        "claude 4.6 sonnet"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Gemini",
+      "aliases": [
+        "google gemini",
+        "gemini 4",
+        "gemini 3",
+        "gemini pro",
+        "gemini flash",
+        "gemini 1.5",
+        "gemini 2",
+        "gemini 2.0",
+        "gemini 2.5",
+        "gemini 3.5",
+        "gemini ultra",
+        "gemini nano",
+        "gemini 3.1",
+        "gemini advanced",
+        "gemini live",
+        "google ai mode",
+        "ai mode",
+        "gemini omni",
+        "gemini 2.5 pro",
+        "gemini 2.5 flash",
+        "gemini 3 pro",
+        "gemini 3 flash"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Microsoft Copilot",
+      "aliases": ["copilot", "co pilot", "bing chat", "bing ai", "sydney"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Grok",
+      "aliases": [
+        "xai grok",
+        "grok 2",
+        "grok 3",
+        "grok 4",
+        "grok 5",
+        "grok 1",
+        "grok 1.5",
+        "grok 4.1",
+        "grok 4.20",
+        "grok 4.3",
+        "grok 3 mini",
+        "grok 4 fast",
+        "grok imagine"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "DeepSeek",
+      "aliases": [
+        "deep seek",
+        "deepseek r1",
+        "deepseek v3",
+        "r1",
+        "deepseek v2",
+        "deepseek v3.1",
+        "deepseek v3.2",
+        "deepseek v4",
+        "deepseek coder",
+        "deepseek chat"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Llama",
+      "aliases": [
+        "llama 2",
+        "llama 3",
+        "llama 4",
+        "meta llama",
+        "llama 3.1",
+        "llama 1",
+        "llama 3.2",
+        "llama 3.3",
+        "llama 4 maverick",
+        "llama 4 scout",
+        "llama maverick",
+        "llama scout",
+        "maverick",
+        "scout",
+        "llama guard"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Siri",
+      "tier": "consensus"
+    },
+    {
+      "display": "Perplexity",
+      "aliases": ["perplexity ai"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Alexa",
+      "aliases": ["amazon alexa", "alexa plus"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Meta AI",
+      "tier": "crowded"
+    },
+    {
+      "display": "Midjourney",
+      "aliases": ["mid journey", "midjourney v6", "midjourney v7"],
+      "tier": "crowded"
+    },
+    {
+      "display": "DALL-E",
+      "aliases": ["dall e 2", "dall e 3"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Mistral",
+      "aliases": [
+        "mistral large",
+        "mistral 7b",
+        "mistral ai",
+        "mistral small",
+        "mistral medium",
+        "mistral nemo",
+        "mistral large 2",
+        "mistral large 3",
+        "mistral 3"
+      ],
+      "tier": "crowded"
+    },
+    {
+      "display": "GPT",
+      "aliases": [
+        "generative pre trained transformer",
+        "openai gpt",
+        "gpt 1",
+        "gpt 2",
+        "gpt 3",
+        "gpt 3.5",
+        "gpt 3.5 turbo",
+        "gpt 4",
+        "gpt 4 turbo",
+        "gpt 4 vision",
+        "gpt 4v",
+        "gpt 4o",
+        "gpt 4o mini",
+        "gpt 4.1",
+        "gpt 4.1 mini",
+        "gpt 4.5",
+        "gpt 5",
+        "gpt 5 mini",
+        "gpt 5 pro",
+        "gpt 5.1",
+        "gpt 5.2",
+        "gpt 5.3",
+        "gpt 5.4",
+        "gpt 5.5",
+        "gpt 5.6",
+        "gpt 6",
+        "gpt 6.2"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Stable Diffusion",
+      "aliases": [
+        "stablediffusion",
+        "sdxl",
+        "stable diffusion 3",
+        "stable diffusion 3.5",
+        "stable diffusion 1.5",
+        "stable diffusion xl",
+        "sd 1.5",
+        "sd3",
+        "sdxl turbo"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sora",
+      "aliases": ["sora 2"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bard",
+      "aliases": ["google bard"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Character.AI",
+      "aliases": ["character ai", "c.ai", "cai"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Qwen",
+      "aliases": [
+        "qwen3",
+        "qwen4",
+        "tongyi qianwen",
+        "qwen coder",
+        "qwen 2",
+        "qwen 2.5",
+        "qwen 3",
+        "qwen 3.5",
+        "qwen max",
+        "qwq"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Kimi",
+      "aliases": ["kimi k2", "kimi k3", "kimi k1.5", "kimi k2.5", "kimi k2.6"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Le Chat",
+      "aliases": ["lechat"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Google Assistant",
+      "aliases": ["hey google"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GitHub Copilot",
+      "tier": "offindex"
+    },
+    {
+      "display": "Cleverbot",
+      "aliases": ["clever bot"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ELIZA",
+      "tier": "offindex"
+    },
+    {
+      "display": "BERT",
+      "tier": "offindex"
+    },
+    {
+      "display": "Veo",
+      "aliases": ["veo 3", "veo 2", "veo 3.1"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Nano Banana",
+      "aliases": ["nanobanana", "gemini flash image"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gemma",
+      "aliases": ["google gemma", "gemma 2", "gemma 3", "gemma 4", "gemma 3n"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Cortana",
+      "tier": "offindex"
+    },
+    {
+      "display": "AlphaGo",
+      "tier": "offindex"
+    },
+    {
+      "display": "AlphaFold",
+      "tier": "offindex"
+    },
+    {
+      "display": "Replika",
+      "tier": "offindex"
+    },
+    {
+      "display": "Snapchat My AI",
+      "aliases": ["my ai", "snapchat ai"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Whisper",
+      "tier": "offindex"
+    },
+    {
+      "display": "Suno",
+      "aliases": ["suno v4", "suno v5"],
+      "tier": "offindex"
+    },
+    {
+      "display": "ElevenLabs",
+      "aliases": ["eleven labs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IBM Watson",
+      "aliases": ["watson"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Deep Blue",
+      "tier": "offindex"
+    },
+    {
+      "display": "Runway",
+      "aliases": ["runway gen 3", "gen 3", "runwayml", "runway gen 4", "runway gen 2", "gen 2", "gen 4"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Codex",
+      "aliases": ["openai codex", "gpt 5 codex", "gpt 5.3 codex"],
+      "tier": "edge"
+    },
+    {
+      "display": "o1",
+      "aliases": [
+        "openai o1",
+        "o1 preview",
+        "o3",
+        "openai o3",
+        "o3 mini",
+        "o4 mini",
+        "o4",
+        "openai o4 mini",
+        "o series"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "LaMDA",
+      "tier": "edge"
+    },
+    {
+      "display": "PaLM",
+      "aliases": ["palm 2"],
+      "tier": "edge"
+    },
+    {
+      "display": "Imagen",
+      "aliases": ["imagen 3", "imagen 4"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flux",
+      "aliases": ["flux.1", "flux 1", "flux 2", "flux.2", "flux kontext"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kling",
+      "aliases": ["kling ai", "kling 2", "kling 2.0", "kling 3"],
+      "tier": "edge"
+    },
+    {
+      "display": "Udio",
+      "tier": "edge"
+    },
+    {
+      "display": "Poe",
+      "tier": "edge"
+    },
+    {
+      "display": "Pi",
+      "aliases": ["inflection pi"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jasper",
+      "tier": "edge"
+    },
+    {
+      "display": "Tay",
+      "aliases": ["microsoft tay"],
+      "tier": "edge"
+    },
+    {
+      "display": "Bixby",
+      "aliases": ["samsung bixby"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ernie",
+      "aliases": ["ernie bot", "wenxin yiyan", "ernie 4.5", "ernie 5"],
+      "tier": "edge"
+    },
+    {
+      "display": "Doubao",
+      "aliases": ["dola"],
+      "tier": "edge"
+    },
+    {
+      "display": "GLM",
+      "aliases": ["chatglm", "z.ai", "zai", "glm 4", "glm 4.5", "glm 4.6", "glm 5"],
+      "tier": "edge"
+    },
+    {
+      "display": "MiniMax",
+      "aliases": ["minimax m1", "minimax m2", "minimax m2.5"],
+      "tier": "edge"
+    },
+    {
+      "display": "Command R",
+      "aliases": ["cohere command", "command", "command a", "command r plus", "command r+", "command r7b"],
+      "tier": "edge"
+    },
+    {
+      "display": "Phi",
+      "aliases": ["phi 3", "phi 4", "microsoft phi", "phi 2", "phi 3.5"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nemotron",
+      "aliases": ["nvidia nemotron"],
+      "tier": "edge"
+    },
+    {
+      "display": "Manus",
+      "tier": "edge"
+    },
+    {
+      "display": "Devin",
+      "tier": "edge"
+    },
+    {
+      "display": "Cursor Composer",
+      "aliases": ["composer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ideogram",
+      "tier": "edge"
+    },
+    {
+      "display": "Firefly",
+      "aliases": ["adobe firefly"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gopher",
+      "tier": "edge"
+    },
+    {
+      "display": "Chinchilla",
+      "tier": "edge"
+    },
+    {
+      "display": "BLOOM",
+      "tier": "edge"
+    },
+    {
+      "display": "Falcon",
+      "aliases": ["falcon 40b", "falcon 180b"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vicuna",
+      "tier": "edge"
+    },
+    {
+      "display": "Alpaca",
+      "tier": "edge"
+    },
+    {
+      "display": "T5",
+      "aliases": ["flan t5", "flan"],
+      "tier": "edge"
+    },
+    {
+      "display": "CLIP",
+      "tier": "edge"
+    },
+    {
+      "display": "Titan",
+      "aliases": ["amazon titan"],
+      "tier": "edge"
+    },
+    {
+      "display": "Nova",
+      "aliases": ["amazon nova", "nova pro"],
+      "tier": "edge"
+    },
+    {
+      "display": "Apple Intelligence",
+      "tier": "edge"
+    },
+    {
+      "display": "YandexGPT",
+      "aliases": ["alisa", "yandex alice"],
+      "tier": "edge"
+    },
+    {
+      "display": "GigaChat",
+      "tier": "edge"
+    },
+    {
+      "display": "Hunyuan",
+      "aliases": ["hy3", "hy4", "hunyuan video"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yuanbao",
+      "aliases": ["tencent yuanbao"],
+      "tier": "edge"
+    },
+    {
+      "display": "You.com",
+      "aliases": ["youchat", "you chat"],
+      "tier": "edge"
+    },
+    {
+      "display": "NotebookLM",
+      "aliases": ["notebook lm"],
+      "tier": "edge"
+    },
+    {
+      "display": "AlphaZero",
+      "tier": "edge"
+    },
+    {
+      "display": "MuZero",
+      "tier": "edge"
+    },
+    {
+      "display": "Mixtral",
+      "tier": "edge"
+    },
+    {
+      "display": "gpt-oss",
+      "aliases": ["gpt oss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Seedance",
+      "tier": "edge"
+    },
+    {
+      "display": "Hailuo",
+      "aliases": ["hailuo ai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sarvam",
+      "aliases": ["sarvam ai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stockfish",
+      "tier": "edge"
+    },
+    {
+      "display": "Pluribus",
+      "tier": "edge"
+    },
+    {
+      "display": "SmarterChild",
+      "aliases": ["smarter child"],
+      "tier": "edge"
+    },
+    {
+      "display": "Pika",
+      "tier": "edge"
+    },
+    {
+      "display": "Synthesia",
+      "tier": "edge"
+    },
+    {
+      "display": "YOLO",
+      "tier": "edge"
+    },
+    {
+      "display": "StyleGAN",
+      "tier": "edge"
+    },
+    {
+      "display": "Segment Anything",
+      "aliases": ["sam"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harvey",
+      "tier": "edge"
+    },
+    {
+      "display": "Lyria",
+      "tier": "edge"
+    },
+    {
+      "display": "Genie",
+      "aliases": ["genie 3", "genie 2"],
+      "tier": "edge"
+    },
+    {
+      "display": "OpenAI Five",
+      "tier": "edge"
+    },
+    {
+      "display": "Leela Chess Zero",
+      "aliases": ["leela", "lc0"],
+      "tier": "edge"
+    },
+    {
+      "display": "AlphaStar",
+      "tier": "edge"
+    },
+    {
+      "display": "Gato",
+      "tier": "edge"
+    },
+    {
+      "display": "AlexNet",
+      "tier": "edge"
+    },
+    {
+      "display": "ResNet",
+      "tier": "edge"
+    },
+    {
+      "display": "Galactica",
+      "tier": "edge"
+    },
+    {
+      "display": "Granite",
+      "aliases": ["ibm granite", "granite 3", "granite 4"],
+      "tier": "edge"
+    },
+    {
+      "display": "OLMo",
+      "tier": "edge"
+    },
+    {
+      "display": "GPT Image",
+      "aliases": ["chatgpt images"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sonar",
+      "aliases": ["perplexity sonar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazon Q",
+      "tier": "edge"
+    },
+    {
+      "display": "Rufus",
+      "aliases": ["amazon rufus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Operator",
+      "tier": "edge"
+    },
+    {
+      "display": "Craiyon",
+      "aliases": ["dall e mini"],
+      "tier": "edge"
+    },
+    {
+      "display": "AlphaCode",
+      "tier": "edge"
+    },
+    {
+      "display": "Wan",
+      "aliases": ["wan 2", "wan 2.1", "wan 2.2", "wan 2.5"],
+      "tier": "edge"
+    },
+    {
+      "display": "Codestral",
+      "tier": "edge"
+    },
+    {
+      "display": "BloombergGPT",
+      "aliases": ["bloomberg gpt"],
+      "tier": "edge"
+    },
+    {
+      "display": "Leonardo",
+      "aliases": ["leonardo ai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Luma Dream Machine",
+      "aliases": ["dream machine", "luma"],
+      "tier": "edge"
+    },
+    {
+      "display": "Word2vec",
+      "tier": "edge"
+    },
+    {
+      "display": "Eugene Goostman",
+      "tier": "edge"
+    },
+    {
+      "display": "Vision Transformer",
+      "aliases": ["vit"],
+      "tier": "edge"
+    },
+    {
+      "display": "HeyGen",
+      "tier": "edge"
+    },
+    {
+      "display": "Muse Spark",
+      "aliases": ["muse"],
+      "tier": "edge"
+    },
+    {
+      "display": "NovelAI",
+      "aliases": ["novel ai"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cursor",
+      "tier": "edge"
+    },
+    {
+      "display": "Grammarly",
+      "tier": "edge"
+    },
+    {
+      "display": "Google Now",
+      "tier": "edge"
+    },
+    {
+      "display": "AutoGPT",
+      "aliases": ["auto gpt"],
+      "tier": "edge"
+    },
+    {
+      "display": "OpenClaw",
+      "aliases": ["clawdbot", "moltbot"],
+      "tier": "edge"
+    },
+    {
+      "display": "DeepL",
+      "tier": "edge"
+    },
+    {
+      "display": "Neuro-sama",
+      "aliases": ["neuro"],
+      "tier": "edge"
+    },
+    {
+      "display": "AI Dungeon",
+      "tier": "edge"
+    },
+    {
+      "display": "Notion AI",
+      "tier": "edge"
+    },
+    {
+      "display": "Comet",
+      "aliases": ["perplexity comet"],
+      "tier": "edge"
+    },
+    {
+      "display": "PARRY",
+      "tier": "fattail",
+      "fact": "This 1972 program played a paranoid patient and chatted over the ARPANET with a robot therapist."
+    }
+  ],
+  "tail": [
+    "OpenChat",
+    "ALBERT",
+    "RoBERTa",
+    "DistilBERT",
+    "XLNet",
+    "ELECTRA",
+    "DeBERTa",
+    "ELMo",
+    "GPT-Neo|gpt neo|gpt neox",
+    "GPT-J|gpt j",
+    "Pythia",
+    "OPT",
+    "Megatron|megatron lm|megatron turing nlg",
+    "Jurassic|jurassic 1|ai21 jurassic",
+    "Jamba",
+    "Yi|01.ai yi",
+    "Baichuan",
+    "InternLM",
+    "SenseChat",
+    "Pangu|huawei pangu|pangu weather",
+    "Spark|iflytek spark|xinghuo",
+    "Step|stepfun",
+    "Ling|inclusionai ling",
+    "MiMo|xiaomi mimo",
+    "Solar|upstage solar",
+    "HyperCLOVA|hyperclova x|clova x",
+    "Exaone|lg exaone",
+    "Tülu|tulu",
+    "Molmo",
+    "StarCoder|star coder",
+    "Code Llama|codellama",
+    "Devstral",
+    "Magistral",
+    "Pixtral",
+    "Voxtral",
+    "Ministral",
+    "DBRX",
+    "Arctic|snowflake arctic",
+    "Hermes|nous hermes",
+    "Orca",
+    "WizardLM|wizard lm",
+    "Koala",
+    "Dolly",
+    "MPT|mosaicml mpt",
+    "StableLM|stable lm",
+    "Zephyr",
+    "TinyLlama|tiny llama",
+    "Mamba",
+    "RWKV",
+    "LFM|liquid lfm",
+    "Inflection",
+    "Aya",
+    "Reka|reka core",
+    "Inkling",
+    "Trinity|arcee trinity",
+    "MAI|microsoft mai",
+    "Meena",
+    "BlenderBot|blender bot",
+    "Sparrow",
+    "Flamingo",
+    "AlphaGeometry",
+    "AlphaProof",
+    "AlphaEvolve",
+    "Libratus",
+    "KataGo",
+    "TD-Gammon",
+    "Watsonx",
+    "Mitsuku|kuki",
+    "A.L.I.C.E.|alice|alicebot",
+    "Jabberwacky",
+    "Racter",
+    "Xiaoice",
+    "SimSimi|sim simi",
+    "Woebot",
+    "Wysa",
+    "Ada",
+    "Fin|intercom fin",
+    "Einstein|salesforce einstein",
+    "Breeze",
+    "ChatSonic|chat sonic",
+    "Writesonic",
+    "HuggingChat|hugging chat",
+    "Kindroid",
+    "Chai",
+    "Nomi",
+    "Talkie",
+    "Janitor AI",
+    "Crushon",
+    "Genspark",
+    "Aria|opera aria",
+    "Brave Leo|leo",
+    "Duck.ai|duckduckgo ai chat|duck ai",
+    "Andi",
+    "Phind",
+    "Consensus",
+    "Elicit",
+    "Ray",
+    "OmniHuman",
+    "Vidu",
+    "LTX",
+    "CogVideo|cogvideox",
+    "Mochi",
+    "Seedream",
+    "Recraft",
+    "NightCafe|night cafe",
+    "DreamStudio",
+    "Parti",
+    "Aurora",
+    "BigGAN",
+    "MusicLM",
+    "MusicGen",
+    "Jukebox",
+    "Stable Audio",
+    "Riffusion",
+    "AIVA",
+    "VALL-E",
+    "WaveNet",
+    "Tacotron",
+    "DINO|dinov2",
+    "VGG",
+    "Inception",
+    "EfficientNet",
+    "GraphCast",
+    "GenCast",
+    "Aardvark",
+    "ESMFold|esm",
+    "RoseTTAFold|rosetta fold",
+    "Med-PaLM",
+    "BioGPT",
+    "FinGPT",
+    "Minerva",
+    "Lumo",
+    "Celia",
+    "Clova",
+    "AliGenie|tmall genie",
+    "XiaoAi|xiao ai",
+    "Mycroft",
+    "Viv",
+    "Facebook M",
+    "Windsurf SWE-1|windsurf|swe-1",
+    "Dr. Sbaitso|sbaitso",
+    "SHRDLU",
+    "MYCIN",
+    "Perceptron",
+    "Erica",
+    "Eno",
+    "Cleo",
+    "Khanmigo",
+    "QuillBot",
+    "Otter",
+    "Sophia",
+    "AlphaChip",
+    "AlphaTensor",
+    "AlphaMissense",
+    "AlphaDev",
+    "AlphaQubit",
+    "AlphaGenome",
+    "FunSearch",
+    "GNoME",
+    "Chameleon",
+    "LLaVA",
+    "Kosmos",
+    "Florence",
+    "Emu",
+    "Make-A-Video",
+    "Movie Gen",
+    "Voicebox",
+    "SeamlessM4T|seamless",
+    "Bark",
+    "Tortoise|tortoise tts",
+    "Kokoro",
+    "Parakeet",
+    "Guanaco",
+    "SmolLM",
+    "Cerebras-GPT",
+    "Switch Transformer",
+    "GLaM",
+    "T0",
+    "UL2",
+    "BART",
+    "PEGASUS",
+    "Longformer",
+    "BigBird",
+    "Swin Transformer|swin",
+    "MobileNet",
+    "DenseNet",
+    "LeNet",
+    "U-Net",
+    "R-CNN|faster r-cnn|mask r-cnn",
+    "CycleGAN",
+    "Pix2Pix",
+    "VQGAN",
+    "DeepDream",
+    "Project Astra|astra",
+    "Project Mariner|mariner",
+    "Jules",
+    "ChatGPT Atlas|atlas",
+    "BabyAGI",
+    "Ani",
+    "Norman",
+    "Deep Thought",
+    "Chinook",
+    "Gemini Robotics",
+    "Evo|evo 2",
+    "Chai-1",
+    "Boltz|boltz-2",
+    "OpenFold",
+    "Zo",
+    "Rinna",
+    "Lee Luda|luda|iruda",
+    "S Voice",
+    "Monica",
+    "Tabnine",
+    "Kiro",
+    "CodeWhisperer|amazon codewhisperer",
+    "Replit Agent|ghostwriter",
+    "v0",
+    "Jais",
+    "K2 Think",
+    "Allam",
+    "Krutrim",
+    "Mercury",
+    "OpenELM",
+    "Stable Video Diffusion|svd",
+    "Stable Cascade",
+    "DeepFloyd IF|deepfloyd",
+    "Kandinsky",
+    "PixArt",
+    "Z-Image",
+    "HiDream",
+    "Playground v2|playground",
+    "Reve",
+    "Krea",
+    "Jimeng|dreamina",
+    "Speechify",
+    "Murf",
+    "Chirp",
+    "TimesFM",
+    "TimeGPT",
+    "Chronos",
+    "Moirai",
+    "FourCastNet",
+    "NeuralGCM",
+    "AIFS"
+  ],
+  "ambiguous": [],
+  "notes": "Look-alike names are real, separate models. Ranked by editors' judgement, built from knowledge; recent releases checked against a November 2026 release list. Version numbers are aliases of the family. Jackpot sources: https://www.rfc-editor.org/rfc/rfc439 and https://en.wikipedia.org/wiki/PARRY Research networks such as AlexNet and assistants inside products count as well. GPT-1 and GPT-2 are aliases of GPT, o3 and o4-mini of o1. Common version numbers and size words (pro, mini, flash) are optional endings, so every version of a family counts."
+}

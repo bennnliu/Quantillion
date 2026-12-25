@@ -1,0 +1,781 @@
+{
+  "id": "computer-part",
+  "slot": 6,
+  "text": "Name a part of a computer or an accessory for it.",
+  "label": "Computer part",
+  "category": "Tech",
+  "scope": "Hardware inside or plugged into a computer, old or new. Software and brands do not count.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 110,
+  "strip": {
+    "prefix": ["computer", "pc", "a"],
+    "suffix": []
+  },
+  "sources": [
+    "https://www.tnmoc.org/notes-from-the-museum/2020/3/31/delay-line-storage-in-edsac-pick-your-poison",
+    "https://www.theregister.com/2013/06/28/wilkes_centenary_mercury_memory/",
+    "https://www.thinkbrg.com/insights/publications/nervous-system-alan-turings-gin-memory/"
+  ],
+  "answers": [
+    {
+      "display": "Keyboard",
+      "tier": "consensus",
+      "aliases": ["mechanical keyboard", "wireless keyboard", "gaming keyboard"]
+    },
+    {
+      "display": "Mouse",
+      "tier": "consensus",
+      "aliases": ["computer mouse", "mice", "wireless mouse", "gaming mouse"]
+    },
+    {
+      "display": "Monitor",
+      "tier": "consensus",
+      "aliases": [
+        "screen",
+        "display",
+        "computer screen",
+        "lcd",
+        "lcd screen",
+        "led monitor",
+        "oled",
+        "second monitor",
+        "screens",
+        "lcd monitor",
+        "flat screen"
+      ]
+    },
+    {
+      "display": "CPU",
+      "tier": "consensus",
+      "aliases": ["processor", "central processing unit", "microprocessor", "cpu chip", "intel cpu"]
+    },
+    {
+      "display": "RAM",
+      "tier": "consensus",
+      "aliases": ["memory", "ram stick", "random access memory", "ddr4", "ddr5", "ddr", "dram", "sdram", "main memory"]
+    },
+    {
+      "display": "Motherboard",
+      "tier": "consensus",
+      "aliases": ["mother board", "mainboard", "main board", "logic board", "system board", "mobo"]
+    },
+    {
+      "display": "Hard drive",
+      "tier": "consensus",
+      "aliases": ["hdd", "hard disk", "hard disk drive", "hard disc", "hard drives", "internal hard drive"]
+    },
+    {
+      "display": "Graphics card",
+      "tier": "crowded",
+      "aliases": [
+        "gpu",
+        "video card",
+        "graphics processing unit",
+        "graphics",
+        "vga card",
+        "graphic card",
+        "gfx card",
+        "gpu card"
+      ]
+    },
+    {
+      "display": "SSD",
+      "tier": "crowded",
+      "aliases": ["solid state drive", "solid state disk"]
+    },
+    {
+      "display": "Speakers",
+      "tier": "crowded",
+      "aliases": ["speaker", "external speakers"]
+    },
+    {
+      "display": "Webcam",
+      "tier": "crowded",
+      "aliases": ["web cam", "camera", "web camera"]
+    },
+    {
+      "display": "Printer",
+      "tier": "offindex",
+      "aliases": ["inkjet printer", "laser printer", "all in one printer", "printers"]
+    },
+    {
+      "display": "Headphones",
+      "tier": "offindex",
+      "aliases": ["headphone", "earphones", "earbuds"]
+    },
+    {
+      "display": "Headset",
+      "tier": "offindex",
+      "aliases": []
+    },
+    {
+      "display": "Microphone",
+      "tier": "offindex",
+      "aliases": ["mic", "mike"]
+    },
+    {
+      "display": "Power supply",
+      "tier": "offindex",
+      "aliases": ["psu", "power supply unit", "power pack"]
+    },
+    {
+      "display": "Fan",
+      "tier": "offindex",
+      "aliases": ["cooling fan", "case fan", "cpu fan", "cooling", "cooling fans", "fans"]
+    },
+    {
+      "display": "Case",
+      "tier": "offindex",
+      "aliases": [
+        "tower",
+        "chassis",
+        "computer case",
+        "system unit",
+        "cpu case",
+        "pc case",
+        "computer tower",
+        "pc tower",
+        "case panel",
+        "casing"
+      ]
+    },
+    {
+      "display": "USB drive",
+      "tier": "offindex",
+      "aliases": ["usb stick", "flash drive", "memory stick", "thumb drive", "pen drive", "usb flash drive", "pendrive"]
+    },
+    {
+      "display": "Mouse pad",
+      "tier": "offindex",
+      "aliases": ["mousemat", "mouse mat", "mousepad"]
+    },
+    {
+      "display": "Scanner",
+      "tier": "offindex",
+      "aliases": ["flatbed scanner"]
+    },
+    {
+      "display": "Sound card",
+      "tier": "offindex",
+      "aliases": ["audio card"]
+    },
+    {
+      "display": "Modem",
+      "tier": "offindex",
+      "aliases": ["dial-up modem"]
+    },
+    {
+      "display": "Router",
+      "tier": "offindex",
+      "aliases": ["wifi router", "internet router"]
+    },
+    {
+      "display": "Network card",
+      "tier": "offindex",
+      "aliases": ["nic", "network interface card", "ethernet card", "lan card", "network adapter"]
+    },
+    {
+      "display": "Optical drive",
+      "tier": "offindex",
+      "aliases": [
+        "cd drive",
+        "dvd drive",
+        "cd rom",
+        "cd rom drive",
+        "disc drive",
+        "disk drive",
+        "blu-ray drive",
+        "cd burner",
+        "dvd rom"
+      ]
+    },
+    {
+      "display": "Floppy drive",
+      "tier": "offindex",
+      "aliases": ["floppy disk drive"]
+    },
+    {
+      "display": "Floppy disk",
+      "tier": "offindex",
+      "aliases": ["floppy", "diskette"]
+    },
+    {
+      "display": "Trackpad",
+      "tier": "offindex",
+      "aliases": ["touchpad", "track pad", "touch pad"]
+    },
+    {
+      "display": "Battery",
+      "tier": "offindex",
+      "aliases": ["laptop battery"]
+    },
+    {
+      "display": "Charger",
+      "tier": "offindex",
+      "aliases": ["power adapter", "ac adapter", "power brick", "laptop charger"]
+    },
+    {
+      "display": "USB port",
+      "tier": "offindex",
+      "aliases": ["usb socket"]
+    },
+    {
+      "display": "Cable",
+      "tier": "offindex",
+      "aliases": ["cables", "wire", "cord"]
+    },
+    {
+      "display": "HDMI cable",
+      "tier": "offindex",
+      "aliases": ["hdmi", "hdmi port"]
+    },
+    {
+      "display": "Heatsink",
+      "tier": "offindex",
+      "aliases": ["heat sink"]
+    },
+    {
+      "display": "Joystick",
+      "tier": "offindex",
+      "aliases": ["flight stick"]
+    },
+    {
+      "display": "Gamepad",
+      "tier": "offindex",
+      "aliases": ["controller", "game controller", "joypad", "game pad"]
+    },
+    {
+      "display": "CPU cooler",
+      "tier": "offindex",
+      "aliases": [
+        "cooler",
+        "water cooler",
+        "liquid cooler",
+        "aio",
+        "water cooling",
+        "liquid cooling",
+        "cooling system",
+        "cpu heatsink"
+      ]
+    },
+    {
+      "display": "Cache",
+      "tier": "offindex",
+      "aliases": ["cpu cache", "l1 cache", "l2 cache", "l3 cache"]
+    },
+    {
+      "display": "ROM",
+      "tier": "offindex",
+      "aliases": ["read only memory"]
+    },
+    {
+      "display": "Ethernet cable",
+      "tier": "offindex",
+      "aliases": ["lan cable", "network cable", "patch cable"]
+    },
+    {
+      "display": "USB hub",
+      "tier": "offindex",
+      "aliases": ["hub"]
+    },
+    {
+      "display": "External hard drive",
+      "tier": "offindex",
+      "aliases": ["external drive", "external hdd", "external ssd"]
+    },
+    {
+      "display": "Memory card",
+      "tier": "offindex",
+      "aliases": ["sd card", "micro sd", "sd card reader slot", "microsd", "sd"]
+    },
+    {
+      "display": "Touchscreen",
+      "tier": "offindex",
+      "aliases": ["touch screen"]
+    },
+    {
+      "display": "Thermal paste",
+      "tier": "edge",
+      "aliases": ["thermal compound", "thermal grease"]
+    },
+    {
+      "display": "BIOS chip",
+      "tier": "edge",
+      "aliases": ["bios", "uefi chip", "rom chip"]
+    },
+    {
+      "display": "CMOS battery",
+      "tier": "edge",
+      "aliases": ["coin cell", "cmos"]
+    },
+    {
+      "display": "Register",
+      "tier": "edge",
+      "aliases": ["registers", "cpu register"]
+    },
+    {
+      "display": "Transistor",
+      "tier": "edge",
+      "aliases": ["mosfet", "transistors"]
+    },
+    {
+      "display": "Capacitor",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Resistor",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Power cable",
+      "tier": "edge",
+      "aliases": ["power cord", "kettle lead", "mains lead", "plug", "power lead"]
+    },
+    {
+      "display": "Ethernet port",
+      "tier": "edge",
+      "aliases": ["lan port", "rj45"]
+    },
+    {
+      "display": "VGA cable",
+      "tier": "edge",
+      "aliases": ["vga", "vga port"]
+    },
+    {
+      "display": "DisplayPort",
+      "tier": "edge",
+      "aliases": ["display port", "displayport cable"]
+    },
+    {
+      "display": "Audio jack",
+      "tier": "edge",
+      "aliases": ["headphone jack", "aux port"]
+    },
+    {
+      "display": "Docking station",
+      "tier": "edge",
+      "aliases": ["dock", "laptop dock"]
+    },
+    {
+      "display": "Card reader",
+      "tier": "edge",
+      "aliases": ["sd card reader", "memory card reader"]
+    },
+    {
+      "display": "Stylus",
+      "tier": "edge",
+      "aliases": ["digital pen"]
+    },
+    {
+      "display": "Graphics tablet",
+      "tier": "edge",
+      "aliases": ["drawing tablet", "drawing pad", "digitizer", "wacom"]
+    },
+    {
+      "display": "Projector",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Power button",
+      "tier": "edge",
+      "aliases": ["power switch", "on button", "on off switch"]
+    },
+    {
+      "display": "Port",
+      "tier": "edge",
+      "aliases": ["ports", "io port"]
+    },
+    {
+      "display": "Expansion slot",
+      "tier": "edge",
+      "aliases": ["pci slot", "pcie slot", "pci express", "pci", "expansion card"]
+    },
+    {
+      "display": "CPU socket",
+      "tier": "edge",
+      "aliases": ["socket"]
+    },
+    {
+      "display": "RAM slot",
+      "tier": "edge",
+      "aliases": ["dimm slot", "memory slot"]
+    },
+    {
+      "display": "SATA cable",
+      "tier": "edge",
+      "aliases": ["sata", "sata port"]
+    },
+    {
+      "display": "UPS",
+      "tier": "edge",
+      "aliases": ["uninterruptible power supply", "battery backup"]
+    },
+    {
+      "display": "Laptop bag",
+      "tier": "edge",
+      "aliases": ["laptop case", "sleeve", "laptop sleeve"]
+    },
+    {
+      "display": "Wi-Fi card",
+      "tier": "edge",
+      "aliases": [
+        "wifi adapter",
+        "wireless card",
+        "wifi dongle",
+        "wireless adapter",
+        "wifi",
+        "wireless network card",
+        "wireless"
+      ]
+    },
+    {
+      "display": "Bluetooth adapter",
+      "tier": "edge",
+      "aliases": ["bluetooth dongle", "bluetooth", "bluetooth receiver"]
+    },
+    {
+      "display": "Dongle",
+      "tier": "edge",
+      "aliases": ["adapter", "adaptor"]
+    },
+    {
+      "display": "Fingerprint reader",
+      "tier": "edge",
+      "aliases": ["fingerprint scanner"]
+    },
+    {
+      "display": "Optical disc",
+      "tier": "edge",
+      "aliases": ["cd", "dvd", "compact disc", "blu-ray", "blu-ray disc", "disc", "cd-r", "dvd-r", "cd or dvd"]
+    },
+    {
+      "display": "Core",
+      "tier": "edge",
+      "aliases": ["cpu core"]
+    },
+    {
+      "display": "Bus",
+      "tier": "edge",
+      "aliases": ["system bus", "data bus", "address bus", "control bus"]
+    },
+    {
+      "display": "Flash memory",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Screw",
+      "tier": "edge",
+      "aliases": ["screws"]
+    },
+    {
+      "display": "Wrist rest",
+      "tier": "edge",
+      "aliases": ["palm rest"]
+    },
+    {
+      "display": "Barcode scanner",
+      "tier": "edge",
+      "aliases": ["barcode reader"]
+    },
+    {
+      "display": "3D printer",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Thunderbolt",
+      "tier": "edge",
+      "aliases": ["thunderbolt port", "thunderbolt cable"]
+    },
+    {
+      "display": "VR headset",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Racing wheel",
+      "tier": "edge",
+      "aliases": ["steering wheel"]
+    },
+    {
+      "display": "Ink cartridge",
+      "tier": "edge",
+      "aliases": ["cartridge", "toner", "toner cartridge"]
+    },
+    {
+      "display": "Integrated circuit",
+      "tier": "edge",
+      "aliases": ["ic", "microchip"]
+    },
+    {
+      "display": "Circuit board",
+      "tier": "edge",
+      "aliases": ["pcb", "printed circuit board"]
+    },
+    {
+      "display": "LED",
+      "tier": "edge",
+      "aliases": ["led lights", "rgb lights", "rgb strip"]
+    },
+    {
+      "display": "NVMe drive",
+      "tier": "edge",
+      "aliases": ["nvme", "m.2", "m.2 drive", "m2 ssd"]
+    },
+    {
+      "display": "VRAM",
+      "tier": "edge",
+      "aliases": ["video memory"]
+    },
+    {
+      "display": "USB-C port",
+      "tier": "edge",
+      "aliases": ["usb-c", "type c", "usb type c"]
+    },
+    {
+      "display": "USB cable",
+      "tier": "edge",
+      "aliases": ["charging cable", "usb lead"]
+    },
+    {
+      "display": "Server",
+      "tier": "edge",
+      "aliases": ["server rack"]
+    },
+    {
+      "display": "Radiator",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "FPGA",
+      "tier": "edge",
+      "aliases": ["field programmable gate array"]
+    },
+    {
+      "display": "Integrated graphics",
+      "tier": "edge",
+      "aliases": ["igpu", "onboard graphics"]
+    },
+    {
+      "display": "Network attached storage",
+      "tier": "edge",
+      "aliases": ["nas", "nas drive"]
+    },
+    {
+      "display": "Wi-Fi extender",
+      "tier": "edge",
+      "aliases": ["range extender", "wifi booster", "access point", "wireless access point"]
+    },
+    {
+      "display": "Subwoofer",
+      "tier": "edge",
+      "aliases": ["soundbar"]
+    },
+    {
+      "display": "Laser pointer",
+      "tier": "edge",
+      "aliases": ["clicker", "presenter"]
+    },
+    {
+      "display": "Bezel",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Space bar",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Extension cable",
+      "tier": "edge",
+      "aliases": []
+    },
+    {
+      "display": "Backlight",
+      "tier": "edge",
+      "aliases": ["keyboard backlight"]
+    },
+    {
+      "display": "Delay line memory",
+      "tier": "fattail",
+      "aliases": ["delay line", "mercury delay line"],
+      "fact": "Alan Turing is said to have suggested gin instead of mercury to fill this early kind of memory."
+    }
+  ],
+  "tail": [
+    "Chipset|northbridge|southbridge|pch",
+    "ALU|arithmetic logic unit",
+    "Control unit",
+    "DVI|dvi cable|dvi port",
+    "Trackball|track ball",
+    "Reset button|reset switch",
+    "Surge protector|power strip|surge protection|extension lead",
+    "Laptop stand|monitor stand|stand",
+    "Screen protector|privacy screen",
+    "Numpad|number pad|numeric keypad",
+    "Keycap|keycaps|keys",
+    "Scroll wheel|mouse wheel",
+    "TV tuner card|tv tuner|capture card|video capture card",
+    "Zip drive|zip disk",
+    "Tape drive|magnetic tape|tape|lto tape|tape cartridge",
+    "NPU|neural processing unit",
+    "TPU|tensor processing unit",
+    "FPU|floating point unit|math coprocessor|coprocessor",
+    "Die|silicon die",
+    "Clock|system clock|crystal oscillator|clock generator",
+    "DIMM",
+    "SO-DIMM|sodimm",
+    "EPROM|eeprom|prom",
+    "Core memory|magnetic core memory",
+    "Drum memory|magnetic drum",
+    "Voltage regulator|vrm",
+    "TPM|trusted platform module",
+    "RAID controller|raid card|raid",
+    "Host bus adapter|hba",
+    "Riser card|riser",
+    "Backplane",
+    "Drive bay|bay",
+    "Standoff|standoffs",
+    "Dust filter",
+    "Cable management|cable tie|cable ties",
+    "Anti-static wrist strap|antistatic strap|wrist strap",
+    "Monitor arm",
+    "Ergonomic mouse|vertical mouse",
+    "Light pen",
+    "Plotter",
+    "Dot matrix printer",
+    "Turbo button",
+    "Parallel port|printer port|lpt",
+    "Serial port|com port|rs232",
+    "PS/2 port|ps2|ps/2",
+    "FireWire|ieee 1394",
+    "SCSI|scsi card",
+    "AGP|agp slot",
+    "ISA slot|isa",
+    "PCMCIA card|pc card|expresscard",
+    "KVM switch|kvm",
+    "Network switch|switch|ethernet switch",
+    "Sensor|temperature sensor",
+    "Accelerometer",
+    "Vent|air vent",
+    "Kensington lock|laptop lock",
+    "Cooling pad|laptop cooler|cooling stand",
+    "Smart card reader",
+    "MIDI keyboard",
+    "CRT|cathode ray tube",
+    "Print head",
+    "Spindle",
+    "Platter",
+    "Read write head|drive head",
+    "Wafer",
+    "Network card antenna|antenna",
+    "Punched card|punch card",
+    "Vacuum tube|valve",
+    "Hinge|laptop hinge",
+    "Jumper|jumpers",
+    "Ribbon cable|ide cable",
+    "System on a chip|soc|system on chip",
+    "ASIC",
+    "SRAM|static ram",
+    "HBM|high bandwidth memory",
+    "Memory controller",
+    "Program counter",
+    "Accumulator",
+    "Instruction decoder",
+    "DMA controller",
+    "Real-time clock|rtc",
+    "Water pump|pump",
+    "Reservoir",
+    "Heat pipe|heat pipes",
+    "Thermal pad|thermal pads",
+    "Vapor chamber|vapour chamber",
+    "Side panel|glass panel",
+    "Front panel",
+    "I/O shield",
+    "GPU bracket|gpu support bracket|anti-sag bracket",
+    "Inductor|choke|coil",
+    "Diode",
+    "Fuse",
+    "Logic gate|logic gates",
+    "DAC|digital to analog converter",
+    "eSATA",
+    "Molex connector|molex",
+    "24-pin connector|24 pin|atx connector",
+    "S-Video",
+    "Game port",
+    "CompactFlash card|compact flash|cf card",
+    "Paper tape|punched tape|punch tape",
+    "Cassette tape|cassette",
+    "Jaz drive",
+    "Drive enclosure|hard drive enclosure|enclosure|caddy",
+    "SIM card slot|sim tray|sim card",
+    "TrackPoint|pointing stick",
+    "Touch Bar",
+    "Stream deck|macro pad",
+    "Flight yoke|yoke",
+    "Dance pad|dance mat",
+    "Light gun",
+    "Mouse bungee",
+    "Microphone arm|mic arm|boom arm",
+    "Pop filter",
+    "Ring light",
+    "Card swipe|magnetic stripe reader",
+    "Foot pedal",
+    "PC speaker|beeper|buzzer|beep speaker",
+    "Relay",
+    "Williams tube|williams-kilburn tube",
+    "Selectron tube",
+    "Bubble memory",
+    "Webcam cover",
+    "Keyboard cover|keyboard protector",
+    "Dust cover",
+    "Fan controller",
+    "PCIe riser|pcie riser cable|riser cable",
+    "Power connector|power jack|charging port|dc jack",
+    "Audio cable|aux cable|aux lead",
+    "USB switch",
+    "Terminator|scsi terminator",
+    "Interrupt controller",
+    "Multiplexer",
+    "Flip-flop",
+    "Mouse button",
+    "Function key|function keys",
+    "Enter key|return key",
+    "Caps lock key",
+    "Label printer",
+    "Photo printer",
+    "Blade server",
+    "Rack|equipment rack",
+    "Teletype|teleprinter",
+    "Ambient light sensor|light sensor",
+    "Hall effect sensor",
+    "Rubber feet|feet",
+    "Compressed air|air duster|canned air|air can",
+    "Cleaning cloth|screen wipes|screen cleaner",
+    "Signature pad",
+    "Eye tracker",
+    "Braille display|braille terminal"
+  ],
+  "ambiguous": [
+    {
+      "text": "usb",
+      "answers": ["usb-drive", "usb-port"]
+    },
+    {
+      "text": "chip",
+      "answers": ["cpu", "integrated-circuit"]
+    },
+    {
+      "text": "ethernet",
+      "answers": ["ethernet-cable", "ethernet-port", "network-card"]
+    }
+  ],
+  "notes": "Open list. Desktop, laptop and historic hardware plus common accessories. Fat Tail sources: https://www.theregister.com/2013/06/28/wilkes_centenary_mercury_memory/ and https://www.thinkbrg.com/insights/publications/nervous-system-alan-turings-gin-memory/ Near-neighbour warnings are all different real items."
+}

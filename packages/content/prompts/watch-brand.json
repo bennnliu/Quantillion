@@ -1,0 +1,1452 @@
+{
+  "id": "watch-brand",
+  "slot": 1,
+  "text": "Name a watch brand.",
+  "label": "Watch brand",
+  "category": "Fashion",
+  "scope": "Any brand that sells watches: Swiss, Japanese, smart or fashion. Past names count.",
+  "asOf": "2026-11-30",
+  "difficulty": 1,
+  "target": 100,
+  "strip": {
+    "prefix": [],
+    "suffix": ["watches", "watch", "watch company", "watch co", "geneve", "genève", "{legal}"]
+  },
+  "sources": ["https://www.slashgear.com/daynight-watch-is-no-timepiece-2314517/"],
+  "answers": [
+    {
+      "display": "Rolex",
+      "aliases": ["rolly"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Omega",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Casio",
+      "aliases": [],
+      "tier": "consensus",
+      "noFuzzy": true
+    },
+    {
+      "display": "Patek Philippe",
+      "aliases": ["patek", "philippe patek", "patek phillipe", "pp"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Seiko",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "Cartier",
+      "aliases": [],
+      "tier": "consensus"
+    },
+    {
+      "display": "TAG Heuer",
+      "aliases": ["tag", "heuer", "tag hauer"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Apple",
+      "aliases": ["apple watch"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Audemars Piguet",
+      "aliases": ["ap", "audemars", "piguet", "royal oak"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Breitling",
+      "aliases": [],
+      "tier": "crowded"
+    },
+    {
+      "display": "Swatch",
+      "aliases": ["moonswatch"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Tissot",
+      "aliases": ["tisot"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Citizen",
+      "aliases": ["eco drive", "citizen eco drive"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Timex",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fossil",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "G-Shock",
+      "aliases": ["gshock", "casio g shock", "g shocks", "g shock casio"],
+      "tier": "offindex"
+    },
+    {
+      "display": "IWC",
+      "aliases": ["iwc schaffhausen", "international watch company"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hublot",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Richard Mille",
+      "aliases": ["rm", "mille"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Longines",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tudor",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vacheron Constantin",
+      "aliases": ["vacheron"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jaeger-LeCoultre",
+      "aliases": ["jlc", "jaeger", "lecoultre", "jaeger le coultre"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Panerai",
+      "aliases": ["officine panerai"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Zenith",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chopard",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Breguet",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hamilton",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bulova",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Garmin",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fitbit",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Samsung",
+      "aliases": ["galaxy watch", "samsung galaxy", "samsung galaxy watch", "samsung gear"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Michael Kors",
+      "aliases": ["mk"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Daniel Wellington",
+      "aliases": ["dw"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hugo Boss",
+      "aliases": ["boss"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Armani",
+      "aliases": ["emporio armani"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gucci",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rado",
+      "aliases": [],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Movado",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "A. Lange & Söhne",
+      "aliases": ["lange", "a lange and sohne", "lange and sohne", "a lange", "lange sohne"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Grand Seiko",
+      "aliases": ["gs"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Oris",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Blancpain",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Girard-Perregaux",
+      "aliases": ["girard perregaux", "gp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ulysse Nardin",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Piaget",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bell & Ross",
+      "aliases": ["bell and ross"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Montblanc",
+      "aliases": ["mont blanc"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Bvlgari",
+      "aliases": ["bulgari"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Hermès",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Chanel",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Louis Vuitton",
+      "aliases": ["lv"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Dior",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Versace",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Guess",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Diesel",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Swarovski",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Calvin Klein",
+      "aliases": ["ck"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tommy Hilfiger",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Orient",
+      "aliases": ["orient star"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Lorus",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pulsar",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sekonda",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rotary",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Accurist",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Ice-Watch",
+      "aliases": ["ice watch"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Suunto",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Huawei",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Xiaomi",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Whoop",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pebble",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Victorinox",
+      "aliases": ["victorinox swiss army", "swiss army"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Jacob & Co",
+      "aliases": ["jacob and co", "jacob"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Franck Muller",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tiffany",
+      "aliases": ["tiffany and co", "tiffany & co"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sinn",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nomos",
+      "aliases": ["nomos glashutte"],
+      "tier": "edge"
+    },
+    {
+      "display": "Glashütte Original",
+      "aliases": ["glashutte"],
+      "tier": "edge"
+    },
+    {
+      "display": "Roger Dubuis",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "F.P. Journe",
+      "aliases": ["fp journe", "journe"],
+      "tier": "edge"
+    },
+    {
+      "display": "MB&F",
+      "aliases": ["mbandf", "mb and f"],
+      "tier": "edge"
+    },
+    {
+      "display": "H. Moser & Cie",
+      "aliases": ["moser", "h moser"],
+      "tier": "edge"
+    },
+    {
+      "display": "Frederique Constant",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Maurice Lacroix",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Raymond Weil",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Baume & Mercier",
+      "aliases": ["baume et mercier", "baume and mercier"],
+      "tier": "edge"
+    },
+    {
+      "display": "Skagen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "DKNY",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Kate Spade",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Alba",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "MVMT",
+      "aliases": ["movement"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shinola",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Polar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Amazfit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Withings",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Invicta",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Wenger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Luminox",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Certina",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mido",
+      "aliases": [],
+      "tier": "edge",
+      "noFuzzy": true
+    },
+    {
+      "display": "Doxa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Glycine",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Squale",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Christopher Ward",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bremont",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Junghans",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Laco",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stowa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vostok",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Junkers",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Alpina",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ebel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Corum",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Parmigiani Fleurier",
+      "aliases": ["parmigiani"],
+      "tier": "edge"
+    },
+    {
+      "display": "Greubel Forsey",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Urwerk",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "De Bethune",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Laurent Ferrier",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Czapek",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Arnold & Son",
+      "aliases": ["arnold and son", "arnold"],
+      "tier": "edge"
+    },
+    {
+      "display": "Graham",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bovet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jaquet Droz",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Harry Winston",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Van Cleef & Arpels",
+      "aliases": ["van cleef", "van cleef and arpels"],
+      "tier": "edge"
+    },
+    {
+      "display": "Universal Genève",
+      "aliases": ["universal"],
+      "tier": "edge"
+    },
+    {
+      "display": "Favre-Leuba",
+      "aliases": ["favre leuba"],
+      "tier": "edge"
+    },
+    {
+      "display": "Eterna",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Enicar",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Concord",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Marathon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Meistersinger",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Raketa",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Sea-Gull",
+      "aliases": ["seagull"],
+      "tier": "edge"
+    },
+    {
+      "display": "HMT",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Titan",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fastrack",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Philippe Dufour",
+      "aliases": ["dufour"],
+      "tier": "edge"
+    },
+    {
+      "display": "U-Boat",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Perrelet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Yema",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lip",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Baltic",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Zodiac",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Elgin",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Waltham",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ingersoll",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ball",
+      "aliases": ["ball watch"],
+      "tier": "edge"
+    },
+    {
+      "display": "Farer",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Studio Underd0g",
+      "aliases": ["underdog"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smiths",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ming",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cluse",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Olivia Burton",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mondaine",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Braun",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nixon",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nautica",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lacoste",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Police",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Festina",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Lotus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Carl F. Bucherer",
+      "aliases": ["bucherer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Porsche Design",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ferrari",
+      "aliases": ["scuderia ferrari"],
+      "tier": "edge"
+    },
+    {
+      "display": "Burberry",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fendi",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ralph Lauren",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dolce & Gabbana",
+      "aliases": ["d&g"],
+      "tier": "edge"
+    },
+    {
+      "display": "Marc Jacobs",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Coach",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Armitron",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Gerald Genta",
+      "aliases": ["genta"],
+      "tier": "edge"
+    },
+    {
+      "display": "Daniel Roth",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Google",
+      "aliases": ["pixel watch", "google pixel watch"],
+      "tier": "edge"
+    },
+    {
+      "display": "OnePlus",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Fire-Boltt",
+      "aliases": ["fire boltt"],
+      "tier": "edge"
+    },
+    {
+      "display": "boAt",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Noise",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Baby-G",
+      "aliases": ["casio baby g"],
+      "tier": "edge"
+    },
+    {
+      "display": "Flik Flak",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nike",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Adidas",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Puma",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Timberland",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Superdry",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ted Baker",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Coros",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Dunhill",
+      "aliases": ["alfred dunhill"],
+      "tier": "edge"
+    },
+    {
+      "display": "Boucheron",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chaumet",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Graff",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Asprey",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chronoswiss",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Norqain",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Bering",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Obaku",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Eberhard",
+      "aliases": ["eberhard & co"],
+      "tier": "edge"
+    },
+    {
+      "display": "Radley",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Westclox",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Disney",
+      "aliases": ["mickey mouse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Oakley",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Stührling",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Vincero",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Prada",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Tory Burch",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Nokia",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Jawbone",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Misfit",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Motorola",
+      "aliases": ["moto 360"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sony",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "LG",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Unimatic",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Furlan Marri",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "TW Steel",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Mathey-Tissot",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Speake-Marin",
+      "aliases": ["peter speake"],
+      "tier": "edge"
+    },
+    {
+      "display": "Urban Jürgensen",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Chaykin",
+      "aliases": ["konstantin chaykin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Accutron",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Swiss Military Hanowa",
+      "aliases": ["swiss military"],
+      "tier": "edge"
+    },
+    {
+      "display": "Michele",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Breda",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Caravelle",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Romain Jerome",
+      "aliases": ["rj", "rj watches", "rj romain jerome"],
+      "tier": "fattail",
+      "fact": "In 2008 it launched a very costly watch that did not tell the time, only whether it was day or night."
+    }
+  ],
+  "tail": [
+    "Damasko",
+    "Guinand",
+    "Hanhart",
+    "Tutima",
+    "Mühle Glashütte|muhle",
+    "Union Glashütte",
+    "Moritz Grossmann|grossmann",
+    "Lang & Heyne|lang and heyne",
+    "Botta",
+    "Sternglas",
+    "Zeppelin",
+    "Iron Annie",
+    "Poljot",
+    "Sturmanskie",
+    "Luch",
+    "Slava",
+    "Sonata",
+    "Westar",
+    "Q&Q|q and q",
+    "J.Springs",
+    "Credor",
+    "Minase",
+    "Naoya Hida",
+    "Hajime Asaoka",
+    "Kurono Tokyo|kurono",
+    "Akrivia|rexhep rexhepi",
+    "George Daniels|daniels",
+    "Roger W. Smith|roger smith",
+    "Kari Voutilainen|voutilainen",
+    "Vianney Halter",
+    "Ludovic Ballouard",
+    "Grönefeld",
+    "Christiaan van der Klaauw",
+    "Ressence",
+    "HYT",
+    "Sevenfriday",
+    "Linde Werdelin",
+    "Anonimo",
+    "Locman",
+    "Visconti",
+    "Lorenz",
+    "Louis Moinet",
+    "Louis Erard",
+    "Edox",
+    "Delma",
+    "Titoni",
+    "Roamer",
+    "Cyma",
+    "Titus",
+    "Atlantic",
+    "Aerowatch",
+    "Claude Bernard",
+    "Michel Herbelin|herbelin",
+    "Serica",
+    "Dodane",
+    "Vulcain",
+    "Nivada Grenchen|nivada",
+    "Aquastar",
+    "Wittnauer",
+    "Illinois",
+    "Benrus",
+    "Gruen",
+    "Helbros",
+    "Weiss",
+    "RGM",
+    "Vortic",
+    "Brew",
+    "Autodromo",
+    "anOrdain",
+    "Mr Jones",
+    "Pinion",
+    "Schofield",
+    "Fears",
+    "Vertex",
+    "CWC|cabot",
+    "Elliot Brown",
+    "Spinnaker",
+    "AVI-8",
+    "Dan Henry",
+    "Lorier",
+    "Monta",
+    "Zelos",
+    "Halios",
+    "Nodus",
+    "Vaer",
+    "Traska",
+    "Steinhart",
+    "Marloe",
+    "Nordgreen",
+    "Larsson & Jennings|larsson",
+    "Uniform Wares",
+    "Triwa",
+    "Komono",
+    "Vestal",
+    "Freestyle",
+    "Sector",
+    "Morellato",
+    "Jaguar",
+    "Candino",
+    "Pierre Cardin",
+    "Pierre Lannier",
+    "Kienzle",
+    "Ice Link|icelink",
+    "Cuervo y Sobrinos",
+    "Dubey & Schaldenbrand",
+    "Century",
+    "Salvatore Ferragamo|ferragamo",
+    "Kenneth Cole",
+    "Anne Klein",
+    "Peugeot",
+    "Relic",
+    "Limit",
+    "Time Force",
+    "Sinobi",
+    "Curren",
+    "Megir",
+    "Skmei",
+    "Pagani Design",
+    "Boldr",
+    "Vostok Europe",
+    "Gerald Charles",
+    "Bianchet",
+    "Cvstos",
+    "Romain Gauthier",
+    "Armin Strom",
+    "Angelus",
+    "Leica",
+    "Montegrappa",
+    "Tonino Lamborghini",
+    "Oppo",
+    "TicWatch|mobvoi",
+    "Honor",
+    "Realme",
+    "Zepp",
+    "Wahoo",
+    "Ikepod",
+    "ToyWatch",
+    "Briston",
+    "March LA.B",
+    "Depancel",
+    "Charlie Paris",
+    "Nivrel",
+    "Archimede",
+    "Limes",
+    "Circula",
+    "Aristo",
+    "Dugena",
+    "Regent",
+    "Bruno Söhnle",
+    "Wempe",
+    "Defakto",
+    "Lilienthal",
+    "Kronaby",
+    "GoS",
+    "Sjöö Sandström",
+    "Halda",
+    "Linjer",
+    "Danish Design",
+    "Jacob Jensen",
+    "Arne Jacobsen",
+    "Void",
+    "About Vintage",
+    "Phoibos",
+    "San Martin",
+    "Cronos",
+    "Steeldive",
+    "Addiesdive",
+    "Proxima",
+    "Parnis",
+    "Cadisen",
+    "Benyar",
+    "Naviforce",
+    "Fiyta",
+    "Ebohr",
+    "Beijing",
+    "Shanghai",
+    "Atelier Wen",
+    "CIGA Design|ciga",
+    "Behrens",
+    "Anoma",
+    "Toledano & Chan",
+    "Kollokium",
+    "Massena Lab",
+    "Venezianico",
+    "Gagà Milano",
+    "Giuliano Mazzuoli",
+    "Andersen Genève",
+    "Antoine Preziuso",
+    "Petermann Bédat",
+    "Trilobe",
+    "Berneron",
+    "Simon Brette",
+    "Raúl Pagès",
+    "Sylvain Pinaud",
+    "Masahiro Kikuno",
+    "Otsuka Lotec",
+    "Knot",
+    "Reservoir",
+    "Pequignet",
+    "Cyrus",
+    "Rebellion",
+    "Hautlence",
+    "Christophe Claret",
+    "Manufacture Royale",
+    "ArtyA",
+    "Bomberg",
+    "Rudis Sylva",
+    "DeWitt",
+    "Milus",
+    "Croton",
+    "Gevril",
+    "Revue Thommen",
+    "Rodania",
+    "Wyler",
+    "Gallet",
+    "Excelsior Park",
+    "Leonidas",
+    "Lemania",
+    "Minerva",
+    "Gigandet",
+    "Ollech & Wajs|ow",
+    "Aquadive",
+    "Jenny",
+    "Ochs und Junior",
+    "Formex",
+    "Horage",
+    "Maen",
+    "Batavi",
+    "Trintec",
+    "Ingraham",
+    "Original Grain",
+    "Filippo Loreti",
+    "Jack Mason",
+    "Tsovet",
+    "Devon",
+    "Kobold",
+    "Martenero",
+    "Oak & Oscar",
+    "Astor + Banks|astor and banks",
+    "Bertucci",
+    "Lum-Tec",
+    "Resco",
+    "Praesidus",
+    "Isobrite",
+    "Deep Blue",
+    "Garrick",
+    "Struthers",
+    "Backes & Strauss",
+    "Newgate",
+    "Henry London",
+    "Bamford",
+    "Duckworth Prestex",
+    "Sekford",
+    "Paulin",
+    "Isotope",
+    "Second Hour",
+    "Geckota",
+    "Zero West",
+    "Nite",
+    "Philipp Plein",
+    "Roberto Cavalli|just cavalli",
+    "Furla",
+    "Trussardi",
+    "Esprit",
+    "Quiksilver",
+    "Rip Curl",
+    "O'Neill",
+    "Adriatica",
+    "Epos",
+    "Jean Marcel",
+    "Alfex",
+    "Aviator",
+    "Buran",
+    "Pobeda",
+    "Strela",
+    "Molnija",
+    "Zim",
+    "Prim",
+    "Sylvi",
+    "Jaipur Watch Company",
+    "Bangalore Watch Company",
+    "Maxima",
+    "Pierre Balmain|balmain",
+    "Juicy Couture",
+    "Betsey Johnson",
+    "Geneva",
+    "Gant",
+    "Sinclair",
+    "Commodore",
+    "Microsoft",
+    "Dent",
+    "Mauboussin",
+    "Poiray",
+    "Carrera y Carrera",
+    "Elysee",
+    "Jacques Lemans",
+    "Echo Neutra",
+    "Obris Morgan",
+    "Helson",
+    "Tockr"
+  ],
+  "ambiguous": [],
+  "notes": "Open list. Sub-brands that players name on their own (G-Shock, Grand Seiko) are separate. Lorus and Lotus are distinct real brands. Jackpot fact: https://www.slashgear.com/daynight-watch-is-no-timepiece-2314517/ and https://www.neatorama.com/2008/04/27/300000-watch-that-doesnt-tell-the-time."
+}

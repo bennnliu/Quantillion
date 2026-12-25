@@ -1,0 +1,1207 @@
+{
+  "id": "calculus-term",
+  "slot": 7,
+  "text": "Name a term from calculus or analysis.",
+  "label": "Calculus term",
+  "category": "Mathematics",
+  "scope": "Concepts, rules, theorems, functions and constants from calculus and real or complex analysis.",
+  "asOf": "2026-11-30",
+  "difficulty": 2,
+  "target": 140,
+  "strip": {
+    "prefix": [],
+    "suffix": [
+      "theorem",
+      "test",
+      "rule",
+      "function",
+      "functions",
+      "formula",
+      "of a function",
+      "method",
+      "calculus",
+      "notation"
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Glossary_of_calculus",
+    "https://mathworld.wolfram.com/WeierstrassSubstitution.html"
+  ],
+  "answers": [
+    {
+      "display": "Derivative",
+      "aliases": [
+        "differentiation",
+        "derivatives",
+        "differentiate",
+        "dy/dx",
+        "d/dx",
+        "f'(x)",
+        "derive",
+        "differential calculus",
+        "f prime",
+        "first derivative",
+        "dy by dx",
+        "derivation",
+        "deriving",
+        "nth derivative"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Integral",
+      "aliases": [
+        "integration",
+        "integrate",
+        "integrals",
+        "integral calculus",
+        "antidifferentiation",
+        "integrating",
+        "integral of a function"
+      ],
+      "tier": "consensus"
+    },
+    {
+      "display": "Limit",
+      "aliases": ["limits", "lim", "limit of a function", "limiting value", "limits at infinity"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Chain rule",
+      "aliases": ["chain"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Function",
+      "aliases": ["functions"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Continuity",
+      "aliases": ["continuous", "continuous function"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Fundamental theorem of calculus",
+      "aliases": ["ftc", "fundamental theorem", "Newton-Leibniz formula", "newton leibniz"],
+      "tier": "consensus"
+    },
+    {
+      "display": "Product rule",
+      "aliases": ["product"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Quotient rule",
+      "aliases": ["quotient"],
+      "tier": "crowded"
+    },
+    {
+      "display": "L'Hôpital's rule",
+      "aliases": ["l'hopital", "lhopital", "l'hospital's rule", "lhospital", "hopital"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Taylor series",
+      "aliases": ["taylor", "taylor expansion", "taylor polynomial", "taylor's theorem"],
+      "tier": "crowded"
+    },
+    {
+      "display": "Power rule",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Partial derivative",
+      "aliases": ["partial differentiation", "partials", "partial"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Integration by parts",
+      "aliases": ["by parts", "parts", "ibp"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Substitution rule",
+      "aliases": [
+        "u substitution",
+        "integration by substitution",
+        "u sub",
+        "substitution",
+        "change of variables",
+        "usub"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Asymptote",
+      "aliases": ["asymptotes", "vertical asymptote", "horizontal asymptote"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Slope",
+      "aliases": ["gradient of a curve", "slope of a curve", "slope of a tangent", "slope of a line", "rise over run"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Gradient",
+      "aliases": ["grad", "del", "nabla"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Differential equation",
+      "aliases": [
+        "differential equations",
+        "ode",
+        "ordinary differential equation",
+        "diff eq",
+        "first order differential equation",
+        "second order differential equation",
+        "odes"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Partial differential equation",
+      "aliases": ["pde", "pdes"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Second derivative",
+      "aliases": [
+        "double derivative",
+        "f double prime",
+        "higher derivative",
+        "higher order derivative",
+        "third derivative",
+        "d2y/dx2",
+        "y''",
+        "higher order derivatives"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Maximum",
+      "aliases": [
+        "maxima",
+        "max",
+        "local maximum",
+        "global maximum",
+        "absolute maximum",
+        "relative maximum",
+        "local max",
+        "global max",
+        "absolute max",
+        "relative max",
+        "local maxima"
+      ],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Minimum",
+      "aliases": [
+        "minima",
+        "min",
+        "local minimum",
+        "global minimum",
+        "absolute minimum",
+        "relative minimum",
+        "local min",
+        "global min",
+        "absolute min",
+        "relative min",
+        "local minima"
+      ],
+      "tier": "offindex",
+      "noFuzzy": true
+    },
+    {
+      "display": "Tangent line",
+      "aliases": ["tangent", "tangents"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Inflection point",
+      "aliases": ["point of inflection", "inflexion point", "inflection", "point of inflexion"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Critical point",
+      "aliases": [
+        "stationary point",
+        "turning point",
+        "critical value",
+        "critical number",
+        "critical points",
+        "stationary points"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Definite integral",
+      "aliases": ["definite integration"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Indefinite integral",
+      "aliases": ["antiderivative", "primitive", "anti derivative", "primitive function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Riemann sum",
+      "aliases": ["riemann sums", "riemann", "left riemann sum", "right riemann sum", "midpoint rule"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Infinity",
+      "aliases": ["infinite"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Series",
+      "aliases": ["infinite series", "sum of a series", "infinite sum"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Sequence",
+      "aliases": ["sequences", "progression"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Convergence",
+      "aliases": ["convergent", "converge", "convergent series", "limit of a sequence"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Divergence",
+      "aliases": ["div", "vector divergence"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Area under a curve",
+      "aliases": [
+        "area under the curve",
+        "area between curves",
+        "auc",
+        "area under curve",
+        "area under the graph",
+        "area under graph",
+        "area",
+        "area between two curves"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Mean value theorem",
+      "aliases": ["mvt", "mean value", "lagrange's mean value theorem"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Multivariable calculus",
+      "aliases": ["multivariate calculus", "vector calculus", "calculus 3", "calc 3"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Rate of change",
+      "aliases": ["instantaneous rate of change", "average rate of change", "related rates", "rates of change", "rate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Constant of integration",
+      "aliases": ["plus c", "+c", "c", "constant", "arbitrary constant"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Double integral",
+      "aliases": ["multiple integral", "double integration"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Fourier series",
+      "aliases": ["fourier"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Euler's number",
+      "aliases": ["e", "2.718", "2.71828", "euler's constant e", "e=2.718", "2.7", "2.72", "2.7183", "exp(1)"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Optimization",
+      "aliases": ["optimisation", "optimize", "optimise"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Exponential function",
+      "aliases": ["e^x", "exponential", "exp", "exponential decay", "exponents", "exponent"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Natural logarithm",
+      "aliases": ["ln", "logarithm", "log", "logarithmic function", "logarithms", "ln x", "natural log"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Trigonometric function",
+      "aliases": [
+        "trigonometry",
+        "trig",
+        "trig functions",
+        "sine",
+        "sin",
+        "cosine",
+        "cos",
+        "trigonometric derivative",
+        "tan",
+        "sec",
+        "csc",
+        "cosec",
+        "cot",
+        "cotangent",
+        "cosecant",
+        "trig identities",
+        "trigonometric identities",
+        "trigonometric functions",
+        "sin x",
+        "cos x"
+      ],
+      "tier": "offindex"
+    },
+    {
+      "display": "Variable",
+      "aliases": ["variables", "independent variable", "dependent variable"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Vector",
+      "aliases": ["vectors"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Graph",
+      "aliases": ["graph of a function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Domain",
+      "aliases": ["domain of a function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Velocity",
+      "aliases": ["speed", "instantaneous velocity"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Acceleration",
+      "aliases": [],
+      "tier": "offindex"
+    },
+    {
+      "display": "Polynomial",
+      "aliases": ["polynomials", "polynomial function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Differential",
+      "aliases": ["differentials", "dx", "dy", "dt"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Pi",
+      "aliases": ["3.14", "3.142", "3.14159"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Implicit differentiation",
+      "aliases": ["implicit", "implicit derivative"],
+      "tier": "edge"
+    },
+    {
+      "display": "Logarithmic differentiation",
+      "aliases": ["log differentiation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Partial fractions",
+      "aliases": ["partial fraction decomposition", "partial fraction", "partial fractions decomposition"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trigonometric substitution",
+      "aliases": ["trig substitution", "trig sub", "trigonometric sub"],
+      "tier": "edge"
+    },
+    {
+      "display": "Improper integral",
+      "aliases": ["improper"],
+      "tier": "edge"
+    },
+    {
+      "display": "Triple integral",
+      "aliases": ["triple integration"],
+      "tier": "edge"
+    },
+    {
+      "display": "Line integral",
+      "aliases": ["path integral", "curve integral"],
+      "tier": "edge"
+    },
+    {
+      "display": "Surface integral",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Contour integral",
+      "aliases": ["contour integration", "contour"],
+      "tier": "edge"
+    },
+    {
+      "display": "Curl",
+      "aliases": ["rotor"],
+      "tier": "edge"
+    },
+    {
+      "display": "Laplacian",
+      "aliases": ["laplace operator"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jacobian",
+      "aliases": ["jacobian matrix", "jacobian determinant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hessian",
+      "aliases": ["hessian matrix"],
+      "tier": "edge"
+    },
+    {
+      "display": "Directional derivative",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Total derivative",
+      "aliases": ["total differential", "exact differential"],
+      "tier": "edge"
+    },
+    {
+      "display": "Maclaurin series",
+      "aliases": ["maclaurin"],
+      "tier": "edge"
+    },
+    {
+      "display": "Power series",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Geometric series",
+      "aliases": ["geometric progression"],
+      "tier": "edge"
+    },
+    {
+      "display": "Harmonic series",
+      "aliases": ["harmonic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Alternating series",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Ratio test",
+      "aliases": ["d'alembert ratio test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Root test",
+      "aliases": ["cauchy root test", "nth root test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Integral test",
+      "aliases": ["integral test for convergence"],
+      "tier": "edge"
+    },
+    {
+      "display": "Comparison test",
+      "aliases": ["direct comparison test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Second derivative test",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "First derivative test",
+      "aliases": ["derivative test"],
+      "tier": "edge"
+    },
+    {
+      "display": "Squeeze theorem",
+      "aliases": ["sandwich theorem", "squeeze", "pinching theorem", "sandwich"],
+      "tier": "edge"
+    },
+    {
+      "display": "Intermediate value theorem",
+      "aliases": ["ivt", "intermediate value"],
+      "tier": "edge"
+    },
+    {
+      "display": "Extreme value theorem",
+      "aliases": ["evt", "extreme value"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rolle's theorem",
+      "aliases": ["rolle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Epsilon-delta definition",
+      "aliases": ["epsilon delta", "epsilon", "delta", "epsilon delta proof", "delta epsilon"],
+      "tier": "edge"
+    },
+    {
+      "display": "Differentiability",
+      "aliases": ["differentiable", "differentiable function", "non differentiable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Discontinuity",
+      "aliases": ["discontinuous", "hole", "jump discontinuity", "removable discontinuity"],
+      "tier": "edge"
+    },
+    {
+      "display": "Infinitesimal",
+      "aliases": ["infinitesimals"],
+      "tier": "edge"
+    },
+    {
+      "display": "Concavity",
+      "aliases": ["concave", "concave function", "concave down", "concave downward"],
+      "tier": "edge"
+    },
+    {
+      "display": "Convexity",
+      "aliases": ["convex", "convex function", "concave up", "concave upward"],
+      "tier": "edge"
+    },
+    {
+      "display": "Lagrange multiplier",
+      "aliases": ["lagrange", "lagrange multipliers", "lagrangian"],
+      "tier": "edge"
+    },
+    {
+      "display": "Green's theorem",
+      "aliases": ["green", "green's"],
+      "tier": "edge"
+    },
+    {
+      "display": "Stokes' theorem",
+      "aliases": ["stokes", "generalized stokes theorem"],
+      "tier": "edge"
+    },
+    {
+      "display": "Divergence theorem",
+      "aliases": ["gauss's theorem", "gauss", "ostrogradsky"],
+      "tier": "edge"
+    },
+    {
+      "display": "Laplace transform",
+      "aliases": ["laplace"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fourier transform",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Volume of revolution",
+      "aliases": ["solid of revolution", "surface of revolution", "volumes of revolution"],
+      "tier": "edge"
+    },
+    {
+      "display": "Disc method",
+      "aliases": ["disk method", "disc integration", "disk integration", "disk", "disc"],
+      "tier": "edge"
+    },
+    {
+      "display": "Washer method",
+      "aliases": ["washer"],
+      "tier": "edge"
+    },
+    {
+      "display": "Shell method",
+      "aliases": ["cylindrical shells", "shell integration", "shell"],
+      "tier": "edge"
+    },
+    {
+      "display": "Arc length",
+      "aliases": ["arclength", "length of a curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Complex number",
+      "aliases": ["complex numbers", "imaginary number", "i", "imaginary", "complex"],
+      "tier": "edge"
+    },
+    {
+      "display": "Complex analysis",
+      "aliases": ["complex variables"],
+      "tier": "edge"
+    },
+    {
+      "display": "Real analysis",
+      "aliases": ["mathematical analysis", "analysis"],
+      "tier": "edge"
+    },
+    {
+      "display": "Root",
+      "aliases": ["zero", "roots", "zeros"],
+      "tier": "edge"
+    },
+    {
+      "display": "Displacement",
+      "aliases": ["position"],
+      "tier": "edge"
+    },
+    {
+      "display": "Sum rule",
+      "aliases": ["addition rule", "sum and difference rule", "sum rule in differentiation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Integrand",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Limits of integration",
+      "aliases": ["bounds of integration", "limits of the integral", "upper limit", "lower limit", "bounds"],
+      "tier": "edge"
+    },
+    {
+      "display": "Difference quotient",
+      "aliases": [
+        "first principles",
+        "limit definition of the derivative",
+        "differentiation from first principles",
+        "definition of the derivative",
+        "definition of a derivative",
+        "limit definition"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Secant line",
+      "aliases": ["secant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Normal line",
+      "aliases": ["normal", "normal to a curve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Curvature",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Extremum",
+      "aliases": ["extrema", "local extrema"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inverse function",
+      "aliases": ["inverse", "derivative of an inverse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gabriel's horn",
+      "aliases": ["torricelli's trumpet"],
+      "tier": "edge"
+    },
+    {
+      "display": "Parametric equation",
+      "aliases": ["parametric equations", "parametric", "parametrization"],
+      "tier": "edge"
+    },
+    {
+      "display": "Polar coordinates",
+      "aliases": ["polar", "polar curve", "polar form"],
+      "tier": "edge"
+    },
+    {
+      "display": "Separation of variables",
+      "aliases": ["separable equation", "separable differential equation", "separable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Linear approximation",
+      "aliases": [
+        "linearization",
+        "linearisation",
+        "tangent line approximation",
+        "local linearity",
+        "tangent approximation"
+      ],
+      "tier": "edge"
+    },
+    {
+      "display": "Newton's method",
+      "aliases": ["newton raphson", "newton", "newton's"],
+      "tier": "edge"
+    },
+    {
+      "display": "Range",
+      "aliases": ["range of a function"],
+      "tier": "edge"
+    },
+    {
+      "display": "Quadratic function",
+      "aliases": ["quadratic", "parabola", "quadratic equation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Real number",
+      "aliases": ["real numbers", "completeness"],
+      "tier": "edge"
+    },
+    {
+      "display": "Absolute value",
+      "aliases": ["modulus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Summation",
+      "aliases": ["sigma notation", "sigma", "sum", "summation notation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rational function",
+      "aliases": ["rational functions"],
+      "tier": "edge"
+    },
+    {
+      "display": "Dot product",
+      "aliases": ["scalar product", "inner product"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cross product",
+      "aliases": ["vector product"],
+      "tier": "edge"
+    },
+    {
+      "display": "Tangent plane",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Functional analysis",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Induction",
+      "aliases": ["mathematical induction", "proof by induction"],
+      "tier": "edge"
+    },
+    {
+      "display": "Constant rule",
+      "aliases": ["derivative of a constant"],
+      "tier": "edge"
+    },
+    {
+      "display": "Constant multiple rule",
+      "aliases": ["constant factor rule"],
+      "tier": "edge"
+    },
+    {
+      "display": "Saddle point",
+      "aliases": ["saddle"],
+      "tier": "edge"
+    },
+    {
+      "display": "Even function",
+      "aliases": ["even"],
+      "tier": "edge"
+    },
+    {
+      "display": "Odd function",
+      "aliases": ["odd"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hyperbolic function",
+      "aliases": ["hyperbolic functions", "sinh", "cosh", "tanh", "hyperbolic"],
+      "tier": "edge"
+    },
+    {
+      "display": "Inverse trigonometric function",
+      "aliases": ["inverse trig", "arcsin", "arctan", "arccos"],
+      "tier": "edge"
+    },
+    {
+      "display": "One-sided limit",
+      "aliases": ["left hand limit", "right hand limit", "left limit", "right limit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vector field",
+      "aliases": ["vector fields"],
+      "tier": "edge"
+    },
+    {
+      "display": "Trapezoidal rule",
+      "aliases": ["trapezium rule", "trapezoid rule"],
+      "tier": "edge"
+    },
+    {
+      "display": "Simpson's rule",
+      "aliases": ["simpson"],
+      "tier": "edge"
+    },
+    {
+      "display": "Precalculus",
+      "aliases": ["pre calculus"],
+      "tier": "edge"
+    },
+    {
+      "display": "Interval",
+      "aliases": ["open interval", "closed interval"],
+      "tier": "edge"
+    },
+    {
+      "display": "Exponential growth",
+      "aliases": ["population growth"],
+      "tier": "edge"
+    },
+    {
+      "display": "Initial value problem",
+      "aliases": ["ivp", "initial condition", "initial conditions"],
+      "tier": "edge"
+    },
+    {
+      "display": "Volume",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Set",
+      "aliases": ["set theory"],
+      "tier": "edge"
+    },
+    {
+      "display": "Topology",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Cauchy-Schwarz inequality",
+      "aliases": ["cauchy schwarz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Triangle inequality",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Riemann hypothesis",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Irrational number",
+      "aliases": ["irrational numbers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Rational number",
+      "aliases": ["rational numbers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Binomial theorem",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Numerical integration",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Surface area",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Radian",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Weierstrass substitution",
+      "aliases": [
+        "tangent half-angle substitution",
+        "half angle substitution",
+        "universal trigonometric substitution",
+        "t substitution",
+        "t formulae"
+      ],
+      "tier": "fattail",
+      "fact": "Michael Spivak's calculus textbook calls this trick the world's sneakiest substitution."
+    }
+  ],
+  "tail": [
+    "Curve sketching|graph sketching",
+    "Cusp",
+    "Fixed point",
+    "Codomain",
+    "Limit laws|limit law|algebra of limits",
+    "Reciprocal rule",
+    "Reverse power rule|power rule for integration",
+    "General Leibniz rule|leibniz product rule",
+    "Leibniz integral rule|feynman's trick|differentiation under the integral sign|feynman trick",
+    "Leibniz's notation",
+    "Newton's notation|dot notation|fluxion|fluxions",
+    "Faà di Bruno's formula|faa di bruno",
+    "Integral sign|integral symbol",
+    "Osculating circle",
+    "Monotonic function|monotonic|monotone|increasing function|decreasing function|monotonicity",
+    "Bounded function|bounded|boundedness",
+    "Periodic function|periodic",
+    "Composite function|composition|function composition",
+    "Piecewise function|piecewise|piecewise defined function",
+    "Step function|heaviside step function|heaviside",
+    "Dirac delta function|dirac delta|dirac|delta function",
+    "Gamma function|gamma",
+    "Beta function|beta",
+    "Riemann zeta function|zeta function|zeta",
+    "Error function|erf",
+    "Smooth function|smooth|infinitely differentiable|smoothness",
+    "Analytic function|analytic",
+    "Holomorphic function|holomorphic|complex differentiable",
+    "Meromorphic function|meromorphic",
+    "Entire function|entire",
+    "Cauchy-Riemann equations|cauchy riemann",
+    "Cauchy's integral theorem|cauchy goursat theorem",
+    "Cauchy's integral formula",
+    "Residue theorem|residue|residues|cauchy's residue theorem|residue calculus",
+    "Laurent series|laurent",
+    "Pole|simple pole",
+    "Singularity|essential singularity|isolated singularity",
+    "Branch cut|branch point",
+    "Analytic continuation",
+    "Conformal map|conformal mapping|conformal",
+    "Liouville's theorem|liouville",
+    "Rouché's theorem|rouche",
+    "Argument principle",
+    "Maximum modulus principle|maximum modulus",
+    "Riemann mapping theorem|riemann mapping",
+    "Uniform convergence|uniformly convergent",
+    "Pointwise convergence|pointwise",
+    "Absolute convergence|absolutely convergent",
+    "Conditional convergence|conditionally convergent",
+    "Uniform continuity|uniformly continuous",
+    "Absolute continuity|absolutely continuous",
+    "Lipschitz continuity|lipschitz|lipschitz continuous",
+    "Hölder continuity|holder continuity|holder condition",
+    "Radius of convergence|interval of convergence",
+    "Telescoping series|telescoping|telescoping sum",
+    "p-series|p series test|p test",
+    "Limit comparison test",
+    "Alternating series test|leibniz test|leibniz criterion",
+    "Divergence test|nth term test|term test",
+    "Dirichlet's test|dirichlet",
+    "Abel's test|abel",
+    "Cauchy condensation test|condensation test",
+    "Weierstrass M-test|m test",
+    "Cauchy sequence|cauchy sequences",
+    "Monotone convergence theorem|monotone convergence",
+    "Dominated convergence theorem|dominated convergence|dct",
+    "Fatou's lemma|fatou",
+    "Bolzano-Weierstrass theorem|bolzano weierstrass",
+    "Heine-Borel theorem|heine borel",
+    "Supremum|least upper bound|sup",
+    "Infimum|greatest lower bound|inf",
+    "Limit superior|lim sup|limsup",
+    "Limit inferior|lim inf|liminf",
+    "Indeterminate form|0/0|indeterminate",
+    "Riemann integral|riemann integration|riemann integrable",
+    "Lebesgue integral|lebesgue|lebesgue integration",
+    "Riemann-Stieltjes integral|stieltjes integral|stieltjes|riemann stieltjes",
+    "Itô integral|ito integral|stochastic integral|ito calculus|stochastic calculus",
+    "Measure|measure theory|lebesgue measure",
+    "Metric space|metric",
+    "Banach space|banach",
+    "Hilbert space|hilbert",
+    "Compactness|compact|compact set",
+    "Open set",
+    "Closed set",
+    "Neighbourhood|neighborhood",
+    "Dense set|dense",
+    "Cantor set",
+    "Cantor function|devil's staircase",
+    "Weierstrass function|weierstrass",
+    "Dirichlet function",
+    "Contraction mapping theorem|banach fixed point theorem|contraction mapping",
+    "Implicit function theorem",
+    "Inverse function theorem",
+    "Fubini's theorem|fubini|tonelli|fubini tonelli",
+    "Clairaut's theorem|schwarz's theorem|clairaut|symmetry of second derivatives|mixed partials|mixed partial derivative",
+    "Cauchy's mean value theorem|extended mean value theorem",
+    "Stone-Weierstrass theorem|stone weierstrass",
+    "Euler-Lagrange equation|euler lagrange",
+    "Calculus of variations|variational calculus|functional derivative",
+    "Fractional calculus|fractional derivative|half derivative",
+    "Conservative field|conservative vector field|potential function",
+    "Flux|flux integral",
+    "Level curve|contour line|level set",
+    "Spherical coordinates|spherical",
+    "Cylindrical coordinates|cylindrical",
+    "Integrating factor",
+    "Slope field|direction field",
+    "Euler's method",
+    "Average value of a function|average value",
+    "Elliptic integral|elliptic",
+    "Gaussian integral|gaussian",
+    "Convolution",
+    "Wronskian",
+    "Subderivative|subgradient|subdifferential",
+    "Weak derivative",
+    "Distribution|generalized function|schwartz distribution",
+    "Differential form|differential forms|exterior derivative",
+    "Jerk|jolt",
+    "Pappus's centroid theorem|pappus",
+    "Bernoulli numbers|bernoulli number",
+    "Euler's formula",
+    "Logarithmic derivative",
+    "Binomial series",
+    "Big O notation|big o|landau notation",
+    "Little o notation|little o",
+    "Total variation|bounded variation",
+    "Equicontinuity|equicontinuous",
+    "Arzelà-Ascoli theorem|arzela ascoli",
+    "Hyperreal number|nonstandard analysis|non standard analysis|hyperreals",
+    "Itô's lemma|ito lemma|ito's formula|ito formula",
+    "Euler-Mascheroni constant|euler mascheroni",
+    "Boundary value problem|boundary condition|boundary conditions",
+    "Tabular integration|di method|tabular method|tic tac toe method",
+    "Green's function",
+    "Green's identities|green's identity",
+    "Gradient theorem|fundamental theorem for line integrals|fundamental theorem of line integrals",
+    "Mean value theorem for integrals",
+    "Lagrange error bound|lagrange remainder|taylor remainder|remainder theorem",
+    "Subsequence",
+    "Limit point|accumulation point|cluster point",
+    "Harmonic function|harmonic functions",
+    "Homogeneous function|homogeneous",
+    "Norm|normed space",
+    "Lp space|lp spaces|l2 space",
+    "Hahn-Banach theorem|hahn banach",
+    "Baire category theorem|baire",
+    "Radon-Nikodym theorem|radon nikodym|radon nikodym derivative",
+    "Morera's theorem|morera",
+    "Picard-Lindelöf theorem|picard lindelof|picard's existence theorem",
+    "Casorati-Weierstrass theorem|casorati weierstrass",
+    "Schwarz lemma",
+    "Riemann rearrangement theorem|riemann series theorem",
+    "Nested interval theorem|nested intervals",
+    "Cauchy product",
+    "Taylor's inequality",
+    "Logistic growth|logistic|logistic curve",
+    "Boundary",
+    "Bijection|bijective|one to one function|injective|injection|surjective",
+    "Sigma-algebra|sigma field",
+    "Euler substitution",
+    "Catenary",
+    "Material derivative|convective derivative",
+    "Gateaux derivative|gateaux",
+    "Fréchet derivative|frechet",
+    "Sobolev space|sobolev"
+  ],
+  "ambiguous": [
+    {
+      "text": "extreme",
+      "answers": ["extreme-value-theorem", "extremum"]
+    },
+    {
+      "text": "cauchy's integral",
+      "answers": ["cauchy-s-integral-theorem", "cauchy-s-integral-formula"]
+    },
+    {
+      "text": "cauchy integral",
+      "answers": ["cauchy-s-integral-theorem", "cauchy-s-integral-formula"]
+    },
+    {
+      "text": "comparison",
+      "answers": ["comparison-test", "limit-comparison-test"]
+    },
+    {
+      "text": "substitute",
+      "answers": ["substitution-rule", "trigonometric-substitution"]
+    },
+    {
+      "text": "coordinates",
+      "answers": ["polar-coordinates", "spherical-coordinates", "cylindrical-coordinates"]
+    },
+    {
+      "text": "cauchy",
+      "answers": [
+        "cauchy-sequence",
+        "cauchy-s-integral-theorem",
+        "cauchy-riemann-equations",
+        "cauchy-schwarz-inequality"
+      ]
+    },
+    {
+      "text": "leibniz",
+      "answers": ["leibniz-s-notation", "general-leibniz-rule", "leibniz-integral-rule"]
+    },
+    {
+      "text": "leibniz rule",
+      "answers": ["general-leibniz-rule", "leibniz-integral-rule"]
+    },
+    {
+      "text": "euler",
+      "answers": ["euler-s-number", "euler-s-method", "euler-s-formula"]
+    },
+    {
+      "text": "euler's",
+      "answers": ["euler-s-number", "euler-s-method", "euler-s-formula"]
+    },
+    {
+      "text": "euler's constant",
+      "answers": ["euler-s-number", "euler-mascheroni-constant"]
+    },
+    {
+      "text": "ito",
+      "answers": ["ito-integral", "ito-s-lemma"]
+    },
+    {
+      "text": "maxima and minima",
+      "answers": ["maximum", "minimum"]
+    },
+    {
+      "text": "minima and maxima",
+      "answers": ["maximum", "minimum"]
+    },
+    {
+      "text": "max and min",
+      "answers": ["maximum", "minimum"]
+    }
+  ],
+  "notes": "Head ranked by first-course calculus. Sine, cosine and the other trigonometric functions count once. Integration and integral count once, and so do derivative and differentiation. Fat Tail fact: https://mathworld.wolfram.com/WeierstrassSubstitution.html and https://www.johndcook.com/blog/2023/12/07/weierstrass-trick/ (both quote Spivak). Remaining warnings are real pairs of similar names or short forms that name nothing alone; an exact spelling always wins. Constants count (e, pi), so 2.718 and 3.14 score."
+}
