@@ -139,9 +139,12 @@ const oneSpelling = (word: string): string => {
 };
 
 function read({ words, dropped }: Wording, source: 'listed' | 'typed'): Reading {
-  const key = words.map(plain).join('');
   const folded = new Set<string>();
-  for (const tokens of [words.map(plain), words.map(withoutPossessive)]) {
+  const bare = words.map(plain);
+  // Without a possessive both ways of reading it are the same.
+  const key = bare.join('');
+  const ways = words.some((word) => word.includes("'")) ? [bare, words.map(withoutPossessive)] : [bare];
+  for (const tokens of ways) {
     // The longer singular goes first: "cases" means "case" before it means "cas".
     // The singular of a listed word is another word ("Citizens" is not "citizen", "Jobs" is not "job"), so it has to
     // be written if it counts. Players may always type a plural.
@@ -157,7 +160,6 @@ function read({ words, dropped }: Wording, source: 'listed' | 'typed'): Reading 
   }
   folded.delete(key);
   const whole = dropped.length === 0;
-  const bare = words.map(plain);
   return { words: bare, key, folded: [...folded], whole, hollow: !whole && needsItsWords(bare), dropped };
 }
 

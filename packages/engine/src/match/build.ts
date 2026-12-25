@@ -66,6 +66,13 @@ export function buildIndex(
   const noFuzzy = new Set<string>();
   /** literal key -> its words, as the first author spaced them */
   const wordsOf = new Map<string, string[]>();
+  /** name -> its words. Splitting is the slow part, and every name is needed twice. */
+  const split = new Map<string, string[]>();
+  const wordsIn = (name: string): string[] => {
+    const words = split.get(name) ?? tokenize(name);
+    split.set(name, words);
+    return words;
+  };
 
   for (const { id, display, aliases, tier, fact, noFuzzy: exactOnly } of prompt.answers) {
     answers.set(id, fact === undefined ? { id, display, tier } : { id, display, tier, fact });
@@ -80,7 +87,7 @@ export function buildIndex(
       }
       const primary = all[0]!.key;
       addTo(i < names.length ? literal : folded, primary, id);
-      if (i < names.length && !wordsOf.has(primary)) wordsOf.set(primary, tokenize(name));
+      if (i < names.length && !wordsOf.has(primary)) wordsOf.set(primary, wordsIn(name));
       for (const reading of all) {
         for (const key of [reading.key, ...reading.folded]) {
           if (key === primary) continue;
@@ -146,9 +153,9 @@ export function buildIndex(
   const years: PromptIndex['years'] = new Map();
   for (const { id, display, aliases, noFuzzy: exactOnly } of prompt.answers) {
     for (const name of [display, ...aliases]) {
-      const split = splitYears(tokenize(name));
-      names.push({ answerId: id, ...split, noFuzzy: exactOnly === true, the: /^the\s/i.test(name) });
-      for (const year of split.years) addTo(years, id, year);
+      const listed = splitYears(wordsIn(name));
+      names.push({ answerId: id, ...listed, noFuzzy: exactOnly === true, the: /^the\s/i.test(name) });
+      for (const year of listed.years) addTo(years, id, year);
     }
   }
   for (const entry of prompt.ambiguous) {

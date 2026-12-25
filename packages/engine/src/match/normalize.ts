@@ -24,50 +24,57 @@ const SPELLED: Record<string, string> = { ä: 'ae', ö: 'oe', ü: 'ue', ø: 'oe'
  * "k-means ++", "C + +". Reading it as a separator would lock in another answer (J, B-tree, k-means).
  */
 export function splitWords(text: string): string[] {
-  const clean = text
-    // Pasted text can hold invisible characters inside a word.
-    .replace(/(?!\s)\p{Default_Ignorable_Code_Point}/gu, '')
-    .replaceAll('♯', '#')
-    .replaceAll('×', 'x')
-    .normalize('NFKD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    // Numbers as they are said: 2.7 is not 27, -1 is not 1, and 1/2 is not 12.
-    .replace(/(?<=[0-9])\.(?=[0-9])/g, 'point')
-    .replace(/^\s*[-−](?=[0-9]+(?:point[0-9]+)?\s*$)/, 'minus ')
-    .replace(/(?<=[0-9])⁄(?=[0-9])|(?<=(?<![0-9a-z/])1)\/(?=[2-9](?![0-9/]))/g, ' over ')
-    .replace(/(?<=[0-9])\^(?=-?[0-9])/g, 'to')
-    .replace(/(?<=[0-9])\s?%(?![a-z0-9])/g, ' percent ')
-    .replace(/[α-ω√∞]/g, (c) => SYMBOLS[c]!)
-    .replace(/[łøßæđı]/g, (c) => LETTERS[c] ?? c)
-    // From here on "’" only stands for a possessive.
-    .replace(/([a-z0-9])['’‘`]s(?![a-z0-9])/g, '$1’s')
-    .replace(/['‘"“”`]|(?<![a-z0-9])’|’(?!s(?![a-z0-9]))/g, '')
-    .replace(/&/g, ' and ')
-    // %B and %R are read as they are said; the bare letter names nothing.
-    .replace(/%\s?(?=[a-z](?![a-z0-9]))/g, ' percent ')
-    // Read as they are said: ".com bubble", and "NT$", "A$" as one word, so that this "a" is no article.
-    .replace(/(?<![a-z0-9])\.com(?![a-z0-9])/g, ' dot com')
-    .replace(/(?<![a-z0-9])([a-z]{1,3})\$(?![a-z0-9])/g, '$1dollar')
-    // Dotted or slashed initials are one word: A.I.G., N.V., U.S., S/A, P/E.
-    .replace(/(?<![a-z0-9])[a-z](?:(?:\.\s?|\/)[a-z](?![a-z0-9+#*’]))+/g, (run) => run.replace(/[^a-z]/g, ''))
-    .replace(/\+\s+\+/g, '++')
-    .replace(/([a-z0-9])\.?\s*(\+\+)(?![a-z0-9+#])/g, '$1$2')
-    .replace(/(?<![a-z0-9])([a-z])\s+#(?![a-z0-9+#])/g, '$1#')
-    // One "+" may also mean "and": it joins only a lone letter that a whole word follows (not "S + P 500").
-    .replace(/(?<![a-z0-9])([a-z])\s+\+(?=\s+[a-z]{2})/g, '$1+')
-    .replace(/(?<![a-z0-9])([a-z])--(?![a-z0-9-])/g, '$1¦')
-    // An "a" tied to the next word by a sign is part of the name, not an article: A.NET, A-0, A-Mark.
-    .replace(/(?<![a-z0-9])a[^a-z0-9\s*+#’]+(?=[a-z0-9])/g, 'a')
-    // Signs are kept where described above; anything else that is not [a-z0-9] is a separator.
-    .replace(
-      /((?<![a-z0-9])[a-z]\*(?![a-z0-9*])|[a-z0-9][+#]*|[’¦])|[^a-z0-9]/g,
-      (_, kept: string | undefined) => kept ?? ' ',
-    )
-    .replaceAll('’', "'")
-    .replaceAll('¦', '--');
+  // Most names are plain words, which none of the rules below touch. Skipping them halves the time to load a prompt.
+  const clean = /^[a-z0-9 ]*$/i.test(text) ? text.toLowerCase() : cleaned(text);
   const tokens = clean.split(' ').filter(Boolean);
   return tokens.length > 1 && tokens[0] === 'the' ? tokens.slice(1) : tokens;
+}
+
+function cleaned(text: string): string {
+  return (
+    text
+      // Pasted text can hold invisible characters inside a word.
+      .replace(/(?!\s)\p{Default_Ignorable_Code_Point}/gu, '')
+      .replaceAll('♯', '#')
+      .replaceAll('×', 'x')
+      .normalize('NFKD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      // Numbers as they are said: 2.7 is not 27, -1 is not 1, and 1/2 is not 12.
+      .replace(/(?<=[0-9])\.(?=[0-9])/g, 'point')
+      .replace(/^\s*[-−](?=[0-9]+(?:point[0-9]+)?\s*$)/, 'minus ')
+      .replace(/(?<=[0-9])⁄(?=[0-9])|(?<=(?<![0-9a-z/])1)\/(?=[2-9](?![0-9/]))/g, ' over ')
+      .replace(/(?<=[0-9])\^(?=-?[0-9])/g, 'to')
+      .replace(/(?<=[0-9])\s?%(?![a-z0-9])/g, ' percent ')
+      .replace(/[α-ω√∞]/g, (c) => SYMBOLS[c]!)
+      .replace(/[łøßæđı]/g, (c) => LETTERS[c] ?? c)
+      // From here on "’" only stands for a possessive.
+      .replace(/([a-z0-9])['’‘`]s(?![a-z0-9])/g, '$1’s')
+      .replace(/['‘"“”`]|(?<![a-z0-9])’|’(?!s(?![a-z0-9]))/g, '')
+      .replace(/&/g, ' and ')
+      // %B and %R are read as they are said; the bare letter names nothing.
+      .replace(/%\s?(?=[a-z](?![a-z0-9]))/g, ' percent ')
+      // Read as they are said: ".com bubble", and "NT$", "A$" as one word, so that this "a" is no article.
+      .replace(/(?<![a-z0-9])\.com(?![a-z0-9])/g, ' dot com')
+      .replace(/(?<![a-z0-9])([a-z]{1,3})\$(?![a-z0-9])/g, '$1dollar')
+      // Dotted or slashed initials are one word: A.I.G., N.V., U.S., S/A, P/E.
+      .replace(/(?<![a-z0-9])[a-z](?:(?:\.\s?|\/)[a-z](?![a-z0-9+#*’]))+/g, (run) => run.replace(/[^a-z]/g, ''))
+      .replace(/\+\s+\+/g, '++')
+      .replace(/([a-z0-9])\.?\s*(\+\+)(?![a-z0-9+#])/g, '$1$2')
+      .replace(/(?<![a-z0-9])([a-z])\s+#(?![a-z0-9+#])/g, '$1#')
+      // One "+" may also mean "and": it joins only a lone letter that a whole word follows (not "S + P 500").
+      .replace(/(?<![a-z0-9])([a-z])\s+\+(?=\s+[a-z]{2})/g, '$1+')
+      .replace(/(?<![a-z0-9])([a-z])--(?![a-z0-9-])/g, '$1¦')
+      // An "a" tied to the next word by a sign is part of the name, not an article: A.NET, A-0, A-Mark.
+      .replace(/(?<![a-z0-9])a[^a-z0-9\s*+#’]+(?=[a-z0-9])/g, 'a')
+      // Signs are kept where described above; anything else that is not [a-z0-9] is a separator.
+      .replace(
+        /((?<![a-z0-9])[a-z]\*(?![a-z0-9*])|[a-z0-9][+#]*|[’¦])|[^a-z0-9]/g,
+        (_, kept: string | undefined) => kept ?? ' ',
+      )
+      .replaceAll('’', "'")
+      .replaceAll('¦', '--')
+  );
 }
 
 /** The umlauts written out, as Germans do without the key: Goedel, Hoelder. null for a text without any. */
