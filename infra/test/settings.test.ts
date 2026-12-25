@@ -27,7 +27,7 @@ describe('parseSettings', () => {
     ['{"domainName":"https://example.com"}', /plain lower-case host name/],
     ['{"domainName":"play.example.com"}', /needs "certificateArn"/],
     ['{"domainName":"play.example.com","hostedZoneId":"Z1"}', /Set both/],
-    ['{"domainName":"play.other.com","hostedZoneId":"Z1","hostedZoneName":"example.com"}', /not inside/],
+    ['{"region":"us-east-1","domainName":"play.other.com","hostedZoneId":"Z1","hostedZoneName":"example.com"}', /not inside/],
     ['{"domainName":"a.example.com","certificateArn":"arn:aws:acm:eu-west-1:1:certificate/x"}', /us-east-1/],
     ['{"region":"Ohio"}', /AWS Region/],
     ['{"enableWaf":true}', /need "region" us-east-1/],
