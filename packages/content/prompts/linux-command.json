@@ -21,7 +21,7 @@
   "answers": [
     {
       "display": "ls",
-      "aliases": ["ls -la", "ls -l", "ll", "ls -l -a", "ls -lh", "ls -a"],
+      "aliases": ["ls -la", "ls -l", "ll", "ls -l -a", "ls -lh", "ls -a", "ls -lah"],
       "tier": "consensus"
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "display": "man",
-      "aliases": ["manual"],
+      "aliases": ["manual", "man page"],
       "tier": "crowded"
     },
     {
@@ -118,7 +118,8 @@
     },
     {
       "display": "chown",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["chown -R"]
     },
     {
       "display": "ps",
@@ -139,7 +140,8 @@
     },
     {
       "display": "head",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["head -n"]
     },
     {
       "display": "tail",
@@ -157,7 +159,8 @@
     },
     {
       "display": "nano",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["nano editor"]
     },
     {
       "display": "ping",
@@ -213,11 +216,13 @@
     },
     {
       "display": "uniq",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["uniq -c"]
     },
     {
       "display": "wc",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["wc -l"]
     },
     {
       "display": "diff",
@@ -225,7 +230,7 @@
     },
     {
       "display": "ln",
-      "aliases": ["symlink"],
+      "aliases": ["symlink", "ln -s"],
       "tier": "offindex"
     },
     {
@@ -252,11 +257,13 @@
     },
     {
       "display": "yum",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["yum install"]
     },
     {
       "display": "pacman",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["pacman -S"]
     },
     {
       "display": "dnf",
@@ -335,7 +342,8 @@
     },
     {
       "display": "git",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["git commit", "git clone"]
     },
     {
       "display": "scp",
@@ -355,12 +363,13 @@
     },
     {
       "display": "ip",
-      "aliases": ["ip addr"],
+      "aliases": ["ip addr", "ip a"],
       "tier": "offindex"
     },
     {
       "display": "shutdown",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["shutdown now", "shutdown -h now"]
     },
     {
       "display": "reboot",
@@ -401,7 +410,7 @@
     },
     {
       "display": "crontab",
-      "aliases": ["cron"],
+      "aliases": ["cron", "crontab -e"],
       "tier": "offindex"
     },
     {
@@ -495,13 +504,13 @@
     },
     {
       "display": "brew",
-      "aliases": ["homebrew"],
+      "aliases": ["homebrew", "brew install"],
       "tier": "offindex"
     },
     {
       "display": "pip",
       "tier": "offindex",
-      "aliases": ["pip3"]
+      "aliases": ["pip3", "pip install"]
     },
     {
       "display": "python",
@@ -511,7 +520,7 @@
     {
       "display": "docker",
       "tier": "offindex",
-      "aliases": ["docker compose"]
+      "aliases": ["docker compose", "docker ps", "docker run"]
     },
     {
       "display": "node",
@@ -519,7 +528,8 @@
     },
     {
       "display": "npm",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["npm install"]
     },
     {
       "display": "locate",
@@ -1391,6 +1401,10 @@
       "aliases": ["steam locomotive"],
       "tier": "fattail",
       "fact": "Mistype ls as sl and a steam locomotive chugs across your terminal."
+    },
+    {
+      "display": "wireshark",
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -1848,7 +1862,6 @@
     "sqlmap",
     "aircrack-ng",
     "msfconsole|metasploit",
-    "wireshark",
     "tshark",
     "ettercap",
     "arping",
@@ -2039,7 +2052,9 @@
     "kpartx",
     "testdisk",
     "photorec",
-    "ddrescue|gddrescue"
+    "ddrescue|gddrescue",
+    "ipconfig",
+    "vimdiff"
   ],
   "ambiguous": []
 }

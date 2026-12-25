@@ -126,7 +126,9 @@
         "macro f1",
         "micro f1",
         "weighted f1",
-        "f1 measure"
+        "f1 measure",
+        "f one",
+        "f-one"
       ],
       "tier": "consensus"
     },
@@ -528,7 +530,15 @@
     },
     {
       "display": "Residual sum of squares",
-      "aliases": ["rss", "sum of squared errors", "sse", "sum of squared residuals"],
+      "aliases": [
+        "rss",
+        "sum of squared errors",
+        "sse",
+        "sum of squared residuals",
+        "sum of squares",
+        "least squares",
+        "least squares loss"
+      ],
       "tier": "edge"
     },
     {
@@ -709,6 +719,16 @@
       "display": "COMET",
       "aliases": [],
       "noFuzzy": true
+    },
+    {
+      "display": "Hallucination rate",
+      "aliases": ["hallucination"],
+      "tier": "edge"
+    },
+    {
+      "display": "Win rate",
+      "aliases": ["win ratio"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -777,8 +797,8 @@
     "Exact match|em",
     "Pass@k|pass at k",
     "Elo rating|elo",
-    "Precision at k|p@k|precision@k",
-    "Recall at k|recall@k",
+    "Precision at k|p@k|precision@k|precision@10|precision@5",
+    "Recall at k|recall@k|recall@10|recall@5",
     "Lift|lift chart|gain chart|lift curve|gain",
     "Kolmogorov-Smirnov statistic|ks|ks statistic|kolmogorov smirnov|ks test",
     "Fowlkes-Mallows index|fowlkes mallows|g measure",

@@ -126,7 +126,7 @@
     {
       "display": "Pint",
       "tier": "offindex",
-      "aliases": ["pt", "half pint", "US pint", "imperial pint"]
+      "aliases": ["half pint", "US pint", "imperial pint"]
     },
     {
       "display": "Quart",
@@ -196,7 +196,7 @@
     {
       "display": "Ohm",
       "tier": "offindex",
-      "aliases": []
+      "aliases": ["Ω"]
     },
     {
       "display": "Calorie",
@@ -426,7 +426,7 @@
     {
       "display": "Gray",
       "tier": "edge",
-      "aliases": []
+      "aliases": ["Gy"]
     },
     {
       "display": "Sievert",
@@ -456,7 +456,7 @@
     {
       "display": "Micrometre",
       "tier": "edge",
-      "aliases": ["micrometer", "micron", "um"]
+      "aliases": ["micrometer", "micron", "um", "μm"]
     },
     {
       "display": "Picometre",
@@ -466,7 +466,7 @@
     {
       "display": "Microsecond",
       "tier": "edge",
-      "aliases": ["usec"]
+      "aliases": ["usec", "μs"]
     },
     {
       "display": "Fortnight",
@@ -571,7 +571,7 @@
     {
       "display": "Megawatt",
       "tier": "edge",
-      "aliases": ["MW"]
+      "aliases": []
     },
     {
       "display": "Gigawatt",
@@ -656,7 +656,7 @@
     {
       "display": "Microgram",
       "tier": "edge",
-      "aliases": ["mcg", "ug"]
+      "aliases": ["mcg", "ug", "μg"]
     },
     {
       "display": "Decimetre",
@@ -838,13 +838,128 @@
       "tier": "fattail",
       "aliases": [],
       "fact": "MIT students measured Harvard Bridge in pledge Oliver Smoot, finding 364.4 of them plus one ear."
+    },
+    {
+      "display": "Kilohm",
+      "aliases": ["kiloohm", "kΩ"],
+      "tier": "edge"
+    },
+    {
+      "display": "Microfarad",
+      "aliases": ["μF"],
+      "tier": "edge"
+    },
+    {
+      "display": "Picofarad",
+      "aliases": ["pF"]
+    },
+    {
+      "display": "Weber",
+      "aliases": ["Wb"],
+      "tier": "edge"
+    },
+    {
+      "display": "Kilograms per cubic metre",
+      "aliases": ["kg/m3"]
+    },
+    {
+      "display": "Foot-pound",
+      "aliases": ["ft lb", "ft-lb"]
+    },
+    {
+      "display": "Katal",
+      "aliases": ["kat"]
+    },
+    {
+      "display": "Henry",
+      "tier": "edge"
+    },
+    {
+      "display": "Kilohertz",
+      "aliases": ["kHz"],
+      "tier": "edge"
+    },
+    {
+      "display": "Millivolt",
+      "aliases": ["mV"],
+      "tier": "edge"
+    },
+    {
+      "display": "Terawatt-hour",
+      "aliases": ["TWh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gigawatt-hour",
+      "aliases": ["GWh"],
+      "tier": "edge"
+    },
+    {
+      "display": "Megajoule",
+      "aliases": ["MJ"],
+      "tier": "edge"
+    },
+    {
+      "display": "Hectopascal",
+      "aliases": ["hPa"],
+      "tier": "edge"
+    },
+    {
+      "display": "Millibar",
+      "aliases": ["mbar"],
+      "tier": "edge"
+    },
+    {
+      "display": "Gauss",
+      "tier": "edge"
+    },
+    {
+      "display": "Curie",
+      "tier": "edge"
+    },
+    {
+      "display": "Ream",
+      "tier": "edge"
+    },
+    {
+      "display": "Gross",
+      "tier": "edge"
+    },
+    {
+      "display": "Octave",
+      "tier": "edge"
+    },
+    {
+      "display": "Kilobit",
+      "aliases": ["kbit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zettabyte",
+      "aliases": ["ZB"],
+      "tier": "edge"
+    },
+    {
+      "display": "Yottabyte",
+      "aliases": ["YB"],
+      "tier": "edge"
+    },
+    {
+      "display": "Baud",
+      "tier": "edge"
+    },
+    {
+      "display": "Scoville",
+      "aliases": ["Scoville heat unit", "SHU", "scovilles", "Scoville scale"],
+      "tier": "edge"
+    },
+    {
+      "display": "Word",
+      "tier": "edge"
     }
   ],
   "tail": [
-    "Henry",
-    "Weber",
     "Siemens|mho",
-    "Katal",
     "Steradian|sr",
     "Chain",
     "Span",
@@ -852,15 +967,11 @@
     "Gill",
     "Troy ounce|oz t",
     "Therm",
-    "Zettabyte|ZB",
-    "Yottabyte|YB",
     "Nibble|nybble",
     "Kibibyte|KiB",
     "Mebibyte|MiB",
     "Gibibyte|GiB",
     "Tebibyte|TiB",
-    "Kilobit|kbit",
-    "Baud",
     "FLOPS|floating point operations per second",
     "Nanogram|ng",
     "Picosecond|ps",
@@ -965,9 +1076,7 @@
     "Register ton|gross ton",
     "Load",
     "Bale",
-    "Ream",
     "Quire",
-    "Gross",
     "Baker's dozen",
     "Great gross",
     "Parts per billion|ppb",
@@ -976,7 +1085,6 @@
     "Arcsecond|second of arc",
     "Gradian|grad|gon",
     "Turn|revolution",
-    "Octave",
     "Cent",
     "Semitone",
     "Phon",
@@ -986,10 +1094,8 @@
     "Erg",
     "Poise",
     "Stokes",
-    "Gauss",
     "Maxwell",
     "Oersted",
-    "Curie",
     "Rutherford",
     "Roentgen|röntgen",
     "Rem",
@@ -1000,25 +1106,16 @@
     "Kilogram-force|kilopond|kgf",
     "Pound-force|lbf",
     "Newton metre|newton meter",
-    "Foot-pound|ft lb",
     "Kilonewton|kilonewtons",
-    "Hectopascal|hPa",
     "Megapascal|MPa",
-    "Millibar|mbar",
     "Centipoise",
-    "Megajoule|MJ",
     "Ton of TNT|kiloton|tons of TNT|megaton of TNT|kiloton of TNT",
     "Tonne of oil equivalent|toe",
     "Barrel of oil equivalent|boe",
     "Ampere-hour|amp hour|Ah|mAh|milliampere hour",
-    "Millivolt|mV",
-    "Kilohertz|kHz",
     "Terahertz|THz",
     "Volt-ampere|VA",
-    "Kilohm|kiloohm",
-    "Microfarad",
     "Nanofarad",
-    "Picofarad",
     "Diopter|dioptre",
     "Darcy",
     "Nit",
@@ -1029,11 +1126,9 @@
     "Feet per second",
     "Litres per 100 kilometres|liters per 100 km|L/100km",
     "Bits per second",
-    "Kilograms per cubic metre",
     "G-force|g force",
     "Beaufort|beaufort number|Beaufort scale",
     "Mohs|Mohs scale",
-    "Scoville|Scoville heat unit|SHU|scovilles|Scoville scale",
     "Denier",
     "Tex",
     "Gauge|wire gauge",
@@ -1067,8 +1162,6 @@
     "Erlang",
     "Shannon",
     "Hartley",
-    "Gigawatt-hour|GWh",
-    "Terawatt-hour|TWh",
     "Terawatt|TW",
     "Microwatt",
     "Microampere|microamp",
@@ -1115,7 +1208,6 @@
     "Qubit",
     "Nat",
     "Trit",
-    "Word",
     "Gigapixel",
     "Lines per inch|LPI",
     "Kiloelectronvolt|keV",
@@ -1279,6 +1371,18 @@
     {
       "text": "megaton",
       "answers": ["megatonne", "ton-of-tnt"]
+    },
+    {
+      "text": "mw",
+      "answers": ["megawatt", "milliwatt"]
+    },
+    {
+      "text": "pt",
+      "answers": ["pint", "point"]
+    },
+    {
+      "text": "MΩ",
+      "answers": ["megaohm", "milliohm"]
     }
   ]
 }

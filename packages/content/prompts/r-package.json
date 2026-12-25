@@ -21,7 +21,7 @@
     },
     {
       "display": "dplyr",
-      "aliases": ["deeplyr"],
+      "aliases": ["deeplyr", "dyplr"],
       "tier": "consensus"
     },
     {
@@ -137,7 +137,8 @@
     },
     {
       "display": "reshape2",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["reshape"]
     },
     {
       "display": "stats",
@@ -938,6 +939,10 @@
       "aliases": ["wes anderson"],
       "tier": "fattail",
       "fact": "It paints your charts in colour palettes taken from the films of one very symmetrical director."
+    },
+    {
+      "display": "mstate",
+      "noFuzzy": true
     }
   ],
   "tail": [
@@ -1036,7 +1041,6 @@
     "survminer",
     "cmprsk",
     "flexsurv",
-    "mstate",
     "rms",
     "timereg",
     "randomForestSRC",

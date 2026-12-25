@@ -41,7 +41,7 @@
     {
       "display": "IP",
       "tier": "consensus",
-      "aliases": ["internet protocol", "IPv4", "IPv6", "IP address", "IP version 6", "IP version 4", "internet"]
+      "aliases": ["internet protocol", "IPv4", "IPv6", "IP address", "IP version 6", "IP version 4"]
     },
     {
       "display": "SMTP",
@@ -458,6 +458,23 @@
       "tier": "fattail",
       "aliases": ["IP over avian carriers", "avian carriers", "carrier pigeon", "RFC 1149"],
       "fact": "An April Fools standard from 1990 for sending internet data by pigeon, later tried with real birds."
+    },
+    {
+      "display": "Tor",
+      "aliases": ["onion routing"],
+      "tier": "edge"
+    },
+    {
+      "display": "WHOIS",
+      "tier": "edge"
+    },
+    {
+      "display": "rsync",
+      "tier": "edge"
+    },
+    {
+      "display": "Syslog",
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -501,7 +518,6 @@
     "ARCnet",
     "NNTP|network news transfer protocol|usenet",
     "Finger",
-    "WHOIS",
     "Gemini",
     "RSVP|resource reservation protocol",
     "RTCP",
@@ -535,7 +551,6 @@
     "RS-232|serial",
     "RS-485",
     "WebDAV",
-    "rsync",
     "AFP|apple filing protocol",
     "iSCSI",
     "Fibre Channel|fiber channel|FCoE",
@@ -560,7 +575,6 @@
     "ActivityPub",
     "Matrix",
     "IPFS",
-    "Syslog",
     "NetFlow",
     "TR-069|CWMP",
     "SMPP",
@@ -693,7 +707,6 @@
     "Teredo",
     "SSTP|secure socket tunneling protocol",
     "Shadowsocks",
-    "Tor|onion routing",
     "AT Protocol|atproto",
     "Nostr",
     "Gnutella",

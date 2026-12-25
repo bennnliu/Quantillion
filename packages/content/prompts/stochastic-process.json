@@ -17,7 +17,7 @@
     "https://en.wikipedia.org/wiki/Chinese_restaurant_process"
   ],
   "ambiguous": [],
-  "notes": "Includes price, rate and volatility models that are defined by a random process, and time series processes. Fat Tail fact: https://en.wikipedia.org/wiki/Chinese_restaurant_process and https://arxiv.org/pdf/1106.2697 A Karhunen-Loève expansion is a theorem, not a process, so it is out. Monte Carlo is a method, not a process.",
+  "notes": "Includes price, rate and volatility models that are defined by a random process, and time series processes. Fat Tail fact: https://en.wikipedia.org/wiki/Chinese_restaurant_process and https://arxiv.org/pdf/1106.2697 A Karhunen-Loève expansion is a theorem, not a process, so it is out. Monte Carlo simulation counts because many players type it and other simulation methods (MCMC, Gibbs) are in.",
   "answers": [
     {
       "display": "Brownian motion",
@@ -606,8 +606,14 @@
       "tier": "edge"
     },
     {
-      "display": "Kalman filter process",
-      "aliases": ["state space model", "linear gaussian state space model", "kalman filter", "kalman", "state space"],
+      "display": "State space model",
+      "aliases": [
+        "linear gaussian state space model",
+        "kalman filter",
+        "kalman",
+        "state space",
+        "kalman filter process"
+      ],
       "tier": "edge"
     },
     {
@@ -617,7 +623,7 @@
     },
     {
       "display": "Absorbing Markov chain",
-      "aliases": ["absorbing chain"],
+      "aliases": ["absorbing chain", "snakes and ladders", "chutes and ladders"],
       "tier": "edge"
     },
     {
@@ -627,7 +633,7 @@
     },
     {
       "display": "Independent and identically distributed sequence",
-      "aliases": ["iid", "iid process", "iid sequence", "dice", "dice roll", "rolling dice", "dice rolls"],
+      "aliases": ["iid", "iid process", "iid sequence", "dice", "dice roll", "rolling dice", "dice rolls", "roulette"],
       "tier": "edge"
     },
     {
@@ -732,6 +738,11 @@
       "aliases": ["chinese restaurant", "crp"],
       "tier": "fattail",
       "fact": "Each new diner joins a busy table or starts a new one, in a restaurant with endless tables."
+    },
+    {
+      "display": "Monte Carlo simulation",
+      "aliases": ["monte carlo", "monte carlo method"],
+      "tier": "offindex"
     }
   ],
   "tail": [
@@ -771,7 +782,7 @@
     "Gibbs point process|gibbs process",
     "Strauss process|strauss",
     "Marked point process|marked poisson process",
-    "Marked renewal reward process|renewal reward process|renewal reward",
+    "Renewal reward process|renewal reward",
     "Alternating renewal process",
     "Delayed renewal process",
     "Regenerative process|regenerative",

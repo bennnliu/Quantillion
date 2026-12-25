@@ -877,22 +877,62 @@
       "tier": "fattail",
       "aliases": ["rubber duck debugging", "rubber ducky", "duck", "rubber ducking"],
       "fact": "Programmers explain broken code line by line to a toy duck until they spot the mistake themselves."
+    },
+    {
+      "display": "Vite",
+      "tier": "offindex"
+    },
+    {
+      "display": "Gradle",
+      "tier": "offindex"
+    },
+    {
+      "display": "CMake",
+      "tier": "offindex"
+    },
+    {
+      "display": "Bazel",
+      "tier": "edge"
+    },
+    {
+      "display": "pnpm",
+      "tier": "edge"
+    },
+    {
+      "display": "WebStorm",
+      "tier": "edge"
+    },
+    {
+      "display": "GDB",
+      "aliases": ["gnu debugger"],
+      "tier": "edge"
+    },
+    {
+      "display": "Valgrind",
+      "tier": "edge"
+    },
+    {
+      "display": "Insomnia",
+      "tier": "edge"
+    },
+    {
+      "display": "SonarQube",
+      "aliases": ["sonar"],
+      "tier": "edge"
+    },
+    {
+      "display": "CircleCI",
+      "aliases": ["circle ci"],
+      "tier": "edge"
     }
   ],
   "tail": [
-    "WebStorm",
     "CLion",
     "NetBeans",
-    "pnpm",
-    "Gradle",
-    "CMake",
     "GCC|gnu compiler collection",
     "Clang",
-    "GDB|gnu debugger",
-    "Valgrind",
     "Puppet",
     "Chef",
-    "CircleCI|circle ci",
     "Travis CI|travis",
     "Argo CD|argocd",
     "Helm",
@@ -900,9 +940,6 @@
     "Splunk",
     "Playwright",
     "JUnit",
-    "SonarQube|sonar",
-    "Vite",
-    "Insomnia",
     "iTerm2|iterm",
     "Zsh",
     "tmux",
@@ -1025,7 +1062,6 @@
     "Poetry",
     "uv",
     "CocoaPods",
-    "Bazel",
     "Ninja",
     "MSBuild",
     "Ant|apache ant",

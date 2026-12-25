@@ -907,34 +907,105 @@
       "tier": "fattail",
       "aliases": ["clever hans"],
       "fact": "Named after a horse that seemed to do sums but was really reading the face of whoever asked."
+    },
+    {
+      "display": "SVM",
+      "aliases": ["support vector machine"],
+      "tier": "offindex"
+    },
+    {
+      "display": "KNN",
+      "aliases": ["k nearest neighbors", "k nearest neighbours", "nearest neighbor"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Naive Bayes",
+      "tier": "offindex"
+    },
+    {
+      "display": "Sigmoid",
+      "aliases": ["logistic function"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Tanh",
+      "aliases": ["hyperbolic tangent"],
+      "tier": "edge"
+    },
+    {
+      "display": "Autoencoder",
+      "tier": "edge"
+    },
+    {
+      "display": "Encoder",
+      "tier": "edge"
+    },
+    {
+      "display": "Decoder",
+      "tier": "edge"
+    },
+    {
+      "display": "Genetic algorithm",
+      "aliases": ["evolutionary algorithm", "genetic programming"],
+      "tier": "edge"
+    },
+    {
+      "display": "Expert system",
+      "tier": "edge"
+    },
+    {
+      "display": "LoRA",
+      "aliases": ["low rank adaptation"],
+      "tier": "edge"
+    },
+    {
+      "display": "Q-learning",
+      "tier": "edge"
+    },
+    {
+      "display": "OCR",
+      "aliases": ["optical character recognition"],
+      "tier": "edge"
+    },
+    {
+      "display": "Cross-entropy",
+      "aliases": ["cross entropy loss", "log loss"],
+      "tier": "edge"
+    },
+    {
+      "display": "Mean squared error",
+      "aliases": ["mse"],
+      "tier": "edge"
+    },
+    {
+      "display": "Momentum",
+      "tier": "edge"
+    },
+    {
+      "display": "Bagging",
+      "aliases": ["bootstrap aggregating"],
+      "tier": "edge"
+    },
+    {
+      "display": "Beam search",
+      "tier": "edge"
     }
   ],
   "tail": [
     "Feature selection",
     "Feature extraction",
-    "Sigmoid|logistic function",
     "Exploding gradient|exploding gradients",
-    "Momentum",
     "Weight initialization",
     "Layer normalization|layer norm",
     "ROC curve|roc|auc|roc auc",
-    "Bagging|bootstrap aggregating",
-    "SVM|support vector machine",
-    "KNN|k nearest neighbors|k nearest neighbours|nearest neighbor",
-    "Naive Bayes",
     "In-context learning",
     "Data leakage|leakage",
-    "Autoencoder",
     "Variational autoencoder|vae",
-    "Encoder",
-    "Decoder",
     "Mixture of experts|moe",
     "Pruning",
-    "LoRA|low rank adaptation",
     "Scaling laws|scaling",
     "Grokking",
     "Policy",
-    "Q-learning",
     "Exploration vs exploitation|explore exploit|exploration",
     "Markov decision process|mdp",
     "Self-supervised learning",
@@ -945,15 +1016,12 @@
     "Multi-head attention",
     "Cross-attention",
     "Residual connection|skip connection",
-    "Beam search",
     "Top-k sampling|top k",
     "Top-p sampling|top p|nucleus sampling",
     "Greedy decoding",
     "Perplexity",
     "BLEU score|bleu",
-    "Cross-entropy|cross entropy loss|log loss",
     "KL divergence",
-    "Mean squared error|mse",
     "MAE|mean absolute error",
     "RMSE",
     "R-squared|r2",
@@ -1003,7 +1071,6 @@
     "Monte Carlo tree search|mcts",
     "Minimax",
     "A* search|a star",
-    "Genetic algorithm|evolutionary algorithm|genetic programming",
     "Swarm intelligence|particle swarm|particle swarm optimization",
     "Symbolic AI|gofai",
     "Connectionism",
@@ -1049,7 +1116,6 @@
     "Catastrophic forgetting",
     "Curse of dimensionality",
     "Early stopping",
-    "Expert system",
     "Generative model",
     "Discriminative model",
     "Chat completion",
@@ -1069,7 +1135,6 @@
     "AutoML|automated machine learning",
     "Neural architecture search|nas",
     "Dot product",
-    "Tanh|hyperbolic tangent",
     "GELU",
     "Leaky ReLU",
     "Swish",
@@ -1178,7 +1243,6 @@
     "Part-of-speech tagging|pos tagging",
     "Summarization|summarisation",
     "Question answering",
-    "OCR|optical character recognition",
     "Siamese network",
     "Triplet loss",
     "Hinge loss",
@@ -1245,7 +1309,8 @@
     "Steering vector",
     "Abliteration",
     "Needle in a haystack",
-    "Lost in the middle"
+    "Lost in the middle",
+    "Train-test split"
   ],
   "ambiguous": [],
   "notes": "Open list. Concepts, methods and jargon. Named products (ChatGPT and so on) belong to ai-model. Overlaps ml-model, probability-term and statistical-method. Fat Tail sources: https://en.wikipedia.org/wiki/Clever_Hans and https://mindfulmodeler.substack.com/p/what-a-horse-can-tell-us-about-machine Near-neighbour warnings are distinct terms."

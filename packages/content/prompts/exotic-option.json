@@ -95,7 +95,12 @@
         "single name option",
         "shares",
         "equities",
-        "stocks"
+        "stocks",
+        "tesla option",
+        "apple option",
+        "tsla",
+        "nvda option",
+        "nvidia option"
       ],
       "tier": "offindex"
     },
@@ -114,7 +119,9 @@
         "sensex option",
         "ndx option",
         "bank nifty",
-        "s&p option"
+        "s&p option",
+        "xsp",
+        "xsp option"
       ],
       "tier": "offindex"
     },
@@ -179,7 +186,8 @@
         "agricultural option",
         "wheat option",
         "corn option",
-        "commodities"
+        "commodities",
+        "silver option"
       ],
       "tier": "offindex"
     },
@@ -529,7 +537,7 @@
     },
     {
       "display": "Convertible bond option",
-      "aliases": ["conversion option", "conversion"],
+      "aliases": ["conversion option", "conversion", "convertible", "convertible bond"],
       "tier": "edge"
     },
     {
@@ -550,7 +558,14 @@
     },
     {
       "display": "Boston option",
-      "aliases": ["break forward", "boston"],
+      "aliases": [
+        "break forward",
+        "boston",
+        "deferred premium option",
+        "deferred payment option",
+        "deferred premium",
+        "cancellable forward"
+      ],
       "noFuzzy": true
     },
     {
@@ -586,7 +601,6 @@
     "Altiplano option|altiplano",
     "Annapurna option|annapurna",
     "Napoleon option|napoleon",
-    "Deferred premium option|deferred payment option|deferred premium",
     "Ladder option|step lock ladder|ladder",
     "Range option|range",
     "Range accrual option|corridor option|range accrual|corridor",
@@ -660,5 +674,5 @@
       "answers": ["bermudan", "bermudan-swaption"]
     }
   ],
-  "notes": "Ranked by textbook and market use (judgement). Corporate and real options count because they are standard kinds in textbooks. Fat Tail fact: https://users.ox.ac.uk/~ofrcinfo/pages_mfpapers/1999mf15.htm and https://www.globalcapital.com/article/k64zfltjs9ch/passport-options Near-neighbour warnings are fine: the pairs are short or look-alike names, both valid, and exact text always wins."
+  "notes": "Ranked by textbook and market use (judgement). Corporate and real options count because they are standard kinds in textbooks. Fat Tail fact: https://users.ox.ac.uk/~ofrcinfo/pages_mfpapers/1999mf15.htm and https://www.globalcapital.com/article/k64zfltjs9ch/passport-options Near-neighbour warnings are fine: the pairs are short or look-alike names, both valid, and exact text always wins. Boston option and deferred premium option are one contract: https://en.wikipedia.org/wiki/Boston_option"
 }

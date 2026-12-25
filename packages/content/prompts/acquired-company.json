@@ -455,7 +455,8 @@
     },
     {
       "display": "Lehman Brothers",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["lehman"]
     },
     {
       "display": "Wells Fargo",
@@ -1618,6 +1619,135 @@
       "tier": "edge"
     },
     {
+      "display": "Switch",
+      "noFuzzy": true
+    },
+    {
+      "display": "Superdrug",
+      "noFuzzy": true
+    },
+    {
+      "display": "Cursor",
+      "aliases": ["anysphere"],
+      "tier": "edge"
+    },
+    {
+      "display": "WeWork",
+      "tier": "edge"
+    },
+    {
+      "display": "Puma",
+      "tier": "edge"
+    },
+    {
+      "display": "Victoria's Secret",
+      "tier": "edge"
+    },
+    {
+      "display": "Ask Jeeves",
+      "aliases": ["ask.com", "ask"],
+      "tier": "edge"
+    },
+    {
+      "display": "LastPass",
+      "tier": "edge"
+    },
+    {
+      "display": "Evernote",
+      "tier": "edge"
+    },
+    {
+      "display": "Vimeo",
+      "tier": "edge"
+    },
+    {
+      "display": "HeyDude",
+      "aliases": ["hey dude shoes"],
+      "tier": "edge"
+    },
+    {
+      "display": "Smirnoff",
+      "aliases": ["heublein"],
+      "tier": "edge"
+    },
+    {
+      "display": "Absolut",
+      "aliases": ["vin and sprit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Jameson",
+      "aliases": ["irish distillers"],
+      "tier": "edge"
+    },
+    {
+      "display": "Schweppes",
+      "tier": "edge"
+    },
+    {
+      "display": "Perrier",
+      "tier": "edge"
+    },
+    {
+      "display": "Evian",
+      "tier": "edge"
+    },
+    {
+      "display": "San Pellegrino",
+      "tier": "edge"
+    },
+    {
+      "display": "Reese's",
+      "aliases": ["reeses"],
+      "tier": "edge"
+    },
+    {
+      "display": "Purina",
+      "aliases": ["ralston purina"],
+      "tier": "edge"
+    },
+    {
+      "display": "Manchester United",
+      "aliases": ["man utd", "man united"],
+      "tier": "edge"
+    },
+    {
+      "display": "Chelsea FC",
+      "aliases": ["chelsea", "chelsea football club"],
+      "tier": "edge"
+    },
+    {
+      "display": "Manchester City",
+      "aliases": ["man city"],
+      "tier": "edge"
+    },
+    {
+      "display": "Newcastle United",
+      "tier": "edge"
+    },
+    {
+      "display": "Liverpool FC",
+      "aliases": ["liverpool football club", "liverpool"],
+      "tier": "edge"
+    },
+    {
+      "display": "Adidas",
+      "tier": "edge"
+    },
+    {
+      "display": "AltaVista",
+      "tier": "edge"
+    },
+    {
+      "display": "Minute Maid",
+      "tier": "edge"
+    },
+    {
+      "display": "LA Lakers",
+      "aliases": ["lakers", "los angeles lakers"],
+      "tier": "edge"
+    },
+    {
       "display": "Segway",
       "tier": "fattail",
       "fact": "A Chinese rival it had accused of infringing its patents bought this scooter maker in 2015."
@@ -1700,7 +1830,7 @@
     "Astra|astra",
     "Horizon Therapeutics",
     "Actavis|actavis",
-    "Nabisco|rjr nabisco",
+    "Nabisco|rjr nabisco|oreo",
     "General Foods",
     "Pillsbury",
     "Keebler",
@@ -2046,7 +2176,6 @@
     "Londis",
     "Duane Reade",
     "Eckerd",
-    "Superdrug",
     "Lloyds Pharmacy|lloydspharmacy|celesio",
     "Holland & Barrett|holland and barrett",
     "GNC",
@@ -2320,8 +2449,7 @@
     "Face.com",
     "Atlas Solutions",
     "Parse",
-    "Moves",
-    "ProtoGeo",
+    "Moves|protogeo",
     "LiveRail",
     "Masquerade|msqrd",
     "tbh",
@@ -2444,7 +2572,6 @@
     "Eidos|eidos interactive",
     "Crystal Dynamics",
     "Taito",
-    "Enix",
     "Hudson Soft|hudson",
     "Atlus",
     "Monolith Soft",
@@ -2532,7 +2659,6 @@
     "Cellnet|bt cellnet",
     "Telecity",
     "Interxion",
-    "Switch",
     "CyrusOne",
     "QTS",
     "CoreSite",
@@ -2553,7 +2679,6 @@
     "ITA Airways",
     "SAS|scandinavian airlines",
     "Northwest Airlines|northwest",
-    "America West",
     "Eastern Air Lines|eastern airlines",
     "Piedmont|piedmont airlines",
     "PSA",
@@ -2706,7 +2831,6 @@
     "First Utility",
     "Pepco",
     "Progress Energy",
-    "PNM",
     "Inco",
     "Falconbridge",
     "Xstrata",
@@ -2823,12 +2947,9 @@
     "Synthorx",
     "Blueprint Medicines",
     "Genzyme",
-    "Rhone-Poulenc",
     "Marion Laboratories",
     "Hoechst",
     "Chiron",
-    "Sandoz",
-    "Ciba-Geigy",
     "The Medicines Company|medicines company",
     "Avexis",
     "Chinook Therapeutics",
@@ -2971,7 +3092,6 @@
     "BGI|barclays global investors|ishares",
     "Preqin",
     "Legg Mason",
-    "Franklin Templeton|templeton",
     "OppenheimerFunds",
     "Waddell & Reed",
     "Janus",
@@ -3001,14 +3121,12 @@
     "Ingenico",
     "First Data",
     "TSYS",
-    "Vantiv",
     "Heartland|heartland payment systems",
     "VeriFone",
     "Nets",
     "SIX Payment",
     "Paysafe",
     "Skrill",
-    "Neteller",
     "Earthport",
     "Ebix",
     "Moneygram",
@@ -3042,8 +3160,7 @@
     "Adenza",
     "Calypso",
     "Interactive Data",
-    "FTSE Russell|russell",
-    "FTSE",
+    "FTSE|ftse russell",
     "Barra",
     "RiskMetrics",
     "SunGard",
@@ -3098,8 +3215,7 @@
     "Kansas City Southern",
     "Illinois Central",
     "Florida East Coast",
-    "TNT",
-    "TNT Express",
+    "TNT|tnt express",
     "Airborne Express",
     "Kinko's|kinkos",
     "Mail Boxes Etc",
@@ -3287,7 +3403,43 @@
     "Viv",
     "Loopay|looppay",
     "Joyent",
-    "Revolv"
+    "Revolv",
+    "Russell Investments|frank russell|russell",
+    "Ciba|ciba geigy|ciba specialty chemicals",
+    "Templeton|franklin templeton",
+    "Neopets",
+    "LogMeIn|gotomeeting",
+    "Quiznos",
+    "Potbelly",
+    "Captain Morgan",
+    "Lucozade",
+    "Ribena",
+    "Butterfinger",
+    "Stouffer's|stouffers",
+    "BodyArmor",
+    "Alani Nu",
+    "Fiji Water",
+    "Novell",
+    "CompuServe",
+    "Excite",
+    "Lycos|lycos",
+    "Infoseek",
+    "Ustream",
+    "Greenhill",
+    "Clearbit",
+    "WeTransfer",
+    "Meetup",
+    "Eventbrite",
+    "Komoot",
+    "Brightcove",
+    "Guess|guess jeans",
+    "Arsenal|arsenal fc",
+    "Aston Villa",
+    "Everton",
+    "Leeds United",
+    "Boston Celtics|celtics",
+    "Phoenix Suns",
+    "Washington Commanders"
   ],
   "ambiguous": [],
   "notes": "Open list of well known completed takeovers, including buyouts and brands that were once companies; pending deals left out. Jackpot checked: https://techcrunch.com/2015/04/15/ninebot-segways-into-the-future and https://www.industryweek.com/intellectual-property/china-copycat-ninebot-buys-segway Edge is one point over the usual band because many takeovers are well known to practitioners only. A second reviewer widened the tail to about two thousand names from general deal knowledge (checked by search: Kenvue, Electronic Arts and Warner Bros. Discovery all closed in 2026). Purchases of a controlling stake or of the brand count."

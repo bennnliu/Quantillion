@@ -1641,9 +1641,16 @@
       "display": "G20",
       "aliases": ["group of twenty"],
       "tier": "edge"
-    }
+    },
+    { "display": "Fed", "aliases": ["federal reserve", "the federal reserve"], "tier": "offindex" },
+    { "display": "DAX", "aliases": ["deutscher aktienindex", "deutscher aktien index"], "tier": "edge" },
+    { "display": "APAC", "aliases": ["asia pacific"], "tier": "edge" },
+    { "display": "EMEA", "aliases": ["europe middle east and africa"], "tier": "edge" },
+    { "display": "MTM", "aliases": ["mark to market"], "tier": "edge" }
   ],
   "tail": [
+    "FSA|financial services authority",
+    "MAS|monetary authority of singapore",
     "S-1",
     "SEBI|securities and exchange board of india",
     "XRP|ripple",

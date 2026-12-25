@@ -237,7 +237,7 @@
     },
     {
       "display": "Microsoft 365",
-      "aliases": ["office 365", "o365", "m365", "365", "word online", "excel online"],
+      "aliases": ["office 365", "o365", "m365", "365", "Office", "Microsoft Office"],
       "tier": "offindex"
     },
     {
@@ -499,7 +499,8 @@
         "q business",
         "amazon q business"
       ],
-      "tier": "edge"
+      "tier": "edge",
+      "noFuzzy": true
     },
     {
       "display": "Amazon OpenSearch Service",
@@ -893,7 +894,8 @@
     {
       "display": "Azure Data Lake Storage",
       "aliases": ["data lake", "azure data lake", "Data Lake Storage"],
-      "tier": "edge"
+      "tier": "edge",
+      "noFuzzy": true
     },
     {
       "display": "Azure Repos",
@@ -1170,6 +1172,21 @@
       "aliases": ["snowmobile"],
       "tier": "fattail",
       "fact": "Amazon once sent a truck hauling a 45-foot shipping container to carry data to its cloud."
+    },
+    {
+      "display": "Microsoft Word",
+      "tier": "offindex",
+      "aliases": ["Word", "Word Online"]
+    },
+    {
+      "display": "Microsoft Excel",
+      "tier": "offindex",
+      "aliases": ["Excel", "Excel Online"]
+    },
+    {
+      "display": "Microsoft PowerPoint",
+      "tier": "offindex",
+      "aliases": ["PowerPoint", "PowerPoint Online"]
     }
   ],
   "tail": [
@@ -1399,14 +1416,11 @@
     "AWS re:Post",
     "Amazon Nova Act|nova act",
     "Amazon CodeCatalyst|codecatalyst",
-    "Savings Plans",
     "AWS Resource Explorer|resource explorer",
     "NAT Gateway|azure nat gateway",
-    "Amazon Machine Image|AMI|deep learning ami",
     "Alexa for Business",
     "AWS IQ",
     "Amazon Pay",
-    "Kindle|amazon kindle",
     "Azure NetApp Files|netapp files",
     "Azure Load Testing|load testing",
     "Azure Chaos Studio|chaos studio",
@@ -1490,18 +1504,54 @@
     "Google Antigravity|antigravity"
   ],
   "ambiguous": [
-    { "text": "functions", "answers": ["azure-functions", "cloud-functions"] },
-    { "text": "function", "answers": ["azure-functions", "cloud-functions"] },
-    { "text": "storage", "answers": ["cloud-storage", "azure-blob-storage", "amazon-s3"] },
-    { "text": "kubernetes", "answers": ["google-kubernetes-engine", "azure-kubernetes-service", "amazon-eks"] },
-    { "text": "sql", "answers": ["azure-sql-database", "cloud-sql", "amazon-rds"] },
-    { "text": "cdn", "answers": ["amazon-cloudfront", "azure-cdn", "cloud-cdn"] },
-    { "text": "dns", "answers": ["amazon-route-53", "azure-dns", "cloud-dns"] },
-    { "text": "monitor", "answers": ["azure-monitor", "amazon-cloudwatch", "cloud-monitoring"] },
-    { "text": "k8s", "answers": ["google-kubernetes-engine", "azure-kubernetes-service", "amazon-eks"] },
-    { "text": "monitoring", "answers": ["azure-monitor", "amazon-cloudwatch", "cloud-monitoring"] },
-    { "text": "search", "answers": ["google-search", "azure-ai-search"] },
-    { "text": "pay", "answers": ["google-pay", "amazon-pay"] }
+    {
+      "text": "functions",
+      "answers": ["azure-functions", "cloud-functions"]
+    },
+    {
+      "text": "function",
+      "answers": ["azure-functions", "cloud-functions"]
+    },
+    {
+      "text": "storage",
+      "answers": ["cloud-storage", "azure-blob-storage", "amazon-s3"]
+    },
+    {
+      "text": "kubernetes",
+      "answers": ["google-kubernetes-engine", "azure-kubernetes-service", "amazon-eks"]
+    },
+    {
+      "text": "sql",
+      "answers": ["azure-sql-database", "cloud-sql", "amazon-rds"]
+    },
+    {
+      "text": "cdn",
+      "answers": ["amazon-cloudfront", "azure-cdn", "cloud-cdn"]
+    },
+    {
+      "text": "dns",
+      "answers": ["amazon-route-53", "azure-dns", "cloud-dns"]
+    },
+    {
+      "text": "monitor",
+      "answers": ["azure-monitor", "amazon-cloudwatch", "cloud-monitoring"]
+    },
+    {
+      "text": "k8s",
+      "answers": ["google-kubernetes-engine", "azure-kubernetes-service", "amazon-eks"]
+    },
+    {
+      "text": "monitoring",
+      "answers": ["azure-monitor", "amazon-cloudwatch", "cloud-monitoring"]
+    },
+    {
+      "text": "search",
+      "answers": ["google-search", "azure-ai-search"]
+    },
+    {
+      "text": "pay",
+      "answers": ["google-pay", "amazon-pay"]
+    }
   ],
   "notes": "Near-neighbour warnings are short product codes; typo offers need confirmation. Same-named services of two vendors (Batch, Cloud Shell, Backup) count once. Ranked by editors' judgement. Google list checked against the product list page, including 2026 renames; AWS and Azure from knowledge. Vendor names are optional. Jackpot sources: https://www.cnbc.com/2024/04/17/aws-stops-selling-snowmobile-truck-for-cloud-migrations.html and https://www.infoworld.com/article/3715400/aws-snowmobile-drives-into-the-sunset.html"
 }

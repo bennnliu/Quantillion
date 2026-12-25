@@ -1,13 +1,13 @@
 # Quantillion
 
-A daily trivia game about markets, money and quantitative finance, played in the browser. Seven prompts, 25 seconds each, one scoring answer per prompt. The rarer your answer, the more you make and the taller you build.
+A daily trivia game about markets, money and quantitative finance, played in the browser. Seven prompts, 25 seconds each, one scoring answer per prompt. The bank holds 217 prompts, enough for a month of games without a repeat. The rarer your answer, the more you make and the taller you build.
 
 ![The landing page: the six tiers, the command strip and an example skyline](docs/images/landing.jpg)
 
 ## How to play
 
 1. Each round asks for one thing from a broad list, such as "Name a currency in circulation."
-2. Type an answer and press Enter. An answer that is not on the list costs only time. A near miss may bring a "did you mean" question.
+2. Type an answer and press Enter. An answer that is not on the list costs only time. A near miss or an abbreviation may bring a "did you mean" question.
 3. The first accepted answer locks in and builds a tower. Its height is your profit: one floor for every $50.
 4. After seven rounds you have a profit out of $7,000, a rank and a skyline to share.
 

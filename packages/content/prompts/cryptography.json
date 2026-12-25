@@ -643,6 +643,30 @@
       "tier": "fattail",
       "aliases": ["lava lamps", "lava lamp"],
       "fact": "Cloudflare films a wall of lava lamps and uses the shifting blobs to help make secret keys."
+    },
+    {
+      "display": "Tor",
+      "aliases": ["onion routing"],
+      "tier": "edge"
+    },
+    {
+      "display": "IDEA",
+      "aliases": ["international data encryption algorithm"],
+      "tier": "edge"
+    },
+    {
+      "display": "Heartbleed",
+      "tier": "edge"
+    },
+    {
+      "display": "Kyber",
+      "aliases": ["ml-kem", "crystals-kyber"],
+      "tier": "edge"
+    },
+    {
+      "display": "TOTP",
+      "aliases": ["time-based one-time password", "hotp", "one-time password"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -663,7 +687,6 @@
     "Beale ciphers|beale",
     "Serpent",
     "Camellia",
-    "IDEA|international data encryption algorithm",
     "CAST|cast-128",
     "RC5",
     "RC6",
@@ -718,7 +741,6 @@
     "Meet-in-the-middle|meet in the middle",
     "Padding oracle|padding oracle",
     "Downgrade attack",
-    "Heartbleed",
     "Crib",
     "Null cipher",
     "Web of trust",
@@ -743,7 +765,6 @@
     "BLAKE|blake2|blake3",
     "ElGamal",
     "Paillier",
-    "Kyber|ml-kem|crystals-kyber",
     "Dilithium|ml-dsa",
     "Lattice cryptography|lattice based cryptography|lattice",
     "Cryptex",
@@ -822,7 +843,6 @@
     "secp256k1",
     "P-256|secp256r1",
     "HKDF",
-    "TOTP|time-based one-time password|hotp|one-time password",
     "SRP|secure remote password",
     "PAKE",
     "Off-the-record messaging|otr",
@@ -835,7 +855,6 @@
     "BitLocker",
     "FileVault",
     "OpenSSL",
-    "Tor|onion routing",
     "Length extension attack|length extension",
     "Power analysis|differential power analysis|dpa",
     "Fault injection|fault attack|glitching",

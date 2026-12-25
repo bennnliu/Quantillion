@@ -20,7 +20,7 @@
     {
       "display": "French franc",
       "tier": "consensus",
-      "aliases": ["frf"]
+      "aliases": ["frf", "old franc", "old french franc", "french old franc"]
     },
     {
       "display": "Deutsche Mark",
@@ -109,7 +109,7 @@
     },
     {
       "display": "Doubloon",
-      "aliases": ["spanish doubloon"],
+      "aliases": ["spanish doubloon", "gold doubloon"],
       "tier": "offindex"
     },
     {
@@ -794,6 +794,14 @@
     {
       "text": "roman coin",
       "answers": ["denarius", "sestertius", "aureus"]
+    },
+    {
+      "text": "rupee",
+      "answers": ["french-indian-rupee", "portuguese-indian-rupia", "gulf-rupee", "afghan-rupee"]
+    },
+    {
+      "text": "bolivar",
+      "answers": ["venezuelan-bolivar-fuerte", "venezuelan-bolivar-soberano"]
     }
   ],
   "notes": "Replaced currencies, obsolete coins and commodity money. 'Mark', 'lira', 'escudo', 'real' go to the best known. Bare franc, pound, peso, dollar ask which. Pre-decimal British coins count. Built from https://en.wikipedia.org/wiki/List_of_historical_currencies plus redenominations. Fat Tail: https://en.wikipedia.org/wiki/Kissi_penny and https://www.spurlock.illinois.edu/blog/p/featured-object-kissi/297"

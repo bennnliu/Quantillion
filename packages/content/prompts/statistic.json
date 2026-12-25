@@ -568,6 +568,36 @@
       "display": "Tail index",
       "aliases": ["hill estimator"],
       "noFuzzy": true
+    },
+    {
+      "display": "Unemployment rate",
+      "aliases": ["unemployment", "jobless rate"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Inflation rate",
+      "aliases": ["inflation", "cpi"],
+      "tier": "offindex"
+    },
+    {
+      "display": "GDP",
+      "aliases": ["gross domestic product", "gdp per capita"],
+      "tier": "offindex"
+    },
+    {
+      "display": "Batting average",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Poverty rate",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Literacy rate",
+      "aliases": ["literacy"],
+      "tier": "edge"
     }
   ],
   "tail": [
@@ -730,5 +760,5 @@
       "answers": ["standard-deviation", "mean-absolute-deviation", "median-absolute-deviation"]
     }
   ],
-  "notes": "Names the check reports as a typo apart are different real answers; an exact spelling always wins and a typo is only offered, so they are fine. A number worked out from a data set, whether it sums the data up or feeds a test. Charts and distributions are left out. Beginners say average, so it is an alias of mean. MAD is used for both the mean and the median version and asks which is meant. Sampling words alone (bias, outlier) are not statistics. Fat Tail sources: https://corporatefinanceinstitute.com/resources/economics/hoover-index and https://en.wikipedia.org/wiki/Hoover_index Ratios worked out from return data (Sharpe, Sortino) and classifier scores count as statistics."
+  "notes": "Names the check reports as a typo apart are different real answers; an exact spelling always wins and a typo is only offered, so they are fine. A number worked out from a data set, whether it sums the data up or feeds a test. Charts and distributions are left out. Beginners say average, so it is an alias of mean. MAD is used for both the mean and the median version and asks which is meant. Sampling words alone (bias, outlier) are not statistics. Fat Tail sources: https://corporatefinanceinstitute.com/resources/economics/hoover-index and https://en.wikipedia.org/wiki/Hoover_index Ratios worked out from return data (Sharpe, Sortino) and classifier scores count as statistics. Rates worked out from records (unemployment, inflation, batting average) count, like life expectancy."
 }

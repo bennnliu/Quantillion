@@ -392,7 +392,7 @@
     {
       "display": "Expansion slot",
       "tier": "edge",
-      "aliases": ["pci slot", "pcie slot", "pci express", "pci", "expansion card"]
+      "aliases": ["pci slot", "pcie slot", "pci express", "pci", "expansion card", "PCIe", "PCI Express"]
     },
     {
       "display": "CPU socket",
@@ -607,30 +607,98 @@
       "tier": "fattail",
       "aliases": ["delay line", "mercury delay line"],
       "fact": "Alan Turing is said to have suggested gin instead of mercury to fill this early kind of memory."
+    },
+    {
+      "display": "Trackball",
+      "aliases": ["track ball"],
+      "tier": "edge"
+    },
+    {
+      "display": "Fuse",
+      "tier": "edge"
+    },
+    {
+      "display": "CRT",
+      "aliases": ["cathode ray tube"],
+      "tier": "edge"
+    },
+    {
+      "display": "TV tuner card",
+      "aliases": ["tv tuner", "capture card", "video capture card"],
+      "tier": "edge"
+    },
+    {
+      "display": "Ribbon cable",
+      "aliases": ["ide cable"],
+      "tier": "edge"
+    },
+    {
+      "display": "Zip drive",
+      "aliases": ["zip disk"],
+      "tier": "edge"
+    },
+    {
+      "display": "Surge protector",
+      "aliases": ["power strip", "surge protection", "extension lead"],
+      "tier": "edge"
+    },
+    {
+      "display": "Numpad",
+      "aliases": ["number pad", "numeric keypad"],
+      "tier": "edge"
+    },
+    {
+      "display": "FireWire",
+      "aliases": ["ieee 1394"],
+      "tier": "edge"
+    },
+    {
+      "display": "Serial port",
+      "aliases": ["com port", "rs232"],
+      "tier": "edge"
+    },
+    {
+      "display": "DIMM",
+      "tier": "edge"
+    },
+    {
+      "display": "NPU",
+      "aliases": ["neural processing unit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Vacuum tube",
+      "aliases": ["valve"],
+      "tier": "edge"
+    },
+    {
+      "display": "Punched card",
+      "aliases": ["punch card"],
+      "tier": "edge"
+    },
+    {
+      "display": "ALU",
+      "aliases": ["arithmetic logic unit"],
+      "tier": "edge"
+    },
+    {
+      "display": "Control unit",
+      "tier": "edge"
     }
   ],
   "tail": [
     "Chipset|northbridge|southbridge|pch",
-    "ALU|arithmetic logic unit",
-    "Control unit",
     "DVI|dvi cable|dvi port",
-    "Trackball|track ball",
     "Reset button|reset switch",
-    "Surge protector|power strip|surge protection|extension lead",
     "Laptop stand|monitor stand|stand",
     "Screen protector|privacy screen",
-    "Numpad|number pad|numeric keypad",
     "Keycap|keycaps|keys",
     "Scroll wheel|mouse wheel",
-    "TV tuner card|tv tuner|capture card|video capture card",
-    "Zip drive|zip disk",
     "Tape drive|magnetic tape|tape|lto tape|tape cartridge",
-    "NPU|neural processing unit",
     "TPU|tensor processing unit",
     "FPU|floating point unit|math coprocessor|coprocessor",
     "Die|silicon die",
     "Clock|system clock|crystal oscillator|clock generator",
-    "DIMM",
     "SO-DIMM|sodimm",
     "EPROM|eeprom|prom",
     "Core memory|magnetic core memory",
@@ -653,9 +721,7 @@
     "Dot matrix printer",
     "Turbo button",
     "Parallel port|printer port|lpt",
-    "Serial port|com port|rs232",
     "PS/2 port|ps2|ps/2",
-    "FireWire|ieee 1394",
     "SCSI|scsi card",
     "AGP|agp slot",
     "ISA slot|isa",
@@ -669,18 +735,14 @@
     "Cooling pad|laptop cooler|cooling stand",
     "Smart card reader",
     "MIDI keyboard",
-    "CRT|cathode ray tube",
     "Print head",
     "Spindle",
     "Platter",
     "Read write head|drive head",
     "Wafer",
     "Network card antenna|antenna",
-    "Punched card|punch card",
-    "Vacuum tube|valve",
     "Hinge|laptop hinge",
     "Jumper|jumpers",
-    "Ribbon cable|ide cable",
     "System on a chip|soc|system on chip",
     "ASIC",
     "SRAM|static ram",
@@ -702,7 +764,6 @@
     "GPU bracket|gpu support bracket|anti-sag bracket",
     "Inductor|choke|coil",
     "Diode",
-    "Fuse",
     "Logic gate|logic gates",
     "DAC|digital to analog converter",
     "eSATA",

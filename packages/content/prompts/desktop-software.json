@@ -87,7 +87,7 @@
     },
     {
       "display": "Calculator",
-      "aliases": ["windows calculator"],
+      "aliases": ["windows calculator", "calc"],
       "tier": "crowded"
     },
     {
@@ -114,7 +114,7 @@
     },
     {
       "display": "Internet Explorer",
-      "aliases": ["ie", "explorer"],
+      "aliases": ["ie"],
       "tier": "offindex"
     },
     {
@@ -400,7 +400,7 @@
     },
     {
       "display": "GTA V",
-      "aliases": ["gta", "grand theft auto"],
+      "aliases": ["gta", "grand theft auto", "GTA 5", "Grand Theft Auto V", "Grand Theft Auto 5"],
       "tier": "offindex"
     },
     {
@@ -821,7 +821,8 @@
     },
     {
       "display": "Overwatch",
-      "tier": "edge"
+      "tier": "edge",
+      "aliases": ["Overwatch 2"]
     },
     {
       "display": "SAP",
@@ -1970,6 +1971,11 @@
     "Commander Keen",
     "Wolfenstein 3D|wolfenstein"
   ],
-  "ambiguous": [],
+  "ambiguous": [
+    {
+      "text": "explorer",
+      "answers": ["internet-explorer", "file-explorer"]
+    }
+  ],
   "notes": "Ranked by editors' judgement, built from knowledge. Only well-known games are listed. Office, Windows and similar suites count once. Jackpot sources: https://qz.com/944927/comic-sans-history-type-designer-vincent-connare-explains-that-the-goofy-microsoft-font-was-originally-designed-for-a-dog and https://microsoft.design/articles/why-we-love-to-hate-comic-sans/"
 }

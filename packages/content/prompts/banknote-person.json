@@ -244,7 +244,7 @@
     },
     {
       "display": "Robert Burns",
-      "aliases": ["rabbie burns"],
+      "aliases": ["rabbie burns", "burns"],
       "tier": "offindex"
     },
     {
@@ -321,7 +321,7 @@
     },
     {
       "display": "King George V",
-      "aliases": ["george v", "george 5"],
+      "aliases": ["george v", "george 5", "king george 5", "king george the fifth"],
       "tier": "offindex"
     },
     {
@@ -409,7 +409,8 @@
     },
     {
       "display": "Rembrandt",
-      "tier": "offindex"
+      "tier": "offindex",
+      "aliases": ["rembrandt van rijn"]
     },
     {
       "display": "Niels Bohr",
@@ -1208,6 +1209,20 @@
       "tier": "edge"
     },
     {
+      "display": "Ivan Franko",
+      "aliases": ["franko"],
+      "noFuzzy": true
+    },
+    {
+      "display": "Jefferson Davis",
+      "tier": "edge"
+    },
+    {
+      "display": "Stonewall Jackson",
+      "aliases": ["thomas jackson"],
+      "tier": "edge"
+    },
+    {
       "display": "Ben Ryan",
       "tier": "fattail",
       "fact": "Fiji put this English coach on a seven-dollar note after his rugby sevens side won Olympic gold."
@@ -1375,10 +1390,8 @@
     "Józef Piłsudski|pilsudski",
     "Lajos Kossuth|kossuth",
     "Béla Bartók|bartok",
-    "Ivan Franko|franko",
     "Lesya Ukrainka|ukrainka",
     "Bohdan Khmelnytsky|khmelnytsky",
-    "Nikola Vaptsarov|vaptsarov",
     "Vasil Levski|levski",
     "Ivo Andrić|andric",
     "Vuk Karadžić|karadzic|vuk",
@@ -1435,7 +1448,6 @@
     "King Baudouin|baudouin",
     "Albert I of Belgium|albert i|king albert i",
     "Albert II of Belgium|albert ii",
-    "Paul Delvaux|delvaux",
     "Constant Permeke|permeke",
     "Guido Gezelle|gezelle",
     "Orlande de Lassus|de lassus|lassus",
@@ -1484,7 +1496,6 @@
     "Câmara Cascudo|cascudo",
     "Baron of Rio Branco|barao do rio branco",
     "Jorge Basadre|basadre",
-    "Jorge Chávez",
     "José Abelardo Quiñones|quiñones",
     "Raúl Porras Barrenechea|porras barrenechea",
     "Santa Rosa de Lima|rose of lima|saint rose of lima",
@@ -1781,7 +1792,6 @@
     "Pencho Slaveykov|slaveykov",
     "Georgi Dimitrov",
     "Zahari Zograf|zograf",
-    "Hristo Botev|botev",
     "Stevan Mokranjac|mokranjac",
     "Petar II Petrović-Njegoš|njegos",
     "Jovan Cvijić|cvijić",
@@ -1791,7 +1801,6 @@
     "Mihajlo Pupin|michael pupin|pupin",
     "Karađorđe|karadjordje",
     "Dositej Obradović",
-    "Desanka Maksimović",
     "Meša Selimović|selimovic",
     "Aleksa Šantić",
     "Mak Dizdar|dizdar",
@@ -1906,7 +1915,51 @@
     "Motiejus Valančius|valancius",
     "Jonas Jablonskis|jablonskis",
     "Steponas Darius|darius and girenas",
-    "Stasys Girėnas|girenas"
+    "Stasys Girėnas|girenas",
+    "Osea Kolinisau|kolinisau",
+    "Frank Bainimarama|bainimarama",
+    "Francisco Bolognesi|bolognesi",
+    "Ramón Castilla|castilla",
+    "Nicolás de Piérola|pierola",
+    "Hipólito Unanue|unanue",
+    "John C. Calhoun|calhoun",
+    "Lucy Pickens",
+    "Judah P. Benjamin|judah benjamin",
+    "Alexander Stephens",
+    "Christopher Memminger|memminger",
+    "Running Antelope",
+    "John Marshall",
+    "Albert Gallatin|gallatin",
+    "Silas Wright",
+    "Stephen Decatur|decatur",
+    "Jean-Baptiste Colbert|colbert",
+    "Urbain Le Verrier|le verrier",
+    "Chateaubriand|francois rene de chateaubriand",
+    "Henry IV of France|henri iv|henry iv",
+    "Jean Racine|racine",
+    "Pierre Corneille|corneille",
+    "Maurice Quentin de La Tour|quentin de la tour",
+    "Hendrik Beyaert|beyaert",
+    "Constantin Meunier|meunier",
+    "Walthère Frère-Orban|frere orban",
+    "Hendrik Geeraert|geeraert",
+    "Leopold II of Belgium|leopold ii",
+    "Lambert Lombard",
+    "Bernard van Orley|van orley",
+    "Bertel Thorvaldsen|thorvaldsen",
+    "Anna Ancher",
+    "Michael Ancher",
+    "Johanne Luise Heiberg",
+    "Hristo Danov|hristo g danov|danov",
+    "Ivan Vazov|vazov",
+    "Zahari Stoyanov|stoyanov",
+    "Saints Cyril and Methodius|cyril and methodius",
+    "Kolyu Ficheto|nikola fichev|fichev",
+    "Vladimir Dimitrov the Master|vladimir dimitrov maystora",
+    "Dobri Hristov",
+    "Ivan Milev",
+    "Arif Heralić|heralic",
+    "Alija Sirotanović|sirotanovic"
   ],
   "ambiguous": [],
   "notes": "Current list and most of the historic list read from the two Wikipedia pages (the historic page is cut off after Lesotho, so later countries rest on editors' knowledge of well documented notes). Jackpot checked: https://www.scmp.com/sport/rugby/hk-sevens/article/2089462/fijis-olympic-and-2016-hong-kong-champions-immortalised-new and https://www.rnz.co.nz/international/pacific-news/329215/fiji-honours-rugby-7s-team-with-banknote Near-neighbour warnings are different real people, both listed, so each exact name wins. A second reviewer added some 560 people from well documented notes, mostly European, Latin American, African and Asian."

@@ -20,7 +20,7 @@
   "answers": [
     {
       "display": "Sine",
-      "aliases": ["sin", "sin x", "sine wave"],
+      "aliases": ["sin", "sin x", "sine wave", "sinus"],
       "tier": "consensus",
       "noFuzzy": true
     },
@@ -160,7 +160,7 @@
     },
     {
       "display": "Arcsine",
-      "aliases": ["arcsin", "inverse sine", "asin", "sin inverse", "inverse sin", "sin^-1"],
+      "aliases": ["arcsin", "inverse sine", "asin", "sin inverse", "inverse sin", "sin^-1", "arcsinus"],
       "tier": "offindex",
       "noFuzzy": true
     },
@@ -289,7 +289,7 @@
     },
     {
       "display": "Gaussian function",
-      "aliases": ["gaussian", "bell curve", "gauss", "normal curve"],
+      "aliases": ["gaussian", "bell curve", "gauss", "normal curve", "normal"],
       "tier": "offindex"
     },
     {
@@ -801,6 +801,21 @@
       "display": "Integrable function",
       "aliases": ["integrable"],
       "noFuzzy": true
+    },
+    {
+      "display": "Demand function",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "Supply function",
+      "aliases": [],
+      "tier": "edge"
+    },
+    {
+      "display": "nth root",
+      "aliases": [],
+      "tier": "edge"
     }
   ],
   "tail": [
