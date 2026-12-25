@@ -70,10 +70,11 @@ describe('HelpDialog', () => {
     act(openHelp);
     const { rerender } = render(<HelpDialog game={inPhase('landing')} actions={actions} />);
     expect(dialog()?.textContent).toContain('One anonymous cookie keeps your place.');
+    expect(dialog()?.textContent).toContain('Cloudflare counts visits for us, without cookies.');
     const game = inPhase('landing');
     rerender(<HelpDialog game={{ ...game, config: { ...game.config, standalone: true } }} actions={actions} />);
     expect(dialog()?.textContent).toContain('Nothing leaves this device');
-    expect(dialog()?.textContent).not.toMatch(/cookie|our server/);
+    expect(dialog()?.textContent).not.toMatch(/cookie|our server|Cloudflare/);
   });
 
   it('lists the six ranks with the profit that each takes', () => {

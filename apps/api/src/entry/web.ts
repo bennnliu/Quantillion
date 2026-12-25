@@ -11,11 +11,11 @@ import { compress } from 'hono/compress';
 export const SECURITY_HEADERS = {
   'content-security-policy': [
     "default-src 'self'",
-    "script-src 'self'",
+    "script-src 'self' https://static.cloudflareinsights.com/beacon.min.js",
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data: blob:",
     "font-src 'self'",
-    "connect-src 'self'",
+    "connect-src 'self' https://cloudflareinsights.com/cdn-cgi/rum",
     "frame-ancestors 'none'",
     "base-uri 'none'",
     "form-action 'self'",

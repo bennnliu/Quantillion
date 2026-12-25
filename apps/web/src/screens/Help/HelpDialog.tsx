@@ -89,7 +89,7 @@ export function HelpDialog({ game }: { game: GameState; actions: GameActions }) 
         ) : (
           <p>
             No account. One anonymous cookie keeps your place. Answers are checked on our server; unrecognised ones are
-            logged without identity to improve the lists.
+            logged without identity to improve the lists. Cloudflare counts visits for us, without cookies.
           </p>
         )}
         <div>

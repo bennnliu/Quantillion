@@ -23,7 +23,7 @@ A daily trivia game about markets, money and quantitative finance, played in the
 
 Profit is play money: it is simply your score.
 
-Tiers are editors' judgements of how common an answer is, not measurements from play. Everyone gets the same sheet each day, and a new one starts at midnight, New York time. Practice sheets do not count. There are no accounts: one anonymous cookie keeps your place.
+Tiers are editors' judgements of how common an answer is, not measurements from play. Everyone gets the same sheet each day, and a new one starts at midnight, New York time. Practice sheets do not count. There are no accounts: one anonymous cookie keeps your place. The live site counts visits with Cloudflare Web Analytics, which sets no cookie; a copy you run or host yourself does not.
 
 | The reveal                                                 | The finished sheet                                                              |
 | ---------------------------------------------------------- | ------------------------------------------------------------------------------- |
