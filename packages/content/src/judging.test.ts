@@ -91,7 +91,7 @@ const CASES: [prompt: string, text: string, expected: string | string[]][] = [
   ['crash-bubble', 'the crash', 'unknown'],
   ['crash-bubble', 'bitcoin', 'unknown'],
   ['crash-bubble', 'crypto', 'unknown'],
-  ['crash-bubble', 'ai', 'unknown'],
+  ['crash-bubble', 'ai', '? AI bubble'],
   ['crash-bubble', 'nft', 'unknown'],
   [
     'crash-bubble',
@@ -267,6 +267,14 @@ const CASES: [prompt: string, text: string, expected: string | string[]][] = [
   ['finance-film', 'wall street 2010', 'unknown'],
   ['central-bank', 'royal bank of canada', 'unknown'],
   ['bank', 'royal bank of', 'unknown'],
+
+  // Abbreviations that no list holds are asked, and one that a list holds counts at once.
+  ['economist', 'JMK', '? John Maynard Keynes'],
+  ['finance-film', 'TBS', '? The Big Short'],
+  ['finance-book', 'WOWS', '? The Wolf of Wall Street'],
+  ['quant-model', 'Geo Brownian Motion', '? Geometric Brownian motion'],
+  ['quant-model', 'GBM', 'Geometric Brownian motion'],
+  ['option-strategy', 'BCS', ['Bull call spread', 'Bear call spread']],
 ];
 
 /** Words that testers scored with although they name nothing (r05b-1), and more of their kind. */

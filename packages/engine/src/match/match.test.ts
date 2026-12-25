@@ -41,6 +41,15 @@ const indexes = Object.fromEntries(fixtures.map((f) => [f, buildIndex(prompts[f]
   ReturnType<typeof buildIndex>['index']
 >;
 
+const judge = (data: PromptData) => {
+  const { index } = buildIndex(data);
+  return (text: string, allowFuzzy = true): string => {
+    const out = matchAnswer(index, text, { allowFuzzy });
+    if (out.kind === 'ambiguous') return `ask:${out.answerIds.join(',')}`;
+    return 'answerId' in out ? `${out.kind}:${out.answerId}` : out.kind;
+  };
+};
+
 /** "exact:nile", "ambiguous:a,b", "suggest:x", "close" or "unknown". */
 function run(fixture: Fixture, text: string, allowFuzzy = true): string {
   const out = matchAnswer(indexes[fixture], text, { allowFuzzy });
@@ -796,15 +805,6 @@ describe('placeholders and open questions', () => {
 });
 
 describe('round 4: parts that people leave out or add', () => {
-  const judge = (data: PromptData) => {
-    const { index } = buildIndex(data);
-    return (text: string, allowFuzzy = true): string => {
-      const out = matchAnswer(index, text, { allowFuzzy });
-      if (out.kind === 'ambiguous') return `ask:${out.answerIds.join(',')}`;
-      return 'answerId' in out ? `${out.kind}:${out.answerId}` : out.kind;
-    };
-  };
-
   it('offers a name with a small word missing or too many, and never one small word for another', () => {
     const at = judge(
       prompt([answer('Bank of England'), answer('Hull-White'), answer('Out of the money'), answer('Wall Street')]),
@@ -901,5 +901,54 @@ describe('round 4: parts that people leave out or add', () => {
     const at = judge(prompt([answer('Tariff'), answer('Riemann')]));
     expect(at('tarrif')).toBe('suggest:tariff');
     expect(at('Riemman')).toBe('suggest:riemann');
+  });
+});
+
+describe('abbreviations that no name lists', () => {
+  const judge = (data: PromptData) => {
+    const { index } = buildIndex(data);
+    return (text: string, allowFuzzy = true): string => {
+      const out = matchAnswer(index, text, { allowFuzzy });
+      if (out.kind === 'ambiguous') return `ask:${out.answerIds.join(',')}`;
+      return 'answerId' in out ? `${out.kind}:${out.answerId}` : out.kind;
+    };
+  };
+  const at = judge(
+    prompt([
+      answer('Applied Mathematics and Statistics', { tier: 'offindex' }),
+      answer('The Big Short', { tier: 'offindex' }),
+      answer('Geometric Brownian motion', { aliases: ['GBM'], tier: 'edge' }),
+      answer('Bull call spread', { tier: 'edge' }),
+      answer('Bear call spread', { tier: 'edge' }),
+      answer('Random walk', { tier: 'darkpool' }),
+      answer('Iron condor', { tier: 'offindex' }),
+      answer('Zero cost collar', { tier: 'fattail', fact: 'One.' }),
+      answer('Zebra', { tier: 'edge' }),
+    ]),
+  );
+
+  it('asks about the initials, with or without small words, dots and "the"', () => {
+    for (const text of ['AMS', 'ams', 'A.M.S.', 'A M S', 'AMAS'])
+      expect(at(text)).toBe('suggest:applied-mathematics-and-statistics');
+    expect(at('BS')).toBe('suggest:the-big-short');
+    expect(at('TBS')).toBe('suggest:the-big-short');
+  });
+
+  it('asks about words cut short', () => {
+    expect(at('Geo Brownian Motion')).toBe('suggest:geometric-brownian-motion');
+    expect(at('Ge Br Mo')).toBe('unknown');
+  });
+
+  it('asks which one when several fit, and scores a listed abbreviation at once', () => {
+    expect(at('BCS')).toBe('ask:bull-call-spread,bear-call-spread');
+    expect(at('GBM', false)).toBe('exact:geometric-brownian-motion');
+  });
+
+  it('never scores a guess, names the jackpot, or gives a rare answer for two letters', () => {
+    expect(at('AMS', false)).toBe('unknown');
+    expect(at('ZCC')).toBe('close');
+    expect(at('RW')).toBe('unknown');
+    expect(at('IC')).toBe('suggest:iron-condor');
+    expect(at('Z')).toBe('unknown');
   });
 });

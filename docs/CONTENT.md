@@ -72,6 +72,7 @@ A text is read from the most literal wording to the loosest. The first reading t
    - A missing or extra small word (of, on, the, at, de) is offered: "Bank England", "Hull and White". Two other words must be left, and one small word is never read as another.
    - In the prompts about people, a surname with a fitting first name or initials: see "Surnames" below.
 5. **Typos.** The player is asked "Did you mean…?" and nothing scores until they confirm.
+6. **Abbreviations that no list holds.** The first letters of a name's words ("JMK", "TBS" for The Big Short), or its words cut to three letters or more ("Geo Brownian Motion"), are asked the same way. If several answers fit, the player chooses. Two letters only find answers up to Off-Index, so that trying letters does not turn up rare ones. An abbreviation written as an alias still counts at once, so **write the common ones as aliases**.
 
 Rules that keep a wrong answer from scoring:
 

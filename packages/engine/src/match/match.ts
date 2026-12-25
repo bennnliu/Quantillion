@@ -1,6 +1,8 @@
 import { isFuzzyKey, isNear, isNearByWord, isNearLonger, isTypable } from './fuzzy';
 import { type Reading, readings } from './keys';
 import {
+  byBeginnings,
+  byInitials,
   peopleNamed,
   sameButSmallWords,
   sameButYear,
@@ -27,7 +29,18 @@ export function matchAnswer(index: PromptIndex, text: string, opts: { allowFuzzy
   const event = withYear(index, text);
   if (event?.kind === 'exact') return event;
   if (!opts.allowFuzzy) return { kind: 'unknown' };
-  return event ?? sameWords(index, typed, text) ?? suggestFor(index, typed, text);
+  const near = event ?? sameWords(index, typed, text) ?? suggestFor(index, typed, text);
+  return near.kind === 'unknown' ? (inShort(index, typed) ?? near) : near;
+}
+
+/** An abbreviation that nobody listed: "EMH", "Geo Brownian Motion". What it stands for is a guess, so it is asked. */
+function inShort(index: PromptIndex, typed: Reading[]): MatchOutcome | null {
+  for (const find of [byInitials, byBeginnings])
+    for (const { words } of typed) {
+      const ids = find(index, words);
+      if (ids.size > 0) return offer(index, ids);
+    }
+  return null;
 }
 
 /**

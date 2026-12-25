@@ -4,7 +4,7 @@
  */
 import { stem, tokenize } from './normalize';
 import type { ListedName, PromptIndex } from './types';
-import { isSmallWord, TITLES } from './words';
+import { isPlaceWord, isSmallWord, TITLES } from './words';
 
 /** 1500 to 2099. Names such as Russell 2000 have one too, so a year means a date only where `index.dated` says so. */
 const isYear = (word: string): boolean => /^(?:1[5-9]|20)[0-9]{2}$/.test(word);
@@ -129,6 +129,72 @@ export function peopleNamed(index: PromptIndex, text: string): Set<string> {
         listed?.surname === typed.surname &&
         (typed.generation === undefined || typed.generation === listed.generation) &&
         fitsGiven(typed.given, listed.given)
+      );
+    }),
+  );
+}
+
+/** The first letters of the words, with numbers whole: "sp500". */
+const firstLetters = (words: string[]): string => words.map((word) => (/^[0-9]/.test(word) ? word : word[0])).join('');
+
+/** The ways to abbreviate a name: with its small words, without them, and without the prompt's optional ones. */
+function abbreviations(index: PromptIndex, { words, the }: ListedName): Set<string> {
+  const { prefix, suffix } = index.strip;
+  const first = prefix.find((cut) => cut.length < words.length && sameList(cut, words.slice(0, cut.length)));
+  const last = suffix.find((cut) => cut.length < words.length && sameList(cut, words.slice(-cut.length)));
+  const forms = [words, first && words.slice(first.length), last && words.slice(0, -last.length)];
+  const all = forms.flatMap((form) => (form ? [firstLetters(form), firstLetters(content(form))] : []));
+  return new Set(the ? all.flatMap((letters) => [letters, `t${letters}`]) : all);
+}
+
+/** Two letters fit too much: they would hand out good answers to someone who only tries letters. */
+const TWO_LETTERS_FOR: ReadonlySet<string> = new Set(['consensus', 'crowded', 'offindex']);
+
+/** initials -> the answers they fit. Built at the first abbreviation, as most games never need it. */
+const initialsOf = new WeakMap<PromptIndex, Map<string, Set<string>>>();
+
+function allInitials(index: PromptIndex): Map<string, Set<string>> {
+  const known = initialsOf.get(index);
+  if (known) return known;
+  const all = new Map<string, Set<string>>();
+  for (const name of index.names) {
+    if (content(name.words).length < 2) continue;
+    for (const letters of abbreviations(index, name)) {
+      if (letters.length === 2 && !TWO_LETTERS_FOR.has(index.answers.get(name.answerId)!.tier)) continue;
+      all.set(letters, (all.get(letters) ?? new Set()).add(name.answerId));
+    }
+  }
+  initialsOf.set(index, all);
+  return all;
+}
+
+/**
+ * The answers whose initials are typed: "EMH", "R.B.C.". No listed name says so, so it is asked, never scored. The
+ * jackpot counts only where nothing else fits, so that match.ts can say "close" without naming it.
+ */
+export function byInitials(index: PromptIndex, typed: string[]): Set<string> {
+  const letters = typed.length > 1 && typed.some((word) => word.length > 1) ? '' : typed.join('');
+  if (!/^[a-z]{2}[a-z0-9]*$/.test(letters) || isPlaceWord(letters)) return new Set();
+  const found = allInitials(index).get(letters) ?? new Set();
+  const named = [...found].filter((id) => index.answers.get(id)!.tier !== 'fattail');
+  return named.length > 0 ? new Set(named) : found;
+}
+
+/** From three letters a beginning says which word is meant. */
+const BEGINNING = 3;
+
+/** The answers with a name whose words are typed in short: "Geo Brownian Motion", "Intl Paper". Also only asked. */
+export function byBeginnings(index: PromptIndex, typed: string[]): Set<string> {
+  const short = content(inFull(typed));
+  if (short.length < 2) return new Set();
+  return ids(
+    index.names.filter((name) => {
+      if (name.noFuzzy || name.years.length > 0) return false;
+      const listed = content(inFull(name.words));
+      return (
+        listed.length === short.length &&
+        !sameList(listed, short) &&
+        listed.every((word, i) => word === short[i] || (short[i]!.length >= BEGINNING && word.startsWith(short[i]!)))
       );
     }),
   );

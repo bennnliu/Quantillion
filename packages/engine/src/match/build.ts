@@ -1,8 +1,8 @@
 import type { PromptData } from '@quantillion/shared';
 import { isFuzzyKey, isNear } from './fuzzy';
 import { namesNothing, readings, stripSequences } from './keys';
-import { normalize, spellOut, tokenize } from './normalize';
 import { splitYears } from './loose';
+import { normalize, spellOut, tokenize } from './normalize';
 import type { FuzzyEntry, IndexIssue, ListedName, PromptIndex } from './types';
 
 /** From one answer in ten with a year on, a prompt is about dated events. */
@@ -143,7 +143,7 @@ export function buildIndex(prompt: PromptData): { index: PromptIndex; issues: In
   for (const { id, display, aliases, noFuzzy: exactOnly } of prompt.answers) {
     for (const name of [display, ...aliases]) {
       const split = splitYears(tokenize(name));
-      names.push({ answerId: id, ...split, noFuzzy: exactOnly === true });
+      names.push({ answerId: id, ...split, noFuzzy: exactOnly === true, the: /^the\s/i.test(name) });
       for (const year of split.years) addTo(years, id, year);
     }
   }

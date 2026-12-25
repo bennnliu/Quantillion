@@ -20,6 +20,8 @@ export interface ListedName {
   years: string[];
   /** The author excluded the answer from suggestions. */
   noFuzzy: boolean;
+  /** Written with a leading "The", which words leaves out: The Big Short may be "TBS". */
+  the: boolean;
 }
 export interface PromptIndex {
   promptId: string;

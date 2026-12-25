@@ -27,7 +27,8 @@ for (const state of ['results', 'results-mixed', 'practice'])
     await enter(page, state);
     for (const [width, height] of FITS) {
       await resize(page, width, height);
-      expect(await overflow(page), `${width}x${height}`).toBeLessThanOrEqual(1);
+      // The skyline takes its new size a moment after the window does.
+      await expect.poll(() => overflow(page), `${width}x${height}`).toBeLessThanOrEqual(1);
     }
   });
 
@@ -41,7 +42,15 @@ for (const state of ['results', 'practice'])
           const y = await page.evaluate(() => window.scrollY);
           return [await overflow(page), ...b.map((q) => [q.left, q.top + y, q.right, q.bottom + y].map(Math.round))];
         });
-      const before = await places();
+      let before = await places();
+      await expect
+        .poll(async () => {
+          const last = before;
+          await page.waitForTimeout(100);
+          before = await places();
+          return before.join() === last.join();
+        }, 'the skyline has its new size')
+        .toBe(true);
       await page.getByRole('button', { name: 'Copy result' }).click();
       await expect(page.getByLabel('Copy this:')).toBeFocused();
       expect(await places(), `${width}x${height}`).toEqual(before);
