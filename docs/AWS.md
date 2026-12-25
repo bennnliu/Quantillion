@@ -7,7 +7,7 @@ This guide takes you from no AWS account to a live site with its own domain, aut
 - **What was checked:** the stack is synthesised, covered by assertion tests and linted. **It has not yet been deployed to a real AWS account**, so treat your first deployment as the real test and expect that a step may need adjusting.
 - **"You should see"** lines show what success looks like. Those for AWS come from the tools' documentation and this project's code, not from a real run, so exact wording, ids and times will differ.
 - **Do the sections in order.** 8 (domain) and 9 (automatic deploys) are optional.
-- **Prices, plans and support dates were checked on 24 December 2026.** Sources are listed [at the end](#sources). Prices are for `us-east-1`, before tax.
+- **Prices, plans and support dates were checked on 24 December 2026.** Sources are listed [at the end](#sources). Prices are US list prices (`us-east-1`), before tax.
 
 ## Contents
 
@@ -51,7 +51,9 @@ There are no servers to patch, and almost nothing to pay while nobody plays. Eve
 | **WAF** (optional)                 | Blocks an address that makes over 300 API calls in 5 minutes, plus common attacks                                                   |
 | **Budgets, SNS** (with your email) | Emails you about spending and alarms                                                                                                |
 
-Everything is in the `us-east-1` region (N. Virginia), because CloudFront requires its certificates and firewall rules there. Players everywhere are still served from nearby CloudFront locations.
+Everything runs in the Region set by `region`, `us-east-2` (Ohio) by default. CloudFront is global, so players everywhere are served from nearby locations.
+
+> **Accounts from the new AWS experience** (sign-up with Google, GitHub and so on, where the account is called a _project_) can create resources only in the project's selected Region. Set `region` to it: AWS Settings → your project → **Additional info**. Such projects refuse CloudFormation in any other Region, `us-east-1` included. Two things follow, because CloudFront takes them only from `us-east-1`: a custom domain needs a certificate requested by hand ([step 8](#8-custom-domain)), and `enableWaf` and `freePlan` are not available. In such a project your sign-in is managed for you: skip parts 3 and 4 of step 2.
 
 ## 2. Create and secure the AWS account
 
@@ -118,7 +120,7 @@ You do not need to install the CDK: it comes with the project and runs as `npx c
    aws login
    ```
 
-   Enter `us-east-1` if asked for a region. A browser opens; sign in as your `admin` user, not root. This uses your console sign-in and stores no permanent keys. You should see a message in the terminal that the login succeeded. The session lasts up to 12 hours; run `aws login` again when it expires.
+   Enter your Region (`us-east-2`) if asked. A browser opens; sign in as your `admin` user, not root. This uses your console sign-in and stores no permanent keys. You should see a message in the terminal that the login succeeded. The session lasts up to 12 hours; run `aws login` again when it expires.
 
 2. Check who you are:
 
@@ -179,10 +181,11 @@ What each setting does:
 
 | Setting                                                          | Default   | Meaning                                                                                                                            |
 | ---------------------------------------------------------------- | --------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `region`                                                         | `us-east-2` | Where everything except CloudFront runs. Do not change it after the first deployment: that would build a second, empty site |
 | `alertEmail`                                                     | empty     | Receives alarms, and warnings at 50, 80 and 100% of the budget. Empty means no emails and no budget                                |
 | `monthlyBudgetUsd`                                               | `20`      | Budget for the **whole AWS account**. It warns; it does not stop spending                                                          |
-| `freePlan`                                                       | `false`   | Puts the site on CloudFront's $0 flat-rate plan with WAF included. Paid account plan only. See [Cost](#11-cost)                    |
-| `enableWaf`                                                      | `false`   | Adds WAF at pay-as-you-go prices. Not needed with `freePlan`                                                                       |
+| `freePlan`                                                       | `false`   | Puts the site on CloudFront's $0 flat-rate plan with WAF included. Paid account plan and `region` `us-east-1` only. See [Cost](#11-cost)                    |
+| `enableWaf`                                                      | `false`   | Adds WAF at pay-as-you-go prices. Not needed with `freePlan`. `region` `us-east-1` only                                                                    |
 | `reservedConcurrency`                                            | `0` (off) | Caps how many copies of the server run at once. New accounts cannot use it yet; see [step 13](#13-before-you-tell-people-about-it) |
 | `domainName`, `hostedZoneName`, `hostedZoneId`, `certificateArn` | empty     | See [Custom domain](#8-custom-domain)                                                                                              |
 
@@ -197,7 +200,7 @@ This file is ignored by git, so your email address stays private. A misspelled s
 ```powershell
 cd infra
 $ACCOUNT = aws sts get-caller-identity --query Account --output text
-npx cdk bootstrap "aws://$ACCOUNT/us-east-1"
+npx cdk bootstrap "aws://$ACCOUNT/us-east-2"
 ```
 
 macOS/Linux:
@@ -205,10 +208,10 @@ macOS/Linux:
 ```sh
 cd infra
 ACCOUNT=$(aws sts get-caller-identity --query Account --output text)
-npx cdk bootstrap "aws://$ACCOUNT/us-east-1"
+npx cdk bootstrap "aws://$ACCOUNT/us-east-2"
 ```
 
-You should see, at the end, `✅  Environment aws://<account>/us-east-1 bootstrapped`.
+You should see, at the end, `✅  Environment aws://<account>/us-east-2 bootstrapped`.
 
 **7.2 Deploy** (still in `infra`):
 
@@ -265,7 +268,9 @@ Pick **A** if your domain's DNS is at Route 53 (AWS), **B** if it is anywhere el
    "hostedZoneId": "Z0123456789ABC"
    ```
 
-4. Run `cd infra`, then deploy as in 7.2. The certificate, its validation and the DNS records are created for you. You should see `Quantillion.SiteUrl = https://play.example.com`.
+4. If `region` is not `us-east-1`, also request a certificate as in B, steps 1 to 3 (create its CNAME in your hosted zone), and set `certificateArn`.
+
+5. Run `cd infra`, then deploy as in 7.2. The DNS records are created for you, and in `us-east-1` the certificate and its validation too. You should see `Quantillion.SiteUrl = https://play.example.com`.
 
 ### B. DNS elsewhere (Cloudflare, Namecheap, …)
 
@@ -365,14 +370,14 @@ What this access allows: only workflows running on `main` of this one repository
 
    ```powershell
    $o = (Get-Content infra/cdk-outputs.json -Raw | ConvertFrom-Json).Quantillion
-   aws logs tail $o.ApiLogGroup --since 1h --format short --region us-east-1
+   aws logs tail $o.ApiLogGroup --since 1h --format short --region us-east-2
    ```
 
    macOS/Linux:
 
    ```sh
    LOGS=$(node -p "require('./infra/cdk-outputs.json').Quantillion.ApiLogGroup")
-   aws logs tail "$LOGS" --since 1h --format short --region us-east-1
+   aws logs tail "$LOGS" --since 1h --format short --region us-east-2
    ```
 
    You should see `START`, `END` and `REPORT` lines for recent requests, or nothing if nobody played. Add `--follow` to keep watching. `reject` entries are answers the game did not recognise, stored without any player identity: they show which answers to add.
@@ -420,7 +425,7 @@ Going over is not billed; AWS warns you, and if it continues for months it may s
 **Suggested path**
 
 1. Start with the defaults: no WAF, pay-as-you-go.
-2. Once the account is on the paid plan (step 2), set `"freePlan": true` and deploy as in 7.2. You gain WAF for $0. An account can have three Free plans. You should see the distribution on the Free plan under **CloudFront** → your distribution → **Manage plan**.
+2. If `region` is `us-east-1` and the account is on the paid plan (step 2), set `"freePlan": true` and deploy as in 7.2. You gain WAF for $0. An account can have three Free plans. You should see the distribution on the Free plan under **CloudFront** → your distribution → **Manage plan**.
 3. If you outgrow it, upgrade on that same page. Leave `freePlan` as it is, so that deployments do not touch the subscription. You should see the new tier there.
 
 **Leaving a paid plan is not immediate.** A paid plan (Pro, Business, Premium) that you cancel or downgrade stays, and is charged, until the end of the current billing period (the calendar month), with no refund. Until then the distribution cannot be deleted, so plan [teardown](#14-tear-it-down) around it. Free plans cancel at once. Setting `freePlan` back to `false` and deploying also cancels the subscription, on the same terms.
@@ -493,7 +498,7 @@ Games in progress survive an update.
 
    ```powershell
    $o = (Get-Content infra/cdk-outputs.json -Raw | ConvertFrom-Json).Quantillion
-   aws lambda update-function-configuration --function-name $o.ApiFunctionName --description "Cookie key rotated" --region us-east-1
+   aws lambda update-function-configuration --function-name $o.ApiFunctionName --description "Cookie key rotated" --region us-east-2
    ```
 
    macOS/Linux: `FN=$(node -p "require('./infra/cdk-outputs.json').Quantillion.ApiFunctionName")`, then the same command with `"$FN"`.
@@ -509,7 +514,7 @@ Work through these in order. Steps 4 and 5 change code or settings, and **a chan
 
 1. [ ] The AWS account is on the **paid plan** (step 2).
 2. [ ] The alarm email is confirmed (7.5).
-3. [ ] WAF is on, through `freePlan` or `enableWaf`: set it in `infra/deploy.config.json` (and in the `DEPLOY_CONFIG` secret, step 9.3).
+3. [ ] If `region` is `us-east-1`: WAF is on, through `freePlan` or `enableWaf`. In another Region the API Gateway limit of 100 calls a second is the brake on abuse, shared by all players. To turn WAF on: set it in `infra/deploy.config.json` (and in the `DEPLOY_CONFIG` secret, step 9.3).
 4. [ ] **Launch day.** Set `LAUNCH_DAY` in `packages/shared/src/constants.ts`. That day becomes Sheet No. 1. Do not change it after launch.
 5. [ ] **The midnight rush.** Everyone gets a new sheet at 00:00 New York time. The API's limit of 100 calls a second suits very roughly 700 people playing at the same moment. If you expect more, raise `rateLimit` and `burstLimit` in `infra/lib/quantillion-stack.ts`, and the same two numbers in the `is throttled` test in `infra/test/stack.test.ts`, or CI fails.
 6. [ ] **Commit and deploy** your changes. From the repository root:
@@ -525,7 +530,7 @@ Work through these in order. Steps 4 and 5 change code or settings, and **a chan
 7. [ ] **Lambda concurrency.** New accounts have a reduced limit; people report 10 instead of the standard 1,000. Check yours:
 
    ```powershell
-   aws lambda get-account-settings --region us-east-1 --query "AccountLimit.ConcurrentExecutions"
+   aws lambda get-account-settings --region us-east-2 --query "AccountLimit.ConcurrentExecutions"
    ```
 
    You should see a number. Below 1,000: open **Service Quotas** → **AWS Lambda** → **Concurrent executions** → **Request increase at account level**. AWS also raises it by itself with use. Once it is at least 150, you can set `"reservedConcurrency": 50` as a cost brake (then deploy again): AWS insists that 100 stay unreserved.
@@ -562,8 +567,8 @@ This deletes the site for good. Do the steps in order.
 5. **Delete the games** (optional, **permanent**). The table is kept on purpose:
 
    ```powershell
-   aws dynamodb update-table --table-name $TABLE --no-deletion-protection-enabled --region us-east-1
-   aws dynamodb delete-table --table-name $TABLE --region us-east-1
+   aws dynamodb update-table --table-name $TABLE --no-deletion-protection-enabled --region us-east-2
+   aws dynamodb delete-table --table-name $TABLE --region us-east-2
    ```
 
    You should see a description of the table, the second time with status `DELETING`. DynamoDB keeps one automatic backup of it for 35 days at no charge.
@@ -583,10 +588,10 @@ This deletes the site for good. Do the steps in order.
 9. **Check for leftover logs:**
 
    ```powershell
-   aws logs describe-log-groups --region us-east-1 --query "logGroups[?contains(logGroupName, 'Quantillion')].logGroupName" --output text
+   aws logs describe-log-groups --region us-east-2 --query "logGroups[?contains(logGroupName, 'Quantillion')].logGroupName" --output text
    ```
 
-   You should see nothing: all the stack's log groups are deleted with it. If a name appears (a late write can recreate one), remove it with `aws logs delete-log-group --log-group-name <name> --region us-east-1`.
+   You should see nothing: all the stack's log groups are deleted with it. If a name appears (a late write can recreate one), remove it with `aws logs delete-log-group --log-group-name <name> --region us-east-2`.
 
 10. **Look at Billing** a few days later. It should show nothing new.
 

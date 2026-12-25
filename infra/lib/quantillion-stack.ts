@@ -256,13 +256,15 @@ export class QuantillionStack extends Stack {
 
   private resolveDomain(settings: Settings): { certificate: ICertificate; zone?: IHostedZone } | undefined {
     if (!settings.domainName) return undefined;
+    const zone = settings.hostedZoneId
+      ? HostedZone.fromHostedZoneAttributes(this, 'Zone', {
+          hostedZoneId: settings.hostedZoneId,
+          zoneName: settings.hostedZoneName,
+        })
+      : undefined;
     if (settings.certificateArn) {
-      return { certificate: Certificate.fromCertificateArn(this, 'Certificate', settings.certificateArn) };
+      return { certificate: Certificate.fromCertificateArn(this, 'Certificate', settings.certificateArn), zone };
     }
-    const zone = HostedZone.fromHostedZoneAttributes(this, 'Zone', {
-      hostedZoneId: settings.hostedZoneId,
-      zoneName: settings.hostedZoneName,
-    });
     const certificate = new Certificate(this, 'Certificate', {
       domainName: settings.domainName,
       validation: CertificateValidation.fromDns(zone),

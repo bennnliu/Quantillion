@@ -10,7 +10,7 @@ import { CONTENT_SECURITY_POLICY, headersFunctionCode } from '../lib/edge/header
 import { QuantillionStack } from '../lib/quantillion-stack';
 import { DEFAULT_SETTINGS, type Settings } from '../lib/settings';
 
-const env = { account: '111111111111', region: 'us-east-1' };
+const env = { account: '111111111111', region: 'us-east-2' };
 const buildRoot = mkdtempSync(path.join(tmpdir(), 'q-i1-stack-'));
 const webDir = path.join(buildRoot, 'web');
 const apiDir = path.join(buildRoot, 'api');
@@ -225,6 +225,14 @@ describe('domain', () => {
     }
     expect(distributionOf(t).Aliases).toEqual(['play.example.com']);
     expect(distributionOf(t).ViewerCertificate.MinimumProtocolVersion).toBe('TLSv1.2_2021');
+  });
+  it('uses an existing certificate and still creates the records when the zone is in Route 53', () => {
+    const certificateArn = 'arn:aws:acm:us-east-1:111111111111:certificate/x';
+    const zone = { hostedZoneName: 'example.com', hostedZoneId: 'Z1' };
+    const t = synth({ domainName: 'play.example.com', certificateArn, ...zone });
+    t.resourceCountIs('AWS::CertificateManager::Certificate', 0);
+    t.resourceCountIs('AWS::Route53::RecordSet', 2);
+    expect(distributionOf(t).ViewerCertificate.AcmCertificateArn).toBe(certificateArn);
   });
   it('uses an existing certificate when DNS is elsewhere', () => {
     const certificateArn = 'arn:aws:acm:us-east-1:111111111111:certificate/x';
