@@ -1,26 +1,26 @@
-.q-credits {
-  position: relative;
-  display: inline-block;
-  font: 400 13px / 18px var(--mono);
-  color: var(--ink-2);
-  text-align: left;
-  text-decoration: none;
-}
-.q-credits__link {
-  /* The address goes to the next line whole. */
-  display: inline-block;
-  color: var(--blue);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.q-credits:hover .q-credits__link {
-  text-decoration-thickness: 2px;
-}
-/* A full touch target around a small line. */
-.q-credits::after {
-  content: "";
-  position: absolute;
-  inset: 50% -4px auto;
-  height: 44px;
-  translate: 0 -50%;
+@layer reset, base, ui;
+@layer ui {
+  .q-credits {
+    position: relative;
+    display: inline-block;
+    font: 400 13px / 18px var(--mono);
+    color: var(--ink-2);
+    text-decoration: none;
+  }
+  .q-credits__link {
+    color: var(--blue);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .q-credits:hover .q-credits__link {
+    text-decoration-thickness: 2px;
+  }
+  /* A full touch target around a small line. */
+  a.q-credits::after {
+    content: "";
+    position: absolute;
+    inset: 50% -4px auto;
+    height: 44px;
+    translate: 0 -50%;
+  }
 }

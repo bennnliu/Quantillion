@@ -10,8 +10,17 @@
     padding-inline: var(--gutter);
     border-bottom: 1px solid var(--ink);
   }
+  .q-header__name {
+    min-width: 0;
+    display: grid;
+    justify-items: start;
+  }
+  .q-header__name .q-credits {
+    white-space: nowrap;
+  }
   .q-header__mark {
     min-width: 0;
+    max-width: 100%;
     display: flex;
     align-items: center;
     gap: 10px;
@@ -91,7 +100,25 @@
   .stage[data-layout="wide"]:not([data-low]) :is(.q-header__dot, .q-header__date) {
     display: none;
   }
-  @media (max-width: 479.98px) {
+  /* Room for two rows only. */
+  .stage[data-bar] .q-header .q-credits {
+    display: none;
+  }
+  @media (max-width: 639.98px) {
+    /* Three lines in the height of the row. */
+    .q-header__mark {
+      line-height: 18px;
+    }
+    .q-header__glyph {
+      height: 18px;
+    }
+    .q-header .q-credits {
+      font-size: 12px;
+      line-height: 14px;
+    }
+    .q-header .q-credits > span:not(.visually-hidden) {
+      display: block;
+    }
     .q-header {
       gap: 8px;
     }
@@ -120,6 +147,14 @@
       gap: 6px;
     }
     .q-header__sheet {
+      letter-spacing: -0.03em;
+      white-space: normal;
+    }
+    /* The date makes way for the address. */
+    .q-header__date {
+      display: none;
+    }
+    .q-header .q-credits {
       letter-spacing: -0.03em;
     }
   }

@@ -1,7 +1,6 @@
 import { useRef } from 'react';
 import { type GameActions, type GameState, useResetCountdown } from '../../state';
 import { KeycapButton } from '../../ui';
-import { Credits } from '../Credits';
 import { openHelp, TierLegend } from '../Help';
 import { useFit } from '../Stage/layout';
 import './landing.css';
@@ -40,7 +39,7 @@ export function Landing({ game, actions }: { game: GameState; actions: GameActio
       </div>
 
       <footer className="stage-foot landing-foot" data-foot="">
-        <div className="landing-note">
+        <div>
           {config.standalone
             ? 'No account. Nothing leaves this device.'
             : 'No account. One anonymous cookie keeps your place.'}
@@ -48,7 +47,6 @@ export function Landing({ game, actions }: { game: GameState; actions: GameActio
         <KeycapButton variant="quiet" aria-haspopup="dialog" onClick={openHelp}>
           How it works
         </KeycapButton>
-        <Credits />
       </footer>
     </>
   );

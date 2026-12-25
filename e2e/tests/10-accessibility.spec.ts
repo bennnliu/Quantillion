@@ -144,8 +144,6 @@ test('10d. focus after every transition, and the tab order', async ({ page, game
   await keyboard.press('Tab');
   await expect(page.getByRole('button', { name: 'Play a practice sheet' })).toBeFocused();
   await keyboard.press('Tab');
-  await expect(page.getByRole('link', { name: /^Hosted by Sniper/ })).toBeFocused();
-  await keyboard.press('Tab');
   const firstRow = page.getByRole('button', { name: /^View all answers/ }).first();
   await expect(firstRow).toBeFocused();
   await keyboard.press('Enter');

@@ -1,6 +1,7 @@
 import { dayLabel } from '@quantillion/shared';
 import { type GameActions, type GameState, modeOf } from '../../state';
 import { ProgressPips, useVisualViewport } from '../../ui';
+import { Credits } from '../Credits';
 import { openHelp } from '../Help';
 import './header.css';
 
@@ -26,11 +27,14 @@ export function Header({ game }: { game: GameState; actions: GameActions }) {
         />
       ) : (
         <>
-          <div className="q-header__mark">
-            <svg className="q-header__glyph" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M1 21.500h22M3.500 23V13h4.500v10M10 23V2h5v21M17 23V9h4v14M12.500 2V0" />
-            </svg>
-            Quantillion
+          <div className="q-header__name">
+            <div className="q-header__mark">
+              <svg className="q-header__glyph" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M1 21.500h22M3.500 23V13h4.500v10M10 23V2h5v21M17 23V9h4v14M12.500 2V0" />
+              </svg>
+              Quantillion
+            </div>
+            <Credits link={!playing} />
           </div>
           <div className="q-header__sheet">
             {practice ? (

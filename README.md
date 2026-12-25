@@ -113,4 +113,4 @@ No licence has been chosen for this project yet. The licences of the software an
 
 ## Credits
 
-Hosted by Sniper: [snipertechnologies.com](https://snipertechnologies.com)
+Hosted by [snipertechnologies.com](https://snipertechnologies.com)

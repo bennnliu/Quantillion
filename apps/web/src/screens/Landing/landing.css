@@ -88,28 +88,11 @@
   }
 }
 
-/* The row ends before the title block. In wide letters the note takes two lines. */
-@media (min-width: 1000px) {
-  [data-layout="wide"] .landing-foot {
-    max-width: calc(50vw + var(--col) / 2 - 252px);
-  }
-  .landing-foot .landing-note {
+/* A narrow sheet has the title block beside the foot: the note takes two lines and stays clear of it. */
+@media (min-width: 768px) and (max-width: 999.98px) {
+  [data-layout="wide"] .landing-foot > div {
+    max-width: 250px;
     white-space: normal;
-  }
-  .landing-foot .q-credits {
-    flex: none;
-  }
-}
-/* Name over address where the title block, or a phone, leaves no room for one line. */
-@media (max-width: 1279.98px) {
-  .landing-foot .q-credits > span:not(.visually-hidden) {
-    display: block;
-  }
-}
-/* Narrower still, the note about the cookie is left to How it works, which has all of it. */
-@media (max-width: 999.98px) {
-  .landing-foot .landing-note {
-    display: none;
   }
 }
 

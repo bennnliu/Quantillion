@@ -1,7 +1,6 @@
 import { type RefObject, useEffect, useRef, useState } from 'react';
 import { type GameActions, type GameState, shareText, useResetCountdown } from '../../state';
 import { Banner, KeycapButton } from '../../ui';
-import { Credits } from '../Credits';
 import { useStageLayout } from '../Stage/layout';
 
 const COPIED_MS = 2_000;
@@ -157,7 +156,6 @@ export function ResultActions({
         <div className="results__last">
           {practice ? (wide ? backButton : button) : null}
           {game.newDay ? null : <NextSheet game={game} actions={actions} />}
-          {wide && !practice ? <Credits brief /> : null}
         </div>
       ) : null}
     </div>

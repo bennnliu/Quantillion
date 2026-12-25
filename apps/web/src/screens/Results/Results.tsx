@@ -3,7 +3,6 @@ import { useEffect, useRef, useState } from 'react';
 import './results.css';
 import { type GameActions, type GameState, percentHigherThan } from '../../state';
 import { usePrefersReducedMotion } from '../../ui';
-import { Credits } from '../Credits';
 import { useStageLayout } from '../Stage/layout';
 import { AnswersDialog } from './AnswersDialog';
 import { ResultActions } from './ResultActions';
@@ -99,9 +98,6 @@ export function Results({ game, actions }: ResultsProps) {
           <section className="stage-schedule results" aria-label="Your answers">
             {act}
             {table}
-            <footer className="results__credits">
-              <Credits />
-            </footer>
           </section>
         </>
       )}
