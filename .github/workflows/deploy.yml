@@ -1,5 +1,5 @@
-# Copy to .github/workflows/deploy.yml (docs/AWS.md, step 9).
 # Runs after the CI workflow has passed on main, or by hand (also to roll back to an older commit).
+# Set up as described in docs/AWS.md, step 9.
 name: Deploy
 
 on:
@@ -54,7 +54,7 @@ jobs:
       - uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/QuantillionDeploy
-          aws-region: us-east-2 # the same as "region" in the settings
+          aws-region: us-east-1 # the same as "region" in the settings
           mask-aws-account-id: true
       - name: Deploy
         working-directory: infra

@@ -86,7 +86,7 @@ A new prompt also needs an entry in `packages/content/src/plan.ts`, test answers
 
 ## Deploy to AWS
 
-The stack in `infra/` puts CloudFront in front of S3 for the page and API Gateway, Lambda and DynamoDB for the game. **It has not yet been deployed to a real AWS account.** It is synthesised and covered by tests, so treat a first deployment as its first real test. [docs/AWS.md](docs/AWS.md) goes from a new account to a custom domain, automatic deploys, alarms, cost and teardown.
+The stack in `infra/` puts CloudFront in front of S3 for the page and API Gateway, Lambda and DynamoDB for the game. A merge to `main` that passes CI goes live by itself. [docs/AWS.md](docs/AWS.md) goes from a new account to a custom domain, automatic deploys, alarms, cost and teardown.
 
 ## Layout
 

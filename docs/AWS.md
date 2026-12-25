@@ -4,7 +4,7 @@ This guide takes you from no AWS account to a live site with its own domain, aut
 
 - **Commands are for Windows PowerShell.** Where macOS or Linux differs, the difference is shown. Commands without a note are the same everywhere.
 - **Time:** the hands-on part is mostly waiting for AWS. A brand new account may have to wait for AWS to verify it (see [Troubleshooting](#troubleshooting)).
-- **What was checked:** the stack is synthesised, covered by assertion tests and linted. **It has not yet been deployed to a real AWS account**, so treat your first deployment as the real test and expect that a step may need adjusting.
+- **What was checked:** the stack is synthesised, covered by assertion tests and linted. It runs the live site in `us-east-1`. Other Regions and options have not been tried, so expect that a step may need adjusting.
 - **"You should see"** lines show what success looks like. Those for AWS come from the tools' documentation and this project's code, not from a real run, so exact wording, ids and times will differ.
 - **Do the sections in order.** 8 (domain) and 9 (automatic deploys) are optional.
 - **Prices, plans and support dates were checked on 24 December 2026.** Sources are listed [at the end](#sources). Prices are US list prices (`us-east-1`), before tax.
@@ -318,6 +318,8 @@ npx cdk deploy QuantillionCi
 
 Answer `y`. You should see `✅  QuantillionCi` and an output `QuantillionCi.DeployRoleArn`. Then run `cd ..`.
 
+The live AWS account already has this role. Its identity provider is shared with the other Sniper sites and belongs to the stack `github-access`, so do not delete that stack.
+
 An AWS account can hold only one GitHub identity provider. If the command fails because it already exists, add `-c githubProviderArn=<its ARN>` (find it under **IAM** → **Identity providers**).
 
 **9.3 Store two secrets.** On GitHub open **Settings** → **Secrets and variables** → **Actions** → **New repository secret**:
@@ -329,22 +331,7 @@ An AWS account can hold only one GitHub identity provider. If the command fails 
 
 You should see both names in the list of repository secrets. Neither is a password, but build logs of a public repository are public, and GitHub hides secrets in logs. **When you change `deploy.config.json`, update `DEPLOY_CONFIG` too**, or the next automatic deploy will undo your change.
 
-**9.4 Add the workflow.** You need push access to the repository. From the repository root:
-
-```powershell
-git switch -c deploy-workflow
-Copy-Item infra/github/deploy.yml .github/workflows/deploy.yml
-git add .github/workflows/deploy.yml
-git commit -m "Deploy to AWS after CI passes on main"
-git push -u origin deploy-workflow
-```
-
-macOS/Linux: `cp` instead of `Copy-Item`. If Git asks who you are, run the two `git config` commands it prints, then commit again. On GitHub, open the pull request, wait for CI and merge it. Then go back to `main`, so that later commands use the merged code:
-
-```powershell
-git switch main
-git pull
-```
+**9.4 Check the workflow.** `.github/workflows/deploy.yml` is already in the repository. Its `aws-region` must be the same as `region` in your settings; the live site uses `us-east-1`. The next merge to `main` deploys. To deploy at once, open **Actions** → **Deploy** → **Run workflow** and keep the branch `main`.
 
 On GitHub, watch **Actions**: **CI**, then **Deploy**. You should see both finish with a green tick.
 
