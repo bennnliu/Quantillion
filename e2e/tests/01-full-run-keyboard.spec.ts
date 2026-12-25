@@ -66,6 +66,8 @@ test('1. a full daily run with nothing but the keyboard, in real time', async ({
     if (answer) await keyboard.press('Enter');
     else {
       await expect(game.verdict).toBeVisible({ timeout: 60_000 });
+      // The watcher looks every 100 ms, so it may see the verdict a moment later than this test does.
+      await page.waitForFunction(() => (window as unknown as { seen: Seen[] }).seen.some((s) => s.verdict));
       const seen = await page.evaluate(() => (window as unknown as { seen: Seen[] }).seen);
       for (const text of ['12 s', '10 seconds', '5 seconds'])
         expect(
