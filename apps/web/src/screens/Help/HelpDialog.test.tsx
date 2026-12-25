@@ -70,6 +70,7 @@ describe('HelpDialog', () => {
     act(openHelp);
     const { rerender } = render(<HelpDialog game={inPhase('landing')} actions={actions} />);
     expect(dialog()?.textContent).toContain('One anonymous cookie keeps your place.');
+    expect(dialog()?.textContent).toContain('everything you enter is saved with your game under a random id');
     expect(dialog()?.textContent).toContain('Cloudflare counts visits for us, without cookies.');
     const game = inPhase('landing');
     rerender(<HelpDialog game={{ ...game, config: { ...game.config, standalone: true } }} actions={actions} />);

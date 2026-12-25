@@ -42,7 +42,7 @@ export function Landing({ game, actions }: { game: GameState; actions: GameActio
         <div>
           {config.standalone
             ? 'No account. Nothing leaves this device.'
-            : 'No account. One anonymous cookie keeps your place.'}
+            : 'No account. One anonymous cookie keeps your place. Guesses are saved.'}
         </div>
         <KeycapButton variant="quiet" aria-haspopup="dialog" onClick={openHelp}>
           How it works

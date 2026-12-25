@@ -379,6 +379,31 @@ describe('suggestions', () => {
   });
 });
 
+describe('guesses kept for the owner', () => {
+  it('keeps what was not accepted, in order, and never sends it to the browser', () => {
+    let run = opened();
+    const at = STARTS + 1_000;
+    for (const text of [' My moon ', 'nearly', 'typo zloty']) run = send(run, { text }, at).run;
+    run = send(run, { text: 'zloty' }, at + 1).run;
+    expect(run.rounds[0]!.guesses).toEqual(['My moon', 'nearly', 'typo zloty'].map((text) => ({ text, at })));
+    expect(JSON.stringify(toSnapshot(run, at + 1, { maxAttempts: 40 }))).not.toMatch(/My moon|guesses/);
+  });
+
+  it('keeps the text left in the box when the clock ends', () => {
+    const now = STARTS + 1_000;
+    expect(send(opened(), { text: 'moon', final: true }, now).run.rounds[0]!.guesses).toEqual([
+      { text: 'moon', at: now },
+    ]);
+  });
+
+  it('keeps nothing for a right answer, an empty box or a retry', () => {
+    expect(send(opened(), { text: 'zloty' }).run.rounds[0]).not.toHaveProperty('guesses');
+    expect(send(opened(), { text: '', final: true }).run.rounds[0]).not.toHaveProperty('guesses');
+    const once = send(opened(), { text: 'moon', attemptId: 'same' }).run;
+    expect(send(once, { text: 'moon', attemptId: 'same' }).run.rounds[0]!.guesses).toHaveLength(1);
+  });
+});
+
 describe('attempt cap', () => {
   const full = () => {
     let run = opened();

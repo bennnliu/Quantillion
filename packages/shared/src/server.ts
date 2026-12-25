@@ -74,6 +74,8 @@ export interface RoundRecord {
   startsAt: number | null;
   deadlineAt: number | null;
   attempts: number;
+  /** What was entered and not accepted, in order. For the owner's log: never sent to the browser. Absent when there is none. */
+  guesses?: { text: string; at: number }[];
   suggestionsUsed: number;
   suggestion: { id: string; answerId: string; display: string } | null;
   /** Last processed attempt, for idempotent replays. */

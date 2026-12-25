@@ -166,6 +166,11 @@ export function submitAnswer(
     next = timedOut(next, now);
   }
 
+  const typed = req.text.trim();
+  if (outcome.status !== 'accepted' && verdict.kind !== 'locked' && req.suggestionId === undefined && typed) {
+    next = { ...next, guesses: [...(round.guesses ?? []), { text: typed, at: now }] };
+  }
+
   const t = commitRound(run, n, { ...next, last: { attemptId: req.attemptId, outcome } }, now);
   return { ...t, effects: [...effects, ...t.effects], outcome };
 }
